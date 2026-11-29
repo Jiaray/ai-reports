@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0115",
+ "title": "nginx/nginx：NGINX 官方開源儲存庫",
+ "line": "全球最普及的網頁伺服器、負載平衡、反向代理與 API 閘道，採類 BSD 雙條款授權",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "F5",
+   "GitHub"
+  ],
+  "keyword": [
+   "NGINX",
+   "網頁伺服器",
+   "反向代理",
+   "負載平衡"
+  ]
+ },
+ "summary_html": "這是 NGINX 的官方開源儲存庫。README 說 NGINX 是全球最受歡迎的網頁伺服器，也是高效能負載平衡器、反向代理、API 閘道與內容快取，以簡化的雙條款類 BSD 授權發布，企業版、商業支援與訓練由 F5 提供。README 定位是給新手的結構化入門：NGINX 由各個模組組成，可在建置時編為靜態模組或以動態模組發布，`nginx -V` 可查看編入的靜態模組；設定以文字設定檔中的「指令」（directive）完成。內容涵蓋穩定版與主線版二進位檔、Linux、FreeBSD 與 Windows 安裝、TLS 憑證設定、負載平衡、速率限制、內容快取，以及從原始碼建置。README 特別建議，雖然幾乎所有 Linux 發行版都附社群版 nginx，仍應使用官方套件或此 repo 的原始碼，以取得最新功能、修正與安全修補。今日新增 135 顆星。",
+ "dive_html": "NGINX 是基礎設施等級的專案，上榜多半與近期的版本或資安關注有關，但 README 沒有說明這次上榜的具體原因。對維運團隊最實用的一點是 README 的提醒：發行版內建的 nginx 版本常落後，涉及安全修補時應改用官方套件。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "nginx/nginx - The official NGINX Open Source repository.",
+   "url": "https://github.com/nginx/nginx",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+135 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

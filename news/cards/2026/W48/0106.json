@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0106",
+ "title": "obra/superpowers：給程式代理的可組合 skill 框架與軟體開發方法論",
+ "line": "先釐清需求與設計、再寫實作計畫，以子代理驅動 TDD 開發，可自主工作數小時",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "GitHub",
+   "Prime Radiant"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "Claude Code",
+   "TDD",
+   "子代理",
+   "程式代理"
+  ]
+ },
+ "summary_html": "Superpowers 是建立在一組可組合 skill 與初始指示上的完整軟體開發方法論，讓程式代理自動套用。README 描述的流程：代理看到使用者要做東西時，不會直接寫程式，而是先問清楚真正要做什麼，從對話中整理出規格並分段呈現讓人確認；設計通過後，寫出一份清楚到「熱心但沒品味、沒判斷力、沒專案背景又討厭測試的初級工程師」也能照做的實作計畫，強調真正的紅綠 TDD、YAGNI 與 DRY；使用者說「開始」後，啟動子代理驅動開發，逐項執行工程任務並檢查、審查成果，代理常能照計畫自主工作數小時。skill 會自動觸發。支援 Claude Code（已上官方外掛市集）、Codex、Cursor、Gemini CLI、GitHub Copilot CLI、Antigravity 等十多種代理工具，也提供企業商業支援。今日新增 819 顆星。",
+ "dive_html": "它的價值在於把「先規格、再計畫、後實作」的工程紀律編碼成 skill，處理 AI 代理最常見的問題：一上來就寫、偏離需求、不寫測試。跨多種代理工具的支援讓它成為 Agent Skills 生態中的代表專案之一。代價是流程較長、需要使用者多次確認，對小修改可能過重。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "obra/superpowers - An agentic skills framework & software development methodology that works.",
+   "url": "https://github.com/obra/superpowers",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+819 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

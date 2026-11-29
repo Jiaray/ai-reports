@@ -1,7 +1,3301 @@
 {
  "schema": 3,
- "built_at": "2026-11-29T13:06:41+08:00",
+ "built_at": "2026-11-29T13:16:39+08:00",
  "cards": [
+  {
+   "id": "2026-W48-0115",
+   "title": "nginx/nginx：NGINX 官方開源儲存庫",
+   "line": "全球最普及的網頁伺服器、負載平衡、反向代理與 API 閘道，採類 BSD 雙條款授權",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "F5",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0114",
+   "title": "cursor/plugins：Cursor 公開外掛規格與官方外掛集合",
+   "line": "收錄程式審查、平行雲端代理、PR 審查畫布、SDK 等官方與社群外掛",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cursor",
+    "GitHub"
+   ],
+   "person": [
+    "Eric Zakariasson",
+    "Lauren Tan"
+   ],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0113",
+   "title": "Tracer-Cloud/opensre：開源 CI/CD 可靠性代理，讀失敗紀錄、找原因並推修正供審查",
+   "line": "自架、使用自己的模型，也能延伸調查 EKS、Kubernetes、Grafana、Datadog 等正式環境事件",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Tracer Cloud",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0112",
+   "title": "google-labs-code/stitch-skills：Google 為 Stitch 設計工具推出的 Agent Skills 套件",
+   "line": "搭配 Stitch MCP 伺服器，分為設計、建置與工具三組外掛，支援 Codex、Claude Code、Cursor 等",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Google",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0111",
+   "title": "cathrynlavery/diagram-design：讓 AI 代理畫出符合品牌風格的單檔 HTML+SVG 圖表",
+   "line": "支援 52 種圖表類型，可從網站擷取配色字體，標榜「沒有陰影、沒有 Mermaid 爛圖」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "LittleMight",
+    "GitHub"
+   ],
+   "person": [
+    "Cathryn Lavery"
+   ],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0110",
+   "title": "toeverything/AFFiNE：文件、白板與資料庫合一的開源本機優先工作空間",
+   "line": "定位為 Notion 與 Miro 的替代品，支援即時協作、自架與多模態 AI",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "AFFiNE",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0109",
+   "title": "HKUDS/CLI-Anything：為各種軟體產生命令列介面，讓 AI 代理能直接操作",
+   "line": "香港大學數據智能實驗室的專案，社群已建出 Calibre、Rekordbox、3MF 等 CLI 並集中到 CLI-Hub",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "港澳",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "香港大學",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0108",
+   "title": "XiaoYouChR/Ghost-Downloader-3：跨四平台的全協定下載器",
+   "line": "支援 HTTP、磁力連結、FTP、M3U8、DASH、eD2k，以及 YouTube、Bilibili 影片下載",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "中國大陸",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "GitHub",
+    "Bilibili",
+    "YouTube"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0107",
+   "title": "firecrawl/firecrawl：把網站轉成乾淨 Markdown 的 AI 代理知識基礎設施，新增本機版",
+   "line": "Firecrawl Local 以單一 Rust 執行檔在本機爬取網頁，也能當 MCP 伺服器與本機 API",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Firecrawl",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0106",
+   "title": "obra/superpowers：給程式代理的可組合 skill 框架與軟體開發方法論",
+   "line": "先釐清需求與設計、再寫實作計畫，以子代理驅動 TDD 開發，可自主工作數小時",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Anthropic",
+    "GitHub",
+    "Prime Radiant"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0105",
+   "title": "mjmirza/app-store-compliance：上架前掃描 App Store 與 Google Play 常見退件原因的開源手冊",
+   "line": "收錄 128 種退件模式與修正方式、117 個法規期限，並提供給 AI 程式代理的 skill",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "遊戲"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端",
+    "網路平台"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Apple",
+    "Google",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0104",
+   "title": "考古學家提出假說：促使羅馬入侵不列顛的鐵器時代統治者 Verica 可能是女性",
+   "line": "伯恩茅斯大學 Miles Russell 認為「男性」判斷源自 19 世紀史學家的父權思維",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科學",
+    "文化藝術"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "伯恩茅斯大學",
+    "Current Archaeology"
+   ],
+   "person": [
+    "Miles Russell",
+    "Verica",
+    "Cassius Dio"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ],
+    "lifestyle": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T10:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6504854368932039,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0103",
+   "title": "跨 13 億光年的星系環「Big Ring」挑戰現有宇宙學模型",
+   "line": "中央蘭開夏大學 Alexia Lopez 團隊發現的巨型結構，與先前的 Giant Arc 位於同一天區、同一距離",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科學"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "中央蘭開夏大學",
+    "美國天文學會"
+   ],
+   "person": [
+    "Alexia Lopez"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:25:42+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6504854368932039,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0102",
+   "title": "美國監管機關關注卡痛（kratom）衍生物 7-OH，DEA 建議納入聯邦管制",
+   "line": "遠距醫療業者 QuickMD 稱 9 月新收成癮治療患者中 55% 是卡痛或 7-OH 依賴，兩名大學生疑似過量死亡",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療",
+    "犯罪與司法"
+   ],
+   "thread": [],
+   "sector": [
+    "醫藥與生技"
+   ],
+   "event": [
+    "政策法規",
+    "公衛事件"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國緝毒局",
+    "QuickMD",
+    "密西西比大學"
+   ],
+   "person": [
+    "Ryan Lissack"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T22:00:41+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.39805825242718446,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0101",
+   "title": "中南大學小鼠實驗：長期暴露聚苯乙烯奈米塑膠可能改變腸道環境、提高大腸直腸腫瘤風險",
+   "line": "研究刊於《Molecular Cancer》，作者強調小鼠劑量遠高於人類日常暴露，尚未在人體證實",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療",
+    "環境與氣候"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "中國大陸",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "中南大學"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T14:00:19+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0100",
+   "title": "研究：單一蛋白 G-CSF 可能同時驅動感冒引發氣喘發作時的兩種肺部發炎",
+   "line": "研究探討阻斷 G-CSF 是否能成為治療病毒誘發氣喘惡化的新方法",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T02:40:01+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0099",
+   "title": "芬蘭大型觀察研究：50 歲後睡眠嚴重受干擾或每晚睡 9 小時以上，工作年數約少 9 個月",
+   "line": "研究分析芬蘭兩項觀察性世代資料，探討睡眠與 50 到 68 歲工作餘命的關係",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療",
+    "勞動"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "BMJ",
+    "經濟合作暨發展組織"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:04:21+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0098",
+   "title": "南加大研究：兩種較少被關注的 PFAS「永久化學物質」與肝癌風險最高 2.5 倍相關",
+   "line": "有脂肪肝遺傳易感性的人，其中一種化學物質的關聯特別強",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療",
+    "環境與氣候"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "南加州大學 Keck 醫學院"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T13:32:52+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0097",
+   "title": "首款口服 PCSK9 抑制劑 enlicitide 獲 FDA 核准，合併 statin 使用可降低 LDL 膽固醇 57% 至 65%",
+   "line": "賓漢頓大學藥學院團隊在《Annals of Pharmacotherapy》發表的評論整理其療效與適用族群",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療"
+   ],
+   "thread": [],
+   "sector": [
+    "醫藥與生技"
+   ],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國食品藥物管理局",
+    "賓漢頓大學"
+   ],
+   "person": [
+    "Taylor Clark",
+    "Rachel Lucas",
+    "Mia Lussier",
+    "Azadeh Nasuhidehnavi"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:37:58+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0096",
+   "title": "The Atlantic：葉門胡塞武裝以廉價自製武器壓制沙烏地，是未來戰爭的樣貌",
+   "line": "作者認為胡塞武裝如同烏克蘭對俄羅斯，以低成本無人機與飛彈讓高科技軍隊陷入守勢",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "國防與軍事"
+   ],
+   "thread": [],
+   "sector": [
+    "航太與國防"
+   ],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "中東",
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Atlantic",
+    "胡塞武裝",
+    "Saudi Aramco",
+    "Conflict Armament Research"
+   ],
+   "person": [],
+   "form": "長文",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "deepread": [
+     "longform"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0095",
+   "title": "The Atlantic：保守派團體援引 1866 年民權法，主張協助少數族裔的獎學金與計畫違法",
+   "line": "作者認為這是把民權法的目的「倒過來用」，與 2023 年最高法院終結平權措施一脈相承",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "人權",
+    "犯罪與司法"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Atlantic",
+    "美國最高法院",
+    "Students for Fair Admissions"
+   ],
+   "person": [
+    "Edward Blum"
+   ],
+   "form": "長文",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "deepread": [
+     "longform"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0094",
+   "title": "The Atlantic：「Aura farming」流行，網路時代的魅力成了可以刻意經營、也可能失去的東西",
+   "line": "作者追溯「光環」從神祇專屬到人人可「養」的演變，牛津出版社曾把它列入年度詞彙候選",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "社會",
+    "文化藝術"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "全球",
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Atlantic",
+    "牛津大學出版社",
+    "Concordia 大學"
+   ],
+   "person": [
+    "Rayyan Arkan Dikha",
+    "Jeremy Stolow"
+   ],
+   "form": "長文",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "lifestyle": [
+     "intl"
+    ],
+    "deepread": [
+     "longform"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T21:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0093",
+   "title": "The Atlantic：超強聖嬰與極地渦旋拉鋸，美國今年冬季與白色聖誕的預報格外難測",
+   "line": "NOAA 估強聖嬰有約八成機率延續到新年，氣象學家說多地可能出現「褐色聖誕」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "天氣",
+    "環境與氣候"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Atlantic",
+    "美國國家海洋暨大氣總署",
+    "Climate Central",
+    "華盛頓大學",
+    "Scripps 海洋研究所"
+   ],
+   "person": [
+    "Shel Winkley",
+    "Shuyi Chen",
+    "Daniel Cayan"
+   ],
+   "form": "長文",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ],
+    "lifestyle": [
+     "intl"
+    ],
+    "deepread": [
+     "longform"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T22:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0092",
+   "title": "FCC 有條件核准 SpaceX 部署最多 100 萬顆衛星打造太空資料中心，台廠啟碁、友訊受惠",
+   "line": "Starlink 第 3 季消費用戶 1,360 萬戶、年增 89%，DW 報導專家質疑計畫仍有諸多未解問題",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "電信",
+    "航太與國防",
+    "硬體與消費電子"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "北美",
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國聯邦通訊委員會",
+    "SpaceX",
+    "Amazon",
+    "啟碁",
+    "友訊",
+    "耀登"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "taiwan": [
+     "tec"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:09:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3106796116504854,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0091",
+   "title": "Google 2027 年 3 月 1 日起將公開顯示營利型 Android 開發者的電話與地址",
+   "line": "歸類為「交易商」的開發者需提交身分、電話與地址，不配合可能被擋更新甚至下架，且不接受郵政信箱",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "人權"
+   ],
+   "thread": [],
+   "sector": [
+    "網路平台",
+    "遊戲"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "全球",
+    "歐洲"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": true,
+   "org": [
+    "Google",
+    "Google Play",
+    "Apple"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "software"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:15:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0090",
+   "title": "Gmail 2027 年 1 月起停止第三方地址的「以這個地址寄信」、Gmailify 與 POP 收信",
+   "line": "用 Cloudflare Email Routing 轉寄網域信到 Gmail 的人，回信將只能從 @gmail.com 寄出",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端",
+    "網路平台"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": true,
+   "org": [
+    "Google",
+    "Cloudflare"
+   ],
+   "person": [
+    "Tom Baker"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 334,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T04:07:37+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6796116504854369,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0089",
+   "title": "TrendForce：DRAM 合約價最快 2027 年底、最晚 2028 年起回落，中國需求減少是主要訊號",
+   "line": "中國資料中心與電信業者縮減伺服器 DRAM 需求，美國期中選舉後業界也質疑大型 AI 專案前景",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技",
+    "金融市場"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體"
+   ],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球",
+    "中國大陸",
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "TrendForce",
+    "美國商務部產業安全局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "finance": [
+     "china"
+    ],
+    "scitech": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6504854368932039,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0088",
+   "title": "美國 ITC 裁定三星侵犯 Maxell 相機專利，Galaxy S25 系列面臨進口禁令",
+   "line": "11 月 25 日起進入 60 天總統審查期，三星已重新設計相機功能規避",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技"
+   ],
+   "thread": [],
+   "sector": [
+    "硬體與消費電子"
+   ],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "北美",
+    "東北亞"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國國際貿易委員會",
+    "三星電子",
+    "Maxell",
+    "摩托羅拉"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T15:00:15+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0087",
+   "title": "英國國防部向約 10 萬名戰略預備役寄信更新資料，官方稱屬例行整頓、非戰時動員",
+   "line": "國會推動將退役人員召回年齡上限由 55 歲提高到 65 歲，國防大臣曾警告要為千日內可能的戰爭做準備",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國防與軍事",
+    "國際關係"
+   ],
+   "thread": [],
+   "sector": [
+    "航太與國防"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "英國國防部",
+    "北約",
+    "Babcock"
+   ],
+   "person": [
+    "Wes Streeting",
+    "Calvin Bailey"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T14:10:04+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0086",
+   "title": "海灘男孩共同創辦人、主唱 Mike Love 辭世，享壽 85 歲",
+   "line": "他共同創作〈Good Vibrations〉〈I Get Around〉〈California Girls〉等名曲",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "娛樂與媒體",
+    "文化藝術"
+   ],
+   "thread": [],
+   "sector": [
+    "媒體與娛樂"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Beach Boys"
+   ],
+   "person": [
+    "Mike Love",
+    "Brian Wilson",
+    "Al Jardine"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "lifestyle": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T12:13:35+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3786407766990291,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0085",
+   "title": "前廣西政府主席藍天立受賄 5.87 億元人民幣，一審判死緩、終身監禁不得減刑假釋",
+   "line": "法院稱他 2008 年至 2025 年在企業經營、項目承攬與幹部任用上為人提供幫助",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "犯罪與司法",
+    "政治"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "湖南省常德市中級人民法院",
+    "廣西壯族自治區政府",
+    "中國中央電視台"
+   ],
+   "person": [
+    "藍天立"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T19:41:25+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3883495145631068,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0084",
+   "title": "越南國會修刑法廢除販毒等 6 項罪名死刑，死罪只剩叛國、謀殺、恐怖主義與非法製毒",
+   "line": "新法明年 3 月生效，專家稱越南是在改革而非廢除死刑，處決數據仍屬國家機密",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "犯罪與司法",
+    "人權"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "東南亞"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "越南國會",
+    "越南公安部",
+    "歐盟",
+    "國際特赦組織"
+   ],
+   "person": [
+    "梁三光",
+    "Daniel Pascoe",
+    "張美蘭"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T21:04:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.39805825242718446,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0083",
+   "title": "澳洲南極局：南極海冰 10 月四週內減少約 50 萬平方英里，創單日最低紀錄",
+   "line": "9 月冬季峰值是 1979 年有衛星觀測以來第三低，史上最低的四次冬季峰值都在最近四年",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "環境與氣候",
+    "科學"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "數據發布"
+   ],
+   "region": [
+    "全球",
+    "大洋洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "澳洲南極局",
+    "英國南極調查局"
+   ],
+   "person": [
+    "Rob Massom",
+    "Krystyna Saunders",
+    "Klaus Meiners"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T10:58:11+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.4368932038834951,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0082",
+   "title": "COP31 氣候談判破局，各國未能就化石燃料措辭達成協議",
+   "line": "數國與歐盟堅持最終文本須提及化石燃料",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "環境與氣候",
+    "國際關係"
+   ],
+   "thread": [
+    "COP31 氣候談判"
+   ],
+   "sector": [],
+   "event": [
+    "會談協議"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "聯合國",
+    "歐盟"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T22:28:45+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.39805825242718446,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0081",
+   "title": "Google 比利時資料中心未取得規劃許可仍幾乎完工，遭瓦隆大區政府勒令停工",
+   "line": "Google 原申請由氣冷改水冷的變更遭撤銷、上訴待明年初裁決，300 名工人已停工",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技",
+    "環境與氣候"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Google",
+    "瓦隆大區政府",
+    "綠色和平"
+   ],
+   "person": [
+    "Raphaël Stokis",
+    "Nicolas Yernaux"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 5,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T01:09:41+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.2621359223300971,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0080",
+   "title": "金正恩傳最快 12 月初訪中國，丹東鐵路加設遮蔽、江畔飯店停止訂房",
+   "line": "南韓政府審慎表示尚未發現明顯動向，但「並非完全沒有可能」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係"
+   ],
+   "thread": [
+    "金正恩訪中"
+   ],
+   "sector": [],
+   "event": [
+    "會談協議"
+   ],
+   "region": [
+    "東北亞",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "南韓國家情報院",
+    "韓聯社",
+    "韓國放送公社"
+   ],
+   "person": [
+    "金正恩",
+    "習近平",
+    "李在明",
+    "金成男"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 7,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:13:29+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.23300970873786409,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0079",
+   "title": "洛杉磯曼哈頓灘外海規模 5.0 地震，2014 年以來當地首見規模逾 5，餘震逾 40 次",
+   "line": "洛杉磯機場窗戶震碎、一架達美客機中止降落，消防局稱未接獲建物受損或受傷通報",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "天災"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國地質調查所",
+    "洛杉磯消防局",
+    "達美航空"
+   ],
+   "person": [
+    "Karen Bass",
+    "Lucy Jones"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 7,
+    "regions": 5,
+    "media_weight": 15,
+    "community": {
+     "hn": 173,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T01:30:29+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.02912621359223301,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0078",
+   "title": "法國、奧地利、義大利多地遊行反對針對女性的暴力，法國內政部統計全國 4.45 萬人參加",
+   "line": "參與人數為 10 月 17 日以來最低；主辦方呼籲參議院 1 月如期通過防治性別暴力綜合法案",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "人權",
+    "社會"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "示威抗議"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "法國內政部",
+    "法國總工會",
+    "法國民主工聯",
+    "NousToutes",
+    "聯合國"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 2,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:59:52+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.20388349514563106,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0077",
+   "title": "兩天逾 1,100 名移民抵達希臘克里特島與加夫佐斯島，2 人死亡",
+   "line": "利比亞東部到希臘南部的路線日益繁忙，今年已有逾 2.3 萬人抵達克里特及鄰近島嶼",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "移民與難民"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "意外事故"
+   ],
+   "region": [
+    "歐洲",
+    "非洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "希臘海岸防衛隊",
+    "歐盟邊境管理局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 3,
+    "media_weight": 7,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T00:30:40+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1553398058252427,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0076",
+   "title": "強烈聖嬰現象帶來暴雨，秘魯北部與厄瓜多沿海河川氾濫，厄國 8 月以來至少 34 死",
+   "line": "秘魯延長 Piura、Tumbes 紅色警報，預報聖嬰將維持「異常」強度到 2 月",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故",
+    "環境與氣候"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "天災"
+   ],
+   "region": [
+    "中南美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "厄瓜多風險管理局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T05:17:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1262135922330097,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0075",
+   "title": "菲律賓前總統杜特蒂 11 月 30 日在國際刑事法院受審，面臨「掃毒戰爭」危害人類罪指控",
+   "line": "81 歲的杜特蒂成為首位在 ICC 受審的亞洲領導人，檢方預計傳喚約 100 名證人",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "犯罪與司法",
+    "人權"
+   ],
+   "thread": [
+    "杜特蒂 ICC 審判"
+   ],
+   "sector": [],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "東南亞",
+    "歐洲"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "國際刑事法院",
+    "菲律賓國家警察"
+   ],
+   "person": [
+    "杜特蒂"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 2,
+    "media_weight": 7,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T07:14:55+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.22330097087378642,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0074",
+   "title": "國際海洋法法庭駁回阿根廷暫停福克蘭群島 Sea Lion 油田開發的請求",
+   "line": "法庭以案件無法與群島主權爭議分開、不在管轄範圍內為由駁回，阿根廷誓言繼續阻止",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "能源"
+   ],
+   "thread": [
+    "福克蘭群島主權爭議"
+   ],
+   "sector": [
+    "能源與公用事業"
+   ],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "中南美",
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "國際海洋法法庭",
+    "英國政府"
+   ],
+   "person": [
+    "米雷伊",
+    "Ed Miliband",
+    "Ellie Reeves"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 6,
+    "regions": 2,
+    "media_weight": 14,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T00:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.18446601941747573,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0073",
+   "title": "阿爾巴尼亞獨立紀念日爆發暴力示威，要求總理拉馬下台，警方動用催淚瓦斯與水砲",
+   "line": "抗議始於 5 月反對與庫許納有關的度假村開發，10 月中學生加入後升級為暴動",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "政治",
+    "犯罪與司法"
+   ],
+   "thread": [
+    "阿爾巴尼亞反政府示威"
+   ],
+   "sector": [],
+   "event": [
+    "示威抗議"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "阿爾巴尼亞政府",
+    "歐盟執委會"
+   ],
+   "person": [
+    "Edi Rama",
+    "Jared Kushner",
+    "Belinda Balluku",
+    "Erion Veliaj",
+    "Marta Kos"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 6,
+    "regions": 3,
+    "media_weight": 14,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T21:25:21+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.0970873786407767,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0072",
+   "title": "西班牙 11 月 29 日提前舉行國會大選，極右民聲黨可能自佛朗哥後首度進入政府",
+   "line": "桑傑士因住房法案被否決而提前大選，多數民調預測右翼陣營勝出",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "選舉",
+    "政治"
+   ],
+   "thread": [
+    "西班牙大選"
+   ],
+   "sector": [],
+   "event": [
+    "選舉投票"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "西班牙社會勞工黨",
+    "人民黨",
+    "民聲黨",
+    "廣泛陣線",
+    "Junts"
+   ],
+   "person": [
+    "桑傑士",
+    "費霍",
+    "阿巴斯卡爾",
+    "克勞"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 8,
+    "regions": 3,
+    "media_weight": 18,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:41:30+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.08737864077669903,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0071",
+   "title": "澳洲維多利亞州選舉工黨慘敗，自由黨/國家黨聯盟睽違 12 年重掌政權",
+   "line": "36 歲的自由黨領袖 Jess Wilson 將成為首位自由黨籍女性州長，結果被視為對總理艾班尼斯的警訊",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "選舉",
+    "政治"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "選舉投票"
+   ],
+   "region": [
+    "大洋洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "澳洲工黨",
+    "澳洲自由黨",
+    "綠黨",
+    "一國黨",
+    "澳洲廣播公司"
+   ],
+   "person": [
+    "Jess Wilson",
+    "艾班尼斯",
+    "Ben Carroll"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 7,
+    "regions": 5,
+    "media_weight": 16,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:05:15+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.019417475728155338,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0070",
+   "title": "阿富汗庫納爾省學校旁爆炸 10 死 110 傷，多為兒童，官方稱鄰近礦業炸藥倉庫疏失",
+   "line": "塔利班內政部初報 7 死 99 傷，後更新為 10 死 110 傷，調查進行中",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "意外事故"
+   ],
+   "region": [
+    "南亞"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "塔利班內政部"
+   ],
+   "person": [
+    "Sami ul Haq Bayan",
+    "Abdul Mateen Qani"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 9,
+    "regions": 5,
+    "media_weight": 19,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:11:59+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.009708737864077669,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0069",
+   "title": "緬甸軍方空襲婚禮場地與市場至少 30 死，三天內空襲約 60 人喪生",
+   "line": "國際法院 11 月 19 日裁定緬甸犯下種族滅絕罪後，空襲死亡人數持續增加",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "人權"
+   ],
+   "thread": [
+    "緬甸內戰"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "東南亞"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "緬甸軍政府",
+    "全國團結政府",
+    "國際法院",
+    "ACLED"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 7,
+    "regions": 4,
+    "media_weight": 16,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T20:03:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.04854368932038835,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0068",
+   "title": "哥斯大黎加以國安理由拒聯合國巴勒斯坦人權特別報告員 Albanese 入境，她在機場滯留兩晚後轉往墨西哥",
+   "line": "移民署稱她因涉恐「警示」被拒，聯合國人權事務高級專員表示深切關注",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "人權"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "爭議風波"
+   ],
+   "region": [
+    "中南美",
+    "中東"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "聯合國人權事務高級專員辦事處",
+    "哥斯大黎加移民署",
+    "哥斯大黎加大學"
+   ],
+   "person": [
+    "Francesca Albanese",
+    "Volker Türk"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 6,
+    "regions": 3,
+    "media_weight": 14,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T02:44:41+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.0970873786407767,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0067",
+   "title": "法英等 8 國聯合聲明，敦促巴勒斯坦自治政府 2027 年第 1 季舉行總統與立法選舉",
+   "line": "阿巴斯 10 月把原定 11 月 28 日的立法選舉延到 2027 年 9 月，法國外長稱延期「沒有正當理由」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "選舉"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "中東",
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "巴勒斯坦民族權力機構",
+    "法國外交部"
+   ],
+   "person": [
+    "阿巴斯",
+    "巴羅"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T02:18:12+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.2524271844660194,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0066",
+   "title": "以軍空襲加薩市無國界醫生診所，2 名員工死亡，以軍稱兩人是哈瑪斯成員",
+   "line": "無國界醫生說戰爭期間已有 17 名員工遭以軍殺害，世衛與聯合國秘書長譴責",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "人權"
+   ],
+   "thread": [
+    "以哈戰爭"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "中東"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "無國界醫生",
+    "以色列國防軍",
+    "世界衛生組織",
+    "聯合國",
+    "哈瑪斯"
+   ],
+   "person": [
+    "譚德塞",
+    "古特瑞斯"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 2,
+    "media_weight": 12,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:14:12+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1941747572815534,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0065",
+   "title": "內塔尼亞胡提議與艾森科特輪流擔任以色列總理、由對方先任，雙方週日會談組閣",
+   "line": "艾森科特須在 12 月 6 日期限前組閣，反對派批評輪替提議是「又一場騙局」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "政治",
+    "國際關係"
+   ],
+   "thread": [
+    "以色列組閣"
+   ],
+   "sector": [],
+   "event": [
+    "會談協議"
+   ],
+   "region": [
+    "中東"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "利庫德集團",
+    "以色列國會"
+   ],
+   "person": [
+    "內塔尼亞胡",
+    "艾森科特",
+    "拉皮德"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 12,
+    "regions": 6,
+    "media_weight": 25,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:00:00+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.0,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0064",
+   "title": "俄烏互襲能源設施：俄無人機在烏境內至少 10 死，莫斯科稱一夜擊落逾 460 架無人機",
+   "line": "烏軍打擊羅斯托夫煉油廠與兩處石油設施，烏方稱首度以雷射擊落俄噴射動力無人機",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "能源"
+   ],
+   "thread": [
+    "俄烏戰爭"
+   ],
+   "sector": [
+    "能源與公用事業",
+    "航太與國防"
+   ],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "烏克蘭國防部",
+    "Brave1"
+   ],
+   "person": [
+    "Vitali Klitschko",
+    "Sergei Sobyanin"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 3,
+    "media_weight": 7,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T15:35:12+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1553398058252427,
+   "exploited": false
+  },
+  {
+   "id": "2026-W48-0063",
+   "title": "澤倫斯基受訪：願沿現有戰線停火以利和談，但不接受讓烏克蘭為戰爭買單的美方協議",
+   "line": "他對 Al Jazeera 表示拒絕川普政府居中的協議版本",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "國際關係"
+   ],
+   "thread": [
+    "俄烏戰爭",
+    "俄烏和談"
+   ],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "歐洲",
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Al Jazeera"
+   ],
+   "person": [
+    "澤倫斯基",
+    "川普"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T11:03:48+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.39805825242718446,
+   "exploited": false
+  },
   {
    "id": "2026-W48-0062",
    "title": "openvinotoolkit/openvino：Intel 主導的開源 AI 推論最佳化與部署工具組",
@@ -60,7 +3354,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -119,7 +3413,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -179,7 +3473,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -238,7 +3532,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -301,7 +3595,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -361,7 +3655,7 @@
    "first_reported_at": "2026-11-25T16:07:55+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -420,7 +3714,7 @@
    "first_reported_at": "2026-11-23T17:49:19+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -479,7 +3773,7 @@
    "first_reported_at": "2026-11-23T16:21:02+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -537,7 +3831,7 @@
    "first_reported_at": "2026-11-25T13:12:38+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -595,7 +3889,7 @@
    "first_reported_at": "2026-11-25T20:02:43+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -655,7 +3949,7 @@
    "first_reported_at": "2026-11-23T16:21:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -713,7 +4007,7 @@
    "first_reported_at": "2026-11-24T11:54:52+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -767,7 +4061,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -825,7 +4119,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -881,7 +4175,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -935,7 +4229,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -997,7 +4291,7 @@
    "first_reported_at": "2026-11-28T19:17:17+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1059,7 +4353,7 @@
    "first_reported_at": "2026-11-28T06:45:24+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1118,7 +4412,7 @@
    "first_reported_at": "2026-11-28T08:07:22+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1178,7 +4472,7 @@
    "first_reported_at": "2026-11-29T04:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1243,7 +4537,7 @@
    "first_reported_at": "2026-11-28T08:50:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1306,7 +4600,7 @@
    "first_reported_at": "2026-11-28T18:10:18+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1369,7 +4663,7 @@
    "first_reported_at": "2026-11-29T09:15:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -1441,7 +4735,7 @@
    "first_reported_at": "2026-11-28T16:30:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.36,
+   "heat_rank": 0.3592233009708738,
    "exploited": false
   },
   {
@@ -1500,7 +4794,7 @@
    "first_reported_at": "2026-11-28T15:03:26+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2,
+   "heat_rank": 0.2621359223300971,
    "exploited": false
   },
   {
@@ -1563,7 +4857,7 @@
    "first_reported_at": "2026-11-28T23:52:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22,
+   "heat_rank": 0.2815533980582524,
    "exploited": false
   },
   {
@@ -1626,7 +4920,7 @@
    "first_reported_at": "2026-11-29T00:46:13+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.06,
+   "heat_rank": 0.07766990291262135,
    "exploited": false
   },
   {
@@ -1687,7 +4981,7 @@
    "first_reported_at": "2026-11-28T18:19:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.18,
+   "heat_rank": 0.23300970873786409,
    "exploited": false
   },
   {
@@ -1751,7 +5045,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3,
+   "heat_rank": 0.3300970873786408,
    "exploited": false
   },
   {
@@ -1820,7 +5114,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.08,
+   "heat_rank": 0.11650485436893204,
    "exploited": false
   },
   {
@@ -1892,7 +5186,7 @@
    "first_reported_at": "2026-11-29T05:20:01+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.02,
+   "heat_rank": 0.05825242718446602,
    "exploited": false
   },
   {
@@ -1951,7 +5245,7 @@
    "first_reported_at": "2026-11-28T16:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -2011,7 +5305,7 @@
    "first_reported_at": "2026-11-29T06:33:43+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22,
+   "heat_rank": 0.2815533980582524,
    "exploited": false
   },
   {
@@ -2073,7 +5367,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.16,
+   "heat_rank": 0.20388349514563106,
    "exploited": false
   },
   {
@@ -2139,7 +5433,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1,
+   "heat_rank": 0.13592233009708737,
    "exploited": true
   },
   {
@@ -2199,7 +5493,7 @@
    "first_reported_at": "2026-11-28T23:37:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -2264,7 +5558,7 @@
    "first_reported_at": "2026-11-29T08:30:01+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -2327,7 +5621,7 @@
    "first_reported_at": "2026-11-28T19:57:04+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": true
   },
   {
@@ -2389,7 +5683,7 @@
    "first_reported_at": "2026-11-28T18:37:40+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -2448,7 +5742,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6,
+   "heat_rank": 0.6796116504854369,
    "exploited": false
   },
   {
@@ -2519,7 +5813,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.36,
+   "heat_rank": 0.3592233009708738,
    "exploited": false
   },
   {
@@ -2590,7 +5884,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.14,
+   "heat_rank": 0.17475728155339806,
    "exploited": false
   },
   {
@@ -2657,7 +5951,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.28,
+   "heat_rank": 0.3106796116504854,
    "exploited": false
   },
   {
@@ -2724,7 +6018,7 @@
    "first_reported_at": "2026-11-28T19:35:34+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1,
+   "heat_rank": 0.13592233009708737,
    "exploited": false
   },
   {
@@ -2790,7 +6084,7 @@
    "first_reported_at": "2026-11-28T16:00:29+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4,
+   "heat_rank": 0.4368932038834951,
    "exploited": false
   },
   {
@@ -2860,7 +6154,7 @@
    "first_reported_at": "2026-11-28T22:19:06+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.26,
+   "heat_rank": 0.30097087378640774,
    "exploited": false
   },
   {
@@ -2936,7 +6230,7 @@
    "first_reported_at": "2026-11-28T14:30:48+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.04,
+   "heat_rank": 0.06796116504854369,
    "exploited": false
   },
   {
@@ -3006,7 +6300,7 @@
    "first_reported_at": "2026-11-29T03:04:12+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3,
+   "heat_rank": 0.3300970873786408,
    "exploited": false
   },
   {
@@ -3136,7 +6430,7 @@
    "first_reported_at": "2026-11-29T09:40:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.34,
+   "heat_rank": 0.34951456310679613,
    "exploited": false
   },
   {
@@ -3498,7 +6792,7 @@
    "first_reported_at": "2026-11-28T17:00:20+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.0,
+   "heat_rank": 0.038834951456310676,
    "exploited": false
   },
   {

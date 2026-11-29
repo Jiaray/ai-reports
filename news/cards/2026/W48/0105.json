@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0105",
+ "title": "mjmirza/app-store-compliance：上架前掃描 App Store 與 Google Play 常見退件原因的開源手冊",
+ "line": "收錄 128 種退件模式與修正方式、117 個法規期限，並提供給 AI 程式代理的 skill",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "Apple",
+   "Google",
+   "GitHub"
+  ],
+  "keyword": [
+   "App Store 審核",
+   "Google Play",
+   "隱私清單",
+   "Data safety",
+   "EU AI Act",
+   "COPPA"
+  ]
+ },
+ "summary_html": "這是一份 iOS 與 Android App 的上架合規手冊加上傳前防護腳本，README 開宗明義說它無法保證過審，並清楚區分掃描能證明什麼、哪些仍需人工確認。內容包括 128 種有記錄的退件模式與修正方式、隱私清單與 Google Play Data safety 檢查，以及 EU AI Act、DSA、COPPA、年齡驗證法等 117 個追蹤中的期限。使用方式是 clone 後對 App 資料夾跑一個 bash 腳本，不安裝任何東西、不修改專案，小專案約一秒掃完；結果先列 [CRITICAL] 等級問題與觸發的檔案行號，最後給出 BLOCKED、CLEAR、STALE（規則超過 60 天）或 NOT CHECKED 的判定。也支援 Expo 專案讀取 app.json，並可安裝成 Claude Code、Codex、Gemini CLI、Cursor 等 AI 程式工具的 skill，在每次送審前自動執行。另有被退件後的申訴手冊與給非開發者的檢查清單。今日新增 908 顆星。",
+ "dive_html": "上榜原因很實際：退件一次往往損失一週，而審核規則與各國法規期限分散難追。它把經驗整理成可執行的檢查並接進 AI 代理流程，對小型團隊與遊戲開發者特別有用。限制在 README 已說明：只能抓程式碼與設定層面的問題，帳號、商店頁面與內容審查仍要人工；規則更新速度決定它的長期價值。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "mjmirza/app-store-compliance - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+908 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

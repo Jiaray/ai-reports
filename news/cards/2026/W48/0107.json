@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0107",
+ "title": "firecrawl/firecrawl：把網站轉成乾淨 Markdown 的 AI 代理知識基礎設施，新增本機版",
+ "line": "Firecrawl Local 以單一 Rust 執行檔在本機爬取網頁，也能當 MCP 伺服器與本機 API",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Firecrawl",
+   "GitHub"
+  ],
+  "keyword": [
+   "Firecrawl",
+   "網頁爬取",
+   "MCP",
+   "Markdown",
+   "Rust"
+  ]
+ },
+ "summary_html": "Firecrawl 提供三種用法：Firecrawl Local（在本機以單一執行檔把網站轉成乾淨 Markdown、作為 AI 代理的 MCP 伺服器，並在 localhost 提供 Firecrawl API）、Firecrawl Cloud（託管服務，另有搜尋與 Alexandria 的 550 多個資料來源），以及在自家基礎設施自架完整伺服器。README 說 Local 不需資料庫、佇列或容器，透過 `cargo install firecrawl-local` 從 crates.io 安裝（需 Rust 與 C 編譯器）；可 scrape 單頁、crawl 整站存成每頁一個 Markdown、map 列出所有網址，需要 JavaScript 的頁面用本機的 Chrome 渲染，PDF 與 Office 文件也在本機解析。`firecrawl-local init` 會偵測 Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI、Codex 並把它加為 MCP 伺服器（先備份設定檔，MCP 需 Node.js 22 以上）；`serve` 在 3002 埠回應 Firecrawl v2 API，既有 SDK 改 API 網址即可使用。結構化 JSON、Agent 等功能需用 Cloud。今日新增 717 顆星。",
+ "dive_html": "新的本機版是上榜的主要看點：用 Rust 重寫成單一執行檔，把原本要部署佇列與資料庫的爬取服務變成開發者桌面工具，對想讓代理讀網頁又不想送資料上雲的人很實用。進階功能仍綁在雲端，本機與雲端的功能界線是評估時要注意的地方。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "firecrawl/firecrawl - Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+717 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

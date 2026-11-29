@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0113",
+ "title": "Tracer-Cloud/opensre：開源 CI/CD 可靠性代理，讀失敗紀錄、找原因並推修正供審查",
+ "line": "自架、使用自己的模型，也能延伸調查 EKS、Kubernetes、Grafana、Datadog 等正式環境事件",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Tracer Cloud",
+   "GitHub"
+  ],
+  "keyword": [
+   "OpenSRE",
+   "CI/CD",
+   "SRE",
+   "AI 代理",
+   "事故調查"
+  ]
+ },
+ "summary_html": "OpenSRE 是一個 CLI 代理，README 的主張是「CI 告訴你壞了，但不告訴你為什麼、怎麼修」：它在流程失敗時讀取失敗紀錄、測試假設、追出原因，並推送修正讓人審查。重點功能包括：區分 CI 本身造成的失敗與程式碼造成的失敗；統計 CI 失敗率、因不可靠 CI 損失的工時與 main 分支維持紅燈的時間；可自架並使用自己的模型。它也不只限 CI/CD，可連接 EKS、EC2、CloudWatch、Kubernetes、Grafana（Loki、Mimir、Tempo）、Alertmanager、Datadog、Slack、GitHub 調查正式環境事故。README 說團隊參照 SWE-bench 的經驗，以跨雲端情境的真實端到端測試要求自己。專案目前是公開 Alpha，核心流程可用但不完全穩定，API 與整合可能變動；安裝用 curl 腳本或 PowerShell。今日新增 272 顆星。",
+ "dive_html": "隨著 AI 寫的程式碼變多，修 CI 紅燈成為新的瓶頸，這個專案把資深工程師的排查工作交給代理，切入點明確。自架與自帶模型對有資安顧慮的企業是加分。仍在 Alpha，且以 curl 管線直接安裝腳本，企業導入前應先審查安裝內容與代理推送程式碼的權限範圍。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Tracer-Cloud/opensre - The open-source agent for CI/CD reliability.",
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+272 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0114",
+ "title": "cursor/plugins：Cursor 公開外掛規格與官方外掛集合",
+ "line": "收錄程式審查、平行雲端代理、PR 審查畫布、SDK 等官方與社群外掛",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cursor",
+   "GitHub"
+  ],
+  "person": [
+   "Eric Zakariasson",
+   "Lauren Tan"
+  ],
+  "keyword": [
+   "Cursor",
+   "外掛",
+   "Agent Skills",
+   "子代理",
+   "程式審查"
+  ]
+ },
+ "summary_html": "這個 repo 收錄 Cursor 為常見開發工具、框架與 SaaS 產品製作的官方外掛，每個外掛是根目錄下的獨立資料夾，附自己的 `.cursor-plugin/plugin.json` 清單檔。README 列出的外掛包括：thermos（深度安全與正確性稽核、嚴格的程式品質評分、平行子代理與可選的合併就緒 PR 流程）、orchestrate（把大型任務分派給多個平行雲端代理，含規劃者、執行者、驗證者與結構化交接）、pr-review-canvas（依重要性分組的 PR 差異審查畫布）、continual-learning（從對話紀錄增量更新 AGENTS.md）、agent-compatibility（掃描 repo 與代理的相容性）、cli-for-agent（設計讓代理可靠執行的 CLI 模式）、cursor-sdk、advisor（重大決策前諮詢更強的模型），以及 Cursor 團隊成員個人風格的 pstack、dyl-stack 等，另有 Gmail、Grok 語音等整合。今日新增 215 顆星。",
+ "dive_html": "Cursor 公開外掛規格並把內部工作流程（審查、平行代理、CI）包成外掛，顯示 AI 編輯器的競爭正從模型轉向生態系與工作流程。對使用者，最有參考價值的是 thermos、orchestrate 這類把審查與平行化流程制度化的做法；外掛綁定 Cursor 格式，跨工具可攜性不如 Agent Skills 標準。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "cursor/plugins - Cursor plugin specification and official plugins",
+   "url": "https://github.com/cursor/plugins",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+215 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

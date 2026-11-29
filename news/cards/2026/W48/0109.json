@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0109",
+ "title": "HKUDS/CLI-Anything：為各種軟體產生命令列介面，讓 AI 代理能直接操作",
+ "line": "香港大學數據智能實驗室的專案，社群已建出 Calibre、Rekordbox、3MF 等 CLI 並集中到 CLI-Hub",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "港澳",
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "香港大學",
+   "GitHub"
+  ],
+  "keyword": [
+   "CLI-Anything",
+   "CLI-Hub",
+   "AI 代理",
+   "MCP"
+  ]
+ },
+ "summary_html": "CLI-Anything 的主張是「今天的軟體服務人類，明天的使用者是代理」，目標是用一行指令讓任何軟體都能被 Pi、OpenClaw、nanobot、Cursor、Claude Code 等代理使用。專案提供 CLI-Hub：`pip install cli-anything-hub` 後用 `cli-hub install &lt;name&gt;` 瀏覽、安裝社群建立的 CLI，提交 PR 即可加入。README 的更新紀錄顯示社群持續新增與審查各種 CLI：Calibre（書庫、搜尋、轉檔，41 個單元測試）、Rekordbox（受保護的 SQLCipher 寫入）、3MF 網格處理、MiniMax 對話與語音、Joplin 筆記（134 項測試）、Unreal Editor 的 MCP 擴充工作台等，也有針對 Sketch CLI 路徑穿越與符號連結逃逸的安全修補，以及把不受信任的 XML、SVG 等輸入改走安全解析。示範影片展示代理用產生的 CLI 做 CAD、3D 場景、圖表與字幕。今日新增 561 顆星。",
+ "dive_html": "相較於為每個應用寫 MCP 伺服器，CLI 是更通用、代理更容易可靠呼叫的介面，這是它受關注的原因。社群驅動的註冊表能快速擴充覆蓋面，但各 CLI 品質不一，README 也顯示需要持續做安全加固；企業使用前應逐一審查要給代理權限的 CLI。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "HKUDS/CLI-Anything - \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+561 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

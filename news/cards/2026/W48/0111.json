@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0111",
+ "title": "cathrynlavery/diagram-design：讓 AI 代理畫出符合品牌風格的單檔 HTML+SVG 圖表",
+ "line": "支援 52 種圖表類型，可從網站擷取配色字體，標榜「沒有陰影、沒有 Mermaid 爛圖」",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "LittleMight",
+   "GitHub"
+  ],
+  "person": [
+   "Cathryn Lavery"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "圖表",
+   "SVG",
+   "Claude Code",
+   "Mermaid"
+  ]
+ },
+ "summary_html": "diagram-design 是一個 agent skill，讓代理把圖表畫成單一、自足的 HTML+SVG 檔，套用使用者的品牌風格，支援 52 種圖表類型。使用方式是用一般語言要求，例如「畫我 App 的架構圖：前端、後端、資料庫、Redis 快取」、「用影響與工作量畫 Q2 專案的四象限圖」、「畫一個 401 時刷新 token 的 bearer 呼叫時序圖」；也可以指定網站網址，讓它擷取配色與字體，之後的圖都與網站一致。代理會選擇圖表類型、說明計畫，再產出一個可直接雙擊開啟的 .html 檔。可用 `npx skills add` 安裝到 Cursor、Claude Code、Codex、GitHub Copilot、Gemini CLI 等支援 Agent Skills 的工具，Claude Code 可透過外掛市集取得更新；Claude Desktop 因上傳限制 200 個檔案，需用附帶的腳本打包精簡版 ZIP。README 提醒官方版本只來自此 repo，並有 PRIVACY.md 說明 skill 會傳送哪些網路資料。今日新增 495 顆星。",
+ "dive_html": "它解決 AI 產生圖表「能用但難看」的問題，把設計規範（版型、配色、不加陰影）寫進 skill，輸出單檔 HTML 方便嵌入文件或分享。與 Mermaid 這類文字轉圖工具相比，彈性與美觀較好，但產出不是可再編輯的圖表原始碼，後續修改仍要靠代理重畫。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "cathrynlavery/diagram-design - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+495 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

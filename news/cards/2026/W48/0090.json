@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0090",
+ "title": "Gmail 2027 年 1 月起停止第三方地址的「以這個地址寄信」、Gmailify 與 POP 收信",
+ "line": "用 Cloudflare Email Routing 轉寄網域信到 Gmail 的人，回信將只能從 @gmail.com 寄出",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": "2026-11-29T04:07:37+08:00",
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "Google",
+   "Cloudflare"
+  ],
+  "person": [
+   "Tom Baker"
+  ],
+  "keyword": [
+   "Gmail",
+   "Send as",
+   "Gmailify",
+   "Cloudflare Email Routing",
+   "SMTP"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "一篇在 Hacker News 獲 334 分的技術部落格文章（作者 Tom Baker 稱已於 11 月 27 日對照 Google 與 Cloudflare 官方文件查證）指出，Google 將在 2027 年 1 月移除三項針對非 Google 代管地址的功能：網頁版與行動版 Gmail 的第三方地址「以這個地址寄信」（Send as）、Gmailify，以及用 POP 從其他帳號收信。轉寄進 Gmail、以 IMAP 存取 Gmail，以及 Gmail 或 Workspace 地址的 Send as 都不受影響。Google 說明頁寫道，使用者將「無法再在網頁版或行動版 Gmail 中從第三方電子郵件帳號寄信」。受影響最大的是用 Cloudflare Email Routing 把自有網域信件轉寄到 Gmail、再用 Send as 回信的人：轉寄仍可用，但回信會變成從 @gmail.com 寄出。作者列出替代做法：在桌面郵件程式透過 Cloudflare Email Sending 的 SMTP 伺服器寄信、把網域搬到郵件代管服務，或使用跑在自己 Cloudflare 帳號裡的收件匣，並提醒改 DNS 前要注意的陷阱。",
+ "dive_html": "很多個人開發者與小團隊用「免費轉寄＋Gmail Send as」當免費的網域信箱，這次變更等於逼這群人改用付費代管或自架寄信，Google Workspace 是最直接的受益者。有這種設定的團隊應在 1 月前盤點哪些網域地址仍靠 Send as 回信，並先設好 SPF、DKIM 再切換寄信路徑，避免回信進對方垃圾信匣。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "time": "2026-11-29T04:07:37+08:00",
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "334 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50681509",
+   "family": "emailfa.st",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 334,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

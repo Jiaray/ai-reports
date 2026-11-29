@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0112",
+ "title": "google-labs-code/stitch-skills：Google 為 Stitch 設計工具推出的 Agent Skills 套件",
+ "line": "搭配 Stitch MCP 伺服器，分為設計、建置與工具三組外掛，支援 Codex、Claude Code、Cursor 等",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "GitHub"
+  ],
+  "keyword": [
+   "Google Stitch",
+   "Agent Skills",
+   "MCP",
+   "UI 設計"
+  ]
+ },
+ "summary_html": "這是 Google Labs 為 Google Stitch 製作的 agent skill 與外掛集合，遵循 Agent Skills 開放標準，可搭配 Stitch MCP 伺服器使用，相容 Codex、Antigravity、Gemini CLI、Claude Code、Cursor 與 OpenCode（需手動安裝）。外掛分三組：stitch-design（設計類 skill）、stitch-build（建置與元件 skill）、stitch-utilities（工具與輔助 skill）。Codex 可從 CLI 或設定介面加入外掛市集，Claude Code 與 Cursor 用 `npx plugins add` 安裝到專案或工作區；OpenCode 不使用這些市集格式，需把 skill 資料夾複製到可被偵測的路徑，並在 opencode.json 加入遠端 Stitch MCP 設定。README 也提醒 OpenCode 要求 skill 名稱為小寫連字號格式，部分 skill 需改名才能載入，且各工具的內建工具名稱不同。今日新增 293 顆星。",
+ "dive_html": "Google 官方直接為跨廠商的代理工具（包括競爭對手的 Claude Code 與 Codex）發布 skill，顯示 Agent Skills 正成為事實上的跨平台標準，設計工具也在爭取成為代理工作流的一環。實際價值取決於 Stitch 本身的設計能力；README 顯示各工具的相容性細節仍不一致。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "google-labs-code/stitch-skills - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+293 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

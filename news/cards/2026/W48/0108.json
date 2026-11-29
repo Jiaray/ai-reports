@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0108",
+ "title": "XiaoYouChR/Ghost-Downloader-3：跨四平台的全協定下載器",
+ "line": "支援 HTTP、磁力連結、FTP、M3U8、DASH、eD2k，以及 YouTube、Bilibili 影片下載",
+ "born_at": "2026-11-29T13:16:39+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:16:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "Bilibili",
+   "YouTube"
+  ],
+  "keyword": [
+   "下載器",
+   "M3U8",
+   "BitTorrent",
+   "aria2",
+   "Qt"
+  ]
+ },
+ "summary_html": "Ghost-Downloader-3 自稱「下載器的集大成者」。README 列出的功能：智慧分塊下載且不需合併檔案、自動偵測頻寬、模擬真實瀏覽器 TLS 指紋以避開反爬檢查；支援 HTTP、磁力連結／BT、FTP、M3U8、MPEG-DASH、eD2k；可下載 YouTube 與 Bilibili 影片（選片段、畫質、字幕、播放清單與分 P），GitHub 與 HuggingFace 下載支援鏡像加速；搭配瀏覽器擴充功能，影片旁會出現下載按鈕、彈出視窗列出頁面所有媒體，登入狀態可延續到桌面程式。提供相容 aria2 的 RPC API，下載中可改網址、標頭或代理。支援 Windows 10 以上、macOS 13 以上、Linux（glibc 2.35+）與 Android 9 以上，Android 版可錄製直播 M3U8 並在背景下載；Qt 6.6 以上已不支援沒有 AVX 指令集的 CPU。專案起源於協助一位 Bilibili 創作者管理資源，現有外掛生態。今日新增 654 顆星。",
+ "dive_html": "它把常見的多種下載工具整合成一個跨平台應用，加上瀏覽器擴充接管下載，使用體驗是主要賣點。可借鏡的是外掛化架構與 aria2 相容 API。但模擬 TLS 指紋繞過反爬、下載串流影片，使用時要留意各平台服務條款與著作權。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "XiaoYouChR/Ghost-Downloader-3 - The only downloader you need. 下载器的集大成者。",
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "time": null,
+   "added_at": "2026-11-29T13:16:39+08:00",
+   "heat_raw": "+654 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
