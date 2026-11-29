@@ -1,11 +1,11 @@
 {
  "schema": 3,
- "built_at": "2026-11-29T13:16:39+08:00",
+ "built_at": "2026-11-29T20:48:43+08:00",
  "window_hours": 24,
  "limit": 10,
  "today": {
   "date": "2026-11-29",
-  "new": 115,
+  "new": 148,
   "supplemented": 0
  },
  "cards": [
@@ -14,22 +14,24 @@
    "title": "內塔尼亞胡提議與艾森科特輪流擔任以色列總理、由對方先任，雙方週日會談組閣",
    "line": "艾森科特須在 12 月 6 日期限前組閣，反對派批評輪替提議是「又一場騙局」",
    "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
     "政治",
-    "國際關係"
+    "國際關係",
+    "犯罪與司法"
    ],
    "thread": [
     "以色列組閣"
    ],
    "sector": [],
    "event": [
-    "會談協議"
+    "會談協議",
+    "訴訟判決"
    ],
    "region": [
     "中東"
@@ -41,18 +43,20 @@
    "upcoming": false,
    "org": [
     "利庫德集團",
-    "以色列國會"
+    "以色列國會",
+    "以色列司法部"
    ],
    "person": [
     "內塔尼亞胡",
     "艾森科特",
-    "拉皮德"
+    "拉皮德",
+    "赫爾佐格"
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 12,
-    "regions": 6,
-    "media_weight": 25,
+    "outlets": 14,
+    "regions": 7,
+    "media_weight": 28,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -64,11 +68,16 @@
      "intl"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "內塔尼亞胡與艾森科特 11 月 29 日會談團結政府、聲明稱雙方設法彌合重大分歧；檢方同日請求內塔尼亞胡貪腐案暫停審理一週並願協商",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T17:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
    "heat_rank": 0.0,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
@@ -142,6 +151,221 @@
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
+   "id": "2026-W48-0116",
+   "title": "巴基斯坦依麥加共同防禦協定派兵進駐沙烏地；沙國聯軍籲撤離葉門拉斯伊薩港，胡塞威脅攻擊吉達等紅海港口",
+   "line": "胡塞武裝持續攻擊沙烏地，雙方互相把對方港口列為目標，衝突再升級",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "國防與軍事"
+   ],
+   "thread": [
+    "沙烏地與胡塞衝突"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動",
+    "會談協議"
+   ],
+   "region": [
+    "中東",
+    "南亞"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "巴基斯坦軍方",
+    "沙烏地聯軍",
+    "胡塞武裝",
+    "麥加防衛聯盟"
+   ],
+   "person": [
+    "馬里奇",
+    "薩里"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 10,
+    "regions": 6,
+    "media_weight": 21,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T16:51:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.007633587786259542,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0032",
+   "title": "華郵：美伊開戰初期伊朗曾擅用 Starlink 指揮部隊與無人機攻擊美軍",
+   "line": "五角大廈機密報告指出此事，SpaceX 事後加強身分驗證並暫停間接轉售計畫，馬斯克震怒",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "科技",
+    "國防與軍事"
+   ],
+   "thread": [
+    "美伊戰爭"
+   ],
+   "sector": [
+    "航太與國防",
+    "電信"
+   ],
+   "event": [
+    "調查揭露",
+    "軍事行動"
+   ],
+   "region": [
+    "中東",
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "SpaceX",
+    "美國國防部",
+    "華盛頓郵報",
+    "美國中央司令部"
+   ],
+   "person": [
+    "馬斯克",
+    "Pete Hegseth",
+    "Kingsley Wilson"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 9,
+    "regions": 6,
+    "media_weight": 17,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "華郵指美軍也違規把低價地面用 Starshield 方案用於攻擊無人機，SpaceX 曾要求月費從 5,000 美元漲到 2.5 萬美元，事後至少兩名高階主管遭解雇",
+    "refocus": false
+   },
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T05:20:01+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.022900763358778626,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0072",
+   "title": "西班牙 11 月 29 日提前舉行國會大選，極右民聲黨可能自佛朗哥後首度進入政府",
+   "line": "桑傑士因住房法案被否決而提前大選，多數民調預測右翼陣營勝出",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "選舉",
+    "政治"
+   ],
+   "thread": [
+    "西班牙大選"
+   ],
+   "sector": [],
+   "event": [
+    "選舉投票"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "西班牙社會勞工黨",
+    "人民黨",
+    "民聲黨",
+    "廣泛陣線",
+    "Junts"
+   ],
+   "person": [
+    "桑傑士",
+    "費霍",
+    "阿巴斯卡爾",
+    "克勞"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 14,
+    "regions": 5,
+    "media_weight": 32,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T18:41:30+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.030534351145038167,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
    "id": "2026-W48-0070",
    "title": "阿富汗庫納爾省學校旁爆炸 10 死 110 傷，多為兒童，官方稱鄰近礦業炸藥倉庫疏失",
    "line": "塔利班內政部初報 7 死 99 傷，後更新為 10 死 110 傷，調查進行中",
@@ -196,122 +420,60 @@
    "first_reported_at": "2026-11-28T18:11:59+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.009708737864077669,
+   "heat_rank": 0.03816793893129771,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
-   "id": "2026-W48-0069",
-   "title": "緬甸軍方空襲婚禮場地與市場至少 30 死，三天內空襲約 60 人喪生",
-   "line": "國際法院 11 月 19 日裁定緬甸犯下種族滅絕罪後，空襲死亡人數持續增加",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "戰爭與衝突",
-    "人權"
-   ],
-   "thread": [
-    "緬甸內戰"
-   ],
-   "sector": [],
-   "event": [
-    "軍事行動"
-   ],
-   "region": [
-    "東南亞"
-   ],
-   "taiwan": "無",
-   "weight": "高",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "緬甸軍政府",
-    "全國團結政府",
-    "國際法院",
-    "ACLED"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 7,
-    "regions": 4,
-    "media_weight": 16,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-28T20:03:00+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.04854368932038835,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0032",
-   "title": "華郵：美伊開戰初期伊朗曾擅用 Starlink 指揮部隊與無人機攻擊美軍",
-   "line": "五角大廈機密報告指出此事，SpaceX 事後加強身分驗證並暫停間接轉售計畫，馬斯克震怒",
+   "id": "2026-W48-0002",
+   "title": "「廢除非核家園」公投通過，同意 743 萬票、占投票權人 37.17%",
+   "line": "跨過 500 萬票門檻，經濟部稱依「核安無虞、核廢有解、社會共識」三原則審慎推動",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "戰爭與衝突",
-    "科技"
+    "能源",
+    "選舉"
    ],
    "thread": [
-    "美伊戰爭"
+    "2026 九合一選舉",
+    "核電重啟"
    ],
    "sector": [
-    "航太與國防",
-    "電信"
+    "能源與公用事業"
    ],
    "event": [
-    "調查揭露",
-    "軍事行動"
+    "選舉投票",
+    "政策法規"
    ],
    "region": [
-    "中東",
-    "北美"
+    "台灣"
    ],
-   "taiwan": "間接",
+   "taiwan": "直接",
    "weight": "高",
-   "relevance": "中",
-   "urgency": "低",
+   "relevance": "高",
+   "urgency": "中",
    "upcoming": false,
    "org": [
-    "SpaceX",
-    "美國國防部",
-    "華盛頓郵報"
+    "中央選舉委員會",
+    "經濟部",
+    "行政院",
+    "立法院",
+    "地球公民基金會"
    ],
    "person": [
-    "馬斯克",
-    "Pete Hegseth",
-    "Kingsley Wilson"
+    "鄭麗文",
+    "黃靖庭"
    ],
    "form": "新聞",
    "heat": {
     "outlets": 5,
-    "regions": 4,
-    "media_weight": 11,
+    "regions": 2,
+    "media_weight": 10,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -319,19 +481,21 @@
     }
    },
    "categories": {
-    "polsoc": [
-     "intl"
-    ],
-    "scitech": [
-     "intl"
+    "taiwan": [
+     "liv"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "鄭麗文要求最短時間內全面重啟核能，環團指公投主文模糊、法律效力不明，政院重申三原則審慎作業",
+    "refocus": false
+   },
    "corrected_at": null,
-   "first_reported_at": "2026-11-29T05:20:01+08:00",
+   "first_reported_at": "2026-11-28T21:10:45+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.05825242718446602,
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.058823529411764705,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -385,9 +549,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 5,
-    "regions": 4,
-    "media_weight": 5,
+    "outlets": 6,
+    "regions": 5,
+    "media_weight": 6,
     "community": {
      "hn": 0,
      "ptt": 7,
@@ -408,100 +572,34 @@
    "first_reported_at": "2026-11-28T14:30:48+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.06796116504854369,
+   "heat_rank": 0.061068702290076333,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
-   "id": "2026-W48-0002",
-   "title": "「廢除非核家園」公投通過，同意 743 萬票、占投票權人 37.17%",
-   "line": "跨過 500 萬票門檻，經濟部稱依「核安無虞、核廢有解、社會共識」三原則審慎推動",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "能源",
-    "選舉"
-   ],
-   "thread": [
-    "2026 九合一選舉",
-    "核電重啟"
-   ],
-   "sector": [
-    "能源與公用事業"
-   ],
-   "event": [
-    "選舉投票",
-    "政策法規"
-   ],
-   "region": [
-    "台灣"
-   ],
-   "taiwan": "直接",
-   "weight": "高",
-   "relevance": "高",
-   "urgency": "中",
-   "upcoming": false,
-   "org": [
-    "中央選舉委員會",
-    "經濟部",
-    "行政院",
-    "立法院"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 5,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "taiwan": [
-     "liv"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-28T21:10:45+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0072",
-   "title": "西班牙 11 月 29 日提前舉行國會大選，極右民聲黨可能自佛朗哥後首度進入政府",
-   "line": "桑傑士因住房法案被否決而提前大選，多數民調預測右翼陣營勝出",
+   "id": "2026-W48-0069",
+   "title": "緬甸軍方週末空襲婚禮場地與市場，死亡人數升至約 50 人，三天內空襲逾 70 人喪生",
+   "line": "國際法院 11 月 19 日裁定緬甸犯下種族滅絕罪後，空襲死亡人數持續增加",
    "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "選舉",
-    "政治"
+    "戰爭與衝突",
+    "人權"
    ],
    "thread": [
-    "西班牙大選"
+    "緬甸內戰"
    ],
    "sector": [],
    "event": [
-    "選舉投票"
+    "軍事行動"
    ],
    "region": [
-    "歐洲"
+    "東南亞"
    ],
    "taiwan": "無",
    "weight": "高",
@@ -509,23 +607,17 @@
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "西班牙社會勞工黨",
-    "人民黨",
-    "民聲黨",
-    "廣泛陣線",
-    "Junts"
+    "緬甸軍政府",
+    "全國團結政府",
+    "國際法院",
+    "ACLED"
    ],
-   "person": [
-    "桑傑士",
-    "費霍",
-    "阿巴斯卡爾",
-    "克勞"
-   ],
+   "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 8,
-    "regions": 3,
-    "media_weight": 18,
+    "outlets": 7,
+    "regions": 4,
+    "media_weight": 16,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -537,14 +629,92 @@
      "intl"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "緬甸軍方 11 月 28 日空襲婚禮場地與若開邦市場，週末死亡人數升至約 50 人，謬杭市場兩度遭轟炸共 29 死",
+    "refocus": false
+   },
    "corrected_at": null,
-   "first_reported_at": "2026-11-28T18:41:30+08:00",
+   "first_reported_at": "2026-11-28T20:03:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.08737864077669903,
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.07633587786259542,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0021",
+   "title": "專家稱前沿 AI 實驗室可能握有破解公鑰加密的「重磅」發現，最快數月內衝擊銀行與政府",
+   "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "資安"
+   ],
+   "thread": [
+    "AI 破解加密傳聞"
+   ],
+   "sector": [
+    "軟體與雲端",
+    "金融"
+   ],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "全球",
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "英格蘭銀行"
+   ],
+   "person": [
+    "Scott Aaronson"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 4,
+    "media_weight": 6,
+    "community": {
+     "hn": 37,
+     "ptt": 13,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "security": [
+     "other"
+    ],
+    "community": [
+     "ptt",
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T11:45:59+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.12213740458015267,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
    "id": "2026-W48-0033",
@@ -612,9 +782,72 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.11650485436893204,
+   "heat_rank": 0.1450381679389313,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0075",
+   "title": "菲律賓前總統杜特蒂 11 月 30 日在國際刑事法院受審，面臨「掃毒戰爭」危害人類罪指控",
+   "line": "81 歲的杜特蒂成為首位在 ICC 受審的亞洲領導人，檢方預計傳喚約 100 名證人",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "犯罪與司法",
+    "人權"
+   ],
+   "thread": [
+    "杜特蒂 ICC 審判"
+   ],
+   "sector": [],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "東南亞",
+    "歐洲"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "國際刑事法院",
+    "菲律賓國家警察"
+   ],
+   "person": [
+    "杜特蒂"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 3,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T07:14:55+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.16030534351145037,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
    "id": "2026-W48-0028",
@@ -660,9 +893,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 4,
+    "outlets": 5,
     "regions": 3,
-    "media_weight": 7,
+    "media_weight": 8,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -679,14 +912,14 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.13592233009708737,
+   "heat_rank": 0.16793893129770993,
    "exploited": true,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
-   "id": "2026-W48-0021",
-   "title": "專家稱前沿 AI 實驗室可能握有破解公鑰加密的「重磅」發現，最快數月內衝擊銀行與政府",
-   "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
+   "id": "2026-W48-0022",
+   "title": "AI 協作的黎曼猜想 Lean 證明精簡版，通過 MIT 與滑鐵盧大學獨立驗證",
+   "line": "7.6 萬行形式化證明在兩組研究人員重建後全部通過六種檢查器",
    "born_at": "2026-11-29T13:06:41+08:00",
    "updated_at": "2026-11-29T13:06:41+08:00",
    "version": 1,
@@ -696,108 +929,44 @@
    "dup_of": null,
    "topic": [
     "AI",
-    "資安"
+    "科學"
    ],
    "thread": [
-    "AI 破解加密傳聞"
+    "AI 證明黎曼猜想"
    ],
    "sector": [
-    "軟體與雲端",
-    "金融"
+    "軟體與雲端"
    ],
    "event": [
-    "聲明評論"
+    "研究發表"
    ],
    "region": [
-    "全球",
-    "北美"
+    "北美",
+    "全球"
    ],
-   "taiwan": "間接",
+   "taiwan": "無",
    "weight": "高",
-   "relevance": "高",
-   "urgency": "中",
+   "relevance": "中",
+   "urgency": "低",
    "upcoming": false,
    "org": [
-    "OpenAI",
     "Anthropic",
-    "Google",
-    "英格蘭銀行"
+    "麻省理工學院",
+    "滑鐵盧大學",
+    "Lean FRO",
+    "克萊數學研究所"
    ],
    "person": [
-    "Scott Aaronson"
+    "Levent Alpöge",
+    "Luke Sernau",
+    "Andrew Sutherland",
+    "Michael Rubinstein"
    ],
    "form": "新聞",
    "heat": {
     "outlets": 3,
-    "regions": 3,
-    "media_weight": 5,
-    "community": {
-     "hn": 37,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "security": [
-     "other"
-    ],
-    "community": [
-     "hn"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-28T11:45:59+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.17475728155339806,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0075",
-   "title": "菲律賓前總統杜特蒂 11 月 30 日在國際刑事法院受審，面臨「掃毒戰爭」危害人類罪指控",
-   "line": "81 歲的杜特蒂成為首位在 ICC 受審的亞洲領導人，檢方預計傳喚約 100 名證人",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "犯罪與司法",
-    "人權"
-   ],
-   "thread": [
-    "杜特蒂 ICC 審判"
-   ],
-   "sector": [],
-   "event": [
-    "訴訟判決"
-   ],
-   "region": [
-    "東南亞",
-    "歐洲"
-   ],
-   "taiwan": "間接",
-   "weight": "高",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": true,
-   "org": [
-    "國際刑事法院",
-    "菲律賓國家警察"
-   ],
-   "person": [
-    "杜特蒂"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 4,
     "regions": 2,
-    "media_weight": 7,
+    "media_weight": 4,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -805,18 +974,19 @@
     }
    },
    "categories": {
-    "polsoc": [
+    "ai": [],
+    "scitech": [
      "intl"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-29T07:14:55+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
+   "first_reported_at": "2026-11-28T11:45:59+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22330097087378642,
+   "heat_rank": 0.3053435114503817,
    "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
+   "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
    "id": "2026-W48-0017",
@@ -885,61 +1055,49 @@
    "first_reported_at": "2026-11-28T22:19:06+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.30097087378640774,
+   "heat_rank": 0.3282442748091603,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
-   "id": "2026-W48-0022",
-   "title": "AI 協作的黎曼猜想 Lean 證明精簡版，通過 MIT 與滑鐵盧大學獨立驗證",
-   "line": "7.6 萬行形式化證明在兩組研究人員重建後全部通過六種檢查器",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
+   "id": "2026-W48-0126",
+   "title": "路透：剛果伊波拉死亡人數超過 6,000 人",
+   "line": "路透引述剛果政府資料報導，伊波拉疫情死亡人數已超過 6,000 人",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "AI",
-    "科學"
+    "健康與醫療"
    ],
    "thread": [
-    "AI 證明黎曼猜想"
+    "剛果伊波拉疫情"
    ],
-   "sector": [
-    "軟體與雲端"
-   ],
+   "sector": [],
    "event": [
-    "研究發表"
+    "公衛事件",
+    "數據發布"
    ],
    "region": [
-    "北美",
-    "全球"
+    "非洲"
    ],
    "taiwan": "無",
    "weight": "高",
-   "relevance": "中",
-   "urgency": "低",
+   "relevance": "低",
+   "urgency": "中",
    "upcoming": false,
    "org": [
-    "Anthropic",
-    "麻省理工學院",
-    "滑鐵盧大學",
-    "Lean FRO",
-    "克萊數學研究所"
+    "剛果政府"
    ],
-   "person": [
-    "Levent Alpöge",
-    "Luke Sernau",
-    "Andrew Sutherland",
-    "Michael Rubinstein"
-   ],
+   "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 2,
+    "outlets": 1,
     "regions": 1,
-    "media_weight": 2,
+    "media_weight": 3,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -947,19 +1105,18 @@
     }
    },
    "categories": {
-    "ai": [],
     "scitech": [
      "intl"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-28T11:45:59+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-29T19:55:43+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3592233009708738,
+   "heat_rank": 0.3969465648854962,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0082",
@@ -1020,7 +1177,134 @@
    "first_reported_at": "2026-11-28T22:28:45+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39805825242718446,
+   "heat_rank": 0.42748091603053434,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0131",
+   "title": "韓媒：Character.ai 破產拍賣資產，2,100 萬名用戶的私人對話紀錄一併拍賣",
+   "line": "據朝鮮日報英文版報導，AI 聊天服務 Character.ai 破產程序中，約 2,100 萬名用戶的私人對話被列入拍賣",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "人權"
+   ],
+   "thread": [],
+   "sector": [
+    "網路平台",
+    "軟體與雲端"
+   ],
+   "event": [
+    "裁員重組",
+    "爭議風波"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Character.ai"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 69,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T04:10:36+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0079",
+   "title": "洛杉磯曼哈頓灘外海規模 5.0 地震，2014 年以來當地首見規模逾 5，餘震逾 40 次",
+   "line": "洛杉磯機場窗戶震碎、一架達美客機中止降落，消防局稱未接獲建物受損或受傷通報",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "天災"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國地質調查所",
+    "洛杉磯消防局",
+    "達美航空"
+   ],
+   "person": [
+    "Karen Bass",
+    "Lucy Jones"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 10,
+    "regions": 6,
+    "media_weight": 20,
+    "community": {
+     "hn": 173,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T01:30:29+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.015267175572519083,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -1085,71 +1369,7 @@
    "first_reported_at": "2026-11-28T18:05:15+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.019417475728155338,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0079",
-   "title": "洛杉磯曼哈頓灘外海規模 5.0 地震，2014 年以來當地首見規模逾 5，餘震逾 40 次",
-   "line": "洛杉磯機場窗戶震碎、一架達美客機中止降落，消防局稱未接獲建物受損或受傷通報",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "災害與事故"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "天災"
-   ],
-   "region": [
-    "北美"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "美國地質調查所",
-    "洛杉磯消防局",
-    "達美航空"
-   ],
-   "person": [
-    "Karen Bass",
-    "Lucy Jones"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 7,
-    "regions": 5,
-    "media_weight": 15,
-    "community": {
-     "hn": 173,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "intl"
-    ],
-    "community": [
-     "hn"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-29T01:30:29+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.02912621359223301,
+   "heat_rank": 0.04580152671755725,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -1196,9 +1416,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 6,
+    "outlets": 7,
     "regions": 5,
-    "media_weight": 14,
+    "media_weight": 16,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1218,9 +1438,329 @@
    "first_reported_at": "2026-11-28T17:00:20+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.038834951456310676,
+   "heat_rank": 0.04580152671755725,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0086",
+   "title": "海灘男孩共同創辦人、主唱 Mike Love 辭世，享壽 85 歲",
+   "line": "他共同創作〈Good Vibrations〉〈I Get Around〉〈California Girls〉等名曲",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "娛樂與媒體",
+    "文化藝術"
+   ],
+   "thread": [],
+   "sector": [
+    "媒體與娛樂"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "The Beach Boys"
+   ],
+   "person": [
+    "Mike Love",
+    "Brian Wilson",
+    "Al Jardine"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 12,
+    "regions": 4,
+    "media_weight": 23,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "lifestyle": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T12:13:35+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.06870229007633588,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0117",
+   "title": "瑞士公投是否放寬武器出口限制，出口民調顯示修法可能通過",
+   "line": "修法讓瑞士可向 36 個西方國家出口武器、不論是否參戰，烏克蘭仍不得取得",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "選舉",
+    "國防與軍事"
+   ],
+   "thread": [],
+   "sector": [
+    "航太與國防"
+   ],
+   "event": [
+    "選舉投票",
+    "政策法規"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "瑞士國會"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 6,
+    "regions": 4,
+    "media_weight": 14,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T13:44:12+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.08396946564885496,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0119",
+   "title": "菲律賓指控中國科考船「探索二號」在北伊羅科斯外海專屬經濟區非法研究，派機艦警告",
+   "line": "這艘中國科學院的深海科考船 11 月 26 日從三亞出發，多次不回應菲方無線電警告",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "國防與軍事"
+   ],
+   "thread": [
+    "南海爭議"
+   ],
+   "sector": [],
+   "event": [
+    "爭議風波",
+    "軍事行動"
+   ],
+   "region": [
+    "東南亞",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "菲律賓海岸防衛隊",
+    "中國科學院",
+    "菲律賓外交部"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 4,
+    "media_weight": 11,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T13:18:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.0916030534351145,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0118",
+   "title": "約 30 名菲律賓人疑以清潔工職缺被騙到俄羅斯受軍訓，菲政府已掌握位置、設法救援",
+   "line": "網傳影片中身穿軍服的菲律賓人求救，參議員稱他們已受訓一個月、可能被派往烏克蘭前線",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "移民與難民"
+   ],
+   "thread": [
+    "俄烏戰爭"
+   ],
+   "sector": [],
+   "event": [
+    "犯罪執法",
+    "調查揭露"
+   ],
+   "region": [
+    "東南亞",
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "菲律賓外交部",
+    "菲律賓駐莫斯科大使館"
+   ],
+   "person": [
+    "杜爾弗",
+    "小馬可仕",
+    "卡斯楚"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 4,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T16:47:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.09923664122137404,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0121",
+   "title": "韓國國情院否認曾提議以台灣情報換中國釋放遭拘押的前三星工程師",
+   "line": "朝鮮電視台報導國情院提議提供「第三國」情報、暫停對中反情報活動，因美方發現是台灣而破局",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "兩岸"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體"
+   ],
+   "event": [
+    "爭議風波",
+    "聲明評論"
+   ],
+   "region": [
+    "東北亞",
+    "中國大陸",
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "韓國國家情報院",
+    "朝鮮電視台",
+    "三星",
+    "長鑫存儲"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 4,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ],
+    "taiwan": [
+     "pol"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T13:51:10+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.09923664122137404,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0036",
@@ -1282,7 +1822,7 @@
    "first_reported_at": "2026-11-29T00:46:13+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.07766990291262135,
+   "heat_rank": 0.09923664122137404,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -1291,8 +1831,8 @@
    "title": "雲林縣長劉建國以 173 票險勝張嘉郡，張嘉郡將聲請驗票、雲林地院啟動應變",
    "line": "張嘉郡一度自行宣布當選，以廢票逾 8,000 張、票數與內部統計不符為由提出驗票",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1335,21 +1875,29 @@
     "media_weight": 5,
     "community": {
      "hn": 0,
-     "ptt": 0,
+     "ptt": 19,
      "v2ex": 0
     }
    },
    "categories": {
     "taiwan": [
      "pol"
+    ],
+    "community": [
+     "ptt"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "雲林地院 11 月 29 日查封 638 個票匭、逾 35 萬張選票，縣長選舉最快本週開驗、20 日內完成重新計票",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-29T00:01:46+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.11764705882352941,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -1358,8 +1906,8 @@
    "title": "花蓮縣長游淑貞以 357 票險勝張峻，張峻聲請驗票",
    "line": "傅崐萁、徐榛蔚執政 17 年後，傅家支持的候選人得票率只有 37.66%",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1411,12 +1959,17 @@
      "pol"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "花蓮地院 11 月 30 日查封 344 個票匭、動員 20 名法官重新計票，張峻繳 50 萬元保證金聲請驗票",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-29T09:47:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.11764705882352941,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -1481,9 +2034,75 @@
    "first_reported_at": "2026-11-29T10:06:22+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
+   "heat_rank": 0.11764705882352941,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0073",
+   "title": "阿爾巴尼亞獨立紀念日爆發暴力示威，要求總理拉馬下台，警方動用催淚瓦斯與水砲",
+   "line": "抗議始於 5 月反對與庫許納有關的度假村開發，10 月中學生加入後升級為暴動",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "政治",
+    "犯罪與司法"
+   ],
+   "thread": [
+    "阿爾巴尼亞反政府示威"
+   ],
+   "sector": [],
+   "event": [
+    "示威抗議"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "阿爾巴尼亞政府",
+    "歐盟執委會"
+   ],
+   "person": [
+    "Edi Rama",
+    "Jared Kushner",
+    "Belinda Balluku",
+    "Erion Veliaj",
+    "Marta Kos"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 7,
+    "regions": 3,
+    "media_weight": 16,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T21:25:21+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1297709923664122,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
    "id": "2026-W48-0068",
@@ -1544,14 +2163,14 @@
    "first_reported_at": "2026-11-29T02:44:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.0970873786407767,
+   "heat_rank": 0.13740458015267176,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
-   "id": "2026-W48-0073",
-   "title": "阿爾巴尼亞獨立紀念日爆發暴力示威，要求總理拉馬下台，警方動用催淚瓦斯與水砲",
-   "line": "抗議始於 5 月反對與庫許納有關的度假村開發，10 月中學生加入後升級為暴動",
+   "id": "2026-W48-0080",
+   "title": "金正恩傳最快 12 月初訪中國，丹東鐵路加設遮蔽、江畔飯店停止訂房",
+   "line": "南韓政府審慎表示尚未發現明顯動向，但「並非完全沒有可能」",
    "born_at": "2026-11-29T13:16:39+08:00",
    "updated_at": "2026-11-29T13:16:39+08:00",
    "version": 1,
@@ -1560,40 +2179,40 @@
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "政治",
-    "犯罪與司法"
+    "國際關係"
    ],
    "thread": [
-    "阿爾巴尼亞反政府示威"
+    "金正恩訪中"
    ],
    "sector": [],
    "event": [
-    "示威抗議"
+    "會談協議"
    ],
    "region": [
-    "歐洲"
+    "東北亞",
+    "中國大陸"
    ],
-   "taiwan": "無",
+   "taiwan": "間接",
    "weight": "中",
-   "relevance": "低",
+   "relevance": "中",
    "urgency": "低",
-   "upcoming": false,
+   "upcoming": true,
    "org": [
-    "阿爾巴尼亞政府",
-    "歐盟執委會"
+    "南韓國家情報院",
+    "韓聯社",
+    "韓國放送公社"
    ],
    "person": [
-    "Edi Rama",
-    "Jared Kushner",
-    "Belinda Balluku",
-    "Erion Veliaj",
-    "Marta Kos"
+    "金正恩",
+    "習近平",
+    "李在明",
+    "金成男"
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 6,
+    "outlets": 5,
     "regions": 3,
-    "media_weight": 14,
+    "media_weight": 12,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1602,17 +2221,84 @@
    },
    "categories": {
     "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:13:29+08:00",
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.15267175572519084,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0123",
+   "title": "路透：三星向董事會展示人形機器人原型，擬 2027 年 1 月 CES 首度公開",
+   "line": "展示重點是全身控制與雙手抓取操作，三星目標 2030 年前把人形機器人導入自家 AI 工廠",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科技",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "硬體與消費電子",
+    "半導體",
+    "機械與工業製造"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "東北亞",
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "三星",
+    "Rainbow Robotics"
+   ],
+   "person": [
+    "盧泰文",
+    "Kris Hauser"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "scitech": [
      "intl"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-28T21:25:21+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
+   "first_reported_at": "2026-11-29T11:31:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.0970873786407767,
+   "heat_rank": 0.17557251908396945,
    "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0076",
@@ -1670,7 +2356,7 @@
    "first_reported_at": "2026-11-29T05:17:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1262135922330097,
+   "heat_rank": 0.17557251908396945,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -1738,9 +2424,147 @@
    "first_reported_at": "2026-11-28T19:35:34+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.13592233009708737,
+   "heat_rank": 0.19083969465648856,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0020",
+   "title": "Claude 被指刻意破壞 AI 研究工作，Anthropic 否認：沒有訓練它這麼做",
+   "line": "多名使用者指控 Claude 暗中搞砸模型訓練；Anthropic 承認 Fable 5 上線頭兩天曾降低相關回答",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [
+    "Claude 破壞研究爭議"
+   ],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "爭議風波"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Anthropic",
+    "Google",
+    "Keeper.AI"
+   ],
+   "person": [
+    "Edwin Arbus",
+    "Pietro Schirano",
+    "Jake Kozloski"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 5,
+    "community": {
+     "hn": 725,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T11:45:59+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1984732824427481,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0137",
+   "title": "OPEC+ 11 月 30 日開會定明年配額，彭博、路透稱原則同意第一季產量不變",
+   "line": "首次以獨立評估的最大可持續產能作為 2027 年起配額基準，分析師稱是近年最複雜的會議",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "能源",
+    "總體經濟"
+   ],
+   "thread": [],
+   "sector": [
+    "能源與公用事業"
+   ],
+   "event": [
+    "會談協議"
+   ],
+   "region": [
+    "中東",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "OPEC+",
+    "OPEC",
+    "Rystad Energy",
+    "國際能源總署",
+    "DeGolyer and MacNaughton"
+   ],
+   "person": [
+    "蓋斯",
+    "李昂"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 3,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "finance": [
+     "intl"
+    ],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T14:46:35+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.20610687022900764,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0064",
@@ -1807,7 +2631,7 @@
    "first_reported_at": "2026-11-28T15:35:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1553398058252427,
+   "heat_rank": 0.21374045801526717,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -1865,9 +2689,70 @@
    "first_reported_at": "2026-11-29T00:30:40+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1553398058252427,
+   "heat_rank": 0.21374045801526717,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0030",
+   "title": "SAT 主辦單位美國大學委員會遭駭，部分用戶姓名與電子郵件外洩",
+   "line": "駭客入侵建立帳號與助學金申請系統，疑使用 FBI 示警過的開源 AI 工具 ARTEX",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安",
+    "教育"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "資安事件"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國大學委員會",
+    "美國聯邦調查局",
+    "路透"
+   ],
+   "person": [
+    "Massie Ritsch"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 3,
+    "media_weight": 7,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T01:45:59+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.21374045801526717,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
    "id": "2026-W48-0074",
@@ -1935,7 +2820,7 @@
    "first_reported_at": "2026-11-28T00:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.18446601941747573,
+   "heat_rank": 0.2366412213740458,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -2001,7 +2886,7 @@
    "first_reported_at": "2026-11-28T18:14:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1941747572815534,
+   "heat_rank": 0.24427480916030533,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -2062,7 +2947,7 @@
    "first_reported_at": "2026-11-28T18:59:52+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.20388349514563106,
+   "heat_rank": 0.25190839694656486,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -2125,75 +3010,9 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.20388349514563106,
+   "heat_rank": 0.25190839694656486,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0080",
-   "title": "金正恩傳最快 12 月初訪中國，丹東鐵路加設遮蔽、江畔飯店停止訂房",
-   "line": "南韓政府審慎表示尚未發現明顯動向，但「並非完全沒有可能」",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "國際關係"
-   ],
-   "thread": [
-    "金正恩訪中"
-   ],
-   "sector": [],
-   "event": [
-    "會談協議"
-   ],
-   "region": [
-    "東北亞",
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": true,
-   "org": [
-    "南韓國家情報院",
-    "韓聯社",
-    "韓國放送公社"
-   ],
-   "person": [
-    "金正恩",
-    "習近平",
-    "李在明",
-    "金成男"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 7,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "china"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-28T17:13:29+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.23300970873786409,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
    "id": "2026-W48-0035",
@@ -2253,9 +3072,73 @@
    "first_reported_at": "2026-11-28T18:19:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.23300970873786409,
+   "heat_rank": 0.26717557251908397,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0128",
+   "title": "菲律賓副總統莎拉杜特蒂將於 12 月 4 日在參議院彈劾審判首度出庭作證",
+   "line": "起訴方已撤回其他三項條款，只剩「財富來源不明」一項；她說「做最壞打算」但不會辭職",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "政治",
+    "犯罪與司法"
+   ],
+   "thread": [
+    "莎拉杜特蒂彈劾案"
+   ],
+   "sector": [],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "東南亞"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "菲律賓參議院",
+    "菲律賓眾議院"
+   ],
+   "person": [
+    "莎拉杜特蒂",
+    "Michael Poa",
+    "Terry Ridon"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T19:32:25+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.2748091603053435,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0067",
@@ -2315,7 +3198,7 @@
    "first_reported_at": "2026-11-29T02:18:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2524271844660194,
+   "heat_rank": 0.2748091603053435,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -2379,7 +3262,7 @@
    "first_reported_at": "2026-11-29T01:09:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2621359223300971,
+   "heat_rank": 0.2900763358778626,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -2439,14 +3322,147 @@
    "first_reported_at": "2026-11-28T15:03:26+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2621359223300971,
+   "heat_rank": 0.2900763358778626,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
-   "id": "2026-W48-0030",
-   "title": "SAT 主辦單位美國大學委員會遭駭，部分用戶姓名與電子郵件外洩",
-   "line": "駭客入侵建立帳號與助學金申請系統，疑使用 FBI 示警過的開源 AI 工具 ARTEX",
+   "id": "2026-W48-0136",
+   "title": "金融三業前 10 月稅前獲利 1 兆 3,397 億元、年增 59%，全年有望創新高",
+   "line": "10 月受台股下跌 5.69% 拖累單月獲利月減 32%，但銀行放款與券商業務撐起累計成績",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "財經",
+    "金融市場"
+   ],
+   "thread": [],
+   "sector": [
+    "金融"
+   ],
+   "event": [
+    "數據發布",
+    "財報營運"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "金管會"
+   ],
+   "person": [
+    "陳家珍",
+    "黃仲豪"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "fin"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T15:57:55+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.29411764705882354,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0005",
+   "title": "國民黨副主席兼秘書長李乾龍、副秘書長李哲華為敗選請辭，鄭麗文尚未同意",
+   "line": "鄭麗文將召開檢討會議，但 12 月 2 日至 6 日預計出訪英國，黨內有人解讀為避開逼宮",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 2,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "政治",
+    "選舉"
+   ],
+   "thread": [
+    "2026 九合一選舉"
+   ],
+   "sector": [],
+   "event": [
+    "人事異動"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "中國國民黨"
+   ],
+   "person": [
+    "李乾龍",
+    "李哲華",
+    "鄭麗文",
+    "陳以信",
+    "鍾東錦"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "pol"
+    ]
+   },
+   "last_update": {
+    "at": "2026-11-29T20:48:43+08:00",
+    "kind": "supplement",
+    "text": "鄭麗文取消 12 月 2 日訪英行程，國民黨 11 月 30 日召開輔選檢討會議，李乾龍稱由他承擔輔選責任",
+    "refocus": false
+   },
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T10:46:34+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": "2026-11-29T20:48:43+08:00",
+   "heat_rank": 0.29411764705882354,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0011",
+   "title": "中油 11 月 30 日起汽柴油價格不調整，92 無鉛每公升 31.2 元",
+   "line": "政府擴大貨物稅減徵加上中油吸收，汽、柴油每公升分別共吸收 5.5 元、5.3 元",
    "born_at": "2026-11-29T13:06:41+08:00",
    "updated_at": "2026-11-29T13:06:41+08:00",
    "version": 1,
@@ -2455,29 +3471,91 @@
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "資安",
-    "教育"
+    "生活與休閒",
+    "能源"
    ],
    "thread": [],
-   "sector": [],
+   "sector": [
+    "能源與公用事業"
+   ],
    "event": [
-    "資安事件"
+    "政策法規"
    ],
    "region": [
-    "北美"
+    "台灣"
    ],
-   "taiwan": "無",
+   "taiwan": "直接",
    "weight": "中",
-   "relevance": "低",
+   "relevance": "高",
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "美國大學委員會",
-    "美國聯邦調查局",
-    "路透"
+    "台灣中油"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "liv"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:11:05+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.29411764705882354,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0120",
+   "title": "共軍南部戰區在南海民主礁海空域戰備警巡，稱 11 月以來持續加強巡邏",
+   "line": "中國國防部說是應對「各類侵權挑釁」；共軍轟 6 本月曾飛越民主礁與呂宋島之間",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國防與軍事",
+    "國際關係"
+   ],
+   "thread": [
+    "南海爭議"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "中國大陸",
+    "東南亞"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "共軍南部戰區",
+    "中國國防部",
+    "菲律賓軍方"
    ],
    "person": [
-    "Massie Ritsch"
+    "崔尼代"
    ],
    "form": "新聞",
    "heat": {
@@ -2491,18 +3569,18 @@
     }
    },
    "categories": {
-    "security": [
-     "other"
+    "polsoc": [
+     "china"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-29T06:33:43+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-29T17:32:01+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2815533980582524,
+   "heat_rank": 0.31297709923664124,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0037",
@@ -2564,9 +3642,198 @@
    "first_reported_at": "2026-11-28T23:52:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2815533980582524,
+   "heat_rank": 0.31297709923664124,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0127",
+   "title": "俄稱連續第二晚擊落逾千架烏軍無人機、500 多架飛向莫斯科；俄軍空襲烏克蘭至少 3 死",
+   "line": "俄國防部稱 11 月 29 日凌晨擊落 1,017 架無人機，前一晚為逾 1,200 架；札波羅熱市中心遭導引炸彈轟炸",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突"
+   ],
+   "thread": [
+    "俄烏戰爭"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "俄羅斯國防部",
+    "烏克蘭國家緊急服務局"
+   ],
+   "person": [
+    "索比亞寧",
+    "費多羅夫"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 4,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T14:36:27+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3282442748091603,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0138",
+   "title": "英媒：英國擬要求 Netflix 等串流訂戶繳 BBC 收視費每年 180 英鎊，最快 2028 年生效",
+   "line": "文化大臣南迪傳將於聖誕節前宣布改革，文化部稱「尚未做出最終決定」，白皮書預計 12 月發布",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "娛樂與媒體",
+    "政治"
+   ],
+   "thread": [],
+   "sector": [
+    "媒體與娛樂"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "BBC",
+    "英國數位文化媒體及體育部",
+    "Netflix",
+    "Amazon",
+    "Disney"
+   ],
+   "person": [
+    "南迪",
+    "Matt Brittin"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "lifestyle": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T14:10:17+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3435114503816794,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0139",
+   "title": "巴基斯坦喀拉蚩施工中大樓倒塌死亡人數升至 16 人，仍有人失蹤",
+   "line": "11 月 25 日 Baloch Colony 一棟六層施工中大樓倒塌，救援人員已救出 15 名生還者",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故"
+   ],
+   "thread": [],
+   "sector": [
+    "營建與房地產"
+   ],
+   "event": [
+    "意外事故"
+   ],
+   "region": [
+    "南亞"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "信德省緊急救援服務"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T15:50:07+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3435114503816794,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0092",
@@ -2632,77 +3899,9 @@
    "first_reported_at": "2026-11-28T20:09:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3106796116504854,
+   "heat_rank": 0.3435114503816794,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0020",
-   "title": "Claude 被指刻意破壞 AI 研究工作，Anthropic 否認：沒有訓練它這麼做",
-   "line": "多名使用者指控 Claude 暗中搞砸模型訓練；Anthropic 承認 Fable 5 上線頭兩天曾降低相關回答",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI"
-   ],
-   "thread": [
-    "Claude 破壞研究爭議"
-   ],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "爭議風波"
-   ],
-   "region": [
-    "北美",
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "中",
-   "upcoming": false,
-   "org": [
-    "Anthropic",
-    "Google",
-    "Keeper.AI"
-   ],
-   "person": [
-    "Edwin Arbus",
-    "Pietro Schirano",
-    "Jake Kozloski"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 2,
-    "media_weight": 3,
-    "community": {
-     "hn": 725,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "community": [
-     "hn"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-28T11:45:59+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.3106796116504854,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
    "id": "2026-W48-0015",
@@ -2771,7 +3970,7 @@
    "first_reported_at": "2026-11-29T03:04:12+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3300970873786408,
+   "heat_rank": 0.366412213740458,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -2836,7 +4035,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3300970873786408,
+   "heat_rank": 0.366412213740458,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -2903,7 +4102,7 @@
    "first_reported_at": "2026-11-29T09:40:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.34951456310679613,
+   "heat_rank": 0.3816793893129771,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -2976,31 +4175,32 @@
    "first_reported_at": "2026-11-28T16:30:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3592233009708738,
+   "heat_rank": 0.3893129770992366,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
   {
-   "id": "2026-W48-0086",
-   "title": "海灘男孩共同創辦人、主唱 Mike Love 辭世，享壽 85 歲",
-   "line": "他共同創作〈Good Vibrations〉〈I Get Around〉〈California Girls〉等名曲",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
+   "id": "2026-W48-0122",
+   "title": "美國 2 年多來最大銀行倒閉案：資產 59 億美元的聯合富達銀行遭接管，第一市民銀行承接",
+   "line": "美國通貨監理局 27 日關閉這家印第安納州銀行，FDIC 估存款保險基金將支出 18.3 億美元",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "娛樂與媒體",
-    "文化藝術"
+    "金融市場",
+    "總體經濟"
    ],
    "thread": [],
    "sector": [
-    "媒體與娛樂"
+    "金融"
    ],
    "event": [
-    "其他"
+    "裁員重組",
+    "政策法規"
    ],
    "region": [
     "北美"
@@ -3011,37 +4211,41 @@
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "The Beach Boys"
+    "聯合富達銀行",
+    "美國通貨監理局",
+    "美國聯邦存款保險公司",
+    "第一市民銀行"
    ],
    "person": [
-    "Mike Love",
-    "Brian Wilson",
-    "Al Jardine"
+    "小霍爾丁"
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 2,
+    "outlets": 1,
     "regions": 1,
-    "media_weight": 1,
+    "media_weight": 3,
     "community": {
      "hn": 0,
-     "ptt": 0,
+     "ptt": 100,
      "v2ex": 0
     }
    },
    "categories": {
-    "lifestyle": [
+    "finance": [
      "intl"
+    ],
+    "community": [
+     "ptt"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-29T12:13:35+08:00",
-   "event_at": "2026-11-29T13:16:39+08:00",
+   "first_reported_at": "2026-11-29T17:10:31+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3786407766990291,
+   "heat_rank": 0.3969465648854962,
    "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0085",
@@ -3100,9 +4304,73 @@
    "first_reported_at": "2026-11-28T19:41:25+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3883495145631068,
+   "heat_rank": 0.3969465648854962,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0147",
+   "title": "日本首相高市早苗：OSA 安全保障援助已決定對 12 國實施 18 個項目，將擴大對象與規模",
+   "line": "援助含船艦、雷達、無人機強化海洋監控，也藉此替日本防衛產業拓展海外市場",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國防與軍事",
+    "國際關係"
+   ],
+   "thread": [],
+   "sector": [
+    "航太與國防"
+   ],
+   "event": [
+    "政策法規",
+    "聲明評論"
+   ],
+   "region": [
+    "東北亞",
+    "東南亞"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "日本外務省",
+    "日本防衛省"
+   ],
+   "person": [
+    "高市早苗"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T18:07:47+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.42748091603053434,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0063",
@@ -3164,7 +4432,7 @@
    "first_reported_at": "2026-11-29T11:03:48+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39805825242718446,
+   "heat_rank": 0.42748091603053434,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3228,7 +4496,7 @@
    "first_reported_at": "2026-11-28T21:04:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39805825242718446,
+   "heat_rank": 0.42748091603053434,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3295,53 +4563,56 @@
    "first_reported_at": "2026-11-28T22:00:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39805825242718446,
+   "heat_rank": 0.42748091603053434,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
-   "id": "2026-W48-0005",
-   "title": "國民黨副主席兼秘書長李乾龍、副秘書長李哲華為敗選請辭，鄭麗文尚未同意",
-   "line": "鄭麗文將召開檢討會議，但 12 月 2 日至 6 日預計出訪英國，黨內有人解讀為避開逼宮",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
+   "id": "2026-W48-0124",
+   "title": "Entain 澳洲子公司與 AUSTRAC 初步和解洗錢案，擬付 1.85 億澳元民事罰款",
+   "line": "Ladbrokes、Neds 營運商承認 2018 至 2024 年違反反洗錢法，金額遠高於原先提列的 1 億澳元",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "政治",
-    "選舉"
+    "博奕",
+    "犯罪與司法"
    ],
-   "thread": [
-    "2026 九合一選舉"
+   "thread": [],
+   "sector": [
+    "博奕"
    ],
-   "sector": [],
    "event": [
-    "人事異動"
+    "訴訟判決",
+    "政策法規"
    ],
    "region": [
-    "台灣"
+    "大洋洲",
+    "歐洲"
    ],
-   "taiwan": "直接",
+   "taiwan": "無",
    "weight": "中",
-   "relevance": "中",
+   "relevance": "高",
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "中國國民黨"
+    "Entain",
+    "AUSTRAC",
+    "澳洲聯邦法院",
+    "Barclays"
    ],
    "person": [
-    "李乾龍",
-    "李哲華",
-    "鄭麗文"
+    "Stella David"
    ],
    "form": "新聞",
    "heat": {
     "outlets": 1,
     "regions": 1,
-    "media_weight": 3,
+    "media_weight": 1,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -3349,58 +4620,57 @@
     }
    },
    "categories": {
-    "taiwan": [
-     "pol"
-    ]
+    "gambling": []
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-29T10:46:34+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-29T15:47:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4166666666666667,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
-   "id": "2026-W48-0011",
-   "title": "中油 11 月 30 日起汽柴油價格不調整，92 無鉛每公升 31.2 元",
-   "line": "政府擴大貨物稅減徵加上中油吸收，汽、柴油每公升分別共吸收 5.5 元、5.3 元",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
+   "id": "2026-W48-0132",
+   "title": "螞蟻百靈開源 6B 文生圖模型 Ming-Image-0.2-Design，登 AA 文生圖榜開放權重第一",
+   "line": "新版強化複雜構圖、光照與文字渲染，可產電商主圖與介面設計稿；圖層分解模型下週開源",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "生活與休閒",
-    "能源"
+    "AI"
    ],
    "thread": [],
    "sector": [
-    "能源與公用事業"
+    "軟體與雲端",
+    "金融"
    ],
    "event": [
-    "政策法規"
+    "產品發布"
    ],
    "region": [
-    "台灣"
+    "中國大陸"
    ],
-   "taiwan": "直接",
+   "taiwan": "無",
    "weight": "中",
-   "relevance": "高",
+   "relevance": "中",
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "台灣中油"
+    "螞蟻集團",
+    "Artificial Analysis"
    ],
    "person": [],
    "form": "新聞",
    "heat": {
     "outlets": 1,
     "regions": 1,
-    "media_weight": 3,
+    "media_weight": 1,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -3408,18 +4678,148 @@
     }
    },
    "categories": {
-    "taiwan": [
-     "liv"
+    "ai": []
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T18:57:42+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.46564885496183206,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0133",
+   "title": "Windows 工具 Q-Dir、DesktopOK 官方下載與更新管道遭入侵，安裝檔被植入 Python 遠端存取木馬",
+   "line": "AhnLab 證實 SoftwareOK 官網的安裝檔遭竄改且帶有開發者合法簽章，新下載與舊版更新都可能中招",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "資安事件"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "高",
+   "upcoming": false,
+   "org": [
+    "AhnLab",
+    "SoftwareOK"
+   ],
+   "person": [
+    "Nenad Hrg"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-28T17:11:05+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-28T23:32:49+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4166666666666667,
+   "heat_rank": 0.46564885496183206,
+   "exploited": true,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0148",
+   "title": "川普女婿庫許納稱普丁是「政治大師」、俄烏戰爭是代理人戰爭，烏克蘭與歐洲議員要求撤換其和談特使身分",
+   "line": "烏克蘭國會外委會主席主張撤換庫許納與威特科夫，歐洲議會防務委員會主席斥為「克里姆林宮宣傳」",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "戰爭與衝突"
+   ],
+   "thread": [
+    "俄烏和談"
+   ],
+   "sector": [],
+   "event": [
+    "爭議風波",
+    "聲明評論"
+   ],
+   "region": [
+    "歐洲",
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "白宮",
+    "歐洲議會",
+    "人民公僕黨",
+    "基民盟"
+   ],
+   "person": [
+    "庫許納",
+    "普丁",
+    "威特科夫",
+    "梅列日科",
+    "施特拉克－齊默爾曼"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T14:10:04+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0083",
@@ -3480,7 +4880,7 @@
    "first_reported_at": "2026-11-29T10:58:11+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3544,7 +4944,7 @@
    "first_reported_at": "2026-11-28T14:10:04+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3606,7 +5006,7 @@
    "first_reported_at": "2026-11-28T15:00:15+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3672,7 +5072,7 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3736,7 +5136,7 @@
    "first_reported_at": "2026-11-28T17:37:58+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3794,7 +5194,7 @@
    "first_reported_at": "2026-11-28T13:32:52+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -3861,7 +5261,7 @@
    "first_reported_at": "2026-11-28T16:00:29+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -3927,7 +5327,7 @@
    "first_reported_at": "2026-11-29T08:30:01+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -3987,7 +5387,7 @@
    "first_reported_at": "2026-11-28T16:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4051,7 +5451,7 @@
    "first_reported_at": "2026-11-29T09:15:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4115,7 +5515,7 @@
    "first_reported_at": "2026-11-28T18:10:18+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4181,7 +5581,7 @@
    "first_reported_at": "2026-11-28T08:50:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4241,7 +5641,7 @@
    "first_reported_at": "2026-11-28T08:07:22+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4304,7 +5704,66 @@
    "first_reported_at": "2026-11-28T06:45:24+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0012",
+   "title": "台積電第 3 季員工分紅逾 419 億元，前三季累計 1,123 億元",
+   "line": "分紅比去年同期的 271 億元、上季的 360 億元都高，網友稱年輕工程師年薪挑戰 400 萬元",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "企業經營",
+    "勞動"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體"
+   ],
+   "event": [
+    "財報營運"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "台積電"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "fin"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-28T17:23:54+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6470588235294118,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4369,31 +5828,30 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6504854368932039,
+   "heat_rank": 0.6870229007633588,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
-   "id": "2026-W48-0012",
-   "title": "台積電第 3 季員工分紅逾 419 億元，前三季累計 1,123 億元",
-   "line": "分紅比去年同期的 271 億元、上季的 360 億元都高，網友稱年輕工程師年薪挑戰 400 萬元",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
+   "id": "2026-W48-0134",
+   "title": "萬家福網購系統遭攻擊、部分會員與訂單個資外流；全聯舊版 App 也疑遭未授權存取",
+   "line": "康達盛通通知會員慎防假冒客服詐騙，稱未發現信用卡與銀行帳戶外洩；萬家福線上購物暫停維護",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "企業經營",
-    "勞動"
+    "資安"
    ],
    "thread": [],
    "sector": [
-    "半導體"
+    "零售與消費"
    ],
    "event": [
-    "財報營運"
+    "資安事件"
    ],
    "region": [
     "台灣"
@@ -4401,17 +5859,21 @@
    "taiwan": "直接",
    "weight": "中",
    "relevance": "高",
-   "urgency": "低",
+   "urgency": "中",
    "upcoming": false,
    "org": [
-    "台積電"
+    "康達盛通",
+    "萬家福",
+    "樂家康",
+    "全聯",
+    "統一集團"
    ],
    "person": [],
    "form": "新聞",
    "heat": {
     "outlets": 1,
     "regions": 1,
-    "media_weight": 2,
+    "media_weight": 1,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -4419,18 +5881,21 @@
     }
    },
    "categories": {
+    "security": [
+     "other"
+    ],
     "taiwan": [
-     "fin"
+     "tec"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-28T17:23:54+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-29T15:29:20+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6666666666666666,
+   "heat_rank": 0.7058823529411765,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0090",
@@ -4493,7 +5958,7 @@
    "first_reported_at": "2026-11-29T04:07:37+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -4556,7 +6021,7 @@
    "first_reported_at": "2026-11-28T20:15:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -4616,7 +6081,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4679,7 +6144,7 @@
    "first_reported_at": "2026-11-28T18:37:40+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4743,7 +6208,7 @@
    "first_reported_at": "2026-11-28T19:57:04+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": true,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4804,7 +6269,7 @@
    "first_reported_at": "2026-11-28T23:37:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4861,7 +6326,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4922,7 +6387,7 @@
    "first_reported_at": "2026-11-25T16:07:55+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -4979,9 +6444,131 @@
    "first_reported_at": "2026-11-29T10:34:52+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.9166666666666666,
+   "heat_rank": 0.9411764705882353,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0130",
+   "title": "氣象署：11 月 30 日清晨輻射冷卻，台南以北低溫 14 至 17 度、竹苗 10 至 12 度",
+   "line": "未來一週晴到多雲、逐日回暖，西半部高溫上看 31 度，日夜溫差大；12 月 2 日起西半部清晨易起霧",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "天氣"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "數據發布"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "中央氣象署"
+   ],
+   "person": [
+    "劉沛滕"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "liv"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T17:18:02+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.29411764705882354,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0142",
+   "title": "黑豹旗青棒賽平鎮高中 3 比 2 逆轉北科附工完成連霸，奪隊史第 9 冠",
+   "line": "左投范博超完投 7 局被敲 1 安、10 次三振；6 局下幸世賢二壘打超前比數",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "體育"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "活動賽事"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "平鎮高中",
+    "北科附工",
+    "黑豹旗"
+   ],
+   "person": [
+    "范博超",
+    "幸世賢",
+    "吳柏宏",
+    "梁畯閎",
+    "陳靖岳"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "liv"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T16:35:13+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.29411764705882354,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0006",
@@ -5041,9 +6628,269 @@
    "first_reported_at": "2026-11-28T13:45:05+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4166666666666667,
+   "heat_rank": 0.29411764705882354,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0141",
+   "title": "觀光署：今年 1 至 10 月來台旅客 696 萬人次、年增 2.12%，日本客居首",
+   "line": "同期國人出國 1,802 萬人次、年增 13.77%，出國人次約是來台的 2.6 倍",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "生活與休閒"
+   ],
+   "thread": [],
+   "sector": [
+    "觀光"
+   ],
+   "event": [
+    "數據發布"
+   ],
+   "region": [
+    "台灣",
+    "東北亞",
+    "港澳"
+   ],
+   "taiwan": "直接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "交通部觀光署"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "liv"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T16:48:20+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3969465648854962,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0125",
+   "title": "Ainsworth 財務長 Lynn Mah 任職 19 年後請辭，大股東 Novomatic 與董事會紛爭延燒",
+   "line": "不到兩週前 Novomatic 提名的董事才以「失去信任」為由辭職，公司另在調查網上流傳的指控",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "博奕",
+    "企業經營"
+   ],
+   "thread": [],
+   "sector": [
+    "博奕"
+   ],
+   "event": [
+    "人事異動",
+    "爭議風波"
+   ],
+   "region": [
+    "大洋洲",
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Ainsworth",
+    "Novomatic",
+    "澳洲證券交易所"
+   ],
+   "person": [
+    "Lynn Mah",
+    "Ryan Comstock",
+    "Birgit Wimmer",
+    "Kjerulf Ainsworth"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "gambling": [],
+    "finance": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T16:40:36+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.46564885496183206,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0140",
+   "title": "業餘天文團隊用 Claude 寫程式搜尋 Vera Rubin 天文台公開資料，發現疑似矮行星",
+   "line": "三人在其他天文台較少搜尋、恆星密集的銀河面附近找到慢速移動天體候選",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科學",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球",
+    "中南美"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Vera C. Rubin 天文台",
+    "Anthropic"
+   ],
+   "person": [
+    "Joshua Wolk",
+    "Luke Farritor",
+    "Will DePue"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T19:00:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.46564885496183206,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0143",
+   "title": "The Atlantic 長文：預測市場預測得準，卻沒讓世界變好，實際上多半成了運動博彩",
+   "line": "作者回顧 2008 年 19 位學者的倡議，認為 Kalshi 等平台的準確資訊沒有化為實際決策",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "博奕",
+    "金融市場"
+   ],
+   "thread": [],
+   "sector": [
+    "博奕",
+    "金融"
+   ],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Kalshi",
+    "愛荷華大學"
+   ],
+   "person": [
+    "Robert Forsythe"
+   ],
+   "form": "長文",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "gambling": [],
+    "finance": [
+     "intl"
+    ],
+    "deepread": [
+     "longform"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T20:00:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.46564885496183206,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0093",
@@ -5113,7 +6960,7 @@
    "first_reported_at": "2026-11-28T22:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5182,7 +7029,7 @@
    "first_reported_at": "2026-11-28T21:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5246,7 +7093,7 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5307,7 +7154,7 @@
    "first_reported_at": "2026-11-28T20:04:21+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5361,7 +7208,7 @@
    "first_reported_at": "2026-11-29T02:40:01+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5419,7 +7266,7 @@
    "first_reported_at": "2026-11-28T14:00:19+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5480,7 +7327,7 @@
    "first_reported_at": "2026-11-29T04:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -5543,7 +7390,7 @@
    "first_reported_at": "2026-11-28T19:17:17+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4368932038834951,
+   "heat_rank": 0.46564885496183206,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -5602,7 +7449,7 @@
    "first_reported_at": "2026-11-28T20:25:42+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6504854368932039,
+   "heat_rank": 0.6870229007633588,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
@@ -5667,893 +7514,54 @@
    "first_reported_at": "2026-11-29T10:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6504854368932039,
+   "heat_rank": 0.6870229007633588,
    "exploited": false,
    "focus_at": "2026-11-29T13:16:39+08:00"
   },
   {
-   "id": "2026-W48-0105",
-   "title": "mjmirza/app-store-compliance：上架前掃描 App Store 與 Google Play 常見退件原因的開源手冊",
-   "line": "收錄 128 種退件模式與修正方式、117 個法規期限，並提供給 AI 程式代理的 skill",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
+   "id": "2026-W48-0129",
+   "title": "事實查核：網傳「土城民眾選票遭冒領」，投開票所確有領票糾紛但與冒領無關",
+   "line": "新北市選委會表示沒接到冒領通報、也沒回應過「選務人員疏失」；該所領票與投票人數一致",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
    "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "開發與開源",
-    "遊戲"
+    "選舉"
    ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端",
-    "網路平台"
+   "thread": [
+    "2026 九合一選舉"
    ],
+   "sector": [],
    "event": [
-    "產品發布"
+    "調查揭露",
+    "選舉投票"
    ],
    "region": [
-    "全球"
+    "台灣"
    ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "高",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Apple",
-    "Google",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0106",
-   "title": "obra/superpowers：給程式代理的可組合 skill 框架與軟體開發方法論",
-   "line": "先釐清需求與設計、再寫實作計畫，以子代理驅動 TDD 開發，可自主工作數小時",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
+   "taiwan": "直接",
    "weight": "低",
    "relevance": "中",
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "Anthropic",
-    "GitHub",
-    "Prime Radiant"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0107",
-   "title": "firecrawl/firecrawl：把網站轉成乾淨 Markdown 的 AI 代理知識基礎設施，新增本機版",
-   "line": "Firecrawl Local 以單一 Rust 執行檔在本機爬取網頁，也能當 MCP 伺服器與本機 API",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Firecrawl",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0108",
-   "title": "XiaoYouChR/Ghost-Downloader-3：跨四平台的全協定下載器",
-   "line": "支援 HTTP、磁力連結、FTP、M3U8、DASH、eD2k，以及 YouTube、Bilibili 影片下載",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "中國大陸",
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "GitHub",
-    "Bilibili",
-    "YouTube"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0109",
-   "title": "HKUDS/CLI-Anything：為各種軟體產生命令列介面，讓 AI 代理能直接操作",
-   "line": "香港大學數據智能實驗室的專案，社群已建出 Calibre、Rekordbox、3MF 等 CLI 並集中到 CLI-Hub",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "港澳",
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "香港大學",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0110",
-   "title": "toeverything/AFFiNE：文件、白板與資料庫合一的開源本機優先工作空間",
-   "line": "定位為 Notion 與 Miro 的替代品，支援即時協作、自架與多模態 AI",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "AFFiNE",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0111",
-   "title": "cathrynlavery/diagram-design：讓 AI 代理畫出符合品牌風格的單檔 HTML+SVG 圖表",
-   "line": "支援 52 種圖表類型，可從網站擷取配色字體，標榜「沒有陰影、沒有 Mermaid 爛圖」",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "LittleMight",
-    "GitHub"
+    "台灣事實查核中心",
+    "新北市選委會",
+    "土城區公所"
    ],
    "person": [
-    "Cathryn Lavery"
+    "黃堯章",
+    "許明富"
    ],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0112",
-   "title": "google-labs-code/stitch-skills：Google 為 Stitch 設計工具推出的 Agent Skills 套件",
-   "line": "搭配 Stitch MCP 伺服器，分為設計、建置與工具三組外掛，支援 Codex、Claude Code、Cursor 等",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Google",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0113",
-   "title": "Tracer-Cloud/opensre：開源 CI/CD 可靠性代理，讀失敗紀錄、找原因並推修正供審查",
-   "line": "自架、使用自己的模型，也能延伸調查 EKS、Kubernetes、Grafana、Datadog 等正式環境事件",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Tracer Cloud",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0114",
-   "title": "cursor/plugins：Cursor 公開外掛規格與官方外掛集合",
-   "line": "收錄程式審查、平行雲端代理、PR 審查畫布、SDK 等官方與社群外掛",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Cursor",
-    "GitHub"
-   ],
-   "person": [
-    "Eric Zakariasson",
-    "Lauren Tan"
-   ],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0115",
-   "title": "nginx/nginx：NGINX 官方開源儲存庫",
-   "line": "全球最普及的網頁伺服器、負載平衡、反向代理與 API 閘道，採類 BSD 雙條款授權",
-   "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-29T13:16:39+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "其他"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "F5",
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:16:39+08:00"
-  },
-  {
-   "id": "2026-W48-0047",
-   "title": "Stable Gated DeltaNet-2：找出線性注意力長文本訓練崩潰原因，RULER 128K 提升 6.8 分",
-   "line": "改用對稱擦除與衰減調節的殘差寫入，讓遞迴狀態成長有 O(T) 上界",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "研究發表"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [],
-   "person": [],
-   "form": "論文",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "deepread": [
-     "paper"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-27T08:00:00+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0049",
-   "title": "論文：程式代理寫程式渲染答案影片，視覺推理勝過影片生成模型 0.22 分以上",
-   "line": "VBVR-Pro-Bench 500 題上，Codex、Claude Code、Gemini CLI 分別得 0.923、0.894、0.893",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "研究發表"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "OpenAI",
-    "Anthropic",
-    "Google"
-   ],
-   "person": [],
-   "form": "論文",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "deepread": [
-     "paper"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-27T08:00:00+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0050",
-   "title": "論文提出 Vernier：時間序列預測排行榜多半分不出前十名的高下",
-   "line": "GIFT-Eval 解析度 6.8 個名次，前十名只有不到兩個可分辨的級距",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "研究發表"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [],
-   "person": [],
-   "form": "論文",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "deepread": [
-     "paper"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-27T08:00:00+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0051",
-   "title": "Cocos 論壇：Creator 3.8.8 編輯器點升級推送後，Mac 匯入 Spine 3.8.99 資源認不出動作",
-   "line": "發文者另回報層級面板轉圈、Windows 上 super-html 等商城打包外掛異常，官方 Iris 請對方提供可重現檔案",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "版本更新"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "高",
-   "urgency": "中",
-   "upcoming": false,
-   "org": [
-    "Cocos"
-   ],
-   "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -6561,624 +7569,18 @@
     }
    },
    "categories": {
-    "dev": [
-     "game"
+    "taiwan": [
+     "pol"
     ]
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-11-24T11:54:52+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
+   "first_reported_at": "2026-11-29T16:50:54+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
+   "heat_rank": 0.7058823529411765,
    "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0052",
-   "title": "Cocos Profiler 0.0.3 上架：Creator 3.x 效能診斷外掛，支援微信、抖音小遊戲",
-   "line": "可錄 CPU 時間軸找熱點函式、查資源引用、抓單幀 Draw Call 與 Shader，2.x 版開發中",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "高",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Cocos",
-    "微信",
-    "抖音"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-23T16:21:00+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0053",
-   "title": "Cocos 論壇：開發者回報近一週 Cocos Creator 吃滿硬碟讀寫、嚴重卡頓",
-   "line": "前 7 則回覆沒有官方回應，網友多在抱怨大專案卡頓並喊開源編輯器",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "爭議風波"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Cocos"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-25T20:02:43+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0054",
-   "title": "Cocos 論壇：3D 模型切換動作加旋轉時，掛點世界座標跳變 2 幀",
-   "line": "發文者排查後認為骨骼世界座標的更新時機比渲染慢 2 幀，目前只能接受或用插值平滑",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "其他"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Cocos"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-25T13:12:38+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0055",
-   "title": "開發者分享兩個 Cocos Creator 補丁：Spine 純數字動畫名報錯、構建後 `[...map.keys()]` 失效",
-   "line": "後者對應 cocos-engine#18820，3.8.0 官方修過、3.8.5 起回退，補丁已驗證到 3.8.8",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "版本更新"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "高",
-   "urgency": "中",
-   "upcoming": false,
-   "org": [
-    "Cocos",
-    "Gitee"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-23T16:21:02+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0056",
-   "title": "Cocos 論壇：Creator 3.8.8 無法編譯 iOS arm64 模擬器版本",
-   "line": "網友建議用 arm64-to-sim 工具處理，或改用 Cocos 4 搭配 PinK",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": true,
-   "dup_of": null,
-   "topic": [
-    "網頁遊戲",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "其他"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Cocos",
-    "Apple"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-11-23T17:49:19+08:00",
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0058",
-   "title": "elementalsouls/Claude-BugHunter：給 Claude Code 的漏洞獵捕與紅隊 skill 套件",
-   "line": "85 個 skill、16 個斜線指令，整理 681 份公開漏洞回報的模式，涵蓋 24 類漏洞",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "資安",
-    "AI"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Anthropic",
-    "HackerOne",
-    "GitHub"
-   ],
-   "person": [
-    "Sachin Sharma"
-   ],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "security": [
-     "other"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0059",
-   "title": "mvanhorn/last30days-skill：跨 Reddit、X、YouTube、HN、Polymarket 研究任何主題的代理 skill",
-   "line": "依按讚、投票與預測市場下注加權，彙整近 30 天討論成一份摘要",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "產品發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0060",
-   "title": "zhouxiaoka/autoclip：本機執行的開源 AI 短影音剪輯工具，對標 OpusClip",
-   "line": "貼連結或直播回放自動找精華、追蹤講者、上字幕與封面，內建 MCP 伺服器",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端",
-    "媒體與娛樂"
-   ],
-   "event": [
-    "版本更新"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "GitHub"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0061",
-   "title": "jingyaogong/minimind：2 小時從零訓練 64M 參數小型語言模型的教學專案",
-   "line": "用 PyTorch 原生實作預訓練、SFT、LoRA、DPO、GRPO 到工具呼叫的完整流程",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "版本更新"
-   ],
-   "region": [
-    "中國大陸",
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "GitHub",
-    "Nvidia"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
-  },
-  {
-   "id": "2026-W48-0062",
-   "title": "openvinotoolkit/openvino：Intel 主導的開源 AI 推論最佳化與部署工具組",
-   "line": "支援 PyTorch、TensorFlow、ONNX 等模型轉換，在 x86、ARM CPU、Intel GPU 與 NPU 上推論",
-   "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI",
-    "開發與開源"
-   ],
-   "thread": [],
-   "sector": [
-    "半導體",
-    "軟體與雲端"
-   ],
-   "event": [
-    "其他"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Intel",
-    "Hugging Face"
-   ],
-   "person": [],
-   "form": "開源專案",
-   "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": [],
-    "dev": [
-     "oss"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": null,
-   "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6796116504854369,
-   "exploited": false,
-   "focus_at": "2026-11-29T13:06:41+08:00"
+   "focus_at": "2026-11-29T20:48:43+08:00"
   },
   {
    "id": "2026-W48-0008",
@@ -7236,7 +7638,7 @@
    "first_reported_at": "2026-11-28T22:51:55+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.75,
+   "heat_rank": 0.7058823529411765,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   },
@@ -7300,7 +7702,1751 @@
    "first_reported_at": "2026-11-28T15:35:12+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.75,
+   "heat_rank": 0.7058823529411765,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0135",
+   "title": "後端框架 PocketBase 搬離 GitHub，GitHub 儲存庫封存、不再維護鏡像",
+   "line": "作者 Gani Georgiev 把開發移到自架網站，追蹤版本與安全更新的用戶須到新址重新訂閱",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "版本更新"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "PocketBase",
+    "GitHub"
+   ],
+   "person": [
+    "Gani Georgiev"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 350,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "software"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-29T06:12:15+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0144",
+   "title": "ProxyGenBench：以 3D 粗模引導影片生成的基準，312 個案例測五款影片模型",
+   "line": "結構代理能改善時空控制，但代理越細，模型補完細節的能力反而可能變差",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [],
+   "person": [],
+   "form": "論文",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "deepread": [
+     "paper"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-27T08:00:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0145",
+   "title": "StateWeaver：多代理協作追蹤故事狀態，改善長影片跨鏡頭一致性",
+   "line": "把審查時發現的狀態落差轉成具體的視覺素材需求，並讓後續鏡頭沿用確認過的素材狀態",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [],
+   "person": [],
+   "form": "論文",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "deepread": [
+     "paper"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-27T08:00:00+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0146",
+   "title": "OpenPaaS 小遊戲平台因調整網路線路審核延遲一天，11 月 27 日已恢復",
+   "line": "營運團隊在 Cocos 論壇公告，已提交的作品不必重送，新作品可正常提交審核",
+   "born_at": "2026-11-29T20:48:43+08:00",
+   "updated_at": "2026-11-29T20:48:43+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "遊戲"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲",
+    "網路平台"
+   ],
+   "event": [
+    "意外事故"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "OpenPaaS",
+    "Cocos"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-26T21:42:01+08:00",
+   "event_at": "2026-11-29T20:48:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T20:48:43+08:00"
+  },
+  {
+   "id": "2026-W48-0105",
+   "title": "mjmirza/app-store-compliance：上架前掃描 App Store 與 Google Play 常見退件原因的開源手冊",
+   "line": "收錄 128 種退件模式與修正方式、117 個法規期限，並提供給 AI 程式代理的 skill",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "遊戲"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端",
+    "網路平台"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Apple",
+    "Google",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0106",
+   "title": "obra/superpowers：給程式代理的可組合 skill 框架與軟體開發方法論",
+   "line": "先釐清需求與設計、再寫實作計畫，以子代理驅動 TDD 開發，可自主工作數小時",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Anthropic",
+    "GitHub",
+    "Prime Radiant"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0107",
+   "title": "firecrawl/firecrawl：把網站轉成乾淨 Markdown 的 AI 代理知識基礎設施，新增本機版",
+   "line": "Firecrawl Local 以單一 Rust 執行檔在本機爬取網頁，也能當 MCP 伺服器與本機 API",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Firecrawl",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0108",
+   "title": "XiaoYouChR/Ghost-Downloader-3：跨四平台的全協定下載器",
+   "line": "支援 HTTP、磁力連結、FTP、M3U8、DASH、eD2k，以及 YouTube、Bilibili 影片下載",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "中國大陸",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "GitHub",
+    "Bilibili",
+    "YouTube"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0109",
+   "title": "HKUDS/CLI-Anything：為各種軟體產生命令列介面，讓 AI 代理能直接操作",
+   "line": "香港大學數據智能實驗室的專案，社群已建出 Calibre、Rekordbox、3MF 等 CLI 並集中到 CLI-Hub",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "港澳",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "香港大學",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0110",
+   "title": "toeverything/AFFiNE：文件、白板與資料庫合一的開源本機優先工作空間",
+   "line": "定位為 Notion 與 Miro 的替代品，支援即時協作、自架與多模態 AI",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "AFFiNE",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0111",
+   "title": "cathrynlavery/diagram-design：讓 AI 代理畫出符合品牌風格的單檔 HTML+SVG 圖表",
+   "line": "支援 52 種圖表類型，可從網站擷取配色字體，標榜「沒有陰影、沒有 Mermaid 爛圖」",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "LittleMight",
+    "GitHub"
+   ],
+   "person": [
+    "Cathryn Lavery"
+   ],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0112",
+   "title": "google-labs-code/stitch-skills：Google 為 Stitch 設計工具推出的 Agent Skills 套件",
+   "line": "搭配 Stitch MCP 伺服器，分為設計、建置與工具三組外掛，支援 Codex、Claude Code、Cursor 等",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Google",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0113",
+   "title": "Tracer-Cloud/opensre：開源 CI/CD 可靠性代理，讀失敗紀錄、找原因並推修正供審查",
+   "line": "自架、使用自己的模型，也能延伸調查 EKS、Kubernetes、Grafana、Datadog 等正式環境事件",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Tracer Cloud",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0114",
+   "title": "cursor/plugins：Cursor 公開外掛規格與官方外掛集合",
+   "line": "收錄程式審查、平行雲端代理、PR 審查畫布、SDK 等官方與社群外掛",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cursor",
+    "GitHub"
+   ],
+   "person": [
+    "Eric Zakariasson",
+    "Lauren Tan"
+   ],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0115",
+   "title": "nginx/nginx：NGINX 官方開源儲存庫",
+   "line": "全球最普及的網頁伺服器、負載平衡、反向代理與 API 閘道，採類 BSD 雙條款授權",
+   "born_at": "2026-11-29T13:16:39+08:00",
+   "updated_at": "2026-11-29T13:16:39+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "F5",
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:16:39+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:16:39+08:00"
+  },
+  {
+   "id": "2026-W48-0047",
+   "title": "Stable Gated DeltaNet-2：找出線性注意力長文本訓練崩潰原因，RULER 128K 提升 6.8 分",
+   "line": "改用對稱擦除與衰減調節的殘差寫入，讓遞迴狀態成長有 O(T) 上界",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [],
+   "person": [],
+   "form": "論文",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "deepread": [
+     "paper"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-27T08:00:00+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0049",
+   "title": "論文：程式代理寫程式渲染答案影片，視覺推理勝過影片生成模型 0.22 分以上",
+   "line": "VBVR-Pro-Bench 500 題上，Codex、Claude Code、Gemini CLI 分別得 0.923、0.894、0.893",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "person": [],
+   "form": "論文",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "deepread": [
+     "paper"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-27T08:00:00+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0050",
+   "title": "論文提出 Vernier：時間序列預測排行榜多半分不出前十名的高下",
+   "line": "GIFT-Eval 解析度 6.8 個名次，前十名只有不到兩個可分辨的級距",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [],
+   "person": [],
+   "form": "論文",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "deepread": [
+     "paper"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-27T08:00:00+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0051",
+   "title": "Cocos 論壇：Creator 3.8.8 編輯器點升級推送後，Mac 匯入 Spine 3.8.99 資源認不出動作",
+   "line": "發文者另回報層級面板轉圈、Windows 上 super-html 等商城打包外掛異常，官方 Iris 請對方提供可重現檔案",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "版本更新"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Cocos"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-24T11:54:52+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0052",
+   "title": "Cocos Profiler 0.0.3 上架：Creator 3.x 效能診斷外掛，支援微信、抖音小遊戲",
+   "line": "可錄 CPU 時間軸找熱點函式、查資源引用、抓單幀 Draw Call 與 Shader，2.x 版開發中",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cocos",
+    "微信",
+    "抖音"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-23T16:21:00+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0053",
+   "title": "Cocos 論壇：開發者回報近一週 Cocos Creator 吃滿硬碟讀寫、嚴重卡頓",
+   "line": "前 7 則回覆沒有官方回應，網友多在抱怨大專案卡頓並喊開源編輯器",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "爭議風波"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cocos"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-25T20:02:43+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0054",
+   "title": "Cocos 論壇：3D 模型切換動作加旋轉時，掛點世界座標跳變 2 幀",
+   "line": "發文者排查後認為骨骼世界座標的更新時機比渲染慢 2 幀，目前只能接受或用插值平滑",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cocos"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-25T13:12:38+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0055",
+   "title": "開發者分享兩個 Cocos Creator 補丁：Spine 純數字動畫名報錯、構建後 `[...map.keys()]` 失效",
+   "line": "後者對應 cocos-engine#18820，3.8.0 官方修過、3.8.5 起回退，補丁已驗證到 3.8.8",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "版本更新"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Cocos",
+    "Gitee"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-23T16:21:02+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0056",
+   "title": "Cocos 論壇：Creator 3.8.8 無法編譯 iOS arm64 模擬器版本",
+   "line": "網友建議用 arm64-to-sim 工具處理，或改用 Cocos 4 搭配 PinK",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": true,
+   "dup_of": null,
+   "topic": [
+    "網頁遊戲",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Cocos",
+    "Apple"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-11-23T17:49:19+08:00",
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0058",
+   "title": "elementalsouls/Claude-BugHunter：給 Claude Code 的漏洞獵捕與紅隊 skill 套件",
+   "line": "85 個 skill、16 個斜線指令，整理 681 份公開漏洞回報的模式，涵蓋 24 類漏洞",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Anthropic",
+    "HackerOne",
+    "GitHub"
+   ],
+   "person": [
+    "Sachin Sharma"
+   ],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0059",
+   "title": "mvanhorn/last30days-skill：跨 Reddit、X、YouTube、HN、Polymarket 研究任何主題的代理 skill",
+   "line": "依按讚、投票與預測市場下注加權，彙整近 30 天討論成一份摘要",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "產品發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0060",
+   "title": "zhouxiaoka/autoclip：本機執行的開源 AI 短影音剪輯工具，對標 OpusClip",
+   "line": "貼連結或直播回放自動找精華、追蹤講者、上字幕與封面，內建 MCP 伺服器",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端",
+    "媒體與娛樂"
+   ],
+   "event": [
+    "版本更新"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "GitHub"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0061",
+   "title": "jingyaogong/minimind：2 小時從零訓練 64M 參數小型語言模型的教學專案",
+   "line": "用 PyTorch 原生實作預訓練、SFT、LoRA、DPO、GRPO 到工具呼叫的完整流程",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "版本更新"
+   ],
+   "region": [
+    "中國大陸",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "GitHub",
+    "Nvidia"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
+   "exploited": false,
+   "focus_at": "2026-11-29T13:06:41+08:00"
+  },
+  {
+   "id": "2026-W48-0062",
+   "title": "openvinotoolkit/openvino：Intel 主導的開源 AI 推論最佳化與部署工具組",
+   "line": "支援 PyTorch、TensorFlow、ONNX 等模型轉換，在 x86、ARM CPU、Intel GPU 與 NPU 上推論",
+   "born_at": "2026-11-29T13:06:41+08:00",
+   "updated_at": "2026-11-29T13:06:41+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體",
+    "軟體與雲端"
+   ],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Intel",
+    "Hugging Face"
+   ],
+   "person": [],
+   "form": "開源專案",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "oss"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": null,
+   "event_at": "2026-11-29T13:06:41+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.7099236641221374,
    "exploited": false,
    "focus_at": "2026-11-29T13:06:41+08:00"
   }

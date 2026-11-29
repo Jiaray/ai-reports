@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0133",
+ "title": "Windows 工具 Q-Dir、DesktopOK 官方下載與更新管道遭入侵，安裝檔被植入 Python 遠端存取木馬",
+ "line": "AhnLab 證實 SoftwareOK 官網的安裝檔遭竄改且帶有開發者合法簽章，新下載與舊版更新都可能中招",
+ "born_at": "2026-11-29T20:48:43+08:00",
+ "first_reported_at": "2026-11-28T23:32:49+08:00",
+ "updated_at": "2026-11-29T20:48:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AhnLab",
+   "SoftwareOK"
+  ],
+  "person": [
+   "Nenad Hrg"
+  ],
+  "keyword": [
+   "Q-Dir",
+   "DesktopOK",
+   "供應鏈攻擊",
+   "Python RAT",
+   "數位簽章"
+  ]
+ },
+ "summary_html": "BleepingComputer 11 月 28 日報導，Windows 檔案管理工具 Q-Dir 與桌面圖示配置工具 DesktopOK 的官方發布管道遭入侵，散布內含 Python 遠端存取木馬（RAT）的安裝檔。兩款工具都由 Nenad Hrg 開發、透過 SoftwareOK 網站發布，用戶以 IT 人員、進階使用者與系統管理員為主。資安公司 AhnLab 的安全情報中心（ASEC）在用戶約兩週前開始抱怨後確認，官網部分安裝檔遭竄改，被竄改的版本仍以核發給合法開發者的憑證進行數位簽章；不只直接從官網下載會中招，已安裝的合法版本在更新過程中也會產生惡意檔案。ASEC 列出受影響的版本為 Q-Dir 12.83.0.0、12.84.0.0、12.85.0.0 與 DesktopOK 12.82.0.0、12.85.0.0，並說明不是每個列出的版本都被感染，另提供 SHA-256 雜湊值供用戶比對；近期安裝或更新過的用戶應把系統視為可能已遭入侵。",
+ "dive_html": "合法簽章加上官方更新管道，讓這起事件繞過了「只裝有簽章、只從官網下載」這兩道多數團隊依賴的防線。兩款工具雖不是主流軟體，卻正好裝在權限最高的管理員與開發者電腦上，一旦遭植入 RAT，可進一步碰到原始碼、建置機與雲端憑證。台灣的開發團隊應先盤點工作站是否裝有這兩款工具，有的話依雜湊值比對並把機器當成事件處理（更換該機上用過的憑證）。開發者的簽章憑證是否外洩、官網何時清除惡意檔案，報導摘錄沒有交代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Q-Dir 12.83.0.0、12.84.0.0、12.85.0.0；DesktopOK 12.82.0.0、12.85.0.0（官網下載與程式內更新皆受影響）；CVE 原文未提供；嚴重度原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "用 ASEC 公布的 SHA-256 雜湊值比對安裝檔；近期安裝或更新過這兩款工具的電腦視為可能遭入侵處理"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "time": "2026-11-28T23:32:49+08:00",
+   "added_at": "2026-11-29T20:48:43+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

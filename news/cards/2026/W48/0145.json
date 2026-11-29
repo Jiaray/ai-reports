@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0145",
+ "title": "StateWeaver：多代理協作追蹤故事狀態，改善長影片跨鏡頭一致性",
+ "line": "把審查時發現的狀態落差轉成具體的視覺素材需求，並讓後續鏡頭沿用確認過的素材狀態",
+ "born_at": "2026-11-29T20:48:43+08:00",
+ "first_reported_at": "2026-11-27T08:00:00+08:00",
+ "updated_at": "2026-11-29T20:48:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "StateWeaver",
+   "長影片生成",
+   "多代理",
+   "跨鏡頭一致性"
+  ]
+ },
+ "summary_html": "這篇論文處理長影片生成的兩個難題：維持跨鏡頭一致性，以及正確呈現事件造成的狀態改變。作者認為現有的代理工作流程在持續規劃與修補中累積上下文，參考素材的更新也有限。StateWeaver 結合兩個設計。Active States 把審查時找到的狀態落差轉成具體的視覺素材需求，據此建構、驗證並重新生成參考素材，在修正目標屬性的同時保留角色身分與已經正確的內容；確認過的生成結果會連結到對應的素材狀態、故事時間與參考版本，供後續鏡頭驗證與重用。Hierarchical Collaboration 依任務、片段與修補回合隔離執行上下文，並用階層式記憶組織多組流程。作者表示在多個基準上勝過現有方法，在預先定義與自主規劃的分鏡下都能產出跨鏡頭一致的長影片。",
+ "dive_html": "這篇的新意是把「角色換了衣服、受了傷」這類劇情狀態當成要版本控管的素材，而不是寄望模型自己記住，思路接近遊戲美術的資產管理。隔離各修補回合的上下文，也是在對付代理工作流程越跑越長、越容易失焦的通病。論文摘要沒有給出具體分數與運算成本，多代理反覆審查與重生成的代價是實際採用前要問的問題。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+   "url": "https://huggingface.co/papers/2611.34290",
+   "time": "2026-11-27T08:00:00+08:00",
+   "added_at": "2026-11-29T20:48:43+08:00",
+   "heat_raw": "+29",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

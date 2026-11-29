@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0132",
+ "title": "螞蟻百靈開源 6B 文生圖模型 Ming-Image-0.2-Design，登 AA 文生圖榜開放權重第一",
+ "line": "新版強化複雜構圖、光照與文字渲染，可產電商主圖與介面設計稿；圖層分解模型下週開源",
+ "born_at": "2026-11-29T20:48:43+08:00",
+ "first_reported_at": "2026-11-29T18:57:42+08:00",
+ "updated_at": "2026-11-29T20:48:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "螞蟻集團",
+   "Artificial Analysis"
+  ],
+  "keyword": [
+   "Ming-Image-0.2-Design",
+   "文生圖",
+   "開放權重",
+   "圖層分解"
+  ]
+ },
+ "summary_html": "螞蟻集團旗下百靈團隊 11 月 29 日升級並開源 Ming-Image-0.2-Design 文生圖模型（6B 參數）。新版提升複雜構圖、光照表現與文字渲染能力，定位用來生成電商主圖、介面設計稿與空間效果圖。依 Artificial Analysis 的文生圖榜單 AA-Image-T2I v2.1，它在開放權重模型中排名第一。上一代圖層分解模型 Ming-Image-0.1-Design-Layer（6B）已能把設計圖拆成透明圖層；新版 Layer 進一步細化到角色部件，例如從整張角色圖拆出翅膀、頭部、手臂、服裝與提燈，示範圖從原圖拆出父級圖層再細分出 35 個子圖層，供後續編輯與動效製作。這次只開源圖像生成模型，新版 Layer 預計下週發布並開源，模型已放上 <a href=\"https://huggingface.co/inclusionAI/Ming-Image-0.2-Design\" target=\"_blank\" rel=\"noopener\">HuggingFace</a> 與 ModelScope。",
+ "dive_html": "6B 參數的規模能在單張消費級顯示卡上部署，鎖定電商與 UI 設計這類有大量重複出圖需求的場景，顯示螞蟻想把開放權重模型做成自家電商與支付生態的設計工具。圖層分解細到角色部件，對遊戲與動畫團隊的意義大於純出圖：若下週開源的 Layer 品質如示範，可直接把 AI 生成的立繪拆成可做骨骼動畫的素材。排名只引用單一榜單，文字渲染實際能否處理繁體中文、商用授權條款，報導都沒有說明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+   "url": "https://www.ithome.com/1/034/198.htm",
+   "time": "2026-11-29T18:57:42+08:00",
+   "added_at": "2026-11-29T20:48:43+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

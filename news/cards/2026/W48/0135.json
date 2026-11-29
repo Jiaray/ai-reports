@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0135",
+ "title": "後端框架 PocketBase 搬離 GitHub，GitHub 儲存庫封存、不再維護鏡像",
+ "line": "作者 Gani Georgiev 把開發移到自架網站，追蹤版本與安全更新的用戶須到新址重新訂閱",
+ "born_at": "2026-11-29T20:48:43+08:00",
+ "first_reported_at": "2026-11-29T06:12:15+08:00",
+ "updated_at": "2026-11-29T20:48:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "PocketBase",
+   "GitHub"
+  ],
+  "person": [
+   "Gani Georgiev"
+  ],
+  "keyword": [
+   "PocketBase",
+   "GitHub",
+   "開源託管"
+  ]
+ },
+ "summary_html": "開源後端框架 PocketBase 的 GitHub 儲存庫已於 2026 年 10 月 26 日被作者封存為唯讀。作者 Gani Georgiev（ganigeorgiev）當天開了置頂 issue #7872，宣布專案搬到 ganigeorgiev.com/pocketbase/pocketbase，新的開發只在新址進行，「不會有 GitHub 鏡像（至少不是由我維護）」；在 GitHub 上追蹤新版本或安全更新的用戶，必須到新地方「重新訂閱」，並為造成的不便致歉。這則公告 11 月 28 日在 Hacker News 獲 350 分、登上首頁。公告沒有說明離開 GitHub 的原因。",
+ "dive_html": "PocketBase 以單一執行檔提供資料庫、認證與即時 API，在獨立開發者與小型遊戲、工具後端中很常見。最實際的風險是安全更新：靠 GitHub Watch、Dependabot 或 `go get github.com/pocketbase/pocketbase` 取得更新的專案，之後會默默停在舊版，使用中的團隊應改從新址追蹤並確認 Go module 路徑是否變更。知名專案主動離開 GitHub 的案例增加，反映部分維護者對平台政策的疑慮，但作者沒有說明原因，不宜過度解讀。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "time": "2026-11-29T06:12:15+08:00",
+   "added_at": "2026-11-29T20:48:43+08:00",
+   "heat_raw": "350 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50682659",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 350,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

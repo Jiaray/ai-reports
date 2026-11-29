@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0144",
+ "title": "ProxyGenBench：以 3D 粗模引導影片生成的基準，312 個案例測五款影片模型",
+ "line": "結構代理能改善時空控制，但代理越細，模型補完細節的能力反而可能變差",
+ "born_at": "2026-11-29T20:48:43+08:00",
+ "first_reported_at": "2026-11-27T08:00:00+08:00",
+ "updated_at": "2026-11-29T20:48:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ProxyGenBench",
+   "影片生成",
+   "3D blockout",
+   "基準測試"
+  ]
+ },
+ "summary_html": "這篇論文研究「代理引導」的影片生成：用動畫化的 3D 粗模（blockout）等結構代理，指定場景布局、運動、鏡頭與事件順序，再讓影片模型生成成片。作者指出成功的代理引導要同時做到三件事：保留代理指定的結構（Preserve）、補完代理沒交代的內容並修正代理的瑕疵（Complete）、把文字、圖像與音訊條件綁到正確的對象與事件（Bind）。論文提出 ProxyGenBench，含 60 個場景、3 種場景任務的 312 個評測案例，並控制代理精細度、文字描述詳細程度與多模態輸入的變化，用逐案驗證過的檢查清單評估五款影片生成模型。結果顯示代理確實提升時空控制，但代理越精細時補完能力可能越差，結構貼合度高也不保證條件綁定正確。",
+ "dive_html": "用 3D 粗模當導演工具是遊戲過場、動畫預演最實際的用法，這份基準把「照著做」和「做得好」拆開量測，點出目前影片模型的取捨：給太多結構，模型就照抄粗模的瑕疵。對想用影片模型做預覽或宣傳片的團隊，結論是代理精細度要拿捏，不是越細越好。論文摘要沒有列出受測的五款模型名稱與分數。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+   "url": "https://huggingface.co/papers/2611.34457",
+   "time": "2026-11-27T08:00:00+08:00",
+   "added_at": "2026-11-29T20:48:43+08:00",
+   "heat_raw": "+37",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
