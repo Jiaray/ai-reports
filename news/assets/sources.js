@@ -1,12 +1,13 @@
 /* 新聞來源狀態頁（news/sources.html）：讀 sources-status.json（news-aggregator 的 source_list.update 每輪結尾寫），列全部抓取單位
    近 24 小時的讀取、收錄，與各單位最後一次抓取的結果。從本日焦點頁尾的入口進來；不放進任何選單、面板或目錄。
    報頭「新聞來源」＋「最後一輪 M/D HH:MM・近 24 小時 N 輪・N 個抓取單位」；最後一輪超過 STALE_HOURS 小時，工具列上方一條黃色提示
-   （report.css 的 .stale）。狀態篩選列（全部｜連不上｜快進板凳｜沒有新稿）、圖例；依來源清單的區分段（共用、各領域，板凳、待檢、停用
-   有來源才出現），每區一張緊湊表格，一個來源一行（使用者定案：長條短、每列不高、留白少）：
+   （report.css 的 .stale）。狀態篩選列（全部｜連不上｜快進板凳｜沒有新稿）、圖例；依來源清單的區分段（共用、關注、世界、視角，
+   板凳、待檢、停用有來源才出現；區標題前的短線照排上色：關注、世界兩色，視角灰線，共用與板凳、待檢、停用不畫），每區一張緊湊表格，一個來源一行（使用者定案：長條短、每列不高、留白少）：
    來源（同名的加備註；同一行接網址，放不下截掉）｜長條｜讀取｜收錄｜最近收錄｜狀態（＋同一行原因，完整文字在 title）。
    長條：長度＝讀取（相對全部單位的最大值），深色段＝收錄占讀取；連不上畫斜紋。同一區內依狀態（連不上、快進板凳、沒有新稿、正常、
    板凳、待檢、停用）、再依讀取多到少。手機每列兩行（名稱＋狀態｜長條、讀、收、M/D），不顯示網址與原因。
    檔案 404 或格式不對：「來源狀態還沒產生」＋回本日焦點。每分鐘重算黃色提示，回前景重抓（built_at 變了才重畫，篩選保持）。
+   讀 schema 2；其他 schema 當作還沒產生。
    依賴 A.bar；A.look 選用。樣式在 sources.css（.sx／.sx-*）。所有欄位當純文字（A.h 的字串子節點），網址只收 http(s)。 */
 (() => {
   'use strict';
@@ -16,13 +17,15 @@
   const app = document.getElementById('app');
   const root = document.documentElement;
   const DATA = 'sources-status.json';
+  const SCHEMA = 2;
   const TITLE = '新聞來源';
   const STALE_HOURS = 8;     // 最後一輪超過這麼多小時：黃色提示（同本日焦點頁尾入口）
   // 門檻照資料（sources-status.json 的 near_rounds、bench_rounds，news-aggregator source_list 的常數；page() 時填入）
   let NEAR = 0;              // 快進板凳：主線、沒釘選，連續這麼多輪沒收錄
   let BENCH_ROUNDS = 0;      // 連續這麼多輪沒收錄移到板凳
-  const DOMAIN = '領域：';
   const OFF = { 板凳: 'bench', 待檢: 'pending', 停用: 'off' };
+  // 主線的三排（區名同 index.json rows[].title）→ 區標題短線的 data-row（report.css）；共用不畫
+  const ROW = { 關注: 'watch', 世界: 'other', 視角: 'lens' };
   const TAIPEI_MS = 8 * 3600 * 1000;
   const str = (v) => (typeof v === 'string' ? v : '');
   const int = (v) => (Number.isInteger(v) && v >= 0 ? v : 0);
@@ -37,13 +40,13 @@
   } catch (e) { /* 讀不到：用預設 */ }
   root.setAttribute('data-look', look);
 
-  // ── 報頭工具列（bar.js）：新聞首頁　右邊一組：系列｜議題｜版面；這頁不標 aria-current ──
-  let srBox; // undefined＝還沒建
+  // ── 報頭工具列（bar.js）：新聞首頁　右邊一組：分類｜事件串｜版面；這頁不標 aria-current ──
+  let cmBox = null;
   let vwBox = null;
   const toolbar = () => B.toolbar([
     B.navLink('新聞首頁', 'front', './', null),
-    srBox,
-    B.storyLink(null),
+    cmBox,
+    B.threadLink(null),
     vwBox,
   ]);
   function layoutPanel() {
@@ -153,7 +156,6 @@
     });
     return out;
   }
-  const groupOf = (sec) => (sec.startsWith(DOMAIN) ? sec.slice(DOMAIN.length) : null);
   const sum = (list, k) => list.reduce((a, u) => a + int(u[k]), 0);
   const secMeta = (list) => `${list.length} 個・讀 ${fmt(sum(list, 'read'))}・收 ${fmt(sum(list, 'used'))}`;
   const sortUnits = (list) => [...list].sort((a, b) => ORDER.indexOf(statusOf(a)) - ORDER.indexOf(statusOf(b)) || int(b.read) - int(a.read));
@@ -173,7 +175,7 @@
     ]),
   ]);
 
-  // ── 篩選（全部｜連不上｜快進板凳｜沒有新稿）：按鈕列同本日焦點的過濾標籤（role=toolbar＋aria-pressed＋focusgroup，
+  // ── 篩選（全部｜連不上｜快進板凳｜沒有新稿）：按鈕列同事件串目錄的篩選標籤（role=toolbar＋aria-pressed＋focusgroup，
   //    不支援時 bar.js roving() 補方向鍵）；0 個的用 aria-disabled（仍可聚焦，方向鍵才不會卡住），按了沒反應 ──
   let filter = 'all';
   function filterBar(list) {
@@ -216,8 +218,8 @@
         h('td', { class: 'sx-td-st', title: titleOf(u, s, why) }, [badge(s), why ? h('span', { class: 'sx-why' }, [why]) : null]),
       ]);
     };
-    return h('section', { class: 'sx-sec', 'data-group': groupOf(sec) }, [
-      h('h2', { class: 'sx-sh' }, [h('span', { class: 'sx-sh-t' }, [groupOf(sec) || sec]), h('span', { class: 'sx-sh-n' }, [secMeta(list)])]),
+    return h('section', { class: 'sx-sec', 'data-row': ROW[sec] || null }, [
+      h('h2', { class: 'sx-sh' }, [h('span', { class: 'sx-sh-t' }, [sec]), h('span', { class: 'sx-sh-n' }, [secMeta(list)])]),
       h('table', { class: 'sx-table' }, [
         h('thead', null, [h('tr', null, [
           h('th', { scope: 'col' }, ['來源']),
@@ -312,7 +314,7 @@
     } catch (e) {
       err = e;
     }
-    const valid = got && typeof got === 'object' && Array.isArray(got.units)
+    const valid = got && typeof got === 'object' && got.schema === SCHEMA && Array.isArray(got.units)
       && [got.near_rounds, got.bench_rounds].every((n) => Number.isInteger(n) && n > 0);
     if (valid) {
       const changed = !doc || doc.built_at !== got.built_at;
@@ -322,7 +324,7 @@
       return;
     }
     if (doc) return; // 回前景重抓失敗：留著畫面上的
-    // 404、格式不對（JSON 壞、沒有 units 或門檻）＝還沒產生；其他（網路）＝載入失敗
+    // 404、格式不對（JSON 壞、schema 不對、沒有 units 或門檻）＝還沒產生；其他（網路）＝載入失敗
     kids = !err || err instanceof SyntaxError || /^HTTP 404$/.test(err.message) ? missingPage() : failedPage(err);
     draw(false);
   }
@@ -330,7 +332,7 @@
   async function main() {
     layoutPanel();
     const index = await A.getJSON('index.json').catch(() => null);
-    srBox = B.seriesMenu(index, null);
+    cmBox = B.categoryMenu(index, null);
     await load();
     setInterval(() => { if (document.visibilityState === 'visible') syncStale(); }, 60000);
     const refresh = () => { if (document.visibilityState === 'visible') load().then(syncStale).catch(() => {}); };

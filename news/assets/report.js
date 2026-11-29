@@ -1,7 +1,7 @@
-/* news/?t=<系列> 的分派：讀 index.json，t 是其中的系列 → 系列頁 series.js（A.series.render）；不認得的 t（含已刪的舊代號，
-   不轉址）→「找不到這個系列」＋回本日焦點。不帶 t 由 front.js 負責。
-   這裡建工具列（新聞首頁｜系列｜議題｜版面）與「版面」下拉，系列頁、找不到共用。
-   依賴 A.bar（bar.js）、A.series（series.js）；A.look（look-standard.js）選用，載入失敗就少「一般」外觀。 */
+/* news/?c=<分類> 的分派：讀 index.json，c 是其中的分類 → 分類頁 category.js（A.category.render）；不認得的 c（不轉址）
+   →「找不到這個分類」＋回本日焦點。不帶 c 由 front.js 負責（其他參數一律顯示本日焦點）。
+   這裡建工具列（新聞首頁｜分類｜事件串｜版面）與「版面」下拉，分類頁、找不到共用。
+   依賴 A.bar（bar.js）、A.rows（rows.js）、A.category（category.js）；A.look（look-standard.js）選用，載入失敗就少「一般」外觀。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -10,13 +10,13 @@
   const app = document.getElementById('app');
   const root = document.documentElement;
   const query = new URLSearchParams(location.search);
-  const t = query.get('t') || '';
-  if (!t) return; // 本日焦點由 front.js 負責
+  const c = query.get('c') || '';
+  if (!c) return; // 本日焦點由 front.js 負責
   let vwBox = null; // 版面按鈕＋面板：建一次，重畫工具列時放回最右邊
-  let srBox = null; // 「系列」下拉：index 到了建一次
+  let cmBox = null; // 「分類」下拉：index 到了建一次
 
   // ── 外觀：第一個為預設；沒有 A.look（look-standard.js 載入失敗）→ 不列「一般」，記住的 standard 退回藍圖。
-  // 系列頁只用標題列：data-read 固定 scan（列表列借標題讀法的 .peek、.row-title 樣式），不存 ──
+  // 分類頁只用標題列：data-read 固定 scan（列表列借 .peek、.row-title 樣式），不存 ──
   const LOOKS = [['blueprint', '藍圖'], ['atlas', '地圖'], ...(A.look ? [['standard', '一般']] : [])];
   const KEY_LOOK = 'air-news-look';
   function storedLook() {
@@ -28,11 +28,11 @@
   root.setAttribute('data-read', 'scan');
   root.setAttribute('data-look', look);
 
-  // 工具列（bar.js；樣式摘要 5.1）：新聞首頁（連本日焦點）　右邊一組：系列｜議題｜版面
+  // 工具列（bar.js）：新聞首頁（連本日焦點）　右邊一組：分類｜事件串｜版面
   const editions = () => B.toolbar([
     B.navLink('新聞首頁', 'front', './', null),
-    srBox,
-    B.storyLink(null),
+    cmBox,
+    B.threadLink(null),
     vwBox,
   ]);
 
@@ -83,15 +83,15 @@
     });
   }
 
-  // 不認得的代號（設計 §6.2：不做舊代號的轉址）：小字「系列」、大標題、一段話、回本日焦點（.wip-* 樣式）；
+  // 不認得的代號（不轉址）：小字「分類」、大標題、一段話、回本日焦點（.wip-* 樣式）；
   // 代號從網址來，一律當純文字、只取前 40 字
   function notFound() {
-    const title = '找不到這個系列';
+    const title = '找不到這個分類';
     app.replaceChildren(
       editions(),
-      h('header', { class: 'masthead wip-head' }, [h('p', { class: 'wip-kicker' }, ['系列']), h('h1', { class: 'mast-title' }, [title])]),
+      h('header', { class: 'masthead wip-head' }, [h('p', { class: 'wip-kicker' }, ['分類']), h('h1', { class: 'mast-title' }, [title])]),
       h('main', { id: 'main', class: 'wip' }, [
-        h('p', { class: 'wip-text' }, [`網址裡的系列代號「${t.slice(0, 40)}」不在系列清單上，可能已改名或刪除；其他系列在工具列的「系列」裡。`]),
+        h('p', { class: 'wip-text' }, [`網址裡的分類代號「${c.slice(0, 40)}」不在分類清單上；所有分類在工具列的「分類」裡。`]),
         h('p', { class: 'wip-back' }, [h('a', { href: './' }, ['回本日焦點'])]),
       ]),
     );
@@ -108,15 +108,16 @@
       ]));
       return;
     }
-    const known = B.cardSeries(index).some((s) => s.id === t);
-    srBox = B.seriesMenu(index, known ? t : null);
-    if (known) A.series.render({ app, index, t, toolbar: editions });
+    A.rows.setIndex(index);
+    const known = B.categories(index).some((x) => x.id === c);
+    cmBox = B.categoryMenu(index, known ? c : null);
+    if (known) A.category.render({ app, index, c, toolbar: editions });
     else notFound();
   }
 
   layoutPanel();
   main().catch((err) => { // 出錯也不能停在「載入中…」
-    console.error('系列頁載入失敗', err);
+    console.error('分類頁載入失敗', err);
     app.replaceChildren(h('p', { class: 'load-error', role: 'alert' }, ['這一頁顯示失敗，重新整理再試一次。']));
   });
 })();

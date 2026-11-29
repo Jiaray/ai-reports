@@ -1,0 +1,105 @@
+/* 新聞卡分類頁（category.js）樣式。規則對象只限 .cp／.cp-*（可加 :root[data-theme]、[data-look] 前綴），不對 :root、html 本身設值。
+   條目是 rows.js 的列表列（rows.css；一般外觀在 look-standard.css）；報頭、工具列、頁尾 .foot 在 site.css／report.css；排色 --row-c 由 report.css 依 data-row 給。
+   分段：報頭、分區（大標題；alarm 紅色）、天的收合列、沒有卡、頁尾、外觀：地圖、外觀：一般、觸控與強制色彩。區標題與天的收合列都不黏頂 */
+
+/* ── 報頭一行：分類名　近 7 天・N 張 …… [最新｜重要]；手機：第一行分類名＋排序，第二行近 7 天・N 張 ── */
+.cp-head{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px;row-gap:2px;padding-bottom:var(--space-3)}
+.cp-head .mast-title{flex:none;margin-bottom:0}
+.cp-sub{margin:0;font:500 15px/1.5 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
+/* 排序鈕：兩顆相連的按鈕，選中的實心（aria-pressed；狀態另有字，不只靠顏色）；附圖示（最新＝時鐘、重要＝秤砣） */
+.cp-sort{display:inline-flex;align-self:center;margin-left:auto}
+.cp-sort-b{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;background:transparent;color:var(--color-neutral-700);border:1px solid var(--color-neutral-300);border-radius:0;font:500 14px/1 var(--font-heading);letter-spacing:.04em;white-space:nowrap;cursor:pointer}
+.cp-sort-b+.cp-sort-b{margin-left:-1px}
+.cp-sort-ico,.cp-sort-ico svg{display:block;flex:none}
+.cp-sort-b[aria-pressed=true]{position:relative;background:var(--color-text);border-color:var(--color-text);color:var(--color-bg);font-weight:600}
+@media(hover:hover){.cp-sort-b[aria-pressed=false]:hover{background:var(--color-accent-100);color:var(--color-text)}}
+.cp-sort-b:focus-visible{position:relative;z-index:1;outline:2px solid var(--color-accent-600);outline-offset:2px}
+@media(max-width:40em){
+.cp-head{column-gap:10px}
+.cp-head .mast-title{order:1}
+.cp-sort{order:2}
+.cp-head .cp-sub{order:3;flex-basis:100%}
+.cp-sort-b{padding:6px 10px}
+}
+
+/* ── 分區：區標題放大（上方 3px 粗線＋右邊張數）；alarm 區（要修補的漏洞）標題與粗線紅色（另有區名，不只靠顏色） ── */
+.cp{margin-top:var(--space-2)}
+.cp-zone{margin-top:34px}
+.cp-zone:first-child{margin-top:var(--space-4)}
+.cp-zh{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);margin:0 0 var(--space-2);padding:8px 0 6px;border-top:3px solid var(--color-text);font:600 25px/1.3 var(--font-body);color:var(--color-text)}
+.cp-zh .cp-n{font-size:14px}
+.cp-zone.is-alarm .cp-zh{color:var(--color-hot);border-top-color:var(--color-hot)}
+.cp-n{flex:none;font:500 13px/1.3 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600);white-space:nowrap}
+.cp-list{margin:0;padding:0;list-style:none}
+@media(max-width:40em){.cp-zh{font-size:21px}}
+
+/* ── 天的收合列（<details>；每區只展開最新有卡的一天）：淡底一列，打開的換深底；三角形在日期前面 ── */
+.cp{--cp-soft:rgb(0 0 0 / .045)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cp{--cp-soft:rgb(255 255 255 / .06)}}
+:root[data-theme=dark] .cp{--cp-soft:rgb(255 255 255 / .06)}
+.cp-day{margin:var(--space-2) 0}
+.cp-dh{display:flex;justify-content:space-between;align-items:center;gap:var(--space-3);min-height:36px;padding:4px 12px;background:var(--cp-soft);color:var(--color-neutral-800);font:600 15px/1.3 var(--font-heading);letter-spacing:.04em;list-style:none;cursor:pointer}
+.cp-dh::-webkit-details-marker{display:none}
+.cp-dh-t{display:inline-flex;align-items:center;gap:8px}
+.cp-dh-t::before{content:"";flex:none;width:0;height:0;border-block:5px solid transparent;border-inline-start:7px solid currentColor;transition:rotate .15s}
+.cp-day[open]>.cp-dh{background:var(--tab-bg);color:var(--tab-fg)}
+.cp-day[open]>.cp-dh .cp-dh-t::before{rotate:90deg}
+.cp-day[open]>.cp-dh .cp-n{color:inherit;opacity:.85}
+.cp-dh:hover{color:var(--color-text)}
+.cp-day[open]>.cp-dh:hover{color:var(--tab-fg)}
+.cp-dh:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+.cp-day>.cp-list{padding-top:var(--space-1)}
+@media(prefers-reduced-motion:reduce){.cp-dh-t::before{transition:none}}
+
+/* ── 沒有卡：一行說明，下接其他分類的連結（三排；文字前一條排色短線，同分類面板） ── */
+.cp-empty{margin:var(--space-6) 0 var(--space-4);font:400 16px/1.8 var(--font-body);color:var(--color-neutral-800)}
+.cp-go-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:var(--space-4) var(--space-6);padding-top:var(--space-3);border-top:1px solid var(--color-divider)}
+.cp-go-h{margin:0 0 var(--space-1);font:600 13px/1.4 var(--font-heading);letter-spacing:.06em;color:var(--color-neutral-600)}
+.cp-go-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-3);margin:0;padding:0;list-style:none}
+.cp-go{display:flex;align-items:center;gap:8px;min-height:36px;font:600 15px/1.4 var(--font-body);color:var(--color-accent-700)}
+.cp-go::before{content:"";flex:none;width:3px;height:1em;background:var(--row-c,var(--color-neutral-300))}
+.cp-go:hover{color:var(--color-accent-800);text-decoration:underline;text-underline-offset:3px}
+.cp-go:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+
+/* ── 頁尾：收卡條件是中文句子，用內文字型；接頁面地圖的連結 ── */
+.cp-foot{font:400 12.5px/1.6 var(--font-body)}
+.cp-rule{margin-left:.5em;color:var(--color-accent-700);white-space:nowrap}
+.cp-rule:hover{text-decoration:underline;text-underline-offset:3px}
+.cp-rule:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+
+/* ── 外觀：地圖（圓角；地圖的 --tab-bg 是透明，打開的天改用淺底＋主色字） ── */
+[data-look=atlas] .cp-head{flex-direction:row;align-items:baseline}   /* report.css 的地圖報頭是上下排，這裡改回左右排 */
+[data-look=atlas] .cp-sort-b{font-family:var(--font-body);letter-spacing:.02em}
+[data-look=atlas] .cp-sort-b:first-child{border-radius:var(--r-sm) 0 0 var(--r-sm)}
+[data-look=atlas] .cp-sort-b:last-child{border-radius:0 var(--r-sm) var(--r-sm) 0}
+[data-look=atlas] .cp-dh{border-radius:var(--r-sm);font-family:var(--font-body);letter-spacing:.02em}
+[data-look=atlas] .cp-day[open]>.cp-dh{background:var(--color-neutral-200);color:var(--color-accent-800)}
+[data-look=atlas] .cp-n{font-family:var(--font-num)}
+
+/* ── 外觀：一般（系統字、不用排色；區標題粗底線、天的收合列細線） ── */
+[data-look=standard] .cp-sub{font:400 var(--fs-meta)/1.5 var(--font-sans);letter-spacing:0;color:var(--text-3)}
+[data-look=standard] .cp-sort-b{border:var(--hair) solid var(--border);background:var(--surface);color:var(--text-2);font:400 14px/1 var(--font-sans);letter-spacing:0}
+[data-look=standard] .cp-sort-b:first-child{border-radius:var(--radius-sm) 0 0 var(--radius-sm)}
+[data-look=standard] .cp-sort-b:last-child{border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+[data-look=standard] .cp-sort-b[aria-pressed=true]{background:var(--text);border-color:var(--text);color:var(--surface);font-weight:500}
+@media(hover:hover){[data-look=standard] .cp-sort-b[aria-pressed=false]:hover{background:var(--surface);color:var(--accent)}}
+[data-look=standard] .cp-sort-b:focus-visible{outline-color:var(--focus)}
+[data-look=standard] .cp-zh{border-top:0;border-bottom:2px solid var(--text);font:var(--fw-head) 22px/1.35 var(--font-sans);color:var(--text-head)}
+[data-look=standard] .cp-zone.is-alarm .cp-zh{border-bottom-color:var(--accent);color:var(--accent)}
+[data-look=standard] .cp-n{font:400 13px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-3)}
+[data-look=standard] .cp-dh{padding-inline:0;background:none;border-bottom:var(--hair) solid var(--border);font:600 15px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-2)}
+[data-look=standard] .cp-day[open]>.cp-dh{background:none;color:var(--text-head)}
+[data-look=standard] .cp-day[open]>.cp-dh .cp-n{color:var(--text-3);opacity:1}
+[data-look=standard] .cp-dh:hover,[data-look=standard] .cp-day[open]>.cp-dh:hover{color:var(--accent)}
+[data-look=standard] .cp-empty{font-family:var(--font-sans);color:var(--text)}
+[data-look=standard] .cp-go-box{border-top:var(--hair) solid var(--border)}
+[data-look=standard] .cp-go-h{font:400 13px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-3)}
+[data-look=standard] .cp-go{color:var(--link);font:500 15px/1.4 var(--font-sans)}
+[data-look=standard] .cp-go::before{content:none}
+[data-look=standard] .cp-go:hover{color:var(--accent)}
+[data-look=standard] .cp-foot{font-family:var(--font-sans)}
+[data-look=standard] .cp-rule{color:var(--link)}
+
+/* ── 觸控 44px；強制色彩：色塊、底色被換掉 → 改用文字色與外框 ── */
+@media(pointer:coarse){.cp-go,.cp-dh{min-height:44px}.cp-sort-b{min-height:44px;padding:0 14px}.cp-rule{display:inline-flex;align-items:center;min-height:44px}}
+@media(forced-colors:active){.cp-go::before{background:CanvasText}.cp-dh{border:1px solid}.cp-day[open]>.cp-dh{outline:2px solid CanvasText;outline-offset:-4px}.cp-dh-t::before{border-inline-start-color:CanvasText}.cp-sort-b[aria-pressed=true]{outline:2px solid CanvasText;outline-offset:-4px}}

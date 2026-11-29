@@ -1,6 +1,7 @@
 /* 新聞卡頁（card.js）樣式。規則對象只限 .cd／.cd-*（可加 :root[data-theme]、[data-look] 前綴），不對 :root、html 本身設值。
-   內文沿用 site.css／report.css 的 .row-sum、.row-dive、.dive-label、.fct-*；報頭、面板、功能鈕在 report.css；領域色 --g-c 由 report.css 依 data-group 給。
-   分段：報頭（特殊狀態、系列與時間、標題、跳轉標籤）、內文（補充、領域欄位）、框（議題、來源）、頁尾、外觀：地圖、外觀：一般、觸控與強制色彩 */
+   內文用 report.css 的 .row-sum、.row-dive、.dive-label，標籤（基本標籤、其他標籤）用 report.css 的 .tg-*；報頭、面板、功能鈕在 report.css；
+   排色 --row-c 由 report.css 依 data-row 給。
+   分段：報頭（特殊狀態、分類與時間、標題、跳轉標籤）、內文（補充、領域欄位）、框（事件串、來源）、頁尾、外觀：地圖、外觀：一般、觸控與強制色彩 */
 
 /* ── 報頭：標題用內文字型（窄體英數夾在中文裡會黏成一團），比條目標題大一級 ── */
 .cd-head{padding-bottom:var(--space-4)}
@@ -11,11 +12,13 @@
 .cd-flag a:hover{color:var(--color-accent-800)}
 .cd-flag-ico,.cd-flag-ico svg{display:inline-block;vertical-align:-2px}
 .cd-flag-ico{margin-right:6px;color:var(--stale-fg,currentColor)}
-/* 系列（各自的領域色、可點）・事件時間 */
+/* 分類（照所在的排上色、可點）・事件時間 */
 .cd-mt{margin:var(--space-3) 0 0;font:600 13.5px/1.6 var(--font-body);color:var(--color-neutral-600)}
-/* 記號（rows.css 的 .rw-mk）排在系列前面，同列表列：記號之間 6px、記號與系列之間多留一點 */
+/* 記號（rows.css 的 .rw-mk）排在分類前面，同列表列：記號之間 6px、記號與分類之間多留一點 */
 .cd-mks{display:inline-flex;flex-wrap:wrap;gap:3px 6px;margin-right:10px}
-.cd-ty{color:var(--g-c,var(--color-accent-700));text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.cd-ty{color:var(--row-c,var(--color-accent-700));text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+/* 視角的排色是灰線（--color-neutral-300），當字太淡：改深灰 */
+.cd-ty[data-row=lens]{color:var(--color-neutral-700)}
 .cd-ty:hover{text-decoration-thickness:2px}
 .cd-sep{margin:0 1px}
 .cd-tm{font:500 13.5px/1.6 var(--font-heading);letter-spacing:.02em;white-space:nowrap}
@@ -52,7 +55,7 @@
 .cd-field dd{display:inline;margin:0}
 .cd-field a{color:var(--color-accent-700)}
 
-/* ── 框（議題、來源）：標題列底色用 --tab-bg／--tab-fg（report.css 定義；系列頁漏洞區、議題目錄區標題同色） ── */
+/* ── 框（事件串、來源）：標題列底色用 --tab-bg／--tab-fg（report.css 定義；事件串目錄區標題同色） ── */
 .cd-box{border:1px solid var(--color-divider)}
 .cd-box:focus{outline:0}
 .cd-box:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:3px}
@@ -60,7 +63,7 @@
 .cd-box-t{margin:0;font:700 14.5px/1.45 var(--font-body);letter-spacing:.02em}
 .cd-box-a{color:inherit;font:500 13.5px/1.45 var(--font-body);white-space:nowrap;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .cd-box-a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-/* 議題：日期＋標題，這張寫「這張」 */
+/* 事件串：日期＋標題，這張寫「這張」 */
 .cd-tl{margin:0;padding:2px var(--space-3);list-style:none}
 .cd-tl-it{display:grid;grid-template-columns:minmax(3.6em,max-content) minmax(0,1fr);gap:var(--space-2);align-items:baseline;padding:7px 0;border-top:1px solid var(--color-divider);font:400 15px/1.55 var(--font-body)}
 .cd-tl-it:first-child{border-top:0}
@@ -106,7 +109,7 @@ a.cd-src-a:hover .cd-src-nm{color:var(--color-accent-800);text-decoration:underl
 [data-look=atlas] .cd-add{border-left-width:4px}
 [data-look=atlas] :is(.cd-tm,.cd-tl-d,.cd-src-t){font-family:var(--font-num)}
 
-/* ── 外觀：一般（系統字、不用領域色；品牌紅只給系列名與更正） ── */
+/* ── 外觀：一般（系統字、不用排色；品牌紅只給分類名與更正） ── */
 [data-look=standard] .cd-flag{border:var(--hair) solid var(--border);border-radius:var(--radius-sm);background:var(--surface);font-family:var(--font-sans);color:var(--text-2)}
 [data-look=standard] .cd-flag a{color:var(--link)}
 [data-look=standard] .cd-mt{font:500 var(--fs-meta)/1.6 var(--font-sans);color:var(--text-3)}

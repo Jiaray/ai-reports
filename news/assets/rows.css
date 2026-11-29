@@ -1,15 +1,15 @@
-/* 新聞卡列表列（rows.js；本日焦點、系列頁、議題頁；暫時頁的不展開列 .is-link）。規則對象只限 .rw／.rw-*（可加 :root[data-theme]、[data-look] 前綴）。
-   收合的 summary 與箭頭沿用 report.css 的 .peek、.row-title；展開後的 .row-sum、.row-dive、.dive-label 沿用 site.css／report.css；
-   領域色 --g-c 由 report.css 依 data-group 給；一般外觀在 look-standard.css。 */
+/* 新聞卡列表列（rows.js；本日焦點、分類頁、事件串頁；暫時頁的不展開列 .is-link）。規則對象只限 .rw／.rw-*（可加 :root[data-theme]、[data-look] 前綴）。
+   收合的 summary 與箭頭用 report.css 的 .peek、.row-title；展開後的 .row-sum、.row-dive、.dive-label 用 site.css／report.css；
+   色線 --row-c 由 report.css 依 data-row 給（rows.js 照主要主題所在的排寫）；一般外觀在 look-standard.css。 */
 
-/* ── 一列：左緣領域色線；每列一樣，沒有頭條樣式（使用者定案） ── */
-.rw{margin:var(--space-2) 0;padding:6px 0 6px 12px;border-left:3px solid var(--g-c,var(--color-divider))}
+/* ── 一列：左緣色線（關注一色、其他一色）；每列一樣，沒有頭條樣式（使用者定案） ── */
+.rw{margin:var(--space-2) 0;padding:6px 0 6px 12px;border-left:3px solid var(--row-c,var(--color-divider))}
 .rw[hidden]{display:none}
 .rw .peek>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--space-3);row-gap:2px;align-items:start}
 .rw .peek>summary>*{grid-column:1}
 .rw .peek>summary::after{grid-column:2;grid-row:1 / span 2;margin-top:6px}
 .rw .peek[open]>summary::after{margin-top:10px}
-/* 上方小字：記號　系列（灰字，「、」隔開）・時間・家數；網路討論同記號外框。
+/* 上方小字：記號　分類（灰字，「、」隔開）・時間・家數；網路討論同記號外框。
    「・」「、」接在前一項的尾巴（::after）：換行時只會留在行尾，不會落在行首；記號後面不接「・」 */
 .rw-mt{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 6px;font:600 12.5px/1.5 var(--font-body);color:var(--color-neutral-600)}
 .rw-ty{color:var(--color-neutral-600)}
@@ -24,14 +24,16 @@
 }
 
 /* ── 列記號（rows.js marks；新聞卡頁、記號說明也用）：同一種外框的文字標籤，一個顏色一個意思——
-   緊急／遭利用／更正紅、重要深藍、熱門橘、切身墨色；不放圖示（使用者定案）。角度跟外觀：藍圖直角、地圖 --r-sm、一般 --radius-sm ── */
+   緊急／遭利用／更正紅、重要深藍、熱門橘、切身墨色、形式（論文、專案、長文、播客）虛線框灰字；不放圖示（使用者定案）。
+   角度跟外觀：藍圖直角、地圖 --r-sm、一般 --radius-sm ── */
 .rw-mk{display:inline-block;padding:0 5px;border:1px solid currentColor;font:600 12px/1.55 var(--font-body);letter-spacing:.02em;white-space:nowrap;color:var(--color-neutral-800)}
 .rw-mk.is-alarm{color:var(--color-hot)}
 .rw-mk.is-imp{color:var(--color-accent-700)}
 .rw-mk.is-hot{color:#b45309}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .rw-mk.is-hot{color:#f0a050}}
 :root[data-theme=dark] .rw-mk.is-hot{color:#f0a050}
-.rw-mt>.rw-mk+:not(.rw-mk){margin-left:4px}   /* 記號與後面的系列、時間之間多留一點 */
+.rw-mk.is-form{color:var(--color-neutral-600);border-style:dashed}
+.rw-mt>.rw-mk+:not(.rw-mk){margin-left:4px}   /* 記號與後面的分類、時間之間多留一點 */
 /* 網路討論：同一種外框（墨色），不用黃底與圖示 */
 .rw-online{display:inline-block;padding:0 5px;border:1px solid currentColor;color:var(--color-neutral-800);font:600 12px/1.55 var(--font-body);letter-spacing:.02em}
 /* 標題用內文字型（窄體英數夾在中文裡會黏成一團） */
@@ -58,9 +60,9 @@
 .rw-act{display:inline-flex;align-items:center;min-height:32px;font:600 14px/1.3 var(--font-body);color:var(--color-accent-700)}
 .rw-act:hover{color:var(--color-accent-800);text-decoration:underline}
 :is(.rw-act,.rw-field a):focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
-/* 系列：灰字「系列」＋連結（同 .rw-act），「、」隔開；.rw-sep 用 border 畫，強制色彩模式才不會被拿掉 */
-.rw-sr{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:6px;font:400 13px/1.3 var(--font-body);color:var(--color-neutral-600)}
-.rw-sr-sep{margin-left:-4px}
+/* 分類：灰字「分類」＋連結（同 .rw-act），「、」隔開；.rw-sep 用 border 畫，強制色彩模式才不會被拿掉 */
+.rw-cat{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:6px;font:400 13px/1.3 var(--font-body);color:var(--color-neutral-600)}
+.rw-cat-sep{margin-left:-4px}
 .rw-sep{align-self:center;width:0;height:1.1em;border-left:1px solid var(--color-neutral-300)}
 
 /* 展開區最底下的「收起」：靠右，對齊標題列的箭頭；向上的箭頭 */
@@ -92,5 +94,5 @@
 
 /* 強制色彩：外框改系統文字色；更新句的底色會被拿掉 → 改畫外框（記號本來就有字，不只靠顏色） */
 @media(forced-colors:active){.rw{border-left-color:CanvasText}:is(.rw-mk,.rw-up-k,.rw-online){border-color:CanvasText}.rw-up{border:1px solid CanvasText}}
-/* 觸控：放檔尾才蓋得過前面同權重的 min-height（分類開關的 44px 在 report.css） */
+/* 觸控：放檔尾才蓋得過前面同權重的 min-height（標籤開關的 44px 在 report.css） */
 @media(pointer:coarse){.rw-act,.rw-fold{min-height:44px}.rw-go::after{content:"";position:absolute;inset:0}}

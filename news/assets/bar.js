@@ -1,8 +1,8 @@
-/* 新聞頁報頭共用元件（report.js、series.js、front.js、card.js、story.js、adhoc.js），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。
+/* 新聞頁報頭共用元件（report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。
    1. 圖示（aria-hidden；按鈕名稱靠文字或 aria-label）
    2. 下拉 dropdown()（功能鈕開時為底部面板）
-   3. 元件 seriesMenu（系列設定 cardSeries）、toolbar、navLink、storyLink、roving。
-      工具列組成（樣式摘要 5.1）：左邊「新聞首頁」（連本日焦點），右邊一組「系列｜議題｜版面」
+   3. 元件 categoryMenu（分類設定 categories）、toolbar、navLink、threadLink、roving。
+      工具列組成：左邊「新聞首頁」（連本日焦點），右邊一組「分類｜事件串｜版面」
    4. 工具列凍結：--bar-h、.is-stuck
    5. 手機右下角功能鈕（扇面） */
 (() => {
@@ -16,9 +16,9 @@
     sliders: svg(18, 'M2.5 6H11M15 6h2.5M2.5 14H5M9 14h8.5', '<rect x="11" y="4" width="4" height="4"/><rect x="5" y="12" width="4" height="4"/>'), // 版面；方形旋鈕配藍圖方角
     close: svg(16, 'M5 5l10 10M15 5 5 15'),
     front: svg(18, 'M3 3.5h14v13H3zM6 7.5h8M6 10.5h8M6 13.5h5'), // 新聞首頁（本日焦點）：一張報紙（同網站圖示）
-    // 系列：一排書（兩本直立、一本斜靠），取叢書系列的意思；書脊橫線讓長方形看得出是書
-    series: svg(18, 'M2.5 3.5H6v13H2.5zM2.5 6.5H6M2.5 13.5H6M7.5 5h3v11.5h-3zM7.5 8h3M14.9 16.5 11.2 5.1l2.85-.93 3.71 11.41z'),
-    story: svg(18, 'M8.4 2.5 6.6 17.5M13.4 2.5l-1.8 15M3.5 7.2h14M2.5 12.8h14'), // 議題：#（議題名就是網址的 #），須和其他圖示分得出
+    // 分類：一排書（兩本直立、一本斜靠），書架上分門別類的意思；書脊橫線讓長方形看得出是書
+    category: svg(18, 'M2.5 3.5H6v13H2.5zM2.5 6.5H6M2.5 13.5H6M7.5 5h3v11.5h-3zM7.5 8h3M14.9 16.5 11.2 5.1l2.85-.93 3.71 11.41z'),
+    thread: svg(18, 'M8.4 2.5 6.6 17.5M13.4 2.5l-1.8 15M3.5 7.2h14M2.5 12.8h14'), // 事件串：#（事件串名就是網址的 #），須和其他圖示分得出
     warn: '<svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M10 2.8 18 17H2z" stroke-linejoin="round"/><path d="M10 8v4.2M10 14.2v.1" stroke-linecap="round" stroke-width="1.9"/></svg>',
     fan: svg(20, 'M17 17H3.5A13.5 13.5 0 0 1 17 3.5zM17 17 5.3 10.25M17 17 10.25 5.3'), // 功能鈕：從右下角張開的扇子
     filter: svg(18, 'M2.5 3.5h15l-6 7v6l-3-1.5v-4.5z'),
@@ -108,8 +108,8 @@
     panel.addEventListener('touchcancel', end);
   }
 
-  // 面板貼按鈕右緣展開（系列、版面），超出視窗 → 移回來，左右各留 16px；底部面板不移。
-  // 貼左緣的超出右邊改 margin-left、貼右緣的超出左邊（窄桌機，系列面板比按鈕左邊的空間寬）改 margin-right，另一邊的 margin 對定位沒作用。
+  // 面板貼按鈕右緣展開（分類、版面），超出視窗 → 移回來，左右各留 16px；底部面板不移。
+  // 貼左緣的超出右邊改 margin-left、貼右緣的超出左邊（窄桌機，分類面板比按鈕左邊的空間寬）改 margin-right，另一邊的 margin 對定位沒作用。
   // 用負 margin 不用 translate：translate 前的位置仍算進可捲動範圍，會多出橫向捲動
   function fitIn(panel, sheet) {
     panel.style.marginLeft = '';
@@ -140,7 +140,7 @@
 
   // 按鈕後緊接面板（Tab 直接進入），absolute 跟著按鈕；不用 popover：top layer 要 anchor positioning 才跟得住，Firefox 不支援
   // × 必留（非 modal 面板要看得見關閉鈕）；同時只開一個靠點別顆按鈕＝點外面
-  // onOpen：每次打開時呼叫（系列面板這時才抓近 24 小時張數）
+  // onOpen：每次打開時呼叫（分類面板這時才抓近 24 小時張數）
   function dropdown({ cls, id, title, closeLabel, toggleKids, body, pick, onOpen, toggleCls = 'dd-toggle', wrap = (t) => t }) {
     const toggle = h('button', { type: 'button', class: toggleCls, 'aria-expanded': 'false', 'aria-controls': id }, toggleKids);
     const close = h('button', { type: 'button', class: 'dd-close', 'aria-label': closeLabel, html: ICON.close });
@@ -196,46 +196,60 @@
   // ── 3. 元件 ──
   // 工具列須是 #app 的直接子節點（第 4、5 段靠 :scope > .editions 找）
   const toolbar = (kids) => h('nav', { class: 'editions', 'aria-label': '報頭工具列' }, kids.filter(Boolean));
-  // current＝aria-current：page＝這頁本身，true＝這頁屬於它（議題頁之於議題目錄）
+  // current＝aria-current：page＝這頁本身，true＝這頁屬於它（事件串頁之於事件串目錄）
   const navLink = (text, icon, href, current) => h('a', { class: 'ed-link', href, 'aria-current': current || null }, [
     h('span', { class: 'dd-ico', html: ICON[icon] }), h('span', null, [text]),
   ]);
 
-  // 系列設定：index.json 的 series 全部（{ id, title, short, group }；陣列順序＝views.SERIES＝全站系列順序，同領域的挨在一起）
-  const cardSeries = (index) => (index && Array.isArray(index.series) ? index.series : [])
-    .filter((s) => s && typeof s.id === 'string' && s.id);
-  // 「系列」面板（樣式摘要 5.1）：「新聞卡（近 7 天）」列全部系列頁，照 index.json 的順序（同領域的挨在一起），文字前一條領域色短線。
-  // 連結 ./?t=（新聞卡頁等其他頁面也連得到）；current＝目前的系列代號（目前位置 aria-current=page）。
-  // 一顆下拉不逐一放按鈕：二十多個系列擺不進工具列與扇面。
-  // 每個系列名後接近 24 小時張數（決策 2026-11-26；灰字等寬數字靠右，0 張的變灰但照樣能點）：面板打開時才抓 cards/recent.json
+  // 分類設定：index.json 的 categories 全部（{ id, title, row, topics, summary, zones, … }；陣列順序＝選單順序）
+  const categories = (index) => (index && Array.isArray(index.categories) ? index.categories : [])
+    .filter((c) => c && typeof c.id === 'string' && c.id);
+  // 三排：index.json 的 rows（{ id, title, note, categories }），每排的分類換成上面的設定物件、不認得的代號略過
+  function rowsOf(index) {
+    const byId = new Map(categories(index).map((c) => [c.id, c]));
+    return (index && Array.isArray(index.rows) ? index.rows : []).filter((r) => r && typeof r.id === 'string')
+      .map((r) => ({ ...r, cats: (Array.isArray(r.categories) ? r.categories : []).map((id) => byId.get(id)).filter(Boolean) }))
+      .filter((r) => r.cats.length);
+  }
+  // 排 → 短線色（report.css 的 data-row）：關注一色、世界一色（other）、視角灰線
+  const rowKey = (row) => (row === 'watch' ? 'watch' : row === 'lens' ? 'lens' : 'other');
+  // 「分類」面板：三排，每排標題＋說明，排內是分類頁連結（./?c=<代號>；新聞卡頁等其他頁面也連得到），文字前一條排色短線；
+  // 欄名「新聞卡（近 7 天）・數字是近 24 小時張數」；最下面一行「頁面地圖 ›」（map.html）。
+  // current＝目前的分類代號，或 'map'（地圖頁；目前位置 aria-current=page）。
+  // 每個分類名後接近 24 小時張數（灰字等寬數字靠右，0 張的變灰但照樣能點）：面板打開時才抓 cards/recent.json
   // （超過 COUNT_TTL 再開才重抓；抓不到就不放數字、欄名不加說明，下次打開再試）。
-  // 算法同本日焦點的時間窗（「看全部 N 張」）：不收標重複、舊新聞（late）、封存；新增或 refocus 補充在 24 小時內
+  // 算法同本日焦點的時間窗（「看全部 N 張」）：讀輕量條目 categories 的鍵；不收標重複、舊新聞（late）、封存；新增或 refocus 補充在 24 小時內
+  // categoryCounts(recent.json, 現在的毫秒) → Map(分類代號 → 張數)；頁面地圖每段標題列的「近 24 小時 M 張」也用它（A.bar.categoryCounts）
   const COUNT_TTL = 5 * 60000;
-  function seriesCounts(doc, now) {
+  function categoryCounts(doc, now) {
     const out = new Map();
     (doc && Array.isArray(doc.cards) ? doc.cards : []).forEach((c) => {
-      if (!c || typeof c !== 'object' || c.dup_of || c.late === true || c.archived === true || !Array.isArray(c.series)) return;
+      if (!c || typeof c !== 'object' || c.dup_of || c.late === true || c.archived === true) return;
+      if (!c.categories || typeof c.categories !== 'object' || Array.isArray(c.categories)) return;
       const lu = c.last_update && typeof c.last_update === 'object' ? c.last_update : null;
       const at = Math.max(Date.parse(c.born_at) || 0, lu && lu.refocus === true ? Date.parse(lu.at) || 0 : 0);
       if (now - at > 24 * 3600000) return;
-      new Set(c.series).forEach((s) => out.set(s, (out.get(s) || 0) + 1));
+      Object.keys(c.categories).forEach((id) => out.set(id, (out.get(id) || 0) + 1));
     });
     return out;
   }
-  function seriesMenu(index, current) {
-    const cards = cardSeries(index);
-    if (!cards.length) return null;
-    const nums = new Map(); // 系列代號 → 張數的 <span>
-    const item = (s) => {
-      const n = h('span', { class: 'pd-n sr-n' });
-      nums.set(s.id, n);
+  function categoryMenu(index, current) {
+    const rows = rowsOf(index);
+    if (!rows.length) return null;
+    const nums = new Map(); // 分類代號 → 張數的 <span>
+    const item = (c, row) => {
+      const n = h('span', { class: 'pd-n cm-n' });
+      nums.set(c.id, n);
       return h('a', {
-        class: 'pd-item sr-it', href: `./?t=${encodeURIComponent(s.id)}`, 'data-group': s.group || null, 'aria-current': s.id === current ? 'page' : null,
-      }, [h('span', null, [s.short || s.title || s.id]), n]);
+        class: 'pd-item cm-it', href: `./?c=${encodeURIComponent(c.id)}`, 'data-row': rowKey(row.id), 'aria-current': c.id === current ? 'page' : null,
+      }, [h('span', null, [c.title || c.id]), n]);
     };
-    const ul = h('ul', { class: 'pd-items sr-list', 'aria-labelledby': 'sr-g-cards' }, cards.map((s) => h('li', null, [item(s)])));
-    ul.style.setProperty('--sr-rows', String(Math.ceil(cards.length / 2))); // 兩欄時的列數（report.css）
-    const note = h('span', { class: 'sr-note', hidden: true }, ['・數字是近 24 小時張數']);
+    const block = (r) => h('div', { class: 'cm-row' }, [
+      h('p', { class: 'cm-rh', id: `cm-r-${r.id}` }, [h('span', { class: 'cm-rt' }, [r.title || r.id]), r.note ? h('span', { class: 'cm-rn' }, [r.note]) : null]),
+      h('ul', { class: 'pd-items cm-list', 'aria-labelledby': `cm-r-${r.id}` }, r.cats.map((c) => h('li', null, [item(c, r)]))),
+    ]);
+    const note = h('span', { class: 'cm-note', hidden: true }, ['・數字是近 24 小時張數']);
+    const map = h('a', { class: 'pd-item cm-map', href: 'map.html', 'aria-current': current === 'map' ? 'page' : null }, ['頁面地圖 ›']);
     let got = 0; // 上次抓到的時間
     let busy = false;
     async function count() {
@@ -244,9 +258,9 @@
       try {
         const doc = await A.getJSON('cards/recent.json');
         const now = Date.now();
-        const map = seriesCounts(doc, now);
+        const counts = categoryCounts(doc, now);
         nums.forEach((el, id) => {
-          const k = map.get(id) || 0;
+          const k = counts.get(id) || 0;
           el.replaceChildren(String(k), h('span', { class: 'visually-hidden' }, [' 張']));
           el.parentNode.classList.toggle('is-zero', !k);
         });
@@ -257,19 +271,21 @@
       }
     }
     return dropdown({
-      cls: 'sr', id: 'sr-panel', title: '系列', closeLabel: '關閉系列',
-      toggleKids: [h('span', { class: 'dd-ico', html: ICON.series }), h('span', null, ['系列'])], // 同「版面」：圖示＋文字，不加下拉箭頭（使用者定案）
-      body: [h('div', { class: 'sr-body' }, [
-        h('div', { class: 'sr-col sr-cards' }, [h('p', { class: 'pd-group', id: 'sr-g-cards' }, ['新聞卡（近 7 天）', note]), ul]),
+      cls: 'cm', id: 'cm-panel', title: '分類', closeLabel: '關閉分類',
+      toggleKids: [h('span', { class: 'dd-ico', html: ICON.category }), h('span', null, ['分類'])], // 同「版面」：圖示＋文字，不加下拉箭頭（使用者定案）
+      body: [h('div', { class: 'cm-body' }, [
+        h('p', { class: 'pd-group' }, ['新聞卡（近 7 天）', note]),
+        ...rows.map(block),
+        map,
       ])],
       pick: (panel) => panel.querySelector('.pd-item[aria-current=page]') || panel.querySelector('.pd-item'),
       onOpen: count,
     });
   }
-  // 「議題」→ 議題目錄（story.html）；current 同 navLink。ed-story：工具列右邊一組靠它找位置（report.css）
-  const storyLink = (current) => {
-    const a = navLink('議題', 'story', 'story.html', current);
-    a.classList.add('ed-story');
+  // 「事件串」→ 事件串目錄（thread.html）；current 同 navLink。ed-thread：工具列右邊一組靠它找位置（report.css）
+  const threadLink = (current) => {
+    const a = navLink('事件串', 'thread', 'thread.html', current);
+    a.classList.add('ed-thread');
     return a;
   };
 
@@ -303,7 +319,7 @@
   }
 
   // ── 4. 工具列凍結 ──
-  // --bar-h 給 report.css、front.css、series.css、look-standard.css 讀，.is-stuck 給 report.css。工具列重畫是新元素→監看 #app 重找重量；
+  // --bar-h 給 report.css、front.css、look-standard.css 讀，.is-stuck 給 report.css。工具列重畫是新元素→監看 #app 重找重量；
   // pinned（是否 sticky）在 measure 記下，捲動時免讀樣式
   const root = document.documentElement;
   const app = document.getElementById('app');
@@ -389,7 +405,7 @@
       const p = document.getElementById(id);
       if (p && app.contains(p) && ctrls.has(p)) panels.push({ key: id, label, icon, run: openPanel(id) });
     };
-    panel('sr-panel', '系列', 'series');
+    panel('cm-panel', '分類', 'category');
     if (app.querySelector('.fp-fq .fp-chip')) panels.push({ key: 'fq', label: '過濾', icon: 'filter', run: openFilter });
     panel('vw-panel', '版面', 'sliders');
     panel('fp-panel', '版面', 'sliders');
@@ -400,8 +416,8 @@
     return { panels, links };
   }
 
-  // 0°＝正左、90°＝正上。定案：外圈由下往上系列、過濾（議題目錄才有；本日焦點的系列標籤已拿掉，決策 2026-11-26）、版面；
-  // 內圈由上往下本日焦點、議題
+  // 0°＝正左、90°＝正上。定案：外圈由下往上分類、過濾（事件串目錄才有）、版面；
+  // 內圈由上往下新聞首頁、事件串
   function buildPie(items) {
     const S = FAB_R[2] + 2;
     const P = (r, a) => {
@@ -595,7 +611,7 @@
     fab.anchor.prepend(buildPie(items));
   }
 
-  // 過濾面板（議題目錄 story.js；本日焦點的標籤已拿掉）：照抄頁面上的 .fp-fq .fp-chip（代號 data-type、名稱 .fp-chip-t、則數 .fp-chip-n、aria-pressed）、.fp-fq-clear，
+  // 過濾面板（事件串目錄 thread.js）：照抄頁面上的 .fp-fq .fp-chip（代號 data-type、名稱 .fp-chip-t、則數 .fp-chip-n、aria-pressed）、.fp-fq-clear，
   // 按了代按頁面那顆
   let fq = null;
   const realChips = () => [...document.querySelectorAll('#app .fp-fq .fp-chip')];
@@ -663,7 +679,7 @@
     if (!chips.length) return;
     if (!fq) {
       const clear = h('button', { type: 'button', class: 'fq-clear', hidden: true }, ['清除']);
-      fq = sheetBox({ id: 'fq-panel', cls: 'fq', title: '依系列過濾', closeLabel: '關閉過濾', extra: [clear] });
+      fq = sheetBox({ id: 'fq-panel', cls: 'fq', title: '依分類過濾', closeLabel: '關閉過濾', extra: [clear] });
       fq.clear = clear;
       const { list } = fq;
       list.addEventListener('click', (e) => {
@@ -678,7 +694,7 @@
         syncFilter();
       });
     }
-    // 每次照現在的標籤重列（重畫後系列、則數會變）；--g-c 抄標籤的計算值（front.css 依 data-group 給）
+    // 每次照現在的標籤重列（重畫後分類、則數會變）
     fq.list.replaceChildren(...chips.map((c) => {
       const n = c.querySelector('.fp-chip-n');
       const b = h('button', { type: 'button', class: 'fq-item', 'data-id': chipId(c), 'aria-pressed': 'false' }, [
@@ -686,8 +702,6 @@
         h('span', { class: 'fq-name' }, [chipName(c)]),
         h('span', { class: 'pd-n' }, [n && n.firstChild ? n.firstChild.textContent : '']),
       ]);
-      const color = getComputedStyle(c).getPropertyValue('--g-c').trim();
-      if (color) b.style.setProperty('--g-c', color);
       return h('li', null, [b]);
     }));
     syncFilter();
@@ -697,5 +711,7 @@
   syncFab();
   new MutationObserver(() => syncFab()).observe(root, { attributes: true, attributeFilter: ['data-look'] }); // 換外觀：扇面換形狀
 
-  A.bar = { ICON, dropdown, toolbar, navLink, storyLink, cardSeries, seriesMenu, roving };
+  // categories(index)：分類設定（index 順序）；rowsOf(index)：三排與排內的分類；rowKey(row)：排 → data-row 值；
+  // categoryMenu(index, current)：「分類」下拉；threadLink(current)：「事件串」連結
+  A.bar = { ICON, dropdown, toolbar, navLink, threadLink, categories, rowsOf, rowKey, categoryMenu, categoryCounts, roving };
 })();

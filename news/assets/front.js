@@ -1,14 +1,14 @@
-/* 本日焦點（news/，不帶 t；帶 t 的交給 report.js）：讀 cards/focus.json，取看的當下往回 window_hours（24）小時內的前 limit（10）張新聞卡；
-   一張都沒有時列整份的前 limit 張並標最後更新（設計 §6.8、契約 §9）。不按日期翻頁、不按整點分段：一條清單照 focus.json 的順序
-   （樣式摘要 5.5）；條目是 A.rows 的列表列（頁內展開）。不標「新」（依每台裝置的瀏覽紀錄算，碰到用詞規則）。其他網址參數不認，一律顯示本日焦點。
-   前 limit 張之後接「各系列」速覽：時間窗內每個系列最重要的 3 張（扣掉上面列過的），依領域分塊（決策 2026-11-26）。
+/* 本日焦點（news/，不帶 c；帶 c 的交給 report.js）：讀 cards/focus.json，取看的當下往回 window_hours（24）小時內的前 limit（10）張新聞卡；
+   一張都沒有時列整份的前 limit 張並標最後更新。不按日期翻頁、不按整點分段：一條清單照 focus.json 的順序；
+   條目是 A.rows 的列表列（頁內展開）。不標「新」（依每台裝置的瀏覽紀錄算，碰到用詞規則）。其他網址參數不認，一律顯示本日焦點。
+   前 limit 張之後接「各分類」速覽：照 index.json 的三排分塊，時間窗內每個分類最重要的 3 張（扣掉上面列過的）。
    報頭下有今天的日期與農民曆（A.almanac，almanac.js；lunar.js 開頁就另載，最多等 3 秒，晚到的到了再補上那一塊）。
    頁尾右邊是來源狀態入口（連 sources.html）：focus.json 的 today＋sources-status.json（畫完清單再抓，不擋新聞；抓不到就不放來源那段）。
    依賴 A.bar（bar.js 報頭元件）、A.rows（rows.js 列表列）；A.look、A.almanac 選用（載入失敗就少該功能）。 */
 (() => {
   'use strict';
   const query = new URLSearchParams(location.search);
-  if (query.get('t')) return; // 系列頁（含不認得的代號）由 report.js 負責
+  if (query.get('c')) return; // 分類頁（含不認得的代號）由 report.js 負責
   const A = window.AIR;
   const h = A.h;
   const B = A.bar;
@@ -30,9 +30,9 @@
   applyLook();
   app.classList.add('fp');
 
-  let index = null; // 抓不到＝null，系列名稱退回代號
+  let index = null; // 抓不到＝null：分類名稱退回代號、沒有各分類速覽
   let fpBox = null; // 「版面」下拉（layoutPanel 建一次，每次重畫搬進新工具列）
-  let srBox = null; // 「系列」下拉（index 到了建一次）
+  let cmBox = null; // 「分類」下拉（index 到了建一次）
   const R = A.rows; // 列表列（rows.js）
   const AL = A.almanac || null; // 今天日期與農民曆（almanac.js）
   const almReady = AL ? AL.load() : null; // lunar.js 開頁就開始載
@@ -44,24 +44,11 @@
   const md = (iso) => `${+iso.slice(5, 7)}/${+iso.slice(8, 10)}`; // 2026-11-18 → 11/18
   const dayLabel = (iso) => `${md(iso)}（${weekday(iso)}）`; // → 11/18（三）
 
-  // ── 系列 ──
-  function seriesRank(id) {
-    const order = ((index && index.series) || []).map((s) => s.id);
-    return order.includes(id) ? order.indexOf(id) : order.length;
-  }
-  const bySeries = (a, b) => seriesRank(a) - seriesRank(b) || (a < b ? -1 : a > b ? 1 : 0);
-  // short 一律取 series[].short（不從標題推）；沒有 short → 用標題；不在 index.json 的代號（已刪的舊系列）沒有領域色
-  function seriesMeta(id) {
-    const s = ((index && index.series) || []).find((x) => x.id === id);
-    const title = (s && s.title) || id;
-    return { title, short: (s && s.short) || title, group: (s && s.group) || '' };
-  }
-
   // ── 報頭（bar.js 元件）──
   const TITLE = '本日焦點';
-  // 工具列（樣式摘要 5.1）：新聞首頁（＝這頁，aria-current=page；按鈕叫新聞首頁、頁名仍是本日焦點，使用者定案）　右邊一組：系列｜議題｜版面
+  // 工具列：新聞首頁（＝這頁，aria-current=page；按鈕叫新聞首頁、頁名仍是本日焦點，使用者定案）　右邊一組：分類｜事件串｜版面
   const toolbar = () => B.toolbar([
-    B.navLink('新聞首頁', 'front', './', 'page'), srBox, B.storyLink(null), fpBox,
+    B.navLink('新聞首頁', 'front', './', 'page'), cmBox, B.threadLink(null), fpBox,
   ]);
 
   function show(kids) {
@@ -77,13 +64,13 @@
     document.title = `${TITLE}｜AI Reports`;
   }
 
-  // ── 本日焦點（cards/focus.json；契約 §9；樣式摘要 5.5）──
+  // ── 本日焦點（cards/focus.json）──
   // 卡已由 card_index 排好序（事件分量 → 熱度 → 時間）、擋掉標重複與舊新聞（late）；這裡只依看的當下切時間窗，
   // 一條清單照原順序（不按整點分段：同一個整點的條目會被拆散）
   const FOCUS_PATH = 'cards/focus.json';
   const CARD_RE = /^\d{4}-W\d{2}-\d{4}$/;
   let focus = null; // focus.json
-  let focusKey = ''; // 畫面上的 是否近期｜編號｜各系列挑的卡｜built_at：換了才整頁重畫
+  let focusKey = ''; // 畫面上的 是否近期｜編號｜各分類挑的卡｜built_at：換了才整頁重畫
   const num = (v, d) => (typeof v === 'number' && v > 0 ? v : d);
   const focusAt = (c) => Date.parse(c.focus_at || c.born_at);
   const focusCards = () => (focus && Array.isArray(focus.cards) ? focus.cards : []).filter((c) => c && typeof c === 'object'
@@ -91,7 +78,7 @@
   const windowHours = () => num(focus && focus.window_hours, 24);
   const limit = () => Math.floor(num(focus && focus.limit, 10));
   // → { cards, recent, plan }：時間窗內的前 limit 張；一張都沒有 → 整份的前 limit 張、recent=false、沒有速覽。
-  // plan＝各系列速覽要列的（見 plan()）。比現在晚（裝置時鐘慢）也算在窗內
+  // plan＝各分類速覽要列的（見 plan()）。比現在晚（裝置時鐘慢）也算在窗內
   function pickFocus(now) {
     const all = focusCards();
     const inWindow = all.filter((c) => now - focusAt(c) <= windowHours() * 3600000);
@@ -99,11 +86,11 @@
     const cards = inWindow.slice(0, limit());
     return { cards, recent: true, plan: plan(inWindow, new Set(cards.map((c) => c.id))) };
   }
-  // 前 limit 張、各系列挑的卡（與那個系列有沒有卡）換了才整頁重畫；只有「看全部 N 張」的 N 變了就地改（tickFocus），
+  // 前 limit 張、各分類挑的卡（與那個分類有沒有卡）換了才整頁重畫；只有「看全部 N 張」的 N 變了就地改（tickFocus），
   // 窗內每滑出一張卡就整頁重畫會讓畫面跳動
   const keyOf = (picked) => [
     picked.recent, picked.cards.map((c) => c.id).join(),
-    (picked.plan || []).map((p) => (p.n ? p.pick.map((c) => c.id).join('+') || '0' : '-')).join('/'),
+    (picked.plan || []).flatMap((r) => r.secs).map((p) => (p.n ? p.pick.map((c) => c.id).join('+') || '0' : '-')).join('/'),
     (focus && focus.built_at) || '',
   ].join('|');
 
@@ -118,7 +105,7 @@
   let srcDoc; // sources-status.json；undefined＝還沒抓、null＝抓不到或格式不對
   const count = (v) => (Number.isInteger(v) && v >= 0 ? v : 0);
   function srcEntry(now) {
-    const t = focus.today;
+    const t = focus.today || {};
     const doc = srcDoc && Array.isArray(srcDoc.units) ? srcDoc : null;
     const sep = () => h('span', { class: 'fp-src-sep', 'aria-hidden': 'true' }, ['｜']);
     const fresh = t.date === today();
@@ -188,7 +175,6 @@
     const x = taipei(ms);
     return `${x.slice(0, 4) === today().slice(0, 4) ? '' : `${x.slice(0, 4)}/`}${dayLabel(x.slice(0, 10))}${x.slice(11, 16)}`;
   }
-  const seriesOf = (c) => [...new Set((Array.isArray(c.series) ? c.series : []).filter((s) => typeof s === 'string' && s))].sort(bySeries);
   // 每則標多久前（focus_at；滑過看完整時間）；data-ago：每分鐘更新
   const agoTime = (c, now) => {
     const ms = focusAt(c);
@@ -197,85 +183,65 @@
     return el;
   };
 
-  // 一張新聞卡＝列表列（rows.js）：本頁不屬於哪個系列，上方小字與展開後的「系列」列全部；每列一樣，沒有頭條樣式。
+  // 一張新聞卡＝列表列（rows.js）：本頁不屬於哪個分類，上方小字與展開後的「分類」列全部；每列一樣，沒有頭條樣式。
   // omit：清單全是事件分量高時不標「重要」（每張都有就沒有區別；記號說明裡註明）
-  const cardRow = (c, now, omit) => R.row({ ...c, series: seriesOf(c) }, {
-    meta: seriesMeta, time: agoTime(c, now), tag: 'li', omit,
-  });
+  const cardRow = (c, now, omit) => R.row(c, { time: agoTime(c, now), tag: 'li', omit });
 
-  // ── 各系列速覽（決策 2026-11-26）：前 limit 張之後，index.json 的系列順序、依領域分塊，每個系列最重要的 PER 張 ──
-  // 挑卡＝那個系列頁選「重要」時的前幾張：鄉民依社群熱度（只收有熱度的）、資安先依急迫性、財經先台灣（台灣關聯直接）、
-  // 遊戲開發先網頁遊戲開發類（views.web_dev），其餘照本日焦點的順序（focus.json 已依事件分量 → 熱度 → 時間排好）。全頁不重複：上面列過的不再列
+  // ── 各分類速覽：前 limit 張之後，照 index.json 的三排分塊（排名當塊標題），塊內每個分類最重要的 PER 張 ──
+  // 挑卡＝時間窗內輕量條目 categories 有這個分類的卡，照 rows.js byImportance（事件分量 → 熱度名次 → 時間）。全頁不重複：上面列過的不再列
   const PER = 3;
-  const urgency = (c) => ({ 高: 0, 中: 1, 低: 2 }[c.urgency] ?? 3);
-  const community = (c) => {
-    const m = c.heat && c.heat.community && typeof c.heat.community === 'object' ? c.heat.community : {};
-    return ['hn', 'ptt', 'v2ex'].reduce((t, k) => t + (typeof m[k] === 'number' && m[k] > 0 ? m[k] : 0), 0);
-  };
-  const webDev = (c) => {
-    const t = Array.isArray(c.topic_all) ? c.topic_all : Array.isArray(c.topic) ? c.topic : [];
-    return t.includes('網頁遊戲') || (t.includes('遊戲') && t.includes('開發與開源'));
-  };
-  function seriesOrder(id, list) {
-    const at = new Map(list.map((c, i) => [c, i]));
-    const base = (a, b) => at.get(a) - at.get(b);
-    if (id === 'social') return list.filter((c) => community(c) > 0).sort((a, b) => community(b) - community(a) || base(a, b));
-    if (id === 'security') return [...list].sort((a, b) => urgency(a) - urgency(b) || base(a, b));
-    if (id === 'finance') return [...list].sort((a, b) => (b.taiwan === '直接') - (a.taiwan === '直接') || base(a, b));
-    if (id === 'game_dev') return [...list].sort((a, b) => webDev(b) - webDev(a) || base(a, b));
-    return list;
-  }
-  // pool：時間窗內的卡（focus.json 的順序）；used：上面已列的編號（會加進這裡挑的）→ [{ s: 系列, n: 窗內張數, pick: 要列的卡 }]；
-  // 沒有系列設定或窗內沒有卡 → null
+  const has = (c, id) => Boolean(c.categories && typeof c.categories === 'object' && !Array.isArray(c.categories)
+    && Object.prototype.hasOwnProperty.call(c.categories, id));
+  // pool：時間窗內的卡；used：上面已列的編號（會加進這裡挑的）→ [{ r: 排, secs: [{ cat, n: 窗內張數, pick: 要列的卡 }] }]；
+  // 沒有分類設定或窗內沒有卡 → null
   function plan(pool, used) {
-    const series = B.cardSeries(index);
-    if (!pool.length || !series.length) return null;
-    return series.map((s) => {
-      const all = pool.filter((c) => Array.isArray(c.series) && c.series.includes(s.id));
-      const pick = all.length ? seriesOrder(s.id, all).filter((c) => !used.has(c.id)).slice(0, PER) : [];
-      pick.forEach((c) => used.add(c.id));
-      return { s, n: all.length, pick };
-    });
+    const rows = B.rowsOf(index);
+    if (!pool.length || !rows.length) return null;
+    const imp = R.byImportance();
+    return rows.map((r) => ({
+      r,
+      secs: r.cats.map((cat) => {
+        const all = pool.filter((c) => has(c, cat.id));
+        const pick = all.filter((c) => !used.has(c.id)).sort(imp).slice(0, PER);
+        pick.forEach((c) => used.add(c.id));
+        return { cat, n: all.length, pick };
+      }),
+    }));
   }
   const seeAll = (n) => `看全部 ${n} 張`;
-  const noneLine = (ps) => `近 ${windowHours()} 小時沒有新卡：${ps.map((p) => p.s.short || p.s.title || p.s.id).join('、')}`;
+  const nameOf = (cat) => cat.title || cat.id;
   function overview(ps, now) {
     if (!ps) return null;
-    const blocks = []; // [{ group, secs }]：同領域挨在一起（index.json 的順序）
-    ps.filter((p) => p.n).forEach(({ s, n, pick }) => {
-      // 同系列頁：上方小字不列這段的系列、左緣色線用這段的領域色
-      const rows = pick.map((c) => {
-        const el = R.row({ ...c, series: seriesOf(c) }, { meta: seriesMeta, page: s.id, time: agoTime(c, now), tag: 'li' });
-        if (el) el.dataset.group = s.group || '';
-        return el;
-      }).filter(Boolean);
-      const hid = `fp-s-${s.id}`;
-      const sec = h('section', { class: 'fp-sec', 'aria-labelledby': hid, 'data-group': s.group || null, 'data-s': s.id }, [
-        // 段標題黏在工具列下方；整條連到系列頁（N＝時間窗內這個系列的張數）
-        h('h3', { class: 'fp-sec-h', id: hid }, [h('a', { class: 'fp-sec-a', href: `./?t=${encodeURIComponent(s.id)}` }, [
-          h('span', { class: 'fp-sec-t' }, [s.short || s.title || s.id]), h('span', { class: 'fp-sec-n' }, [seeAll(n)]),
-        ])]),
-        rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個系列近 ${windowHours()} 小時的卡都在上面。`]),
+    const block = ({ r, secs }) => {
+      const hid = `fp-r-${r.id}`;
+      const empty = secs.filter((p) => !p.n);
+      return h('section', { class: 'fp-row', 'data-row': B.rowKey(r.id), 'aria-labelledby': hid }, [
+        h('h3', { class: 'fp-row-h', id: hid }, [r.title || r.id]),
+        ...secs.filter((p) => p.n).map(({ cat, n, pick }) => {
+          // 同分類頁：上方小字不列這段的分類
+          const rows = pick.map((c) => R.row(c, { page: cat.id, time: agoTime(c, now), tag: 'li' })).filter(Boolean);
+          const sid = `fp-s-${cat.id}`;
+          return h('section', { class: 'fp-sec', 'aria-labelledby': sid, 'data-c': cat.id }, [
+            // 段標題黏在工具列下方；整條連到分類頁（N＝時間窗內這個分類的張數）
+            h('h4', { class: 'fp-sec-h', id: sid }, [h('a', { class: 'fp-sec-a', href: `./?c=${encodeURIComponent(cat.id)}` }, [
+              h('span', { class: 'fp-sec-t' }, [nameOf(cat)]), h('span', { class: 'fp-sec-n' }, [seeAll(n)]),
+            ])]),
+            rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個分類近 ${windowHours()} 小時的卡都在上面。`]),
+          ]);
+        }),
+        empty.length ? h('p', { class: 'fp-map-empty' }, [`近 ${windowHours()} 小時沒有新卡：${empty.map((p) => nameOf(p.cat)).join('、')}`]) : null,
       ]);
-      const last = blocks[blocks.length - 1];
-      if (last && last.group === (s.group || '')) last.secs.push(sec);
-      else blocks.push({ group: s.group || '', secs: [sec] });
-    });
-    const empty = ps.filter((p) => !p.n);
-    // 每個領域一塊（上方細線＋較大間距）；兩個以上系列的領域才寫領域名（只有一個系列的，名稱跟系列一樣，不重複）
+    };
     return h('section', { class: 'fp-map', 'aria-labelledby': 'fp-map-h' }, [
-      h('h2', { class: 'fp-map-h', id: 'fp-map-h' }, ['各系列']),
-      h('p', { class: 'fp-map-sub' }, [`近 ${windowHours()} 小時，每個系列最重要的 ${PER} 張；上面列過的不重列。`]),
-      ...blocks.map((b) => h('div', { class: 'fp-dom', 'data-group': b.group || null }, [
-        b.secs.length > 1 && b.group ? h('p', { class: 'fp-dom-h' }, [b.group]) : null, ...b.secs,
-      ])),
-      empty.length ? h('p', { class: 'fp-map-empty' }, [noneLine(empty)]) : null,
+      h('h2', { class: 'fp-map-h', id: 'fp-map-h' }, ['各分類']),
+      h('p', { class: 'fp-map-sub' }, [`近 ${windowHours()} 小時，每個分類最重要的 ${PER} 張；上面列過的不重列。`]),
+      ...ps.map(block),
     ]);
   }
   // 列的卡沒變、只有張數變了：就地改「看全部 N 張」（N 變 0 的會換鍵、整頁重畫）
   function syncCounts(ps) {
-    (ps || []).forEach((p) => {
-      const el = app.querySelector(`.fp-sec[data-s="${CSS.escape(p.s.id)}"] .fp-sec-n`);
+    (ps || []).flatMap((r) => r.secs).forEach((p) => {
+      const el = app.querySelector(`.fp-sec[data-c="${CSS.escape(p.cat.id)}"] .fp-sec-n`);
       if (el && el.textContent !== seeAll(p.n)) el.textContent = seeAll(p.n);
     });
   }
@@ -358,7 +324,8 @@
     const almWait = almReady ? Promise.race([almReady, new Promise((r) => { setTimeout(r, 3000); })]) : null;
     const [idx, doc] = await Promise.allSettled([A.getJSON('index.json'), A.getJSON(FOCUS_PATH), almWait]);
     index = idx.status === 'fulfilled' && idx.value && typeof idx.value === 'object' ? idx.value : null;
-    srBox = B.seriesMenu(index, null);
+    R.setIndex(index);
+    cmBox = B.categoryMenu(index, null);
     if (doc.status !== 'fulfilled' || !doc.value || typeof doc.value !== 'object') {
       const why = doc.status === 'fulfilled' || doc.reason instanceof SyntaxError ? '資料格式不對' : doc.reason.message;
       problem(`${TITLE}載入失敗（${why}），重新整理再試一次。`);
@@ -395,7 +362,7 @@
   document.addEventListener('visibilitychange', refresh);
   window.addEventListener('pageshow', (e) => { if (e.persisted) refresh(); });
 
-  // ── 「版面」下拉：外觀＋配色；沿用 report.css 的 .dd-*／.vw-*，id 用 fp-* ──
+  // ── 「版面」下拉：外觀＋配色；用 report.css 的 .dd-*／.vw-*，id 用 fp-* ──
   // 換外觀只換 data-look（樣式全在 CSS）；view transition 淡入淡出（減少動態由 report.css 取消）
   function setLook(v) {
     look = v;

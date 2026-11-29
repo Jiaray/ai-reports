@@ -1,5 +1,5 @@
 /* 暫時頁（adhoc.js）樣式。規則對象只限 .ah／.ah-*（可加 :root[data-theme]、[data-look] 前綴），不對 :root、html 本身設值。
-   日段（黏頂標題、張數）沿用 series.css 的 .sp-sec／.sp-dh／.sp-n／.sp-list；條目是 rows.js 的不展開列（rows.css .rw.is-link）。 */
+   條目是 rows.js 的不展開列（rows.css .rw.is-link）。分段：報頭、日段、沒有卡與找不到、外觀：地圖、外觀：一般、觸控與強制色彩 */
 
 /* ── 報頭：大標題下一行「臨時查詢・M/D HH:MM 查詢・N 張」，再一行灰底說明 ── */
 .ah-title:focus{outline:0}
@@ -7,6 +7,13 @@
 .ah-sub{margin:0 0 var(--space-2);font:500 15px/1.5 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
 .ah-note{margin:0 0 var(--space-3);padding:7px var(--space-3);background:var(--color-neutral-200);font:400 13.5px/1.6 var(--font-body);color:var(--color-neutral-800)}
 .ah{margin-top:var(--space-2)}
+
+/* ── 日段：段標題黏在工具列下方（--bar-h，bar.js 量），右邊張數 ── */
+.ah-day{margin-top:var(--space-6)}
+.ah-day:first-child{margin-top:var(--space-4)}
+.ah-dh{position:sticky;top:var(--bar-h,0px);z-index:2;display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);margin:0 0 var(--space-1);padding:7px 0 6px;background:var(--color-bg);border-bottom:1px solid var(--color-divider);font:600 15px/1.3 var(--font-heading);letter-spacing:.04em;color:var(--color-neutral-700)}
+.ah-n{flex:none;font:500 13px/1.3 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
+.ah-list{margin:0;padding:0;list-style:none}
 
 /* ── 沒有卡、找不到 ── */
 .ah-empty,.ah-miss{margin:var(--space-6) 0 0;font:400 16px/1.8 var(--font-body);color:var(--color-neutral-800)}
@@ -17,7 +24,11 @@
 /* ── 外觀：地圖、一般 ── */
 [data-look=atlas] .ah-sub{margin-top:var(--space-2);font-family:var(--font-body)}
 [data-look=atlas] .ah-note{border-radius:var(--r-sm)}
+[data-look=atlas] .ah-dh{font-family:var(--font-body);letter-spacing:.02em}
+[data-look=atlas] .ah-n{font-family:var(--font-num)}
 [data-look=standard] .ah-sub{font:400 var(--fs-meta)/1.5 var(--font-sans);letter-spacing:0;color:var(--text-3)}
+[data-look=standard] .ah-dh{padding:10px 0 8px;border-bottom:2px solid var(--text);font:700 15px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-head)}
+[data-look=standard] .ah-n{font:400 13px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-3)}
 [data-look=standard] .ah-note{border-radius:var(--radius-sm);background:var(--hover-bg);font:400 13.5px/1.6 var(--font-sans);color:var(--text-2)}
 [data-look=standard] :is(.ah-empty,.ah-miss){font-family:var(--font-sans);color:var(--text)}
 [data-look=standard] .ah-back{color:var(--link)}

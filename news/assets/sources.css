@@ -1,6 +1,6 @@
 /* 新聞來源狀態頁（sources.js）樣式。規則對象只限 .sx／.sx-*（可加 :root[data-theme]、[data-look] 前綴），不對 :root、html 本身設值。
    報頭、工具列、頁尾 .foot 在 site.css／report.css；黃色提示借 report.css 的 .stale（快進板凳的黃也用它的 --stale-fg、--stale-tint）；
-   領域色 --g-c 由 report.css 依 data-group 給。分段：報頭、狀態標記、篩選列、圖例、區標題、表格（緊湊：一個來源一行）、長條、手機、
+   排色 --row-c 由 report.css 依 data-row 給。分段：報頭、狀態標記、篩選列、圖例、區標題、表格（緊湊：一個來源一行）、長條、手機、
    還沒產生、外觀：地圖、外觀：一般、觸控與強制色彩 */
 
 /* ── 報頭：大標題下一行「最後一輪 M/D HH:MM・近 24 小時 N 輪・N 個抓取單位」 ── */
@@ -33,11 +33,11 @@
 .sx-key-read{background:var(--color-accent-300)}
 .sx-key-used{background:var(--color-accent-700)}
 
-/* ── 區標題：同系列頁日段的字（領域色短線），右邊「N 個・讀 N・收 N」；下面接表頭粗線，不另畫線 ── */
+/* ── 區標題：關注、世界、視角前一條排色短線（同分類面板；共用、板凳、待檢、停用沒有 data-row，不畫），右邊「N 個・讀 N・收 N」；下面接表頭粗線，不另畫線 ── */
 .sx-sec{margin-top:var(--space-4)}
 .sx-sh{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);margin:0;padding:4px 0 3px;font:600 15px/1.3 var(--font-heading);letter-spacing:.04em;color:var(--color-text)}
 .sx-sh-t{display:inline-flex;align-items:center;gap:8px}
-.sx-sh-t::before{content:"";flex:none;width:4px;height:1em;background:var(--g-c,var(--color-neutral-600))}
+.sx-sec[data-row] .sx-sh-t::before{content:"";flex:none;width:4px;height:1em;background:var(--row-c)}
 .sx-sh-n{flex:none;font:500 13px/1.3 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
 
 /* ── 表格（緊湊，使用者定案）：一個來源一行約 22px；固定欄寬，放不下的截掉（完整原因在 title） ── */
@@ -97,9 +97,9 @@ a.sx-url:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:
 [data-look=atlas] .sx-fb{border-radius:var(--r-sm)}
 [data-look=atlas] :is(.sx-bar-track,.sx-bar-read,.sx-bar-used,.sx-key){border-radius:3px}
 
-/* ── 外觀：一般（系統字、不用領域色、選中用 --text 實心） ── */
+/* ── 外觀：一般（系統字、不用排色短線、選中用 --text 實心） ── */
 [data-look=standard] .sx-sub{font:400 var(--fs-meta)/1.5 var(--font-sans);letter-spacing:0;color:var(--text-3)}
-[data-look=standard] .sx-sh-t::before{display:none}
+[data-look=standard] .sx-sec[data-row] .sx-sh-t::before{display:none}
 [data-look=standard] .sx-sh{font-family:var(--font-sans);letter-spacing:0}
 [data-look=standard] .sx-fb{border-radius:var(--radius-sm);font-family:var(--font-sans)}
 [data-look=standard] .sx-fb[aria-pressed=true]{background:var(--text);border-color:var(--text);color:var(--surface)}

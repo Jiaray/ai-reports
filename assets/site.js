@@ -1,4 +1,4 @@
-/* 全站共用（window.AIR）：配色、期別短寫、getJSON、h()、首頁配色三鈕；回到頂端自動裝上。 */
+/* 全站共用（window.AIR）：配色、getJSON、h()、首頁配色三鈕；回到頂端自動裝上。 */
 (function () {
   'use strict';
   var KEY = 'air-theme';
@@ -49,14 +49,6 @@
     }
   });
 
-  // 期別短寫：11/18、第 47 週、11 月
-  function fmtShort(period, cadence) {
-    var m;
-    if (cadence === 'weekly' && (m = /^(\d{4})-W(\d{2})$/.exec(period))) return '第 ' + (+m[2]) + ' 週';
-    if (cadence === 'monthly' && (m = /^(\d{4})-(\d{2})$/.exec(period))) return (+m[2]) + ' 月';
-    m = /^\d{4}-(\d{2})-(\d{2})$/.exec(period || '');
-    return m ? (+m[1]) + '/' + (+m[2]) : String(period || '');
-  }
   function getJSON(url) {
     return fetch(url, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -138,7 +130,7 @@
   backToTop();
 
   window.AIR = {
-    h: h, getJSON: getJSON, fmtShort: fmtShort, themeSwitch: themeSwitch,
+    h: h, getJSON: getJSON, themeSwitch: themeSwitch,
     THEMES: THEMES, getTheme: readTheme, setTheme: setTheme, themeLabel: themeLabel,
   };
 })();

@@ -1,9 +1,11 @@
-/* 新聞卡列表列（本日焦點、系列頁、議題頁共用；暫時頁用不展開的 link()），掛 AIR.rows（介面見檔尾）。依賴 AIR.h、AIR.getJSON；A.facets、A.bar 選用。
-   一列＝<details class="peek">：summary 是左緣領域色線、上方小字（系列・時間・家數）、標題、（補充或更正）更新句（每列一樣，沒有頭條樣式），
+/* 新聞卡列表列（本日焦點、分類頁、事件串頁共用；暫時頁用不展開的 link()），掛 AIR.rows（介面見檔尾）。依賴 AIR.h、AIR.getJSON；A.tags 選用。
+   一列＝<details class="peek">：summary 是左緣色線、上方小字（分類・時間・家數）、標題、（補充或更正）更新句（每列一樣，沒有頭條樣式），
    右邊箭頭來自 report.css 的 .peek；點開在頁內展開，標題不是連結（summary 裡不放連結、不放標題元素）。
-   收合時只用輕量條目（契約 §9）；第一次展開才抓那張卡的檔（決策 D-030），畫摘要、AI 解讀、領域欄位，
-   最後一列「開新聞卡｜系列 X、Y｜分類 ▾」（樣式摘要 5.3、5.4），展開區最底下一顆「收起」。抓不到只在展開區顯示一行錯誤，收起再點開重抓。
-   上方小字最前面是列記號（marks：緊急／遭利用、重要、熱門、切身），頁尾前的記號說明用 legend()。
+   收合時只用輕量條目；第一次展開才抓那張卡的檔，畫摘要、AI 解讀、領域欄位，
+   最後一列「開新聞卡｜分類 X、Y｜標籤 ▾」，展開區最底下一顆「收起」。抓不到只在展開區顯示一行錯誤，收起再點開重抓。
+   分類名與色線讀 index.json：各頁拿到後呼叫一次 setIndex(index)（沒呼叫＝分類寫代號、沒有色線）。
+   左緣色線兩色：主要主題（topic 第一個）所在的分類屬「關注」排＝關注色，其他＝其他色（data-row，report.css 給 --row-c）。
+   上方小字最前面是列記號（marks：緊急／遭利用、重要、熱門、切身、形式），頁尾前的記號說明用 legend()。
    樣式在 rows.css（.rw／.rw-*）。 */
 (() => {
   'use strict';
@@ -47,11 +49,11 @@
     const thisYear = new Date(Date.now() + TAIPEI_MS).getUTCFullYear();
     return `${y === thisYear ? '' : `${y}/`}${t.getUTCMonth() + 1}/${t.getUTCDate()}（${WEEK[t.getUTCDay()]}）${hm(iso)}`;
   }
-  // 上方小字的時間：寫法由頁面決定（本日焦點多久前、系列頁時刻、議題頁日期，樣式摘要 5.6）
+  // 上方小字的時間：寫法由頁面決定（本日焦點多久前、分類頁時刻、事件串頁日期）
   const time = (iso, text, title) => h('time', { class: 'rw-tm', datetime: iso, title: title || null }, [text]);
 
-  // ── 列表頁共用（系列頁；議題頁、暫時頁也用）：事件時間、台北日曆日、日段標題、同一天內的順序 ──
-  // 事件時間（樣式摘要 5.2）：索引的 event_at（card_index 照契約 §9 算好，late 用最早報導）
+  // ── 列表頁共用（分類頁；事件串頁、暫時頁也用）：事件時間、台北日曆日、天的標題、同一天內的順序 ──
+  // 事件時間：索引的 event_at（card_index 算好，late 用最早報導）
   const eventAt = (c) => str(c && c.event_at);
   // 台北日曆日 YYYY-MM-DD（解析不出來給 ''）；today() 是看的當下
   const dayOf = (iso) => {
@@ -64,7 +66,7 @@
     d.setUTCDate(d.getUTCDate() + n);
     return d.toISOString().slice(0, 10);
   }
-  // 日段標題：「今天 11/25（三）」「昨天 11/24（二）」，再往前「11/23（一）」；不是今年加年份
+  // 天的標題：「今天 11/25（三）」「昨天 11/24（二）」，再往前「11/23（一）」；不是今年加年份
   function dayLabel(key) {
     const d = new Date(`${key}T00:00:00Z`);
     if (Number.isNaN(d.getTime())) return '';
@@ -76,7 +78,7 @@
   // 高、中、低 → 0、1、2，沒標 3（事件分量、急迫性共用）
   const LEVEL = new Map([['高', 0], ['中', 1], ['低', 2]]);
   const level = (v) => (LEVEL.has(v) ? LEVEL.get(v) : 3);
-  // 同一天內（設計 §6.7、契約 §9 1.16）：事件分量 → heat_rank 小的在前（沒有排後）→ 時間新到舊。at(c) 給比時間用的時刻（預設事件時間）
+  // 重要程度：事件分量 → heat_rank 小的在前（沒有排後）→ 時間新到舊。at(c) 給比時間用的時刻（預設事件時間）
   const heatRank = (c) => (typeof c.heat_rank === 'number' && Number.isFinite(c.heat_rank) ? c.heat_rank : 2);
   const msOf = (iso) => {
     const ms = Date.parse(iso);
@@ -207,9 +209,9 @@
   // 機構、人物套別名表（同 card.js；讀不到照原樣），第一次展開才抓
   let aliasDoc = null;
   const aliases = () => aliasDoc || (aliasDoc = A.getJSON('aliases.json').catch(() => null));
-  function aliased(facets, table) {
-    if (!facets || typeof facets !== 'object' || !table) return facets;
-    const out = { ...facets };
+  function aliased(extra, table) {
+    if (!extra || typeof extra !== 'object' || !table) return extra;
+    const out = { ...extra };
     ['org', 'person'].forEach((k) => {
       const map = table[k] && typeof table[k] === 'object' ? table[k] : null;
       if (map && Array.isArray(out[k])) out[k] = [...new Set(out[k].map((v) => (typeof map[v] === 'string' ? map[v] : v)))];
@@ -217,13 +219,13 @@
     return out;
   }
 
-  // ── 列記號（決策 2026-11-26 閱讀體驗改版）：一個顏色一個意思、同一種外框的文字標籤（不放圖示），放在上方小字最前面，
-  //    順序固定：緊急／遭利用（紅）→ 重要（深藍）→ 熱門（橘）→ 切身（墨色）。新聞卡頁「系列・事件時間」那一行前面也用這一組。
+  // ── 列記號：一個顏色一個意思、同一種外框的文字標籤（不放圖示），放在上方小字最前面，
+  //    順序固定：緊急／遭利用（紅）→ 重要（深藍）→ 熱門（橘）→ 切身（墨色）→ 形式（虛線框灰字）。新聞卡頁「分類・事件時間」那一行前面也用這一組。
   //    重要＝事件分量高；緊急＝急迫性高（標了遭利用就不另標緊急）；切身＝讀者關聯高；遭利用＝exploited；
   //    熱門＝heat_rank ≤ HOT.rank（媒體報導量在近期前 5%），或社群熱度任一平台過門檻。門檻集中在 HOT，之後要調或改由 card_index 算都改這裡。
-  //    卡檔的 facets 是陣列（["高"]），輕量條目是字串：兩種都收 ──
+  //    形式＝論文、開源專案（寫「專案」）、長文、播客；新聞不標。讀輕量條目的字串（urgency、weight、relevance、form） ──
   const HOT = { rank: 0.05, community: [['hn', 'HN', '分', 300], ['ptt', 'PTT', '推', 100], ['v2ex', 'V2EX', '回覆', 50]] };
-  const one = (v) => (Array.isArray(v) ? v[0] : v);
+  const FORM = new Map([['論文', '論文'], ['開源專案', '專案'], ['長文', '長文'], ['播客', '播客']]);
   const fmt = (n) => n.toLocaleString('zh-TW');
   // 熱門的原因（title 用）；不熱門回 []
   function hotWhy(c) {
@@ -246,45 +248,71 @@
     ['imp', 'is-imp', '重要', '事件分量高：有傷亡、政策或法律實質改變、明顯的市場影響。'],
     ['hot', 'is-hot', '熱門', `媒體報導量在近期前 ${Math.round(HOT.rank * 100)}%，或社群熱度過門檻（${HOT.community.map(([, name, unit, min]) => `${name} ${min} ${unit}`).join('、')}）。滑過記號看原因。`],
     ['rel', 'is-rel', '切身', '跟台灣讀者、開發者、遊戲業、博奕業關係密切。'],
+    ['form', 'is-form', '論文', '形式不是新聞：論文、專案（開源專案）、長文、播客。'],
   ];
   const MARK = new Map(MARKS.map((m) => [m[0], m]));
-  const markEl = (k, title) => h('span', { class: `rw-mk ${MARK.get(k)[1]}`, title: title || null }, [MARK.get(k)[2]]);
+  const markEl = (k, title, text) => h('span', { class: `rw-mk ${MARK.get(k)[1]}`, title: title || null }, [text || MARK.get(k)[2]]);
   // c 的記號節點（照固定順序）；omit：不標的鍵（本日焦點前幾張都是分量高時不標 'imp'）
   function marks(c, omit) {
     if (!c || typeof c !== 'object') return [];
     const skip = new Set([].concat(omit || []));
     const out = [];
-    const add = (k, yes, title) => { if (yes && !skip.has(k)) out.push(markEl(k, title)); };
+    const add = (k, yes, title, text) => { if (yes && !skip.has(k)) out.push(markEl(k, title, text)); };
     const exp = c.exploited === true;
     add('exp', exp, '漏洞已遭實際攻擊利用');
-    add('urg', !exp && one(c.urgency) === '高', '急迫性高：要馬上動作');
-    add('imp', one(c.weight) === '高', '事件分量高：有傷亡、政策或法律實質改變、明顯的市場影響');
+    add('urg', !exp && c.urgency === '高', '急迫性高：要馬上動作');
+    add('imp', c.weight === '高', '事件分量高：有傷亡、政策或法律實質改變、明顯的市場影響');
     const why = hotWhy(c);
     add('hot', why.length > 0, `熱門：${why.join('；')}`);
-    add('rel', one(c.relevance) === '高', '讀者關聯高：跟台灣讀者、開發者、遊戲業、博奕業關係密切');
+    add('rel', c.relevance === '高', '讀者關聯高：跟台灣讀者、開發者、遊戲業、博奕業關係密切');
+    add('form', FORM.has(c.form), `形式：${c.form}`, FORM.get(c.form));
     return out;
   }
 
+  // ── 分類與色線（index.json；setIndex 由各頁拿到 index.json 後呼叫一次）──
+  // cats：分類代號 → { title, row }（index 順序）；topicRow：主題 → 排代號（categories[].topics，視角三頁沒有主題）
+  let cats = new Map();
+  let topicRow = new Map();
+  function setIndex(index) {
+    cats = new Map();
+    topicRow = new Map();
+    list(index && index.categories).forEach((x) => {
+      if (!x || !str(x.id)) return;
+      cats.set(x.id, { title: str(x.title) || x.id, row: str(x.row) });
+      list(x.topics).forEach((t) => { if (str(t) && !topicRow.has(t)) topicRow.set(t, str(x.row)); });
+    });
+  }
+  const catName = (id) => (cats.has(id) ? cats.get(id).title : id);
+  // 這張卡在哪些分類頁（輕量條目的 categories 的鍵，照 index 的順序；不在 index 的排最後）
+  function catIds(c) {
+    const own = c && c.categories && typeof c.categories === 'object' && !Array.isArray(c.categories) ? Object.keys(c.categories) : [];
+    const order = [...cats.keys()];
+    const rank = (id) => (order.includes(id) ? order.indexOf(id) : order.length);
+    return own.filter((id) => str(id)).sort((a, b) => rank(a) - rank(b));
+  }
+  // 色線：主要主題在「關注」排 → watch，其他排 → other；沒有主題或不認得 → null（色線用分隔線色）
+  function lineOf(c) {
+    const main = c && Array.isArray(c.topic) ? c.topic[0] : '';
+    if (!topicRow.has(main)) return null;
+    return topicRow.get(main) === 'watch' ? 'watch' : 'other';
+  }
+
   // ── 一列 ──
-  // c：輕量條目（契約 §9）。o：
-  //   meta(id) → { short, group }：系列短名與領域（頁面從 index.json 給）
-  //   page：這頁本身的系列代號（字串或陣列）：上方小字、最後一列都不列（本日焦點不給，全部都列）
-  //   time：上方小字的時間節點（用 time() 做）；series:false＝上方小字不列系列（議題頁）
-  //   extra：上方小字接在家數後的字串（鄉民頁的平台熱度「85 推」）
+  // c：輕量條目。o：
+  //   page：這頁本身的分類代號（字串或陣列）：上方小字、最後一列都不列（本日焦點不給，全部都列）
+  //   time：上方小字的時間節點（用 time() 做）；cats:false＝上方小字不列分類（事件串頁）
+  //   extra：上方小字接在家數後的字串（社群頁的平台熱度「85 推」）
   //   omit：不標的記號鍵（見 marks）
-  //   known：頁面上已寫的字（議題頁的議題路徑「上層 › 子議題」），展開後的分類不重列
+  //   known：頁面上已寫的字（事件串頁的事件串路徑「上層 › 子事件串」），展開後的標籤不重列
   //   tag：外層元素（預設 article；放進 <ol> 時給 li）；id
-  // 回傳外層元素（data-id＝編號、data-fq＝系列代號空白分隔，給頁面過濾）；編號不對或沒有標題回 null
-  const seriesIds = (c) => [...new Set(list(c.series).filter((s) => typeof s === 'string' && s))];
-  const metaOf = (o) => o.meta || ((id) => ({ short: id, group: '' }));
-  // 上方小字：記號・這頁以外的系列（灰字；領域色只留在左緣線）・時間・家數・頁面加的字・網路討論（row、link 共用）。
+  // 回傳外層元素（data-id＝編號、data-fq＝分類代號空白分隔，給頁面過濾；data-row＝色線）；編號不對或沒有標題回 null
+  // 上方小字：記號・這頁以外的分類（灰字）・時間・家數・頁面加的字・網路討論（row、link 共用）。
   // 「・」「、」由 rows.css 接在前一項後面（換行時不會落在行首）
   function topLine(c, o, others, tag) {
-    const meta = metaOf(o);
     const outlets = c.heat && Number.isInteger(c.heat.outlets) && c.heat.outlets > 0 ? c.heat.outlets : 0;
     return h(tag, { class: 'rw-mt' }, [
       ...marks(c, o.omit),
-      ...(o.series === false ? [] : others.map((s) => h('span', { class: 'rw-ty', 'data-group': meta(s).group || null }, [meta(s).short || s]))),
+      ...(o.cats === false ? [] : others.map((s) => h('span', { class: 'rw-ty' }, [catName(s)]))),
       o.time || null,
       outlets ? h('span', { class: 'rw-n' }, [`${outlets} 家`]) : null,
       ...list(o.extra).filter((x) => str(x)).map((x) => h('span', { class: 'rw-n' }, [x])),
@@ -303,15 +331,13 @@
     ]) : null;
   }
   const outer = (c, o, all, cls, kids) => h(o.tag || 'article', {
-    class: cls, id: o.id || null, 'data-id': c.id,
-    'data-group': (all.length && metaOf(o)(all[0]).group) || null, 'data-fq': all.join(' '), // 沒有系列＝沒有領域色（色線用分隔線色）
+    class: cls, id: o.id || null, 'data-id': c.id, 'data-row': lineOf(c), 'data-fq': all.join(' '),
   }, kids);
 
   function row(c, o = {}) {
     if (!c || typeof c !== 'object' || !cardPath(c.id) || !str(c.title)) return null;
-    const meta = metaOf(o);
     const page = new Set([].concat(o.page || []));
-    const all = seriesIds(c);
+    const all = catIds(c);
     const others = all.filter((s) => !page.has(s));
     const top = topLine(c, o, others, 'span');
     const upd = updLine(c);
@@ -321,21 +347,20 @@
       body,
     ]);
 
-    const names = others.map((s) => meta(s).short || s);
-    // 最後一列：開新聞卡｜系列（每個連到系列頁；不列本頁的系列）｜分類 ▾（卡檔到了才有）
+    // 最後一列：開新聞卡｜分類（每個連到分類頁；不列本頁的分類）｜標籤 ▾（卡檔到了才有）
     function acts(fx) {
       const links = others.flatMap((s, i) => [
-        i ? h('span', { class: 'rw-sr-sep' }, ['、']) : null,
-        h('a', { class: 'rw-act', href: `./?t=${encodeURIComponent(s)}` }, [meta(s).short || s]),
+        i ? h('span', { class: 'rw-cat-sep' }, ['、']) : null,
+        h('a', { class: 'rw-act', href: `./?c=${encodeURIComponent(s)}` }, [catName(s)]),
       ]).filter(Boolean);
       return h('div', { class: 'rw-acts' }, [
         h('a', { class: 'rw-act', href: `card.html#${c.id}` }, ['開新聞卡']),
-        links.length ? h('span', { class: 'rw-sr' }, [h('span', { class: 'rw-lab' }, ['系列']), ...links]) : null,
+        links.length ? h('span', { class: 'rw-cat' }, [h('span', { class: 'rw-lab' }, ['分類']), ...links]) : null,
         fx ? h('span', { class: 'rw-sep', 'aria-hidden': 'true' }) : null,
         fx ? fx.toggle : null,
       ]);
     }
-    // 展開區底部「收起」（決策 2026-11-26）：收起後焦點回標題列；標題已捲出畫面（被工具列或黏頂的段標題蓋住）時，
+    // 展開區底部「收起」：收起後焦點回標題列；標題已捲出畫面（被工具列或黏頂的段標題蓋住）時，
     // 把這一列捲回它們下方。桌機、手機一樣
     function fold() {
       const b = h('button', { type: 'button', class: 'rw-fold' }, ['收起']);
@@ -345,7 +370,7 @@
         sum.focus({ preventScroll: true });
         const bar = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bar-h')) || 0;
         const sec = el.closest('section');
-        const head = sec && sec.querySelector(':scope > :is(h2, h3)');
+        const head = sec && sec.querySelector(':scope > :is(h2, h3, h4)');
         const stuck = head && getComputedStyle(head).position === 'sticky' ? head.getBoundingClientRect().height : 0;
         const top = el.getBoundingClientRect().top;
         if (top < bar + stuck) window.scrollBy(0, top - bar - stuck - 4);
@@ -357,11 +382,10 @@
       state = 'loading';
       body.replaceChildren(h('p', { class: 'rw-wait' }, ['載入中…']));
       try {
-        const [card, table] = await Promise.all([fetchCard(c), aliases(), A.facets ? A.facets.load() : null]);
-        const facets = aliased(card.facets, table);
-        // 分類：系列名已在這一列、頁面上已寫的字（known）→ 不重列；議題連到議題頁
-        const fx = A.facets && facets ? A.facets.parts(facets, {
-          title: str(card.title), types: [...names, ...list(o.known).filter((x) => str(x))], links: true,
+        const [card, table] = await Promise.all([fetchCard(c), aliases(), A.tags ? A.tags.load() : null]);
+        // 標籤：這張卡的分類名、頁面上已寫的字（known）→ 不重列；事件串連到事件串頁
+        const fx = A.tags ? A.tags.parts({ tags: card.tags, extra: aliased(card.extra, table) }, {
+          title: str(card.title), skip: [...all.map(catName), ...list(o.known).filter((x) => str(x))], links: true,
         }) : null;
         body.replaceChildren(...[
           prose('row-sum', str(card.summary_html)), dive(str(card.dive_html)), fields(card), acts(fx), fx ? fx.panel : null, fold(),
@@ -379,26 +403,26 @@
     return el;
   }
 
-  // 不在頁內展開的一列（暫時頁，樣式摘要第 10 節）：上方小字、標題（連到新聞卡頁）、更新句、一句話（不截斷）。
-  // o 同 row() 的 meta、page、time、series、extra、tag、id；觸控時整列都可點（rows.css 撐開連結）
+  // 不在頁內展開的一列（暫時頁）：上方小字、標題（連到新聞卡頁）、更新句、一句話（不截斷）。
+  // o 同 row() 的 page、time、cats、extra、tag、id；觸控時整列都可點（rows.css 撐開連結）
   function link(c, o = {}) {
     if (!c || typeof c !== 'object' || !cardPath(c.id) || !str(c.title)) return null;
     const page = new Set([].concat(o.page || []));
-    const all = seriesIds(c);
+    const all = catIds(c);
     const top = topLine(c, o, all.filter((s) => !page.has(s)), 'div');
     return outer(c, o, all, 'rw is-link', [
-      top.firstChild ? top : null, // 沒有記號、系列也沒有時間就不留空行
+      top.firstChild ? top : null, // 沒有記號、分類也沒有時間就不留空行
       h('a', { class: 'rw-title rw-go', href: `card.html#${c.id}` }, [c.title, h('span', { class: 'rw-go-ar', 'aria-hidden': 'true' }, [' →'])]),
       updLine(c),
       str(c.line) ? h('p', { class: 'rw-line' }, [c.line]) : null,
     ]);
   }
 
-  // ── 記號說明（每頁最下方、頁尾前；本日焦點、系列頁、議題頁、暫時頁、新聞卡頁；來源狀態頁不放）──
+  // ── 記號說明（每頁最下方、頁尾前；本日焦點、分類頁、事件串頁、暫時頁、新聞卡頁；來源狀態頁不放）──
   // 樣本用同一個元件，每個一句定義。o：
-  //   cards：false＝只列五個記號（新聞卡頁：更新、更正、網路討論在頁上另有寫法）
-  //   line：false＝不寫左緣色線那句（議題頁、新聞卡頁沒有色線；一般外觀由 look-standard.css 藏）
-  //   after：記號後面接什麼（預設「系列、時間、報導家數」）
+  //   cards：false＝只列六個記號（新聞卡頁：更新、更正、網路討論在頁上另有寫法）
+  //   line：false＝不寫左緣色線那句（事件串頁、新聞卡頁沒有色線；一般外觀由 look-standard.css 藏）
+  //   after：記號後面接什麼（預設「分類、時間、報導家數」）
   //   front：本日焦點前幾張不標重要時的張數（0＝沒有這句）
   function legend(o = {}) {
     const upd = (fix) => h('span', { class: `rw-up${fix ? ' is-fix' : ''}` }, [h('span', { class: 'rw-up-k' }, [fix ? '更正 HH:MM' : '更新 HH:MM'])]);
@@ -414,14 +438,18 @@
       h('h2', { class: 'rw-lg-h', id: 'rw-lg-h' }, ['記號說明']),
       h('dl', { class: 'rw-lg-list' }, items.flatMap(([k, v]) => [h('dt', null, [k]), h('dd', null, [v])])),
       h('p', { class: 'rw-lg-note' }, [
-        o.line === false ? null : h('span', { class: 'rw-lg-line' }, ['左邊的色線是新聞所屬的領域；']),
-        `${o.line === false ? '' : '上方小字裡的'}記號順序固定：緊急或遭利用、重要、熱門、切身，之後才是${o.after || '系列、時間、報導家數'}。`,
+        o.line === false ? null : h('span', { class: 'rw-lg-line' }, ['左邊的色線：綠色是「關注」的題材，藍色是其他題材。']),
+        `${o.line === false ? '' : '上方小字裡的'}記號順序固定：緊急或遭利用、重要、熱門、切身、形式，之後才是${o.after || '分類、時間、報導家數'}。`,
       ]),
     ]);
   }
 
   // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。cardPath(id)：編號 → 卡檔路徑。
-  // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（系列頁 series.js、暫時頁 adhoc.js 同一套）
+  // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（分類頁 category.js、暫時頁 adhoc.js 同一套）
   // marks(c, omit)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
-  A.rows = { row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend };
+  // setIndex(index)：讀 index.json 的分類（名稱、色線）；catName(id)、catIds(c)、lineOf(c)：分類名、卡的分類代號、色線（watch／other／null）
+  A.rows = {
+    row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,
+    setIndex, catName, catIds, lineOf,
+  };
 })();

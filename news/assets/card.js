@@ -1,9 +1,10 @@
 /* 新聞卡頁（news/card.html#<編號>）：讀 cards/<Y>/W<ww>/<NNNN>.json 畫一張新聞卡；hashchange 換卡重畫。
-   由上而下（樣式摘要第 6 節）：特殊狀態 → 系列・事件時間 → 標題 → 跳轉標籤 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 議題區塊 → 來源 → 分類 → 編號。
-   系列與事件時間取那張卡的輕量條目（週索引，沒有再找 recent.json；契約 §9）；議題區塊讀 cards/story-index.json，
-   同議題其他卡的標題與時間依編號讀週索引（每份只讀一次）。
-   依賴 A.bar、A.rows（*_html 淨化與分段、編號、列記號，全站一份）；A.facets、A.look 選用。
-   跳轉標籤用按鈕捲動、不用 #錨點（網址的 # 是編號，改了會觸發換卡）。樣式在 card.css（.cd-*）；內文沿用 .row-sum、.row-dive、.dive-label。 */
+   由上而下：特殊狀態 → 記號　分類・事件時間 → 標題 → 跳轉標籤 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 事件串區塊 → 來源 →
+   基本標籤（直接列）＋「其他標籤」（加值標籤，收合）→ 記號說明 → 編號。
+   分類與事件時間取那張卡的輕量條目（週索引，沒有再找 recent.json）；標重複的卡條目的 categories 是空的，不列分類、照常打得開。
+   事件串區塊讀卡上的 tags.thread（套 threads.json）與 cards/thread-index.json，同一條事件串其他卡的標題與時間依編號讀週索引（每份只讀一次）。
+   依賴 A.bar、A.rows（*_html 淨化與分段、編號、列記號、分類名，全站一份）；A.tags、A.look 選用。
+   跳轉標籤用按鈕捲動、不用 #錨點（網址的 # 是編號，改了會觸發換卡）。樣式在 card.css（.cd-*）；內文用 report.css 的 .row-sum、.row-dive、.dive-label，標籤用 .tg-*。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -16,7 +17,7 @@
   const DAY_MS = 86400000;
   const LIFE_DAYS = 7; // 契約 CARD_LIFE_DAYS：新增滿 7 天封存
   const SRC_FIRST = 5; // 來源先列幾家，其餘收合
-  const TL_SIDE = 2; // 議題區塊只列這張前後各幾張
+  const TL_SIDE = 2; // 事件串區塊只列這張前後各幾張
   // 資料裡的值拿來查表一律用 Map（物件查 toString、constructor 會撞到原型）。媒體類不標
   const KIND = new Map([['official', '官方'], ['community', '社群'], ['aggregator', '彙整']]);
   const str = (v) => (typeof v === 'string' ? v : '');
@@ -41,7 +42,7 @@
     try { return decodeURIComponent(location.hash.slice(1)).trim(); } catch (e) { return ''; }
   }
 
-  // ── 時間（台北；樣式摘要 5.6：新聞卡頁寫 M/D（週）HH:MM，不寫多久前）──
+  // ── 時間（台北；新聞卡頁寫 M/D（週）HH:MM，不寫多久前）──
   const pad = (n) => String(n).padStart(2, '0');
   const taipei = (iso) => {
     const ms = typeof iso === 'string' ? Date.parse(iso) : NaN;
@@ -61,7 +62,7 @@
 
   const isWeb = (u) => typeof u === 'string' && /^https?:\/\//i.test(u); // 外部連結只收 http(s)
 
-  // ── 資料：index.json（系列短名、領域）、別名表；索引每份只抓一次（失敗不留，下次換卡重抓）──
+  // ── 資料：index.json（分類名、排）、別名表；索引每份只抓一次（失敗不留，下次換卡重抓）──
   const indexDoc = A.getJSON('index.json').catch(() => null);
   const aliasDoc = A.getJSON('aliases.json').catch(() => null);
   const docs = new Map();
@@ -79,13 +80,13 @@
   async function entryOf(id) {
     return findIn(await once(weekPath(id)), id) || findIn(await once('cards/recent.json'), id);
   }
-  // 事件時間（樣式摘要 5.2）：輕量條目的 event_at；讀不到條目（週索引、recent.json 抓不到）就照契約 §9 自己算（late 用最早報導）
+  // 事件時間：輕量條目的 event_at；讀不到條目（週索引、recent.json 抓不到）就照同一個規則自己算（late 用最早報導）
   const eventAt = (card, e) => str(e && e.event_at) || (card.late === true && str(card.first_reported_at)) || str(card.born_at);
 
-  // 機構、人物套別名表（aliases.json；卡檔原文不改，讀不到照原樣）
-  function aliased(facets, table) {
-    if (!facets || typeof facets !== 'object' || !table) return facets;
-    const out = { ...facets };
+  // 加值標籤的機構、人物套別名表（aliases.json；卡檔原文不改，讀不到照原樣）
+  function aliased(extra, table) {
+    if (!extra || typeof extra !== 'object' || !table) return extra;
+    const out = { ...extra };
     ['org', 'person'].forEach((k) => {
       const map = table[k] && typeof table[k] === 'object' ? table[k] : null;
       if (map && Array.isArray(out[k])) out[k] = [...new Set(out[k].map((v) => (typeof map[v] === 'string' ? map[v] : v)))];
@@ -93,13 +94,13 @@
     return out;
   }
 
-  // ── 報頭工具列（bar.js；樣式摘要 5.1）：新聞首頁（連本日焦點）　右邊一組：系列｜議題｜版面；新聞卡頁不標 aria-current ──
+  // ── 報頭工具列（bar.js）：新聞首頁（連本日焦點）　右邊一組：分類｜事件串｜版面；新聞卡頁不標 aria-current ──
   let vwBox = null;
-  let srBox; // 「系列」下拉：index 到了建一次（undefined＝還沒建）
+  let cmBox; // 「分類」下拉：index 到了建一次（undefined＝還沒建）
   const toolbar = () => B.toolbar([
     B.navLink('新聞首頁', 'front', './', null),
-    srBox,
-    B.storyLink(null),
+    cmBox,
+    B.threadLink(null),
     vwBox,
   ]);
 
@@ -147,16 +148,16 @@
     });
   }
 
-  // ── 議題 ──
-  const storyHref = (name) => `story.html#${encodeURIComponent(name)}`;
-  // 套議題對照表後的路徑陣列 [上層…, 子議題]。facets.js 載入失敗（A.facets 不在）→ 照原名、不套對照表
-  function storyPaths(card) {
-    const raw = list(card.facets && card.facets.story).filter((v) => typeof v === 'string' && v.trim());
-    return A.facets ? A.facets.storyPaths(raw) : [...new Set(raw)].map((n) => [n]);
+  // ── 事件串 ──
+  const threadHref = (name) => `thread.html#${encodeURIComponent(name)}`;
+  // 卡上的事件串（tags.thread）套 threads.json 後的路徑陣列 [上層…, 子事件串]。tags.js 載入失敗（A.tags 不在）→ 照原名、不套對照表
+  function threadPaths(card) {
+    const raw = list(card.tags && card.tags.thread).filter((v) => typeof v === 'string' && v.trim());
+    return A.tags ? A.tags.threadPaths(raw) : [...new Set(raw)].map((n) => [n]);
   }
-  // 每條路徑選一層放議題區塊（樣式摘要 6-9）：最具體那層；那層除了這張沒有別張就往上，到頂都沒有就不放。
-  // 路徑頂端在 story-index 還有 parent 時接著往上（facets.js 缺時路徑只有一段）。同名只放一次。回傳 [{ name, story, path }]
-  function storyPicks(card, paths, byName) {
+  // 每條路徑選一層放事件串區塊：最具體那層；那層除了這張沒有別張就往上，到頂都沒有就不放。
+  // 路徑頂端在 thread-index 還有 parent 時接著往上（tags.js 缺時路徑只有一段）。同名只放一次。回傳 [{ name, thread, path }]
+  function threadPicks(card, paths, byName) {
     const out = [];
     paths.forEach((path) => {
       const chain = [...path].reverse();
@@ -165,17 +166,17 @@
         const up = s && str(s.parent);
         if (i === chain.length - 1 && up && !chain.includes(up)) chain.push(up);
         if (s && list(s.cards).some((id) => id !== card.id)) {
-          if (!out.some((o) => o.name === chain[i])) out.push({ name: chain[i], story: s, path });
+          if (!out.some((o) => o.name === chain[i])) out.push({ name: chain[i], thread: s, path });
           return;
         }
       }
     });
     return out;
   }
-  // 同議題的卡依事件時間排、只取這張前後各 TL_SIDE 張。story-index 依新增時間排（事件時間只有 late 卡不同），
-  // 只讀這張前後幾張所在的週索引：議題再長也只抓兩三份。讀不到的卡不列
-  async function timeline(card, story, ev) {
-    const ids = list(story.cards).filter((id) => cardPath(id));
+  // 同一條事件串的卡依事件時間排、只取這張前後各 TL_SIDE 張。thread-index 依新增時間排（事件時間只有 late 卡不同），
+  // 只讀這張前後幾張所在的週索引：事件串再長也只抓兩三份。讀不到的卡不列
+  async function timeline(card, thread, ev) {
+    const ids = list(thread.cards).filter((id) => cardPath(id));
     let at = ids.indexOf(card.id);
     if (at < 0) { // 索引還沒收這張：當它排在最後
       ids.push(card.id);
@@ -195,13 +196,13 @@
     return items.slice(Math.max(0, p - TL_SIDE), p + TL_SIDE + 1);
   }
   let uid = 0;
-  function storyBox(pick, items) {
-    const id = `cd-st-${++uid}`;
-    return h('section', { class: 'cd-box cd-story', 'aria-labelledby': id }, [
+  function threadBox(pick, items) {
+    const id = `cd-th-${++uid}`;
+    return h('section', { class: 'cd-box cd-thread', 'aria-labelledby': id }, [
       h('div', { class: 'cd-box-h' }, [
-        h('h2', { class: 'cd-box-t', id }, [`議題　〈${pick.name}〉`]),
-        h('a', { class: 'cd-box-a', href: storyHref(pick.name) }, [
-          '看整個議題', h('span', { class: 'visually-hidden' }, [`〈${pick.name}〉`]), h('span', { 'aria-hidden': 'true' }, [' →']),
+        h('h2', { class: 'cd-box-t', id }, [`事件串　〈${pick.name}〉`]),
+        h('a', { class: 'cd-box-a', href: threadHref(pick.name) }, [
+          '看整條事件串', h('span', { class: 'visually-hidden' }, [`〈${pick.name}〉`]), h('span', { 'aria-hidden': 'true' }, [' →']),
         ]),
       ]),
       h('ol', { class: 'cd-tl', role: 'list' }, items.map((x) => h('li', { class: `cd-tl-it${x.here ? ' is-here' : ''}`, 'aria-current': x.here ? 'page' : null }, [
@@ -228,24 +229,24 @@
     if (card.archived === true) {
       const on = archivedOn(card);
       const day = on == null ? null : h('time', { datetime: new Date(on).toISOString() }, [md(new Date(on + TAIPEI_MS))]);
-      const names = ctx.archiveStories;
+      const names = ctx.archiveThreads;
       flag('cd-arch', [
         '已封存', ...(day ? ['（', day, '）'] : []),
-        ...(names.length ? ['：之後的發展看議題', ...names.flatMap((n, i) => [i ? '、' : null, h('a', { href: storyHref(n) }, [`〈${n}〉`])])] : []),
+        ...(names.length ? ['：之後的發展看事件串', ...names.flatMap((n, i) => [i ? '、' : null, h('a', { href: threadHref(n) }, [`〈${n}〉`])])] : []),
       ]);
     }
     if (ctx.dup) flag('cd-dup', ['這件事已併入另一張新聞卡：', h('a', { href: `card.html#${ctx.dup}` }, [`〈${ctx.dupTitle || ctx.dup}〉`])]);
     if (card.online_only === true) flag('cd-online', [h('span', { class: 'cd-flag-ico', html: B.ICON.warn }), '網路討論，未經媒體證實']);
     return out;
   }
-  // 記號（rows.js marks，同列表列：緊急／遭利用、重要、熱門、切身）　系列（領域色、連到系列頁）・事件時間。
-  // 記號讀輕量條目（有 heat_rank、exploited）；沒有條目用卡檔的 facets 與 heat
-  function metaLine(series, ev, card, entry) {
-    const f = card.facets && typeof card.facets === 'object' ? card.facets : {};
-    const mk = R.marks({ weight: f.weight, urgency: f.urgency, relevance: f.relevance, heat: card.heat, ...(entry || {}) });
-    const kids = series.flatMap((s, i) => [
+  // 記號（rows.js marks，同列表列：緊急／遭利用、重要、熱門、切身、形式）　分類（排色、連到分類頁）・事件時間。
+  // 記號讀輕量條目（有 heat_rank、exploited）；沒有條目用卡檔的 tags 與 heat
+  function metaLine(cats, ev, card, entry) {
+    const tg = card.tags && typeof card.tags === 'object' ? card.tags : {};
+    const mk = R.marks({ weight: tg.weight, urgency: tg.urgency, relevance: tg.relevance, form: tg.form, heat: card.heat, ...(entry || {}) });
+    const kids = cats.flatMap((c, i) => [
       i ? h('span', { class: 'cd-sep' }, ['、']) : null,
-      h('a', { class: 'cd-ty', href: `./?t=${encodeURIComponent(s.id)}`, 'data-group': s.group || null }, [s.short]),
+      h('a', { class: 'cd-ty', href: `./?c=${encodeURIComponent(c.id)}`, 'data-row': c.row }, [c.title]),
     ]).filter(Boolean);
     const t = stamp(ev, mdw, 'cd-tm');
     if (t && kids.length) kids.push(h('span', { class: 'cd-sep', 'aria-hidden': 'true' }, ['・']));
@@ -353,51 +354,63 @@
     ]);
   }
 
+  // 這張卡在哪些分類頁：輕量條目 categories 的鍵（照 index 順序）→ { id, title, row }（row＝排色 data-row）
+  function catsOf(entry, index) {
+    const rowOf = new Map(B.categories(index).map((c) => [c.id, B.rowKey(c.row)]));
+    return R.catIds(entry).map((id) => ({ id, title: R.catName(id), row: rowOf.get(id) || null }));
+  }
+  // 標籤：基本標籤直接列（小標「基本標籤」），加值標籤收進「其他標籤」開關。頁上已寫的分類名、事件串（區塊或封存提示）、
+  // 來源媒體不重列（tags.js 去重；兩組共用 seen，加值不重列基本列過的字）。沒有 A.tags 或兩組都沒有可列的 → null
+  function tagsBox(card, ctx, cats, shown) {
+    if (!A.tags) return null;
+    const c = {
+      title: card.title,
+      src: list(card.sources).map((s) => s && (str(s.family) || str(s.name))).join('、'),
+      links: true,
+    };
+    c.seen = A.tags.seen({ skip: [...cats.map((x) => x.title), ...shown.map((p) => p.join(' › '))] });
+    const basic = A.tags.basic(card, c);
+    const fx = A.tags.fold('其他標籤', [A.tags.extra({ extra: aliased(card.extra, ctx.aliases) }, c)]);
+    if (!basic && !fx) return null;
+    return h('section', { class: 'cd-tags', 'aria-labelledby': basic ? 'cd-tags-t' : null, 'aria-label': basic ? null : '其他標籤' }, [
+      basic ? h('h2', { class: 'tg-sec-h', id: 'cd-tags-t' }, ['基本標籤']) : null,
+      basic,
+      fx ? A.tags.bar(fx.toggle) : null,
+      fx ? fx.panel : null,
+    ]);
+  }
+
   // ── 一張卡 ──
-  // ctx：entry（輕量條目或 null）、meta（index.json）、dup、dupTitle、aliases、paths（議題路徑）、picks＋lines（議題區塊）
+  // ctx：entry（輕量條目或 null）、index（index.json）、dup、dupTitle、aliases、paths（事件串路徑）、picks＋lines（事件串區塊）
   function cardPage(card, ctx) {
     const ev = eventAt(card, ctx.entry);
-    const info = new Map(list(ctx.meta && ctx.meta.series).filter((s) => s && typeof s.id === 'string').map((s) => [s.id, s]));
-    const series = [...new Set(list(ctx.entry && ctx.entry.series).filter((s) => typeof s === 'string' && s))]
-      .map((id) => {
-        const s = info.get(id) || {};
-        return { id, short: str(s.short) || str(s.title) || id, group: str(s.group) };
-      });
-    // 封存提示的議題：有區塊用區塊那層，沒有用各路徑最具體那層
-    const archiveStories = ctx.picks.length ? ctx.picks.map((p) => p.name) : ctx.paths.map((p) => p[p.length - 1]);
+    const cats = catsOf(ctx.entry, ctx.index);
+    // 封存提示的事件串：有區塊用區塊那層，沒有用各路徑最具體那層
+    const archiveThreads = ctx.picks.length ? ctx.picks.map((p) => p.name) : ctx.paths.map((p) => p[p.length - 1]);
     const log = adds(card);
     const src = sourcesBox(card, ev);
     const outlets = card.heat && Number.isInteger(card.heat.outlets) && card.heat.outlets > 0 ? card.heat.outlets : 0;
     const head = h('header', { class: 'masthead cd-head' }, [
-      ...flags(card, { ...ctx, archiveStories }),
-      metaLine(series, ev, card, ctx.entry),
+      ...flags(card, { ...ctx, archiveThreads }),
+      metaLine(cats, ev, card, ctx.entry),
       h('h1', { class: 'cd-title', tabindex: '-1' }, [card.title]),
       jumps([
         { label: '更新', name: '更新：跳到最新一段補充', cls: 'is-up', el: log.latest },
         { label: outlets ? `${outlets} 家報導` : '來源', name: outlets ? `${outlets} 家報導：跳到來源` : '跳到來源', el: src },
       ]),
     ]);
-    // 分類（facets.js）：系列名、區塊或封存提示已寫的議題、來源媒體 → 不重列（〈不重複〉）
-    const facets = aliased(card.facets, ctx.aliases);
+    // 頁上已寫的事件串（區塊、封存提示）；標籤裡其餘的事件串連到事件串頁（只有一張卡、沒有區塊的事件串從這裡點進去）
     const shown = ctx.picks.length ? ctx.picks.map((p) => p.path) : (card.archived === true ? ctx.paths : []);
-    // 分類裡的議題連到議題頁（只有一張卡、沒有議題區塊的議題從這裡點進去）
-    const fx = A.facets && facets ? A.facets.parts(facets, {
-      title: card.title,
-      types: [...series.map((s) => s.short), ...shown.map((p) => p.join(' › '))],
-      src: list(card.sources).map((s) => s && (str(s.family) || str(s.name))).join('、'),
-      links: true,
-    }) : null;
     const main = h('main', { id: 'main', class: 'cd' }, [
       prose('row-sum', str(card.summary_html)),
       log.el,
       dive(str(card.dive_html)),
       fields(card),
-      ...ctx.picks.map((p, i) => storyBox(p, ctx.lines[i])),
+      ...ctx.picks.map((p, i) => threadBox(p, ctx.lines[i])),
       src,
-      fx ? A.facets.bar(fx.toggle) : null,
-      fx ? fx.panel : null,
-      // 記號說明：只列五個記號（更新、更正、網路討論在這頁另有寫法）；沒有左緣色線，記號後面接系列與事件時間
-      R.legend({ cards: false, line: false, after: '系列與事件時間' }),
+      tagsBox(card, ctx, cats, shown),
+      // 記號說明：只列記號（更新、更正、網路討論在這頁另有寫法）；沒有左緣色線，記號後面接分類與事件時間
+      R.legend({ cards: false, line: false, after: '分類與事件時間' }),
       h('footer', { class: 'cd-foot' }, ['編號 ', h('span', { class: 'cd-id' }, [card.id])]),
     ].filter(Boolean));
     return [toolbar(), head, main];
@@ -445,8 +458,11 @@
     const my = ++ticket;
     const id = hashId();
     const path = cardPath(id);
-    const meta = await indexDoc;
-    if (srBox === undefined) srBox = B.seriesMenu(meta, null);
+    const index = await indexDoc;
+    if (cmBox === undefined) {
+      R.setIndex(index);
+      cmBox = B.categoryMenu(index, null);
+    }
     if (!path) {
       if (my === ticket) show(missing(''), '找不到這張新聞卡', moved);
       return;
@@ -465,24 +481,24 @@
       if (my === ticket) show(missing(id), '找不到這張新聞卡', moved);
       return;
     }
-    // 議題對照表、別名表、原卡標題、輕量條目、議題索引並行抓，畫前等它們（讀不到照原樣、少那一塊）。
-    // 標了重複的卡不放議題區塊（story-index 不收它；頁面只導向原卡）
+    // 事件串對照表、別名表、原卡標題、輕量條目、事件串索引並行抓，畫前等它們（讀不到照原樣、少那一塊）。
+    // 標了重複的卡不放事件串區塊（thread-index 不收它；頁面只導向原卡）
     const dup = str(card.dup_of) && str(card.dup_of) !== id && cardPath(card.dup_of) ? card.dup_of : '';
-    const [, aliases, dupDoc, entry, storyDoc] = await Promise.all([
-      A.facets ? A.facets.load() : null,
+    const [, aliases, dupDoc, entry, threadDoc] = await Promise.all([
+      A.tags ? A.tags.load() : null,
       aliasDoc,
       dup ? A.getJSON(cardPath(dup)).catch(() => null) : null,
       entryOf(id),
-      str(card.dup_of) ? null : once('cards/story-index.json'),
+      str(card.dup_of) ? null : once('cards/thread-index.json'),
     ]);
     if (my !== ticket) return;
-    const paths = storyPaths(card);
-    const byName = new Map(list(storyDoc && storyDoc.stories).filter((s) => s && typeof s.name === 'string').map((s) => [s.name, s]));
-    const picks = str(card.dup_of) ? [] : storyPicks(card, paths, byName);
-    const lines = await Promise.all(picks.map((p) => timeline(card, p.story, eventAt(card, entry))));
+    const paths = threadPaths(card);
+    const byName = new Map(list(threadDoc && threadDoc.threads).filter((s) => s && typeof s.name === 'string').map((s) => [s.name, s]));
+    const picks = str(card.dup_of) ? [] : threadPicks(card, paths, byName);
+    const lines = await Promise.all(picks.map((p) => timeline(card, p.thread, eventAt(card, entry))));
     if (my !== ticket) return;
     const dupTitle = dupDoc && dupDoc.id === dup ? str(dupDoc.title) : '';
-    show(cardPage(card, { entry, meta, dup, dupTitle, aliases, paths, picks, lines }), card.title, moved);
+    show(cardPage(card, { entry, index, dup, dupTitle, aliases, paths, picks, lines }), card.title, moved);
   }
 
   // 畫頁出錯：換成錯誤畫面（不能停在「載入中…」或留著上一張）；已有較晚的請求就不蓋掉它

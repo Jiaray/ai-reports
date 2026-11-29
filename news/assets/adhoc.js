@@ -1,10 +1,9 @@
-/* 暫時頁（news/adhoc.html#<slug>；樣式摘要第 10 節）：讀 adhoc/<slug>.json（一次臨時查詢的結果）；不進任何選單、面板或目錄，只用網址開。
-   報頭：查詢主題（title）、「臨時查詢・M/D HH:MM 查詢・N 張」，下接說明列。清單依事件時間分天（新到舊，日段同系列頁），
-   同一天內依重要程度（rows.js byImportance）；每張是 rows.js 的不展開列 link()：上方小字（系列・HH:MM）、標題連新聞卡頁、一句話。
-   不標 op（新增、補充、比對到），只照卡本身的 last_update 標「更新」。事件時間、系列等由索引建置補進暫時頁資料（契約 §9 1.16）。
+/* 暫時頁（news/adhoc.html#<slug>）：讀 adhoc/<slug>.json（一次臨時查詢的結果）；不進任何選單、面板或目錄，只用網址開。
+   報頭：查詢主題（title）、「臨時查詢・M/D HH:MM 查詢・N 張」，下接說明列。清單依事件時間分天（新到舊，段標題黏在工具列下方），
+   同一天內依重要程度（rows.js byImportance）；每張是 rows.js 的不展開列 link()：上方小字（分類・HH:MM）、標題連新聞卡頁、一句話。
+   不標 op（新增、補充、比對到），只照卡本身的 last_update 標「更新」。事件時間、categories 等由 card_index 建索引時補進暫時頁資料。
    找不到（已刪或代號錯）顯示說明與回本日焦點。hashchange 重畫。
-   依賴 A.bar、A.rows；A.look 選用。
-   日段沿用 series.css 的 .sp-sec／.sp-dh／.sp-list；其餘樣式在 adhoc.css（.ah／.ah-*）。 */
+   依賴 A.bar、A.rows；A.look 選用。樣式在 adhoc.css（.ah／.ah-*，含日段）。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -33,13 +32,9 @@
     try { return decodeURIComponent(raw).trim(); } catch (e) { return raw.trim(); }
   }
 
-  // ── 系列（index.json）──
+  // ── 分類（index.json；rows.js setIndex 後上方小字寫分類名）──
   const indexDoc = A.getJSON('index.json').catch(() => null);
   let index = null;
-  function meta(id) {
-    const s = list(index && index.series).find((x) => x && x.id === id) || {};
-    return { short: str(s.short) || str(s.title) || id, group: str(s.group) };
-  }
   // M/D（不是今年加年份）
   function md(iso) {
     const k = R.dayOf(iso);
@@ -47,13 +42,13 @@
     return `${k.slice(0, 4) === R.today().slice(0, 4) ? '' : `${k.slice(0, 4)}/`}${+k.slice(5, 7)}/${+k.slice(8, 10)}`;
   }
 
-  // ── 報頭工具列（bar.js；樣式摘要 5.1）：新聞首頁（連本日焦點）　右邊一組：系列｜議題｜版面；暫時頁不標 aria-current ──
-  let srBox; // undefined＝還沒建
+  // ── 報頭工具列（bar.js）：新聞首頁（連本日焦點）　右邊一組：分類｜事件串｜版面；暫時頁不標 aria-current ──
+  let cmBox; // undefined＝還沒建
   let vwBox = null;
   const toolbar = () => B.toolbar([
     B.navLink('新聞首頁', 'front', './', null),
-    srBox,
-    B.storyLink(null),
+    cmBox,
+    B.threadLink(null),
     vwBox,
   ]);
 
@@ -118,13 +113,13 @@
   }
 
   // ── 一頁 ──
-  // 日段：同系列頁（段標題黏在工具列下方、右邊張數），新到舊；同一天內 byImportance
+  // 日段（段標題黏在工具列下方、右邊張數），新到舊；同一天內 byImportance
   function sections(cards) {
     const imp = R.byImportance((c) => c.event_at);
-    const one = (c) => R.link(c, { meta, time: R.time(c.event_at, R.hm(c.event_at), R.mdw(c.event_at)), tag: 'li' });
-    const sec = (id, title, items) => h('section', { class: 'sp-sec ah-day', id, 'aria-labelledby': `${id}-h` }, [
-      h('h2', { class: 'sp-dh', id: `${id}-h` }, [h('span', { class: 'sp-dh-t' }, [title]), h('span', { class: 'sp-n' }, [`${items.length} 張`])]),
-      h('ol', { class: 'sp-list', role: 'list' }, items.map(one).filter(Boolean)),
+    const one = (c) => R.link(c, { time: R.time(c.event_at, R.hm(c.event_at), R.mdw(c.event_at)), tag: 'li' });
+    const sec = (id, title, items) => h('section', { class: 'ah-day', id, 'aria-labelledby': `${id}-h` }, [
+      h('h2', { class: 'ah-dh', id: `${id}-h` }, [h('span', { class: 'ah-dh-t' }, [title]), h('span', { class: 'ah-n' }, [`${items.length} 張`])]),
+      h('ol', { class: 'ah-list', role: 'list' }, items.map(one).filter(Boolean)),
     ]);
     const days = [...new Set(cards.map((c) => R.dayOf(c.event_at)))].sort().reverse();
     return days.map((day) => sec(`d-${day}`, R.dayLabel(day), cards.filter((c) => R.dayOf(c.event_at) === day).sort(imp)));
@@ -141,8 +136,8 @@
           h('p', { class: 'ah-note' }, ['這是臨時查詢的結果頁，7 天內沒有再查就會刪除；裡面的新聞卡不受影響，連結照樣能開。']),
         ]),
         h('main', { id: 'main', class: 'ah' }, cards.length ? sections(cards) : [h('p', { class: 'ah-empty' }, ['這次查詢沒有收進任何新聞卡。'])]),
-        // 記號說明（rows.js）
-        ...(cards.length ? [R.legend()] : []),
+        // 記號說明（rows.js；暫時頁的列沒有主題、不畫色線，不寫色線那句）
+        ...(cards.length ? [R.legend({ line: false })] : []),
       ],
     };
   }
@@ -150,7 +145,7 @@
   const gone = () => ({
     title: '找不到這份臨時查詢',
     kids: [head('找不到這份臨時查詢'), h('main', { id: 'main', class: 'ah' }, [h('p', { class: 'ah-miss' }, [
-      '這份臨時查詢已刪除或不存在；裡面的新聞卡照樣能從本日焦點、系列頁、議題頁找到。', backLink(),
+      '這份臨時查詢已刪除或不存在；裡面的新聞卡照樣能從本日焦點、分類頁、事件串頁找到。', backLink(),
     ])])],
   });
   const failed = (err) => {
@@ -180,7 +175,10 @@
   async function load(moved) {
     const my = ++ticket;
     index = await indexDoc;
-    if (srBox === undefined) srBox = B.seriesMenu(index, null);
+    if (cmBox === undefined) {
+      R.setIndex(index);
+      cmBox = B.categoryMenu(index, null);
+    }
     const slug = hashText();
     let p;
     if (!SLUG_RE.test(slug)) p = gone();
