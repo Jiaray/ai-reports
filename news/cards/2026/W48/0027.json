@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0027",
+ "title": "作家指控 Nvidia 下載影子圖書館盜版電子書後以 BitTorrent 做種，並分享給 Adobe",
+ "line": "訴狀稱 Nvidia 為訓練模型從 Anna's Archive、LibGen 取書，2.5 億頁 PDF 專案也與合作夥伴共用",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T23:37:07+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "訴訟判決"
+  ],
+  "sector": [
+   "半導體",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Nvidia",
+   "Adobe",
+   "Anna's Archive",
+   "LibGen"
+  ],
+  "keyword": [
+   "著作權",
+   "盜版電子書",
+   "BitTorrent",
+   "NeMo",
+   "訓練資料"
+  ]
+ },
+ "summary_html": "Solidot 轉述 Slashdot 報導，圖書作者在訴狀中指控 Nvidia 從 Anna&#x27;s Archive、LibGen 等影子圖書館下載盜版電子書後，透過 BitTorrent 協定做種，等於與第三方分享並散布盜版書；作者稱 Nvidia 採取了部分限制做種的措施，但沒有完全禁止。訴狀還指出，Nvidia 透過一個含 <strong>2.5 億頁</strong>內容的 PDF Extraction Project，與 Adobe 等商業夥伴共用書籍，其中部分來自影子圖書館；Nvidia 的目的是從 PDF 抽取 token 建構差異化模型，並把 PDF 擷取功能整合進 NeMo 流程供客戶使用，Adobe 則承諾在部分產品中使用 Nvidia 的大模型作為交換。訴狀主張 Nvidia 既直接侵權，也協助他人侵權。報導沒有提到 Nvidia 的回應。",
+ "dive_html": "「做種」是這類訴訟的關鍵轉折：單純下載訓練還有合理使用的爭辯空間，但 BitTorrent 做種等於對外散布，過去 Meta 被訴時也因此承受更大壓力。若再加上與 Adobe 的資料交換，指控就從「訓練用」延伸到「商業流通」，賠償風險與證據開示範圍都會擴大。Nvidia 自己的模型與 NeMo 客戶可能被追問資料來源。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Solidot",
+   "title": "图书作者指控英伟达做种盗版电子书",
+   "url": "https://www.solidot.org/story?sid=86020",
+   "time": "2026-11-28T23:37:07+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

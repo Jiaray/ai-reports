@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0052",
+ "title": "Cocos Profiler 0.0.3 上架：Creator 3.x 效能診斷外掛，支援微信、抖音小遊戲",
+ "line": "可錄 CPU 時間軸找熱點函式、查資源引用、抓單幀 Draw Call 與 Shader，2.x 版開發中",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-23T16:21:00+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "微信",
+   "抖音"
+  ],
+  "keyword": [
+   "Cocos Creator 3.x",
+   "效能分析",
+   "Draw Call",
+   "WebGPU",
+   "微信小遊戲"
+  ]
+ },
+ "summary_html": "開發者 llsansun 在 Cocos Store 上架效能診斷外掛「cocos性能全面剖析」，適用 Creator 3.0 到 3.8 的多個小版本。功能包括：錄一段卡頓操作，在 CPU 時間軸選取高耗時區間，查看熱點函式、呼叫次數與呼叫鏈；記憶體頁查看 JS 堆、紋理與緩衝變化，檢查資源的引擎引用計數與持有者；按需抓取下一幀，查看單一 Draw Call 的幾何、索引、渲染狀態與 Shader；錄 Trace 保存畫面、互動與場景狀態，比對 `Material.setProperty` 等 API 呼叫前後的場景，並可在即時預覽中臨時修改節點屬性。Web 支援編輯器內預覽、瀏覽器預覽與 Web 診斷構建，0.0.2 加入 WebGPU 繪製與資源診斷；小遊戲支援微信、抖音診斷構建，也適配支付寶、淘寶，抖音與支付寶的截圖讀回、即時連線等能力視宿主而定。作者在回覆中說 2.x 構建不同、正在開發；瀏覽器預覽不能用時要確認 `preview-template` 的 index.html 有完整小寫 `&lt;head&gt;`；回報的問題已在 0.0.3 修正。微信即時除錯需勾選調試模式、Source Maps 選內聯、不勾 MD5。",
+ "dive_html": "Cocos 內建的效能工具一直偏簡陋，這個外掛把 CPU 熱點、記憶體引用與幀擷取整合進編輯器，最大價值是能直接在微信、抖音小遊戲真機上錄製，解決「手機才出現、電腦重現不了」的痛點。3.x 專案可先在副本試用；2.x 專案要等作者的獨立版本。它是第三方外掛，修改構建設定前應保留原設定。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【插件分享】Cocos Profiler 0.0.3 已上架｜Creator 3.x 性能诊断，支持微信、抖音小游戏",
+   "url": "https://forum.cocos.org/t/topic/178237",
+   "time": "2026-11-23T16:21:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "908 瀏覽 / 13 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

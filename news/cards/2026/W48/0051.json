@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0051",
+ "title": "Cocos 論壇：Creator 3.8.8 編輯器點升級推送後，Mac 匯入 Spine 3.8.99 資源認不出動作",
+ "line": "發文者另回報層級面板轉圈、Windows 上 super-html 等商城打包外掛異常，官方 Iris 請對方提供可重現檔案",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-24T11:54:52+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "Spine",
+   "super-html",
+   "編輯器更新"
+  ]
+ },
+ "summary_html": "發文者 779719359 表示，Cocos Creator 3.8.8 在週六晚上點了編輯器的升級推送後，Mac 上匯入 Spine 3.8.99 版的資源，編輯器認不出裡面的動作，重現機率 100%，升級前都正常；另外有層級面板一直轉圈載入不出來的情況。Windows 上則有部分 Cocos Store 打包外掛異常，例如升級後的構建匯出成 resources 包，導致 super-html 識別不到。回覆中有網友貼出設定截圖問是否為某項設定，發文者說是那個設定、但升級前正常；官方帳號 Iris 請發文者提供可重現的 Spine 檔並描述外掛問題，可私訊。帖子目前沒有結論或解法。",
+ "dive_html": "這是「同版號內的編輯器熱更新」造成的回歸，比換大版本更難防：專案沒改、版本號看起來也沒變，行為卻變了。用 3.8.8 搭配 Spine 與 super-html 出包的團隊，在官方釐清前應暫緩點擊升級推送，或先在副本專案驗證；正式專案最好固定編輯器安裝包、關閉自動更新。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos.3.8.8 热更后好多 bug!!! 着急,老板要鲨人了",
+   "url": "https://forum.cocos.org/t/topic/178243",
+   "time": "2026-11-24T11:54:52+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "1261 瀏覽 / 5 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0060",
+ "title": "zhouxiaoka/autoclip：本機執行的開源 AI 短影音剪輯工具，對標 OpusClip",
+ "line": "貼連結或直播回放自動找精華、追蹤講者、上字幕與封面，內建 MCP 伺服器",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "AutoClip",
+   "短影音",
+   "MCP",
+   "Whisper",
+   "Ollama"
+  ]
+ },
+ "summary_html": "AutoClip 是 MIT 授權的桌面工具，把影片、連結或直播回放剪成可直接發布的短片，自動找出精彩片段、追蹤講者重新構圖、燒錄字幕、產生封面與標題，輸出到 TikTok、Shorts、Reels、YouTube、抖音、小紅書、Bilibili。README 強調本機優先：剪輯與渲染在使用者電腦上完成、不用上傳、不收月費，可自帶 API 金鑰，或搭配 Ollama／LM Studio 與 Whisper／SenseVoice 完全離線執行，並內建給 AI 代理用的 MCP 伺服器。v1.6 新增 OBS、Twitch、YouTube、Kick、Discord 與本機錄影六種直播回放來源，可透過 OBS WebSocket 在下播後自動擷取，另有遊戲精華偵測、34 種範本（含 5 種在 CPU 上 119 FPS 的 ONNX 3D 景深範本）與 20 種介面語言。今日新增 513 顆星。",
+ "dive_html": "它切中創作者不想為雲端剪輯付訂閱的需求，把商業 SaaS 的核心流程搬到本機，並用 MCP 讓 AI 代理能直接呼叫剪輯，這是與 OpusClip 最大的差異。工程上可借鏡的是無損裁切（`-c copy`）加本機模型的組合。限制是本機算力決定速度，離線模式的轉錄與選段品質取決於所選的開源模型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "zhouxiaoka/autoclip - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "time": null,
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+513 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

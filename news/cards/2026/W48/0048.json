@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0048",
+ "title": "OS-Omni 跨平台電腦操作代理基準：Claude Opus 5.5 成功率 68.5%，落後人類 8.8 分",
+ "line": "涵蓋 Windows、Ubuntu、macOS、iOS、Android 與 Web，任務平均需 67.54 步",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-27T08:00:00+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "OS-Omni",
+   "電腦操作代理",
+   "基準測試",
+   "Claude Opus 5.5"
+  ]
+ },
+ "summary_html": "論文推出 OS-Omni，一個可即時執行的跨平台基準與環境，評測電腦操作代理在 Windows、Ubuntu、macOS、iOS、Android 與 Web 上完成長流程工作的能力。基準以每波 300 題分版釋出，v1 每個平台 48 題，另有 12 個桌機搭配 Android 手機的跨平台流程；提供可重現的初始化、平台轉接器、軌跡紀錄與可執行的最終狀態檢驗，並內建帳號、購物車、預算、行事曆、訊息等有持久狀態的受控服務。人類研究顯示每題平均需 67.54 個互動步驟，遠多於 OSWorld 的 15.0 步。v1 上表現最好的 Claude Opus 5.5 平均成功率 68.5%，比人類基準 77.3% 低 8.8 分；差距因平台而異，前沿模型在 Linux 上超過人類，在 iOS 與 macOS 上落後超過 25 分。",
+ "dive_html": "這個基準把「跨裝置、要持久改變狀態」的工作納入，比單一網頁或桌面任務更接近真實辦公流程，也揭露代理目前的弱點在行動與 Apple 平台。對做 RPA 或代理產品的團隊，結果指出狀態追蹤與最終狀態驗證是主要瓶頸；限制是 v1 每平台只有 48 題，樣本仍小。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+   "url": "https://huggingface.co/papers/2611.34232",
+   "time": "2026-11-27T08:00:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+114",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

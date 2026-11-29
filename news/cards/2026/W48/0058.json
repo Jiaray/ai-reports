@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0058",
+ "title": "elementalsouls/Claude-BugHunter：給 Claude Code 的漏洞獵捕與紅隊 skill 套件",
+ "line": "85 個 skill、16 個斜線指令，整理 681 份公開漏洞回報的模式，涵蓋 24 類漏洞",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "HackerOne",
+   "GitHub"
+  ],
+  "person": [
+   "Sachin Sharma"
+  ],
+  "keyword": [
+   "Claude Code",
+   "Agent Skills",
+   "漏洞賞金",
+   "紅隊",
+   "Burp MCP"
+  ]
+ },
+ "summary_html": "Claude-BugHunter 是給 Claude Code skills 系統用的一整套漏洞獵捕與外部紅隊 skill，作者是 Sachin Sharma。README 列出 85 個 skill、16 個斜線指令，以及從 681 份 HackerOne 公開回報整理的模式（其中 433 份已逐一附出處可查），涵蓋 24 類核心漏洞，另有企業身分（M365／Entra、Okta 等）與基礎設施攻擊矩陣、委任案資料夾骨架與 Burp MCP 整合。內容分四層：方法論與紅隊思維、58 個網頁應用檢測 skill、企業平台的 2024–2026 年 CVE 串連，以及分級驗證、報告與證據處理（含個資遮蔽）。依描述的測試內容自動載入對應 skill，README 強調會守在授權範圍內；可用 Claude Code 外掛市集或複製腳本安裝，HackerOne API 帳號為選填。今日新增 1,367 顆星，是當日榜首。",
+ "dive_html": "它上榜反映 Agent Skills 正被用來把資深資安人員的方法論「打包」給 AI 代理，對漏洞賞金獵人與企業紅隊能大幅加速偵察與報告。對防守方而言，同樣的能力門檻降低也意味外部掃描會更頻繁、更有系統，企業應假設常見平台的已知 CVE 串連會被自動化嘗試，優先修補邊界設備與身分平台。只能用於有授權的測試。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "elementalsouls/Claude-BugHunter - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "time": null,
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+1,367 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

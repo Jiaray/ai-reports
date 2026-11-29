@@ -1,0 +1,127 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0023",
+ "title": "Gemini 4 Neon 獨立評測：私有代理基準 0.934 小幅領先 Opus 5.5",
+ "line": "實務使用者回報產能翻倍，但也有人批評人格對齊與 Google 算力吃緊",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T11:45:59+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Google DeepMind",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "Gemini 4 Neon",
+   "Opus 5.5",
+   "Sonnet 5.6",
+   "AI 評測"
+  ]
+ },
+ "summary_html": "據 Latent Space AINews 11 月 28 日整理，@VikParuchuri 用團隊自己的代理軌跡建的內部基準測試（模型在每一步選擇下一個動作），Gemini 4 Neon 得 0.934、Opus 5.5 得 0.910，領先不大但與他們的手感測試一致。實務面，@QuixiAI 稱用 Neon 每天能完成 6 到 8 個程式語言實作議題，用 Fable 是 2 到 3 個；@wightmanr 幾乎用完 Gemini 額度，並稱對 Claude 有信任問題；@dejavucoder 說 Google 算力吃緊。Google 的 @_philschmid 釋出 16 行的 deep-research skill，在數百次盲測中九成以上勝過不用 skill。批評方面，@teortaxesTex 認為 Neon 的成功顯示各家實驗室的人格對齊都不成熟。另有未證實消息稱 Sonnet 5.6 將與 Opus 5.6 一起推出。",
+ "dive_html": "這些都是個別使用者的私有基準與手感，樣本與方法不透明，0.024 的差距也在雜訊範圍內，不足以定論誰更強；較有參考價值的是「產能」與「額度、算力」的回報，代表 Neon 正在搶走一部分重度開發者。對團隊而言，與其追逐排名，不如用自己的任務軌跡建小型評測，AINews 這則正好示範了做法。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Independent Evals, Uptake and the Persona Debate: Private coding-agent eval",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-6",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Independent Evals, Uptake and the Persona Debate: Practitioner throughput:",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-7",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Independent Evals, Uptake and the Persona Debate: Google tooling:",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-8",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Independent Evals, Uptake and the Persona Debate: Persona and alignment critique",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-9",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Independent Evals, Uptake and the Persona Debate: Competitive context (unconfirmed)",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-10",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

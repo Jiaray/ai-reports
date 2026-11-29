@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0031",
+ "title": "密碼管理器 pCloud Pass 遭網攻，少數用戶電子郵件外洩並出現陌生裝置登入",
+ "line": "pCloud 稱已控制事件、加密資料未受影響；用戶回報開啟雙重驗證仍收到新裝置登入通知",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T16:08:11+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CH",
+   "LU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "pCloud",
+   "The Hacker News",
+   "Reddit"
+  ],
+  "keyword": [
+   "pCloud Pass",
+   "密碼管理器",
+   "主密碼",
+   "釣魚"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，跨平台密碼管理器 pCloud Pass 在 Reddit 多名用戶回報帳號出現陌生裝置連線後，確認遭網路攻擊。這家瑞士公司表示攻擊「已迅速被控制」，但「少數用戶電子郵件外洩且出現登入嘗試」，系統已自動通知；密碼、筆記等資料經加密，需主密碼才能存取，未受影響，事件也只限 pCloud Pass。pCloud 並稱，隨著 AI 發展，作業系統、程式語言與函式庫的漏洞被發現的速度比以往更快，有時開發者還沒修補就被找到。Reddit 用戶說即使開了雙重驗證，仍收到新裝置登入的電子郵件；所有案例中名為「pd」的裝置都從 pCloud 自家位於盧森堡的兩個 IP 連線。報導沒有說明攻擊者如何取得這些存取。",
+ "dive_html": "陌生裝置是從 pCloud 自家基礎設施 IP 連入，加上雙重驗證也擋不住新裝置登入，顯示問題可能在服務端的 API 或裝置註冊流程，而不只是撞庫。零知識加密若設計正確，攻擊者拿不到主密碼就讀不到保險庫，所以下一步最大的風險是針對已外洩名單的釣魚。使用者應確認裝置清單、移除不明裝置，對任何要求輸入主密碼的訊息保持懷疑。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "少數 pCloud Pass 用戶的電子郵件地址外洩並有登入嘗試；pCloud 稱密碼、筆記等加密資料未受影響，pCloud 雲端儲存服務不受影響"
+  },
+  {
+   "name": "處置",
+   "html": "pCloud 已自動通知受影響的電子郵件；提醒用戶小心以電子郵件、電話或聊天騙取主密碼或復原詞的釣魚；收到不明裝置通知可依通知變更主密碼"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "time": "2026-11-28T16:08:11+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

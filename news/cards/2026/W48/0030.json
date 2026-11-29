@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0030",
+ "title": "SAT 主辦單位美國大學委員會遭駭，部分用戶姓名與電子郵件外洩",
+ "line": "駭客入侵建立帳號與助學金申請系統，疑使用 FBI 示警過的開源 AI 工具 ARTEX",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-29T06:33:43+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "教育"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "美國大學委員會",
+   "美國聯邦調查局",
+   "路透"
+  ],
+  "person": [
+   "Massie Ritsch"
+  ],
+  "keyword": [
+   "SAT",
+   "College Board",
+   "CSS Profile",
+   "ARTEX",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "中央社引述路透報導，負責 SAT 與大學先修課程（AP）考試、以及助學金申請服務的美國大學委員會 27 日晚間表示，駭客入侵用於建立新帳號及提交助學金申請的系統，導致部分用戶基本帳號資訊外洩，某些情況下還能啟動密碼重設程序；發現遭駭後已暫停新帳號註冊。發言人 Massie Ritsch 說，初步調查顯示影響數百萬用戶帳號中的一小部分，外洩的是姓名與電子郵件等基本資料，沒有證據顯示儲存考試成績與內容的資料庫被存取；調查人員仍在評估對 CSS Profile 用戶的影響，這類申請資料可能含家庭收入與稅務資訊。Ritsch 說駭客疑似使用開源 AI 工具 ARTEX，FBI 上週警告自 8 月以來已有駭客用它攻擊企業與政府機關。",
+ "dive_html": "能啟動密碼重設是比外洩名單更值得注意的細節，代表攻擊者可能接管帳號；若 CSS Profile 的收入稅務資料也受影響，事件等級會明顯升高。點名 AI 工具 ARTEX 的說法目前只是初步判斷，但與近期政府與保險業「AI 讓網攻風險升高」的警告一致。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國大學委員會（College Board）數百萬帳號中的「一小部分」，外洩姓名、電子郵件等基本資料，部分情況駭客可啟動密碼重設；CSS Profile 助學金申請用戶的影響仍在評估"
+  },
+  {
+   "name": "處置",
+   "html": "已暫停開放新帳號註冊；目前沒有證據顯示考試成績與試題資料庫遭存取"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "美國大學入學考試主辦單位遭駭　部分用戶個資外洩",
+   "url": "https://www.cna.com.tw/news/aopl/202611290038.aspx",
+   "time": "2026-11-29T10:00:20+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+   "time": "2026-11-29T06:33:43+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 6,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

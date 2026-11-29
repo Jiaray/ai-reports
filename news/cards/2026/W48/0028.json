@@ -1,0 +1,142 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0028",
+ "title": "路透：美國空軍核心雲端平台 Cloud One 遭駭，支援 200 多處彈藥庫存管理",
+ "line": "入侵在系統升級時發現，駭客疑利用軟體漏洞取得控制系統存取權",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T11:45:59+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "國防與軍事"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "美國空軍 Cloud One 遭駭"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "航太與國防"
+  ],
+  "org": [
+   "美國空軍",
+   "路透",
+   "微軟",
+   "Amazon",
+   "Oracle",
+   "Google"
+  ],
+  "keyword": [
+   "Cloud One",
+   "TICMS",
+   "雲端平台",
+   "Black October"
+  ]
+ },
+ "summary_html": "路透 11 月 27 日引述兩名知情人士報導，美國空軍 Cloud One 平台約在過去一個月內遭入侵，是在系統升級時發現，平台部分運作受到干擾；路透無法確認駭客身分、入侵範圍與是否有資料遭竊。據鉅亨網編譯，Cloud One 由微軟、Amazon、Oracle 與 Google 四家提供雲端管理，支援人事、薪資、後勤維修，也支援指揮管制與戰區整合彈藥管理系統（TICMS）。一名消息人士稱入侵者利用軟體漏洞取得控制系統存取權，理論上可查詢軍機作戰狀態或零件運送情況。空軍表示不評論特定系統的安全狀態；AP 標題稱關鍵部分未受影響，Euronews 報導軍方在沒有否認遭駭的情況下說平台已確保安全。Fortune 指出，繼 10 月被稱為「Black October」的大規模攻擊潮（含北韓駭客從 Binance 盜走 63 億美元）後，11 月 FBI、國土安全部人事系統、財政部與 CIA、ODNI 使用的系統也接連傳出遭入侵；五角大廈國防人力資料中心事件影響 276 萬名在世人士。",
+ "dive_html": "若消息屬實，這是攻擊者打進由四大雲端業者共同代管的軍方平台控制層，問題可能出在整合層或第三方軟體而非單一雲端，排查會很慢。連串政府系統遭駭顯示攻擊頻率在升高，台灣國防與政府雲端也應假設同類漏洞存在、檢查控制平面的存取紀錄。目前所有細節都來自匿名消息，官方沒有確認範圍。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國空軍 Cloud One（人事、薪資、後勤維修、指揮管制，以及追蹤全球 200 多處彈藥庫存的 TICMS）；入侵範圍與是否有資料被竊原文未提供；利用狀態：已遭利用（消息人士稱利用軟體漏洞）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "AP (Google News fallback)",
+   "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5",
+   "time": "2026-11-29T01:34:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Cyber Incidents and AI-Enabled Security Risk: USAF Cloud One breach",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-19",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "美國空軍核心雲端平台Cloud One遭駭！軍機作戰、彈藥庫存資料恐面臨風險",
+   "url": "https://news.cnyes.com/news/id/6674384",
+   "time": "2026-11-28T13:10:02+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Euronews",
+   "title": "US military denied any issues with computing platform after hack reported",
+   "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported",
+   "time": "2026-11-28T19:06:45+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Fortune",
+   "title": "After the ‘Black October’ hacking spree, another wave of cyberattacks tests the West’s digital foundations as military and spy agencies are targeted",
+   "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+   "time": "2026-11-29T02:34:23+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

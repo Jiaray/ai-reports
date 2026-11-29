@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0056",
+ "title": "Cocos 論壇：Creator 3.8.8 無法編譯 iOS arm64 模擬器版本",
+ "line": "網友建議用 arm64-to-sim 工具處理，或改用 Cocos 4 搭配 PinK",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-23T17:49:19+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Apple"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "iOS 模擬器",
+   "arm64",
+   "Cocos 4",
+   "PinK"
+  ]
+ },
+ "summary_html": "發文者 guawoo 說，客戶要求提供 iOS arm64 模擬器版本測試，但 Cocos Creator 3.8.8 只能產生 x86 模擬器版本，arm64 只能發布真機版；他用 AI 協助查出問題，但 AI 的方案要修改二進位函式庫，被他制止。回覆中網友 1111215 說他用 arm64-to-sim 工具處理；1162485779 說 Cocos 4 支援 arm64 模擬器，可直接用 PinK 加 Cocos 4 開啟工程，或讓 AI 把相關改動移植到 3.8.8 環境，不必改二進位。帖子沒有官方回應。",
+ "dive_html": "Apple Silicon Mac 的模擬器跑的是 arm64，3.8.8 預編譯庫缺 arm64 模擬器切片，代表在 M 系列 Mac 上測模擬器會很麻煩，外包或交付測試包時要先講清楚。短期可用 arm64-to-sim 轉換預編譯庫；長期若有大量 iOS 測試需求，這是評估升級 Cocos 4 的一個理由。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "cocos creator 3.8.8不支持编译到IOS arm64的模拟器版本，这要怎么解决？",
+   "url": "https://forum.cocos.org/t/topic/178239",
+   "time": "2026-11-23T17:49:19+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "488 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

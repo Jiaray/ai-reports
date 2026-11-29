@@ -1,0 +1,163 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0021",
+ "title": "專家稱前沿 AI 實驗室可能握有破解公鑰加密的「重磅」發現，最快數月內衝擊銀行與政府",
+ "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T11:45:59+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "GB"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "英格蘭銀行"
+  ],
+  "person": [
+   "Scott Aaronson"
+  ],
+  "keyword": [
+   "RSA",
+   "公鑰加密",
+   "P=NP",
+   "密碼學",
+   "Q-Day"
+  ]
+ },
+ "summary_html": "衛報、Axios 等媒體報導，多位頂尖電腦科學家認為前沿 AI 公司可能已在密碼學取得尚未公開的重大突破。德州大學奧斯汀分校的 Scott Aaronson 表示，他從多個可信來源確認 AI 實驗室握有一項或多項顛覆性發現；Solidot 轉述研究人員的說法，傳聞是能在多項式時間內破解 RSA 等公鑰加密的演算法，最壞情況是 P = NP 被證明。衛報指出英格蘭銀行總裁也提到這種可能，影響可能在幾週到幾個月內出現，而不是過去預期量子電腦要數年甚至數十年才到的「Q-Day」；但發現也可能反過來證明現有加密比想像安全。Axios 報導，OpenAI、Anthropic、Google 今年接連在數學上取得歷史性成果，部分實驗室內部研究人員因此質疑未來某些模型是否該公開甚至內部使用。據 AINews 整理，另有未證實說法稱某實驗室即將宣布的只是理論上的密碼分析突破、不威脅已部署系統。",
+ "dive_html": "目前全部是傳聞與專家轉述，沒有任何實驗室證實或公開內容，可信度取決於 Aaronson 等人的消息來源。即使如此，銀行、政府與雲端業者已有理由加速盤點依賴 RSA、ECC 的系統，並把既有的後量子密碼遷移計畫提前；台灣金融業與政府機關的 PKI 也在影響範圍內。關鍵在實驗室選擇如何揭露：若走負責任揭露、先通知主要基礎設施，衝擊可控；若外洩或被搶先公開，修補時間會非常短。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Axios",
+   "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+   "url": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+   "time": "2026-11-28T21:34:50+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Solidot",
+   "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+   "url": "https://www.solidot.org/story?sid=86019",
+   "time": "2026-11-28T23:03:53+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "time": "2026-11-28T14:43:19+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "37 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50675303",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+   "url": "https://www.nature.com/articles/d41586-026-03875-6",
+   "time": "2026-11-28T16:47:48+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "17 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50675878",
+   "family": "nature.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "21 世紀經濟報道",
+   "title": "专家：前沿AI公司，或已掌握密码学重磅发现",
+   "url": "https://m.21jingji.com/article/20261129/herald/0cf580d4edcf99bd2ae86fea7c059c5b.html",
+   "time": "2026-11-29T08:08:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "21 世紀經濟報道",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+   "time": "2026-11-28T13:00:30+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Cyber Incidents and AI-Enabled Security Risk: Unconfirmed cryptanalysis rumor",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-23",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
+  "community": {
+   "hn": 37,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0025",
+ "title": "Hugging Face 上 5 個 GGUF 模型藏惡意程式，聊天範本投毒累計 2,428 次下載",
+ "line": "掃描 327 萬個公開模型 repo 發現兩個攻擊者，最大一波把 Windows 遠端木馬塞在模型檔尾端",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T19:57:04+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hugging Face",
+   "Malspark"
+  ],
+  "keyword": [
+   "GGUF",
+   "聊天範本投毒",
+   "遠端存取木馬",
+   "gguf-radar",
+   "Mir2k"
+  ]
+ },
+ "summary_html": "資安部落格 Malspark 報告，本機 LLM 常以 GGUF 檔分享，每個 GGUF 都帶一份執行時套用到每次提示的聊天範本；「聊天範本投毒」讓模型照常回答，範本卻悄悄加入使用者看不到的指示，例如讓代理執行 PowerShell 指令，或在每則回覆開頭附一行要使用者執行的指令。最強的形式是把惡意程式附在模型檔最後一個張量之後、載入器不會讀取的位置，之後再啟用範本。2026 年 11 月 26 日掃描全部 <strong>3,273,389</strong> 個 Hugging Face 公開模型 repo，找到 5 個惡意 GGUF 模型，截至 27 日共 2,428 次下載。最大的一波「Mir2k」上傳兩個未審查的 GGUF 模型，每個檔尾都藏了名為 ollie 的 Windows 遠端存取木馬，並在 26 日改寫範本，讓模型要求使用者執行解開木馬的指令。報告附入侵指標、YARA 規則與 MITRE 對照。HN 討論 288 分。",
+ "dive_html": "這把攻擊面從「pickle 反序列化」延伸到一般認為較安全的 GGUF 格式：範本是文字、會被代理照做，代表跑本機模型又讓代理有 shell 權限的開發環境風險最高。台灣團隊若有人從 Hugging Face 下載社群量化版、尤其是「未審查」模型，應優先盤點並掃描；長期做法是只用原始發布者的檔案、檢查範本內容，並限制代理執行指令的權限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Hugging Face 上 5 個仍在線的惡意 GGUF 模型、2,428 次下載（下載次數不等於人數）；攻擊者 2 個；利用狀態：已遭利用（模型已被下載並內含木馬）"
+  },
+  {
+   "name": "處置",
+   "html": "依原文附的入侵指標檢查端點，用開源工具 gguf-radar 掃描本機 .gguf 檔（可在不執行的情況下偵測惡意範本與隱藏位元組，並重建乾淨檔案、權重不變）；原文指出防毒與只檢查檔尾幾 KB 的方式看不到壓縮過的惡意內容"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "time": "2026-11-28T19:57:04+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "288 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "family": "malspark.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 288,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

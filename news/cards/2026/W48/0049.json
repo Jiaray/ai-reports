@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0049",
+ "title": "論文：程式代理寫程式渲染答案影片，視覺推理勝過影片生成模型 0.22 分以上",
+ "line": "VBVR-Pro-Bench 500 題上，Codex、Claude Code、Gemini CLI 分別得 0.923、0.894、0.893",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-27T08:00:00+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "Google"
+  ],
+  "keyword": [
+   "視覺推理",
+   "程式合成",
+   "影片生成",
+   "VBVR-Pro-Bench",
+   "GLM-5"
+  ]
+ },
+ "summary_html": "影片生成模型常被當成視覺推理器評測：給第一幀與文字提示，看能否生成完成指定任務的影片。論文在相同輸入、輸出規格與評分器下，改讓程式代理寫程式渲染答案影片，交給未修改的規則評分器打分。在涵蓋五類認知任務、500 題、有符號正解的 VBVR-Pro-Bench 上，代理拿到與影片模型相同的第一幀與提示、看不到正解與中繼資料，每題只試一次。三個閉源代理（Codex 搭配 gpt-6-astra、Claude Code 搭配 Fable 5.1、Gemini CLI 搭配 Gemini 3.1 Pro）分別得 0.923、0.894、0.893，各比最強的影片模型高 0.22 以上；23 個可執行的開放權重模型中最好的 GLM-5 得 0.572，除了經強化學習訓練的那個影片模型外，高於所有影片模型。作者也區分「描繪式」與「命題式」兩類代理程式，分析視覺推理在程式中如何展開。",
+ "dive_html": "結論直接挑戰「在像素裡推理」的路線：對答案可從第一幀與提示計算出的任務，符號化的程式合成明顯更可靠。這對以影片模型做世界模型或推理評測的研究是提醒，評測應加入符號基線。限制是只適用於有符號正解的任務，開放模型與閉源代理的差距也很大。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "url": "https://huggingface.co/papers/2611.34813",
+   "time": "2026-11-27T08:00:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+64",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

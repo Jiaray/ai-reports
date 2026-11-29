@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0047",
+ "title": "Stable Gated DeltaNet-2：找出線性注意力長文本訓練崩潰原因，RULER 128K 提升 6.8 分",
+ "line": "改用對稱擦除與衰減調節的殘差寫入，讓遞迴狀態成長有 O(T) 上界",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-27T08:00:00+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "線性注意力",
+   "Gated DeltaNet-2",
+   "長文本",
+   "RULER"
+  ]
+ },
+ "summary_html": "線性注意力以線性複雜度與固定大小的遞迴狀態處理長序列；Gated DeltaNet-2（GDN-2）對擦除與寫入做逐通道獨立控制，提升狀態更新的表達力與上下文檢索，但長文本訓練時會失敗。論文把失敗追溯到擦除時讀取方向與修改方向不對稱，形成非正規（non-normal）的擦除運算子，方向增益隨 token 累積，即使沒有新寫入也會造成狀態指數成長。作者提出以對稱擦除確保狀態傳遞不擴張，並用衰減調節的殘差寫入保留寫入彈性；理論上證明遞迴狀態成長有 O(T) 上界，同時保留分塊平行計算。在約 16 億參數的模型上，新方法訓練穩定，遞迴設定下 RULER 128K 平均分數比 GDN-2 高 6.80 分，混合設定下九項下游任務平均準確率高 0.62 分。",
+ "dive_html": "價值在於把一個工程上常見的「長文本訓練會炸」問題，定位到可證明的數學原因並給出有界保證，這對想用線性注意力取代部分 Transformer 層的模型很實用。限制是實驗只到 1.6B 參數，混合設定的下游提升僅 0.62 分，擴展到更大規模是否同樣穩定仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+   "url": "https://huggingface.co/papers/2611.34051",
+   "time": "2026-11-27T08:00:00+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+135",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

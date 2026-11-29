@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0055",
+ "title": "開發者分享兩個 Cocos Creator 補丁：Spine 純數字動畫名報錯、構建後 `[...map.keys()]` 失效",
+ "line": "後者對應 cocos-engine#18820，3.8.0 官方修過、3.8.5 起回退，補丁已驗證到 3.8.8",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-23T16:21:02+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Gitee"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8",
+   "Spine",
+   "Babel",
+   "展開運算子",
+   "cocos-engine#18820"
+  ]
+ },
+ "summary_html": "開發者 865500815 分享兩個 npm 補丁腳本，處理官方一直沒修（或修了又回退）的編輯器與構建問題：- 補丁一：Spine 動畫名是純數字（「0」「1」「2」）時，Inspector 的動畫下拉枚舉報錯「0 already defined in Enum」；補丁只把顯示名改成 `[0]`、`[1]`，元件內部仍用真實動畫名。已驗證 2.4.10、2.4.15、3.4.0、3.4.1、3.6.2、3.8.0、3.8.5～3.8.8。- 補丁二：對應 cocos-engine#18820，web-mobile 等構建產物中，對 Map/Set 迭代器的展開運算子被誤編譯成 `[].concat(map.keys())`，陣列裡只有一個迭代器物件；編輯器預覽正常、構建後才出錯。3.8.0 官方修過，3.8.5 起回退。原因是構建時用戶腳本經 BabelTransformer 以 `loose=true` 編譯，`@babel/plugin-transform-spread` 的 loose 模式假設可迭代物件都是陣列；補丁在 loose 分支寫入 `assumptions.iterableIsArray = false`。已驗證 3.6.2、3.8.5～3.8.8（3.8.0 已自帶修正，2.x 與 3.4.x 無此管線自動跳過）。<br>兩個腳本會自動掃描本機 Creator、互動選版本，支援 `--dry-run` 預覽、預設備份與 `--restore` 還原；補丁改的是 Creator 安裝目錄（補丁二含 app.asar），重啟編輯器生效，升級或重裝後要重跑。原始碼在 <a href=\"https://gitee.com/TsubasaYeung/cocos_patch\" target=\"_blank\" rel=\"noopener\">Gitee</a>。有網友回覆剛好遇到 Spine 問題，改名重新匯出後解決。",
+ "dive_html": "補丁二影響最大：預覽正常、上線才壞，而且只要程式碼寫了 `[...map.keys()]`、`[...set]` 就會中，3.8.5 以後的 3.8.x 專案都該自查。不想改 Creator 安裝目錄的話，最穩的做法是程式碼改用 `Array.from(map.keys())` 避開展開運算子；Spine 的問題則避免純數字動畫名即可。補丁是第三方修改二進位檔，套用前先 dry-run 並保留備份。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【工具分享】两个 Creator 补丁：Spine 纯数字动画名报错 & 构建后 [...map.keys()] 失效",
+   "url": "https://forum.cocos.org/t/topic/178238",
+   "time": "2026-11-23T16:21:02+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "520 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

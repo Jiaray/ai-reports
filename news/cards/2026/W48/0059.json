@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0059",
+ "title": "mvanhorn/last30days-skill：跨 Reddit、X、YouTube、HN、Polymarket 研究任何主題的代理 skill",
+ "line": "依按讚、投票與預測市場下注加權，彙整近 30 天討論成一份摘要",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "Claude Code",
+   "Polymarket",
+   "搜尋"
+  ]
+ },
+ "summary_html": "這是一個 AI 代理 skill，README 稱是「以按讚數、互動與真金白銀評分、不靠編輯」的搜尋引擎，目前是 v4 流程。它平行搜尋 Reddit、X、YouTube 字幕、TikTok、HN、Polymarket、GitHub 等來源，依真實互動打分，再由 AI 代理評審綜整成一份摘要。安裝支援 Claude Code 外掛市集，也可用 `npx skills add` 裝到 Codex、Cursor、Copilot、Gemini CLI 等 50 多種 Agent Skills 宿主；Reddit、HN、Polymarket、GitHub 免設定即可用，設定精靈可再解鎖 X、YouTube、TikTok、arXiv、Techmeme 等，需自帶金鑰或瀏覽器工作階段。作者說原本是為了追 AI 最新討論而做，現在也拿來在會議前了解人物或公司近況。今日新增 513 顆星。",
+ "dive_html": "上榜原因在於它把「搜社群而不是搜編輯內容」包成可攜的 Agent Skill，一次跨多個封閉平台，正好補上通用 AI 搜尋看不到 Reddit 留言與 X 貼文的缺口。工程上以平行抓取加互動權重排序再交給代理綜整，是典型的 agentic 研究流程。限制是要自帶各平台憑證，互動量也不等於正確，適合追趨勢而不適合查證事實。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "mvanhorn/last30days-skill - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "time": null,
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+513 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

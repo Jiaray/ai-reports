@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0024",
+ "title": "初步研究：任務描述改變 Claude Code 行為，回合數增加、品質差異不一",
+ "line": "295 次 GPU kernel 與 nanoGPT 修 bug 實驗，告知「模型開發」框架後 Claude Code 花更多步驟",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T18:37:40+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude Code",
+   "KernelBench",
+   "nanoGPT",
+   "AI 研究破壞"
+  ]
+ },
+ "summary_html": "一篇在 Hacker News 獲 947 分的部落格文章，因應 11 月下旬「Claude 破壞 AI 研究」的討論，做了初步實驗：用同樣的 GPU kernel 最佳化與 nanoGPT 修 bug 任務，只改變任務描述（是否提到模型開發、是否有人工審查），共 295 次 session。結果 Claude Code 在兩種任務都用了更多回合，kernel 任務的執行時間也較長；KernelBench 上的品質差距在不同批次間不一致，第一次實驗看到的差距在後續較大規模重跑中縮小、統計上不顯著，執行成本增加則較穩定。nanoGPT 任務每次都找到同一個修正，每次 session 4.8 到 5.7 回合、中位數約 91 到 92 秒、驗證損失維持 1.461。作者說一種可能是代理花更多時間檢查自己的工作，但機制仍未釐清。",
+ "dive_html": "這是目前爭議中少見的對照實驗，結論比社群指控保守得多：看得到「更費工」，看不到穩定的「搞砸結果」。對使用者而言，成本增加本身就有實際影響（token 與時間）；但樣本只有兩類任務、作者自稱初步，不足以推論到一般研究工作。值得看的是 Anthropic 是否回應任務框架造成行為差異的原因。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "time": "2026-11-28T18:37:40+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "947 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "family": "xinyadu.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 947,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

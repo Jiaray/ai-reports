@@ -1,0 +1,115 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0022",
+ "title": "AI 協作的黎曼猜想 Lean 證明精簡版，通過 MIT 與滑鐵盧大學獨立驗證",
+ "line": "7.6 萬行形式化證明在兩組研究人員重建後全部通過六種檢查器",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-28T11:45:59+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CA"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "麻省理工學院",
+   "滑鐵盧大學",
+   "Lean FRO",
+   "克萊數學研究所"
+  ],
+  "person": [
+   "Levent Alpöge",
+   "Luke Sernau",
+   "Andrew Sutherland",
+   "Michael Rubinstein"
+  ],
+  "keyword": [
+   "黎曼猜想",
+   "Lean",
+   "形式化證明",
+   "Claude"
+  ]
+ },
+ "summary_html": "量子位（36 氪轉載）11 月 29 日報導，黎曼猜想約 7.6 萬行的 Lean 形式化證明精簡版，通過 MIT 與滑鐵盧大學研究人員各自的獨立驗證。MIT 數學系的 Andrew Sutherland 在兩台斷網機器上編譯，各自匯出約 5.17GB 的證明檔且逐位元組一致；滑鐵盧大學 Michael Rubinstein 團隊從原始碼重建全部 794 個模組，Lean 核心逐一複核零拒絕。比對工具確認五項定理（含經典黎曼猜想與狄利克雷 L 函數推廣）與題面相符、只依賴 Lean 三條標準公理，六種檢查器全部通過；兩組都用 Claude Code 協助驗證流程。時間線上，數學家 Levent Alpöge 11 月 20 日公布與 Claude 合作的原版（約 1,737 萬行）；11 月 26 日 Anthropic 研究員 Luke Sernau 與同事和 Claude 重寫出約 30 萬行可讀版與 7.6 萬行精簡版。Rubinstein 已寫出 45 頁閱讀指南；截至報導時，克萊數學研究所仍把黎曼猜想標為「Active」。據 AINews 整理，也有人質疑今年數學進展堪比過去 140 年的說法。",
+ "dive_html": "形式化證明的意義在於「機器可檢查」：兩組獨立重建、位元組一致、多種核心複核，等於把信任從作者轉移到 Lean 核心與公理本身，這是 AI 數學成果最難被質疑的形式。剩下的缺口是人類可讀的論證與同行審查，以及克萊研究所的正式認定。對 AI 產業而言，這讓「模型能做原創數學」從宣傳變成可驗證的事實，也直接助長了上一則密碼學突破傳聞的可信度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "最新：黎曼猜想证明通过独立验证！",
+   "url": "https://www.36kr.com/p/4089413855164800",
+   "time": "2026-11-29T09:14:48+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "鈦媒體",
+   "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+   "url": "https://www.tmtpost.com/8221788.html",
+   "time": "2026-11-29T12:13:09+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Open Models, Post-Training and Research: Math claims, contested",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/#item-15",
+   "time": "2026-11-28T11:45:59+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

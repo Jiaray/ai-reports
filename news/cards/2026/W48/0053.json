@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0053",
+ "title": "Cocos 論壇：開發者回報近一週 Cocos Creator 吃滿硬碟讀寫、嚴重卡頓",
+ "line": "前 7 則回覆沒有官方回應，網友多在抱怨大專案卡頓並喊開源編輯器",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-25T20:02:43+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator",
+   "編輯器效能",
+   "硬碟 I/O",
+   "PinK"
+  ]
+ },
+ "summary_html": "發文者 www50668189 表示，最近一週 Cocos Creator 吃滿硬碟讀寫，已嚴重到異常卡頓，詢問原因；帖子沒有寫明 Creator 版本。7 則回覆沒有官方回應，也沒有人給出原因或解法。網友 169281138 說大專案 Creator 卡頓是通病，再配上 AI 跑任務更卡；cwrysp 希望開源 Cocos Creator 讓社群維護，另有人說要「復刻」編輯器。網友「頭號玩家」認為 Electron 加 WebGL 的效能天花板難以突破，替代 Cocos 不現實，並批評 Cocos 材質編輯缺少可視化節點編輯器。",
+ "dive_html": "帖子本身資訊很少，但「同時開 AI 代理跑任務更卡」的回報值得注意：AI 工具頻繁讀寫專案檔案，可能觸發 Creator 的資源監看與重新匯入，造成 I/O 暴增。遇到類似情況可先排除 AI 工具、版控與防毒軟體對 assets 與 library 目錄的掃描，再判斷是否為編輯器本身問題。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "最近1周 cocosCreator 吃满了硬盘读写",
+   "url": "https://forum.cocos.org/t/topic/178256",
+   "time": "2026-11-25T20:02:43+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "780 瀏覽 / 7 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

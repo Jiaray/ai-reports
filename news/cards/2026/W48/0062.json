@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0062",
+ "title": "openvinotoolkit/openvino：Intel 主導的開源 AI 推論最佳化與部署工具組",
+ "line": "支援 PyTorch、TensorFlow、ONNX 等模型轉換，在 x86、ARM CPU、Intel GPU 與 NPU 上推論",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Intel",
+   "Hugging Face"
+  ],
+  "keyword": [
+   "OpenVINO",
+   "AI 推論",
+   "NPU",
+   "Optimum Intel"
+  ]
+ },
+ "summary_html": "OpenVINO 是最佳化與部署深度學習模型的開源工具組，涵蓋電腦視覺、語音辨識、生成式 AI 與大小語言模型等任務。README 列出的重點：可使用 PyTorch、TensorFlow、ONNX、Keras、PaddlePaddle、JAX/Flax 訓練的模型，透過 Optimum Intel 直接整合 Hugging Face Hub 上的 transformers 與 diffusers 模型，並能在沒有原始框架的情況下轉換與部署；推論支援 x86 與 ARM CPU、Intel 內顯與獨顯，以及 Intel NPU，從邊緣到雲端。安裝只要 `pip install -U openvino`，官方提供 LLM 聊天機器人、YOLOv11、文生圖、LLaVA 多模態、Whisper 語音辨識等範例筆記本。今日新增 113 顆星。",
+ "dive_html": "它是 Intel 硬體上跑 AI 推論的官方路線，對要在一般 PC、工控機或內建 NPU 的筆電部署模型的團隊有實際意義，不必依賴 Nvidia GPU。工程上「轉換一次、多裝置編譯」的設計降低了邊緣部署成本。README 沒有說明這次上榜的具體原因；限制是最佳化效果集中在 Intel 自家硬體。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "openvinotoolkit/openvino - OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "url": "https://github.com/openvinotoolkit/openvino",
+   "time": null,
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "+113 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W48-0057",
+ "title": "Cocos Creator 2.4.13 專案改用新版 iOS SDK 會啟動失敗，開發者分享 UIScene 生命週期遷移做法",
+ "line": "錯誤為「UIScene life cycle is required」，新增 SceneDelegate、保留 UIApplicationMain 即可",
+ "born_at": "2026-11-29T13:06:41+08:00",
+ "first_reported_at": "2026-11-25T16:07:55+08:00",
+ "updated_at": "2026-11-29T13:06:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Apple"
+  ],
+  "keyword": [
+   "Cocos Creator 2.4.13",
+   "iOS 27",
+   "UIScene",
+   "SceneDelegate",
+   "Xcode"
+  ]
+ },
+ "summary_html": "發文者 1622882856 分享，用新版 Xcode 與 iOS 27 SDK 編譯、執行 Cocos Creator 2.4.13 老專案時，啟動報錯「Application failed to launch: UIScene life cycle is required for apps built with this SDK.」，原因是專案只實作 `UIApplicationDelegate`、沒有 `UISceneDelegate`。他的做法是保留原本的啟動入口，把視窗與遊戲生命週期遷移到 Scene：- 新增 `SceneDelegate.h`、`SceneDelegate.mm`，在 `scene:willConnectToSession:options:` 中建立 UIWindow、RootViewController、初始化 Cocos AppDelegate 並啟動遊戲。- 把進入背景暫停、回到前景恢復、Scene 啟用與失活的處理移到 Scene 生命週期。- AppController 只保留應用層 SDK 初始化與終止清理。- Info.plist 加 `UIApplicationSceneManifest`，採單 Scene、關閉多視窗；把 SceneDelegate.mm 加入 Xcode 編譯。- `main.m` 的 `UIApplicationMain(argc, argv, nil, @&quot;AppController&quot;);` 不必改。<br>他附上修改前後的工程檔與 changes.patch 壓縮檔。注意事項：2.4.13 重新構建 iOS 原生工程可能覆蓋這些修改，要另存紀錄、重建後再合併；避免 AppController 與 SceneDelegate 重複處理暫停與恢復；建議真機測首次啟動、切背景、回前景、鎖屏與退出。",
+ "dive_html": "這對仍在維護 2.4.x 的團隊是必做項目：一旦改用新 SDK 編譯，應用直接無法啟動，而官方 2.4 已不太可能再更新模板。最大的坑是 Creator 重新構建會覆蓋原生工程，建議把 SceneDelegate 與 Info.plist 的修改放進構建後的自動合併腳本或自訂原生模板，避免每次構建手動補；第三方 SDK 若依賴舊的 AppDelegate 回呼，也要逐一確認。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos Creator 2.4.13 适配 iOS 27：UIScene 生命周期迁移",
+   "url": "https://forum.cocos.org/t/topic/178253",
+   "time": "2026-11-25T16:07:55+08:00",
+   "added_at": "2026-11-29T13:06:41+08:00",
+   "heat_raw": "345 瀏覽 / 3 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
