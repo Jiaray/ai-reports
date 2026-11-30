@@ -5,8 +5,8 @@
  "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-28T11:45:59+08:00",
- "updated_at": "2026-11-30T11:41:32+08:00",
- "version": 3,
+ "updated_at": "2026-11-30T14:29:49+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -251,6 +251,55 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "科技新報",
+   "title": "「AI 破解 RSA」傳聞未獲證實，21 名密碼學家成立審查小組因應",
+   "url": "https://infosecu.technews.tw/2026/11/30/21-cryptographers-review-new-advances-in-cryptanalysis/",
+   "time": "2026-11-30T14:01:57+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "马斯克警告AI破解密码学，比特币要归零了？",
+   "url": "https://www.36kr.com/p/4091684162255236",
+   "time": "2026-11-30T11:39:54+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Eve's Revenge: What If AI Breaks RSA?",
+   "url": "https://niyikiza.com/posts/eves-revenge/",
+   "time": "2026-11-30T08:23:09+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "18 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50694072",
+   "family": "niyikiza.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[爆卦] 因應RSA被破解傳聞 密碼學家成立應變小組",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1796016929.A.C25.html",
+   "time": null,
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "23",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
  "log": [
@@ -270,15 +319,23 @@
    "html": "AI 評論者 Andrew Curran 在 X 上發文（未經 Anthropic 或其他當事方證實），指傳聞中的突破來自 Anthropic：成果在 11 月 17 日 MIT CSAIL 閉門舉行、只限受邀者參加的 Lattice Frontier Workshop 上發表，首日有 NIST 後量子標準專家參與「負責任（不）揭露」座談，第二天議程原列一場 30 分鐘的「理解 Anthropic 的成果」，之後被改成只寫「討論」。他說新成立、21 人的密碼學事件審查小組網站目前只有「聲明即將發布」的佔位頁，而工作坊議程上具名的 14 位學界主辦人與講者全是該小組創始成員；曾在 9 月用 Claude 分解 896 位元 RSA 測試金鑰的 Anthropic 工程師 Steve Weis 是最早轉貼該網站的人之一。工作坊主持人之一、MIT 教授 Vinod Vaikuntanathan 在 X 上寫道，密碼學的安全性過去主要靠「人類破解失敗」作為證據，未來不能只寄望既有假設能撐過 AI。Curran 自己推測，Claude 可能在格密碼或相關密碼分析上推進了技術前沿，但還沒形成能攻擊已部署系統的實際手法。這則貼文在 Hacker News 獲得近 290 分。",
    "update": "有評論者在 X 上指稱 AI 破解加密的傳聞源自 Anthropic 在 11 月 17 日 MIT 閉門工作坊發表的密碼分析成果，Anthropic 未證實",
    "refocus": false
+  },
+  {
+   "at": "2026-11-30T14:29:49+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "科技新報（Unwire HK 授權轉載）報導，21 名密碼學家組成「密碼學事件審查小組」（CIRG），成員包括史丹佛大學的丹·博內（Dan Boneh）、約翰霍普金斯大學的馬修·格林（Matthew Green）與麻省理工學院的雅兒·陶曼·卡萊（Yael Tauman Kalai），各人以個人身分參與；小組將審視密碼分析的新進展，並就如何披露破解結果、通知受影響各方提出建議。官網顯示首份聲明即將發表，但截至 11 月 30 日上午內容與日期未公布。Anthropic 工程師 Steve Weis 11 月 29 日在 X 分享了小組名稱與官網，Anthropic 尚未公布任何研究。Scott Aaronson 11 月 27 日表示，據他掌握的資料，AI 實驗室將公布的是一項理論密碼分析突破，不會對已部署的密碼系統構成即時威脅；網傳「AI 已破解 RSA」仍未獲證實，也沒有資料顯示 CIRG 聲明與他所指的研究有關。Coinbase 11 月 28 日稱，尚無人公開展示能實際破解主要區塊鏈簽署機制的方法。",
+   "update": "21 名密碼學家成立審查小組，Aaronson 稱 AI 實驗室將公布的是理論突破、不威脅現有系統，RSA 被破解的傳聞仍未獲證實",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 6,
+  "outlets": 8,
   "regions": 4,
-  "media_weight": 8,
+  "media_weight": 10,
   "community": {
    "hn": 288,
-   "ptt": 13,
+   "ptt": 23,
    "v2ex": 0
   }
  }

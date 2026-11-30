@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0097",
+ "title": "Elastic 揭露 Linux 挖礦工具 SANSAR：攔截 nvidia-smi 把 GPU 使用率偽裝成 0%",
+ "line": "攻擊者利用無驗證的 Ray Job 代理程式入侵 3 臺 GPU 主機，取得 Root 權限",
+ "born_at": "2026-11-30T14:29:49+08:00",
+ "first_reported_at": "2026-11-30T12:00:00+08:00",
+ "updated_at": "2026-11-30T14:29:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Elastic",
+   "Nvidia"
+  ],
+  "keyword": [
+   "SANSAR",
+   "REF3364",
+   "Ray",
+   "挖礦",
+   "Rootkit",
+   "NVML"
+  ]
+ },
+ "summary_html": "iThome 報導，資安廠商 Elastic 揭露針對 Linux 的挖礦活動 REF3364：攻擊者利用暴露在網際網路、缺乏身分驗證的 Ray Job 代理程式取得主機存取與 Root 權限，把挖礦工具部署到 3 臺 Linux GPU 主機。核心工具以 Rust 撰寫的 SANSAR，可透過 Tor 接收指令，管理 CPU 與 GPU 挖礦程序；它結合修改過的 Nvidia 管理程式庫（NVML），攔截 nvidia-smi 等監控工具的查詢，把 GPU 使用率顯示為 0%，並以隨機數值取代溫度與耗電量。攻擊者另部署 Linux 核心 Rootkit 隱藏程序、檔案與網路連線，後門 netns 會從以太坊智慧合約取得 C2 的 IPv4 位址，GPU 與 CPU 挖礦元件分別為 tilki 與 kurt。研究人員尚未確認攻擊者身分，只在 Rootkit 原始碼發現土耳其語註解。",
+ "dive_html": "這起事件的根源是 Ray Job 代理程式未設驗證就暴露在公網，屬於配置錯誤而非軟體漏洞；以 GPU 監控數值判斷是否被挪用的團隊會被 NVML 竄改騙過，需要改看電力、主機層級指標或檢查程式庫完整性。跑 AI 訓練與推論叢集的團隊應優先檢查叢集管理介面是否對外開放。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "暴露於網際網路、無身分驗證的 Ray Job 代理程式與其 Linux GPU 主機；Elastic 觀察到 3 臺主機遭部署；無 CVE；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "Elastic 建議檢查哪些使用者有提交運算任務的權限，並確認 GPU 監控程式庫是否被竄改；其他修補措施原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Linux挖礦惡意軟體SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
+   "url": "https://www.ithome.com.tw/news/180890",
+   "time": "2026-11-30T12:00:00+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

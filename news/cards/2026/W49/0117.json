@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0117",
+ "title": "EponaX 世界行動模型：以約 3.5 萬小時駕駛資料訓練，NAVSIM v1 得 91.9 PDMS",
+ "line": "論文提出可上車即時規劃的世界行動模型，四條城市路線約 240 公里每百公里僅 3 到 5 次安全相關介入",
+ "born_at": "2026-11-30T14:29:49+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T14:29:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "汽車"
+  ],
+  "keyword": [
+   "世界行動模型",
+   "自動駕駛",
+   "NAVSIM",
+   "GRPO"
+  ]
+ },
+ "summary_html": "這篇論文處理的問題是：世界行動模型要直接把預測的場景表示轉成駕駛決策，但上車部署必須在車載算力預算內處理多相機上下文與長時間動態。EponaX 保留細緻視覺證據，把校準後的環景觀測壓縮成緊湊的多視角表示，並與語意對齊的結構化導航聯合建模；訓練時預測未來外觀、幾何與語意，讓共享骨幹編碼長時間場景動態，部署時只保留軌跡路徑。動作生成則把緊湊軌跡潛變數與完整骨幹層級耦合，並以 TrajLoop 隨軌跡假設演進更新區塊局部條件。模型用約 3.5 萬小時真實駕駛資料訓練，NAVSIM v1 在 GRPO 前為 91.9 PDMS、GRPO 後 92.5；NAVSIM v2 的 navtest 在 GRPO 後為 91.8 EPDMS，navhard 合計 48.3 EPDMS。上車測試在四條城市路線約 240 公里以 10 Hz 規劃，平均每 100 公里 3 到 5 次安全相關介入。",
+ "dive_html": "論文的特點是把「訓練時多預測、部署時只留軌跡路徑」拆開，用輔助的未來預測任務強化表示，同時守住車載算力限制，這個取捨對量產導向的駕駛模型有參考價值。限制是論文摘要只給自家 NAVSIM 與四條路線的結果，沒有與其他部署方案在相同路線比較，每百公里介入次數仍高於一般人對可商用自駕的期待。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "url": "https://huggingface.co/papers/2611.35081",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "+58",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

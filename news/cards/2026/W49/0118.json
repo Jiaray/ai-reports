@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0118",
+ "title": "LongWM-Bench 評測 12 個互動式世界模型：外觀一致不代表記得住回訪過的場景",
+ "line": "300 項任務、60 到 180 秒長時互動，揭露模型在回訪記憶與物理因果上的落差",
+ "born_at": "2026-11-30T14:29:49+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T14:29:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "世界模型",
+   "基準測試",
+   "LongWM-Bench"
+  ]
+ },
+ "summary_html": "論文指出，只看短時視覺品質與動作跟隨，不足以判斷互動式世界模型在長時間使用下是否可靠，因此提出 LongWM-Bench：300 項任務、目標互動時長 60 到 180 秒，分為持續控制與回訪記憶兩組，包含組合輸入、反覆切換控制，以及六類帶延遲與重複回訪的軌跡。評測結合自動視覺與運動量測，以及針對每個場景設計的檢核表，評估視覺品質、時間一致性、回訪保留、物理與因果合理性，以及相機對動作的反應。作者評測 12 個互動式世界模型，發現外觀一致性相近的模型在回訪保留上差異很大，相機反應準確也可能與薄弱的物理、因果合理性並存，場景連貫演化是共同弱點。",
+ "dive_html": "這類基準的價值在於把「看起來像」和「記得住、合物理」分開衡量，提醒世界模型的長時間可用性不能靠短片段品質代表。論文摘要沒有公布各模型的具體分數與名單，因此結論目前只能看到趨勢；後續要看基準是否被主流模型採用，以及回訪記憶能否成為訓練目標。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "url": "https://huggingface.co/papers/2611.36088",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T14:29:49+08:00",
+   "heat_raw": "+36",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
