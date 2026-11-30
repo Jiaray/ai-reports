@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0146",
+ "title": "Cocos 論壇：Creator 2.4.13 升級後鴻蒙無法打包，開發者求舊版編輯器",
+ "line": "發文者稱 2.4.13 後仍走 openharmony 平台、命令列用 harmonyos-next 也打不出包",
+ "born_at": "2026-11-30T16:47:10+08:00",
+ "first_reported_at": "2026-11-30T16:07:05+08:00",
+ "updated_at": "2026-11-30T16:47:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 2.4.13",
+   "鴻蒙",
+   "HarmonyOS",
+   "打包"
+  ]
+ },
+ "summary_html": "Cocos 中文社區用戶 liluwang 11 月 30 日發帖表示，Cocos Creator 2.4 系列升級到 2.4.13 後，鴻蒙（HarmonyOS）無法打包：他手動打包時仍走原來的 openharmony 平台，在 Windows 命令列用 platform=harmonyos-next 打包也不成功，因此想找舊版編輯器的下載連結。帖內附了兩張報錯與設定截圖。該帖目前 1 則回覆，發文者本人隨後更新說已找到舊版編輯器的下載位址並貼出供有需要的人取用；官方沒有回覆，帖子也沒有說明具體的錯誤訊息與可行的修正方式。",
+ "dive_html": "這是單一開發者的回報，尚未見官方確認，不能當成 2.4.13 的已知缺陷；但它點出 2.4 老專案升級時，鴻蒙目標平台名稱（openharmony 與 harmonyos-next）的變動可能讓既有的打包流程失效。仍在維護 2.4 專案並要上鴻蒙的團隊，升級前先在分支驗證構建，並保留舊版編輯器安裝檔以便回退。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "2.4.13 升级后，鸿蒙无法打包",
+   "url": "https://forum.cocos.org/t/topic/178292",
+   "time": "2026-11-30T16:07:05+08:00",
+   "added_at": "2026-11-30T16:47:10+08:00",
+   "heat_raw": "56 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

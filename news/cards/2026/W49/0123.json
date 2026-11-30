@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0123",
+ "title": "Anthropic 讓 MCP 伺服器自帶 Skills，Claude 與 Claude Code 公開測試「Skills over MCP」",
+ "line": "MCP 兩週年之際新增 Skills 擴展，伺服器可同時提供工具與使用指引，連接器與 Skills 並入「插件」入口",
+ "born_at": "2026-11-30T16:47:10+08:00",
+ "first_reported_at": "2026-11-30T15:43:08+08:00",
+ "updated_at": "2026-11-30T16:47:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Shopify",
+   "HubSpot",
+   "Atlassian",
+   "Carta"
+  ],
+  "keyword": [
+   "MCP",
+   "Skills over MCP",
+   "Agent Skills",
+   "插件"
+  ]
+ },
+ "summary_html": "據量子位報導，就在 MCP 誕生兩週年之際，Anthropic 宣布一批新功能：MCP 伺服器現在可以自帶 Skills，Claude 接入後需要時直接載入使用，不必裝完 MCP 再另外找配套 Skills，開發者更新 MCP 伺服器時，Skills 也會跟著更新。Claude 同時把連接器與 Skills 統一到「插件」入口下，一個插件可以只含連接器、只含 Skills，或兩者打包。這項名為 Skills over MCP 的功能，目前在 Claude 與 Claude Code 開啟公開 Beta。協議新增 skills/list（列出伺服器提供的 Skills）、skills/get（取得指定 Skill 的中繼資料與檔案清單）與選用的 resources/directory/read，Skill 檔案本身仍用原有的 resources/read 讀取，沿用既有 Agent Skills 標準，一項 Skill 以 SKILL.md 為核心，可附參考資料、腳本、範例與模板。Claude 只在需要時載入對應 Skill，不會因連上一個伺服器就把所有指南塞進上下文。報導列出 Shopify、HubSpot、Atlassian 已用上這項能力，Carta 也準備加入；Skill 內容還可依用戶帳號與所在組織而不同。MCP 伺服器也可接手長時間運行的任務、執行中主動向用戶請求輸入，並直接接收 PDF、表格、圖片等檔案。",
+ "dive_html": "這等於把「工具」與「怎麼用工具的經驗」綁成同一個發布單位，由伺服器維護者負責版本同步，解決過去 MCP 介面改了、用戶手上的 Skill 卻過期的問題。對做 MCP 伺服器的廠商，Skill 成了提升代理使用品質的新介面，也可能成為差異化來源；對企業端，依帳號與組織提供不同 Skill 的做法，需要留意權限與內容治理。目前仍是公開 Beta，實際採用程度與其他代理平台是否跟進，要看後續支援。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "MCP大更新，和Skills合体了，能跑Agent自主循环",
+   "url": "https://www.36kr.com/p/4091800203131272",
+   "time": "2026-11-30T15:43:08+08:00",
+   "added_at": "2026-11-30T16:47:10+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

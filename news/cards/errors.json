@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 3,
+ "next_id": 4,
  "items": [
   {
    "id": "E1",
@@ -35,6 +35,20 @@
    "resolved_at": "2026-11-30T08:52:36+08:00",
    "resolved_by": "model",
    "resolution": "補充是技嘉對彭博點名的同一套 GB300 機櫃所做的澄清，以及白宮對同一事件的回應，屬同一件事的後續說法"
+  },
+  {
+   "id": "E3",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0136",
+    "2026-W48-0010"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.47；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-11-30T16:47:10+08:00",
+   "resolved_at": null
   }
  ]
 }
