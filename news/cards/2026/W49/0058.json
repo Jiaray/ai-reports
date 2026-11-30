@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0058",
+ "title": "Axiom 在 Lean 中證明全實域與 CM 域的廣義黎曼猜想，130 萬行證明碼開源",
+ "line": "洪樂潼創辦的 AI 數學團隊接續 Anthropic 的黎曼猜想證明，九天後擴及無窮多個數域",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T09:01:52+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Axiom",
+   "Anthropic"
+  ],
+  "person": [
+   "洪樂潼",
+   "Ken Ono",
+   "Levent Alpöge"
+  ],
+  "keyword": [
+   "廣義黎曼猜想",
+   "Lean",
+   "AxiomProver",
+   "戴德金 ζ 函數",
+   "拉馬努金-彼得森猜想"
+  ]
+ },
+ "summary_html": "36 氪轉載新智元報導，摩根數學獎得主洪樂潼（Carina Hong）創立的 AI 數學團隊 <strong>Axiom</strong> 在 11 月 30 日凌晨宣布，在形式化驗證語言 Lean 中一次完成兩項數論成果：一是證明「全實域」與「CM 複乘域」上的<strong>廣義黎曼猜想（ERH）</strong>，把研究對象擴大到戴德金 ζ 函數，涵蓋無窮多個代數數域；二是借助韋伊猜想，繞開菲爾茲獎得主 52 年前的經典做法，替「廣義拉馬努金-彼得森猜想」開出新的證明路徑。兩項成果共 <strong>3,874 個 Lean 原始碼檔、超過 130 萬行</strong>已在 GitHub 開源，附 10 頁技術報告；其中 erh-totally-real 儲存庫用 2,613 個 Lean 4 檔證完 7 個主定理。洪樂潼說，團隊拿自研系統 AxiomProver 先前證出的戴德金 ζ 函數無零點區結果，接上九天前 Anthropic 數學家 Levent Alpöge 與 Claude 開源的黎曼猜想證明碼，由 AxiomProver 拼接成主幹。報導也指出，兩個儲存庫<strong>還沒有外部獨立編譯復現</strong>，第一項成果依賴的外部公理接口與即將發布的預印本仍待同行審查。Axiom 今年 3 月完成 A 輪融資、估值 16 億美元，數論學者 Ken Ono 辭去終身教職加入。",
+ "dive_html": "這件事最值得注意的是「證明碼可重用」：Axiom 直接把 Anthropic 開源的 Lean 證明當模組接上，九天內推到更一般的情形，顯示形式化證明一旦開源，就能像軟體函式庫一樣被疊加，AI 數學的進展速度可能因此加快。但可信度的關鍵在報導自己點出的缺口——外部公理接口。若證明依賴未經證明的公理，Lean 通過不代表數學上完成；在獨立復現與同行審查之前，「再破黎曼猜想」的說法宜視為團隊宣稱。接下來看預印本內容與 mathlib 社群的檢查結果。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "仅隔9天，AI再破全实域广义黎曼猜想，00后华人带队再辟菲奖难题新路",
+   "url": "https://www.36kr.com/p/4091546395769475",
+   "time": "2026-11-30T09:01:52+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "V2EX",
+   "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+   "url": "https://www.v2ex.com/t/1260817",
+   "time": null,
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "48 replies",
+   "family": "V2EX",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 48
+  }
+ }
+}

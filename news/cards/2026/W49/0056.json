@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0056",
+ "title": "中國移動發表 Xing4.1 Preview 開放權重模型，全程用華為昇騰 910C 與 MindSpore 訓練",
+ "line": "2,850 億參數、百萬 token 上下文，完全不靠西方硬體訓練",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T08:09:45+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "電信",
+   "半導體"
+  ],
+  "org": [
+   "中國移動",
+   "華為"
+  ],
+  "keyword": [
+   "Xing4.1 Preview",
+   "昇騰 910C",
+   "MindSpore",
+   "開放權重模型"
+  ]
+ },
+ "summary_html": "The Register 報導，中國移動旗下開發開源模型的九天 AGI 部門（Xingchen AGI）上週發表 <strong>Xing4.1 Preview</strong>，被稱為目前完全用中國技術打造、能力最強的開放權重模型。模型總參數 <strong>2,850 億</strong>、每次啟用 <strong>170 億</strong>，上下文長度 <strong>100 萬 token</strong>，中國移動推薦用於辦公室代理協作、程式撰寫、深度研究與資訊擷取。訓練使用華為的 <strong>MindSpore</strong> 框架與 <strong>8,192 顆昇騰（Ascend）910C</strong> 晶片，由兩家公司合作完成；中國移動說，模型架構、平行策略與詞表都做了針對性設計，並採用「超節點內分片、超節點間複製」的混合分片策略，取代管線平行以減少每張卡的記憶體占用、消除管線氣泡。The Register 評論，這個模型的能力不會讓其他 AI 實驗室緊張，但完全不用西方硬體訓練這點會引人注目，顯示中國大企業不必向海外採購也能做出成熟的 AI。",
+ "dive_html": "這張卡的重點不在跑分，而在「整條訓練鏈國產化」可行：8,192 顆昇騰 910C 撐起 2,850 億參數的 MoE 模型，等於替美國晶片出口管制的效果打了問號，也給華為昇騰生態一個大型實證案例。對開發者而言，MindSpore 加昇騰的分散式訓練做法若隨開放權重一起公開，可能成為中國業者擺脫 CUDA 的參考範本。缺口是報導沒有交代訓練時間、成本與和其他開放模型的評測數字，「能力最強」的比較基準也不清楚；接下來可看獨立評測與實際推論效率。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Chinese giants use only local tech on best open-weight model to date",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+   "time": "2026-11-30T08:09:45+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

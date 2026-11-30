@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0077",
+ "title": "SuperNav-1.5：代理自建結構化空間記憶，跨回合導航可重用地圖並在四足機器人上實測",
+ "line": "分區佔據地圖加上錨定在地圖上的記憶節點，路徑效率提升最明顯",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SuperNav-1.5",
+   "具身導航",
+   "空間記憶",
+   "四足機器人"
+  ]
+ },
+ "summary_html": "論文處理機器人在多個回合、連續多個目標物之間導航時的場景記憶設計。現有方法多用場景圖或圖文紀錄表示場景，但稠密場景圖會給多模態大型語言模型帶來大量推理與上下文負擔，圖文紀錄又無法直接轉成可執行的幾何路線。作者提出 <strong>SuperNav-1.5</strong>，讓代理自己建構結構化空間記憶：一張依區域分割的佔據地圖，上面標註由代理維護、錨定在地圖上的記憶節點；地圖引導代理前往未探索區域，也提供前往已知位置的可執行路線。跨回合導航則用「代理引導的重新定位」：代理從當前觀察與記憶推斷所在區域，縮小幾何比對範圍，把機器人定位回既有地圖。實驗顯示方法在單目標、多目標與需求驅動導航基準上都勝過基準方法，路徑效率提升特別明顯；跨回合評估證實記憶可以重用，並已部署在真實四足機器人上。專案頁：<a href=\"https://zju3dv.github.io/SuperNav-1.5/\" target=\"_blank\" rel=\"noopener\">SuperNav-1.5</a>",
+ "dive_html": "這篇的取捨很實際：不讓大型模型直接讀整張場景圖，而是把記憶收斂成「地圖加少量節點」，同時兼顧語言模型可推理與機器人可執行。對居家或倉儲機器人這類要反覆在同一空間工作的場景，跨回合重用地圖是落地的關鍵能力。論文摘要沒有給出具體提升幅度，也沒交代在動態環境（家具移動）下記憶如何更新，這會是實用化的主要限制。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+   "url": "https://huggingface.co/papers/2611.29912",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

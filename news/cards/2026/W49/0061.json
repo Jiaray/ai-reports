@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0061",
+ "title": "Telegram 創辦人杜洛夫示警 iPhone 遭大規模攻擊：舊版 iOS 開網頁就可能被駭",
+ "line": "Telegram 向舊版 iOS 用戶發警告，要求立刻升級作業系統，但未說明具體漏洞",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T10:40:23+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "硬體與消費電子",
+   "網路平台"
+  ],
+  "org": [
+   "Telegram",
+   "Apple",
+   "Confiant",
+   "Optimizely"
+  ],
+  "person": [
+   "杜洛夫"
+  ],
+  "keyword": [
+   "iOS 更新",
+   "DarkSword",
+   "Coruna",
+   "MoldyRoost",
+   "惡意廣告"
+  ]
+ },
+ "summary_html": "科技新報報導，Telegram 創辦人杜洛夫（Pavel Durov）在 X 上警告，iPhone 用戶正遭大規模駭客攻擊，iOS 版本只要稍微落後，裝置所有資料都可能有風險，不必下載檔案、光開網頁就可能被入侵。他說 Telegram 正向所有使用舊版 iOS 的用戶發送警告；截圖顯示 Telegram <strong>11 月 27 日</strong>通知用戶 iOS 過舊、有危及個資與帳號的漏洞，要求立即安裝最新的 iOS 更新。杜洛夫沒有說明涉及哪些漏洞、哪些 iOS 版本與遭入侵的裝置數量。報導另指出，資安業者 Confiant 近期揭露 11 月的 <strong>Optimizely 供應鏈攻擊</strong>（透過網站使用的第三方程式碼散布，涉及 178 家機構）與 <strong>MoldyRoost 惡意廣告攻擊</strong>，都用到 <strong>Coruna</strong> 與 <strong>DarkSword</strong> 兩套漏洞利用工具、鎖定未更新的 iPhone，透過網頁入侵後竊取加密貨幣錢包資料、密碼與訊息；但目前無法確認 Telegram 的警告與這兩起事件有關。DarkSword 利用的漏洞蘋果已在 iOS 26.3 修補。",
+ "dive_html": "「開網頁就中」的網頁型攻擊鏈加上供應鏈與惡意廣告兩種散布管道，意味著使用者不必點可疑連結，正常瀏覽合法網站也可能遭殃。對團隊而言，最直接的動作是盤點公司與測試用 iPhone 的系統版本，特別是為了相容性測試刻意停在舊版的測試機——這類裝置若登入公司帳號或存放憑證就是破口。杜洛夫的警告缺少漏洞與版本細節，但 Confiant 揭露的兩起事件已足以說明威脅真實存在；Optimizely 事件也提醒網站經營者檢查自家頁面載入的第三方程式碼。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "未更新到最新版本的 iPhone（iOS 版本與 CVE 原文未提供）；嚴重度原文未提供；利用狀態：已遭利用（Confiant 揭露的 Coruna、DarkSword 攻擊）；Telegram 示警的攻擊與這兩起的關聯未證實"
+  },
+  {
+   "name": "處置",
+   "html": "透過「設定 &gt; 一般 &gt; 軟體更新」安裝最新 iOS：iPhone 11 及之後機型依適用情況更新至 iOS 27.2.1 或 iOS 26.7.3，iPhone XS、XS Max、XR 更新至 iOS 18.7.12；只更新 App 無法修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "iPhone 開網頁就可能遭駭，Telegram 創辦人籲盡速更新 iOS",
+   "url": "https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/",
+   "time": "2026-11-30T10:40:23+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

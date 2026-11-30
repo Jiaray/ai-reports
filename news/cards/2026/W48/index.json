@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "week": "2026-W48",
- "built_at": "2026-11-30T08:51:50+08:00",
+ "built_at": "2026-11-30T11:41:32+08:00",
  "cards": [
   {
    "id": "2026-W48-0001",
@@ -149,8 +149,8 @@
    "title": "雲林縣長劉建國以 173 票險勝張嘉郡，張嘉郡將聲請驗票、雲林地院啟動應變",
    "line": "張嘉郡一度自行宣布當選，以廢票逾 8,000 張、票數與內部統計不符為由提出驗票",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-30T08:51:50+08:00",
-   "version": 3,
+   "updated_at": "2026-11-30T11:41:32+08:00",
+   "version": 4,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -207,15 +207,15 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T08:51:50+08:00",
+    "at": "2026-11-30T11:41:32+08:00",
     "kind": "supplement",
-    "text": "雲林地院 11 月 29 日完成 638 個票匭查封，但有 2 本選舉名冊與 3 袋用餘票沒找到，縣選委會稱可能放錯紙袋",
+    "text": "雲林地院宣布雲林縣長與斗六市長選舉 12 月 7 日起驗票，先驗縣長票",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-29T00:01:46+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": "2026-11-30T08:51:50+08:00",
+   "supplemented_at": "2026-11-30T11:41:32+08:00",
    "heat_rank": 0.11764705882352941,
    "exploited": false
   },
@@ -615,8 +615,8 @@
    "title": "氣象署發布陸上強風特報：屏東縣局部橙色燈號，桃園、台東、澎湖黃色燈號",
    "line": "東北風明顯偏強，11 月 29 日上午至 30 日晚上屏東局部可能出現平均風 9 級或陣風 11 級以上",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-11-30T11:41:32+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -658,11 +658,16 @@
      "liv"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-11-30T11:41:32+08:00",
+    "kind": "supplement",
+    "text": "氣象署發布 12 月 1 日陸上強風特報，新北市與屏東縣局部亮黃色燈號",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-29T10:34:52+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
+   "supplemented_at": "2026-11-30T11:41:32+08:00",
    "heat_rank": 0.9411764705882353,
    "exploited": false
   },
@@ -765,13 +770,16 @@
     "media_weight": 2,
     "community": {
      "hn": 0,
-     "ptt": 0,
+     "ptt": 64,
      "v2ex": 0
     }
    },
    "categories": {
     "taiwan": [
      "fin"
+    ],
+    "community": [
+     "ptt"
     ]
    },
    "last_update": null,
@@ -845,7 +853,7 @@
    "first_reported_at": "2026-11-29T09:40:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3893129770992366,
+   "heat_rank": 0.3969465648854962,
    "exploited": false
   },
   {
@@ -979,7 +987,7 @@
    "first_reported_at": "2026-11-29T03:04:12+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.37404580152671757,
+   "heat_rank": 0.3816793893129771,
    "exploited": false
   },
   {
@@ -987,8 +995,8 @@
    "title": "黃仁勳復任 Nvidia 執行長後首度面對國會：12 月 1 日眾院閉門問詢、3 日參院銀行委員會公開聽證",
    "line": "川普稱是他「促成」復職，華郵報導 Nvidia 捐 2,500 萬美元給白宮宴會廳；GTC 主題演講改由副總裁上台",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-30T08:51:50+08:00",
-   "version": 2,
+   "updated_at": "2026-11-30T11:41:32+08:00",
+   "version": 3,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1033,12 +1041,12 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 12,
-    "regions": 6,
-    "media_weight": 20,
+    "outlets": 14,
+    "regions": 7,
+    "media_weight": 25,
     "community": {
      "hn": 0,
-     "ptt": 7,
+     "ptt": 42,
      "v2ex": 0
     }
    },
@@ -1052,16 +1060,16 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T08:51:50+08:00",
+    "at": "2026-11-30T11:41:32+08:00",
     "kind": "supplement",
-    "text": "黃仁勳聘寶維斯律師事務所等團隊備戰國會；眾院情報委員會準主席 Himes 稱將追問他給了黃樂什麼資訊，Nvidia 法務長 12 月 2 日也要出席質詢",
+    "text": "美國兩黨議員列出黃仁勳聽證問題清單，麥考爾稱經 Megaspeed 售出的晶片 2025 年達 70 億美元",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T14:30:48+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.022900763358778626,
+   "supplemented_at": "2026-11-30T11:41:32+08:00",
+   "heat_rank": 0.007633587786259542,
    "exploited": false
   },
   {
@@ -1351,8 +1359,8 @@
    "title": "專家稱前沿 AI 實驗室可能握有破解公鑰加密的「重磅」發現，最快數月內衝擊銀行與政府",
    "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-30T08:51:50+08:00",
-   "version": 2,
+   "updated_at": "2026-11-30T11:41:32+08:00",
+   "version": 3,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1390,7 +1398,9 @@
    ],
    "person": [
     "Scott Aaronson",
-    "Steve Weis"
+    "Steve Weis",
+    "Andrew Curran",
+    "Vinod Vaikuntanathan"
    ],
    "form": "新聞",
    "heat": {
@@ -1398,7 +1408,7 @@
     "regions": 4,
     "media_weight": 8,
     "community": {
-     "hn": 271,
+     "hn": 288,
      "ptt": 13,
      "v2ex": 0
     }
@@ -1414,15 +1424,15 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T08:51:50+08:00",
+    "at": "2026-11-30T11:41:32+08:00",
     "kind": "supplement",
-    "text": "21 名密碼學家成立獨立的密碼學事件審查小組，因應 AI 實驗室可能破解加密的傳聞；Coinbase 稱目前沒有立即威脅的具體資訊",
+    "text": "有評論者在 X 上指稱 AI 破解加密的傳聞源自 Anthropic 在 11 月 17 日 MIT 閉門工作坊發表的密碼分析成果，Anthropic 未證實",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": "2026-11-30T08:51:50+08:00",
+   "supplemented_at": "2026-11-30T11:41:32+08:00",
    "heat_rank": 0.10687022900763359,
    "exploited": false
   },
@@ -1553,7 +1563,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -1615,7 +1625,7 @@
    "first_reported_at": "2026-11-28T18:37:40+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -1678,7 +1688,7 @@
    "first_reported_at": "2026-11-28T19:57:04+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": true
   },
   {
@@ -1806,7 +1816,7 @@
    "first_reported_at": "2026-11-28T23:37:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -1853,9 +1863,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 5,
+    "outlets": 6,
     "regions": 3,
-    "media_weight": 8,
+    "media_weight": 9,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1872,7 +1882,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.19083969465648856,
+   "heat_rank": 0.17557251908396945,
    "exploited": true
   },
   {
@@ -2138,7 +2148,7 @@
    "first_reported_at": "2026-11-29T05:20:01+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.007633587786259542,
+   "heat_rank": 0.015267175572519083,
    "exploited": false
   },
   {
@@ -2271,7 +2281,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.37404580152671757,
+   "heat_rank": 0.3816793893129771,
    "exploited": false
   },
   {
@@ -2589,7 +2599,7 @@
    "first_reported_at": "2026-11-28T16:30:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3969465648854962,
+   "heat_rank": 0.40458015267175573,
    "exploited": false
   },
   {
@@ -3077,7 +3087,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3133,7 +3143,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3191,7 +3201,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3245,7 +3255,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3303,7 +3313,7 @@
    "first_reported_at": "2026-11-24T11:54:52+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3363,7 +3373,7 @@
    "first_reported_at": "2026-11-23T16:21:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3421,7 +3431,7 @@
    "first_reported_at": "2026-11-25T20:02:43+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3479,7 +3489,7 @@
    "first_reported_at": "2026-11-25T13:12:38+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3538,7 +3548,7 @@
    "first_reported_at": "2026-11-23T16:21:02+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3597,7 +3607,7 @@
    "first_reported_at": "2026-11-23T17:49:19+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3657,7 +3667,7 @@
    "first_reported_at": "2026-11-25T16:07:55+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3720,7 +3730,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3779,7 +3789,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3839,7 +3849,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3898,7 +3908,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -3959,7 +3969,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -4003,9 +4013,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 1,
-    "regions": 1,
-    "media_weight": 2,
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 5,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -4022,7 +4032,7 @@
    "first_reported_at": "2026-11-29T11:03:48+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.3435114503816794,
    "exploited": false
   },
   {
@@ -4482,15 +4492,16 @@
    "title": "澳洲維多利亞州選舉工黨慘敗，自由黨/國家黨聯盟睽違 12 年重掌政權",
    "line": "36 歲的自由黨領袖 Jess Wilson 將成為首位自由黨籍女性州長，結果被視為對總理艾班尼斯的警訊",
    "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-30T08:51:50+08:00",
-   "version": 2,
+   "updated_at": "2026-11-30T11:41:32+08:00",
+   "version": 3,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
     "選舉",
-    "政治"
+    "政治",
+    "勞動"
    ],
    "thread": [],
    "sector": [],
@@ -4536,15 +4547,15 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T08:51:50+08:00",
+    "at": "2026-11-30T11:41:32+08:00",
     "kind": "supplement",
-    "text": "Jess Wilson 11 月 30 日宣誓就任維多利亞州長並兼財政部長，工黨州議席從 56 席跌到個位數",
+    "text": "維多利亞州新州長 Jess Wilson 表示無意推動全球首創的居家辦公立法",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T18:05:15+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": "2026-11-30T08:51:50+08:00",
+   "supplemented_at": "2026-11-30T11:41:32+08:00",
    "heat_rank": 0.061068702290076333,
    "exploited": false
   },
@@ -4917,9 +4928,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 7,
+    "outlets": 8,
     "regions": 4,
-    "media_weight": 17,
+    "media_weight": 19,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -5129,7 +5140,7 @@
    "first_reported_at": "2026-11-28T17:13:29+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.183206106870229,
+   "heat_rank": 0.19083969465648856,
    "exploited": false
   },
   {
@@ -5199,7 +5210,7 @@
    "first_reported_at": "2026-11-29T01:09:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.19083969465648856,
+   "heat_rank": 0.1984732824427481,
    "exploited": false
   },
   {
@@ -5261,7 +5272,7 @@
    "first_reported_at": "2026-11-28T22:28:45+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.4351145038167939,
    "exploited": false
   },
   {
@@ -5386,7 +5397,7 @@
    "first_reported_at": "2026-11-28T21:04:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.4351145038167939,
    "exploited": false
   },
   {
@@ -5446,7 +5457,7 @@
    "first_reported_at": "2026-11-28T19:41:25+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40458015267175573,
+   "heat_rank": 0.4122137404580153,
    "exploited": false
   },
   {
@@ -5696,7 +5707,7 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6870229007633588,
+   "heat_rank": 0.6946564885496184,
    "exploited": false
   },
   {
@@ -5760,7 +5771,7 @@
    "first_reported_at": "2026-11-29T04:07:37+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -5822,7 +5833,7 @@
    "first_reported_at": "2026-11-28T20:15:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -5889,7 +5900,7 @@
    "first_reported_at": "2026-11-28T20:09:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3511450381679389,
+   "heat_rank": 0.35877862595419846,
    "exploited": false
   },
   {
@@ -6512,7 +6523,7 @@
    "first_reported_at": "2026-11-28T22:00:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.4351145038167939,
    "exploited": false
   },
   {
@@ -6570,7 +6581,7 @@
    "first_reported_at": "2026-11-28T20:25:42+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6870229007633588,
+   "heat_rank": 0.6946564885496184,
    "exploited": false
   },
   {
@@ -6634,7 +6645,7 @@
    "first_reported_at": "2026-11-29T10:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6870229007633588,
+   "heat_rank": 0.6946564885496184,
    "exploited": false
   },
   {
@@ -6695,7 +6706,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -6756,7 +6767,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -6816,7 +6827,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -6876,7 +6887,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -6937,7 +6948,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -6995,7 +7006,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7057,7 +7068,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7117,7 +7128,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7177,7 +7188,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7240,7 +7251,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7298,7 +7309,7 @@
    "first_reported_at": null,
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -7374,7 +7385,7 @@
    "first_reported_at": "2026-11-29T16:51:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.015267175572519083,
+   "heat_rank": 0.022900763358778626,
    "exploited": false
   },
   {
@@ -7416,9 +7427,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 10,
+    "outlets": 11,
     "regions": 4,
-    "media_weight": 23,
+    "media_weight": 25,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -8019,7 +8030,7 @@
    "first_reported_at": "2026-11-29T19:55:43+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40458015267175573,
+   "heat_rank": 0.4122137404580153,
    "exploited": false
   },
   {
@@ -8305,9 +8316,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 0,
-    "regions": 0,
-    "media_weight": 0,
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
     "community": {
      "hn": 69,
      "ptt": 0,
@@ -8325,7 +8336,7 @@
    "first_reported_at": "2026-11-29T04:10:36+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.46564885496183206,
    "exploited": false
   },
   {
@@ -8570,7 +8581,7 @@
    "first_reported_at": "2026-11-29T06:12:15+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -8706,7 +8717,7 @@
    "first_reported_at": "2026-11-29T14:46:35+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.17557251908396945,
+   "heat_rank": 0.183206106870229,
    "exploited": false
   },
   {
@@ -8774,7 +8785,7 @@
    "first_reported_at": "2026-11-29T14:10:17+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3511450381679389,
+   "heat_rank": 0.35877862595419846,
    "exploited": false
   },
   {
@@ -8831,7 +8842,7 @@
    "first_reported_at": "2026-11-29T15:50:07+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3511450381679389,
+   "heat_rank": 0.35877862595419846,
    "exploited": false
   },
   {
@@ -8956,7 +8967,7 @@
    "first_reported_at": "2026-11-29T16:48:20+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40458015267175573,
+   "heat_rank": 0.4122137404580153,
    "exploited": false
   },
   {
@@ -9139,7 +9150,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -9193,7 +9204,7 @@
    "first_reported_at": "2026-11-27T08:00:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -9253,7 +9264,7 @@
    "first_reported_at": "2026-11-26T21:42:01+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.7099236641221374,
+   "heat_rank": 0.7175572519083969,
    "exploited": false
   },
   {
@@ -9316,7 +9327,7 @@
    "first_reported_at": "2026-11-29T18:07:47+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.4351145038167939,
    "exploited": false
   },
   {

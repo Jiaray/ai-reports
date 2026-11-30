@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0078",
+ "title": "BaseRSI：視覺語言模型把外掛提示與工具的效果，以免訓練方式寫回自己的權重",
+ "line": "提出遞迴的「外掛內化」，十個視覺推理基準上分布內外都有提升",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "BaseRSI",
+   "遞迴自我改進",
+   "視覺語言模型",
+   "權重編輯"
+  ]
+ },
+ "summary_html": "遞迴自我改進（RSI）正從「改善模型外面的提示與工具（harness）」走向改善模型本身，但現有做法有三個問題：增益停留在模型外面、監督只看模型輸出、編輯的位置與強度事先寫死。論文提出 <strong>BaseRSI</strong>，一種「遞迴外掛內化」範式：基礎模型先改進自己的外掛，再透過免訓練的編輯，把外掛帶來的效果寫進自己的權重，一輪輪在自己的回答上進行。為此作者設計 <strong>ReGap</strong> 機制，用外掛在每個 Transformer 區塊造成的高維激活差異來監督該區塊，並沿這個訊號在低維子空間更新權重；再以 <strong>ReKey</strong> 演算法把訊號以迴歸寫進每個區塊少數的 key-value 神經元，並依模型自己的回答決定每次編輯的位置與強度。整個遞迴的每個角色都由基礎模型以前向傳遞完成，寫在不同位置的編輯可合併進同一個檢查點、不必重新擬合。在十個視覺推理基準上，BaseRSI 讓基礎視覺語言模型在分布內與保留基準上都穩定提升。<a href=\"https://github.com/beita6969/BaseRSI\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "新意在把「提示工程的成果」變成「權重」，且只靠前向傳遞、不需梯度訓練，成本遠低於微調；若可行，部署時就不必每次帶著冗長的提示與工具鏈。可能的應用是讓小型模型吸收代理框架的能力後輕量部署。限制在於論文摘要沒有提升幅度，也沒交代多輪編輯累積後是否會損害模型原有能力，這是權重編輯類方法常見的風險。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "url": "https://huggingface.co/papers/2611.24578",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

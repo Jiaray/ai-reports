@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0060",
+ "title": "開源電子政務平台 DIGIT 爆 CVSS 9.3 SQL 注入漏洞，10 國政府、逾 20 億人口的系統受影響",
+ "line": "印度 CERT-In 示警，未經驗證就能遠端執行任意 SQL 查詢，建議升級至 2.9.3 版",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T10:00:00+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "南亞",
+   "東南亞",
+   "非洲"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "IN",
+   "ID",
+   "LK",
+   "JM",
+   "NG"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CERT-In",
+   "eGov Foundation"
+  ],
+  "person": [
+   "Sarthak Chauhan"
+  ],
+  "keyword": [
+   "DIGIT",
+   "CVE-2026-136706",
+   "SQL 注入"
+  ]
+ },
+ "summary_html": "iThome 報導，印度電腦緊急應變小組（CERT-In）11 月 25 日發布公告，開源電子政務平台 <strong>DIGIT</strong> 有高風險 SQL 注入漏洞 <strong>CVE-2026-136706</strong>，未經身分驗證的遠端攻擊者可透過受影響的 API 端點送出特製輸入、執行任意 SQL 查詢，可能讓政府資料外洩、遭竄改或刪除。漏洞出在「使用者與存取控制服務」元件建構 SQL 查詢時沒有妥善處理使用者輸入，由資安研究人員 Sarthak Chauhan 通報，<strong>CVSS 4.0 評分 9.3</strong>、屬重大等級，影響 <strong>DIGIT Core 2.9 版</strong>。DIGIT 由印度非營利組織 eGov Foundation 開發，以模組化微服務提供公共衛生、水資源、執照申請、房產稅、建築許可與民眾申訴等服務；據 The Register，印度所有邦與聯邦屬地政府、逾 2 萬個地方政府機構都在用，另引進印尼、斯里蘭卡、牙買加、莫三比克、賴比瑞亞、塞內加爾、蒲隆地、衣索比亞、奈及利亞，10 國政府服務人口超過 20 億，全球有逾 1,000 個運作中的部署。CERT-In 建議升級至 <strong>2.9.3 版</strong>，沒有透露是否已有實際攻擊。",
+ "dive_html": "未經驗證、遠端、可直接碰資料庫，三個條件疊在一起，加上部署數量上千、多在資安資源有限的地方政府，修補速度很可能參差不齊，曝險時間會拉長。台灣的遊戲與軟體團隊不受直接影響，但這是典型的「開源基礎平台一個元件出錯，所有下游部署同時中招」案例：自己有用開源微服務框架處理身分與存取控制的，值得檢查查詢是否全面參數化。原文沒說是否已遭利用，但漏洞類型成熟、工具化門檻低，公開後被掃描的機率高。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "DIGIT Core 2.9 版（使用者與存取控制服務元件）；CVE-2026-136706；CVSS 4.0 9.3（重大）；利用狀態：未說明；10 國政府、逾 1,000 個部署"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 DIGIT 2.9.3 版"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "10國採用的開源電子政務平臺DIGIT爆重大漏洞",
+   "url": "https://www.ithome.com.tw/news/180886",
+   "time": "2026-11-30T10:00:00+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

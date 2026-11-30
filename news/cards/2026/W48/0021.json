@@ -5,8 +5,8 @@
  "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-28T11:45:59+08:00",
- "updated_at": "2026-11-30T08:51:50+08:00",
- "version": 2,
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -51,7 +51,9 @@
   ],
   "person": [
    "Scott Aaronson",
-   "Steve Weis"
+   "Steve Weis",
+   "Andrew Curran",
+   "Vinod Vaikuntanathan"
   ],
   "keyword": [
    "RSA",
@@ -236,6 +238,19 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "time": "2026-11-30T03:54:02+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "288 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50691466",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -247,6 +262,14 @@
    "update": "21 名密碼學家成立獨立的密碼學事件審查小組，因應 AI 實驗室可能破解加密的傳聞；Coinbase 稱目前沒有立即威脅的具體資訊",
    "refocus": false,
    "dive_html": "學界先成立應變組織、MIT 研討會又把「Anthropic 的成果」排進議程，顯示傳聞已從社群猜測升級為業界正式準備；但至今沒有任何公開論文或公司聲明，關鍵仍是是否有可驗證的演算法與適用範圍。"
+  },
+  {
+   "at": "2026-11-30T11:41:32+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "AI 評論者 Andrew Curran 在 X 上發文（未經 Anthropic 或其他當事方證實），指傳聞中的突破來自 Anthropic：成果在 11 月 17 日 MIT CSAIL 閉門舉行、只限受邀者參加的 Lattice Frontier Workshop 上發表，首日有 NIST 後量子標準專家參與「負責任（不）揭露」座談，第二天議程原列一場 30 分鐘的「理解 Anthropic 的成果」，之後被改成只寫「討論」。他說新成立、21 人的密碼學事件審查小組網站目前只有「聲明即將發布」的佔位頁，而工作坊議程上具名的 14 位學界主辦人與講者全是該小組創始成員；曾在 9 月用 Claude 分解 896 位元 RSA 測試金鑰的 Anthropic 工程師 Steve Weis 是最早轉貼該網站的人之一。工作坊主持人之一、MIT 教授 Vinod Vaikuntanathan 在 X 上寫道，密碼學的安全性過去主要靠「人類破解失敗」作為證據，未來不能只寄望既有假設能撐過 AI。Curran 自己推測，Claude 可能在格密碼或相關密碼分析上推進了技術前沿，但還沒形成能攻擊已部署系統的實際手法。這則貼文在 Hacker News 獲得近 290 分。",
+   "update": "有評論者在 X 上指稱 AI 破解加密的傳聞源自 Anthropic 在 11 月 17 日 MIT 閉門工作坊發表的密碼分析成果，Anthropic 未證實",
+   "refocus": false
   }
  ],
  "heat": {
@@ -254,7 +277,7 @@
   "regions": 4,
   "media_weight": 8,
   "community": {
-   "hn": 271,
+   "hn": 288,
    "ptt": 13,
    "v2ex": 0
   }

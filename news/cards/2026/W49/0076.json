@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0076",
+ "title": "CameraLogBench：11 個多模態模型辨識攝影機 Log 曲線，準確率幾乎不如永遠猜最常見的那條",
+ "line": "影視公司 MediaStorm 推出製作現場基準，拿掉正確選項時模型幾乎從不棄答",
+ "born_at": "2026-11-30T11:41:32+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T11:41:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "MediaStorm"
+  ],
+  "keyword": [
+   "MediaStormBench",
+   "CameraLogBench",
+   "Log 曲線",
+   "多模態模型",
+   "調色"
+  ]
+ },
+ "summary_html": "論文推出 MediaStormBench，一套取材自影視公司 MediaStorm 日常工作的多模態基準，首個子集 <strong>CameraLogBench</strong> 測試素材匯入與初步調色的基礎工作：在沒有中繼資料時，從畫面辨識影片用的是哪一條攝影機 Log 曲線。Log 曲線只記在檔案中繼資料裡，轉檔與交接時容易遺失，調色師得對著波形圖逐一試；而各廠牌曲線的編碼值很接近、又和未知的曝光耦合，單看影像很難判斷。基準用專業拍攝的素材，並設計拿掉正確選項的探測題來揭穿模型靠先驗亂猜。由於每條曲線都有廠商公開公式，作者從同一套公式實作衍生出四種對照：分級的負例、同場景的合成畫面、放進上下文的規格摘要，以及不用訓練的公式基準線。結果顯示，<strong>11 個模型</strong>在真實素材上的準確率只略高於「永遠猜最常見的曲線」；拿掉正確選項時模型幾乎從不棄答，顯示嚴重依賴場景與品牌先驗。提供廠商規格能明顯提升在校正色卡上的辨識，但在沒有光度參考的自然影像上幾乎沒幫助。",
+ "dive_html": "這篇的價值在於把「讀懂規格」和「真的量測像素」拆開：模型能照規格答對色卡題，卻無法在自然影像上做光度判斷，點出多模態模型目前比較像語意推理器，而不是可靠的量測工具。對想用 AI 自動化後製流程的團隊，這是具體的警訊——辨識 Log 曲線這類需要精確數值的工作，還是公式化方法或保留中繼資料更可靠。限制是只發布第一個子集，論文摘要也沒列出各模型的分數。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+   "url": "https://huggingface.co/papers/2611.32172",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T11:41:32+08:00",
+   "heat_raw": "+13",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
