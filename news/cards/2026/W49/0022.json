@@ -5,8 +5,8 @@
  "line": "有人 Google 帳號被停用後在 X 求助、獲 67 萬次瀏覽；外洩 Gemini API 金鑰也可能讓整個帳號被停權",
  "born_at": "2026-11-30T08:51:50+08:00",
  "first_reported_at": "2026-11-29T22:01:07+08:00",
- "updated_at": "2026-11-30T16:47:10+08:00",
- "version": 2,
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -112,6 +112,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "真人账号被谷歌当机器人封了，谷歌承认判错，皮查伊亲自出面",
+   "url": "https://www.36kr.com/p/4092142610971014",
+   "time": "2026-11-30T19:22:14+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Google says it is \"significantly expanding\" SMS verification from December 1 to let users directly resolve automated account suspensions, after a viral incident (Abner Li/9to5Google)",
+   "url": "https://www.techmeme.com/261130/p10#a261130p10",
+   "time": "2026-11-30T19:10:01+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
  "log": [
@@ -122,12 +146,20 @@
    "html": "Google 執行長 Pichai 11 月 30 日在 X 回應，證實該次帳號暫時鎖定是自動化帳號安全訊號觸發，與使用 Antigravity 無關，帳號已解鎖；Google 正檢討整體處理方式，並自 12 月 1 日起擴大在這類情況使用簡訊驗證，讓用戶能在數秒內自行處理、不必等 Google 人工回覆。被鎖帳號的用戶 Noah 事後補充說明，帳號已解封，他過去幾週一直與 DeepMind 人員就不同模型與產品事項聯繫，並說沒料到貼文會被這麼多人看到（該則貼文累計約 79.5 萬次瀏覽）。",
    "update": "Google 執行長 Pichai 證實帳號鎖定是自動化安全訊號所致、與 Antigravity 無關，12 月 1 日起擴大簡訊驗證",
    "refocus": false
+  },
+  {
+   "at": "2026-11-30T20:57:09+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "被封鎖的是一名名叫 Noah 的開發者，他 11 月 29 日貼出封號頁面，上面寫帳號「可能是由電腦程式或機器人建立」，截圖累計被看逾 440 萬次。Google 官方帳號 11 月 30 日上午承認「這是我們的錯」，屬自動系統誤報；Google 執行長 Pichai 隨後在 X 說，鎖住帳號的是自動化帳號安全訊號，與 Noah 使用的 Google AI 程式工具 Antigravity 無關，帳號前一晚已恢復，並承諾擴大簡訊驗證，讓使用者幾秒內自行解鎖。Google 表示簡訊驗證將自 12 月 1 日起大幅擴大。Noah 自己說明，帳號久未使用、同時啟用了一份贈送的試用，兩件事湊在一起；究竟是哪條規則觸發，Google 沒有說明。",
+   "update": "Google 承認 Gemini 相關封號風波屬自動系統誤報，Pichai 稱與 Antigravity 無關，12 月 1 日起擴大簡訊驗證供自行解鎖",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 555,
    "ptt": 0,

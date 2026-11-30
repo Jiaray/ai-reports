@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0191",
+ "title": "Linux 核心改寫資安漏洞通報指南：說明私下通報範圍，並公開處理 AI 工具發現的漏洞修補",
+ "line": "Linus Torvalds 在 Linux 7.4-rc5 前合併更新，Willy Tarreau 負責整理",
+ "born_at": "2026-11-30T20:57:09+08:00",
+ "first_reported_at": "2026-11-30T18:57:11+08:00",
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心"
+  ],
+  "person": [
+   "Linus Torvalds",
+   "Willy Tarreau"
+  ],
+  "keyword": [
+   "Linux 核心",
+   "漏洞通報",
+   "AI 找漏洞"
+  ]
+ },
+ "summary_html": "Linus Torvalds 在 Linux 7.4-rc5 之前合併了對核心資安漏洞通報指南的更新，內容說明報告該寄去哪裡、何時追蹤，以及為何用 AI 工具發現的漏洞修補會公開處理。準備這次更新的 Willy Tarreau 寫道，先前的版本讓某些主題在文件不同處的說法不一致，新版把相關指引整合在一起。指南規定，核心資安名單保留給緊急的漏洞通報。",
+ "dive_html": "明文規定「AI 找到的漏洞走公開流程」，反映 AI 輔助掃描讓提交量暴增，核心維護者選擇把量大的通報導向公開修補，以免私下名單被淹沒。細節規則（哪類 bug 算緊急）素材後段未提供。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Linux kernel rewrites its security bug reporting rules",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+   "time": "2026-11-30T18:57:11+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

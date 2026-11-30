@@ -5,8 +5,8 @@
  "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-28T11:45:59+08:00",
- "updated_at": "2026-11-30T14:29:49+08:00",
- "version": 4,
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 5,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -324,6 +324,30 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
+   "url": "https://www.techmeme.com/261130/p15#a261130p15",
+   "time": "2026-11-30T20:10:01+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "PTT Stock",
+   "title": "[新聞] AI攻破RSA-2048傳聞刷屏，21位頂級密碼",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796028231.A.78D.html",
+   "time": null,
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "63",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
  "log": [
@@ -351,6 +375,14 @@
    "html": "科技新報（Unwire HK 授權轉載）報導，21 名密碼學家組成「密碼學事件審查小組」（CIRG），成員包括史丹佛大學的丹·博內（Dan Boneh）、約翰霍普金斯大學的馬修·格林（Matthew Green）與麻省理工學院的雅兒·陶曼·卡萊（Yael Tauman Kalai），各人以個人身分參與；小組將審視密碼分析的新進展，並就如何披露破解結果、通知受影響各方提出建議。官網顯示首份聲明即將發表，但截至 11 月 30 日上午內容與日期未公布。Anthropic 工程師 Steve Weis 11 月 29 日在 X 分享了小組名稱與官網，Anthropic 尚未公布任何研究。Scott Aaronson 11 月 27 日表示，據他掌握的資料，AI 實驗室將公布的是一項理論密碼分析突破，不會對已部署的密碼系統構成即時威脅；網傳「AI 已破解 RSA」仍未獲證實，也沒有資料顯示 CIRG 聲明與他所指的研究有關。Coinbase 11 月 28 日稱，尚無人公開展示能實際破解主要區塊鏈簽署機制的方法。",
    "update": "21 名密碼學家成立審查小組，Aaronson 稱 AI 實驗室將公布的是理論突破、不威脅現有系統，RSA 被破解的傳聞仍未獲證實",
    "refocus": false
+  },
+  {
+   "at": "2026-11-30T20:57:09+08:00",
+   "kind": "supplement",
+   "version": 5,
+   "html": "台灣時間 11 月 29 日，史丹佛大學的 Dan Boneh、約翰霍普金斯大學的 Matthew Green、麻省理工學院的 Vinod Vaikuntanathan 等 21 名密碼學者以個人身分成立獨立的「密碼學事件審查小組」（CIRG），負責評估密碼破解進展並協助漏洞通報。Anthropic 工程師 Steve Weis 轉發相關網址獲逾 190 萬次瀏覽，他事後澄清該小組與 Anthropic 無隸屬關係；Elon Musk 回覆稱「從好幾個人那裡聽說過」，未附證據。Scott Aaronson 在 11 月 25 日部落格稱「幾乎確定」有實驗室握有未公開成果，但也寫明在看到細節前，對成果內容沒有把握。截至 11 月 29 日，沒有任何 AI 實驗室或公開論文證實現行加密標準被攻破。另有密碼學者 Nadim Kobeissi 在 X 稱他拿到 Anthropic 本週預定公布的密碼分析成果，「確有成果，但不涉及 RSA」，該說法尚未獲 Anthropic 證實。",
+   "update": "21 名密碼學者成立獨立審查小組，仍無任何公開證據顯示加密被破解；另有密碼學者稱 Anthropic 預定公布的成果不涉及 RSA",
+   "refocus": false
   }
  ],
  "heat": {
@@ -359,7 +391,7 @@
   "media_weight": 10,
   "community": {
    "hn": 288,
-   "ptt": 23,
+   "ptt": 63,
    "v2ex": 0
   }
  }

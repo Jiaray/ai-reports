@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0186",
+ "title": "RubyGems.org 修補重大漏洞：持有推送權限的帳號可在登錄庫執行程式碼",
+ "line": "維護者在本機把正規表示式注入與 Ruby 記憶體損毀漏洞串連達成遠端程式碼執行",
+ "born_at": "2026-11-30T20:57:09+08:00",
+ "first_reported_at": "2026-11-30T18:43:14+08:00",
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "RubyGems.org"
+  ],
+  "keyword": [
+   "RubyGems",
+   "供應鏈安全",
+   "正規表示式"
+  ]
+ },
+ "summary_html": "Ruby 社群的中央套件庫 RubyGems.org 已修補一項重大漏洞：任何擁有可推送 API 金鑰的帳號，可把攻擊者控制的正規表示式放進上傳 gem 的中繼資料。維護者在上週發布的安全公告中說，他們在本機測試時把這個漏洞與 Ruby 正規表示式編譯器的記憶體損毀漏洞串連，達成遠端程式碼執行。The Hacker News 報導，gem 的使用者不需要採取任何動作；對生產環境遙測資料與 10 月 5 日至 11 月 4 日間發布的 29,100 個 gem 的檢視（後續結果文中被截斷）。",
+ "dive_html": "套件庫本身的伺服器端執行風險比單一惡意 gem 更嚴重，因為可能影響所有下游依賴。維護者的說明顯示這是修補後才公開、且稱使用者無須動作，但素材未給出是否曾被實際利用的完整結論，後續稽核結果值得追蹤。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "time": "2026-11-30T18:43:14+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

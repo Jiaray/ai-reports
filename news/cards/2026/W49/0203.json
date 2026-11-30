@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0203",
+ "title": "論文發現「給教師更多資訊」反而可能讓檢索增強生成的線上蒸餾監督變差",
+ "line": "加入標準答案證據後，HotpotQA 的 F1 在其他條件相同下下降 2.05",
+ "born_at": "2026-11-30T20:57:09+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "on-policy distillation",
+   "RAG",
+   "HotpotQA"
+  ]
+ },
+ "summary_html": "這篇論文研究檢索增強生成（RAG）中的「特權式線上蒸餾」（Privileged OPD）：線上蒸餾由教師為學生自己生成的回答打分，特權式版本另讓教師看到標準答案或佐證資料，直覺上資訊越多監督越好。作者在三個完整開發集、三個隨機種子上發現反直覺的現象：加入標準答案證據並不穩定地改善蒸餾，在 HotpotQA 上，其他條件相同時 F1 反而降低 2.05。他們以「可達性、投影、相容性」解釋反轉：資訊更多的教師更常選出正確回答，卻可能對答案 token 給出學生無法相容的獎勵分配。",
+ "dive_html": "這提醒蒸餾監督的品質取決於教師訊號是否與學生當前能產出的分布相容，而非教師多聰明。結論來自三個開發集與三個種子，樣本規模有限，是否能推廣到更大模型或其他任務，摘要沒有說明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+   "url": "https://huggingface.co/papers/2611.36826",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "+26",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

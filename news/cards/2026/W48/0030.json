@@ -5,8 +5,8 @@
  "line": "駭客入侵建立帳號與助學金申請系統，疑使用 FBI 示警過的開源 AI 工具 ARTEX",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-29T01:45:59+08:00",
- "updated_at": "2026-11-30T08:51:50+08:00",
- "version": 2,
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -108,6 +108,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "Malwarebytes Labs",
+   "title": "Hackers trigger password resets in College Board breach",
+   "url": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+   "time": "2026-11-30T20:16:32+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "Malwarebytes",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
   }
  ],
  "log": [
@@ -117,6 +129,14 @@
    "version": 2,
    "html": "NPR 11 月 29 日報導，美國大學委員會表示駭客很可能是利用 AI 工具，進入學生用來開帳號與申請助學金的系統，取得部分用戶的姓名與電子郵件。",
    "update": "美國大學委員會稱駭客很可能用 AI 工具入侵學生開帳號與申請助學金的系統，取得部分用戶姓名與電子郵件",
+   "refocus": false
+  },
+  {
+   "at": "2026-11-30T20:57:09+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Malwarebytes Labs 指出，感恩節當天，美國學生陸續收到大學委員會寄來的郵件，通知密碼已變更，但他們並未申請重設；駭客取得姓名與電子郵件，並觸發了密碼重設，部分學生因此無法登入。大學委員會確認遭入侵，並表示初步評估是這起行動涉及「近期被用來入侵全球其他大型機構系統的精密 AI 工具」。CSS Profile 助學金申請服務目前暫時下線，Malwarebytes 提醒學生提防利用這起事件的網路釣魚。",
+   "update": "大學委員會遭駭後，用戶收到未經申請的密碼變更通知，CSS Profile 暫時下線",
    "refocus": false
   }
  ],

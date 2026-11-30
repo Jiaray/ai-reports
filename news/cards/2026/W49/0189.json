@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0189",
+ "title": "Group-IB 揭露 MadApe 釣魚套件：濫用裝置代碼驗證，不索取密碼即可取得 Microsoft 365 存取權",
+ "line": "受害者完成登入後，攻擊者可取得存取權杖與刷新權杖",
+ "born_at": "2026-11-30T20:57:09+08:00",
+ "first_reported_at": "2026-11-30T17:52:24+08:00",
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Group-IB",
+   "Microsoft"
+  ],
+  "person": [
+   "Mansour Alhmoud",
+   "Faraz Ali"
+  ],
+  "keyword": [
+   "MadApe",
+   "Device Code",
+   "Microsoft 365"
+  ]
+ },
+ "summary_html": "Group-IB 威脅情報團隊揭露一套先前未被記錄的釣魚套件 MadApe：其釣魚頁面全程不收集密碼，卻能讓操作者取得 Microsoft 365 帳號存取權。這套套件濫用 Microsoft 的裝置代碼（Device Code）驗證流程；若受害者完成登入且存取控制允許，操作者可收到存取權杖，並在支援時取得刷新權杖，進而存取受害者的信箱與檔案。研究員 Mansour Alhmoud 與 Faraz Ali 提醒，驗證一旦成功就有後續風險。",
+ "dive_html": "因為沒有密碼可被輸入，傳統「看網址、別輸入密碼」的教育無法防堵，企業較有效的做法是限制或停用裝置代碼流程、以條件式存取規範可用情境。素材沒有說明具體受害規模。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+   "time": "2026-11-30T17:52:24+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0204",
+ "title": "REE 研究入學考：100 道開放式研究題，測試 AI 代理能否在 12 小時內改進專家解法",
+ "line": "題目涵蓋五大科學領域、23 個子領域，每題經領域專家審閱",
+ "born_at": "2026-11-30T20:57:09+08:00",
+ "first_reported_at": "2026-11-30T08:00:00+08:00",
+ "updated_at": "2026-11-30T20:57:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "REE",
+   "研究代理",
+   "基準測試"
+  ]
+ },
+ "summary_html": "論文指出，自主研究代理可透過反覆實驗改進解法，但評估這種能力需要提出開放式研究問題、並衡量相對於既有科學方法的改進幅度的基準。作者提出 REE（Research Entrance Exam），內含 100 道開放式研究題，橫跨五大科學領域與 23 個子領域；每題都取自該領域的現行研究，並由領域專家逐題審閱。每題設計成迭代改進任務：代理有最多 12 小時，改進一份可運作的起始解法，REE 再把成果與在相同條件下評估的專家解法放在同一量表上評分。",
+ "dive_html": "以「超越專家基準解」而非「答對題目」來計分，更貼近真實科研的價值，也較不易被記憶訓練資料取巧。摘要未給出各模型成績，也未說明專家解法如何在相同運算條件下比較，這些是判斷基準鑑別力的關鍵缺口。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+   "url": "https://huggingface.co/papers/2611.34646",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T20:57:09+08:00",
+   "heat_raw": "+14",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
