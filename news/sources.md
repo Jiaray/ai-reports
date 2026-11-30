@@ -85,7 +85,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | igb | iGaming Business | rss | https://igamingbusiness.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-28 |  |
 | ggrasia | GGRAsia | rss | https://www.ggrasia.com/feed |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-30 |  |
 | agbrief | Asia Gaming Brief | rss | https://agbrief.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-30 |  |
-| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-27 |  |
+| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-30 |  |
 | casinoorg | Casino.org News | rss | https://www.casino.org/news/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-11-29 |  |
 | gnews_macau_zh | Google News 澳門博彩 | rss | https://news.google.com/rss/search?q=%E5%8D%9A%E5%BD%A9%20%28site%3Amacaodaily.com%20OR%20site%3Aexmoo.com%20OR%20site%3Aallinmedia.com.hk%20OR%20site%3Atdm.com.mo%20OR%20site%3Agcs.gov.mo%29%20when%3A3d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant |  | 5 | 否 | gambling_news | 新聞 | zh-TW | gambling |  | 2026-11-25 | 2026-11-26 | Google News 的澳門媒體 site: 檢索，沒有正文 |
 
@@ -177,7 +177,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | guardian_health | The Guardian Health | rss | https://www.theguardian.com/society/health/rss |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-30 |  |
 | npr_health | NPR Health | rss | https://feeds.npr.org/1128/rss.xml |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-27 |  |
 | mongabay | Mongabay | rss | https://news.mongabay.com/feed/ |  | 20 | 是 | environment_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-28 | 台灣端沒有固定更新的環境媒體 feed |
-| pool_bbc_science | BBC Science & Environment | pool | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-28 |  |
+| pool_bbc_science | BBC Science & Environment | pool | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-30 |  |
 | pool_bbc_health | BBC Health | pool | https://feeds.bbci.co.uk/news/health/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-28 |  |
 | pool_guardian_environment | The Guardian Environment | pool | https://www.theguardian.com/uk/environment/rss |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-26 |  |
 | pool_who | WHO | pool | https://www.who.int/rss-feeds/news-english.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 |  |  |
@@ -185,8 +185,8 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | sciam | Scientific American | rss | https://www.scientificamerican.com/platform/syndication/rss/ |  | 10 | 是 | science_news | 新聞 | en | scitech |  | 2026-11-26 | 2026-11-29 | 部分付費 |
 | guardian_lifeandstyle | The Guardian Life and style | rss | https://www.theguardian.com/lifeandstyle/rss |  | 8 | 是 | life_news | 新聞 | en | lifestyle |  | 2026-11-25 |  | 則數 20→8（2026-11-26 第一次全收 16 則收 0） |
 | cna_culture | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/culture |  | 15 | 是 | culture_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-11-27 | 中央社文化分類 |
-| guardian_culture | The Guardian Culture | rss | https://www.theguardian.com/culture/rss |  | 10 | 是 | culture_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-11-29 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
-| cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-11-29 | 中央社影劇分類 |
+| guardian_culture | The Guardian Culture | rss | https://www.theguardian.com/culture/rss |  | 10 | 是 | culture_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-11-30 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
+| cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-11-30 | 中央社影劇分類 |
 | deadline | Deadline | rss | https://deadline.com/feed/ |  | 10 | 是 | entertainment_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-11-29 | 則數 20→10（2026-11-26 第一次全收 12 則收 2） |
 | cna_sport | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/sport |  | 10 | 是 | sports_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-11-30 | 中央社運動分類；則數 15→10（2026-11-26 第一次全收 13 則收 2） |
 | bbc_sport | BBC Sport | rss | https://feeds.bbci.co.uk/sport/rss.xml |  | 10 | 是 | sports_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-11-30 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
@@ -209,7 +209,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | huggingface | HF Papers | huggingface | https://huggingface.co/api/daily_papers |  | 20 | 是 | huggingface_papers | 論文 | en | deepread |  | 2026-11-25 | 2026-11-30 | Hugging Face Daily Papers，依票數 |
 | cell | Cell | rss | https://www.cell.com/cell/current.rss |  | 5 | 否 | papers | 論文 | en | deepread |  | 2026-11-26 |  | 每期目錄；文章頁擋抓取（403），用 feed 摘要 |
 | arxiv_ai | arXiv | rss | https://rss.arxiv.org/rss/cs.ai+cs.LG |  | 20 | 是 | papers | 論文 | en | deepread |  | 2026-11-26 | 2026-11-26 | cs.AI＋cs.LG 每日新論文，一天上百篇；沒有熱度排序 |
-| paul_graham | Paul Graham | rss | https://filipesilva.github.io/paulgraham-rss/feed.rss |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-25 | 2026-11-26 | 鏡像 feed，日期是每月 1 日 |
+| paul_graham | Paul Graham | rss | https://filipesilva.github.io/paulgraham-rss/feed.rss |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-25 | 2026-11-30 | 鏡像 feed，日期是每月 1 日 |
 | farnam_street | Farnam Street | rss | https://fs.blog/feed |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-25 | 2026-11-27 |  |
 | scott_young | Scott Young | rss | https://www.scotthyoung.com/blog/feed/ |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-25 |  |  |
 | lex_fridman | Lex Fridman | rss | https://lexfridman.com/feed/podcast |  | 3 | 是 | podcasts | 播客 | en | deepread |  | 2026-11-25 |  |  |
