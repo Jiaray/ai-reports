@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0005",
+ "title": "New Balance 日本官網 374 萬筆顧客資料外洩，源頭是行銷分析平台 KARTE 遭入侵",
+ "line": "供應商 PLAID 的 KARTE 服務被未授權存取，日本已有 570 家企業受波及",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-29T23:16:42+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費",
+   "軟體與雲端"
+  ],
+  "org": [
+   "New Balance",
+   "PLAID",
+   "ZOZO"
+  ],
+  "keyword": [
+   "KARTE",
+   "供應鏈攻擊",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "BleepingComputer 11 月 29 日報導，美國運動品牌 New Balance 的日本子公司公告，因第三方遭入侵，官方網路商店有 374 萬筆顧客紀錄外洩。New Balance 日本表示，服務供應商 PLAID 通知其顧客分析與行銷平台 KARTE 遭第三方未授權存取，後續調查發現公司提供給該服務的部分顧客資訊受影響。外洩資料包括顧客與會員在官網輸入的顧客編號、性別、生日、購買商品名稱，以及 12 萬筆雜湊過的電子郵件；不含全名、電話、信用卡資訊與帳號密碼。New Balance 稱雜湊過的電子郵件無法解密，但沒有說明用了哪種雜湊方法。PLAID 11 月 20 日更新說明，KARTE 事件影響日本 570 家企業，ZOZO 等大型電商也在受害名單中。",
+ "dive_html": "這是典型的供應鏈外洩：品牌自己的系統沒被攻破，資料是透過嵌在網站裡的行銷分析服務流出，一家 SaaS 出事就牽連 570 家客戶。台灣遊戲與電商團隊同樣大量串接第三方追蹤、分析與客服 SDK，應盤點送給這些服務的欄位是否超出必要範圍；生日加購買紀錄雖不含姓名，仍足以拿來做精準的冒名釣魚。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "New Balance 日本官方網路商店 374 萬筆顧客紀錄（顧客編號、性別、生日、購買商品名稱，另有 12 萬筆雜湊過的電子郵件）；不含全名、電話、信用卡與帳號密碼。PLAID 的 KARTE 事件共波及日本 570 家企業。"
+  },
+  {
+   "name": "處置",
+   "html": "New Balance 將直接以電子郵件通知受影響顧客，提醒不會以電話、郵件、簡訊索取銀行帳號、信用卡、驗證碼或密碼，並請顧客留意冒名詐騙、不要點擊可疑連結或附件。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "time": "2026-11-29T23:16:42+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

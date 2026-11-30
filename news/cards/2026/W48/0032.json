@@ -5,8 +5,8 @@
  "line": "五角大廈機密報告指出此事，SpaceX 事後加強身分驗證並暫停間接轉售計畫，馬斯克震怒",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-29T05:20:01+08:00",
- "updated_at": "2026-11-29T20:48:43+08:00",
- "version": 2,
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -54,7 +54,8 @@
   "person": [
    "馬斯克",
    "Pete Hegseth",
-   "Kingsley Wilson"
+   "Kingsley Wilson",
+   "Jim Himes"
   ],
   "keyword": [
    "Starlink",
@@ -187,6 +188,90 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "time": "2026-11-30T03:46:59+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "RFI 中文",
+   "title": "SpaceX否认伊朗军队在中东战事中使用星链",
+   "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261129-spacex%E5%90%A6%E8%AE%A4%E4%BC%8A%E6%9C%97%E5%86%9B%E9%98%9F%E5%9C%A8%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%8B%E4%B8%AD%E4%BD%BF%E7%94%A8%E6%98%9F%E9%93%BE",
+   "time": "2026-11-30T05:22:35+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "21 世紀經濟報道",
+   "title": "SpaceX否认伊朗使用“星链”对美军发动袭击",
+   "url": "https://m.21jingji.com/article/20261130/herald/25e77a76829ebd7702fd8e16071bf5b4.html",
+   "time": "2026-11-30T07:13:00+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "21 世紀經濟報道",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+   "url": "https://www.techmeme.com/261129/p14#a261129p14",
+   "time": "2026-11-30T03:55:02+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+   "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+   "time": "2026-11-30T05:14:23+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+   "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-11-30T04:33:00+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "time": "2026-11-30T07:43:42+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
  "log": [
@@ -197,12 +282,21 @@
    "html": "鉅亨網引述華盛頓郵報 4 名知情人士報導，除了伊朗擅用 Starlink，美軍也被指違反使用規範：五角大廈為低成本無人攻擊系統（LUCAS）採購的是僅限地面使用的 Starshield（星盾）方案，卻用在攻擊無人機上，而航空用方案價格高出 5 倍。雙方費用爭議今年 5 月浮上檯面，路透當時報導 SpaceX 要求把 LUCAS 的衛星通訊月費從 5,000 美元調高到 2.5 萬美元。一名熟悉 SpaceX 內部討論的人士說，事件曝光後當週至少兩名 SpaceX 高階主管遭解雇。SpaceX 收緊航空用戶身分驗證後，美國一名私人飛機飛行員說須重新提交身分與飛機註冊資料，月費也從 60 美元調到 200 美元。美國中央司令部拒絕說明伊朗是否在 3 月 1 日舒艾拜港襲擊中使用 Starlink。華盛頓近東政策研究所研究員 Holly Dagres 表示，據她了解川普政府不希望切斷伊朗境內的 Starlink，因為那是美方掌握伊朗國內情勢的重要開源情報管道。",
    "update": "華郵指美軍也違規把低價地面用 Starshield 方案用於攻擊無人機，SpaceX 曾要求月費從 5,000 美元漲到 2.5 萬美元，事後至少兩名高階主管遭解雇",
    "refocus": false
+  },
+  {
+   "at": "2026-11-30T08:51:50+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "SpaceX 11 月 29 日在 X 發文否認華盛頓郵報的報導，稱其「明顯錯誤且嚴重失實」，表示「無論公司內部或五角大廈都沒有證據顯示伊朗部隊用過 Starlink，因為這件事從未發生」，要求華郵撤稿並向 SpaceX 與美國民眾道歉。CNBC 報導，五角大廈對報導的一個關鍵元素提出異議，但沒有否認伊朗是否在軍事上使用 Starlink。即將接任眾院情報委員會主席的民主黨眾議員 Jim Himes 對 CNN 說，這件事「列在 SpaceX 必須回答的清單上」；CNBC 指出，國會民主黨人 1 月掌控國會前正在檢視 SpaceX 數十億美元的政府合約。",
+   "update": "SpaceX 否認伊朗曾用 Starlink 攻擊美軍、要求華郵撤稿道歉；五角大廈只質疑報導的一個元素、未否認伊朗使用",
+   "refocus": false,
+   "dive_html": "SpaceX 的否認與它在 3 月後收緊銷售、暫停轉售計畫的動作對不太起來；五角大廈也沒有正面否認伊朗用過 Starlink，爭點可能落在「機密報告是否存在」而非事件本身。民主黨接掌國會後，這會成為審查 SpaceX 國防合約的切入點。"
   }
  ],
  "heat": {
-  "outlets": 9,
-  "regions": 6,
-  "media_weight": 17,
+  "outlets": 12,
+  "regions": 7,
+  "media_weight": 22,
   "community": {
    "hn": 0,
    "ptt": 0,

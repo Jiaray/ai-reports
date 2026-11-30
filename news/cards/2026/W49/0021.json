@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0021",
+ "title": "Google Antigravity CLI 1.5.17 回歸錯誤：自訂代理消耗 Gemini 配額變成 4 倍",
+ "line": "GitHub issue 實測同樣的代理、模型與提示詞，1.5.17 每個 token 扣的週配額與 5 小時配額都是 1.5.16 的 4 倍",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-29T18:46:31+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Antigravity CLI",
+   "Gemini",
+   "ACP",
+   "配額"
+  ]
+ },
+ "summary_html": "一名開發者 11 月 26 日在 Google Antigravity CLI 的 GitHub 儲存庫回報錯誤（issue #1890）：從 1.5.17 版起，用 `agy acp --agent &lt;自訂代理&gt;` 執行時，每個 token 消耗的 Gemini 週配額與 5 小時配額都剛好是 1.5.16 的 4.00 倍；同樣的自訂代理、模型與提示詞，在 1.5.16 沒有這個情況。若不指定自訂代理、使用預設代理，兩個版本每個 token 的配額消耗相同。回報者在 Linux（Fedora）上用消費者 OAuth 方案、以無頭的 ACP stdio 用戶端重現，並附上最小重現步驟：建立一個沒有工具、只有一行提示詞的自訂代理，先讀取基準配額，再比對兩個版本的扣減量。1.5.17 的版本說明沒有提到自訂代理會套用 4 倍乘數。這則 issue 已被標上回歸（regression）、計費與配額等標籤，在 Hacker News 獲得 585 分。",
+ "dive_html": "剛好 4 倍、且只發生在自訂代理，比較像計費邏輯把自訂代理誤算成別的計價類別，而不是模型本身變貴；在官方修正前，依賴自訂代理的團隊可考慮先停在 1.5.16。事件也凸顯訂閱制配額不透明的風險：使用者只能靠自己反覆讀配額才發現被多扣。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "time": "2026-11-29T18:46:31+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "585 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50686688",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 585,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

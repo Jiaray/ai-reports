@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0035",
+ "title": "論文 TrojanMaxxing：讓 Claude Opus 5.5 等代理直接改權重，免訓練替視覺語言模型植入後門",
+ "line": "研究者用「權重空間程式設計」植入後門，內容審核任務攻擊成功率 93% 到 100%，正常準確率不受影響",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T01:12:02+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Ahaan Dabholkar",
+   "Saurabh Bagchi"
+  ],
+  "keyword": [
+   "TrojanMaxxing",
+   "權重空間程式設計",
+   "VLM 後門",
+   "Claude Opus 5.5"
+  ]
+ },
+ "summary_html": "Ahaan Dabholkar、Harshvardhan Patel、Michalis Polychronakis、Saurabh Bagchi 11 月 20 日在 arXiv 發表論文〈TrojanMaxxing〉。論文指出，近期研究顯示大型語言模型能直接解讀其他神經網路的權重、理解它們在計算什麼，並在不靠梯度最佳化的情況下直接修改，這種能力稱為「權重空間程式設計」（WSP），已被用來提升數學推理、醫療問答等基準表現。作者把替視覺語言模型（VLM）植入後門重新定義成一個 WSP 任務，用 Claude Opus 5.5 與 Mythos 5.2 代理檢查模型權重、做針對性修改，並共同設計一個肉眼難以察覺的視覺觸發器來啟動後門，全程不用任何最佳化或訓練。結果在內容審核任務的攻擊成功率為 93% 到 100%，OCR 任務為 78% 到 100%，同時維持模型原本的正常準確率。作者認為最重要的發現是：免訓練植入後門，只要「請代理去做」就可能辦到。論文 14 頁，在 Hacker News 獲得 183 分。",
+ "dive_html": "過去植入後門通常要資料投毒或重新訓練，門檻在算力與資料；這篇顯示前沿代理能直接動手改權重，攻擊門檻降到「會下指令」。對下載開源權重來部署的團隊，代表只檢查訓練資料來源已不夠，模型檔案本身的完整性驗證與行為測試更重要；論文目前是預印本，攻擊在更大模型上是否同樣有效仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "time": "2026-11-30T01:12:02+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "183 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50689903",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 183,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0018",
+ "title": "微軟宣布淘汰 Windows 內建 Telnet 用戶端，將在未來版本移除，同批淘汰家庭安全 App",
+ "line": "telnet.exe 停止開發，原本就是預設不安裝的選用元件，移除時程未公布",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T06:00:00+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft"
+  ],
+  "keyword": [
+   "Telnet",
+   "Windows",
+   "telnet.exe"
+  ]
+ },
+ "summary_html": "Slashdot 引述 BetaNews 報導，微軟宣布淘汰 Windows 的 Telnet 用戶端 telnet.exe，停止這個數十年歷史工具的開發，並將在未來的 Windows 版本中完全移除，同時移除的還有「家庭安全」App 與藍牙 MTP 功能。微軟沒有說明完整的移除時程，只表示「Telnet 用戶端已淘汰，將在未來版本從 Windows 移除」；Telnet 本來就是選用元件、預設不安裝。PC Gamer 指出，Telnet 是 1990 年代以前遠端開啟命令列的主力工具，連路由器、玩文字線上遊戲都靠它；但它預設不加密傳輸的資料，早已被 PowerShell、PuTTY 等工具取代。",
+ "dive_html": "對多數人沒有影響，但仍用 telnet 指令快速測試連接埠或連老舊網通設備的工程師，應改用 PowerShell 的 Test-NetConnection 或 SSH 工具，並把依賴 telnet.exe 的維運腳本改掉。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "Microsoft Deprecates Its Telnet App in Windows",
+   "url": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows",
+   "time": "2026-11-30T06:00:00+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "27 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

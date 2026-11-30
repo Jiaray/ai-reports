@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0024",
+ "title": "Fortinet 自建 FortiSASE 台灣節點第三季啟用，直連本地電信商主打低延遲與資料落地",
+ "line": "新節點 TPE-F1 不同於 2024 年架在 GCP 上的版本，因採購成本上漲較原規畫延後",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T06:05:43+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "電信"
+  ],
+  "org": [
+   "Fortinet",
+   "Akamai",
+   "Palo Alto Networks",
+   "Zscaler"
+  ],
+  "keyword": [
+   "FortiSASE",
+   "SASE",
+   "資料落地",
+   "PoP"
+  ]
+ },
+ "summary_html": "iThome 報導、ICSDA 整理，Fortinet 宣布在台自建的 FortiSASE 網路存取節點 TPE-F1 已於今年第三季正式啟用，直接介接台灣主要電信商線路，所有授權等級的用戶都能選用。它和 2024 年推出、以 Google Cloud 為營運平台的台灣 Public Cloud PoP（TPE-G2）不同：TPE-G2 是全虛擬化託管架構、擴展快；TPE-F1 由 Fortinet 自建自營，存取本地企業資源或 SaaS 時封包不必繞道海外。Fortinet 說新節點能降低延遲、強化資料落地與主權，並分擔亞太區流量；但自建成本高，加上近兩年採購成本上漲，時程比原規畫晚。Fortinet 也說明全球近 200 個節點分成 Compute PoP（提供完整資安功能）與 Edge PoP（只把流量轉送到就近的 Compute PoP），官方文件與狀態網站列出的數量對不上，是因為沒有公開列出 Edge PoP。Akamai、Palo Alto Networks、Zscaler 也已在台設有資料中心或存取點。ICSDA 觀點指出，這則比較像廠商在台灣市場的佈局宣言，選購時別只看節點數，要問清楚節點類型、資安功能是否完整與資料在哪裡處理。（ICSDA 觀點）",
+ "dive_html": "對受金管會或政府資安法規約束的客戶，「資料在台處理」是採購門檻，Fortinet 自建節點補上的是這一塊。節點數把 Edge PoP 也算進去的做法，提醒採購方比較 SASE 廠商時要以 Compute PoP 的位置與數量為準，並把資料處理地點寫進合約。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "低危（ICSDA 標籤）；服務佈署消息，不是漏洞或攻擊事件，沒有受害情形。受益對象是需要在地化雲端資安服務的台灣企業，特別是受法規限制的政府與金融業。"
+  },
+  {
+   "name": "處置",
+   "html": "不需緊急處理；評估導入 SASE 的企業應向廠商確認節點類型（Public Cloud PoP 或自建 PoP、Compute PoP 或 Edge PoP）、資料處理與落地範圍，並查證公布的節點數與運作狀態網站是否一致。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Fortinet自建臺灣機房上線",
+   "url": "https://www.ithome.com.tw/news/180868",
+   "time": "2026-11-30T06:05:43+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

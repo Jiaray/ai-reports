@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0007",
+ "title": "SANS ISC：線上 PHP 混淆工具 obfuscator.tools 在輸出的程式碼裡偷塞後門",
+ "line": "讀者發現用它混淆的 PHP 程式會多出一段外連的隱藏程式碼，混淆後難以察覺",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T05:02:10+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SANS ISC",
+   "DNSBunker.org"
+  ],
+  "person": [
+   "Johannes Ullrich"
+  ],
+  "keyword": [
+   "PHP 混淆",
+   "obfuscator.tools",
+   "後門",
+   "供應鏈"
+  ]
+ },
+ "summary_html": "SANS 網路風暴中心（ISC）的 Johannes Ullrich 11 月 29 日發文，指出網路上有許多方便的網頁版 PHP 混淆工具，其中讀者、DNSBunker.org 的 Patrick Scholing 發現 obfuscator[.]tools 不只混淆程式碼，還會在輸出結果裡夾帶額外的程式碼。Ullrich 用一行只輸出字元的 PHP 測試，選擇「Legacy STT」方法後，得到一段長得多、以 base64 加 gzip 壓縮再用 eval 執行的程式；他把 eval 換成 print 解開後，發現裡面多了一段原本不存在、會連到外部網址的程式碼。他指出，因為輸出本來就被混淆，植入的後門很可能不會被使用者注意到。文章開頭也提醒，會想混淆程式碼、藏後門的理由大多不是「好」理由。",
+ "dive_html": "混淆工具的使用者本來就看不懂輸出，正好成為植入後門最理想的管道；這跟用來路不明的線上壓縮器、打包器處理前端程式碼是同一類風險。PHP 後端或使用 PHP 外掛的團隊，應改用可離線執行、原始碼公開的工具，並在部署流程中掃描 eval、gzinflate、base64_decode 這類組合。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用網頁工具 obfuscator[.]tools 混淆 PHP 程式碼的開發者與其網站；原文沒有統計受影響數量、沒有 CVE。利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補方式；已用該工具混淆並部署的程式碼，應以原始碼重新產出並檢查是否含不明的 eval 或外連程式碼。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "SANS ISC",
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33556",
+   "time": "2026-11-30T05:02:10+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "SANS ISC",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

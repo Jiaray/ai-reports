@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0016",
+ "title": "《RuneScape》開發商 Jagex 遭入侵，數百萬玩家電子郵件外洩，呼籲全體玩家立即改密碼",
+ "line": "雜湊密碼與驗證器資訊也可能外流，雙因素驗證 App 暫時停用、改用電子郵件驗證",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T04:02:26+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Jagex"
+  ],
+  "keyword": [
+   "RuneScape",
+   "Old School RuneScape",
+   "密碼外洩",
+   "雙因素驗證"
+  ]
+ },
+ "summary_html": "The Verge 11 月 29 日報導，《RuneScape》與《Old School RuneScape》11 月 28 日（週六）下線，因為開發商 Jagex 偵測到系統遭未授權存取；Jagex 隨後確認遭入侵，數百萬名玩家的電子郵件外洩，雜湊過的密碼與驗證器資訊也可能外流。服務已經恢復，Jagex 建議所有玩家立即改密碼。原本用驗證器 App 做雙因素驗證的玩家，該功能已被暫時停用，需改用電子郵件驗證登入，登入後可再設定偏好的方式。Jagex 表示遊戲資料、付款細節與其他敏感資料沒有外洩，但提醒玩家提防釣魚詐騙，並承諾會對停機時間做補償，細節預計本週稍晚公布。",
+ "dive_html": "驗證器資訊可能外流是這起事件最嚴重的部分：若 TOTP 種子被拿走，攻擊者可自行產生驗證碼，Jagex 因此直接停用所有驗證器綁定。台灣遊戲營運團隊可借鏡兩點：TOTP 種子要和密碼雜湊分開加密存放，並預先準備大規模重設 2FA 的流程與玩家溝通範本；同一時間也應提醒自家玩家，撞庫攻擊常緊跟在大型遊戲外洩之後。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "《RuneScape》與《Old School RuneScape》數百萬名玩家的電子郵件，可能還有雜湊過的密碼與驗證器資訊；Jagex 稱遊戲資料、付款資訊與其他敏感資料未外洩。"
+  },
+  {
+   "name": "處置",
+   "html": "Jagex 建議所有玩家立即更改密碼；原本使用驗證器 App 的雙因素驗證已暫時停用，需先以電子郵件驗證登入，登入後再重新設定；並提醒留意釣魚詐騙。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Verge",
+   "title": "RuneScape breached, dev says change your password ASAP",
+   "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+   "time": "2026-11-30T04:02:26+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

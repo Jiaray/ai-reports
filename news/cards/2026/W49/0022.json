@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0022",
+ "title": "多名用戶稱因使用 Gemini 遭 Google 封鎖整個帳號，Hacker News 熱議連帶風險",
+ "line": "有人 Google 帳號被停用後在 X 求助、獲 67 萬次瀏覽；外洩 Gemini API 金鑰也可能讓整個帳號被停權",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-29T22:01:07+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Gemini",
+   "帳號停權",
+   "Google 帳號"
+  ]
+ },
+ "summary_html": "一名 X 用戶 11 月 28 日貼文說自己的 Google 帳號被封鎖，另一名用了 Gmail 近 20 年的用戶轉貼表示，這讓他對使用 Gemini 與家庭共享方案感到害怕：一旦帳號被停用，日常生活、收入與付帳都會受影響。他呼籲 Google 限縮 Gemini 違規處分的波及範圍、把服務條款的允許與禁止寫清楚，或降低偵測系統的誤判。這則貼文累計約 67.8 萬次瀏覽，轉到 Hacker News 後獲得 555 分，成為當天 AI 版熱門討論。Hacker News 上另有一則「外洩的 Gemini API 金鑰可能導致整個 Google 帳號被停權」的貼文同時受到關注；還有人架設 bannedfromgoogle.com，提供 Gmail、登入、密碼、相片等 19 項 Google 服務的搬遷指南，強調申訴值得提，但不能當成持續營運的計畫。",
+ "dive_html": "這是社群上的個案與擔憂，Google 沒有公開說明封鎖原因，也看不出是否與 Gemini 直接相關。但問題的核心是同一個帳號綁著 Gmail、登入、付款與 AI 服務，任何一項觸發違規判定都可能全面停權；開發者應把 Gemini API 金鑰與個人主帳號分開，並為依賴 Google 登入的服務準備備援。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "time": "2026-11-29T22:01:07+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "555 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50687973",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+   "url": "https://twitter.com/edandersen/status/2127012038471987306",
+   "time": "2026-11-30T03:27:42+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "39 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50691211",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "time": "2026-11-30T07:02:27+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "149 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50693315",
+   "family": "bannedfromgoogle.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 555,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

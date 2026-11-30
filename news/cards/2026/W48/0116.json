@@ -5,8 +5,8 @@
  "line": "胡塞武裝持續攻擊沙烏地，雙方互相把對方港口列為目標，衝突再升級",
  "born_at": "2026-11-29T20:48:43+08:00",
  "first_reported_at": "2026-11-29T16:51:00+08:00",
- "updated_at": "2026-11-29T20:48:43+08:00",
- "version": 1,
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -14,7 +14,8 @@
  "tags": {
   "topic": [
    "戰爭與衝突",
-   "國防與軍事"
+   "國防與軍事",
+   "能源"
   ],
   "taiwan": "間接",
   "region": [
@@ -48,13 +49,15 @@
   ],
   "person": [
    "馬里奇",
-   "薩里"
+   "薩里",
+   "阿拉格齊"
   ],
   "keyword": [
    "麥加共同防禦協定",
    "拉斯伊薩港",
    "吉達港",
-   "紅海"
+   "紅海",
+   "曼德海峽"
   ]
  },
  "summary_html": "巴基斯坦軍方 11 月 29 日聲明，巴國 28 日已派兵進駐沙烏地阿拉伯，這項部署「展現巴基斯坦對沙烏地安全、主權及領土完整堅定不移的承諾」；軍方公關單位 ISPR 說 28 日舉行了送行儀式。派兵前一天（27 日），麥加防衛聯盟戰略、政治及國防委員會在伊斯蘭馬巴德召開第二次會議，巴基斯坦、沙烏地與土耳其文武高層出席。「麥加共同防禦協定」8 月簽署，背景是與伊朗結盟的葉門胡塞武裝和沙烏地支持的部隊衝突升高、並攻擊沙烏地。路透先前報導，美以對伊朗開戰期間巴基斯坦已部署數千名士兵與一個中隊戰機，10 月時累計 3 萬至 4 萬人協助防衛沙國邊界與攔截無人機、飛彈。同日，沙烏地聯軍發言人馬里奇在 X 發布拉斯伊薩港（Ras Isa）照片與位置，要求平民撤離這座胡塞控制的紅海港口；聯軍並公布空襲胡塞飛彈生產「重要資源」的影片。胡塞軍事發言人薩里隨即宣布，吉達港及沙烏地在紅海沿岸所有港口都將成為攻擊目標，並呼籲立即撤離，胡塞稱這是回應沙國對拉斯伊薩港的攻擊。路透引述聯軍官員說，只要胡塞願意上談判桌，戰爭「明天」就能結束。",
@@ -228,13 +231,71 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "BBC Top News",
+   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+   "time": "2026-11-30T05:25:49+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Saudi-led coalition urges Houthis to return to negotiations",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations",
+   "time": "2026-11-30T03:14:13+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+   "time": "2026-11-30T08:00:00+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+   "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-11-30T01:06:00+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-11-30T08:51:50+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "BBC 報導，胡塞武裝 11 月 29 日宣稱攻擊了沙烏地吉達港、東部產油省的天然氣設施與其他目標，沙國沒有證實，也不清楚是否造成損害。沙烏地聯軍發言人馬里奇說，聯軍打擊了拉斯伊薩港的 5 個目標，以及另外 19 個協助胡塞發射飛彈與無人機的目標，並攔截 3 枚巡弋飛彈；胡塞發言人薩里稱攻擊是回應沙國的「侵略」。BBC 指出，胡塞 11 月中旬完成兩個月的攻勢、奪下曼德海峽周邊地區，政府軍撤守亞丁；由於美以對伊朗開戰後荷莫茲海峽實質關閉，沙烏地仰賴紅海出口石油，這次奪地推升了全球油價。Al Jazeera 報導，伊朗外長阿拉格齊說與美國的間接談判「沒有新進展」。",
+   "update": "胡塞武裝宣稱攻擊沙烏地吉達港與東部天然氣設施，沙國聯軍打擊拉斯伊薩港等 24 個目標並攔截 3 枚巡弋飛彈",
+   "refocus": true,
+   "dive_html": "沙烏地石油出口已因荷莫茲海峽關閉轉向紅海，胡塞若真能打到吉達港與東部氣田，威脅的是沙國剩下的出口通道，油價與航運保險都會直接反應。"
+  }
+ ],
  "heat": {
-  "outlets": 10,
+  "outlets": 12,
   "regions": 6,
-  "media_weight": 21,
+  "media_weight": 25,
   "community": {
    "hn": 0,
    "ptt": 0,

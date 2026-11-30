@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0019",
+ "title": "研究員發現公開資料庫存近 20 億筆登入憑證，含 Cookie 與 session token，可能繞過雙因素驗證",
+ "line": "Jeremiah Fowler 稱是他見過最大規模，Gmail 相關紀錄約 6 億筆，另有 6,142 萬筆政府信箱",
+ "born_at": "2026-11-30T08:51:50+08:00",
+ "first_reported_at": "2026-11-30T01:26:09+08:00",
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "ExpressVPN",
+   "Google",
+   "Roblox",
+   "Discord",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "person": [
+   "Jeremiah Fowler"
+  ],
+  "keyword": [
+   "infostealer",
+   "憑證外洩",
+   "session token",
+   "Cookie"
+  ]
+ },
+ "summary_html": "資安研究員 Jeremiah Fowler 11 月 24 日透過 ExpressVPN 發布報告，指他發現一個沒有密碼保護也沒加密的公開資料庫，存有約 20 億筆憑證，包括電子郵件、登入名稱與密碼；看起來可能來自地下黑市，也可能是合法的研究資料集。他抽查部分紀錄，看到可能含應用程式儲存的憑證、瀏覽器密碼、Cookie、session token、驗證資料與裝置資訊。Fowler 說這是他從事研究以來見過最大的一批，是他今年稍早回報的 1.49 億筆外洩的 13 倍以上；上次多半只有帳號、密碼與登入網址，這次多了 session token、Cookie 與裝置資料，讓攻擊者有更多入侵方式。資料庫共 8,471 個資料夾、以明文存放，部分依國家分類（US、UK、FR、DE、ES、MX），約 40 萬份文件似乎來自為每位受害者分開建資料夾的進階惡意程式。IT 之家整理的估算包括 Gmail 6.08 億筆、Google 服務 1.14 億筆、Facebook 8,801 萬筆、Roblox 4,173 萬筆、Amazon 3,664 萬筆、X 3,289 萬筆、Discord 2,076 萬筆、Netflix 1,983 萬筆、PayPal 1,515 萬筆，OpenAI 相關約 186 萬筆、Claude 約 9,500 筆，另有約 6,142 萬筆與 .gov 信箱相關。報導強調這些數字不等於同樣多的獨立用戶或有效憑證，也沒有證據顯示上述公司系統被直接攻破。此事在 Hacker News 獲 179 分。",
+ "dive_html": "資料夾結構顯示這批資料主要來自竊密惡意程式（infostealer），風險重點不在密碼而在 session token 與 Cookie：攻擊者直接沿用已登入的工作階段，雙因素驗證就派不上用場。Roblox、Discord 名列前茅，遊戲與社群平台營運方應檢查 session 是否綁定裝置與 IP、異常地點登入是否強制重新驗證；開發團隊內部也該盤點同事電腦上的瀏覽器是否存有雲端與版本庫的長效登入。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 20 億筆憑證（電子郵件、登入名稱、密碼、瀏覽器儲存的密碼、Cookie、session token、裝置資訊），8,471 個資料夾；估計含 Gmail 約 6.08 億筆、Google 各服務 1.14 億筆、Facebook 8,801 萬筆、Roblox 4,173 萬筆、Amazon 3,664 萬筆、Discord 2,076 萬筆，以及約 6,142 萬筆 .gov 信箱。數字可能含重複、過期與舊外洩資料，沒有證據顯示相關公司內部系統被攻破。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供完整處置建議；資料庫在研究員發現時未設密碼也未加密。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "近 20 亿条登录凭证泄露：含谷歌亚马逊等平台数据，双重验证也未必安全",
+   "url": "https://www.ithome.com/1/034/269.htm",
+   "time": "2026-11-30T07:56:05+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "time": "2026-11-30T01:26:09+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "179 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50690043",
+   "family": "expressvpn.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 179,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "Google 原申請由氣冷改水冷的變更遭撤銷、上訴待明年初裁決，300 名工人已停工",
  "born_at": "2026-11-29T13:16:39+08:00",
  "first_reported_at": "2026-11-29T01:09:41+08:00",
- "updated_at": "2026-11-29T13:16:39+08:00",
- "version": 1,
+ "updated_at": "2026-11-30T08:51:50+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -18,7 +18,8 @@
   ],
   "taiwan": "無",
   "region": [
-   "歐洲"
+   "歐洲",
+   "北美"
   ],
   "form": "新聞",
   "weight": "中",
@@ -43,13 +44,15 @@
   ],
   "person": [
    "Raphaël Stokis",
-   "Nicolas Yernaux"
+   "Nicolas Yernaux",
+   "François Desquesnes"
   ],
   "keyword": [
    "資料中心",
    "規劃許可",
    "水冷",
-   "AI 資料中心"
+   "AI 資料中心",
+   "Botetourt 郡"
   ]
  },
  "summary_html": "衛報報導，比利時當局下令 Google 停止興建南部一座大型資料中心，因為 Google 變更原始規劃許可條件的申請沒有獲准。瓦隆大區官員 Raphaël Stokis 對公共廣播 RTBF 說，「檢查人員到場發現建築幾乎完工、結構工程已完成，儘管許可已被拒絕」，現場 300 名工人已收到口頭停工令，並以書面通知 Google。Google 2025 年申請變更計畫（主要是從氣冷改為水冷），原本獲地方當局核准，後因抗議遭撤銷，Google 已上訴，裁決預計明年初出爐；綠色和平的報告顯示 Google 在上訴未決期間仍持續施工。這棟建築約 3 公頃，位於沙勒羅瓦以西約 9 英里、Aiseau-Presles 一處 50 公頃的舊煤礦區商業園區，是 Google 在此原規劃的三棟之一。瓦隆大區政府發言人 Yernaux 說 Google 非法興建屬嚴重違法。Google 表示依地方政府要求暫停施工、等待進一步指示，並說在比利時經營超過 15 年、致力遵守法律。BBC 指出全球對資料中心的環境反彈正在擴大。",
@@ -91,13 +94,47 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "Fortune",
+   "title": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
+   "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/",
+   "time": "2026-11-30T03:09:54+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Politico Europe",
+   "title": "Google halts Belgian data center construction amid permit dispute",
+   "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
+   "time": "2026-11-29T22:08:17+08:00",
+   "added_at": "2026-11-30T08:51:50+08:00",
+   "heat_raw": "",
+   "family": "Politico",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-11-30T08:51:50+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Fortune 報導，瓦隆大區檢查人員 11 月 26 日（週四）到 Google 位於沙勒羅瓦附近 Farciennes 的工地，要約 300 名工人停工；三天前，美國維吉尼亞州一名法官也下令 Google 在 Botetourt 郡的另一座資料中心園區停工，理由是郡監事會核准案子時違反州政府資訊公開法。Fortune 補充 Farciennes 案的經過：Google 2024 年取得三棟氣冷資料中心的許可，後來申請把其中兩棟合併成一棟、改抽桑布爾河的河水冷卻，屬於 50 億歐元比利時雲端與 AI 基礎建設承諾的一部分；瓦隆規劃部長 François Desquesnes 8 月以用水需求與乾旱風險撤銷變更許可，Google 上訴並持續施工，直到綠色和平比利時分部附衛星影像提出緊急申訴。Google 說原本的氣冷許可仍然有效。",
+   "update": "Google 一週內在比利時與美國維吉尼亞州的兩座資料中心都被下令停工，維州法官認定郡府核准時違反資訊公開法",
+   "refocus": false,
+   "dive_html": "兩張停工令來源不同：比利時是政府執行環境許可，維州則是居民告地方政府違反程序，聯邦層級反而在推動加速興建。AI 資料中心的阻力正從電力延伸到用水與程序正當性，選址與許可時程將成為擴建的主要不確定因素。"
+  }
+ ],
  "heat": {
-  "outlets": 3,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 8,
   "community": {
    "hn": 0,
    "ptt": 0,
