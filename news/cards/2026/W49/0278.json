@@ -5,8 +5,8 @@
  "line": "她 2025 年遭缺席判處死刑，支持者在其家鄉戈巴爾甘傑封鎖公路",
  "born_at": "2026-12-01T12:49:00+08:00",
  "first_reported_at": "2026-12-01T10:37:51+08:00",
- "updated_at": "2026-12-01T12:49:00+08:00",
- "version": 1,
+ "updated_at": "2026-12-01T20:55:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -31,15 +31,19 @@
    "IN"
   ],
   "event": [
-   "爭議風波"
+   "爭議風波",
+   "示威抗議"
   ],
   "org": [
    "孟加拉人民聯盟",
-   "孟加拉邊防軍"
+   "孟加拉邊防軍",
+   "人民聯盟",
+   "孟加拉民族主義黨"
   ],
   "person": [
    "Sheikh Hasina",
-   "Tarique Rahman"
+   "Tarique Rahman",
+   "Randhir Jaiswal"
   ],
   "keyword": [
    "引渡",
@@ -87,13 +91,34 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "TIME",
+   "title": "Protests in Bangladesh Turn Deadly as Exiled Leader Plans Return",
+   "url": "https://time.com/article/2026/12/01/bangladesh-protests-unrest-political-violence-sheikh-hasina-awami-league-rahman/",
+   "time": "2026-12-01T17:35:00+08:00",
+   "added_at": "2026-12-01T20:55:03+08:00",
+   "heat_raw": "",
+   "family": "TIME",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-01T20:55:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "TIME 報導，哈西娜返國計畫已引發數週暴力示威，至少 6 人死亡、數十人受傷：週日人民聯盟支持者與政府支持者衝突中 2 人死亡；11 月稍早，執政的孟加拉民族主義黨（BNP）旗下團體的兩名地方領袖在據稱遭人民聯盟成員攻擊遊行時喪生，另有 2 人死於騷亂。哈西娜週一對路透說，即使面臨死刑也無法阻止她 12 月 16 日「不惜一切代價、以任何方式」返國，包含可能無證件陸路越境；孟加拉政府說不會與她談判、只允許透過引渡返國，邊防軍已戒備阻止人民聯盟領袖由印度陸路非法入境。印度外交部發言人 Randhir Jaiswal 上週說，願意以旅行證件自願返國的公民案件，與引渡請求是兩回事。孟加拉 2024 年 12 月已請求引渡她，她 79 歲。",
+   "update": "孟加拉近週因哈西娜返國計畫爆發的示威已造成至少 6 死，週日衝突再有 2 人死亡",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 3,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,
