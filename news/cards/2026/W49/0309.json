@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0309",
+ "title": "Netflix 發表 Glownet 模型，可把 8-bit SDR 素材轉成 16-bit 4K HDR",
+ "line": "模型輸出 ACES2065-1 格式，目前只在少量製作專案測試且鏡頭須人工逐一檢查",
+ "born_at": "2026-12-01T16:49:40+08:00",
+ "first_reported_at": "2026-12-01T02:56:37+08:00",
+ "updated_at": "2026-12-01T16:49:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Netflix"
+  ],
+  "keyword": [
+   "Glownet",
+   "SDR 轉 HDR",
+   "ACES",
+   "影視後製"
+  ]
+ },
+ "summary_html": "IT之家報導，Netflix 推出 Glownet 模型，可把壓縮的 SDR 素材處理成適合專業影視製作的 HDR 內容。官方稱模型能把8-bit 色深提升到16-bit，擴大動態範圍與色域，並把解析度拉到4K。與傳統生成式 AI 不同，Glownet 會生成對應具體場景的後設資料，反映現實世界的光線與色彩；輸出採 ACES2065-1 格式，可直接進入視覺特效與調色的 ACES 工作流。模型有三個模組：Structure Engine 負責消除畫面瑕疵並提升解析度與色彩位深，且保留創作者設定的景深；Scene Engine 依整幅畫面估算場景亮度與色彩；Color Engine 負責擴大動態範圍與色域。Netflix 目前在少量影視製作專案測試，任何可能出現在最終成片的鏡頭仍需人工逐一檢查。Hacker News 上相關討論獲177分。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "Netflix 推出 Glownet 模型：可将 8-bit SDR 素材转换至 16-bit HDR",
+   "url": "https://www.ithome.com/1/035/083.htm",
+   "time": "2026-12-01T16:30:59+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+   "time": "2026-12-01T02:56:37+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "177 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50704184",
+   "family": "netflixtechblog.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 177,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

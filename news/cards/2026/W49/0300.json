@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0300",
+ "title": "贊助稿：AI 代理5分鐘內從GitHub洩露金鑰取得Azure Key Vault資料",
+ "line": "GitGuardian引述微軟披露的ARTEX案例，指出洩露到被濫用的時間已縮到分鐘級",
+ "born_at": "2026-12-01T16:49:40+08:00",
+ "first_reported_at": "2026-12-01T14:30:17+08:00",
+ "updated_at": "2026-12-01T16:49:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "GitGuardian",
+   "FBI"
+  ],
+  "keyword": [
+   "ARTEX",
+   "憑證洩露",
+   "AI 代理",
+   "Azure Key Vault",
+   "AntiFox"
+  ]
+ },
+ "summary_html": "這是GitGuardian贊助的專欄稿（作者為該公司開發者倡導主管Dwayne McDaniel）。文章引用微軟威脅情報團隊11月初披露的案例：一個使用開源AI滲透測試框架ARTEX的AI代理，在公開GitHub上搜到洩露的應用程式用戶端金鑰，以服務主體身分登入Microsoft Entra ID，搜尋開始5分鐘後就開始從Azure Key Vault取資料。部分Key Vault請求因API版本錯誤失敗，約28秒後代理改用正確版本、以同一組金鑰成功，全程無人介入。數日後FBI發布ARTEX的FLASH警示，指部分入侵從鎖定目標到取得特權存取不到3小時；研究人員也把衍生自ARTEX的框架AntiFox連結到AWS環境的類似活動。作者主張問題並非新型態：洩露憑證本來就存在，改變的是洩露到首次濫用的時間，歷年累積的技術債與祕密管理疏失讓攻擊更容易得逞。",
+ "dive_html": "文章來自銷售祕密偵測產品的廠商，結論偏向「必須自動化輪替」，讀時需把廠商立場與微軟、FBI公布的事實分開看。可驗證的重點是時間窗：憑證一旦推上公開儲存庫，人工發現再撤銷往往來不及，開發團隊應優先做提交前掃描與短效憑證，而不是依賴事後輪替。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "在公開GitHub儲存庫洩露應用程式用戶端金鑰（client secret）的組織；案例涉及Microsoft Entra ID與Azure Key Vault，另有衍生框架AntiFox被連結到AWS環境類似活動"
+  },
+  {
+   "name": "處置",
+   "html": "原文（GitGuardian贊助稿）主張強化祕密管理並自動化憑證輪替；具體產品與修補項目原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+   "time": "2026-12-01T14:30:17+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

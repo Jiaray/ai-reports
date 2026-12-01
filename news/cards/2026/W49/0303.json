@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0303",
+ "title": "AWS re:Invent 發表新版 Amplify、Shared Kiro Crew 與 Project C2 三項 AI 代理開發工具",
+ "line": "Project C2 結合自動推理與大型語言模型，AWS 稱在 22 個開源專案找出逾 800 個深層錯誤",
+ "born_at": "2026-12-01T16:49:40+08:00",
+ "first_reported_at": "2026-12-01T11:32:00+08:00",
+ "updated_at": "2026-12-01T16:49:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "亞馬遜網路服務"
+  ],
+  "keyword": [
+   "AWS Amplify",
+   "Kiro",
+   "Shared Kiro Crew",
+   "Project C2",
+   "自動推理",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "亞馬遜網路服務（AWS）年度盛會 re:Invent 2026 於11月30日在拉斯維加斯登場，晚間的開發者主題演講鎖定 AI 代理協作與程式碼除錯，發表三項新工具。第一是新一代 AWS Amplify：AWS 稱透過單一指令、不到1分鐘即可完成託管與後端設定並上線，後續更新只需幾秒；The Register 的報導指出，Amplify 2017年起源於 JavaScript 函式庫，AWS 此次再度加入代理來簡化部署。第二是團隊共享功能 Shared Kiro Crew：AWS 稱代理式程式設計系統 Kiro 的每月活躍用戶年增近9倍，過去 Kiro Crew 主要由代理協助個別開發者，現在整個團隊可共享同一組 AI 代理工作區，同步擁有相同的記憶、技能與工作排程。第三是 Project Code Confidence（Project C2），把 AWS 深耕逾10年的「自動推理」數學邏輯技術與大型語言模型結合，用來找出分散式系統中百萬分之一機率的罕見深層錯誤；AWS 透露，這項技術已在22個熱門開源專案中揪出超過800個深層錯誤，並導入 Amazon Aurora、DynamoDB 等自家核心服務，即日起先開放給部分登記申請的客戶試用。路透則以「軟體除錯工具」報導該發表。",
+ "dive_html": "三項發表都指向同一個問題：代理寫程式的速度已快過人類審查，瓶頸移到驗證。Project C2 的賣點是用形式化的自動推理補足語言模型抓不到的罕見錯誤，但「800 個錯誤」是 AWS 自己的統計，未說明誤報率與嚴重度分布，且僅限部分客戶試用，實際效益要等外部驗證。Shared Kiro Crew 則是把代理的記憶與技能變成團隊共享資產，競爭焦點從單人輔助轉向團隊工作流。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "AWS推3大開發新工具　強化AI代理協作與除錯",
+   "url": "https://www.cna.com.tw/news/ait/202612010156.aspx",
+   "time": "2026-12-01T14:35:37+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "The Register",
+   "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+   "time": "2026-12-01T13:51:17+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Amazon's AWS unveils new software bugfinder at annual conference",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkRwczlKcmJFZXY2Q3ZZWHdoRmNtdnJmamNnaHQtX1h5aHdBNVNQbUY5MVZQc25aUzF5aVRIRTl6LUFuT3Z0VUVqTDhxSGRrTFdKNjJoVUhFQndzcmRIN0swbEVsandXQU1jZHNrWTZIQ0R0Z0ladktYWlBDQVlqV3NyUE1IZ1hBd0FkSDVGVHFYeW1fcDdQRDBpZlEtN0g1Q1dTOXBxSnZBMFE?oc=5",
+   "time": "2026-12-01T11:32:00+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

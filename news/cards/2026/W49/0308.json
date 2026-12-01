@@ -1,0 +1,71 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0308",
+ "title": "開發者展示讓 Gemini 4 以程式碼寫出語言模型97%初始權重，另以1.03億參數網路接續訓練",
+ "line": "「weights-as-code」專案在 Hacker News 獲509分，宣稱可免訓練更新知識",
+ "born_at": "2026-12-01T16:49:40+08:00",
+ "first_reported_at": "2026-11-30T21:00:19+08:00",
+ "updated_at": "2026-12-01T16:49:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "權重程式化",
+   "Gemini 4",
+   "困惑度",
+   "知識編輯",
+   "weights-as-code"
+  ]
+ },
+ "summary_html": "專案頁面「weights-as-code」提出「權重空間程式化」（WSP）：讓前沿大型語言模型寫一支程式，把318億個詞元的語料統計編譯成7.96 GiB 的稀疏表，佔模型儲存位元組97%以上，過程不做任何梯度更新；之後只用梯度下降訓練疊在凍結表格上的1.03億參數 Transformer，該網路在第四層後經 Engram 區塊與輸出羅吉特的閘控融合讀取表格。作者稱，在單張 GPU 上用100億詞元訓練後，模型在 FineWeb-Edu 保留文件上的詞級困惑度為46.4，較同參數量、沒有表格的對照（52.1）低11%，約相當於把網路放大約1.5倍；十項零樣本任務平均準確率提高1.2分。另外，外掛的編輯層可在不訓練的情況下加入新事實：連續1萬次 WikiBigEdit 編輯後，答對99.9%的被編輯問題與97.4%的改寫問法，98.2%無關答案維持不變，困惑度僅變動0.003%，每筆事實12毫秒。以上為作者自報的實驗數字，標題所稱由 Gemini 4 撰寫權重程式的說法，頁面摘要未提供獨立驗證。",
+ "dive_html": "這項工作把「模型知識」拆成可編譯、可編輯的表格，若結果可重現，對需要頻繁更新事實的場景（客服、內部知識庫）有吸引力，因為更新不用重訓。限制也明顯：規模只有1.03億參數、100億詞元，是否能擴大到實用大小未知，且評測用困惑度與編輯成功率，並非通用能力基準，需等社群複現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "time": "2026-11-30T21:00:19+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "509 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50699217",
+   "family": "weights-as-code.pages.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 509,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

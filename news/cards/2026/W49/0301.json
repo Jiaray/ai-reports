@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0301",
+ "title": "KELA：「I See You」釣魚行動以818個網域冒充逾170家美國銀行，營運者因自己電腦中毒曝光",
+ "line": "釣魚工具包用 .icu 網域，研究人員把證據交給執法單位，未公布受害人數",
+ "born_at": "2026-12-01T16:49:40+08:00",
+ "first_reported_at": "2026-12-01T13:30:01+08:00",
+ "updated_at": "2026-12-01T16:49:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "KELA"
+  ],
+  "keyword": [
+   "釣魚",
+   ".icu 網域",
+   "釣魚工具包",
+   "infostealer"
+  ]
+ },
+ "summary_html": "威脅情報公司KELA指出，一場釣魚行動在假日購物季前數週，使用818個網域鎖定逾170家美國銀行與信用合作社的客戶，這些機構多為區域或社區型。行動以多數網域採用的 .icu 結尾得名「I See You」。調查人員11月初開始追蹤約640個網域，到11月25日已辨識818個；當天67個網域顯示假銀行登入頁、171個顯示釣魚工具包的到期通知，這238個被判定為活躍或近期活躍，其中除11個外都能對應到特定金融機構。KELA利用感染營運者自己電腦的惡意程式所蒐集的紀錄，把其中一台伺服器連結到某位營運者，並把可能身分與佐證交給執法單位。營運者紀錄內含約3,750個釣魚目標電子郵件地址，多屬美國個人與企業，但KELA並未取得名單。公開報告未提供確認的受害人數或財損估計。",
+ "dive_html": "這起事件的新意在於營運者操作安全失誤，而不是釣魚手法本身：同一套工具包只需換品牌頁面就能量產，防守端靠封鎖個別網域很難追上。對台灣讀者影響有限，但可作為釣魚網域大量註冊在冷門頂級網域的提醒。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "逾170家美國銀行與信用合作社的客戶，多為區域與社區型機構；11月25日有238個網域處於活躍或近期活躍"
+  },
+  {
+   "name": "處置",
+   "html": "KELA已把營運者可能身分與證據交給執法單位；防禦建議原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Phishing operator targeting US banks exposed by malware on his own computers",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/",
+   "time": "2026-12-01T13:30:01+08:00",
+   "added_at": "2026-12-01T16:49:40+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
