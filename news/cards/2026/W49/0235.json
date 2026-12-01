@@ -1,0 +1,152 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0235",
+ "title": "加拿大政府稱偵測到疑似利用 AI 工具的入侵，部分公共網站可能暫時下線",
+ "line": "資訊長辦公室說過去幾週發現未經授權活動，未公布攻擊者、受影響部門或是否有資料遭竊",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T09:36:00+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CA"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "加拿大政府資訊長辦公室",
+   "歐盟執委會"
+  ],
+  "keyword": [
+   "AI 輔助攻擊",
+   "政府網站"
+  ]
+ },
+ "summary_html": "加拿大資訊長辦公室（OCIO）11 月 30 日表示，過去幾週在政府網路內偵測到未經授權活動，研判是惡意行為者利用 AI 工具所為，並警告部分公共網站與服務可能暫時下線以修補漏洞。政府未指明攻擊者、受影響部門，也未說明是否有資訊被竊；彭博報導，已有一項政府網路服務暫時離線。Euronews 指出，這是繼英國首相伯翰同日說明勞工及退休金部遭疑似 AI 輔助攻擊，以及歐盟執委會 10 月 22 日偵測到的 AI 輔助攻擊之後，又一起公共機構事件。",
+ "dive_html": "單一事件資訊很少，但連續三個西方政府在幾週內公開承認「AI 輔助入侵」，顯示官方開始把這類攻擊當成正式風險類別。對一般企業的啟示是：攻擊者利用 AI 加快找漏洞與利用的速度，修補時程要縮短；至於加拿大事件到底是 AI 帶來新手法，還是既有漏洞被更快利用，原文沒有交代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "加拿大聯邦政府內部網路與部分公共網站；受影響部門、規模與是否外洩原文未說明；利用狀態：已遭利用（政府稱偵測到未經授權活動）"
+  },
+  {
+   "name": "處置",
+   "html": "政府暫時關閉部分公共網頁與服務以套用安全修補；若確認個人或組織資訊受影響，負責部門將盡快通知"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "測得AI工具入侵內部網路　加拿大擬暫時關閉公共網頁",
+   "url": "https://www.cna.com.tw/news/aopl/202612010051.aspx",
+   "time": "2026-12-01T10:52:47+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "測得 AI 工具入侵內部網路，加拿大擬暫時關閉公共網頁",
+   "url": "https://infosecu.technews.tw/2026/12/01/ai-tools-internal-network-detection-canada-public-webpage-shutdown/",
+   "time": "2026-12-01T12:30:34+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
+   "url": "https://www.techmeme.com/261130/p57#a261130p57",
+   "time": "2026-12-01T12:05:02+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+   "time": "2026-12-01T11:19:08+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
+   "time": "2026-12-01T12:01:01+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "Euronews",
+   "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+   "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+   "time": "2026-12-01T12:02:49+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5",
+   "time": "2026-12-01T09:36:00+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 6,
+  "regions": 3,
+  "media_weight": 13,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

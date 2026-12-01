@@ -1,0 +1,227 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0234",
+ "title": "Anthropic 發表四篇格密碼論文，量子演算法理論上可更快解 ML-KEM、ML-DSA 底層數學，但實務不可行",
+ "line": "21 位密碼學者組成的獨立小組評估後認為，實際金鑰長度下攻擊成本遠高於既有最佳攻擊",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T06:55:32+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "NIST",
+   "Cloudflare",
+   "Cryptography Incident Review Group"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "ML-KEM",
+   "ML-DSA",
+   "格密碼",
+   "Module-LWE"
+  ]
+ },
+ "summary_html": "Anthropic 11 月 30 日發表四篇理論論文並附機器驗證證明。主要成果是一套由尚未發布的 Claude 模型找到的量子演算法：在量子電腦上以準多項式時間求解部分模格問題（含某些版本的 Ring-LWE 與 Module-LWE），隨金鑰長度增加理論上快於任何已知方法；ML-KEM 負責建立加密金鑰、ML-DSA 負責簽章，都建立在這類問題上。Anthropic 表示結果不改變現行系統的安全，試圖把方法延伸成對實際部署方案的攻擊也沒成功，仍稱兩者是「最強的公鑰演算法之一」；搜尋也沒找到針對主流格系統的傳統（非量子）攻擊改進。它同時表示，對結構化格長期撐得住的信心降低，是「有限的訊號」。另外三篇論文則提高了對非結構化格密碼的信心。由 21 位密碼學者組成的獨立小組（CIRG）評估認為，在實際金鑰長度下，此攻擊的成本遠高於已知最佳攻擊，後者本身也遠超現實能力，但建議考慮替代方案；Cloudflare 稱後量子密碼學「仍然安全」。事件起因是週末社群流傳有前沿 AI 實驗室可能破解 RSA-2048 的傳聞，專家稱屬無根據。",
+ "dive_html": "對開發團隊的實務結論是「不必改現行部署，但別把 ML-KEM 當作永久安全」：這是理論上的次指數量子加速，尚無實用路徑，與 RSA 無關，近期風險低。真正的訊號有兩個：一是 AI 開始在形式化密碼數學上產出新演算法，且有機器驗證；二是標準制定單位可能被迫更早規劃替代方案（如非結構化格）。後續看 NIST 的回應、其他密碼學者對證明的覆核，以及 Anthropic 是否公開更多細節。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "理論研究；涉及 ML-KEM（金鑰封裝）與 ML-DSA（數位簽章）兩項後量子標準所依賴的模格（module-lattice）問題；無 CVE；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "Anthropic 與獨立評估小組都主張後量子密碼遷移應照常進行；原文未提供其他修補措施"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "AI破解RSA傳聞引發資安疑慮　專家：目前尚未出現破口",
+   "url": "https://www.cna.com.tw/news/aopl/202612010062.aspx",
+   "time": "2026-12-01T11:26:11+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "time": "2026-12-01T10:29:47+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
+   "time": "2026-12-01T09:29:32+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Cloudflare Blog",
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "time": "2026-12-01T09:04:14+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Cloudflare",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "Anthropic研究引發疑慮　後量子加密長期安全性受關注",
+   "url": "https://www.cna.com.tw/news/ait/202612010063.aspx",
+   "time": "2026-12-01T11:27:13+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Slashdot",
+   "title": "Anthropic's AI Finds Crack In Quantum-Proof Encryption Standards",
+   "url": "https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards",
+   "time": "2026-12-01T11:30:00+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "5 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "AI破解銀行、金融業RSA-2048加密演算法？專家：目前非針對RSA",
+   "url": "https://news.cnyes.com/news/id/6676409",
+   "time": "2026-12-01T12:30:54+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1/?dedupe",
+   "time": "2026-12-01T06:55:32+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "416 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50707834",
+   "family": "cirg.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+   "time": "2026-12-01T12:02:53+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "Anthropic says it has cracked form of advanced data protection encryption",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "time": "2026-12-01T08:00:21+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "Anthropic's models uncover potential cybersecurity weakness",
+   "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-12-01T12:15:00+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+   "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+   "time": "2026-12-01T10:05:39+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 8,
+  "regions": 5,
+  "media_weight": 15,
+  "community": {
+   "hn": 416,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

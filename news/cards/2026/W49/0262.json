@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0262",
+ "title": "CISA 警告：威脅行為者以 ARTEX、HexStrike 等「代理式攻擊框架」加快入侵速度與規模",
+ "line": "CISA 已處理多起涉及此類框架的事件，建議縮減對外暴露面、及時修補與採用抗釣魚 MFA",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露",
+   "聲明評論"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "代理式攻擊框架",
+   "ARTEX",
+   "Cairn",
+   "PentAGI",
+   "HexStrike",
+   "Cyber Strike AI"
+  ]
+ },
+ "summary_html": "CISA 11 月 30 日發布警示，稱已觀察到威脅行為者使用「代理式攻擊框架」（AOF）——以 LLM 驅動、用代理自動化攻擊各階段的框架，例如 ARTEX、Cairn、PentAGI、HexStrike 與 Cyber Strike AI——提高入侵速度與規模。截至 11 月，CISA 已在美國聯邦文職行政部門、州與地方政府及關鍵基礎設施組織處理多起涉及 AOF 的事件。CISA 強調 AOF 不改變攻擊者的戰術、技術與程序，也不改變所鎖定的漏洞，而是讓他們以更快速度與更大規模鎖定更多組織與攻擊路徑，因此縱深防禦更重要。",
+ "dive_html": "這是美國官方首次明確點名這批框架並承認已在多類政府機構處置事件，與路透調查的事件量暴增相互印證。防守的結論不是新技術，而是縮短「漏洞公布到被利用」的窗口：減少對外暴露、優先修補已知被利用的漏洞、避免可被自動化釣魚攻破的驗證方式。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國聯邦文職行政部門、州與地方政府、關鍵基礎設施組織；涉及的框架：ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI；無 CVE；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "CISA 要求立即：限制對外資產並於無法移除時採補償控制、確實修補（以 BOD 26-04 排序）、採用抗釣魚多因素驗證並淘汰舊式驗證，並採縱深防禦"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CISA",
+   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "time": null,
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

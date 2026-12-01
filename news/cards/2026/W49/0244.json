@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0244",
+ "title": "Skill-Venus：讓代理在執行中按需搜尋技能，端到端任務得分平均升 6.3%、搜尋次數降 26.4%",
+ "line": "論文提出以「技能搜尋元技能」讓代理邊做邊找所需技能",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T08:00:00+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "代理技能",
+   "技能搜尋",
+   "Skill-Venus"
+  ]
+ },
+ "summary_html": "論文指出，LLM 代理愈來愈依賴外部技能完成複雜任務，但既有技能搜尋多半只看使用者最初的請求，忽略任務進行中不斷變化的需求。Skill-Venus 讓代理透過一個「技能搜尋元技能」，在每個步驟自行擬定查詢、檢視候選技能、載入合適者，需要時再搜尋。作者以技能為基礎合成近 10 萬個可執行任務並收集代理軌跡，從中取出搜尋查詢，依技能的相關性、採用與效用建立監督訊號，用遮罩對比目標訓練搜尋模型，並另建離線技能搜尋與端到端任務執行兩套基準。結果顯示，在三種代理模型上，端到端任務平均得分提升 6.3%，技能搜尋呼叫次數減少 26.4%。",
+ "dive_html": "技能庫變大後，「一開始就把技能挑好」會失效，這篇把搜尋改成執行中的按需動作，直接對應現在 Claude Code、Codex 這類代理的技能生態。數字只在作者自建的基準上驗證，且是「相對基礎模型」的提升，實際技能庫的雜訊與延遲成本摘要沒有交代，值得看程式碼與基準是否公開。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "url": "https://huggingface.co/papers/2611.38132",
+   "time": "2026-12-01T08:00:00+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "+32",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

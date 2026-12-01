@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0253",
+ "title": "開源混淆工具 BLA 專門拖慢 AI 逆向分析，出現在疑似 KREMLIN 銀行木馬的測試樣本中",
+ "line": "SentinelLABS 在 VirusTotal 找到 210 個符合特徵的檔案，實測 BLA 只能拖慢、無法阻擋 AI 分析",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T11:00:45+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球",
+   "中南美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SentinelLABS",
+   "SentinelOne",
+   "Elastic Security Labs"
+  ],
+  "person": [
+   "Timo Zhang",
+   "Gabriel Bernadett-Shapiro"
+  ],
+  "keyword": [
+   "Blind LLM Agents",
+   "BLA",
+   "KREMLIN",
+   "混淆",
+   "AI 逆向工程"
+  ]
+ },
+ "summary_html": "SentinelLABS 11 月 30 日報告指出，混淆器 Blind LLM Agents（BLA）被用來包裝疑似源自巴西銀行木馬工具組 KREMLIN 的檔案。BLA 由 Timo Zhang 於 10 月底在 GitHub 公開，原意是保護商業軟體不被 LLM 拆解，手法包括植入假憑證與直接寫給 AI 的指令等誘餌、加入看似真實的假程式路徑，以及附加 Rust、Go、Dart 等其他執行環境的偽造中繼資料。SentinelLABS 在 10 月 31 日至 11 月 17 日於 VirusTotal 找到 210 個符合特徵的檔案，其中兩個名為 node.shielded.dll、偽裝成 SentinelOne 產品但未簽署、約 3MB（正版約 47MB），與 Elastic 揭露的 KREMLIN 高度重疊，研判為變種測試版，設定仍是預留值、找不到散播管道。以自家工具測試顯示：事先告知陷阱時分析在 5 分鐘內完成；未提供背景時，代理雖抓到核心結論，卻在寫完報告前用光 400 萬 token 上限；兩個 DLL 仍被 19 家防毒引擎標為惡意。",
+ "dive_html": "這顯示攻防雙方都開始針對「AI 分析代理」設計對策：誘餌指令本質上是對分析工具的提示注入。目前威脅有限（只是試用、可被事先提示化解），但若分析流程把不可信樣本內容直接餵給代理，仍要做輸入隔離與 token 上限；偵測方應把行為偵測當作主線，而不是只靠靜態 AI 分析。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "惡意程式分析流程中的 AI 代理；樣本疑似源自巴西銀行木馬工具組 KREMLIN 的變種測試版；無 CVE；利用狀態：僅揭露（尚無證據投入實際攻擊）"
+  },
+  {
+   "name": "處置",
+   "html": "SentinelLABS 已公布 YARA 偵測規則；建議事先提醒 AI 分析代理有這類陷阱，並搭配行為偵測"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "開源工具 BLA 專門干擾 AI 逆向工程，遭惡意程式開發者拿來測試",
+   "url": "https://infosecu.technews.tw/2026/12/01/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/",
+   "time": "2026-12-01T11:00:45+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

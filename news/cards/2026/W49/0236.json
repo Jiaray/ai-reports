@@ -1,0 +1,132 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0236",
+ "title": "路透調查：AI 驅動攻擊使 10 月入侵事件增 30% 至 100%，資安應變業者開始拒接新受害者",
+ "line": "Sygnia 單日回絕的受害企業數，相當於今年 1 至 6 月總和",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T09:19:41+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "IL",
+   "JP"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Sygnia",
+   "Wiz",
+   "SentinelOne",
+   "GuidePoint Security",
+   "Cisco",
+   "Rapid7"
+  ],
+  "person": [
+   "Guy Segal"
+  ],
+  "keyword": [
+   "黑色 10 月",
+   "AI 代理",
+   "事件應變"
+  ]
+ },
+ "summary_html": "路透調查 16 家資安事件應變、科技與保險業者，多數表示 10 月入侵事件大增，增幅多在 30% 至 100%（比較基準為 2025 年同期或 2026 年其他月份）。以色列 Sygnia 執行長 Guy Segal 稱，10 月 29 日一名亞洲客戶通報遭入侵時他意識到公司已達承載上限，當天回絕的受害企業數相當於 1 至 6 月總和。各家數據：Wiz 疑似入侵調查請求增為三倍；Sygnia 10 月攻擊數為去年同期三倍；GuidePoint Security 應變來電增為五倍；Cisco 10 月事件量超過 2026 年平均兩倍；Kroll、LevelBlue、Booz Allen Hamilton 分別較去年同期增 72%、60%、27%。業界把這段期間稱為「黑色 10 月」，起因包括幣安遭駭失竊 60 億美元，以及 10 月 21 日研究人員以 AI 找出 PHP 長年潛藏漏洞後，歐洲多國政府緊急下線網站。並非所有業者都看到同樣趨勢：Rapid7 事件數增 41%，但其副總裁 Christiaan Beek 指出嚴重事件數持平；Sophos 與 Huntress 事件數與去年持平。",
+ "dive_html": "「增幅 30% 至 100%」且各家口徑不同，最穩妥的讀法是低階入侵量明顯增加、嚴重事件是否同步增加尚有爭議（Rapid7 的說法）。對台灣團隊的實務意義是：事件發生後找到人手回應可能變慢，應事先簽好應變合約與演練，把「修補速度」與「外部應變量能」視為同一個風險。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "資安事件應變業者與其客戶；路透調查美國、以色列、歐洲與日本共 16 家應變、科技與保險業者"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體處置；FBI 另啟動為期 90 天、涵蓋 55 個外勤辦公室的「Countershift」計畫協助各類組織防禦 AI 驅動攻擊"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AI 驅動駭客攻擊暴增，資安應變業者人手吃緊開始拒接新受害者",
+   "url": "https://infosecu.technews.tw/2026/12/01/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/",
+   "time": "2026-12-01T11:20:27+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Rappler",
+   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+   "url": "https://www.rappler.com/technology/features/overwhelmed-cyber-firms-turn-away-hack-victims-ai-attacks-surge/",
+   "time": "2026-12-01T10:48:30+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "0 comments",
+   "family": "Rappler",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks (Marc Caputo/Axios)",
+   "url": "https://www.techmeme.com/261130/p54#a261130p54",
+   "time": "2026-12-01T09:55:00+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Financial Times",
+   "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+   "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+   "time": "2026-12-01T09:19:41+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

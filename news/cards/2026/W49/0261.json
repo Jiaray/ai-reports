@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0261",
+ "title": "usb2shell：插上特製 USB 裝置即可在 Linux 6.5 以上取得 root，CVE-2026-98232",
+ "line": "漏洞在 USB 大量儲存裝置自動掃描階段觸發，不需使用者操作或掛載",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T01:34:10+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "汽車"
+  ],
+  "org": [
+   "Linux 核心"
+  ],
+  "keyword": [
+   "usb2shell",
+   "CVE-2026-98232",
+   "Linux 核心",
+   "USB"
+  ]
+ },
+ "summary_html": "研究者公開 usb2shell：以特製 USB 裝置（示範使用 Cynthion）攻擊原版 Debian 6.12.22 核心，第三次嘗試取得 root，前兩次失敗但不會當機。漏洞在 SCSI 核心驗證 MODE SENSE 長度的程式碼，發生於自動掃描裝置階段，不需使用者互動或掛載。受影響條件是：Linux 6.5 以上且無修補、有 USB 大量儲存支援、有人能接觸 USB 埠；網站列舉車載資訊娛樂、電動車充電樁、POS 終端、資訊亭、機上娛樂、工控 HMI 與智慧家庭中樞等場景。各穩定分支首個修補版為 6.6.158、6.12.112、6.18.54、7.2.8，主線為 7.3。研究者以「2shell」系列命名，指今年另有 PHP2Shell、Java4Shell、wp2shell 等遠端漏洞，這次是實體版。",
+ "dive_html": "利用需要實體接觸，對雲端伺服器風險低，但對放在公共場所的嵌入式 Linux 設備（POS、充電樁、資訊亭）門檻低、後果高。這類設備更新慢，優先盤點核心版本與是否可關閉 USB 儲存支援；原文沒有提供已遭實際利用的證據。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 6.5 以上、未含修補、啟用 USB 大量儲存支援（usb-storage 或 uas）且有可被接觸的 USB 埠；CVE-2026-98232；嚴重度：原文未提供 CVSS；研究者展示在 Debian 6.12.22 核心取得 root；Android 上只洩漏核心堆疊內容（已檢查的 GKI 與三星 Galaxy A16 核心有編譯器邊界檢查）；利用狀態：已有 PoC"
+  },
+  {
+   "name": "處置",
+   "html": "升級到修補版核心：6.6.158、6.12.112、6.18.54、7.2.8、主線 7.3；或回移上游 commit 3d676e458fe0；發行版常回移修補而不改版本號，請查廠商公告；網站提供檢查腳本（建議先閱讀再執行）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "usb2shell: Root on Linux from a USB Plug-In",
+   "url": "https://www.usb2shell.com/",
+   "time": "2026-12-01T01:34:10+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "8 points",
+   "family": "usb2shell.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Usb2shell: Root on Linux from a USB Plug-In",
+   "url": "https://usb2shell.com/",
+   "time": "2026-12-01T05:26:04+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "170 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50706614",
+   "family": "usb2shell.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 170,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

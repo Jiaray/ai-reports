@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0246",
+ "title": "Google Authenticator 5.2.2 在 iOS 27 啟動即閃退，用戶無法取得 2FA 驗證碼而被鎖在帳號外",
+ "line": "超過 300 名用戶在 Google 支援討論區回報，重開機與重裝都沒用",
+ "born_at": "2026-12-01T12:49:00+08:00",
+ "first_reported_at": "2026-12-01T07:16:29+08:00",
+ "updated_at": "2026-12-01T12:49:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "意外事故",
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Google",
+   "Apple"
+  ],
+  "keyword": [
+   "Google Authenticator",
+   "iOS 27",
+   "2FA"
+  ]
+ },
+ "summary_html": "Google 11 月 30 日在 App Store 發布 Authenticator 5.2.2 後，大量 iPhone 用戶回報 App 顯示標誌後立刻閃退。BleepingComputer 確認同一版本在 iOS 26 的 iPhone 上正常，升級到 iOS 27 後即閃退；Google 支援討論區的用戶回報涵蓋多款 iPhone，系統為 iOS 27.0、27.2.1 與 27.3 beta。重新啟動、卸載重裝與離線開啟都無法解決，截至報導已有超過 300 人回報。由於 Authenticator 用來產生雙因素驗證碼，沒有備援驗證方式的用戶無法登入網銀、公司帳號與伺服器；一名企業主在論壇稱重要業務帳號與伺服器因此無法登入。",
+ "dive_html": "這不是攻擊，卻是典型的 2FA 單點故障：驗證碼只存在單一 App 時，更新失誤就等於帳號鎖死。團隊應確認管理員帳號都有備援驗證方式（備用碼、第二台裝置或硬體金鑰），並暫緩更新這個 App；Google 是否撤版或發修正版，目前原文沒有交代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Google Authenticator 5.2.2（iOS 版）；執行 iOS 27.0、27.2.1 與 27.3 beta 的 iPhone；非漏洞，無 CVE；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修正版；MacRumors 建議先別更新；BleepingComputer 測試顯示同一版本在 iOS 26 正常，升級到 iOS 27 後才閃退"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "time": "2026-12-01T07:16:29+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "MacRumors",
+   "title": "PSA: Don't Update Google Authenticator on iOS 27 Right Now",
+   "url": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/",
+   "time": "2026-12-01T10:06:50+08:00",
+   "added_at": "2026-12-01T12:49:00+08:00",
+   "heat_raw": "",
+   "family": "MacRumors",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
