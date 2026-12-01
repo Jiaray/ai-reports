@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0332",
+ "title": "DeepSeek 開源 DeepInfer 華為昇騰生產級推理程式碼，稱首字延遲 277ms",
+ "line": "DeepSeek 公開在華為昇騰上承載 V4.1 Flash 線上流量的推理實作，並附單流 138 tokens/s 的線上數據",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T20:35:48+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "DeepSeek",
+   "華為"
+  ],
+  "keyword": [
+   "DeepInfer",
+   "昇騰",
+   "推理"
+  ]
+ },
+ "summary_html": "DeepSeek 12 月 1 日宣布開源 DeepInfer 在華為昇騰平台上的生產級推理程式碼，內容涵蓋核心算子、通訊與記憶體管理、推理流程與任務調度的系統性優化，並已在生產環境承接 DeepSeek V4.1 Flash 的大規模使用者流量。DeepSeek 公布的昇騰 950DT-PC16 UBL128 機型線上數據顯示：平均輸入長度約 98K tokens 時，P50 首字延遲 277 毫秒，單流輸出速度 138 tokens/s，按閒時價格折合每卡每小時收入 118 元。DeepSeek 稱希望藉開源全套程式碼，幫助更多團隊在國產算力上加速部署與優化。專案位於 GitHub 的 deepseek-ai/DeepInfer。",
+ "dive_html": "這是少見把國產算力「實際線上運行」的延遲與單卡營收一併公開的案例，比單看峰值算力更接近成本可行性的證據；但數據都是官方自報，且只限特定昇騰機型與 V4.1 Flash，尚缺獨立複現與跟 Nvidia 平台的同條件比較。對想在非 Nvidia 硬體上部署大模型的團隊，程式碼開源降低了算子與通訊優化的門檻，後續可看社群能否在其他昇騰配置重現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+   "url": "https://www.ithome.com/1/035/314.htm",
+   "time": "2026-12-01T20:35:48+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

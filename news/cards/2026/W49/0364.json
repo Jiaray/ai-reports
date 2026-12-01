@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0364",
+ "title": "LoopTitan：控制實驗顯示循環式 MoE 的增益幾乎不來自「參數重複使用」",
+ "line": "作者以非重複對照組拆解循環式專家混合模型的收益，提出 LoopTitan-Base 基準並釋出 17 個預訓練模型",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T08:00:00+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Mixture-of-Experts",
+   "Muon",
+   "LoopTitan"
+  ]
+ },
+ "summary_html": "論文要回答循環式（looped）MoE 的參數重複使用本身帶來什麼。作者以預算（參數、FLOPs、KV cache）匹配的非重複對照組拆解目前最強的循環式配方，發現對照組保留了全部增益：大部分來自網路形狀，其餘來自殘差縮放，並證明該縮放等同於對重複層使用較低學習率，這在 AdamW 的各層步長不均下有幫助，在步長近乎均等的 Muon 下則消失。在固定參數加算力的情況下，多一次重複走訪比專家數加倍增益更大，但同等參數與算力的更深標準 MoE 在 Muon 下可取得該增益的 90.2%。作者因此提出 LoopTitan-Base 作為更強的 MoE 基準，在 Muon 下不用重複或殘差縮放就追平最強循環配方，並開源 LoopTitan、釋出 17 個預訓練模型，實驗紀錄與預先註冊的預測公開在 GitHub issues。",
+ "dive_html": "論文價值在於重新歸因：先前報告的增益混雜了網路形狀、殘差縮放與優化器效應，作者主張標準 MoE 可以直接採用這些設定。這提醒複現循環架構的研究要有匹配預算的對照；限制是結論來自作者設定的預算與 Phase 1 技術報告，後續研究才會檢驗更大規模。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "url": "https://huggingface.co/papers/2611.34821",
+   "time": "2026-12-01T08:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "+82",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

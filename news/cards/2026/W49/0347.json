@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0347",
+ "title": "CrowdGPT 在 Hacker News 獲 502 分：號稱用閒置遊戲顯卡協作訓練的開放模型",
+ "line": "專案讓使用者的電腦貢獻算力訓練同一個共享模型，權重與客戶端公開",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T03:48:01+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CrowdGPT"
+  ],
+  "keyword": [
+   "分散式訓練",
+   "開源模型",
+   "閒置 GPU"
+  ]
+ },
+ "summary_html": "CrowdGPT 自稱要做「全球第一個零成本、無資料中心、百分之百開放」的 AI：使用者在 Windows、Linux 或 macOS 上執行桌面或無介面客戶端（支援 CUDA、ROCm、MPS、XPU 或 CPU），貢獻自己顯卡的算力，共同訓練一個共享模型，模型權重在 Hugging Face 免費下載。官網說每張顯卡處理自公開資料集串流的 10MB 資料塊，不會存取個人檔案或瀏覽紀錄；客戶端是單一可閱讀的 Python 檔，可供稽核；官網也列出訓練輪次、活躍 GPU 與 held-out loss 等即時數字。該專案在 Hacker News 獲 502 分。官網說法未經獨立驗證，頁面未提供模型能力的比較數字。",
+ "dive_html": "這類志願算力訓練的難點在於消費級顯卡之間的頻寬與同步，官網與素材都沒說明如何處理不可信節點與梯度聚合，模型品質是否能接近集中訓練無從判斷。HN 高分反映社群對「去資料中心化」敘事有興趣，但在看到基準數字與技術報告細節前，更適合當作實驗專案看待。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "time": "2026-12-01T03:48:01+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "502 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50705136",
+   "family": "crowdgpt.net",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 502,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

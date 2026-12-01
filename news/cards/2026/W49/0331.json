@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0331",
+ "title": "Perplexity 遭加州集體訴訟，指 Comet 瀏覽器關閉瀏覽紀錄權限後仍傳送完整網址",
+ "line": "原告稱 Comet 在關閉「瀏覽紀錄存取」設定、未開啟 AI 助理時，仍把每個頁面的完整網址傳到 Perplexity 伺服器",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T19:00:00+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "訴訟判決"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Perplexity"
+  ],
+  "keyword": [
+   "Comet",
+   "隱私",
+   "集體訴訟"
+  ]
+ },
+ "summary_html": "Perplexity 在美國加州聯邦法院遭提起集體訴訟，指控其 AI 瀏覽器 Comet 即使使用者關閉「瀏覽紀錄存取」（BHAS）設定、也從未開啟 AI 助理，仍會把每個網頁的完整網址與內嵌資料傳到 Perplexity 伺服器。訴狀稱完整網址可能包含搜尋字詞、密碼或帳號，並能反映健康史與政治、宗教內容，因此這個開關「比完全不提供隱私還糟」，讓使用者誤以為瀏覽紀錄受到保護；原告主張 Perplexity 侵犯隱私、攔截使用者與第三方網站的通訊並違反隱私承諾，要求瀏覽器修改以避免繼續發生。以上為原告指控，報導未提及 Perplexity 回應。",
+ "dive_html": "案子的關鍵在「設定關閉卻仍上傳」這一點：若查證屬實，問題就從隱私政策寬鬆轉為介面承諾與實際行為不符，這類落差比單純蒐集資料更容易構成欺騙性做法的主張。AI 瀏覽器需要讀取頁面內容才能運作，開關的語意與範圍會是訴訟與日後監管的焦點。目前只有訴狀說法，要看 Perplexity 的答辯與法院是否認定集體資格。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "Perplexity Hit With Class Action Lawsuit Over Comet Browser's Privacy Lapse",
+   "url": "https://yro.slashdot.org/story/26/12/01/0657240/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse",
+   "time": "2026-12-01T19:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "1 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

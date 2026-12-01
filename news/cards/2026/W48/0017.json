@@ -5,8 +5,8 @@
  "line": "中國監管申報文件列出 GB300 NVL72 機櫃序號，兩家上海公司拿它抵押貸款",
  "born_at": "2026-11-29T13:06:41+08:00",
  "first_reported_at": "2026-11-28T22:19:06+08:00",
- "updated_at": "2026-12-01T16:49:40+08:00",
- "version": 3,
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -35,7 +35,8 @@
    "CN",
    "US",
    "TW",
-   "MY"
+   "MY",
+   "SG"
   ],
   "event": [
    "調查揭露"
@@ -177,6 +178,66 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "路透：Megaspeed涉133億美元輝達AI硬體合約",
+   "url": "https://www.cna.com.tw/news/aopl/202612010294.aspx",
+   "time": "2026-12-01T18:52:37+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Techmeme",
+   "title": "Internal docs: Megaspeed logged $13.3B across 110 contract approvals in 2024 and 2025 for export-controlled Nvidia hardware, including a $2.12B Alibaba deposit (Laurie Chen/Reuters)",
+   "url": "https://www.techmeme.com/261201/p11#a261201p11",
+   "time": "2026-12-01T18:40:01+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)",
+   "url": "https://www.techmeme.com/261201/p13#a261201p13",
+   "time": "2026-12-01T18:50:43+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+   "time": "2026-12-01T16:30:21+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Megaspeed's $13 billion in AI computing deals: What internal records reveal",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RFZTJVVG5XVG5POXlMQWxheUxhcjFxcXM2MjZUX2dRT0Q2dVNZU0dLMWsxdEdQRWhDdFpzMGp4eTB0LWlRaVQ4YU5uMVFYWHo1a1N6WU9RTExGdUJYUEktWGdwVUM1UUJhb3RsZE91RjVTTFRubTJFQ2F1ZDVhc21VeDVob1dyYmVMNS1ucURGOFp0Y3JsNTZub1Q4TzNpeV9EaXhZUi16NExRbjVCNkpvRnJ6Ukt1VFl4NHpQSUF0OFZzR2I3N29R?oc=5",
+   "time": "2026-12-01T18:37:17+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
  "log": [
@@ -196,12 +257,20 @@
    "html": "路透審閱的內部文件顯示，曾由 Alice Huang 控制、如今捲入晶片走私風波的新加坡公司 Megaspeed，記錄了 133 億美元、涉及受美國對中出口管制的 Nvidia AI 硬體合約，交易對象包括阿里巴巴旗下子公司與和浪潮有關的供應商。這些先前未曝光的紀錄顯示，Megaspeed 的業務是把東南亞的先進美製 AI 晶片供應商，與想取得算力來開發前沿模型的中國企業連在一起，經海外資料中心提供算力。文件沒有揭露算力的最終使用者，也沒有說明中國企業是否遠端使用；文件也沒有顯示硬體運抵中國。美國已把 Megaspeed 與阿里巴巴的 Apex Enterprise Solutions 列入黑名單，擔心先進運算設備遭轉用；兩家公司都否認有不當行為。",
    "update": "路透審閱內部文件稱，Megaspeed 記錄了 133 億美元的受管制 Nvidia AI 硬體合約，含阿里巴巴旗下子公司",
    "refocus": false
+  },
+  {
+   "at": "2026-12-01T20:49:33+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "路透 12 月 1 日審閱 Megaspeed 內部文件稱，該公司在 2024、2025 年共有 110 筆內部合約核准紀錄，受管制的 Nvidia AI 硬體合約總額 133 億美元，其中阿里巴巴旗下新加坡子公司 Apex 為 615 套運算系統支付 21.2 億美元可退還訂金，另訂購 440 套搭載 Blackwell 晶片的系統，金額 15.2 億美元；兩筆都是既有運算能力供應協議的修訂，客戶可使用海外資料中心的先進晶片、不必直接購買硬體。路透先前報導 Apex 已向 Megaspeed 等公司預付約 42 億美元，取得東南亞算力。華府 11 月 23 日把 Apex 與 Megaspeed 列入黑名單，阿里巴巴對此提出異議，稱 Apex 從未違反美國限制轉運晶片。《紐約時報》另報導，Nvidia 在 2025 年把 Megaspeed 列入內部封鎖名單後，仍有逾 8 億美元晶片流向該公司。",
+   "update": "路透審閱 Megaspeed 內部文件稱，該公司紀錄了 133 億美元受管制的 Nvidia AI 硬體合約，含阿里巴巴子公司 21.2 億美元訂金",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 7,
+  "outlets": 8,
   "regions": 4,
-  "media_weight": 12,
+  "media_weight": 15,
   "community": {
    "hn": 0,
    "ptt": 85,

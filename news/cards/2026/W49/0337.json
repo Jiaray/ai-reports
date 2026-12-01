@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0337",
+ "title": "Cerebras 與 Nvidia 展開多年合作，把推理拆給最適合的晶片",
+ "line": "雙方將 GB300 NVL72 與 Cerebras CS-3 結合，明年擴及 Vera Rubin 與 CS-4／CS-5",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T18:07:10+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "併購投資"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Cerebras",
+   "Nvidia"
+  ],
+  "keyword": [
+   "推理",
+   "Dynamo",
+   "GB300 NVL72"
+  ]
+ },
+ "summary_html": "Cerebras Systems 與 Nvidia 12 月 1 日宣布多年期策略合作，結合雙方加速運算硬體與 Nvidia 開源推理框架 Dynamo，把推理任務拆給最適合的晶片：Cerebras 晶圓級晶片的大容量 SRAM 適合解碼（逐 token 生成），Nvidia 超級晶片在預填充（處理提示）更有效率，兩者部署在單一互連叢集可提升整體推理表現。雙方將先建構 GB300 NVL72 加 Cerebras CS-3 的系統，明年擴展到 Vera Rubin NVL72 加 CS-4／CS-5；Cerebras 也在探索 NVLink Fusion 與 MGX 開放機架架構。",
+ "dive_html": "分離預填充與解碼已是推理優化趨勢，這次是 Nvidia 與外部 SRAM 型晶片廠商公開綁定。訊息顯示 Nvidia 願意把競爭定位的專用推理晶片納入自家生態，但目前只有架構構想，尚無效能與價格數字，實際效益要等首批系統出貨。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+   "url": "https://www.ithome.com/1/035/216.htm",
+   "time": "2026-12-01T18:07:10+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

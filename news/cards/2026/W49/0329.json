@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0329",
+ "title": "ESET：TZRat Android 木馬自行開啟開發人員模式與無線偵錯，繞過螢幕錄製提示",
+ "line": "惡意程式偽裝成 Chrome，利用輔助功能自我配對 ADB，在羅馬尼亞與阿聯酋裝置上被發現",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T18:00:28+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "中東"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "RO",
+   "AE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "ESET",
+   "Google"
+  ],
+  "keyword": [
+   "TZRat",
+   "Android",
+   "ADB",
+   "輔助功能"
+  ]
+ },
+ "summary_html": "ESET 研究人員發現新的 Android 惡意程式 TZRat，會開啟手機無線偵錯、與手機自己配對，並把受害者螢幕串流給操作者；Android 通常會在 App 錄製螢幕前詢問並顯示圖示，TZRat 繞過了這兩者。ESET 在 2026 年 9 月底到 10 月初於羅馬尼亞與阿聯酋的裝置上發現，偽裝成 Chrome 瀏覽器，操作者的目的是金錢。流程是啟動後要求輔助功能權限，並以假的 Chrome 載入畫面掩護；接著在假系統更新畫面後面連點「版本號碼」七次解鎖開發人員選項、啟用無線偵錯、點選「一律允許」、讀取畫面上的配對碼並與自己配對，讓手機把它當成受信任的開發者。之後可執行 shell 指令、點擊任意位置、在受害者關閉時重新開啟輔助功能，並讓 ADB 在連接埠 5555 透過重開機與 Wi-Fi 切換持續監聽。TZRat 會記錄輸入、擷取鎖定畫面 PIN 與解鎖圖形並能事後重播解鎖。ESET 尚未查出散布方式，但確認從未出現在 Google Play，Play Protect 會封鎖已知版本。",
+ "dive_html": "關鍵風險在於它不靠漏洞，而是濫用輔助功能權限自動化「開發者流程」，一旦使用者授予輔助功能，系統層的提示保護就被繞過；這類手法也適用於任何向使用者要求輔助功能權限的惡意 App。對台灣開發與行動端團隊，意義在於應重新審視是否能偵測自家 App 被輔助功能服務操作，並提醒使用者不要從網頁連結側載 APK。散布管道未知，是否出現在台灣目前沒有資訊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Android 裝置；TZRat 惡意程式（偽裝成 Chrome，已在羅馬尼亞與阿聯酋出現）；利用狀態：已遭利用；無 CVE；嚴重度原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "Play Protect 會封鎖已知版本；其他處置原文未提供，ESET 確認未在 Google Play 上架，使用者應只從官方商店安裝。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "TZRat Android malware turns on developer mode to spy on screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+   "time": "2026-12-01T18:00:28+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

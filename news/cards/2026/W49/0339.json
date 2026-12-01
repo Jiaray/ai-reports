@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0339",
+ "title": "Meta FAIR 提出 Universal Scaling Law：用小模型軌跡預測 2.8 兆參數模型的整條 Loss 曲線",
+ "line": "研究宣稱算力跨 130 倍時，92 個驗證檢查點平均誤差 0.34%",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T19:51:37+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Meta",
+   "FAIR"
+  ],
+  "keyword": [
+   "Scaling Law",
+   "Loss 曲線",
+   "預訓練"
+  ]
+ },
+ "summary_html": "36 氪（量子位）報導，Meta 超級智能實驗室旗下 FAIR 團隊發表《Universal Scaling Law》。傳統 Scaling Law 預測的是訓練結束時的最終 cross-entropy loss；新研究指出常規終點 Scaling Law 只是訓練進度 x=1 的特例，在任意固定進度 x 上，中間檢查點的 Scaling Law 共享相同的算力指數，只有振幅與損失下限隨進度變化，因此可把小模型訓練過程中的所有檢查點一起拿來擬合。團隊稱只用 1.18B 到 4.16B 小模型的軌跡聯合擬合，就預測了未見過的 7B（Qwen3-MoE 架構）全程驗證 loss，相對誤差全程低於 0.5%、平均 0.16%；另以公開的終點 Scaling Law、5 個小模型資料與大模型前 23% 的 3 個檢查點，預測 2.8 兆參數模型其餘的 loss 曲線，算力規模跨 130 倍，92 個驗證檢查點平均誤差 0.34%、最大不超過 0.68%，也能預測下游基準準確率與各層參數範數。數字來自論文自述。",
+ "dive_html": "若結論在更多架構上成立，影響在預訓練的決策成本：可在大模型花掉大部分預算前，就用早期檢查點判斷訓練是否偏離預期，把算力預算從「祈禱」變成可規劃。但驗證多在特定設定（固定 tokens-per-parameter 等）下，對資料配方變動、後訓練的適用性報導沒有交代，仍待獨立複現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "刚刚，Meta爆改升级Scaling Law",
+   "url": "https://www.36kr.com/p/4093601858536197",
+   "time": "2026-12-01T19:51:37+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0328",
+ "title": "Access Now 等揭露 Protopterus Windows 間諜程式，鎖定亞塞拜然政治犯家屬與智庫",
+ "line": "研究團體評估攻擊疑為亞塞拜然政府支持的行為者，利用魚叉式網路釣魚冒充人權組織",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T17:00:00+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中亞",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AZ",
+   "CZ"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Access Now",
+   "Citizen Lab",
+   "Qurium",
+   "Khazar Research and Analysis Center",
+   "保護記者委員會",
+   "歐洲民主基金會"
+  ],
+  "person": [
+   "Samira Gasimli",
+   "Azer Gasimli"
+  ],
+  "keyword": [
+   "Protopterus",
+   "魚叉式釣魚",
+   "間諜程式"
+  ]
+ },
+ "summary_html": "Access Now 的 Digital Security Helpline、多倫多大學 Citizen Lab 與 Qurium 的 DIE Project 聯合調查，披露一個先前未記錄的 Windows 惡意程式家族 Protopterus，透過魚叉式釣魚寄給入獄的亞塞拜然異議人士的家屬與同事。目標包括政治犯的配偶（含記者 Samira Gasimli，其丈夫政治學者 Azer Gasimli 今年 3 月被判 12 年徒刑），以及推動民主與政府透明的捷克非營利組織 Khazar Research and Analysis Center 的員工。The Record 說，攻擊者冒充保護記者委員會（CPJ）與歐洲民主基金會，以提供倡議、法律與財務協助為餌，信件附有惡意檔案，連結還導向一個遭駭的國際組織高加索分部網站。調查團體說攻擊觀察期為 2025 年 11 月至 2026 年 3 月，依先前記錄的類似案例，研判為亞塞拜然政府支持的行為者所為；Access Now 強調，魚叉式釣魚仍是比零點擊漏洞監控軟體更便宜的替代手段。CyberScoop 的標題稱研究人員認為駭客受亞塞拜然政府指使。以上歸因為調查團體的評估。",
+ "dive_html": "這是針對特定人群的長期間諜行動，對一般台灣開發團隊的直接風險低；值得借鏡的是攻擊手法本身：冒充知名人權與新聞組織、再用遭駭的合法網站轉導，讓「信任來源」檢查失效。研究者把歸因寫成「評估」，證據在於過往案例的相似性，可信度需看三個團體之後是否公布指標與程式分析細節。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "亞塞拜然政治犯配偶、捷克民主倡議非營利組織員工；惡意程式為 Windows 平台新家族 Protopterus；利用狀態：已遭利用（針對特定對象的網路釣魚，受害人數原文未提供）；無 CVE。"
+  },
+  {
+   "name": "處置",
+   "html": "素材未列出針對一般使用者的處置；調查團體呼籲加強公民社會的數位防禦。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "time": "2026-12-01T17:37:01+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+   "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+   "time": "2026-12-01T17:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+   "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+   "time": "2026-12-01T17:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

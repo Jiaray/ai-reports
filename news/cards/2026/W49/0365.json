@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0365",
+ "title": "AAAWorld：以 1,001 款遊戲評測 LLM 一句話生成 AAA 遊戲的能力",
+ "line": "人類評分基準顯示 GPT-6 Astra 在三個難度層的相對品質最高，玩家回饋勝過自動報告引導的自我改進",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T08:00:00+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "keyword": [
+   "遊戲生成",
+   "基準",
+   "GPT-6 Astra",
+   "Opus 5.5"
+  ]
+ },
+ "summary_html": "AAAWorld 是人類標註的遊戲生成基準，涵蓋 15 個主類型、42 個次類型共 1,001 款遊戲，用「先玩再評」流程，把同步的遊玩錄影與輸入搭配人類評分，量測相對參考遊戲達成的品質比例（Reference Attainment，RA），並提出 Efficient Elimination Evaluation 機制分 Easy、Medium、Hard 任務評測。主研究中，認證標註員對 8 個模型、5 種 harness 的 979 個可玩版本提供 11,794 筆有效評分：GPT-6 Astra 在 OpenCode 的三個難度層 RA 都最高，並在 Easy 與 Medium 勝過 Opus 5.5，儘管其自動檢查表分數較低。多輪分析顯示玩家回饋優於以自動報告引導的獎勵驅動自我改進（RSI）。作者訓練的 Game Reviewer Agent 比未微調基線更接近人類判斷，分享人類重播時 GRA-35B 的 DEV/TEST 平均絕對誤差 6.92/7.45，自行遊玩並評分時 GRA-GRPO-9B 為 7.58/7.85。",
+ "dive_html": "基準的新意是把「能跑」與「好玩」分開評，並指出自動檢查表分數與人類感受可能背離（GPT-6 Astra 的例子），這對用 LLM-as-judge 評遊戲或程式產品的團隊是警訊。限制是模型排名取決於所選 harness 與任務集，且僅憑摘要看不出各遊戲類型的差異。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+   "url": "https://huggingface.co/papers/2611.38800",
+   "time": "2026-12-01T08:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "+36",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

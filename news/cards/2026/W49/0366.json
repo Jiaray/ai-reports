@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0366",
+ "title": "Memory Transformer（MeT）：為視覺 Transformer 加入可獨立擴展的記憶，THUMOS14 mAP 勝同尺寸 ViT 6.69",
+ "line": "階層式記憶以有界的遞迴狀態處理影片串流，相較 TRecViT-Large 少用 92.7% 持久狀態",
+ "born_at": "2026-12-01T20:49:33+08:00",
+ "first_reported_at": "2026-12-01T08:00:00+08:00",
+ "updated_at": "2026-12-01T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Memory Transformer",
+   "視覺 Transformer",
+   "影片理解"
+  ]
+ },
+ "summary_html": "MeT 為視覺 Transformer 加入原生視覺記憶：階層式記憶維護由空間特徵更新、經殘差讀出回傳的遞迴狀態，並以獨立的隱藏狀態寬度控制記憶容量，輸入序列變長時保留的狀態仍有界。作者觀察到兩種擴展趨勢：固定空間骨幹時增加記憶容量能穩定提升準確度，記憶寬度相同時更大的模型則帶來進一步收益。研究跨三種模型尺寸與 15 種容量設定，每幀延遲在擴大記憶時幾乎不變。在 THUMOS14 與 SSv2 上，MeT-Large 優於現有方法，相對同尺寸 ViT 的 mAP 與 Top-1 準確度分別提高 6.69 與 26.91，參數量、GFLOPs 與 GPU 峰值相近；相較 TRecViT-Large 少用 92.7% 持久狀態，因果逐幀推理約快 3.0 倍。專案頁位於 hustvl.github.io/MeT。",
+ "dive_html": "這條路線把「記憶」當成獨立於寬度與深度的擴展維度，對需要串流處理長影片的應用（動作偵測、機器人感知）有吸引力，因為狀態大小不隨序列增長。數字都來自論文摘要，且僅涵蓋兩個基準；是否能延伸到更大規模預訓練、以及對延遲的實際影響，摘要沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Native Scalable Memory Models with Transformers",
+   "url": "https://huggingface.co/papers/2611.37432",
+   "time": "2026-12-01T08:00:00+08:00",
+   "added_at": "2026-12-01T20:49:33+08:00",
+   "heat_raw": "+36",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
