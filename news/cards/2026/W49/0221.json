@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0221",
+ "title": "AI 自動化的「React2Keys」攻擊利用 React2Shell 漏洞，從 400 個組織竊取逾 5 萬筆憑證",
+ "line": "CloudSEK 取得攻擊者基礎設施，還原 19,000 台主機的竊取紀錄",
+ "born_at": "2026-12-01T08:46:38+08:00",
+ "first_reported_at": "2026-11-30T20:39:54+08:00",
+ "updated_at": "2026-12-01T08:46:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CloudSEK"
+  ],
+  "keyword": [
+   "React2Keys",
+   "React2Shell",
+   "CVE-2025-55182",
+   "憑證竊取"
+  ]
+ },
+ "summary_html": "CloudSEK 研究人員揭露代號「React2Keys」的攻擊活動：攻擊者以 AI 工具自動化，利用重大漏洞 React2Shell（CVE-2025-55182，遠端程式碼執行）攻擊未修補的 Node.js 伺服器，從至少 19,000 台主機、400 個組織竊取超過 5 萬筆憑證。研究人員取得攻擊者的基礎設施後，還原了完整活動，並取得一份 190 萬行的外洩紀錄、每位受害者的資料，以及超過 90 萬個檔案的工具組。Dark Reading 報導憑證來自雲端、AI 與 CI/CD 系統；Dark Reading 另報導一個名為「TrojanPony」的攻擊，針對 AI 程式碼工具的外掛與技能（skill）下毒，涉及 400 多個程式庫（該篇無正文，細節不詳）。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "time": "2026-11-30T20:39:54+08:00",
+   "added_at": "2026-12-01T08:46:38+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "time": "2026-12-01T03:36:32+08:00",
+   "added_at": "2026-12-01T08:46:38+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "time": "2026-11-30T23:48:50+08:00",
+   "added_at": "2026-12-01T08:46:38+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

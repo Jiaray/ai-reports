@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0217",
+ "title": "Signal 將阻止系統 AI 助手透過螢幕內容讀取訊息",
+ "line": "Android 偵測到 AI 助手讀取時自動開啟螢幕安全，iOS 27 預設啟用 Block Siri AI",
+ "born_at": "2026-12-01T08:46:38+08:00",
+ "first_reported_at": "2026-11-30T23:25:13+08:00",
+ "updated_at": "2026-12-01T08:46:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Signal",
+   "Google",
+   "Apple"
+  ],
+  "keyword": [
+   "Signal",
+   "AI 助手",
+   "螢幕讀取",
+   "隱私"
+  ]
+ },
+ "summary_html": "Solidot 轉述 It&#x27;s FOSS 的報導：越來越多手機內建 Gemini、Siri 等 AI 助手，它們能讀取螢幕上顯示的所有內容並儲存，存在本機資料庫或遠端伺服器則取決於作業系統代理。Signal 只能用有限手段限制 AI 助手讀取畫面。在 Android 上，當 AI 助手首次嘗試讀取 Signal 畫面時，會自動開啟「螢幕安全」功能，但因 Android 生態差異，並非所有手機都有防螢幕讀取保護，且需更新到 Signal 8.35.1 或更高版本。在 iPhone 上，執行 iOS 27 與 Signal 8.37 以上時，預設啟用「Block Siri AI」功能，阻止在 App 內截圖或錄影，並在 App 切換器中隱藏該 App。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Solidot",
+   "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+   "url": "https://www.solidot.org/story?sid=86033",
+   "time": "2026-11-30T23:25:13+08:00",
+   "added_at": "2026-12-01T08:46:38+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

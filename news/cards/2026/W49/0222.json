@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0222",
+ "title": "Cacti 1.2.31 SQL 注入漏洞「4HTTP2SHELL」遭實際攻擊，四個請求即可取得 Shell",
+ "line": "啟用訪客帳號時無需驗證即可執行系統指令，官方修補將納入 1.2.32",
+ "born_at": "2026-12-01T08:46:38+08:00",
+ "first_reported_at": "2026-12-01T06:20:06+08:00",
+ "updated_at": "2026-12-01T08:46:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cacti",
+   "Previdian"
+  ],
+  "keyword": [
+   "Cacti",
+   "SQL 注入",
+   "4HTTP2SHELL"
+  ]
+ },
+ "summary_html": "開源網路監控工具 Cacti Core 1.2.31 存在 CVSS 8.8 的 SQL 注入漏洞，名為 4HTTP2SHELL，目前尚無 CVE 編號。研究人員公開概念驗證程式後，11 月 27 日就出現實際攻擊，Previdian 觀察到近 1,800 次嘗試。依官方說明，持預設「Normal User」權限的已驗證使用者可取得整個 Cacti 資料庫的讀寫權限，進而接管管理員並透過管理功能遠端執行指令；公開的利用程式再結合訪客存取與即時圖表處理，不需帳號或有效工作階段。攻擊鏈是：以匿名訪客建立工作階段、把未經驗證的值寫入顯示設定、該值被插入資料庫查詢而被伺服器當成多個指令、其中額外指令把輪詢器設定改成 shell 指令並由訪客可存取的頁面執行；整個過程只要四個 HTTP 請求，且沒有上傳檔案或驗證事件。官方已釋出修補程式，將納入 1.2.32 版。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Cacti 漏洞遭濫用　四個請求拿下Shell",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "time": "2026-12-01T06:20:06+08:00",
+   "added_at": "2026-12-01T08:46:38+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

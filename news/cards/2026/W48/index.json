@@ -1,7 +1,7 @@
 {
  "schema": 3,
  "week": "2026-W48",
- "built_at": "2026-11-30T20:57:09+08:00",
+ "built_at": "2026-12-01T08:46:38+08:00",
  "cards": [
   {
    "id": "2026-W48-0001",
@@ -853,7 +853,7 @@
    "first_reported_at": "2026-11-29T09:40:07+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4198473282442748,
+   "heat_rank": 0.4351145038167939,
    "exploited": false
   },
   {
@@ -987,7 +987,7 @@
    "first_reported_at": "2026-11-29T03:04:12+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40458015267175573,
+   "heat_rank": 0.4198473282442748,
    "exploited": false
   },
   {
@@ -1041,9 +1041,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 22,
+    "outlets": 25,
     "regions": 7,
-    "media_weight": 44,
+    "media_weight": 50,
     "community": {
      "hn": 0,
      "ptt": 42,
@@ -1151,7 +1151,7 @@
    "first_reported_at": "2026-11-28T22:19:06+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.183206106870229,
+   "heat_rank": 0.21374045801526717,
    "exploited": false
   },
   {
@@ -1217,7 +1217,7 @@
    "first_reported_at": "2026-11-28T16:00:29+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -1225,8 +1225,8 @@
    "title": "OpenAI 反告 Apple：指控竊取營業機密、施壓供應商不得與 OpenAI 合作",
    "line": "Apple 夏天先告 OpenAI 挖角竊密，OpenAI 11 月 27 日在加州提起反訴",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-12-01T08:46:38+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1264,9 +1264,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 4,
-    "regions": 3,
-    "media_weight": 7,
+    "outlets": 7,
+    "regions": 4,
+    "media_weight": 11,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1279,12 +1279,17 @@
      "intl"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-12-01T08:46:38+08:00",
+    "kind": "supplement",
+    "text": "Apple 向法院表示已查實至少 481 項被 OpenAI 挖角竊取的營業秘密，稱這只是冰山一角",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T19:35:34+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.2366412213740458,
+   "supplemented_at": "2026-12-01T08:46:38+08:00",
+   "heat_rank": 0.12213740458015267,
    "exploited": false
   },
   {
@@ -1351,7 +1356,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1984732824427481,
+   "heat_rank": 0.22900763358778625,
    "exploited": false
   },
   {
@@ -1359,8 +1364,8 @@
    "title": "專家稱前沿 AI 實驗室可能握有破解公鑰加密的「重磅」發現，最快數月內衝擊銀行與政府",
    "line": "Scott Aaronson 說多方可信來源佐證傳聞，英格蘭銀行總裁也提到相關風險",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-30T20:57:09+08:00",
-   "version": 5,
+   "updated_at": "2026-12-01T08:46:38+08:00",
+   "version": 6,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1404,9 +1409,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 8,
+    "outlets": 13,
     "regions": 4,
-    "media_weight": 10,
+    "media_weight": 17,
     "community": {
      "hn": 288,
      "ptt": 63,
@@ -1424,16 +1429,16 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T20:57:09+08:00",
+    "at": "2026-12-01T08:46:38+08:00",
     "kind": "supplement",
-    "text": "21 名密碼學者成立獨立審查小組，仍無任何公開證據顯示加密被破解；另有密碼學者稱 Anthropic 預定公布的成果不涉及 RSA",
+    "text": "Anthropic 公布格密碼理論論文，稱新演算法只對極大密鑰有效、不威脅現行加密標準",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": "2026-11-30T20:57:09+08:00",
-   "heat_rank": 0.10687022900763359,
+   "supplemented_at": "2026-12-01T08:46:38+08:00",
+   "heat_rank": 0.07633587786259542,
    "exploited": false
   },
   {
@@ -1484,9 +1489,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 4,
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 5,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1504,7 +1509,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.33587786259541985,
+   "heat_rank": 0.2595419847328244,
    "exploited": false
   },
   {
@@ -1753,7 +1758,7 @@
    "first_reported_at": "2026-11-29T08:30:01+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -1882,7 +1887,7 @@
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.19083969465648856,
+   "heat_rank": 0.22137404580152673,
    "exploited": true
   },
   {
@@ -1890,8 +1895,8 @@
    "title": "英國工作及退休金部確認遭網攻，年金與福利線上服務停擺逾一天",
    "line": "官方稱沒有個資外洩證據、每日約 250 萬筆給付照常，前政府技術長稱基礎設施老舊",
    "born_at": "2026-11-29T13:06:41+08:00",
-   "updated_at": "2026-11-29T13:06:41+08:00",
-   "version": 1,
+   "updated_at": "2026-12-01T08:46:38+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1925,9 +1930,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 5,
-    "regions": 2,
-    "media_weight": 11,
+    "outlets": 7,
+    "regions": 3,
+    "media_weight": 14,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -1939,12 +1944,17 @@
      "other"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-12-01T08:46:38+08:00",
+    "kind": "supplement",
+    "text": "英國首相證實，DWP 遭攻擊的速度與手法顯示是由 AI 工具助力",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-11-28T11:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.2748091603053435,
+   "supplemented_at": "2026-12-01T08:46:38+08:00",
+   "heat_rank": 0.183206106870229,
    "exploited": false
   },
   {
@@ -1985,9 +1995,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 4,
+    "outlets": 10,
     "regions": 3,
-    "media_weight": 9,
+    "media_weight": 19,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -2009,7 +2019,7 @@
    "first_reported_at": "2026-11-29T01:45:59+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": "2026-11-30T20:57:09+08:00",
-   "heat_rank": 0.22137404580152673,
+   "heat_rank": 0.16793893129770993,
    "exploited": false
   },
   {
@@ -2049,9 +2059,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 1,
-    "regions": 1,
-    "media_weight": 1,
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 2,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -2068,7 +2078,7 @@
    "first_reported_at": "2026-11-28T16:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.40458015267175573,
    "exploited": false
   },
   {
@@ -2121,9 +2131,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 12,
+    "outlets": 13,
     "regions": 7,
-    "media_weight": 22,
+    "media_weight": 24,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -2217,7 +2227,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.09923664122137404,
+   "heat_rank": 0.10687022900763359,
    "exploited": false
   },
   {
@@ -2281,7 +2291,7 @@
    "first_reported_at": "2026-11-28T13:00:41+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40458015267175573,
+   "heat_rank": 0.4198473282442748,
    "exploited": false
   },
   {
@@ -2342,7 +2352,7 @@
    "first_reported_at": "2026-11-28T18:19:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.29770992366412213,
+   "heat_rank": 0.32061068702290074,
    "exploited": false
   },
   {
@@ -2410,7 +2420,7 @@
    "first_reported_at": "2026-11-29T00:46:13+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": "2026-11-30T16:47:10+08:00",
-   "heat_rank": 0.1297709923664122,
+   "heat_rank": 0.13740458015267176,
    "exploited": false
   },
   {
@@ -2451,9 +2461,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 2,
+    "outlets": 3,
     "regions": 2,
-    "media_weight": 6,
+    "media_weight": 8,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -2473,7 +2483,7 @@
    "first_reported_at": "2026-11-28T23:52:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3435114503816794,
+   "heat_rank": 0.31297709923664124,
    "exploited": false
   },
   {
@@ -2532,7 +2542,7 @@
    "first_reported_at": "2026-11-28T15:03:26+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3282442748091603,
+   "heat_rank": 0.35877862595419846,
    "exploited": false
   },
   {
@@ -2582,9 +2592,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 2,
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 4,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -2604,7 +2614,7 @@
    "first_reported_at": "2026-11-28T16:30:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.42748091603053434,
+   "heat_rank": 0.26717557251908397,
    "exploited": false
   },
   {
@@ -2667,7 +2677,7 @@
    "first_reported_at": "2026-11-29T09:15:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -2730,7 +2740,7 @@
    "first_reported_at": "2026-11-28T18:10:18+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -2795,7 +2805,7 @@
    "first_reported_at": "2026-11-28T08:50:00+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -2855,7 +2865,7 @@
    "first_reported_at": "2026-11-29T04:08:11+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -2914,7 +2924,7 @@
    "first_reported_at": "2026-11-28T08:07:22+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -2976,7 +2986,7 @@
    "first_reported_at": "2026-11-28T06:45:24+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -3038,7 +3048,7 @@
    "first_reported_at": "2026-11-28T19:17:17+08:00",
    "event_at": "2026-11-29T13:06:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -4018,9 +4028,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 2,
+    "outlets": 3,
     "regions": 2,
-    "media_weight": 5,
+    "media_weight": 7,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -4037,7 +4047,7 @@
    "first_reported_at": "2026-11-29T11:03:48+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.35877862595419846,
+   "heat_rank": 0.32061068702290074,
    "exploited": false
   },
   {
@@ -4105,7 +4115,7 @@
    "first_reported_at": "2026-11-28T15:35:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.24427480916030533,
+   "heat_rank": 0.2748091603053435,
    "exploited": false
   },
   {
@@ -4242,7 +4252,7 @@
    "first_reported_at": "2026-11-28T18:14:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.26717557251908397,
+   "heat_rank": 0.29770992366412213,
    "exploited": false
   },
   {
@@ -4303,7 +4313,7 @@
    "first_reported_at": "2026-11-29T02:18:12+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3053435114503817,
+   "heat_rank": 0.33587786259541985,
    "exploited": false
   },
   {
@@ -4365,7 +4375,7 @@
    "first_reported_at": "2026-11-29T02:44:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.17557251908396945,
+   "heat_rank": 0.1984732824427481,
    "exploited": false
   },
   {
@@ -4698,7 +4708,7 @@
    "first_reported_at": "2026-11-28T21:25:21+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.16030534351145037,
+   "heat_rank": 0.17557251908396945,
    "exploited": false
   },
   {
@@ -4767,7 +4777,7 @@
    "first_reported_at": "2026-11-28T00:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2595419847328244,
+   "heat_rank": 0.2900763358778626,
    "exploited": false
   },
   {
@@ -4775,8 +4785,8 @@
    "title": "菲律賓前總統杜特蒂 11 月 30 日在國際刑事法院受審，面臨「掃毒戰爭」危害人類罪指控",
    "line": "81 歲的杜特蒂成為首位在 ICC 受審的亞洲領導人，檢方預計傳喚約 100 名證人",
    "born_at": "2026-11-29T13:16:39+08:00",
-   "updated_at": "2026-11-30T20:57:09+08:00",
-   "version": 3,
+   "updated_at": "2026-12-01T08:46:38+08:00",
+   "version": 4,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -4810,9 +4820,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 14,
+    "outlets": 15,
     "regions": 6,
-    "media_weight": 30,
+    "media_weight": 33,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -4825,15 +4835,15 @@
     ]
    },
    "last_update": {
-    "at": "2026-11-30T20:57:09+08:00",
+    "at": "2026-12-01T08:46:38+08:00",
     "kind": "supplement",
-    "text": "杜特蒂在 ICC 對危害人類罪指控不認罪，檢方稱他是掃毒戰爭殺戮的核心",
+    "text": "杜特蒂在 ICC 審判首日否認三項危害人類罪指控，檢方計畫傳喚 70 至 100 名證人",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-11-29T07:14:55+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
-   "supplemented_at": "2026-11-30T20:57:09+08:00",
+   "supplemented_at": "2026-12-01T08:46:38+08:00",
    "heat_rank": 0.022900763358778626,
    "exploited": false
   },
@@ -4893,7 +4903,7 @@
    "first_reported_at": "2026-11-29T05:17:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22137404580152673,
+   "heat_rank": 0.25190839694656486,
    "exploited": false
   },
   {
@@ -4957,7 +4967,7 @@
    "first_reported_at": "2026-11-29T00:30:40+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.0916030534351145,
+   "heat_rank": 0.09923664122137404,
    "exploited": false
   },
   {
@@ -5017,7 +5027,7 @@
    "first_reported_at": "2026-11-28T18:59:52+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2900763358778626,
+   "heat_rank": 0.3053435114503817,
    "exploited": false
   },
   {
@@ -5058,9 +5068,9 @@
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 13,
+    "outlets": 14,
     "regions": 6,
-    "media_weight": 25,
+    "media_weight": 26,
     "community": {
      "hn": 173,
      "ptt": 0,
@@ -5080,7 +5090,7 @@
    "first_reported_at": "2026-11-29T01:30:29+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.03816793893129771,
+   "heat_rank": 0.030534351145038167,
    "exploited": false
   },
   {
@@ -5145,7 +5155,7 @@
    "first_reported_at": "2026-11-28T17:13:29+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.20610687022900764,
+   "heat_rank": 0.2366412213740458,
    "exploited": false
   },
   {
@@ -5215,7 +5225,7 @@
    "first_reported_at": "2026-11-29T01:09:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.21374045801526717,
+   "heat_rank": 0.24427480916030533,
    "exploited": false
   },
   {
@@ -5277,7 +5287,7 @@
    "first_reported_at": "2026-11-28T22:28:45+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.366412213740458,
+   "heat_rank": 0.37404580152671757,
    "exploited": false
   },
   {
@@ -5339,7 +5349,7 @@
    "first_reported_at": "2026-11-29T10:58:11+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -5402,7 +5412,7 @@
    "first_reported_at": "2026-11-28T21:04:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.45038167938931295,
+   "heat_rank": 0.4580152671755725,
    "exploited": false
   },
   {
@@ -5462,7 +5472,7 @@
    "first_reported_at": "2026-11-28T19:41:25+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4351145038167939,
+   "heat_rank": 0.44274809160305345,
    "exploited": false
   },
   {
@@ -5524,7 +5534,7 @@
    "first_reported_at": "2026-11-29T12:13:35+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.07633587786259542,
+   "heat_rank": 0.08396946564885496,
    "exploited": false
   },
   {
@@ -5587,7 +5597,7 @@
    "first_reported_at": "2026-11-28T14:10:04+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -5648,7 +5658,7 @@
    "first_reported_at": "2026-11-28T15:00:15+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -5905,7 +5915,7 @@
    "first_reported_at": "2026-11-28T20:09:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.366412213740458,
+   "heat_rank": 0.37404580152671757,
    "exploited": false
   },
   {
@@ -5976,7 +5986,7 @@
    "first_reported_at": "2026-11-28T22:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6044,7 +6054,7 @@
    "first_reported_at": "2026-11-28T21:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6107,7 +6117,7 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6172,7 +6182,7 @@
    "first_reported_at": "2026-11-28T20:00:00+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6235,7 +6245,7 @@
    "first_reported_at": "2026-11-28T17:37:58+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6292,7 +6302,7 @@
    "first_reported_at": "2026-11-28T13:32:52+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6352,7 +6362,7 @@
    "first_reported_at": "2026-11-28T20:04:21+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6405,7 +6415,7 @@
    "first_reported_at": "2026-11-29T02:40:01+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6462,7 +6472,7 @@
    "first_reported_at": "2026-11-28T14:00:19+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -6528,7 +6538,7 @@
    "first_reported_at": "2026-11-28T22:00:41+08:00",
    "event_at": "2026-11-29T13:16:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.45038167938931295,
+   "heat_rank": 0.4580152671755725,
    "exploited": false
   },
   {
@@ -7390,7 +7400,7 @@
    "first_reported_at": "2026-11-29T16:51:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.030534351145038167,
+   "heat_rank": 0.03816793893129771,
    "exploited": false
   },
   {
@@ -7456,7 +7466,7 @@
    "first_reported_at": "2026-11-29T13:44:12+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.08396946564885496,
+   "heat_rank": 0.0916030534351145,
    "exploited": false
   },
   {
@@ -7521,7 +7531,7 @@
    "first_reported_at": "2026-11-29T16:47:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1297709923664122,
+   "heat_rank": 0.13740458015267176,
    "exploited": false
   },
   {
@@ -7583,7 +7593,7 @@
    "first_reported_at": "2026-11-29T13:18:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.1297709923664122,
+   "heat_rank": 0.13740458015267176,
    "exploited": false
   },
   {
@@ -7646,7 +7656,7 @@
    "first_reported_at": "2026-11-29T17:32:01+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3435114503816794,
+   "heat_rank": 0.366412213740458,
    "exploited": false
   },
   {
@@ -7713,7 +7723,7 @@
    "first_reported_at": "2026-11-29T13:51:10+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.15267175572519084,
+   "heat_rank": 0.16030534351145037,
    "exploited": false
   },
   {
@@ -7780,7 +7790,7 @@
    "first_reported_at": "2026-11-29T17:10:31+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25190839694656486,
+   "heat_rank": 0.2824427480916031,
    "exploited": false
   },
   {
@@ -7846,7 +7856,7 @@
    "first_reported_at": "2026-11-29T11:31:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.12213740458015267,
+   "heat_rank": 0.1297709923664122,
    "exploited": false
   },
   {
@@ -7909,7 +7919,7 @@
    "first_reported_at": "2026-11-29T15:47:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -7977,7 +7987,7 @@
    "first_reported_at": "2026-11-29T16:40:36+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3969465648854962,
+   "heat_rank": 0.40458015267175573,
    "exploited": false
   },
   {
@@ -8016,9 +8026,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 5,
-    "regions": 2,
-    "media_weight": 11,
+    "outlets": 6,
+    "regions": 3,
+    "media_weight": 12,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -8035,7 +8045,7 @@
    "first_reported_at": "2026-11-29T19:55:43+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2748091603053435,
+   "heat_rank": 0.20610687022900764,
    "exploited": false
   },
   {
@@ -8096,7 +8106,7 @@
    "first_reported_at": "2026-11-29T14:36:27+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3053435114503817,
+   "heat_rank": 0.33587786259541985,
    "exploited": false
   },
   {
@@ -8159,7 +8169,7 @@
    "first_reported_at": "2026-11-29T19:32:25+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3053435114503817,
+   "heat_rank": 0.33587786259541985,
    "exploited": false
   },
   {
@@ -8341,7 +8351,7 @@
    "first_reported_at": "2026-11-29T04:10:36+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -8398,7 +8408,7 @@
    "first_reported_at": "2026-11-29T18:57:42+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -8459,7 +8469,7 @@
    "first_reported_at": "2026-11-28T23:32:49+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": true
   },
   {
@@ -8722,7 +8732,7 @@
    "first_reported_at": "2026-11-29T14:46:35+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": "2026-11-30T08:51:50+08:00",
-   "heat_rank": 0.16793893129770993,
+   "heat_rank": 0.19083969465648856,
    "exploited": false
   },
   {
@@ -8790,7 +8800,7 @@
    "first_reported_at": "2026-11-29T14:10:17+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.366412213740458,
+   "heat_rank": 0.37404580152671757,
    "exploited": false
   },
   {
@@ -8847,7 +8857,7 @@
    "first_reported_at": "2026-11-29T15:50:07+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.366412213740458,
+   "heat_rank": 0.37404580152671757,
    "exploited": false
   },
   {
@@ -8913,7 +8923,7 @@
    "first_reported_at": "2026-11-29T19:00:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -8972,7 +8982,7 @@
    "first_reported_at": "2026-11-29T16:48:20+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4351145038167939,
+   "heat_rank": 0.44274809160305345,
    "exploited": false
   },
   {
@@ -9101,7 +9111,7 @@
    "first_reported_at": "2026-11-29T20:00:00+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   },
   {
@@ -9332,7 +9342,7 @@
    "first_reported_at": "2026-11-29T18:07:47+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.45038167938931295,
+   "heat_rank": 0.4580152671755725,
    "exploited": false
   },
   {
@@ -9401,7 +9411,7 @@
    "first_reported_at": "2026-11-29T14:10:04+08:00",
    "event_at": "2026-11-29T20:48:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4732824427480916,
+   "heat_rank": 0.48091603053435117,
    "exploited": false
   }
  ]
