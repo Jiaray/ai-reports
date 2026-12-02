@@ -303,11 +303,13 @@
     "2026-W49-0459"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "新報導稱 Take-Two 已使約 3,400 個 GitHub 儲存庫被禁，卡上寫約 7,800 個",
    "proposed": {},
    "found_at": "2026-12-02T20:46:45+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T20:47:39+08:00",
+   "resolved_by": "model",
+   "resolution": "7,800 與 3,400 可能對應不同輪下架通知或不同統計口徑，現有素材不足以判定卡上數字有誤"
   },
   {
    "id": "E20",
@@ -317,11 +319,13 @@
     "2026-W49-0397"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "兩張卡掛了同一篇報導（France 24：Live: Saudi Arabia strikes cities across Yemen, Houthi media reports）",
    "proposed": {},
    "found_at": "2026-12-02T20:46:45+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T20:47:39+08:00",
+   "resolved_by": "model",
+   "resolution": "France 24 即時報導頁同時涵蓋葉門空襲與西岸教堂事件，兩張卡講的是不同事件，不是重複"
   },
   {
    "id": "E21",
@@ -331,11 +335,13 @@
     "2026-W49-0571"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.43；相同的機構人物：布魯金斯學會、美國企業研究所）",
    "proposed": {},
    "found_at": "2026-12-02T20:46:45+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T20:47:39+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都在報導 AEI 與布魯金斯分析的美國 2026 年人口預計首度萎縮，是同一件事"
   },
   {
    "id": "E22",
@@ -345,11 +351,13 @@
     "2026-W49-0385"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.60；相同的機構人物：Nvidia、SpaceX）",
    "proposed": {},
    "found_at": "2026-12-02T20:46:45+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T20:47:39+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都在報導 Nvidia 與 SpaceX 合作推出 Kyber Galaxy，是同一件事"
   }
  ]
 }
