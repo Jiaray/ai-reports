@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0449",
+ "title": "WhatsApp 呼籲 iPhone 用戶更新 iOS：舊版系統遭網頁型惡意軟體感染",
+ "line": "WhatsApp 稱舊版 iOS 存在漏洞，造訪惡意網站即可能被入侵",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-02T00:50:26+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "WhatsApp",
+   "Meta",
+   "Apple"
+  ],
+  "keyword": [
+   "iOS",
+   "網頁型惡意軟體",
+   "系統更新"
+  ]
+ },
+ "summary_html": "Meta 旗下 WhatsApp 週一（11 月 30 日）呼籲 iPhone 用戶盡快把 iOS 更新到最新版本，起因是有惡意軟體被用來感染執行舊版 iOS 的 iPhone。WhatsApp 指出，舊版 iOS 存在漏洞，用戶只要造訪惡意網站，裝置就可能被入侵，包含 WhatsApp 在內的所有應用程式都會面臨風險。標題並提到 WhatsApp 將強制 iPhone 用戶更新 iOS。報導未說明漏洞的 CVE 編號、確切受影響的 iOS 版本、惡意軟體名稱、攻擊者或受害規模。",
+ "dive_html": "條件僅是「舊系統加上瀏覽惡意網頁」，防守重點完全在修補而非使用者警覺。對台灣團隊，行動裝置管理上應檢查公務與員工自用 iPhone 的 iOS 版本，並把低於最新大版本的裝置排除於敏感系統之外；細節揭露不足，需待 Apple 或研究者後續說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "執行舊版 iOS 的 iPhone（確切版本範圍、CVE、嚴重度原文未提供）；利用狀態：已遭利用（惡意軟體已被用來感染裝置）。"
+  },
+  {
+   "name": "處置",
+   "html": "更新到最新 iOS；無法升級的舊裝置避免瀏覽不明網站。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "time": "2026-12-02T00:50:26+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0451",
+ "title": "JFrog：5,000 多個假遊戲外掛誘餌頁湧入 Hugging Face 與 GitHub，導向竊取瀏覽器密碼的惡意程式",
+ "line": "3,501 個 Spaces 連結 1,559 個 GitHub 儲存庫，帳號互刷約 34 萬顆星",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-01T20:36:27+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台",
+   "遊戲"
+  ],
+  "org": [
+   "JFrog",
+   "Hugging Face",
+   "GitHub"
+  ],
+  "keyword": [
+   "遊戲外掛",
+   "惡意程式",
+   "供應鏈",
+   "竊密木馬"
+  ]
+ },
+ "summary_html": "軟體供應鏈安全公司 JFrog 表示，已識別 3,501 個 Hugging Face Spaces 連結到 1,559 個 GitHub 儲存庫，全都宣傳遊戲外掛、機器人與類似工具，並把訪客導向惡意程式；目前取得的一個樣本是專門竊取瀏覽器密碼、Cookie 與遊戲帳號工作階段的 Windows 程式。竊取要等訪客執行下載的安裝程式，或把提供的安裝指令貼進 Windows 才開始。為讓成立僅數天的儲存庫看起來可信，相關帳號彼此互刷約 34 萬顆 GitHub 星，平均每個儲存庫約 200 顆。1,559 個儲存庫分屬 1,557 個 11 月中旬註冊的帳號；Hugging Face 端有 175 個多為 2025 年建立的帳號，部分似遭劫持。最新一波在週日晚間至週一早晨約 11 小時內上線，約每半分鐘新增一個儲存庫。JFrog 已通報兩個平台，GitHub 先前已下架上週的約 500 個儲存庫；目前未確認受害人數。",
+ "dive_html": "刷星與冒用 AI 平台的靜態頁面，讓「看起來有人氣」的信號失效；遊戲開發與玩家社群是此類誘餌的主要族群，團隊電腦若有人試用外掛，瀏覽器內的雲端與內部系統工作階段也會一併暴露。企業端可限制於工作機執行未簽章安裝程式，並對使用者宣導不要以星數判斷安全性。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "搜尋遊戲外掛的 Windows 用戶；受害人數原文未提供（數字為誘餌頁與儲存庫數，非受感染機器數）。"
+  },
+  {
+   "name": "處置",
+   "html": "兩平台調查並下架；使用者勿執行來路不明的外掛安裝程式或貼上安裝指令。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "time": "2026-12-01T20:36:27+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "ComputerBase",
+   "title": "GitHub und Hugging Face: 5.000 falsche Cheat-Angebote locken Spieler in die Falle",
+   "url": "https://www.computerbase.de/news/apps/github-und-hugging-face-5-000-falsche-cheat-angebote-locken-spieler-in-die-falle.100621/",
+   "time": "2026-12-02T04:08:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

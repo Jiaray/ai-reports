@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0452",
+ "title": "CloudSEK：React2Keys 自動化攻擊利用 React2Shell 入侵 Next.js 伺服器，竊取逾 5 萬組憑證",
+ "line": "全球逾 1.9 萬名受害者、400 多個組織；攻擊者植入 SSH 公鑰，修補後仍可能被潛伏",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-02T06:22:09+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CloudSEK",
+   "Cloudflare"
+  ],
+  "keyword": [
+   "React2Keys",
+   "React2Shell",
+   "CVE-2025-55182",
+   "Next.js"
+  ]
+ },
+ "summary_html": "資安公司 CloudSEK 揭露名為 React2Keys 的自動化攻擊：駭客利用 React Server Components 的滿分漏洞 React2Shell（CVE-2025-55182），入侵使用 Next.js Server Actions 的伺服器，竊取 AI 金鑰、雲端與資料庫憑證。據統計全球逾 1.9 萬名受害者、400 多個組織受影響，累計竊得超過 5 萬組憑證，以巴西、印度、德國、俄羅斯與法國最嚴重。攻擊者以 AI 建立流程：每 3 分鐘輪詢 6 個公開憑證透明度日誌找新部署 TLS 憑證的網域，辨識 Next.js 網站後攻擊；遇到 Cloudflare 擋下時，會推測 Cloudflare 的 IP 範圍並嘗試直攻未受保護的來源伺服器；入侵後蒐集環境變數、應用程式密鑰、雲端憑證與 API 金鑰並測試有效性，依可用額度與變現價值排序，再把 SSH 公鑰寫入 authorized_keys 建立持續存取。被竊資料含 Anthropic、OpenAI、Google Gemini 金鑰，AWS、Azure、GCP 憑證，PostgreSQL、Redis、MongoDB 帳密，及支付服務、網域註冊商與加密貨幣交易所憑證。",
+ "dive_html": "這是「漏洞公開到全自動大規模利用」的典型樣本：憑證透明度日誌讓新上線網站在防護尚未就緒時就被掃到，修補只是起點，後門與金鑰輪替才決定是否真的清乾淨。台灣用 Next.js 的團隊應優先確認版本與來源伺服器的 IP 限制，並把 AI 服務金鑰也納入輪替範圍，避免額度被盜刷與資料被濫用。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Next.js Server Actions 且未修補 React2Shell（CVE-2025-55182，滿分漏洞）的伺服器；受害者逾 1.9 萬、組織逾 400；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "修補 React Server Components／Next.js；檢查 authorized_keys 並清除陌生公鑰；視環境變數密鑰皆已外洩並全面輪替；來源伺服器僅允許 Cloudflare IP 連入；檢視雲端異常用量。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "React2Keys 偷走五萬組憑證",
+   "url": "https://www.ithome.com.tw/news/180932",
+   "time": "2026-12-02T06:22:09+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

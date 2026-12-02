@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0457",
+ "title": "親伊朗駭客組織 CyberAv3ngers 從竄改工控畫面升級為接管多廠牌 PLC，鎖定美國水務與英國能源業",
+ "line": "Palo Alto Networks Unit 42 與 Siemens ProductCERT 研究顯示，攻擊平台可重複使用",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-01T22:44:00+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "歐洲",
+   "中東"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "GB",
+   "IR"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "能源與公用事業",
+   "機械與工業製造"
+  ],
+  "org": [
+   "CyberAv3ngers",
+   "Palo Alto Networks",
+   "Siemens"
+  ],
+  "keyword": [
+   "PLC",
+   "工控",
+   "OT 攻擊"
+  ]
+ },
+ "summary_html": "親伊朗駭客組織 CyberAv3ngers 的攻擊型態出現轉變：過去以竄改工業顯示畫面為主，如今進一步接管執行 OT 系統的可程式邏輯控制器（PLC），且涉及多家廠商設備。Dark Reading 報導指出該組織建立了攻擊平台，鎖定美國水務系統；The Register 引述 Palo Alto Networks Unit 42 與 Siemens ProductCERT 合作的研究，稱美國水務業者與英國能源公司都是目標。報導未揭露具體入侵途徑、漏洞編號與受害單位，也未說明是否已造成實際後果。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國水務系統、英國能源業者的多廠牌 PLC；CVE、受害數量與利用狀態原文未提供（未說明）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補資訊；一般建議移除 PLC 與 HMI 的網際網路直連、更換預設密碼、OT 與 IT 網路分段。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "time": "2026-12-01T23:42:30+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
+   "time": "2026-12-01T22:44:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

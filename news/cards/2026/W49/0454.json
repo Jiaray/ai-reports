@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0454",
+ "title": "Raspberry Pi OS 官方映像檔改為每日更新，不再預裝 Chromium 與 Firefox 以縮小攻擊面",
+ "line": "首次開機由使用者選擇安裝或略過瀏覽器；已在運作的裝置不會自動更新",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-01T22:02:00+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Raspberry Pi"
+  ],
+  "keyword": [
+   "Raspberry Pi OS",
+   "每日映像檔",
+   "瀏覽器",
+   "攻擊面"
+  ]
+ },
+ "summary_html": "樹莓派調整 Raspberry Pi OS 的發布方式：官方下載的安裝映像檔由過去數月更新一次，改為每日更新，納入近期安全修補與錯誤修正；同時標準桌面版不再預先安裝 Chromium 與 Firefox，首次開機時由使用者選擇安裝或略過。樹莓派的理由是 AI 工具降低了發掘與利用軟體漏洞的門檻，每天有數十個新漏洞被發現，多數集中在瀏覽器，而兩款瀏覽器目前每週都發布修補。每日更新的只有可下載的映像檔，既有裝置不會自動更新；新增的控制中心「關於」頁面會顯示映像檔最初下載日期與系統最後更新日期。報導未提及具體 CVE 或實際攻擊案例。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Raspberry Pi OS 使用者與新安裝裝置；預防性政策調整，非單一漏洞事件。"
+  },
+  {
+   "name": "處置",
+   "html": "新安裝使用最新映像檔；既有裝置執行 apt update 與 apt full-upgrade；不需瀏覽器的裝置略過安裝。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "樹莓派瀏覽器改按需安裝",
+   "url": "https://www.ithome.com.tw/news/180934",
+   "time": "2026-12-02T06:22:09+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Raspberry Pi moves to daily OS images in the name of security",
+   "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+   "time": "2026-12-01T22:02:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

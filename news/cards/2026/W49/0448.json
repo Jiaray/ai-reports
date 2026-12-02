@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0448",
+ "title": "CISA 將 Rejetto HFS 遠端程式碼執行漏洞 CVE-2026-61500 列入已遭利用清單，聯邦機構 12 月 3 日前須修補",
+ "line": "弱簽章金鑰讓未驗證攻擊者可偽造管理員 Session Cookie，全球約 900 個實例暴露網路",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-01T21:08:08+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CISA",
+   "Rejetto",
+   "NIST"
+  ],
+  "keyword": [
+   "CVE-2026-61500",
+   "Rejetto HFS",
+   "KEV"
+  ]
+ },
+ "summary_html": "美國 CISA 在 12 月 1 日把 Rejetto HFS（開源 HTTP 檔案伺服器）的嚴重漏洞 CVE-2026-61500 列入已知遭利用漏洞（KEV）目錄，要求聯邦民用機構依約束性作業指令 BOD 26-04 在 12 月 3 日前修補，並呼籲民間團隊同樣處理。NVD 說明指出，HFS 3.0.0 至 3.2.0 以非密碼學安全的 Math.random() 產生 Session Cookie 的簽章金鑰，且在登入時向未驗證用戶端洩露同一產生器的輸出；攻擊者蒐集少量登入回應即可重建產生器狀態、還原金鑰、偽造管理員 Cookie，進而取得完整管理權限並經 server_code 設定功能執行遠端程式碼。Shadowserver 目前追蹤到逾 900 個暴露在網路上的 HFS 實例，多數在中國（205）與美國（121）。",
+ "dive_html": "已遭利用加上未驗證即可取得管理權限與程式碼執行，優先級應等同可直通網際網路的高風險服務；HFS 常被用於臨時檔案分享，容易被遺忘在內網或測試機。台灣團隊應先盤點是否有自架 HFS，無必要者直接下線，需要者立即升級並檢查管理設定被改動的痕跡。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Rejetto HFS 3.0.0 至 3.2.0；CVE-2026-61500；嚴重度原文稱為 critical，未提供 CVSS 分數；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本原文未提供；CISA 要求依 BOD 26-04 於 12 月 3 日前完成，民間建議比照處理。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "time": "2026-12-01T21:08:08+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

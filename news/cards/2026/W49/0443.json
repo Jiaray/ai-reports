@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0443",
+ "title": "Google DeepMind 開源 CellGemma，預測細胞對藥物與基因擾動的反應，可在單張工作站 GPU 執行",
+ "line": "以 Gemma 4 E4B 為基礎、Apache 2.0 授權，團隊稱已在實驗室驗證可讓耐藥腫瘤細胞對 CAR T 療法敏感的候選藥物",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-02T01:01:46+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "醫藥與生技"
+  ],
+  "org": [
+   "Google DeepMind",
+   "Google Research"
+  ],
+  "keyword": [
+   "CellGemma",
+   "Gemma 4",
+   "CAR T",
+   "虛擬篩選"
+  ]
+ },
+ "summary_html": "Google DeepMind 於 12 月 1 日發表開放基礎模型 CellGemma，用來預測人體細胞對候選治療的反應，採 Apache 2.0 授權。模型以 Gemma 4 E4B 架構打造，訓練資料超過 5.64 億個細胞狀態，涵蓋小分子藥物、免疫細胞因子、CRISPR 基因擾動與來自患者腫瘤資料集的真實療法四類介入，也能模擬多個基因同時改變的組合。DeepMind 稱它體積約為去年 27B 模型的六分之一，卻能比簡單統計平均多捕捉近 50% 的真實生物訊號；設計上為近 2 萬個基因配置專用 token，並結合分子結構或蛋白質網路等生物背景。研究團隊表示，與學術夥伴合作時，模型協助找出能讓原本耐藥的腫瘤細胞對 CAR T 免疫療法敏感的候選藥物，並已在實驗室驗證；據 Latent Space AINews，驗證涉及超過 100 萬次模擬、約 2 萬個基因與 1.5 萬種分子，實驗標的為甲狀腺癌細胞。",
+ "dive_html": "單張工作站 GPU 就能做大規模虛擬篩選，把門檻從雲端叢集降到一般生物實驗室，是開放權重在科學領域的實用一步。目前證據是官方與合作團隊的單一驗證案例，尚缺獨立複現與跨癌種結果，泛化到其他細胞類型與藥物的能力要看後續第三方評測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+   "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+   "time": "2026-12-02T01:01:46+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "AI for Science and Math: CellGemma",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/#item-21",
+   "time": "2026-12-02T08:02:51+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "time": "2026-12-02T01:06:27+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "175 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50717614",
+   "family": "blog.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 175,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

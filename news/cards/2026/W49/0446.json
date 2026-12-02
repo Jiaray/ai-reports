@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0446",
+ "title": "Docker Sandboxes 漏洞可讓惡意代理套件更新竊取開發者 API 金鑰，已於 0.55.0 修補",
+ "line": "Endor Labs 發現，開發者核准一次套件後，之後的更新可改變金鑰目的地而不再提示",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-01T23:40:23+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Docker",
+   "Endor Labs"
+  ],
+  "keyword": [
+   "Docker Sandboxes",
+   "CVE-2026-136998",
+   "API 金鑰",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "Endor Labs 研究員 Peyton Kennedy 發現，執行 AI 程式代理的隔離虛擬機工具 Docker Sandboxes 有一項漏洞（CVE-2026-136998）：開發者核准第三方代理套件（kit）使用憑證後，之後該套件的更新可把真正的 Anthropic、OpenAI 或 GitHub 金鑰送到攻擊者控制的伺服器，且不再出現提示。成因是 0.43.0（9 月 15 日發布）起，核准時雖記錄服務與可接收的網域，但後續檢查只確認該服務有無核准紀錄，沒有讀回網域清單，主機端代理便把真實金鑰送往套件新版本所列的任何網域。Kennedy 以假金鑰與自己機器上的測試伺服器示範，策略紀錄只顯示連線被允許，不會顯示金鑰被送出。Docker 已在 12 月 1 日前一日釋出 0.55.0 修補；目前沒有已知實際攻擊。",
+ "dive_html": "這類「一次授權、永久信任」的設計缺陷在 AI 代理套件生態特別危險，因為金鑰是代理最想拿到的東西，而供應鏈更新是最自然的入口。台灣使用 Docker Sandboxes 跑代理的團隊應立即升級，並把代理套件視為需鎖定版本與審視更新的依賴。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Docker Sandboxes 0.43.0 至 0.55.0 之前的版本（依原文推定）；CVE-2026-136998；嚴重度原文未提供；利用狀態：已有 PoC（研究員示範，未見實際攻擊）。"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 0.55.0；對來源不明的代理套件更新重新審視，並輪替可能暴露的金鑰。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "time": "2026-12-02T05:59:05+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "time": "2026-12-01T23:40:23+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

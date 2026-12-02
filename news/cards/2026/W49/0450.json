@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0450",
+ "title": "Google 與 Anthropic 的 AI 各自找出存在 18 年的 EDK II 網路開機漏洞 CVE-2026-97631，可繞過 Secure Boot",
+ "line": "漏洞可讓能在開機時透過網路連到機器的攻擊者於作業系統載入前執行程式碼，10 月已公開揭露",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-02T00:31:45+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Google",
+   "Anthropic",
+   "EDK II"
+  ],
+  "keyword": [
+   "CVE-2026-97631",
+   "UEFI",
+   "Secure Boot",
+   "網路開機"
+  ]
+ },
+ "summary_html": "Google 與 Anthropic 的 AI 模型各自獨立在 EDK II（UEFI 韌體開發套件）的網路開機程式碼中，找出一個存在 18 年的重大漏洞，兩家公司表示發現時間早於 10 月公開揭露。該漏洞編號 CVE-2026-97631，攻擊者若能在機器開機時透過網路連上它，就可能在作業系統載入前執行程式碼，標題指出可繞過 Secure Boot。報導未說明漏洞類型、完整攻擊鏈、受影響的廠商與韌體版本、是否已被實際利用或官方修補版本。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 EDK II 網路開機程式碼的設備（具體產品與版本原文未提供）；CVE-2026-97631；嚴重度原文稱重大（未提供 CVSS）；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；一般建議盤點啟用網路開機的設備、向廠商確認韌體更新、不需要時關閉並隔離開機網段。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "time": "2026-12-02T00:31:45+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

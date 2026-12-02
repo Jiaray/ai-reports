@@ -5,8 +5,8 @@
  "line": "資訊長辦公室說過去幾週發現未經授權活動，未公布攻擊者、受影響部門或是否有資料遭竊",
  "born_at": "2026-12-01T12:49:00+08:00",
  "first_reported_at": "2026-12-01T09:36:00+08:00",
- "updated_at": "2026-12-01T12:49:00+08:00",
- "version": 1,
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -232,15 +232,97 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "time": "2026-12-02T02:07:57+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "time": "2026-12-02T05:33:10+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+   "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+   "time": "2026-12-01T23:18:24+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Register",
+   "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+   "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+   "time": "2026-12-02T01:23:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "Canada Joins UK, European Commission In Reporting AI-Assisted Cyberattack",
+   "url": "https://news.slashdot.org/story/26/12/01/1850252/canada-joins-uk-european-commission-in-reporting-ai-assisted-cyberattack",
+   "time": "2026-12-02T04:00:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "16 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Canadian Governenment says it has detected suspected AI-assisted cyberattack",
+   "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
+   "time": "2026-12-01T12:12:21+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "13 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50710689",
+   "family": "CBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-02T08:49:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "加拿大全球事務部（Global Affairs Canada）11 月 25 日發現，負責出口許可申請與追蹤的線上入口 NEXCOL 遭利用 AI 工具的攻擊入侵，隨即下線處理，11 月 28 日恢復服務。外交部長 Anita Anand 11 月 30 日表示已要求官員聯絡受影響用戶；政府聲明未說明用戶紀錄或文件是否外洩，也未指明攻擊者。政府聲明稱，其他加拿大機構與全球各地也偵測到類似事件，並表示可能暫時下線其他對外網頁與服務以套用安全修補。",
+   "update": "加拿大證實出口許可系統 NEXCOL 11 月 25 日遭 AI 輔助攻擊入侵，11 月 28 日恢復服務",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 14,
+  "outlets": 19,
   "regions": 5,
-  "media_weight": 25,
+  "media_weight": 32,
   "community": {
-   "hn": 0,
+   "hn": 13,
    "ptt": 0,
    "v2ex": 0
   }

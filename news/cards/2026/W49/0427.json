@@ -1,0 +1,138 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0427",
+ "title": "Amazon 推出首個自研開放權重模型 Ergo：1.1 兆參數 MoE，主打程式與代理任務",
+ "line": "AWS 在 re:Invent 發表 Ergo，可自行下載部署，也能經 Bedrock 在 Trainium3 上跑出每秒逾 400 個輸出 token",
+ "born_at": "2026-12-02T08:49:08+08:00",
+ "first_reported_at": "2026-12-02T01:45:00+08:00",
+ "updated_at": "2026-12-02T08:49:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Amazon",
+   "AWS",
+   "Artificial Analysis"
+  ],
+  "keyword": [
+   "Ergo",
+   "開放權重",
+   "Trainium3",
+   "Bedrock"
+  ]
+ },
+ "summary_html": "Amazon 於 12 月 1 日在 AWS re:Invent 發表首個自行開發的開放權重模型 Ergo，為 1.1 兆參數的混合專家（MoE）模型，每次推論啟用 550 億參數，針對長時程任務與 AI 代理設計，主打程式與知識工作。企業可下載後在自家基礎設施執行，或透過 SGLang、vLLM 提供服務；不過模型針對 Amazon 自家晶片與系統做過最佳化，最亮眼的效能數字也出自該環境：經 Amazon Bedrock、在自研 Trainium3 晶片上每秒產出超過 400 個 token，「turbo 模式」可達每秒約 2,200 個。AWS 晶片副總裁 Ron Diamant 說，Amazon 內部工程團隊在要求單項任務耗時與成本最低時會用 Ergo，其他情況仍會用 Claude。據 Latent Space AINews 整理，Bedrock 定價為每百萬輸入／輸出 token 1／3 美元，並宣稱在 DeepSWE 得 74.2%；Artificial Analysis 的評測指 Ergo 在 Intelligence Index 得 38 分，領先其他美國開放權重模型。Amazon 也強調這是一個美國製、讓企業不必把提示與資料交給封閉模型業者的選項。",
+ "dive_html": "這是雲端大廠首度以開放權重切入前沿級模型，賣點在「可自架」與「美國製」，直接對準不願把資料送進封閉 API、又不想用中國開放模型的企業。但最漂亮的速度與成本數字綁在 Trainium3，實際自架於 GPU 的表現仍待第三方驗證；官方基準與 Artificial Analysis 的外部評測要並看，後者才較能說明它與封閉模型的實際差距。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "ITPro",
+   "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+   "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+   "time": "2026-12-02T01:45:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "ITPro",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "time": "2026-12-02T01:45:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Slashdot",
+   "title": "Amazon Releases Its First Open-Weight Model 'Ergo'",
+   "url": "https://slashdot.org/story/26/12/01/1839240/amazon-releases-its-first-open-weight-model-ergo",
+   "time": "2026-12-02T03:00:00+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "14 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "time": "2026-12-02T01:52:30+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "872 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50718402",
+   "family": "aboutamazon.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+   "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+   "time": "2026-12-02T05:40:42+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Model Launches and Independent Evals: Amazon Ergo",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/#item-6",
+   "time": "2026-12-02T08:02:51+08:00",
+   "added_at": "2026-12-02T08:49:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 872,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
