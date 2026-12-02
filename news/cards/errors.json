@@ -207,11 +207,13 @@
     "2026-W49-0423"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "中央社 12 月 2 日報導雲林地院驗票自 12 月 4 日起展開，卡上寫 12 月 7 日起",
    "proposed": {},
    "found_at": "2026-12-02T12:47:18+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T16:54:06+08:00",
+   "resolved_by": "model",
+   "resolution": "12/7 起驗票是雲林縣、12/4 起是花蓮縣，兩者是不同選區；中央社標題寫的 12/7 與卡上雲林縣一致"
   },
   {
    "id": "E14",
@@ -237,11 +239,13 @@
     "2026-W49-0431"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.65；相同的機構人物：Anthropic、Apple）",
    "proposed": {},
    "found_at": "2026-12-02T16:51:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T16:54:06+08:00",
+   "resolved_by": "model",
+   "resolution": "Anthropic 推出 Claude Apple Watch App 與原卡同一件事，後開的卡重複"
   },
   {
    "id": "E16",
@@ -251,11 +255,13 @@
     "2026-W49-0429"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：Anthropic、OpenAI；一句話也相近（0.44））",
    "proposed": {},
    "found_at": "2026-12-02T16:51:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T16:54:06+08:00",
+   "resolved_by": "model",
+   "resolution": "OpenAI 今年現金消耗 450 億美元與募資降至 200 億美元，與原卡同一則報導，後開的卡重複"
   },
   {
    "id": "E17",
@@ -265,11 +271,13 @@
     "2026-W49-0332"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：DeepSeek、華為）",
    "proposed": {},
    "found_at": "2026-12-02T16:51:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T16:54:06+08:00",
+   "resolved_by": "model",
+   "resolution": "DeepSeek 開源 DeepInfer 昇騰推理程式碼與原卡同一件事，後開的卡重複"
   },
   {
    "id": "E18",
@@ -278,13 +286,15 @@
     "2026-W49-0423"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-02T16:51:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T16:54:06+08:00",
+   "resolved_by": "model",
+   "resolution": "雲林縣府報警提告網傳介入選務，與雲林縣長選舉驗票爭議同屬一件事，不需拆卡"
   }
  ]
 }
