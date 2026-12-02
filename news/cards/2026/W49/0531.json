@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0531",
+ "title": "Astral 發布 ty 1.0：Rust 寫的 Python 型別檢查器與語言伺服器，已成為 OpenAI 預設型別檢查器",
+ "line": "Astral 稱在 OpenAI 內部遷移後中位數加速 24 倍、峰值記憶體減少 73%",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T00:55:20+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Astral",
+   "OpenAI"
+  ],
+  "keyword": [
+   "ty",
+   "Python",
+   "型別檢查",
+   "Rust",
+   "uv",
+   "Ruff"
+  ]
+ },
+ "summary_html": "Python 工具廠商 Astral（uv 與 Ruff 的作者）發布 ty 1.0，這是以 Rust 撰寫、定位為 mypy、Pyright、Pyrefly 替代品的極快 Python 型別檢查器與語言伺服器，並建議所有用戶用於正式環境。Astral 稱 ty 已是 OpenAI 預設且部署最廣的型別檢查器，涵蓋數百萬行關鍵 Python，內部遷移後中位數加速 24 倍、峰值記憶體減少 73%。在 18 個生態系專案的基準中，ty 在 16 個專案最快，以幾何平均計比 Pyrefly 快 1.46 倍、比 Zuban 快 3.56 倍（兩者同為 Rust 實作）。架構以「增量計算」為核心，使編輯器內即時更新很快。安裝方式為 uv tool install ty@latest，或使用 VS Code 擴充套件。以上效能數字為 Astral 自家基準。該文在 Hacker News 獲 578 分。",
+ "dive_html": "對已使用 uv 與 Ruff 的團隊，統一工具鏈的吸引力很大；OpenAI 內部採用是強力的「大型程式碼庫可用」佐證，但數字出自廠商自家統計。遷移時仍需評估與既有 mypy 設定、型別推論行為的相容程度，這是 1.0 對團隊導入最實際的成本。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "time": "2026-12-02T00:55:20+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "578 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50717444",
+   "family": "astral.sh",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 578,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

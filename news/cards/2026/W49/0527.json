@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0527",
+ "title": "Drivesec 公開 Linux 核心漏洞 USB2Shell（CVE-2026-98232）：插入特製 USB 裝置即可取得 root",
+ "line": "影響 Linux 6.5 以後版本，Tenable 評 CVSS 8.4，Android 影響較有限",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T12:00:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Drivesec",
+   "Tenable"
+  ],
+  "keyword": [
+   "USB2Shell",
+   "CVE-2026-98232",
+   "Linux 核心",
+   "SCSI",
+   "KASLR"
+  ]
+ },
+ "summary_html": "義大利物聯網資安公司 Drivesec 本週公開 Linux 核心漏洞 USB2Shell：攻擊者只要短暫接觸目標設備的 USB 連接埠、插入特製裝置，即使無使用者登入、掛載磁碟或點擊，也可能讓核心執行指定命令並取得 root。Drivesec 於 8 月底發現、9 月初通報並提交修補程式碼。漏洞在 SCSI 子系統的 scsi_cdl_enable() 函式，屬堆疊越界，與 Linux 6.5 加入的 Command Duration Limits 功能有關：核心掃描新連接的 SCSI 裝置並判定支援 CDL 時呼叫該函式，但處理 MODE SENSE 資料時未正確驗證長度欄位，可讀取最多 64 位元組核心堆疊資料並覆寫一個堆疊位元組。Drivesec 進一步以資訊洩漏破解 KASLR 並串接其他技術取得 root。",
+ "dive_html": "利用需要實體接觸，風險集中在展場機台、自助終端、機房與開發機等有外露 USB 埠的設備，對遠端雲端主機影響較小。台灣團隊應先盤點跑 6.5 以上核心且 USB 可被第三方接觸的設備，再依序更新；無法更新時停用 usb-storage／uas 是低成本替代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 6.5（2023 年）以後版本；CVE-2026-98232；Tenable 評 CVSS 8.4；利用狀態：已有 PoC（Drivesec 已用於以 root 權限執行命令）；Android 裝置也存在，但部分機型因編譯器邊界檢查無法直接取得 root，仍可能資訊洩露"
+  },
+  {
+   "name": "處置",
+   "html": "儘速更新 Linux 核心；無法更新時可停用不必要的 usb-storage 與 uas 模組，或限制未授權 USB 裝置"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "研究人員揭露實體外接裝置漏洞USB2Shell，影響近3年的Linux版本",
+   "url": "https://www.ithome.com.tw/news/180949",
+   "time": "2026-12-02T12:00:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

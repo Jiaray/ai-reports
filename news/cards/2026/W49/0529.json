@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0529",
+ "title": "資安研究者呼籲停止放大「前沿級漏洞」恐慌：業界警報疲乏恐拖慢真正大規模漏洞的因應",
+ "line": "作者認為只有可輕易大規模利用的漏洞才值得全網警戒，log4shell、react2shell 是例子",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T08:52:21+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "org": [
+   "Hacker News"
+  ],
+  "keyword": [
+   "漏洞恐慌",
+   "AI 找漏洞",
+   "log4shell",
+   "java4shell",
+   "警報疲乏"
+  ]
+ },
+ "summary_html": "部落格作者 shubs 在 12 月 2 日發文，認為 AI 能找出極隱晦複雜的漏洞，但把每個發現都包裝成媒體事件顯示缺乏節制。他說自己 8 月曾寫過前沿級漏洞，原以為只有真正造成大規模利用時才會引發警報，結果現實並非如此；實務上難以造成大規模入侵的漏洞也在主流媒體擴散，造成防守者疲乏。他以 log4shell、react2shell、wp2shell 為例，指出共同點是前置條件極少、可輕易大規模入侵；對 php2shell、nginx2shell、java4shell 等近三個月的漏洞，他同意仍可被利用、應修補，但呼籲優先排序會被大規模利用的漏洞。該文在 Hacker News 獲 243 分。",
+ "dive_html": "這是作者個人立場，但切中實務問題：AI 找洞讓漏洞數量上升，修補優先級靠的應是可利用性與前置條件，而不是新聞聲量。團隊可用「是否無需認證、是否網路可達、是否有現成利用」三個條件過濾；作者自述曾較早發現 Java 同一缺陷，這點只是自述，無從查證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非特定漏洞的評論；文中提及 log4shell、react2shell、wp2shell 為全網性漏洞，php2shell、nginx2shell、java4shell 為近三個月公開的「前沿級漏洞」"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供（作者主張應優先處理會被大規模利用的漏洞）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "time": "2026-12-02T08:52:21+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "243 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50723511",
+   "family": "shubs.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 243,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

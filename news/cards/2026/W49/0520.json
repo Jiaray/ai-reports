@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0520",
+ "title": "實測 30 天程式代理流量：Claude 5 分鐘提示快取過期，使 23.1% 帳單花在重建快取，GPT 為 9.3%",
+ "line": "Requesty 統計顯示 5 至 30 分鐘的停頓讓 Claude 多付 15.2% 帳單，GPT 只有 0.8%",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T00:27:59+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Requesty",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "提示快取",
+   "Claude Code",
+   "Opus 5.5",
+   "GPT-6.1 Sol",
+   "TTL"
+  ]
+ },
+ "summary_html": "AI 閘道服務 Requesty 在 2026 年 10 月 24 日至 11 月 22 日分析 Claude Code、OpenCode、Codex、Pi、Kilo 的程式代理流量，指出 Claude 帳單中 23.1% 花在重建已過期的提示快取，GPT 模型為 9.3%。差異來自預設存活時間：Claude Opus 5.5／Sonnet 5.5 為 5 分鐘，GPT-6.1 Sol 最短 30 分鐘；兩家快取讀取皆為輸入價 0.05 倍、預設寫入皆為 1.25 倍。停頓超過 30 分鐘時兩者損失相近（Claude 7.8%、GPT 8.5%），但 5 至 30 分鐘間 Claude 損失 15.2%、GPT 僅 0.8%。以 21 萬 token 的 Opus 5.5 對話為例，一次 8 分鐘停頓會讓 0.04 美元的快取讀取變成 1.05 美元的寫入，該區間 81% 的停頓如此。Claude 另提供 1 小時（寫入 2.0 倍）的較長選項。",
+ "dive_html": "這是廠商自家流量的統計，樣本偏向使用其閘道的開發者，但機制可直接驗證：定價表沒列的 TTL 會讓使用習慣（開會、思考）直接變成成本。使用 Claude 的團隊可評估 1 小時快取或縮短停頓；是否划算取決於自家的停頓分布。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "time": "2026-12-02T00:27:59+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "389 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50717029",
+   "family": "requesty.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 389,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

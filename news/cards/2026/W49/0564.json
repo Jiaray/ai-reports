@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0564",
+ "title": "Sage-Interaction 全雙工多模態模型：背景委派長任務，FD-Bench V1.5 得 80.73 分",
+ "line": "前端即時對話、後端非同步執行任務，輪替延遲 1.29 秒",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T08:00:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "全雙工",
+   "全模態",
+   "任務委派",
+   "FD-Bench"
+  ]
+ },
+ "summary_html": "論文提出 Sage-Interaction，一個結合全雙工通訊與代理式任務委派的全模態互動模型：即時前端持續與使用者互動，把耗時較長的任務交給後端非同步執行，結果回來後再整合進對話。訓練上，作者用角色扮演多代理系統從旅遊規劃、科學計算等真實情境生成互動資料，並針對較密的音訊與較疏的視訊訊號設計不對稱的音視訊監督目標。在全雙工音訊評測 FD-Bench V1.5 上以總分 80.73、輪替延遲 1.29 秒達到最佳成績；串流影片理解領先開源影片模型；代理任務的 Daily Delegation 委派 F1 為最佳，開口延遲 1.02 秒。",
+ "dive_html": "把「邊聊邊讓背景代理做事」做成同一個模型，對語音助理與研究助理類產品有直接意義，延遲數字也在即時互動可接受範圍。限制是摘要沒有說明基準多為論文自選，真實場景穩定度要再看。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "url": "https://huggingface.co/papers/2612.02084",
+   "time": "2026-12-02T08:00:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "+49",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

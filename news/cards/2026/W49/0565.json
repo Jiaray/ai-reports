@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0565",
+ "title": "VideoRSI：以程式層級 4D 狀態驗證讓程式碼轉影片生成自我改進，Qwen3.8-27B 逼近 GPT-6.1",
+ "line": "在程式層檢查幾何、物理、運動與攝影機約束，作為不可相互補償的篩選器",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T08:00:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "VideoRSI",
+   "程式碼轉影片",
+   "自我改進",
+   "拒絕取樣微調"
+  ]
+ },
+ "summary_html": "論文處理「程式碼轉影片」：LLM 導演寫出 3D 場景程式，再由影片模型渲染。作者觀察到生成器把代理當成硬性 4D 約束、把提示當成軟性外觀先驗，因此程式層的 4D 錯誤會原封不動進入影片，卻無法被針對 2D 畫面的視覺語言模型評審看出。VideoRSI 因此在程式層驗證：執行每段程式，維護物件與攝影機的統一 4D 狀態並檢查所有時空約束。這個不可相互補償的篩選器驅動兩層自我改進：對驗證通過的自生成軌跡做拒絕取樣微調以更新權重，並以驗證把關的流程演化改良工作流。結果 Qwen3.8-27B 導演產出明顯更好、場景同樣豐富的影片，接近閉源模型 GPT-6.1。",
+ "dive_html": "關鍵新意是把驗證移到可執行程式的內部狀態，繞過「畫面看起來對」的評審盲點；這個思路可遷移到其他可執行環境的自我改進。摘要未提供具體分數，改進幅度需看論文實驗，且只比較了摘要點名的對象。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "url": "https://huggingface.co/papers/2611.38151",
+   "time": "2026-12-02T08:00:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "+41",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

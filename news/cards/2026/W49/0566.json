@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0566",
+ "title": "Sage-Med-Harness：10,000 多個醫療元件組成生態系，組裝的代理在病毒分類基準勝過 74 個核酸基礎模型",
+ "line": "ViroBench 巨觀 F1 達 85.8%，高於逐階最佳基礎模型的 76.0%",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T08:00:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "keyword": [
+   "醫療代理",
+   "Sage-Med-Harness",
+   "ViroBench",
+   "PD-L1"
+  ]
+ },
+ "summary_html": "論文提出 Sage-Med-Harness，一個依需求組裝醫療代理的開放框架：統一的元件生態系標準化逾 10,000 個醫療元件，結合開源領域資源與從已發表研究萃取的執行控制，並稽核每個元件的可執行性與安全性，以關聯圖連結相依、相容與替代關係。每項任務由組合器查詢該圖組出候選代理，獨立評估器審查試跑並指導修訂，驗證過的配置再回到生態系重用。作者在癌症標靶排序、臨床試驗分析、病毒基因組、臨床診斷與數位病理五個案例應用：組裝的代理在 ViroBench 的五個病毒分類階層全數勝過 74 個核酸基礎模型逐階最佳（巨觀 F1 85.8% 對 76.0%），並重現 AI 式 PD-L1 全玻片評分，與病理師評分的組內相關係數為 0.930。",
+ "dive_html": "意義在於把「各領域工具散落」變成可稽核、可重用的元件圖，讓代理組裝不必每次手工配置。成績來自作者挑選的五個案例，且比較對象是基礎模型而非專用流程；臨床上能否放心使用，取決於摘要未提的安全驗證與外部複現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "url": "https://huggingface.co/papers/2612.02356",
+   "time": "2026-12-02T08:00:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

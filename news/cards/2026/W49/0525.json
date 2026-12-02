@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0525",
+ "title": "微軟揭露 AI 滲透平台 CyberStrikeAI 入侵 ISP：13 分鐘內在三台對等伺服器植入 PHP Web Shell",
+ "line": "攻擊手法多為常見技術，但失敗後會自動換憑證、工具與路徑，且多項動作平行進行",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T14:22:12+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "微軟",
+   "ThreatBook"
+  ],
+  "keyword": [
+   "CyberStrikeAI",
+   "AI 輔助攻擊",
+   "PHP Web Shell",
+   "內部中繼"
+  ]
+ },
+ "summary_html": "微軟威脅情資團隊揭露一起「快速、適應性」的 ISP 入侵：攻擊者使用名為 CyberStrikeAI 的 AI 原生滲透測試平台，在 13 分鐘內於三台對等伺服器植入 PHP Web Shell。首次復原指令約 7 分鐘後，攻擊者即查詢含電話號碼、帳號識別、姓名、地址、連線位置與訂戶設備網路識別的訂戶紀錄；之後上傳 PHP Web Shell、部署原生執行檔，在直接對外連線失敗時於數分鐘內建出內部中繼路徑，資料蒐集、擴張與中繼設定大量平行進行。微軟說技術大多是已知手法，但攻擊者在失敗後反覆調整憑證、工具與路線。受害主機通訊的 IP 與網域上跑著 CyberStrikeAI 主控台；該開源平台原用於授權滲透測試，由 ThreatBook 於 9 月底收購，ThreatBook 上週因工具遭威脅行為者濫用而宣布停用。",
+ "dive_html": "微軟自己強調技術不新，風險在速度與自動調整：防守端「偵測到再人工回應」的時間窗從小時縮到分鐘。對遊戲與軟體團隊的啟示是，自訂 PHP 應用與會員資料庫這類常見攻擊面，應優先檢查出站連線限制與 Web Shell 偵測，因為這類攻擊失敗後會自己繞路。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "一家未具名的網際網路服務供應商（ISP）；入侵目標為 Linux 伺服器上的自訂 PHP 應用程式，訂戶紀錄（電話、帳號識別、姓名、地址、連線位置、網路識別）遭查詢；利用狀態：已遭利用（微軟威脅情資團隊揭露的實際入侵）；無 CVE"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；CyberStrikeAI 的母公司 ThreatBook 上週已宣布因遭濫用而立即停用該工具"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "time": "2026-12-02T14:22:12+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

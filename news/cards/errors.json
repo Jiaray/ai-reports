@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 15,
+ "next_id": 19,
  "items": [
   {
    "id": "E1",
@@ -228,6 +228,63 @@
    "resolved_at": "2026-12-02T12:48:10+08:00",
    "resolved_by": "model",
    "resolution": "原卡報官方 11 月數據，新卡報分析師對 12 月與全年的預測，是不同的事"
+  },
+  {
+   "id": "E15",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0519",
+    "2026-W49-0431"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.65；相同的機構人物：Anthropic、Apple）",
+   "proposed": {},
+   "found_at": "2026-12-02T16:51:23+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E16",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0522",
+    "2026-W49-0429"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：Anthropic、OpenAI；一句話也相近（0.44））",
+   "proposed": {},
+   "found_at": "2026-12-02T16:51:23+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E17",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0523",
+    "2026-W49-0332"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：DeepSeek、華為）",
+   "proposed": {},
+   "found_at": "2026-12-02T16:51:23+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E18",
+   "kind": "merged",
+   "cards": [
+    "2026-W49-0423"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-02T16:51:23+08:00",
+   "resolved_at": null
   }
  ]
 }

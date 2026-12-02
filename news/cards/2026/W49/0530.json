@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0530",
+ "title": "法國雲端電腦服務 Shadow PC 遇資安事件連續三天離線，所有 6 個資料中心預計 12 月 2 日下午前恢復",
+ "line": "業者稱已找到原因並更新基礎設施，仍未說明事件細節",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T16:15:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Shadow"
+  ],
+  "keyword": [
+   "Shadow PC",
+   "Shadow Drive",
+   "雲端遊戲",
+   "停機"
+  ]
+ },
+ "summary_html": "提供雲端遊戲與整套桌面環境的法國業者 Shadow 表示，週一起其安全團隊在回應一起影響系統的資安事件，Shadow PC 與 Shadow Drive 已因安全考量下線，服務自週日深夜起無法連線；業者原預計最早 12 月 1 日復原，但 12 月 2 日官網仍顯示錯誤。依狀態頁，問題已被辨識，更新正在 5 個資料中心部署與測試，Shadow Drive 的流程已完成，DEFRA（部分法國與歐盟客戶）預計夜間恢復，另兩個資料中心清晨恢復，目標是 12 月 2 日下午全部 6 個資料中心上線。業者至今未說明事件的具體性質，報導指使用者批評聲浪強烈。",
+ "dive_html": "超過 48 小時的停機表示事件牽涉基礎設施層而非單點修補，而「資料是否外洩」業者尚未交代，這是使用者最該追問的缺口。對依賴雲端桌面的工作室，這也是備援與資料另存的提醒；復原時程以業者的目標為準，是否如期仍需觀察。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "法國 Shadow 的雲端電腦（Shadow PC）與雲端儲存（Shadow Drive），涵蓋 6 個資料中心、數千台伺服器；服務自 11 月 29 日（週日）深夜起不可用，利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "業者表示已檢查並升級整體基礎設施，並在 5 個資料中心測試；儲存已就緒、GPU 伺服器仍待處理，目標是 12 月 2 日下午讓 6 個資料中心全部上線"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Cloud-Computing: Shadow PC ist nach Sicher­heits­vorfall weiterhin offline",
+   "url": "https://www.computerbase.de/news/internet/cloud-computing-shadow-pc-ist-nach-sicherheitsvorfall-weiterhin-offline.100628/",
+   "time": "2026-12-02T16:15:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

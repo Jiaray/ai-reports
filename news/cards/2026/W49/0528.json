@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0528",
+ "title": "南非社會救濟金遭大規模冒領：API 缺陷讓詐騙者領走近半年輕人帳戶，研究者將於 Black Hat 歐洲場發表",
+ "line": "只驗證身分證字號與姓名相符、無頻率限制，且可轉入行動支付",
+ "born_at": "2026-12-02T16:51:23+08:00",
+ "first_reported_at": "2026-12-02T15:00:00+08:00",
+ "updated_at": "2026-12-02T16:51:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "非洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "ZA"
+  ],
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "org": [
+   "南非社會保障局",
+   "史泰倫博斯大學"
+  ],
+  "person": [
+   "Veer Gosai",
+   "Joel Cedras"
+  ],
+  "keyword": [
+   "SASSA",
+   "API 安全",
+   "身分驗證",
+   "速率限制"
+  ]
+ },
+ "summary_html": "史泰倫博斯大學資工系學生 Veer Gosai 於 2024 年底發現身分遭盜用申請南非社會保障局（SASSA）救濟金，深入調查後認為領取該計畫的帳戶近半可能已被犯罪者申請。他指出成因是身分驗證薄弱（僅檢查身分證字號是否與姓名相符）、帳戶檢查沒有頻率限制，且系統允許轉入行動支付服務；他說自己幾小時內就能測試數百萬組身分證字號。某一世代（2005 年 2 月出生、2023 年 2 月滿 18 歲）的申請率高達 92%。Gosai 與同校的 Joel Cedras 將於 12 月 10 日在倫敦 Black Hat Europe 2026 發表研究。",
+ "dive_html": "這是典型的 API 設計問題：把「身分證字號可猜」當成唯一認證，又沒有速率限制，規模化濫用幾乎無成本。對任何以公開識別碼做註冊或領獎流程的服務（含遊戲點數與活動發放）都是對照案例；「近半」是研究者估計，官方說法原文未提供。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "南非社會保障局（SASSA）「社會救濟金」（每月 350 蘭特，約 21 美元）申請系統；研究者估計領取帳戶近半可能已遭犯罪者申請；利用狀態：已遭利用（大規模詐領）；無 CVE"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "time": "2026-12-02T15:00:00+08:00",
+   "added_at": "2026-12-02T16:51:23+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
