@@ -5,8 +5,8 @@
  "line": "前一日俄羅斯彈道飛彈攻擊基輔已造成至少 5 人死亡",
  "born_at": "2026-12-02T16:51:23+08:00",
  "first_reported_at": "2026-12-02T16:19:26+08:00",
- "updated_at": "2026-12-02T16:51:23+08:00",
- "version": 1,
+ "updated_at": "2026-12-02T20:46:45+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -61,13 +61,58 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "time": "2026-12-02T17:08:20+08:00",
+   "added_at": "2026-12-02T20:46:45+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Russian attack on Ukraine's Kharkiv bus station kills six, wounds at least 12, mayor says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+   "time": "2026-12-02T18:03:47+08:00",
+   "added_at": "2026-12-02T20:46:45+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "AP (Google News fallback)",
+   "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHZHdDVrM05jN3JUZ0pncVJma3JpV0xDS2dMSU5xQzNFLVY0U2tvUWtXeXVVYk5zNExTelpMdzgyQ1p0YnhOUXVWT1dFR1NKR3lQVWRMREl4cEJFandlem9oSUFfd19US2lWaFg3R3ZkWW1BX1dyV3NUS3oxc2NmYnpybEJwWE9KYklCVldsREtVcDQxNG9oUw?oc=5",
+   "time": "2026-12-02T17:54:00+08:00",
+   "added_at": "2026-12-02T20:46:45+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-02T20:46:45+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "哈爾科夫遭襲的地點細節：路透社報導，俄軍攻擊擊中哈爾科夫一處巴士站，市長說造成 6 人死亡、至少 12 人受傷。半島電視台報導俄方稱隔夜擊落 852 架烏克蘭無人機，並形容這是基輔迄今最大規模攻擊之一；法新社另指布良斯克州至少 3 人死於無人機擊中民用車輛。傷亡與擊落數字均出自交戰一方的說法。",
+   "update": "哈爾科夫巴士站遭俄軍攻擊，市長稱 6 死、至少 12 傷",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 10,
   "community": {
    "hn": 0,
    "ptt": 0,

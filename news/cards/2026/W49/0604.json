@@ -1,0 +1,71 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0604",
+ "title": "HPE 修補 Networking COP 平台 21 個漏洞，含兩個最高嚴重度的寫死憑證漏洞",
+ "line": "供法規或高安全環境使用的地端網路管理平台出現寫死帳密問題",
+ "born_at": "2026-12-02T20:46:45+08:00",
+ "first_reported_at": "2026-12-02T19:31:04+08:00",
+ "updated_at": "2026-12-02T20:46:45+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Hewlett Packard Enterprise"
+  ],
+  "keyword": [
+   "寫死憑證",
+   "Networking COP",
+   "CVE-2026-137285"
+  ]
+ },
+ "summary_html": "Hewlett Packard Enterprise（HPE）發布安全更新，修補 Networking Central On-Premises（COP）管理平台的 21 個漏洞，其中包含兩個最高嚴重度的寫死憑證（hardcoded credentials）漏洞，編號包括 CVE-2026-137285。Networking COP 供不能或不願使用公有雲管理的組織使用，常見於受法規、嚴格安全或資料主權要求，以及網路受限或隔離（air-gapped）的環境。原文摘要沒有交代已遭利用的情形。",
+ "dive_html": "寫死憑證代表只要取得網路存取，攻擊者就可能直接登入管理平台；而這類平台常放在隔離網路，修補排程往往較慢，使用者應優先套用更新並檢查管理介面是否暴露。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "time": "2026-12-02T19:31:04+08:00",
+   "added_at": "2026-12-02T20:46:45+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
