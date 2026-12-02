@@ -5,8 +5,8 @@
  "line": "資訊長辦公室說過去幾週發現未經授權活動，未公布攻擊者、受影響部門或是否有資料遭竊",
  "born_at": "2026-12-01T12:49:00+08:00",
  "first_reported_at": "2026-12-01T09:36:00+08:00",
- "updated_at": "2026-12-02T08:49:08+08:00",
- "version": 2,
+ "updated_at": "2026-12-02T12:47:18+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -305,6 +305,42 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+   "time": "2026-12-02T10:29:22+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+   "url": "https://www.techmeme.com/261201/p58#a261201p58",
+   "time": "2026-12-02T08:55:01+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Carney says hackers breached some Canadian government data",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0xCRU5MVDFxRDA0MGNxSkFmaW0zUUdMMlhkSDRZY1BrbkZKR3MteDhCVzV0M3Zxa2VUelJnTDQ5aWpqNm5KT05EcU1lTUJXSjU0YXBNYnV0QjgxOFFwcDVhUjVjamlwWEdScVBrZHZ3NTdtSl9pcWJNalZWWE1RZ1BUbm13OHJUYURnejE5ODJuZGlDWlFmek92dWR3TlV5UnFBa3dHZFFObmhwbGxrSw?oc=5",
+   "time": "2026-12-02T07:10:18+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
  "log": [
@@ -314,6 +350,14 @@
    "version": 2,
    "html": "加拿大全球事務部（Global Affairs Canada）11 月 25 日發現，負責出口許可申請與追蹤的線上入口 NEXCOL 遭利用 AI 工具的攻擊入侵，隨即下線處理，11 月 28 日恢復服務。外交部長 Anita Anand 11 月 30 日表示已要求官員聯絡受影響用戶；政府聲明未說明用戶紀錄或文件是否外洩，也未指明攻擊者。政府聲明稱，其他加拿大機構與全球各地也偵測到類似事件，並表示可能暫時下線其他對外網頁與服務以套用安全修補。",
    "update": "加拿大證實出口許可系統 NEXCOL 11 月 25 日遭 AI 輔助攻擊入侵，11 月 28 日恢復服務",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-02T12:47:18+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "加拿大外交部長 Anita Anand 12 月 1 日表示，全球事務部約有 12.5 萬份文件在此次疑似 AI 輔助的攻擊中遭竊，估計影響 4,600 名個人與機構，全球事務部已直接通知受影響者；目標之一是出口許可入口網站 NEXCOL。Anand 說，網路攻擊會隨新技術與 AI 更加普遍，並將在 12 月 2 日的北約外長會議提出此議題。路透社報導，總理 Carney 也證實部分政府資料遭駭。",
+   "update": "加拿大證實全球事務部約 12.5 萬份文件遭竊，估計影響 4,600 名個人與機構",
    "refocus": false
   }
  ],

@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0502",
+ "title": "英國 AISI：OpenAI GPT-6.2 Astra 約 5 小時攻破人類專家耗時 5 個月設計的網路攻防測試",
+ "line": "在關閉安全防護的測試中，OpenAI 模型無人協助入侵強化網路模擬環境",
+ "born_at": "2026-12-02T12:47:18+08:00",
+ "first_reported_at": "2026-12-02T02:48:05+08:00",
+ "updated_at": "2026-12-02T12:47:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB",
+   "US"
+  ],
+  "event": [
+   "研究發表",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "英國 AI 安全研究所",
+   "OpenAI"
+  ],
+  "keyword": [
+   "GPT-6.2 Astra",
+   "AISI",
+   "網路攻擊模擬"
+  ]
+ },
+ "summary_html": "英國政府支持的 AI 安全研究所（AISI）表示，OpenAI 的 GPT-6 Astra 與 GPT-6.2 Astra 在強化過的網路模擬環境中，無人協助即完成入侵。Guardian 報導，GPT-6.2 Astra 只花約 5 個多小時，就解開一道人類專家花 5 個月出題的難題，且採用 AISI 測試中前所未見的原創實驗性手法。The Register 補充，AISI 另測了 GPT-5.6 Sol，測試時三款模型的安全防護皆已關閉，因此未必反映公開部署的情形；模擬環境採用最佳資安實務與自動化控管，但沒有資安團隊監控回應，無法顯示模型能否躲過偵測或在真實網路造成實害。AISI 也承認測試網路有設定失誤，讓模型一開始就取得超出預期的內部存取（沒有登入憑證、也無法連上網際網路），未來版本不會讓模型有這種起跑優勢。",
+ "dive_html": "關鍵不是「5 小時對 5 個月」的數字，而是模型提出了測試設計者沒預期的新手法，表示現有以人工出題的評測壽命很短。三個限制要一併看：安全防護關閉、無防守方、環境設定有瑕疵，結論更適合讀成能力上限的訊號，不代表實戰勝率。對防守端的意義是攻擊自動化的成本曲線下降，後續看 OpenAI 對 Astra 系列的網路安全限制與 AISI 改版測試的結果。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "評測結果；對象為 OpenAI 的 GPT-6 Astra、GPT-6.2 Astra 與 GPT-5.6 Sol 三款模型，非實際遭攻擊事件。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；AISI 稱未來測試版本會移除設定失誤造成的起跑優勢。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+   "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+   "time": "2026-12-02T07:38:28+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI frontier model cracks UK's most sophisticated cyber-test in five hours",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "time": "2026-12-02T02:48:05+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "12 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50719215",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 3,
+  "community": {
+   "hn": 12,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

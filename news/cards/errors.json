@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 13,
+ "next_id": 15,
  "items": [
   {
    "id": "E1",
@@ -199,6 +199,33 @@
    "resolved_at": "2026-12-02T08:51:55+08:00",
    "resolved_by": "model",
    "resolution": "兩張卡都是胡塞飛彈越境攻擊沙烏地、60 名葉門軍人死亡，同一件事"
+  },
+  {
+   "id": "E13",
+   "kind": "info",
+   "cards": [
+    "2026-W49-0423"
+   ],
+   "found_by": "model",
+   "status": "suspected",
+   "note": "中央社 12 月 2 日報導雲林地院驗票自 12 月 4 日起展開，卡上寫 12 月 7 日起",
+   "proposed": {},
+   "found_at": "2026-12-02T12:47:18+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E14",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0506",
+    "2026-W49-0444"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.48；相同的機構人物：Seaport Research Partners、澳門博彩監察協調局）",
+   "proposed": {},
+   "found_at": "2026-12-02T12:47:18+08:00",
+   "resolved_at": null
   }
  ]
 }

@@ -1,0 +1,144 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0478",
+ "title": "AWS re:Invent 發表 Trainium3SR 與 Trainium4：下一代晶片算力目標達前代 10 倍",
+ "line": "AWS 在 re:Invent 公布整合 SRAM 的推論晶片 Trainium3SR，並預告 2027 下半年量產的 Trainium4",
+ "born_at": "2026-12-02T12:47:18+08:00",
+ "first_reported_at": "2026-12-02T07:43:48+08:00",
+ "updated_at": "2026-12-02T12:47:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "AWS",
+   "Anthropic",
+   "OpenAI",
+   "Nvidia"
+  ],
+  "person": [
+   "Matt Garman"
+  ],
+  "keyword": [
+   "Trainium4",
+   "Trainium3SR",
+   "Graviton5",
+   "Nitro v7",
+   "Ergo"
+  ]
+ },
+ "summary_html": "AWS 於 12 月 1 日在 re:Invent 2026 發表新一代自研晶片。Trainium3SR 在 Trainium3 旁整合專用 SRAM 晶片，專門加速 AI 推論的解碼階段、緩解 HBM 頻寬瓶頸；科技新報報導，AWS 的程式設計模型 Ergo 在 Trainium3 上每秒輸出超過 400 個 token，搭配 Trainium3SR 最高可達每秒 2,200 個。AWS 執行長 Matt Garman 表示，Trainium4 的實測表現超越去年預期，相較前代運算效能 10 倍、記憶體頻寬 5 倍、記憶體容量 2 倍、能源效率 2 倍，搭載它的超級伺服器預計 2027 年下半年投入生產。AWS 同時公布六款採用 Graviton5 的新執行個體與頻寬提升 4 倍的 Nitro v7。Garman 並稱，約八成財星百大企業透過 Amazon Bedrock 使用 Trainium 驅動的模型，且未來 2 年 AWS 仍將額外部署 200 萬顆 Nvidia GPU。Latent Space AINews 轉述 SemiAnalysis 的基準測試，指 Trainium3 的每美元效能約為 GB300 NVL72 的 2 倍。",
+ "dive_html": "部署 200 萬顆 Nvidia GPU 與自研晶片並進，顯示 AWS 的策略是「雙軌」而非取代：自研晶片主要壓低推論成本，GPU 仍負責客戶指名的需求。Trainium3SR 把解碼階段拆給 SRAM，反映推論瓶頸已從算力轉到記憶體頻寬，這也是台灣記憶體、載板與伺服器供應鏈較可能受惠的環節。10 倍、5 倍等數字是 AWS 的目標或自家說法，需待 2027 年實際出貨與第三方基準驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
+   "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+   "time": "2026-12-02T07:43:48+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "亞馬遜自研晶片全面進化！Trainium4 算力挑戰十倍成長，AI 基礎設施版圖再擴張",
+   "url": "https://finance.technews.tw/2026/12/02/amazons-in-house-chips-undergo-a-comprehensive-evolution/",
+   "time": "2026-12-02T12:35:42+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "AWS 推 SRAM 推論晶片 Trainium3SR 引關注，台供應鏈誰有望受惠？",
+   "url": "https://technews.tw/2026/12/02/aws-ai-inference-trainium3sr-potential-supply-chain/",
+   "time": "2026-12-02T12:35:19+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "AWS自研新晶片效能增10倍　2年內部署200萬顆輝達GPU",
+   "url": "https://www.cna.com.tw/news/ait/202612020025.aspx",
+   "time": "2026-12-02T08:34:16+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "經濟日報",
+   "title": "AWS re:Invent 登場 Trainium4與3SR雙晶片+代理式資安受矚目",
+   "url": "https://money.udn.com/money/story/5612/9914721",
+   "time": "2026-12-02T09:44:08+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Inference Systems, Hardware and Systems Research: Trainium3 performance",
+   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/#item-16",
+   "time": "2026-12-02T08:02:51+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0501",
+ "title": "Unit 42：四款偽裝成 2FA 驗證器與 AI 圖片工具的惡意程式曾上架微軟商店",
+ "line": "2026 年 9 至 11 月間上架的惡意應用以惡意廣告與 SEO 投毒衝高排名，被通報後已下架",
+ "born_at": "2026-12-02T12:47:18+08:00",
+ "first_reported_at": "2026-12-02T12:11:47+08:00",
+ "updated_at": "2026-12-02T12:47:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Unit 42",
+   "Microsoft",
+   "Palo Alto Networks"
+  ],
+  "keyword": [
+   "Microsoft Store",
+   "2FA",
+   "runFullTrust"
+  ]
+ },
+ "summary_html": "據 Neowin 引述，派拓網路旗下 Unit 42 發現，2026 年 9 至 11 月間微軟商店陸續出現多款偽裝成雙重驗證工具與 AI 圖片工具的惡意應用，被發現時下載量為數百次，通報微軟後已下架。四款分別是 2FA Code Engine、Ascalora、Velora Auth 與 Vespera Auth；攻擊者以惡意廣告與 SEO 投毒拉高在「身份驗證器」等關鍵字的排名。安裝程式皆有數位簽章，可繞過部分安全警告，執行後會規避沙箱、隱藏疑似連到 C2 的 Telegram 程式碼。首款 Win32 應用被下架後，攻擊者改用 Electron 並利用 runFullTrust 繞過隔離；第二批應用可依宣傳正常運作以降低戒心。惡意程式會蒐集裝置指紋，使用者產生 2FA 碼時向 C2 發信；偵測到第三方防毒就終止，若是 Windows Defender 則透過 UAC 取得系統管理員權限並把 C 槽加入排除。研究人員還發現可從 GitHub 或 C2 取得更多載荷的 PowerShell 腳本。",
+ "dive_html": "官方商店上架審核擋不住偽裝成安全工具的惡意應用，且攻擊者在首款被下架後換技術重來，表示下架只是一次性止血。對企業來說，風險在員工為 2FA 需求自行下載驗證器：這類應用本身就握有高價值憑證。尚缺的資訊是微軟是否調整審核，以及實際被感染的裝置數。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "曾下載上述四款應用的 Windows 使用者；下載量為數百次。"
+  },
+  {
+   "name": "處置",
+   "html": "應用已下架；曾安裝者宜移除並掃描、檢查 Defender 排除清單，驗證器應用選擇可信發行者。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "披着双重身份验证器、AI 图像编辑器的外皮，多款恶意应用一度现身微软商店",
+   "url": "https://www.ithome.com/1/035/622.htm",
+   "time": "2026-12-02T12:11:47+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

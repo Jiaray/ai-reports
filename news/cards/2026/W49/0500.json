@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0500",
+ "title": "AIR Security：TrojanPony 偽裝成 Claude Code 技能與外掛，487 個程式庫受影響",
+ "line": "惡意活動仿冒熱門 Agent Skills，在 Windows 上部署 MopsStealer 竊取密碼",
+ "born_at": "2026-12-02T12:47:18+08:00",
+ "first_reported_at": "2026-12-02T11:30:39+08:00",
+ "updated_at": "2026-12-02T12:47:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AIR Security",
+   "Anthropic",
+   "Microsoft"
+  ],
+  "keyword": [
+   "TrojanPony",
+   "MopsStealer",
+   "Agent Skills",
+   "DLL 側載"
+  ]
+ },
+ "summary_html": "AIR Security 11 月 27 日發文披露名為 TrojanPony 的惡意活動，最早可追溯到 2026 年 7 月，攻擊者仿冒 ponytail、agents-council、andrej-karpathy-skills 等熱門 Agent Skills，以「增強版」吸引下載；惡意複製品保留原功能，使用者不易察覺。研究人員說，攻擊者利用帶有數位簽章的合法更新程式，以 DLL 側載載入惡意程式碼，感染後在 Microsoft Defender 建立排除項，再部署名為 MopsStealer 的木馬，下載更多竊取憑證元件並在重開機後常駐，目標為 Windows 10 與 11。截至 11 月 26 日受影響程式庫達 487 個，包含 413 個惡意技能的 fork、51 個與假 GTA VI 電腦版有關的程式庫、20 個遭入侵的合法開發者程式庫與 3 款詐欺性 AI 桌面應用；其中 5 個惡意程式庫共有 2,482 顆星，研究人員懷疑星數遭灌水。報告稱截至 11 月 26 日仍有一款惡意技能列於 skills.sh，三項獨立掃描審計皆顯示「通過」，相關惡意檔案也從未提交 VirusTotal。",
+ "dive_html": "這是把供應鏈攻擊搬到 AI 代理技能生態：技能是可執行的指令與腳本，使用者往往直接信任熱門 repo。照報告，掃描審計全數通過卻仍有惡意技能上架，顯示現行審核不足以把關。使用 Agent Skills 的開發團隊應固定來源、鎖定版本並先看過腳本內容，後續看技能目錄是否補上簽章或沙箱機制。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "安裝來路不明 Claude Code 技能或外掛的 Windows 10／11 使用者；487 個程式庫，目標為密碼等憑證。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供官方修補；安裝技能前先核對作者與來源、避開 fork 與自稱「增強版」者，並檢查 Defender 是否出現非預期的排除項。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "速查：专盯 AI Skills 的新型攻击肆虐网络，超 480 个开源仓库沦陷",
+   "url": "https://www.ithome.com/1/035/502.htm",
+   "time": "2026-12-02T11:30:39+08:00",
+   "added_at": "2026-12-02T12:47:18+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
