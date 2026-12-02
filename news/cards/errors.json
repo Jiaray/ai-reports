@@ -112,11 +112,13 @@
     "2026-W49-0046"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "兩張卡掛了同一篇報導（NYT Asia Pacific：Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia）",
    "proposed": {},
    "found_at": "2026-12-02T08:49:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡分別是訪問宣布與抵達北京會談，不是同一件事；共用來源是掛來源時重疊"
   },
   {
    "id": "E8",
@@ -126,11 +128,13 @@
     "2026-W49-0237"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "兩張卡掛了同一篇報導（BBC 中文：金正恩國事訪問中國並與習近平會談 目前我們都知道什麼）",
    "proposed": {},
    "found_at": "2026-12-02T08:49:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡報導專列前往北京，後開的卡寫抵達與習金會談，階段不同"
   },
   {
    "id": "E9",
@@ -140,11 +144,13 @@
     "2026-W49-0385"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.51；相同的機構人物：Nvidia、SpaceX）",
    "proposed": {},
    "found_at": "2026-12-02T08:49:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是輝達與 SpaceX 公布 Kyber Galaxy 太空運算系統，同一件事"
   },
   {
    "id": "E10",
@@ -154,11 +160,13 @@
     "2026-W49-0307"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.43；相同的機構人物：Anthropic、OpenAI）",
    "proposed": {},
    "found_at": "2026-12-02T08:49:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "後開的卡以 OpenAI 現金消耗上修至 450 億美元為主，原卡為募資縮水，主軸不同"
   },
   {
    "id": "E11",
@@ -168,11 +176,13 @@
     "2026-W49-0368"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.48；相同的機構人物：Maroš Šefčovič、歐盟執委會、王文濤）",
    "proposed": {},
    "found_at": "2026-12-02T08:49:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是歐盟油電混合車進口配額 12 月 1 日生效，同一件事"
   },
   {
    "id": "E12",
@@ -182,11 +192,13 @@
     "2026-W49-0376"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.48；同事件串：沙烏地與胡塞衝突）",
    "proposed": {},
    "found_at": "2026-12-02T08:51:11+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-02T08:51:55+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是胡塞飛彈越境攻擊沙烏地、60 名葉門軍人死亡，同一件事"
   }
  ]
 }
