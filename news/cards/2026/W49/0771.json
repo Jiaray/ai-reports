@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0771",
+ "title": "vBulletin 重大漏洞 vBulletin2Shell（CVE-2026-137330，CVSS 9.8）公開 PoC，未驗證即可遠端執行指令",
+ "line": "研究員公布完整分析，11 月 19 日已有修補更新，目前尚無已確認的攻擊",
+ "born_at": "2026-12-03T20:46:35+08:00",
+ "first_reported_at": "2026-12-03T17:33:45+08:00",
+ "updated_at": "2026-12-03T20:46:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "vBulletin",
+   "VulnCheck"
+  ],
+  "keyword": [
+   "vBulletin2Shell",
+   "CVE-2026-137330",
+   "遠端程式碼執行"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，研究員 Duarte Santos 週二公布 vBulletin 重大漏洞的完整分析與概念驗證（PoC）攻擊程式，漏洞編號 CVE-2026-137330、名為 vBulletin2Shell，讓沒有帳號的人也能在自架論壇伺服器上執行作業系統指令。廠商已在 11 月 19 日的更新中修補，三個仍支援的分支各推出 Patch Level 1。編號分配單位 VulnCheck 評定 CVSS 3.1 為 9.8、CVSS 4.0 為 9.3，並於前一日公布紀錄。報導指出目前沒有已確認的攻擊，漏洞也不在 CISA 已知遭利用漏洞目錄內；紀錄雖把 6.2.2 Patch Level 1 之前的版本與未修補的 6.2.3、6.2.4 都列為受影響，但沒有說明實際測試過的最舊版本。",
+ "dive_html": "PoC 已公開、利用又不需要帳號，通常會讓大規模掃描與攻擊在短時間內出現，所以「尚無已確認攻擊」的窗口可能很短。使用 vBulletin 自架論壇（含遊戲社群、客服論壇）的團隊應優先升級；無法立即升級者缺少官方緩解，WAF 規則又未經驗證，最保險的做法是先限制對外暴露面，再安排升級。託管版不需處理。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "vBulletin 6.2.2 Patch Level 1 之前的所有版本，以及未套用 Patch Level 1 的 6.2.3、6.2.4；CVE-2026-137330（vBulletin2Shell）；VulnCheck 評 CVSS 3.1 為 9.8、CVSS 4.0 為 9.3；利用狀態：已有 PoC（尚無已確認的攻擊，未列入 CISA KEV 目錄）；vBulletin Cloud 託管版已自動修補。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到對應分支的 Patch Level 1（6.2.2、6.2.3、6.2.4 各有 Patch Level 1）；舊版管理員應升級到 6.2.4 Patch Level 1。官方沒有提供緩解措施，研究員建議可暫時用 WAF 規則阻擋，但尚未獨立驗證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "time": "2026-12-03T17:33:45+08:00",
+   "added_at": "2026-12-03T20:46:35+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0776",
+ "title": "Cloudflare 宣布「Project Quantum Leap」：全面後量子化時程由 2029 年提前到 2027 年",
+ "line": "目前約 73% 的瀏覽器連線已使用後量子加密，Cloudflare 以 AI 加速的密碼研究風險為由加快遷移",
+ "born_at": "2026-12-03T20:46:35+08:00",
+ "first_reported_at": "2026-12-03T20:13:29+08:00",
+ "updated_at": "2026-12-03T20:46:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cloudflare",
+   "美國國家安全局",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "Merkle Tree Certificates",
+   "Project Quantum Leap"
+  ]
+ },
+ "summary_html": "Cloudflare 在部落格宣布「Project Quantum Leap」：去年公布的「2029 年前完全後量子化」計畫，現在加速為 2027 年完成。Cloudflare 回顧，自 2017 年發表後量子加密開源程式碼以來，2022 年起讓客戶啟用後量子 TLS，三年前向所有客戶免費提供，目前瀏覽器產生的連線有 73% 已是後量子加密。公司說，2016 年起步的原因是量子電腦，如今 AI 加速的研究提供第二個理由；其近幾個月的風險分析，以及前一天美國國家安全局、網路安全暨基礎設施安全局等的聯合聲明，促成這次提前。",
+ "dive_html": "加速時程的理由從「量子電腦」變成「AI 可能加快密碼學研究」，與八家科技公司聯合籲請遷移後量子加密同一時間點，顯示業界在公開表態上同步。對開發團隊，實際影響在於 TLS 終端與憑證鏈是否支援後量子演算法；Cloudflare 已有 73% 連線使用，代表用戶端側的支援度已相當高。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Cloudflare 全平台與其客戶連線；原文未列漏洞或 CVE。"
+  },
+  {
+   "name": "處置",
+   "html": "Cloudflare 計畫在 2027 年完成全面後量子化，並推動 Merkle Tree Certificates 與後量子憑證機構。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Cloudflare Blog",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "time": "2026-12-03T20:13:29+08:00",
+   "added_at": "2026-12-03T20:46:35+08:00",
+   "heat_raw": "",
+   "family": "Cloudflare",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
