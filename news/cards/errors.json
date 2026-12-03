@@ -399,11 +399,13 @@
     "2026-W49-0399"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "兩張卡掛了同一篇報導（The Guardian World：Germany rejects call for Nato to shoot down Russian missiles over Ukraine）",
    "proposed": {},
    "found_at": "2026-12-03T12:48:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T12:49:15+08:00",
+   "resolved_by": "model",
+   "resolution": "一張是基輔空襲，一張是北約外長會議，同一篇衛報報導同時提到兩件事，並非同一件事"
   },
   {
    "id": "E26",
@@ -413,11 +415,13 @@
     "2026-W49-0213"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：Cursor、SpaceX）",
    "proposed": {},
    "found_at": "2026-12-03T12:48:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T12:49:15+08:00",
+   "resolved_by": "model",
+   "resolution": "一張是 Cursor 更名 Grok Build，一張是 OpenAI 與 SpaceX 的模型供應新協議，是不同事件"
   },
   {
    "id": "E27",
@@ -427,11 +431,13 @@
     "2026-W48-0010"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.65；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-03T12:48:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T12:49:15+08:00",
+   "resolved_by": "model",
+   "resolution": "兩次強風特報的生效日期與地區不同，各自是獨立的官方示警"
   }
  ]
 }
