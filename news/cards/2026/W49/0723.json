@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0723",
+ "title": "WireGuard 作者回應 AI 密碼學突破疑慮：建議改用 256 位元預共享金鑰，已著手設計後量子的 WireGuard v2",
+ "line": "Donenfeld 說預共享金鑰讓安全性只取決於 ChaCha20，非對稱演算法被破也不受影響",
+ "born_at": "2026-12-03T14:30:58+08:00",
+ "first_reported_at": "2026-12-03T05:26:00+08:00",
+ "updated_at": "2026-12-03T14:30:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "WireGuard",
+   "美國國家安全局"
+  ],
+  "person": [
+   "Jason A. Donenfeld"
+  ],
+  "keyword": [
+   "WireGuard v2",
+   "後量子密碼學",
+   "預共享金鑰",
+   "ChaCha20",
+   "VPN"
+  ]
+ },
+ "summary_html": "WireGuard 作者 Jason A. Donenfeld 12 月 2 日在專案郵件論壇發信，回應近來「AI 帶來的數學進展可能影響密碼學安全」的討論（信中附上美國國家安全局建議立即轉向後量子密碼學的新聞稿），表示專案已掌握情況並在規劃下一步。<br>他建議現在就能做的兩件事：一是啟用 WireGuard 既有的 <strong>256 位元預共享金鑰（PSK）</strong>選項，若能用安全的離線方式交換金鑰，協定的安全性就只取決於破解 256 位元 ChaCha20 金鑰，「不會發生」，與任何非對稱演算法無關；二是無法離線交換時，在已建立的 WireGuard 通道裡執行一種或多種後量子金鑰交換，把結果放進 PSK 欄位，他說部分 VPN 業者已經這樣做。<br>他也宣布已開始研究 <strong>WireGuard v2</strong> 的協定更新，但強調不是要在郵件論壇上一起設計。WireGuard 採「版本化密碼學」設計，演算法被破時可以升版、推出新軟體。他坦言用現有的後量子演算法做出同樣優雅、保有 WireGuard 既有特性的設計有難度，橢圓曲線密碼學原本處在「人體工學的甜蜜點」，現在得往前走。",
+ "dive_html": "對自架 WireGuard 的團隊，這封信提供了不必等新版本的緩解：PSK 是現有設定就有的選項，金鑰交換只要一次離線分發，攻擊面就從非對稱演算法縮到對稱金鑰，是成本最低的一步。v2 只說「在進行中」，沒有時程與演算法選擇，短期內不會有可部署的版本；作者自己承認後量子演算法在金鑰與封包大小上難以維持 WireGuard 的精簡，這可能影響行動裝置與嵌入式場景的效能。相較 OpenSSH 早已預設後量子金鑰交換，WireGuard 的轉換明顯落後，用 VPN 保護內部服務的團隊應先盤點是否已啟用 PSK。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 WireGuard 的 VPN 與內網連線；目前協定的非對稱金鑰交換未有後量子保護（作者未宣稱已被破解）"
+  },
+  {
+   "name": "處置",
+   "html": "啟用 256 位元預共享金鑰（以安全離線方式交換），或在既有通道內執行後量子金鑰交換後把結果填入 PSK；WireGuard v2 研究中，時程原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "time": "2026-12-03T05:26:00+08:00",
+   "added_at": "2026-12-03T14:30:58+08:00",
+   "heat_raw": "443 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50736464",
+   "family": "lists.zx2c4.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 443,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

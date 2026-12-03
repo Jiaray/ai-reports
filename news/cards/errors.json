@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 28,
+ "next_id": 31,
  "items": [
   {
    "id": "E1",
@@ -438,6 +438,48 @@
    "resolved_at": "2026-12-03T12:49:15+08:00",
    "resolved_by": "model",
    "resolution": "兩次強風特報的生效日期與地區不同，各自是獨立的官方示警"
+  },
+  {
+   "id": "E28",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0718",
+    "2026-W49-0677"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "雲端暫存期間另有新卡 2026-W49-0677：近一週兩張卡標題相近（相似度 0.42；相同的機構人物：Braze、OpenAI、Salesforce），可能是同一件事",
+   "proposed": {},
+   "found_at": "2026-12-03T14:30:58+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E29",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0621",
+    "2026-W48-0016"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "兩張卡掛了同一篇報導（BBC Business：US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing）",
+   "proposed": {},
+   "found_at": "2026-12-03T14:30:58+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E30",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-0691",
+    "2026-W49-0493"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "兩張卡掛了同一篇報導（Ars Technica：Here's what we know about China's recent test of a space weapon）",
+   "proposed": {},
+   "found_at": "2026-12-03T14:30:58+08:00",
+   "resolved_at": null
   }
  ]
 }

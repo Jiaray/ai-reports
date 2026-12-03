@@ -5,8 +5,8 @@
  "line": "鴻海 12 月 2 日晚間公告已完成受害伺服器防護與漏洞修補，稱財務與業務不受影響",
  "born_at": "2026-12-02T20:46:45+08:00",
  "first_reported_at": "2026-12-02T18:46:19+08:00",
- "updated_at": "2026-12-02T20:46:45+08:00",
- "version": 1,
+ "updated_at": "2026-12-03T14:30:58+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -42,7 +42,9 @@
   "keyword": [
    "勒索軟體",
    "WhiteArmor",
-   "暗網"
+   "暗網",
+   "比特幣贖金",
+   "資料外洩"
   ]
  },
  "summary_html": "媒體 12 月 1 日報導，新興勒索組織 WhiteArmor 在暗網公布受害企業名單，把鴻海品牌富士康（Foxconn）列入，並聲稱取得大量內部資料，涵蓋求職者與員工個資、供應商資訊、工廠門禁紀錄及採購招標資料，並公開部分樣本。鴻海 12 月 2 日晚間發布公告證實，集團部分資訊系統遭受攻擊，WhiteArmor 於暗網宣稱取得 55 GB 敏感資料；資安團隊已依應變程序，完成受侵害伺服器的安全防護及漏洞修補。鴻海表示目前資訊系統服務正常，公司財務及業務沒有影響，後續將全面檢查並強化防護。公告未說明資料是否確實外洩、受影響的對象或攻擊途徑。",
@@ -108,13 +110,46 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "鸿海被黑客敲诈 1500 万美元，回应称已控制被攻破的服务器并修复漏洞",
+   "url": "https://www.ithome.com/1/036/092.htm",
+   "time": "2026-12-03T09:01:31+08:00",
+   "added_at": "2026-12-03T14:30:58+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "鴻海：部分資訊系統遭攻擊  對財務業務並無影響",
+   "url": "https://infosecu.technews.tw/2026/12/03/foxconn-cyber-attack-no-business-impact/",
+   "time": "2026-12-03T09:30:25+08:00",
+   "added_at": "2026-12-03T14:30:58+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-03T14:30:58+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 IT 之家 12 月 3 日引述 Bleeping Computer 報導，WhiteArmor 聲稱竊得<strong>逾 3 萬份檔案</strong>，內容包括員工招募紀錄、<strong>中國居民身分證號碼</strong>、供應商資料與工廠門禁紀錄，並要求鴻海支付價值 <strong>1,500 萬美元的比特幣贖金</strong>，威脅 <strong>12 月 19 日</strong>公開這些資料。鴻海回應網路安全團隊已控制受影響的伺服器並修補漏洞，IT 系統正常運作，財務與營運沒有實質影響；鴻海承認部分資料已出現在暗網，但沒有證實被竊檔案的數量與性質。發言人表示團隊會持續徹查並強化防護。",
+   "update": "勒索組織 WhiteArmor 向鴻海索討 1,500 萬美元比特幣贖金，揚言 12 月 19 日公開逾 3 萬份檔案；鴻海承認部分資料已現身暗網",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 4,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 6,
+  "regions": 3,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 0,

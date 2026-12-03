@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0719",
+ "title": "美國研究團隊 AI 系統 CircumVolve 在中國、伊朗等地審查設備上找出 47 種繞過方法，每找到一種成本不到 1 美元",
+ "line": "用 GPT-5.1 自動產生並演化流量封裝手法，其中 27 種過去文獻未記載",
+ "born_at": "2026-12-03T14:30:58+08:00",
+ "first_reported_at": "2026-12-03T08:45:52+08:00",
+ "updated_at": "2026-12-03T14:30:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "人權",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸",
+   "中東",
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN",
+   "IR",
+   "PK",
+   "KZ"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "麻州大學阿默斯特分校",
+   "科羅拉多大學波德分校",
+   "GFW Report",
+   "OpenAI",
+   "ACM"
+  ],
+  "keyword": [
+   "CircumVolve",
+   "網路審查",
+   "GPT-5.1",
+   "反審查",
+   "VPN"
+  ]
+ },
+ "summary_html": "據科技新報 12 月 3 日報導，美國麻州大學阿默斯特分校、科羅拉多大學波德分校與「GFW Report」組成的研究團隊公布 AI 系統 <strong>CircumVolve</strong>，能自動探索政府網路審查的漏洞並找出繞過方式。系統用 OpenAI 的 <strong>GPT-5.1</strong> 自動產生多種小程式，以不同方式封裝網路流量後送進審查系統測試；成功穿透的方法會保留並進一步優化，像「天擇」般迭代演化出新的規避手法。<br>團隊在模擬環境，以及<strong>中國、伊朗、巴基斯坦與哈薩克</strong>的實際過濾設施上測試，涵蓋 TCP/IP、DNS、HTTP、TLS、QUIC 五類協定，共找出 <strong>47 種</strong>繞過技術，其中 <strong>27 種</strong>研究人員認為過去文獻沒有記載。成功的實驗中，找到一種有效方法的平均 AI Token 成本<strong>不到 1 美元</strong>（約新台幣 32 元），原本要資安專家花數週到數月的測試流程大幅縮短。<br>研究已在 11 月的 2026 年 ACM SIGSAC 電腦與通訊安全會議（CCS）發表，團隊正與多家 VPN 業者合作。團隊也說明限制：CircumVolve 無法在政府全面斷網時恢復連線，本身不保證匿名，也不能保護使用者免於數位監控。",
+ "dive_html": "這把反審查研究從人工逆向工程變成低成本的自動搜尋，對 VPN 與翻牆工具業者是加速器；但同樣的演化式搜尋，審查方也能拿來自動找出新繞過手法並封堵，雙方攻防週期都可能被壓縮。27 種新手法一旦公開，可能很快被封鎖，實際效益取決於業者多快把結果轉成可部署的協定。報導沒有說明各國設備上的成功率與手法存活多久，這是判斷實用性的關鍵缺口。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AI 自動化系統 CircumVolve 找審查漏洞，實測破出 47 種方法、成本竟不到 32 元",
+   "url": "https://infosecu.technews.tw/2026/12/03/ai-system-circumvolve-automatically-bypasses-internet-censorship/",
+   "time": "2026-12-03T08:45:52+08:00",
+   "added_at": "2026-12-03T14:30:58+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
