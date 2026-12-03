@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0726",
+ "title": "Z.ai 發布 GLM-5.4：753B 參數、1M 上下文的首款循環式旗艦模型，價格與 5.3 相同",
+ "line": "據 AINews 整理，GLM-5.4 在 Code Arena WebDev 得 1692 分，權重尚未釋出，獨立評測仍少",
+ "born_at": "2026-12-03T16:46:22+08:00",
+ "first_reported_at": "2026-12-03T14:03:43+08:00",
+ "updated_at": "2026-12-03T16:46:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Z.ai",
+   "Databricks",
+   "Snowflake",
+   "Baseten"
+  ],
+  "keyword": [
+   "GLM-5.4",
+   "Loop Transformer",
+   "Code Arena"
+  ]
+ },
+ "summary_html": "據 Latent Space AINews 整理，Z.ai 發布首款旗艦級 Loop Transformer GLM-5.4，透過重複使用共用層來增加深度、不增加參數；規格為 753B 參數、1M 上下文，支援文字、圖像與影片輸入，價格與 GLM-5.3 相同。Arena 數據顯示，GLM-5.4 [Max] 在 Code Arena WebDev 得 1692 分（總排名第 15，比 GLM-5.3 高 69 分），在 Agent Arena Index 得 1134 分（第 26）；Arena 稱權重釋出後，它將是 WebDev 與 Task Outcome 兩項的最佳開放模型。首日有 Databricks、Snowflake、Baseten、Prime Intellect、Inferact 與 Ollama 提供託管，並有業者稱其自製 kernel 承接逾 50% 的 OpenRouter 流量、速度 213 tps。獨立評測明顯偏少；有測試者指循環機制的成效不如封閉模型的類似設計。",
+ "dive_html": "目前數字多為 Arena 與供應商自述，權重尚未公開，「最佳開放模型」是附條件的說法。循環式架構以算力換深度，值得看的是獨立評測是否在更多任務上重現 WebDev 的優勢，以及釋出權重後的部署成本。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Open-Weight and Efficient Model Releases: GLM-5.4 (Z.ai)",
+   "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/#item-6",
+   "time": "2026-12-03T14:03:43+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

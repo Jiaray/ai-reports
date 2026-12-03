@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0728",
+ "title": "微軟證實 10 月 28 日後的 Windows 11 更新讓部分電腦無法開機，舊版燒錄軟體驅動與 VBS 衝突",
+ "line": "裝有舊版 PxHlpa64.sys 驅動且啟用虛擬化安全功能的 24H2 以上電腦，可能開機失敗或不斷重開",
+ "born_at": "2026-12-03T16:46:22+08:00",
+ "first_reported_at": "2026-12-03T15:25:58+08:00",
+ "updated_at": "2026-12-03T16:46:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "Adobe",
+   "Roxio",
+   "Corel"
+  ],
+  "keyword": [
+   "Windows 11",
+   "PxHlpa64.sys",
+   "VBS",
+   "開機失敗"
+  ]
+ },
+ "summary_html": "微軟 12 月 2 日（週三）在 Windows 健康儀表板確認，2026 年 10 月 28 日（含）以後發布的 Windows 11 更新，會讓使用舊版 PxHlpa64.sys 驅動的電腦出現開機問題，包括啟動失敗、卡在 Windows 標誌、無限重開機，或自動啟動修復與復原畫面。問題發生在 Windows 11 24H2 以後、且啟用以虛擬化為基礎的安全性（VBS）功能的裝置；VBS 支撐記憶體完整性（HVCI）、Credential Guard 等安全功能。該驅動為 3.1.16 或更早版本，由 Roxio、Corel、Sonic 等燒錄軟體及 Adobe Photoshop Elements 9 以前版本安裝，用來管理光碟燒錄功能，即使電腦沒有光碟機也可能裝有。這個驅動過去也曾與 Windows 開機問題有關。微軟表示正在處理，中文媒體 IT 之家引述稱已在設法修復。",
+ "dive_html": "影響面限於仍留有舊燒錄軟體驅動的機器，但一旦中招就是無法開機，企業端要留意遺留軟體的盤點。若要避免，優先檢查是否有 3.1.16 以前的該驅動；不要為了開機而關閉 VBS，因為那會削弱防護，宜等微軟修復或移除舊驅動。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "time": "2026-12-03T15:25:58+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "微软承认 Win11 更新导致部分电脑无法启动：旧驱动与 VBS 存在兼容性冲突，正在努力修复",
+   "url": "https://www.ithome.com/1/036/382.htm",
+   "time": "2026-12-03T15:51:08+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

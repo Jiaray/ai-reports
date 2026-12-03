@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0727",
+ "title": "JetBrains TeamCity 爆 CVSS 9.1 重大漏洞 CVE-2026-136858，未驗證攻擊者可冒充建置代理",
+ "line": "所有 TeamCity On-Premises 版本受影響，攻擊者可攔截建置、取得建置機密並竄改產物",
+ "born_at": "2026-12-03T16:46:22+08:00",
+ "first_reported_at": "2026-12-03T14:44:42+08:00",
+ "updated_at": "2026-12-03T16:46:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "JetBrains"
+  ],
+  "keyword": [
+   "TeamCity",
+   "CVE-2026-136858",
+   "建置代理",
+   "供應鏈安全"
+  ]
+ },
+ "summary_html": "JetBrains 12 月 2 日（週三）揭露 TeamCity 本機版的重大漏洞 CVE-2026-136858（CVSS 9.1）：只要能透過 HTTP(S) 連到 TeamCity 伺服器，未經驗證的攻擊者就能冒充已授權的建置代理，取代合法代理並攔截派給它的建置。JetBrains 指出，這可能暴露傳給代理的憑證與其他機密，攻擊者也能偽造建置結果或發布遭竄改的產物，下游若使用這些產物，就可能執行攻擊者提供的程式碼。攻擊者不需要 TeamCity 帳號。所有 On-Premises 版本都受影響，已在 2026.1.7、2026.2.3 與 2026.3 修補，雲端版使用者無須動作。",
+ "dive_html": "對自架 CI 的團隊，風險在於攻擊面是伺服器的 HTTP 入口，而不是帳號；建置機密外洩加上產物遭換包，會把影響擴大到下游發布。先升級或裝修補外掛，並在反向代理限縮代理來源；之後檢查近期建置紀錄有無異常代理註冊、輪替曾傳入建置的憑證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "所有 TeamCity On-Premises 版本；CVE-2026-136858，CVSS 9.1；利用狀態：未說明（JetBrains 稱沒有已遭利用的證據）；TeamCity Cloud 不受影響"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 2026.1.7、2026.2.3 或 2026.3；無法立即重啟的可裝官方安全修補外掛（TeamCity 2021.2 以上）；另建議把反向代理對 /app/agents 及子路徑的請求限制在合法建置代理的來源 IP（含雲端代理與 NAT 閘道的對外位址）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "time": "2026-12-03T14:44:42+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

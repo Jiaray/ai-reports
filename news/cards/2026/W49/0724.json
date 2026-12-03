@@ -1,0 +1,144 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0724",
+ "title": "Amazon、Anthropic、Apple、Google、微軟、OpenAI 等八家科技公司聯合籲組織盡速遷移後量子加密",
+ "line": "八家科技公司 12 月 2 日聯合聲明支持美方指引，稱遷移後量子密碼學已不是遠期問題",
+ "born_at": "2026-12-03T16:46:22+08:00",
+ "first_reported_at": "2026-12-03T14:48:42+08:00",
+ "updated_at": "2026-12-03T16:46:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國國家安全局",
+   "美國國家標準暨技術研究院",
+   "Amazon",
+   "Anthropic",
+   "Apple",
+   "Cloudflare"
+  ],
+  "person": [
+   "Matthew Prince"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "RSA",
+   "橢圓曲線加密"
+  ]
+ },
+ "summary_html": "12 月 2 日（週三），Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI 與甲骨文發表罕見的聯合聲明，支持美國政府的指引，敦促企業與政府機構盡速改用商務部 NIST 制定的後量子密碼學標準，並承諾協助機構升級加密防線。聲明出現在美國國家安全局（NSA）警告「領先 AI 公司揭露了對密碼系統構成重大威脅的未具名發現」之後；這些公司在聲明前先聽取過私下簡報。Cloudflare 執行長 Matthew Prince 在 X 上寫道：「不要忽視這件事，也別低估它。是的，我們被告知了某些事，是的，這很嚴重。」被問到 AI 是否已破解某種密碼學時，他回答「還有比那更糟的」，並點名 RSA 與橢圓曲線加密是需要擔心的對象。Guardian 引述資安人士稱「這已不再是演習」。聲明未公開具體發現的內容。",
+ "dive_html": "八家競爭對手同時背書，加上 NSA 要求國安系統加速遷移，顯示這次訊號的可信度高於單一公司的說法；但「發現」本身仍未公開，Prince 的「更糟」也只是個人表述，不能當成已被證實的破解。對台灣團隊的實際動作是盤點仍使用 RSA／ECC 的對外服務、簽章與長期保存的資料，並確認供應商的後量子遷移時程；在細節公布前，不必假設現行加密已被攻破。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "未指明具體產品或版本；Cloudflare 執行長 Prince 指 RSA 與橢圓曲線加密是網路安全的數學基礎，依賴它們的系統都可能受影響（未見 CVE；利用狀態：未說明）"
+  },
+  {
+   "name": "處置",
+   "html": "美方與八家公司建議盡快採用 NIST 制定的後量子密碼學標準"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Axios",
+   "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+   "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+   "time": "2026-12-03T14:48:42+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "八大科技巨頭聯手響應美國政府 呼籲加速移轉後量子加密標準",
+   "url": "https://news.cnyes.com/news/id/6679187",
+   "time": "2026-12-03T15:40:05+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+   "time": "2026-12-03T16:15:21+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+   "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+   "time": "2026-12-03T16:21:15+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+   "time": "2026-12-03T15:04:45+08:00",
+   "added_at": "2026-12-03T16:46:22+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 4,
+  "media_weight": 9,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
