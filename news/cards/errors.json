@@ -492,11 +492,13 @@
     "2026-W49-0508"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.41；同事件串：2026 九合一選舉；相同的機構人物：台灣事實查核中心、沈伯洋、蔣萬安）",
    "proposed": {},
    "found_at": "2026-12-03T16:46:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T16:47:13+08:00",
+   "resolved_by": "model",
+   "resolution": "兩則查核針對不同投票所（第 1669 與第 1744 投票所），是兩起各自的網傳影片"
   },
   {
    "id": "E32",
@@ -506,11 +508,13 @@
     "2026-W49-0699"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.51；一句話也相近（0.50））",
    "proposed": {},
    "found_at": "2026-12-03T16:46:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T16:47:13+08:00",
+   "resolved_by": "model",
+   "resolution": "同一則氣象署強風特報，後開的是 16:27 的更新版，與原卡是同一件事"
   },
   {
    "id": "E33",
@@ -519,13 +523,15 @@
     "2026-W49-0238"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-03T16:46:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-03T16:47:13+08:00",
+   "resolved_by": "model",
+   "resolution": "補充的是行政院對普發 2 萬元經費的同一件事的最新說法，屬同一則新聞，來源標題差異來自不同日期的報導"
   }
  ]
 }
