@@ -80,8 +80,13 @@
   async function entryOf(id) {
     return findIn(await once(weekPath(id)), id) || findIn(await once('cards/recent.json'), id);
   }
-  // 事件時間：輕量條目的 event_at；讀不到條目（週索引、recent.json 抓不到）就照同一個規則自己算（late 用最早報導）
-  const eventAt = (card, e) => str(e && e.event_at) || (card.late === true && str(card.first_reported_at)) || str(card.born_at);
+  // 事件時間：輕量條目的 event_at；讀不到條目（週索引、recent.json 抓不到）就照同一個規則自己算
+  // （來源最早的發布時間 first_reported_at；沒有或比新增晚才用新增時間 born_at）
+  const eventAt = (card, e) => {
+    if (str(e && e.event_at)) return e.event_at;
+    const first = Date.parse(str(card.first_reported_at));
+    return !Number.isNaN(first) && !(first >= Date.parse(str(card.born_at))) ? card.first_reported_at : str(card.born_at);
+  };
 
   // 加值標籤的機構、人物套別名表（aliases.json；卡檔原文不改，讀不到照原樣）
   function aliased(extra, table) {
@@ -173,7 +178,7 @@
     });
     return out;
   }
-  // 同一條事件串的卡依事件時間排、只取這張前後各 TL_SIDE 張。thread-index 依新增時間排（事件時間只有 late 卡不同），
+  // 同一條事件串的卡依事件時間排、只取這張前後各 TL_SIDE 張。thread-index 依新增時間排（事件時間＝來源最早的發布時間，多半只早幾小時），
   // 只讀這張前後幾張所在的週索引：事件串再長也只抓兩三份。讀不到的卡不列
   async function timeline(card, thread, ev) {
     const ids = list(thread.cards).filter((id) => cardPath(id));

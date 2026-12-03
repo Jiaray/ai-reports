@@ -175,10 +175,13 @@
     const x = taipei(ms);
     return `${x.slice(0, 4) === today().slice(0, 4) ? '' : `${x.slice(0, 4)}/`}${dayLabel(x.slice(0, 10))}${x.slice(11, 16)}`;
   }
-  // 每則標多久前（focus_at；滑過看完整時間）；data-ago：每分鐘更新
+  // 每則標多久前（事件時間＝來源最早的發布時間，條目沒有才用 focus_at；滑過看完整時間）；data-ago：每分鐘更新。
+  // 進不進時間窗、排序仍看 focus_at（新增或補充的時間）
   const agoTime = (c, now) => {
-    const ms = focusAt(c);
-    const el = R.time(c.focus_at || c.born_at, ago(ms, now), stamp(ms));
+    const ev = R.eventAt(c);
+    const iso = ev && !Number.isNaN(Date.parse(ev)) ? ev : c.focus_at || c.born_at;
+    const ms = Date.parse(iso);
+    const el = R.time(iso, ago(ms, now), stamp(ms));
     el.setAttribute('data-ago', '');
     return el;
   };

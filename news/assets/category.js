@@ -2,7 +2,7 @@
    report.js 讀完 index.json、確定是其中的分類後呼叫 render(ctx)；工具列、「版面」用 report.js 的。
    讀 cards/recent.json，收輕量條目 categories 有這一頁的卡（card_index 照 news-aggregator views.py 算好；標重複的卡是 {}），
    近 7 天（台北日曆日：今天往回 6 天）；條目是 rows.js 的列表列。網站不另寫收卡規則：分區、排法、文字都讀 index.json 的 categories[]。
-   - 放哪天：事件時間（event_at）那天；補充過的移到最後補充（supplemented_at）那天，上方小字的時間改寫「新增 M/D」；更正、掛來源不移。
+   - 放哪天：事件時間（event_at）那天；補充過的移到最後補充（supplemented_at）那天，上方小字的時間改寫「報導 M/D」（事件時間那天）；更正、掛來源不移。
    - 報頭一行「分類名　近 7 天・N 張 …… [最新｜重要]」；排序預設最新，存 air-category-sort（所有分類頁共用，不進網址）。
    - 有分區的頁以分區為主（區標題放大，alarm 區紅色）；卡進 categories[代號] 列的區（社群：每個有熱度的平台區各列一次，上方小字加該平台熱度）。
    - 選「最新」：區內依天分組（<details>，每區只展開最新有卡的一天＝今天有卡就是今天，其他天收合），同一天放那天的時刻新到舊（heat:<平台> 區照該平台熱度）；
@@ -50,7 +50,7 @@
   }
 
   // ── 這頁的卡：{ c, ev（事件時間）, at（放那天的時刻）, day, moved, zones（這頁的分區代號） } ──
-  // 補充時間比事件時間晚才移（late 卡的事件時間是最早報導）；比今天晚（裝置時鐘慢）算今天
+  // 補充時間比事件時間晚才移（事件時間＝來源最早的發布時間）；比今天晚（裝置時鐘慢）算今天
   function placed(c, id) {
     const ev = R.eventAt(c);
     const sup = valid(c.supplemented_at) && Date.parse(c.supplemented_at) > Date.parse(ev) ? c.supplemented_at : '';
@@ -83,7 +83,7 @@
   // ── 一列（rows.js）；data-k＝區｜編號（重畫後還原展開；社群同卡多列）──
   function rowOf(x, o) {
     const time = x.moved
-      ? R.time(x.ev, `新增 ${md(x.ev)}`, R.mdw(x.ev))
+      ? R.time(x.ev, `報導 ${md(x.ev)}`, R.mdw(x.ev))
       : R.time(x.ev, o.full ? `${md(x.ev)} ${R.hm(x.ev)}` : R.hm(x.ev), R.mdw(x.ev));
     const k = heatKey(o.zone);
     const extra = k ? [`${heatOf(x.c, k).toLocaleString('zh-TW')} ${UNIT[k] || ''}`.trim()] : null;

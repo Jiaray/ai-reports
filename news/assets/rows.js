@@ -53,7 +53,7 @@
   const time = (iso, text, title) => h('time', { class: 'rw-tm', datetime: iso, title: title || null }, [text]);
 
   // ── 列表頁共用（分類頁；事件串頁、暫時頁也用）：事件時間、台北日曆日、天的標題、同一天內的順序 ──
-  // 事件時間：索引的 event_at（card_index 算好，late 用最早報導）
+  // 事件時間：索引的 event_at（card_index 算好：來源最早的發布時間，沒有才用新增時間）
   const eventAt = (c) => str(c && c.event_at);
   // 台北日曆日 YYYY-MM-DD（解析不出來給 ''）；today() 是看的當下
   const dayOf = (iso) => {
