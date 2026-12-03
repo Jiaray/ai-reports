@@ -157,8 +157,9 @@
 [data-read=scan] .row-title{font:600 16.5px/1.6 var(--font-body)}
 
 /* ── 手機功能鈕與底部面板（bar.js 第 5 段）── 定案：只有圖示，.fab-lab 只給報讀器，.fab-tip 只在按住滑過、鍵盤聚焦時浮出。
-   格子以 clip-path 裁成扇形，outline 會被裁掉 → 聚焦、按住用 bar.js 的 .is-focus／.is-hot 標示。 */
-:root{--fab-size:44px;--fab-x:max(16px,env(safe-area-inset-right,0px));--fab-y:max(16px,env(safe-area-inset-bottom,0px))}
+   格子以 clip-path 裁成扇形，outline 會被裁掉 → 聚焦、按住用 bar.js 的 .is-focus／.is-hot 標示。
+   底距多墊 1.5 顆按鈕高（使用者定案：貼底太低不好按）；扇面中心、回到頂端鈕都跟著 --fab-y。 */
+:root{--fab-size:44px;--fab-x:max(16px,env(safe-area-inset-right,0px));--fab-y:calc(max(16px,env(safe-area-inset-bottom,0px)) + var(--fab-size) * 1.5)}
 .fab-layer{display:none}
 @media(max-width:40em){.fab-layer:not([hidden]){display:block;position:fixed;inset:0;z-index:40;pointer-events:none}}
 .fab-layer>*{pointer-events:auto}
