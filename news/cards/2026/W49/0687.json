@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0687",
+ "title": "Chrome 158 穩定版一次修補 229 個漏洞，21 個屬重大風險",
+ "line": "Windows、macOS、Linux 與 Android 版都應更新到 158.0.8127.107 以上",
+ "born_at": "2026-12-03T12:48:13+08:00",
+ "first_reported_at": "2026-12-03T10:00:00+08:00",
+ "updated_at": "2026-12-03T12:48:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Chrome 158",
+   "V8",
+   "Use After Free"
+  ]
+ },
+ "summary_html": "Google 12 月 1 日發布 Chrome 穩定版安全更新，修補 229 個漏洞：21 個重大風險、182 個高風險、21 個中度、5 個低風險。漏洞類型以記憶體釋放後再存取（Use After Free）最多，達 101 個，接近總數一半；其次是類型混淆 20 個、越界寫入 17 個、緩衝區溢位 15 個、未初始化資源 14 個、越界讀取 13 個。以元件看，JavaScript 引擎 V8 有 46 個最多，Skia 18 個、ANGLE 13 個。同一天 Google 也為延伸穩定版使用者發布 156.0.8078.129。",
+ "dive_html": "單次修補量極大且集中在記憶體安全與 V8，瀏覽器在開發團隊的測試環境與 Electron 類應用都很常見，應盡快更新。素材沒說明有無漏洞已遭利用，因此急迫性不算最高。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Chrome 158 以前的電腦版與安卓版；229 個漏洞中 21 個重大、182 個高、21 個中、5 個低；未說明是否遭利用，原文未列 CVE 編號"
+  },
+  {
+   "name": "處置",
+   "html": "12 月 1 日起更新：Windows、macOS 到 158.0.8127.107 或 158.0.8127.108，Linux 與 Android 到 158.0.8127.107；延伸穩定版為 156.0.8078.129"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Google發布Chrome 158電腦版與安卓版更新，修補229個漏洞",
+   "url": "https://www.ithome.com.tw/news/180973",
+   "time": "2026-12-03T10:00:00+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

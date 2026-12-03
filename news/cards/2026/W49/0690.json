@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0690",
+ "title": "Unit 42：Microsoft Store 四款偽裝成 2FA 與 AI 修圖的 App 暗藏後門",
+ "line": "9 至 11 月間累積數百次下載，已下架，追蹤到 220 名受影響使用者",
+ "born_at": "2026-12-03T12:48:13+08:00",
+ "first_reported_at": "2026-12-03T11:00:20+08:00",
+ "updated_at": "2026-12-03T12:48:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks Unit 42",
+   "微軟"
+  ],
+  "keyword": [
+   "Microsoft Store",
+   "2FA Code Engine",
+   "Velora Auth",
+   "Vespera Auth",
+   "Ascalora"
+  ]
+ },
+ "summary_html": "Palo Alto Networks 旗下 Unit 42 揭露，2026 年 9 至 11 月間，Microsoft Store 上有四款 Windows App 偽裝成雙因素驗證工具與 AI 圖片增強軟體，背景卻執行後門程式並可下載其他惡意酬載；部分 App 表面上仍提供宣稱的功能。攻擊者利用惡意廣告與搜尋引擎最佳化，讓連結在搜尋「authenticator」等關鍵字時排名靠前。這些 App 被下架前已累積數百次下載。",
+ "dive_html": "官方商店上架不等於安全，驗證器類 App 一旦帶後門，連帶危及所有受它保護的帳號。團隊內部應避免從搜尋結果挑選驗證工具，改用公司核定的來源，並確認有人下載過這四款時是否需重置憑證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows 使用者；四款 App：2FA Code Engine、Velora Auth、Vespera Auth、Ascalora；Unit 42 追蹤到與 Velora Auth、Vespera Auth 相關的 220 名使用者；無 CVE"
+  },
+  {
+   "name": "處置",
+   "html": "已被微軟下架但不會自動清除已安裝的惡意程式；使用過者應將相關帳號視為可能遭入侵，更改密碼並用可信任的驗證器重設 2FA"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "Microsoft Store 驚見 4 款惡意 App，偽裝雙重要素驗證工具暗藏後門",
+   "url": "https://infosecu.technews.tw/2026/12/03/fake-2fa-and-ai-apps-on-microsoft-store-found-hiding-backdoors/",
+   "time": "2026-12-03T11:00:20+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

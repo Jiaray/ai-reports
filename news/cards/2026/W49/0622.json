@@ -4,9 +4,9 @@
  "title": "NSA、CISA 與國家網安辦公室：AI 公司揭露的密碼學新發現「非立即廣泛威脅」，NSA 要求國安系統加速轉向後量子加密",
  "line": "三機關聯合聲明在 Anthropic 發布格密碼研究數日後出爐，NSA 另發指引",
  "born_at": "2026-12-03T08:48:56+08:00",
- "first_reported_at": "2026-12-03T01:55:00+08:00",
- "updated_at": "2026-12-03T08:48:56+08:00",
- "version": 1,
+ "first_reported_at": "2026-12-03T00:29:47+08:00",
+ "updated_at": "2026-12-03T12:48:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -174,15 +174,85 @@
    "kind": "official",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)",
+   "url": "https://www.techmeme.com/261202/p51#a261202p51",
+   "time": "2026-12-03T12:15:05+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "iThome 資安",
+   "title": "美國證實多家AI業者已發現現行密碼技術的潛在弱點",
+   "url": "https://www.ithome.com.tw/news/180987",
+   "time": "2026-12-03T11:00:00+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "time": "2026-12-03T00:29:47+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "103 points",
+   "family": "nsa.gov",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Fortune",
+   "title": "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-safe upgrades",
+   "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+   "time": "2026-12-03T11:00:53+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "time": "2026-12-03T03:24:41+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "666 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50734452",
+   "family": "words.filippo.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-03T12:48:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Anthropic 12 月 3 日發文表示，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 與 Oracle 共同支持美國政府的指引，呼籲組織盡快改用 NIST 標準化的後量子密碼演算法。",
+   "update": "Amazon、Apple、Google、Microsoft、OpenAI 等八家公司共同表態支持美國政府加速採用後量子密碼的指引",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 5,
-  "regions": 2,
-  "media_weight": 6,
+  "outlets": 7,
+  "regions": 3,
+  "media_weight": 8,
   "community": {
-   "hn": 0,
+   "hn": 666,
    "ptt": 0,
    "v2ex": 0
   }

@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0689",
+ "title": "微軟：攻擊者疑借 AI 滲透測試框架入侵 ISP，13 分鐘內在三台伺服器植入後門",
+ "line": "微軟另發現七起手法相似的 Linux 入侵，但無法確認出自同一攻擊者",
+ "born_at": "2026-12-03T12:48:13+08:00",
+ "first_reported_at": "2026-12-03T12:00:57+08:00",
+ "updated_at": "2026-12-03T12:48:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "微軟",
+   "微步 ThreatBook"
+  ],
+  "keyword": [
+   "CyberStrikeAI",
+   "Hounded",
+   "web shell",
+   "AI 滲透測試"
+  ]
+ },
+ "summary_html": "微軟威脅情報團隊 12 月 1 日發表報告，指攻擊者疑似借助 AI 攻擊工具入侵一家 ISP：從微軟找到第一道指令算起，約 7 分鐘開始查詢用戶資料，13 分鐘內在三台同層伺服器植入 PHP 網頁後門。攻擊者先利用 ISP 自開發的 PHP 應用程式在 Linux 伺服器取得遠端程式碼執行，再盤點主機並讀取資料庫連線參數與已儲存帳密。受駭主機曾與 CyberStrikeAI 控制台通訊；該代理式 AI 框架的開發商微步（ThreatBook）已於 11 月下旬以遭犯罪濫用為由下架開源版本，攻擊者之後在同基礎設施改架 ARTEX 的修改版「Hounded」。微軟稱證據不足以證明完全自動，研判為 AI 協助部分行動；另發現七起手法相似的 Linux 入侵，受害者包括政府機關、零售、電信與支付業者、國家鐵路業者、商學院、大學與共享主機業者。",
+ "dive_html": "微軟自己也說無法證明全自動，重點在速度：AI 輔助讓橫向移動壓縮到分鐘級，傳統靠人工巡檢的偵測窗口變短。自家開發的 PHP 或 Web 應用是入口，這與一般開發團隊的風險直接相關，值得檢查應用程式的 RCE 面與資料庫憑證存放方式。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "一家未具名的網路服務供應商（ISP）；外洩用戶姓名、電話、地址、帳號識別碼、連線位置與用戶端設備網路識別碼；入口為 ISP 自開發的 PHP 應用程式（未提供 CVE）"
+  },
+  {
+   "name": "處置",
+   "html": "微軟建議監控網頁伺服器程序異常執行 shell 指令，並輪替資料庫憑證、SSH 金鑰與權杖；刪除單一後門不代表系統已復原"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "駭客借助 AI 滲透測試工具，13 分鐘攻陷 ISP 三台伺服器",
+   "url": "https://infosecu.technews.tw/2026/12/03/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/",
+   "time": "2026-12-03T12:00:57+08:00",
+   "added_at": "2026-12-03T12:48:13+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
