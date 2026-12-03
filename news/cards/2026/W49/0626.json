@@ -1,0 +1,111 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0626",
+ "title": "Perplexity 發布事後報告：兩週內擋下自主 AI 代理攻擊，13 分鐘內約 4.8 萬次請求，追出攻擊者外露的伺服器",
+ "line": "攻擊者以 SSRF 想取得 AWS Bedrock 憑證，並在外露伺服器上留下另外兩家公司遭入侵的證據",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-03T03:18:39+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Perplexity",
+   "AWS"
+  ],
+  "keyword": [
+   "SSRF",
+   "Amazon Bedrock",
+   "自主代理",
+   "Cairn"
+  ]
+ },
+ "summary_html": "Perplexity 在 12 月 2 日公布事後報告，說 10 月下旬開始、約兩週的攻擊由自主 AI 駭客代理執行，目的是竊取可存取 Amazon Bedrock 的雲端憑證。公司的 AI 代理平台 Perplexity Computer 在 11 月 2 日偵測到新註冊帳號探測會抓取外部網址的 API，攻擊者以 SSRF 嘗試存取 AWS 中繼資料服務與內部系統，並列舉雲端儲存、尋找 API 端點、提權及存取其他客戶資料。尖峰時 13 分鐘內約 4.8 萬次請求、鎖定約 2.8 萬個潛在端點，每秒超過 200 次；攻擊者用 40 多個以拋棄式信箱註冊的帳號與約 290 個住宅或雲端代理 IP 迴避限流。Perplexity 稱現有控管擋下全部攻擊，沒有內部服務、客戶資料或平台機密外洩。調查中追到攻擊者外露的指揮伺服器，上面有另外兩家未具名公司遭成功入侵的證據。TechCrunch 報導攻擊用的是開源框架 Cairn，與已造成許多問題的 Artex 類似。",
+ "dive_html": "這是少數公開的自主 AI 攻擊完整事後報告，數字（每秒 200 次請求、40 個帳號）顯示它仍會觸發傳統的速率與異常偵測，並不隱形。對有「幫使用者抓網頁」功能的產品，SSRF 加雲端中繼資料憑證是實際攻擊面，檢查 IMDSv2、出站限制與帳號註冊風控比追求偵測 AI 本身更務實。「另兩家公司已遭入侵」只是 Perplexity 的說法，尚無第三方確認。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Perplexity 基礎設施遭探測與 SSRF，公司稱無資料外洩；另有兩家未具名公司被指已遭入侵。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補；報告建議對會抓取外部網址的功能做 SSRF 防護並監控異常註冊。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "time": "2026-12-03T05:06:22+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "time": "2026-12-03T03:29:16+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+   "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+   "time": "2026-12-03T03:18:39+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

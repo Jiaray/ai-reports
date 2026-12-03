@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0625",
+ "title": "AWS 與 Anthropic 宣布 Claude 首度可在客戶自有資料中心執行，用 Nitro v7 隔離提示詞與輸出",
+ "line": "透過 AWS AI Factories 與 Bedrock 地端部署，並推出 Claude Managed Agents for Amazon Bedrock",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-02T22:00:00+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布",
+   "併購投資"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AWS",
+   "Anthropic"
+  ],
+  "keyword": [
+   "AI Factories",
+   "Bedrock",
+   "Nitro v7",
+   "Claude Managed Agents",
+   "地端部署"
+  ]
+ },
+ "summary_html": "AWS 與 Anthropic 在 12 月 2 日的 re:Invent 宣布，企業可首度在自家資料中心執行 Claude，管道是 AWS 的 AI Factories（原本的私有雲，由 AWS 全託管，內含 Trainium 晶片或 Nvidia GPU 與網路、儲存、資料庫，客戶提供電力與機房空間）與 Bedrock。雙方同時推出 Claude Managed Agents for Amazon Bedrock，讓企業在自己的 AWS 基礎設施上跑 Claude 代理。TechCrunch 引述報導指出，新版 Nitro v7 會隔離工作負載，使提示詞、輸出與上傳檔案都無法被模型供應商或 AWS 存取，也就不會被用來訓練新模型；AWS 說這是 Anthropic 同意地端部署的原因之一。鉅亨網報導，Google 在 2025 年 8 月就讓 Gemini 進駐客戶機房、微軟今年稍早跟進，AWS 取得 Claude 地端部署的首發。",
+ "dive_html": "銀行與政府等資料不能上公有雲的客戶，過去只能改用開放權重模型，這項服務是 Anthropic 回應該需求的做法。賣點在「模型商看不到資料」的隔離保證，實際可信度取決於 Nitro v7 的稽核與合規認證，目前只有廠商說法。對 Anthropic 而言是擴大企業通路、對 AWS 則是把硬體（Trainium、Nitro）與地端服務綁在一起；三大雲端的地端 AI 競爭會轉向價格與維運責任歸屬。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "time": "2026-12-02T22:00:00+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Register",
+   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+   "time": "2026-12-03T02:41:14+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "地端AI大戰開打！AWS把Claude搬進客戶資料中心 銀行政府免上公有雲 提示詞不出大門",
+   "url": "https://news.cnyes.com/news/id/6678852",
+   "time": "2026-12-03T08:20:05+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

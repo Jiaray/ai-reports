@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0660",
+ "title": "Anthropic 讓 Claude Mythos 5.2 進駐 AWS GovCloud，先導計畫四個月回報至少 12.9 萬個漏洞",
+ "line": "僅供通過 Cyber Verification Program 的美國公共部門團隊使用，可處理 ITAR 管制資料",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-03T07:10:19+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "AWS",
+   "Booz Allen"
+  ],
+  "keyword": [
+   "Claude Mythos 5.2",
+   "AWS GovCloud",
+   "Bedrock",
+   "漏洞挖掘",
+   "ITAR"
+  ]
+ },
+ "summary_html": "Anthropic 宣布網路安全模型 Claude Mythos 5.2 首度在 AWS GovCloud（美國）上線，透過 Amazon Bedrock 供已核實的美國公共部門網路安全團隊使用；機構須通過 Anthropic 的網路核實計畫並符合額外資格。AWS GovCloud 也是首個讓獲批客戶用 Mythos 處理《國際武器貿易條例》（ITAR）管制資料的雲端區域。Anthropic 說，2026 年 4 月至 7 月先導計畫部分參與機構合計回報至少 12.9 萬個已核實軟體漏洞，這是機構自行回報的數字，未公布嚴重程度分布或修復比例。Booz Allen 稱旗下一名分析員用 Mythos Preview 在 12 天內覆核 8 套運作中系統、138 個程式碼庫，以往同等工作需要數月與更大團隊。Anthropic 提醒，漏洞核實與修復批准仍須由熟悉系統的人負責，並建議主管預留更多人手。",
+ "dive_html": "12.9 萬個漏洞是「已核實」的自報總量，沒有嚴重度與修復率就難以衡量實際風險降低多少。更值得看的是 Anthropic 自己點出的瓶頸：模型找洞變快後，核實與修補的人力會成為限制，這對政府資安團隊的編制與流程是實際挑戰。可處理 ITAR 資料也讓這套工具更可能進入國防供應鏈。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "Claude Mythos 5.2 開放美國政府雲端使用，四個月找出 12.9 萬個漏洞",
+   "url": "https://infosecu.technews.tw/2026/12/03/claude-mythos-deployed-in-us-government-uncovers-129000-vulnerabilities/",
+   "time": "2026-12-03T07:10:19+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

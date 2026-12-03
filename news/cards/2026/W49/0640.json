@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0640",
+ "title": "Island 揭露 PyPI「DevGating」攻擊：自 9 月 25 日四波共 32 個套件，用受害者已載入的模組名稱解密酬載",
+ "line": "惡意程式拆在不同帳號的兩個套件中，沙箱單獨匯入看不出異狀",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-03T06:23:05+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Island",
+   "PyPI"
+  ],
+  "keyword": [
+   "DevGating",
+   "供應鏈攻擊",
+   "Python 啟動掛鉤"
+  ]
+ },
+ "summary_html": "資安公司 Island 揭露 PyPI 上一波供應鏈攻擊，手法命名為「DevGating」。自 9 月 25 日起分四波各發布八個套件，每波把惡意程式拆放在不同帳號的兩個套件中；酬載經加密，金鑰取自受害者執行中 Python 程序所載入的模組名稱，因此單獨檢查或在沙箱匯入套件時看不出異狀。Island 稱共有八層規避機制，針對程式碼審查、功能測試、沙箱、端點掃描與網域信譽等控管；執行後會植入 Python 啟動掛鉤，即使移除套件也持續存在，Linux 上可直接從記憶體執行並從攻擊者可編輯的網路服務抓後續程式。截至 11 月 16 日每個套件下載量最多數百次，Island 說這些套件 12 月 2 日仍在 PyPI 且通報後未獲回覆；目前酬載是無害佔位程式，但較早一波曾投放遠端存取木馬。",
+ "dive_html": "「金鑰取自已載入的模組」讓沙箱審查失效，這是首見的環境綁定手法，CI 環境因為通常載入完整專案而最容易觸發。團隊最優先要做的是盤點 9 月以來新增的小型 Python 依賴，並檢查 site-packages 是否有不明 `.pth` 或啟動檔；啟動掛鉤能在移除套件後留存，因此只刪套件並不足夠。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "中危；PyPI 上四波共約 32 個套件（其中四個先前未被通報），影響範圍含 CI 任務與開發機；無 CVE；利用狀態：已遭利用（較早一波曾投放 RAT）。"
+  },
+  {
+   "name": "處置",
+   "html": "審查新套件時連同相依套件一併檢視、監控非預期的 Python 啟動檔與從記憶體啟動的直譯器，檢查 CI 與開發機是否安裝過可疑套件並限縮其機密權限。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "PyPI 惡意套件專挑開發者下手",
+   "url": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+   "time": "2026-12-03T06:23:05+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

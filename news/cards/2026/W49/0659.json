@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0659",
+ "title": "DeepSeek 開源 DeepInfer 在華為昇騰平台的生產級推理代碼，稱已承接 V4.1 Flash 線上流量",
+ "line": "公布輸入快取命中率 97.2%，首字延遲中位數 277 毫秒，但完整線上服務組件尚未全開放",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-03T08:01:00+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "DeepSeek",
+   "華為"
+  ],
+  "keyword": [
+   "DeepInfer",
+   "昇騰",
+   "推理",
+   "KV Cache"
+  ]
+ },
+ "summary_html": "DeepSeek 12 月 2 日晚間開源 DeepInfer 在華為昇騰平台上的生產級推理代碼。據官方披露，版本優化了核心算子、通訊與記憶體管理、推理流程與任務調度，並已在生產環境承接 DeepSeek V4.1 Flash 的大規模用戶流量。線上實測在平均輸入約 9.84 萬詞元的負載下，昇騰超節點首字延遲中位數為 277 毫秒、單路輸出每秒 137.9 詞元，輸入快取命中率 97.2%；引擎預設開啟非同步批次調度，讓下一批任務準備與當前運算重疊。科技日報訪問賽迪研究院專家指出，本次只開放經過生產驗證的核心推理代碼，完整線上服務需要的分散式 KV Cache、預填充與解碼分離編排、跨副本負載均衡等組件尚未全部公開。",
+ "dive_html": "這是中國模型商把推理優化公開、替非 Nvidia 晶片背書的做法，與騰訊、阿里、字節轉向本土晶片的報導呼應。數字都是 DeepSeek 與官媒專家的自述，缺少與 Nvidia 平台同條件的對照；缺少快取與調度組件也限制外部團隊直接複製。若更多線上推理遷到昇騰，可緩解美國管制下的高階算力缺口。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "21 世紀經濟報道",
+   "title": "DeepSeek再开源 国产算力再提速",
+   "url": "https://m.21jingji.com/article/20261203/herald/3c8427addf7ada01ff72edd95b937b93.html",
+   "time": "2026-12-03T08:01:00+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "21 世紀經濟報道",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

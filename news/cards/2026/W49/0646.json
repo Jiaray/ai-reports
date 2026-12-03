@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0646",
+ "title": "Django 發布 6.1.4、6.0.11、5.2.20 修補七個漏洞，含 CVSS 9.0 的 Django4Shell（CVE-2026-124827）",
+ "line": "這是 GeoDjango 柵格欄位的第三次修補，攻擊者可控制檔案路徑與內容而達成遠端程式碼執行",
+ "born_at": "2026-12-03T08:48:56+08:00",
+ "first_reported_at": "2026-12-02T21:30:23+08:00",
+ "updated_at": "2026-12-03T08:48:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Django"
+  ],
+  "keyword": [
+   "CVE-2026-124827",
+   "Django4Shell",
+   "GeoDjango",
+   "GDAL"
+  ]
+ },
+ "summary_html": "Django 維護者發布 6.1.4、6.0.11 與 5.2.20，修補七個安全漏洞，其中最嚴重的是 CVE-2026-124827（CVSS 9.0），由 Robusta Technology Group 的 Mohamed K. Fathy 命名為 Django4Shell。它是 CVE-2026-87890 的不完整修補，後者又是 8 月已處理的 CVE-2026-15307 的不完整修補；這條線都出在 GeoDjango（django.contrib.gis）的空間查詢柵格解析，前者是任意檔案寫入導致遠端程式碼執行、中間一個是以 GDAL VRT 酬載造成 SSRF。這次問題在於保護沒涵蓋 RasterField 賦值路徑，Fathy 說攻擊者可透過精心構造的 JSON 柵格內容控制目標路徑、檔案內容與檔名。10 月版本說明提醒，以位元組提供的柵格值須先包成 GDALRaster 才能用於空間查詢（此為向後不相容變更），並再次提醒所有不可信輸入都應先驗證。",
+ "dive_html": "只有用到 `django.contrib.gis` 且讓使用者上傳或提交柵格資料的網站才實際暴露，多數一般 Django 站台風險有限。重複三次修補都出在同一模組，說明該解析路徑的防護以補洞方式堆疊，升級後仍應從資料邊界驗證輸入，而不只靠框架更新。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Django 5.2、6.0、6.1 系列（修補版本前）；CVE-2026-124827，CVSS 9.0；使用 GeoDjango RasterField 且接受不可信輸入者；利用狀態為僅揭露（原文只說明可行性）。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 6.1.4、6.0.11 或 5.2.20；不可信的柵格輸入先驗證、以 GDALRaster 包裝。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "time": "2026-12-02T21:30:23+08:00",
+   "added_at": "2026-12-03T08:48:56+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
