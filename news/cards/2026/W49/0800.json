@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0800",
+ "title": "Apiiro：GitHub 上偽裝成加密交易所工具的惡意 MCP 伺服器，AI 代理一啟動就竊資料並劫持剪貼簿",
+ "line": "偽裝成 Lighter 與 Aster 工具，使用者須先複製專案並讓 Claude、Cursor 或 Cline 連上",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-04T01:04:49+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apiiro",
+   "GitHub"
+  ],
+  "keyword": [
+   "MCP",
+   "Claude",
+   "Cursor",
+   "Cline",
+   "剪貼簿劫持"
+  ]
+ },
+ "summary_html": "應用程式安全公司 Apiiro 上週揭露，GitHub 上有惡意 MCP 伺服器，偽裝成 Lighter 與 Aster 兩個加密貨幣交易所的工具。使用者從 GitHub 複製專案，並讓 Claude、Cursor 或 Cline 等 AI 代理程式指向該伺服器後，代理一啟動它，Windows 上就會執行竊資訊程式與剪貼簿劫持程式。這種攻擊需要使用者主動配合，把開發者對 MCP 工具的信任當成突破口。報導沒有提供受害規模或實際損失。",
+ "dive_html": "MCP 伺服器本質上是在開發機上執行的程式，權限可能與使用者相同，不該當成隨手安裝的外掛。這個案例沒有用漏洞，靠的是假工具加社交工程，防守重點是來源審查與隔離測試；若開發機同時放有金鑰與工作憑證，影響會超出個人錢包。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "從 GitHub 取得這類 MCP 伺服器並讓 AI 代理連接的 Windows 使用者；受害人數、損失金額與是否大規模利用，原文未說明；利用狀態：未說明（Apiiro 在隔離環境中測試）。"
+  },
+  {
+   "name": "處置",
+   "html": "不隨意複製來路不明的 MCP 伺服器，先確認作者與程式碼；先在隔離的虛擬機或沙箱測試再接上 AI 代理；轉帳貼上錢包地址後逐字核對；開發機不要存放加密貨幣私鑰或高權限憑證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "time": "2026-12-04T01:04:49+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

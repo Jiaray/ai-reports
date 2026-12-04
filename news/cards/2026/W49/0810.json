@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0810",
+ "title": "MiniMax 發表 M4：2.74 兆參數開放權重多模態模型，權重稍後釋出",
+ "line": "激活 660 億參數、百萬 token 上下文，技術報告強調可在華為昇騰 950DT 上高效推論",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-03T23:52:34+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax",
+   "華為",
+   "OpenRouter"
+  ],
+  "keyword": [
+   "MiniMax M4",
+   "MoE",
+   "開放權重"
+  ]
+ },
+ "summary_html": "MiniMax 在 GitHub 公布 MiniMax-M4：開放權重、原生多模態的混合專家（MoE）模型，總參數 2.74 兆、每個 token 激活 660 億參數，上下文長度 100 萬 token；官方說權重「即將釋出」。技術報告提出 MiniMax Sparse Attention 2（MSA2）與 MFlashKV，讓執行時的 KV 快取可直接卸載到 SSD 而不犧牲延遲；強化學習階段採「先擴展再收斂」，在多個叢集平行訓練領域專家模型，再用多教師同策略蒸餾（MOPD）合併成單一模型。評測方面，報告稱 M4 在長時程程式與代理任務上有競爭力，並說在昇騰 950DT 加速器上的吞吐量與延遲優於 GB300 上許多較小的開放權重模型。MiniMax 也宣布 M4 已上線 OpenRouter 並支援影片輸入。",
+ "dive_html": "對比結果是廠商自己的技術報告，尚缺獨立評測，且權重尚未釋出，無法驗證。較值得注意的是它把國產加速器的效率當成賣點，顯示中國模型商正把「少依賴 Nvidia」寫進產品敘事。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+   "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+   "time": "2026-12-04T07:54:13+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+   "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
+   "time": "2026-12-04T04:29:12+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "time": "2026-12-03T23:52:34+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "388 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50747624",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 388,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

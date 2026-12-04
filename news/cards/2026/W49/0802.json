@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0802",
+ "title": "ThreatDown：Lunex 竊密程式改用純腳本攻擊鏈鎖定歐洲旅宿業，並以假 Google 翻譯擴充套件長期遙控",
+ "line": "22MB JScript 起頭、五階段串接，C2 位址由以太坊智慧合約查詢",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-03T22:13:09+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "觀光",
+   "加密資產"
+  ],
+  "org": [
+   "ThreatDown",
+   "Ontinue",
+   "Sectigo"
+  ],
+  "keyword": [
+   "Lunex Stealer",
+   "JScript",
+   "瀏覽器擴充套件",
+   "以太坊智慧合約"
+  ]
+ },
+ "summary_html": "ThreatDown 研究指出，已知的 Lunex Stealer 換了新入侵途徑：不再透過先前以偽造 Cloudflare 驗證頁面誘使下載的 MSI 安裝檔，而是以純腳本攻擊鏈進入受害電腦，主要鎖定歐洲旅宿業。攻擊鏈從 22MB 的 JScript 開始（內容大多是垃圾註解，用來規避字串搜尋與掃描器的檔案大小限制），經具名管道交出 PowerShell 程式碼而不寫入磁碟，再串接載入器與自訂加密 DLL，最後把竊密酬載注入合法的 .NET 工具。惡意程式還會安裝偽裝成 Google 翻譯的瀏覽器擴充套件與原生訊息主機，即使主程式被刪除仍可接收指令，C2 位址則從以太坊智慧合約查詢。竊密程式會從七種 Chromium 系瀏覽器竊取密碼、Cookie、自動填入資料與付款卡資料，也會取走加密貨幣錢包、Telegram 資料與 FTP 用戶端設定。ThreatDown 認為魚叉式網路釣魚是合理的入侵方式，但沒有說已觀察到；Ontinue 另發現早於 MSI 階段的 Lunex 版本。",
+ "dive_html": "這次是攻擊者換入口而非換工具：防守者若只盯 MSI 檔，會漏掉腳本鏈。Sectigo 的 Soroko 提醒，在仍擷取輸入的瀏覽器裡重設密碼等於把新密碼交給攻擊者，所以清除程式後還要處理擴充套件與所有憑證。（ICSDA 觀點：偵測思路要從抓檔案轉向抓行為。）",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "主要鎖定歐洲旅宿業；原文未提供受害數量；ICSDA 評為中危、建議排程處理；利用狀態：已遭利用（活動進行中）。"
+  },
+  {
+   "name": "處置",
+   "html": "偵測重點放在行為而非檔案特徵：腳本主機啟動隱藏 PowerShell 視窗、本機應用程式資料夾出現短命執行檔；稽核並限制瀏覽器擴充套件安裝，特別是綁定原生訊息主機的新擴充套件；以群組原則限制 JScript 直接執行並啟用 PowerShell 記錄；疑似感染時先移除惡意擴充套件與原生主機，再在乾淨裝置重設所有密碼並撤銷登入工作階段。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Lunex竊密程式改走純腳本路線",
+   "url": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
+   "time": "2026-12-04T06:22:52+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "time": "2026-12-03T22:13:09+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

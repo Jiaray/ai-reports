@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0804",
+ "title": "SecurityWeek：威脅組織用公開 GitHub 儲存庫管理 GitDoor、GraphDoor 後門，提交歷史洩漏長達兩年的間諜指令",
+ "line": "攻擊目標遍及 23 個國家，據信與中國背景的網路間諜活動有關",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-04T06:22:52+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "SecurityWeek"
+  ],
+  "keyword": [
+   "GitDoor",
+   "GraphDoor",
+   "C2",
+   "提交歷史"
+  ]
+ },
+ "summary_html": "資安研究人員發現，一個威脅行為者利用公開的 GitHub 儲存庫管理植入程式，並在提交歷史中留下長達兩年的指揮與控制痕跡。該組織使用 GitDoor 與 GraphDoor 兩款後門程式，攻擊目標遍及 23 個國家。研究人員藉這些公開紀錄還原了攻擊者下達的間諜指令與行動軌跡，據信與中國背景的網路間諜活動有關。",
+ "dive_html": "攻擊者把合法開發平台當 C2，讓防守方難以靠網域封鎖偵測，但對版本控制歷史的疏忽反而讓研究人員得以回溯兩年的作業。（ICSDA 觀點：GraphDoor 的名稱暗示可能濫用 Microsoft Graph 等雲端 API。）可取得的細節不多，原文連結才有完整說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "23 個國家的目標；受害組織與數量原文未提供；ICSDA 評為中危、建議排程處理；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "監控對 GitHub 等平台的異常連線與下載、限制非必要存取、部署 EDR 偵測後門，並稽核雲端 API 權限與憑證（ICSDA 建議）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "GitHub歷史紀錄洩漏中國兩年間諜指令",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "time": "2026-12-04T06:22:52+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

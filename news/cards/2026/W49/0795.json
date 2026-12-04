@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0795",
+ "title": "英國 NCSC：確認有影響現行加密演算法的新發現，與 Anthropic 研究無關，但「沒有立即威脅」",
+ "line": "技術長 Ollie Whitehouse 說發現「新而且有效」，細節與受影響演算法不公開",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-03T23:15:00+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "GB",
+   "US"
+  ],
+  "event": [
+   "調查揭露",
+   "聲明評論"
+  ],
+  "org": [
+   "英國國家網路安全中心",
+   "美國國家安全局",
+   "Anthropic"
+  ],
+  "person": [
+   "Ollie Whitehouse"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "現行演算法"
+  ]
+ },
+ "summary_html": "英國國家網路安全中心（NCSC）12 月 3 日證實，有一項新發現威脅「目前使用中」的加密演算法，且與 Anthropic 本週公布、針對下一代密碼學的理論攻擊無關。NCSC 技術長 Ollie Whitehouse 對記者說，這項發現「和 Anthropic 週一發表的研究不在同一個層級」，但「發現是新的，而且是有效的」；他拒絕指出受影響的演算法，也不說是否涉及量子電腦，並表示消息是由美方夥伴透過機密管道通知，發現者與為何不公開細節「要問 NSA」。美國 NSA 與另外兩個機構曾聯合聲明這些進展「不構成立即且廣泛的威脅」，同時 NSA 另行要求最敏感網路的營運者立即加速轉換。Whitehouse 強調「沒有立即威脅」，預期犯罪者無法利用，風險仍屬「國家安全領域」，一般民眾不必擔心。",
+ "dive_html": "這是首次有非美國官方確認「現行演算法」另有問題，使 NSA 先前模糊的措辭有了旁證，也讓「只是 Anthropic 論文引發的誤會」這種說法站不住。但兩國都不公布演算法與是否涉及量子，企業無從判斷自己是否中招，只能依官方建議加速遷移並保留更換演算法的彈性。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "影響「現行使用」的某些演算法；原文未說明是哪些演算法，也未說明是否涉及量子電腦。"
+  },
+  {
+   "name": "處置",
+   "html": "NSA 要求最敏感的美國網路「立即加速」轉換到後量子密碼學；NCSC 稱一般民眾不必擔心。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "time": "2026-12-03T23:15:00+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+   "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+   "time": "2026-12-04T00:33:38+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

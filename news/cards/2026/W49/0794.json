@@ -1,0 +1,168 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0794",
+ "title": "《金融時報》《紐約時報》：NSA 加密警告源於 OpenAI、Anthropic 的新發現，並要求兩家公司暫停密碼學研究",
+ "line": "報導稱相關發現並未破解 RSA-2048，但顯示加密將比預期更早面臨 AI 的威脅",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-03T20:38:29+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露",
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "加密資產"
+  ],
+  "org": [
+   "美國國家安全局",
+   "OpenAI",
+   "Anthropic",
+   "Cloudflare"
+  ],
+  "person": [
+   "Matthew Prince"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "格密碼",
+   "RSA-2048"
+  ]
+ },
+ "summary_html": "據《金融時報》引述消息人士，促成美國國家安全局（NSA）加密警告的，是 OpenAI 與 Anthropic 的突破，而不是 Anthropic 已發表的論文；這些發現沒有破解 RSA-2048，但顯示加密技術會比預期更早受到 AI 威脅。《紐約時報》另引述消息人士報導，NSA 近期要求 OpenAI 與 Anthropic 暫停密碼學研究，後續工作限縮在與 NSA 密切協調的小團隊內。CNBC 的說明是，Anthropic 11 月底公開的內容顯示，新一代「格基」（lattice-based）密碼在理論上有弱點，可能被具備相當能力的量子電腦利用，但目前沒有公開可用的這類電腦；NSA 週三表示企業須優先轉換到後量子密碼學標準，科技大廠隨後發表聯合聲明。Cloudflare 執行長 Matthew Prince 在 X 上寫「不要忽視、不要低估」，Verge 則指出週末流傳的恐慌源自當時未發表的 Anthropic 研究，事後證明沒有那麼立即的災難。路透另報導，密碼學專家呼籲採取行動而非恐慌。",
+ "dive_html": "報導把兩個層次分開：Anthropic 論文談的是理論上的新一代演算法弱點，NSA 警告的卻是 AI 公司更早的一批發現，且 NSA 還要求暫停研究，這讓外界難以核對風險大小。目前的共識是沒有立即威脅，但政府介入研究本身會推高市場焦慮。後續可看 NSA 是否公布受影響的演算法，以及企業的遷移時程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "尚未有受害組織；市場層面，比特幣與加密貨幣一度因擔憂下跌。細節未公開，原文未說明受影響的演算法。"
+  },
+  {
+   "name": "處置",
+   "html": "NSA 要求組織加速遷移到後量子密碼學；技術界建議的做法是「加密敏捷性」，也就是同時具備多種安全策略（CNBC 引述）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Techmeme",
+   "title": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic's published papers, prompted the NSA's encryption alert; the findings did not compromise RSA-2048 (Financial Times)",
+   "url": "https://www.techmeme.com/261203/p58#a261203p58",
+   "time": "2026-12-04T04:35:01+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency (New York Times)",
+   "url": "https://www.techmeme.com/261203/p57#a261203p57",
+   "time": "2026-12-04T03:50:01+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Financial Times",
+   "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+   "time": "2026-12-04T08:15:31+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "CNBC",
+   "title": "Tech companies give markets a scare about encryption. What investors need to know",
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "time": "2026-12-03T22:13:57+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "'Don't panic': Cryptography experts urge action, not alarm, over AI warnings",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE5Dd0ROVUp2d1FtdDR0R1R1TUN5TWlLcDFUS1FsdEZvbFlxRlpZZERPamk2UzVraDNqcWpFanc3LVo0ekxmZ2FpdS03aUd0UDQ4LTQ2UGJaUTB2eTBLc2ZnTWNzSERzR2gxYnE5c3NQdExfdVUtS3RRemVTcnQ2azBZQUpDVWhZczNqdmQ0b2E1WXh2MnVJdGI1NDJrVVFlVzdQS0ZHWklvdDhwTzU1eThQQVNXUVFB?oc=5",
+   "time": "2026-12-03T20:38:29+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "The Verge",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "time": "2026-12-04T07:24:01+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "time": "2026-12-04T07:47:56+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 10,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

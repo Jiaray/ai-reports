@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0797",
+ "title": "CODESYS Control 重大漏洞：免密碼即可接管工控控制器，26 款產品受影響、僅 13 款有修正版",
+ "line": "只要能連到控制器的線上服務介面就能執行程式碼，CVE 編號原文未提供",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-04T01:43:10+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "機械與工業製造",
+   "能源與公用事業"
+  ],
+  "org": [
+   "CODESYS"
+  ],
+  "keyword": [
+   "CODESYS Control",
+   "PLC",
+   "遠端程式碼執行"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，工控 PLC 常用的執行環境軟體 CODESYS Control 被發現有重大漏洞，攻擊者不需要密碼、也不需要使用者操作，就能在控制器上執行程式碼；唯一條件是能連到用來編程與管理控制器的線上服務介面。受影響產品共 26 項，其中 13 項已有修正版本，其餘仍待處理。一旦取得程式碼執行能力即等於接管控制器。報導未提供 CVE 編號、漏洞具體類型、是否已被實際攻擊，也沒有列出受影響的廠牌與版本。",
+ "dive_html": "CODESYS 是多家 PLC 廠牌共用的元件，上游出事會連帶影響一批下游產品，且各廠修補速度不一。因為攻擊前提是網路可達，現場最先要做的是確認哪些控制器的服務介面能被誰連到；修補通常要配合停機窗口，所以先限制存取再排程更新較務實。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "CODESYS Control（多家製造商 PLC 使用的執行環境）；26 項產品受影響；免驗證、免互動的遠端程式碼執行；CVE 編號原文未提供；嚴重度與利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "26 項產品中 13 項已有修正版本，請依廠商公告更新；尚無修正者限制控制器線上服務介面的網路可達性，只允許管理工作站與必要網段連入，不要暴露在網際網路，並監控對管理介面的異常連線。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "time": "2026-12-04T01:43:10+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

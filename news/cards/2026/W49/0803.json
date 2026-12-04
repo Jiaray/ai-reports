@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0803",
+ "title": "全錄英國印表機標籤上的 QR Code 指向過期網域，被他人註冊後導向成人內容，全錄啟動換標",
+ "line": "全錄稱並非公司系統或帳號遭入侵，舊網域承襲自 2020 年收購的 Arena Group",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-04T06:22:52+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "全錄",
+   "Arena Group"
+  ],
+  "keyword": [
+   "QR Code",
+   "網域接管",
+   "過期網域"
+  ]
+ },
+ "summary_html": "全錄（Xerox）部分英國印表機的服務標籤印有 QR Code，指向原屬 Arena Group 的舊網域 arenagroupservice[.]net。全錄 2020 年買下 Arena Group 後，仍把該網域當作客戶服務入口；網域後來未續約而失效，10 月 12 日被他人重新註冊，現在掃描 QR Code 會看到簡體中文成人內容。全錄證實此事並啟動換標計畫，要求客戶停用舊 QR Code，同時強調公司系統與帳號沒有被入侵。報導沒有提到資料外洩、惡意程式或金錢損失。",
+ "dive_html": "這是併購後遺留資產的典型漏洞：實體標籤無法像網頁一樣遠端改連結，只能逐台更換。這次只出現成人內容，但掌控網域的人也可能改放釣魚頁或惡意下載，風險等級完全不同。（ICSDA 觀點：網域、短網址與 QR Code 也屬資產，併購後最容易漏掉。）",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "英國部分全錄印表機服務標籤（讀者提到可能包括學校使用的設備）；確切設備數量原文未公布；ICSDA 評為低危、建議排程處理；非軟體漏洞，是網域過期被重新註冊。"
+  },
+  {
+   "name": "處置",
+   "html": "全錄已啟動更換標籤計畫，要求客戶停用舊 QR Code，改循標準服務管道取得支援；自身應盤點印在設備上的網域與連結並開啟自動續約與到期提醒。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "全錄QR Code直通成人網站",
+   "url": "https://www.ithome.com.tw/news/181003",
+   "time": "2026-12-04T06:22:52+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

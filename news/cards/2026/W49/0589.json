@@ -5,8 +5,8 @@
  "line": "鴻海 12 月 2 日晚間公告已完成受害伺服器防護與漏洞修補，稱財務與業務不受影響",
  "born_at": "2026-12-02T20:46:45+08:00",
  "first_reported_at": "2026-12-02T18:46:19+08:00",
- "updated_at": "2026-12-03T14:30:58+08:00",
- "version": 2,
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -158,6 +158,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+   "time": "2026-12-03T22:01:00+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "鴻海伺服器遭駭，駭客開價1500萬美元",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "time": "2026-12-04T06:22:52+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
  "log": [
@@ -168,12 +192,20 @@
    "html": "據 IT 之家 12 月 3 日引述 Bleeping Computer 報導，WhiteArmor 聲稱竊得<strong>逾 3 萬份檔案</strong>，內容包括員工招募紀錄、<strong>中國居民身分證號碼</strong>、供應商資料與工廠門禁紀錄，並要求鴻海支付價值 <strong>1,500 萬美元的比特幣贖金</strong>，威脅 <strong>12 月 19 日</strong>公開這些資料。鴻海回應網路安全團隊已控制受影響的伺服器並修補漏洞，IT 系統正常運作，財務與營運沒有實質影響；鴻海承認部分資料已出現在暗網，但沒有證實被竊檔案的數量與性質。發言人表示團隊會持續徹查並強化防護。",
    "update": "勒索組織 WhiteArmor 向鴻海索討 1,500 萬美元比特幣贖金，揚言 12 月 19 日公開逾 3 萬份檔案；鴻海承認部分資料已現身暗網",
    "refocus": false
+  },
+  {
+   "at": "2026-12-04T08:50:13+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Register 報導補充 WhiteArmor 在暗網外洩網站的列表內容：該組織最早在 11 月 29 日把鴻海列入名單，聲稱取得 205,512 筆求職者紀錄（含中國國民身分證號），以及 1,546 名員工的姓名、身分證號、電話與職稱，另有供應商紀錄、工廠門禁紀錄與員工車輛紀錄。鴻海在證交所重大訊息中說，已確保受影響伺服器安全並修補相關漏洞，但沒有說明攻擊者實際取得了什麼；Register 指出這些說法仍來自勒索組織自己的列表。",
+   "update": "勒索組織聲稱取得鴻海 205,512 筆求職者紀錄與 1,546 名員工個資，鴻海未說明實際外洩內容",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 8,
-  "regions": 3,
-  "media_weight": 10,
+  "outlets": 10,
+  "regions": 4,
+  "media_weight": 12,
   "community": {
    "hn": 0,
    "ptt": 0,

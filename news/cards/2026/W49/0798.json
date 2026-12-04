@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0798",
+ "title": "JetBrains 修補 TeamCity On-Premises 重大認證繞過 CVE-2026-136858，攻擊者可冒充建置代理人竊取機密",
+ "line": "不需帳號，能連到伺服器的 HTTP(S) 即可利用，可攔截建置並竄改成果",
+ "born_at": "2026-12-04T08:50:13+08:00",
+ "first_reported_at": "2026-12-03T22:44:24+08:00",
+ "updated_at": "2026-12-04T08:50:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "JetBrains"
+  ],
+  "keyword": [
+   "TeamCity",
+   "CVE-2026-136858",
+   "CI/CD",
+   "認證繞過"
+  ]
+ },
+ "summary_html": "Help Net Security 報導，JetBrains 週三修補了 TeamCity On-Premises 的一個重大認證繞過漏洞 CVE-2026-136858。攻擊者只要能透過 HTTP(S) 連到 TeamCity 伺服器、不需要任何使用者帳號，就能冒充合法的建置代理人（build agent）。JetBrains 警告，成功利用可「取代合法代理人並攔截指派給它的建置」，進而暴露傳給代理人的憑證與其他機密，並竄改建置結果與產出物。TeamCity 是 JetBrains 的 CI/CD 伺服器；伺服器指派工作給代理人時，常會附上部署金鑰、雲端權杖與套件庫密碼，所以被冒充的代理人是很有價值的目標。JetBrains 未說明漏洞的根本原因。",
+ "dive_html": "風險在於供應鏈：能拿到建置機密、又能改建置產出物，就有機會把惡意內容送進正式版本。使用自架 TeamCity 的團隊應確認版本並更新，同時檢查近期建置紀錄與憑證是否有異常；本文沒有交代是否已有攻擊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "TeamCity On-Premises（自架版）；CVE-2026-136858；重大認證繞過；JetBrains 未公布根本原因與 CVSS 分數；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "JetBrains 已修補；受影響與修正版本請依 JetBrains 公告確認（原文所見內容未列版本）；自架 TeamCity 的伺服器避免對不受信任網路開放。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+   "time": "2026-12-03T22:44:24+08:00",
+   "added_at": "2026-12-04T08:50:13+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
