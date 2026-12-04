@@ -541,11 +541,13 @@
     "2026-W48-0010"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.46；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-04T08:50:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T08:54:09+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是 11 月 29 日至 30 日的強風特報，與 12 月 4 日的特報是不同時段的示警"
   },
   {
    "id": "E35",
@@ -555,11 +557,13 @@
     "2026-W49-0699"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.62；相同的機構人物：中央氣象署、國家災害防救科技中心；一句話也相近（0.56））",
    "proposed": {},
    "found_at": "2026-12-04T08:50:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T08:54:09+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是氣象署針對 12 月 4 日桃園、屏東、澎湖強風黃色燈號的同一份特報"
   },
   {
    "id": "E36",
@@ -569,11 +573,13 @@
     "2026-W49-0764"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.41；相同的機構人物：台積電、行政院）",
    "proposed": {},
    "found_at": "2026-12-04T08:50:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T08:54:09+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是行政院核定龍潭科學園區三期擴建計畫同一件事"
   },
   {
    "id": "E37",
@@ -583,11 +589,13 @@
     "2026-W49-0748"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.69；一句話也相近（0.41））",
    "proposed": {},
    "found_at": "2026-12-04T08:50:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T08:54:09+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是南亞科 11 月營收 473.28 億元同一件事"
   },
   {
    "id": "E38",
@@ -596,13 +604,15 @@
     "2026-W49-0080"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.05）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-04T08:50:13+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T08:54:09+08:00",
+   "resolved_by": "model",
+   "resolution": "補充講立委補選的參選戶籍資格，與原卡的立委補選屬同一件事"
   }
  ]
 }
