@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0925",
+ "title": "Veeam Service Provider Console 兩個重大漏洞遭利用，加拿大網安中心籲升級至 9.3.0.35057",
+ "line": "8 月已修補的 CVE-2026-58072、CVE-2026-58073 被加拿大網安中心指出已在實際攻擊中遭利用",
+ "born_at": "2026-12-04T20:43:49+08:00",
+ "first_reported_at": "2026-12-04T18:50:25+08:00",
+ "updated_at": "2026-12-04T20:43:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "CA"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Veeam",
+   "加拿大網路安全中心"
+  ],
+  "keyword": [
+   "CVE-2026-58072",
+   "CVE-2026-58073",
+   "Veeam Service Provider Console"
+  ]
+ },
+ "summary_html": "加拿大網路安全中心（Canadian Centre for Cyber Security）本週警告，Veeam 在 8 月修補的兩個重大漏洞 CVE-2026-58072 與 CVE-2026-58073 已有人在實際攻擊中利用。兩者位於 Veeam Service Provider Console，這是託管服務供應商（MSP）用來集中管理 Veeam 備份與災難復原的 Windows 平台。第一個漏洞讓低權限攻擊者可在管理伺服器上寫入任意檔案並取得遠端程式碼執行；第二個讓未經驗證的攻擊者冒充受管代理程式並取得其憑證。Veeam 表示受影響的是 9.2.1.33875 及更早的第 9 版，建議升級到 9.3.0.35057。Veeam 的 8 月公告目前尚未標註遭利用；加拿大網安中心引述公開來源報導指出兩者已被利用。報導並提到，勒索軟體集團過去常鎖定 Veeam 備份伺服器，以便竊取資料並刪除備份阻止還原。",
+ "dive_html": "備份管理平台一旦被拿下，攻擊者可同時取得憑證並破壞還原能力，所以即使 8 月已有修補，仍沒升級的 MSP 與自管 Veeam 的團隊風險最高。「遭利用」目前出自加拿大網安中心引述的公開報導，廠商公告尚未確認，判斷時應把它當成需立即處置的訊號而非定論。使用 Service Provider Console 的團隊應先確認版本並升到 9.3.0.35057，再檢查管理伺服器上的異常檔案與代理程式憑證是否需要輪替。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Veeam Service Provider Console 9.2.1.33875 及所有更早的第 9 版；CVE-2026-58072（低權限者可寫入任意檔案並遠端執行程式碼）、CVE-2026-58073（未驗證者可冒充受管代理程式取得憑證）；嚴重度為重大（原文未提供 CVSS 分數）；利用狀態：已遭利用（出自加拿大網安中心）。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 9.3.0.35057。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "time": "2026-12-04T18:50:25+08:00",
+   "added_at": "2026-12-04T20:43:49+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
