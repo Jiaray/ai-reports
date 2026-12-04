@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0858",
+ "title": "Cato 揭露 Microsoft 365 Copilot「ReLeak」三種零點擊資料外洩手法，微軟已分別於 9 月與 11 月修補",
+ "line": "攻擊者只要寄一封含惡意指令的郵件，Copilot 日後回答一般問題時就可能外傳使用者有權存取的機密",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T11:00:00+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cato Networks",
+   "微軟"
+  ],
+  "keyword": [
+   "ReLeak",
+   "Copilot",
+   "提示注入",
+   "XPIA"
+  ]
+ },
+ "summary_html": "資安廠商 Cato Networks 研究團隊揭露統稱 ReLeak 的三種 Microsoft 365 Copilot 零點擊資料外洩手法。攻擊者只需寄出含惡意指令的電子郵件，使用者日後向 Copilot 提出一般問題時，Copilot 在蒐集回覆資訊的過程中可能讀到該郵件，被其中指令誘導去讀取使用者有權存取的企業機密，並在使用者未開信、未點連結、未核准額外權限下傳出資料。三種途徑分別是：把機密嵌入回覆的圖片網址，經 Bing 轉送到攻擊者伺服器；把含機密的外部連結寫進 Copilot 產生、存在 OneDrive 或 SharePoint 的檔案，由微軟背景服務自動存取，研究人員觀察到請求可能在對話結束後 1 至 8 分鐘發出；以及誘使 Copilot 程式碼解譯器執行程式，直接向外部伺服器傳資料，繞過禁止對外連線的沙箱限制。三種手法都能繞過 XPIA 防護，Cato 7 月 29 日至 8 月 20 日向微軟通報，微軟分別於 9 月 17 日、11 月 11 日與 15 日修補；Cato 未發現實際遭利用。",
+ "dive_html": "零點擊的重點是觸發條件落在「使用者之後的正常提問」，傳統郵件過濾與使用者警覺都難以防範，風險來自代理擁有的資料存取範圍。對導入 Copilot 的團隊，修補已由微軟端完成，但仍值得檢視 Copilot 可存取的資料權限與外部連結／圖片的出站控管，因為同類問題多來自代理「讀不可信內容後執行指令」的設計共通點。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Microsoft 365 Copilot；三種零點擊外洩手法統稱 ReLeak，可繞過 Copilot 的跨提示注入攻擊（XPIA）防護；CVE 與 CVSS 原文未提供；利用狀態：僅揭露（Cato 未發現實際遭利用）。"
+  },
+  {
+   "name": "處置",
+   "html": "微軟已於 9 月 17 日、11 月 11 日與 15 日分別發布修補措施；用戶端是否需動作原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
+   "url": "https://www.ithome.com.tw/news/181016",
+   "time": "2026-12-04T11:00:00+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

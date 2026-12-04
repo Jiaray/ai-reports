@@ -1,0 +1,125 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0856",
+ "title": "DoorDash 通報資料外洩：攻擊者用自動化 AI 工具利用漏洞，姓名、電郵、電話與送餐地址外洩",
+ "line": "駭客 10 月 22 日至 11 月 25 日探測系統，密碼、完整銀行帳號與支付卡資料未外洩",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T07:11:23+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CA",
+   "AU",
+   "NZ"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台",
+   "零售與消費"
+  ],
+  "org": [
+   "DoorDash"
+  ],
+  "keyword": [
+   "AI 輔助攻擊",
+   "資料外洩",
+   "DoorDash"
+  ]
+ },
+ "summary_html": "DoorDash 向受影響用戶發出資料外洩通知，BleepingComputer、CBC 與 Bloomberg、Reuters 都有報導。DoorDash 說，11 月發現未經授權的活動後立即展開調查、切斷攻擊者存取並修補受影響系統；調查認定攻擊者在 2026 年 10 月 22 日至 11 月 25 日間探測其系統漏洞，但沒有說明攻擊者何時首次進入、停留多久。DoorDash 在網站資安事件 FAQ 中證實，攻擊者以自動化 AI 工具利用一個漏洞進入系統。外洩的多半是聯絡資訊，包括姓名、電子郵件、電話、送餐地址與投遞位置；少數外送員（Dashers）還可能包括已完成或被指派的配送數、第一次配送日期與部分推薦獎金金額。DoorDash 說密碼、完整銀行帳戶資訊、支付卡資料沒有外洩，外送員的政府核發證件號碼與駕照資料也未被存取。發言人表示，AI 正在改變攻擊與防禦的方式，公司將與外部專家、執法機關合作強化防護。",
+ "dive_html": "這起事件的特點是廠商直接點名「自動化 AI 工具」被用來利用漏洞，與近期多起 AI 輔助入侵通報（英國 DWP、加拿大政府等）屬同一趨勢。對台灣團隊的啟示在於探測到發動的時間被壓縮：DoorDash 的探測期近五週卻到 11 月才被發現，凸顯偵測落差。外洩的地址與電話適合被拿來做釣魚與社交工程，若有使用 DoorDash 的海外業務或員工，宜提醒留意針對性詐騙；公司並未公布漏洞類型，無法判斷是否影響他家系統。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "DoorDash 在美國、加拿大、澳洲與紐西蘭的用戶；多數外洩資料為姓名、電郵、電話、送餐地址與投遞位置，少數外送員另含完成或指派的配送數、首次配送日期與部分推薦獎金金額；利用狀態：已遭利用（漏洞細節與 CVE 原文未提供）。"
+  },
+  {
+   "name": "處置",
+   "html": "DoorDash 稱已切斷攻擊者存取並修補受影響系統、通知受影響用戶、聯絡執法機關並聘請獨立資安公司協助；用戶端建議原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "time": "2026-12-04T09:08:48+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach",
+   "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+   "time": "2026-12-04T07:41:06+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50754137",
+   "family": "CBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+   "url": "https://www.techmeme.com/261203/p69#a261203p69",
+   "time": "2026-12-04T11:10:01+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "DoorDash says AI-powered attack exposed user contact information",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
+   "time": "2026-12-04T07:11:23+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 6,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

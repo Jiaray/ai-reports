@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0860",
+ "title": "IBM 修補 AIX 與 VIOS 共 20 個漏洞，兩個 CVSS 9.8 的遠端攻擊漏洞可執行程式碼或指令",
+ "line": "CVE-2026-119106 與 CVE-2026-121835 毋須先取得權限，NFS 漏洞修補後須重新開機",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T11:00:00+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "IBM"
+  ],
+  "keyword": [
+   "AIX",
+   "VIOS",
+   "CVE-2026-119106",
+   "CVE-2026-121835"
+  ]
+ },
+ "summary_html": "IBM 11 月 30 日發布公告，修補 AIX 作業系統與 PowerVM Virtual I/O Server（VIOS）共 20 個漏洞，影響 AIX 7.2、7.3 與 VIOS 4.1。最嚴重的兩個漏洞 CVE-2026-119106 與 CVE-2026-121835，CVSS 3.1 評分都是 9.8，均可從遠端攻擊，無須先取得系統權限，也不需要使用者互動。前者源自 NFS 用戶端元件的堆積緩衝區溢位，遠端攻擊者可能藉此執行任意程式碼；後者是網路安裝管理元件 NIM 未正確處理作業系統指令中的特殊字元，可能讓攻擊者遠端執行任意指令。其餘漏洞涉及權限提升、驗證繞過與拒絕服務。",
+ "dive_html": "AIX 多用於銀行、製造等核心系統，攻擊面主要在 NFS 與 NIM 這類內網服務，風險取決於這些服務是否暴露在不可信網段。團隊的處置先後：先盤點是否有 AIX 7.2／7.3 與 VIOS 4.1、NFS 用戶端與 NIM 是否啟用，再排需重開機的修補時段；原文沒有利用狀態，不宜視為已遭攻擊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "IBM AIX 7.2、7.3 與 PowerVM Virtual I/O Server（VIOS）4.1；CVE-2026-119106（NFS 用戶端元件堆積緩衝區溢位，CVSS 3.1 為 9.8）與 CVE-2026-121835（網路安裝管理元件 NIM 未妥善處理特殊字元，CVSS 3.1 為 9.8），均可遠端攻擊、無須權限與使用者互動；其餘 18 個涉及權限提升、驗證繞過與拒絕服務；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "IBM 11 月 30 日發布公告，管理者須依系統版本與檔案集（Fileset）選用適用修補程式；NFS 漏洞修補後需重新啟動系統。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
+   "url": "https://www.ithome.com.tw/news/181012",
+   "time": "2026-12-04T11:00:00+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

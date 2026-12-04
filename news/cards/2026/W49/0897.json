@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0897",
+ "title": "Cocos 論壇：外掛 ccc-skeleton-viewer-v3 與 Cocos 4.0.0-beta.2 API 不相容，拖垮編輯器初始化",
+ "line": "使用者以 PinK 發現 Agent 工具報「upstream unreachable」，追到外掛呼叫不存在的 Editor.I18n.getLanguage",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-03T21:40:39+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos 4.0.0-beta.2",
+   "ccc-skeleton-viewer-v3",
+   "PinK",
+   "外掛相容性"
+  ]
+ },
+ "summary_html": "Cocos 中文社區用戶 getian 12 月 3 日發文，說使用 PinK 時發現第三方外掛 ccc-skeleton-viewer-v3 與當前 Cocos 4.0.0-beta.2 的 API 不相容：編輯器啟動階段拋出 `Editor.I18n.getLanguage is not a function`，異常穿透 SUD.pink-scene-editor 的 loadExtensionMain，一路冒泡到 cocosHost.pink.js 的 Promise.all（index 2），Promise.all 只要有一個 reject 整段初始化就中斷，後續能力（含 Agent 工具橋接）沒有完成裝配，也是工具呼叫報「upstream unreachable」的最可能原因。日誌顯示後續出現「skip preview routes for &#x27;ccc-skeleton-viewer&#x27;」，建置與預覽任務卡在「Init bundle root assets」0%，從 23:44 到 23:47 每 3 秒刷新一次仍在執行。發文者結論是一個外掛的 API 不相容，拖垮宿主初始化與建置任務兩條鏈路。截至素材抓取時尚無回覆。",
+ "dive_html": "這是 Cocos 4.0 beta 階段典型的外掛 API 破壞性變更風險：第三方外掛的未捕捉例外會讓整個宿主初始化中斷，錯誤訊息（upstream unreachable）卻指向別處，容易誤判。採用 4.0 beta 試驗的團隊建議先停用非必要外掛、逐一排查；結論來自單一使用者的日誌分析，官方尚未回覆確認。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "你的 ccc-skeleton-viewer-v3 插件与当前 Cocos 4.0.0-beta.2 的 API 不兼容",
+   "url": "https://forum.cocos.org/t/topic/178339",
+   "time": "2026-12-03T21:40:39+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "113 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

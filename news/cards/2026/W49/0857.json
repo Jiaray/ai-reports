@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0857",
+ "title": "Accenture 傳資料外洩：勒索組織 INC Ransom 聲稱竊得 35 GB，限期 12 月 23 日公開",
+ "line": "Accenture 稱事故僅影響單一客戶的服務交付環境，未連接其系統與其他客戶",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T12:00:00+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Accenture",
+   "INC Ransom",
+   "Black X"
+  ],
+  "keyword": [
+   "勒索軟體",
+   "資料外洩",
+   "承包商資料"
+  ]
+ },
+ "summary_html": "據 BreachNews 等資安媒體報導，勒索軟體組織 INC Ransom 12 月 1 日把 IT 服務與顧問公司 Accenture 列上資料外洩網站，聲稱握有 35 GB 內部資料，包含該公司作為承包商的檔案，並公布超過 20 份文件取信買家，威脅若 Accenture 不理會將在 12 月 23 日公開。由於這個資料量與駭客團體 888 今年 7 月的說法一致，也有人懷疑是已外流資料被轉售。Accenture 發言人說已掌握駭客說法並展開調查，初步認為影響範圍為單一環境；12 月 3 日進一步說明，事故影響單一客戶的服務交付環境，該環境未連接 Accenture 的系統、網路，也不支援其他客戶的環境。Accenture 未公布客戶身分，SecurityWeek 依駭客公布的截圖推測可能是麻州一家經營健康保險市場的州政府機構。另有團體 Black X 11 月 30 日聲稱竊得約 382 份與外國員工有關的移民文件，目前沒有資訊證明兩起事故有關。",
+ "dive_html": "Accenture 的說法（單一客戶環境、與公司網路隔離）與駭客的「內部資料」說法落差很大，在文件真偽與資料來源未被獨立驗證前，不宜把它視為 Accenture 自身網路遭攻破。對供應鏈的實務提醒是：承包商交付環境的資料外洩，風險會落在委託的客戶端，台灣企業若把專案環境委外，要確認隔離與資料留存條款。12 月 23 日的公布期限是下一個觀察點。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Accenture 的單一客戶服務交付環境（Accenture 說法）；駭客聲稱竊得 35 GB 內部資料，含作為承包商的檔案，並公布 20 多份文件佐證；真實性未獨立確認。"
+  },
+  {
+   "name": "處置",
+   "html": "Accenture 表示正與客戶調查；駭客要脅若不理會將於 12 月 23 日公開資料；用戶端處置原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
+   "url": "https://www.ithome.com.tw/news/181019",
+   "time": "2026-12-04T12:00:00+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

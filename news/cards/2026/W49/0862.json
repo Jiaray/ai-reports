@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0862",
+ "title": "澳洲 Monash IVF 通報資料外洩：患者健康與治療資訊、財務細節與政府識別碼可能外洩，股價一度跌 5%",
+ "line": "駭客先以社交工程進入 IT 環境，另利用網站漏洞；儲存的胚胎、卵子與精子不受影響",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T08:45:00+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "Monash IVF"
+  ],
+  "person": [
+   "Victoria Atkinson"
+  ],
+  "keyword": [
+   "資料外洩",
+   "社交工程",
+   "網站漏洞",
+   "醫療資料"
+  ]
+ },
+ "summary_html": "澳洲試管嬰兒業者 Monash IVF 12 月 4 日說，一起資料外洩事件暴露了部分人的敏感健康與治療資訊，並可能涉及銀行帳戶與其他財務細節，也可能包含姓名、聯絡方式、出生日期與政府識別碼。公司說，未經授權的存取是經由其 IT 環境中一次成功的社交工程，以及另一條經網站漏洞的途徑取得；儲存的胚胎、卵子與精子未受影響，調查仍在進行。執行長 Victoria Atkinson 說優先事項是找出受影響者並提供支援，公司尚未發現資料被公布，也沒有公布受影響人數。據《海峽時報》（路透），這是該公司繼 2025 年兩起胚胎移植失誤後的又一挫折，股價在盤初跌 5% 至 0.570 澳元，是一週多來最低，隨後暫停交易等待公告。分析師 Hebe Chen 說，對一個以信任為最重要無形資產的事業，接連的營運挫折可能把財報復甦難題擴大為更廣泛的市場信心危機。",
+ "dive_html": "兩條入侵路徑（社交工程加網站漏洞）都是常見手法，風險在於醫療與政府識別碼的組合，外洩後被用於身分冒用與勒索的價值較高。受影響人數與資料是否已被取得尚不明，後續值得觀察通報規模與澳洲隱私監管機關的反應。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Monash IVF（澳洲大型生殖醫療業者）的患者；健康與治療資訊、銀行帳戶與其他財務細節，以及姓名、聯絡方式、出生日期與政府識別碼可能外洩；受影響人數未公布；利用狀態：已遭利用（公司稱經由成功的社交工程與另一個網站漏洞存取）。"
+  },
+  {
+   "name": "處置",
+   "html": "公司正調查，優先釐清受影響對象並提供支援；尚未發現資料被公開；用戶端建議原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Straits Times Asia",
+   "title": "Australia’s Monash IVF says cyberattack exposed sensitive patient information",
+   "url": "https://www.straitstimes.com/asia/australianz/australias-monash-ivf-says-cyberattack-exposed-sensitive-patient-information",
+   "time": "2026-12-04T08:45:00+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

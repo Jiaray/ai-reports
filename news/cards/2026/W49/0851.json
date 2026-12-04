@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0851",
+ "title": "OpenRouter 以 30 天真實用量排名 CLI 編碼代理：Claude Code 居專用編碼代理之首、占 22.3%",
+ "line": "同樣在 Claude Code 會話中，把 Claude Opus 5.5 換成 GPT-6 Luna，費用中位數降到約 1/55",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenRouter",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "編碼代理",
+   "Claude Code",
+   "Hermes Agent",
+   "token 用量"
+  ]
+ },
+ "summary_html": "OpenRouter 依 2026 年 10 月 4 日至 11 月 2 日的 token 用量，排名其平台上的 CLI 編碼代理，並比較各代理在相同模型下單次會話費用中位數；排名衡量的是採用情況與成本，而非代理所寫程式碼的品質。Claude Code 消耗 44.69 兆 token、占全部 CLI 代理 token 的 22.3%，較前 30 天成長 74%，是使用量最大的專用編碼代理；通用代理 Hermes Agent 以 52.54 兆 token 總量最高，兩者合計占約 200 兆 token 的 48.6%。其後依序為 Kilo Code（23.59T）、pi（16.58T）、Codex（13.20T）、Cline（11.13T，-37%）、omp、OpenHands。在 10 至 49 輪的 Claude Code 會話中，從 Claude Opus 5.5 換成 GPT-6 Luna，費用中位數從 1.331 美元降到 0.024 美元，約為原來的 1/55；在相同模型下，另外三個公布費用的代理，中位數是 Claude Code 的 0.90 至 1.26 倍。OpenRouter 的結論是想降低編碼會話成本，換模型的效果遠大於換代理。",
+ "dive_html": "數據來自 OpenRouter 自家平台，樣本偏向會透過 OpenRouter 路由模型的開發者，不等於整體市場占比。最有用的是成本結論：模型選擇主導費用，代理框架的差異在 1 成上下，這提醒團隊把成本優化放在模型路由與任務分級，而不是追逐代理框架；但費用低不代表品質相同，GPT-6 Luna 在同樣任務的成功率文章沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+   "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

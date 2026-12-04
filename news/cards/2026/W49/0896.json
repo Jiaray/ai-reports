@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0896",
+ "title": "PinK 0.0.2.3 Beta 發布：Chat 可操控編輯器預覽、批次節點操作，並含多項相容性變更",
+ "line": "Cocos 官方 AI 工具 PinK 新增預覽操控、cc.d.ts API 查詢，Agent 工具須遷移到批量介面",
+ "born_at": "2026-12-04T12:51:26+08:00",
+ "first_reported_at": "2026-12-03T21:49:26+08:00",
+ "updated_at": "2026-12-04T12:51:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos",
+   "SUD"
+  ],
+  "keyword": [
+   "PinK",
+   "Cocos 4.0",
+   "Agent",
+   "批量介面"
+  ]
+ },
+ "summary_html": "Cocos 中文社區 12 月 3 日（論壇貼文，發文者 wanlai_sud）發布 PinK 0.0.2.3 Beta 更新，官方註明為 Beta，可能有已知或未知問題。新功能包括：Chat 可啟動、重啟與操控編輯器內預覽（按鍵、點擊、等待、截圖並讀取截圖間的警告與錯誤，重啟可讀取未存檔的場景修改）；Assets 與 Hierarchy 新增祖先吸頂導覽；Agent 可從當前引擎的 cc.d.ts 查詢 Cocos API 宣告、多載與繼承來源；Chat 自動附帶活動 Scene 或 Prefab；支援批量查詢與批量建立、修改、刪除節點與元件（每批最多 50 項、只需確認一次）、批量查詢資源引用並於寫入屬性時驗證。cocos4 方面新增粒子力場與粒子法線貼圖、螢幕常亮控制介面與 CUSTOM 資源駐留類型，並恢復 Spine 等第三方模組以外掛形式接入的能力，優化粒子拖尾渲染。相容性變更有三項：Engine SDK 的選擇與準備從 CLI 發布流程拆分；場景執行階段升級到協定 3，須搭配 Scene Editor 0.0.7 與配套 PinK 載入器；直接呼叫 Agent 工具的整合須把舊的單項節點、元件查詢與修改介面遷移到批量介面（單項也須傳單元素陣列）。另修復 Cocos SDK 4.0.0-beta.0 至 beta.2 舊工程開啟場景時啟動失敗的問題。",
+ "dive_html": "對用 PinK 串接 MCP／Agent 的團隊，最需要處理的是批量介面遷移與場景執行階段協定 3 的版本搭配，否則舊整合會直接壞；Beta 版本不建議套用在正在交付的專案。Cocos 4.0 仍在 beta，粒子與 Spine 外掛能力恢復屬路線圖進展，不代表可用於正式專案。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "PinK 0.0.2.3 Beta版本发布",
+   "url": "https://forum.cocos.org/t/topic/178340",
+   "time": "2026-12-03T21:49:26+08:00",
+   "added_at": "2026-12-04T12:51:26+08:00",
+   "heat_raw": "256 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
