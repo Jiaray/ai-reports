@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0919",
+ "title": "Linux Netfilter 連線追蹤漏洞 CVE-2026-139281 影響約 21 年的核心版本，特製 IPv6 封包可繞過防火牆",
+ "line": "Linux 核心團隊評 CVSS 9.1，各發行版對嚴重度的認定不一",
+ "born_at": "2026-12-04T16:43:07+08:00",
+ "first_reported_at": "2026-12-04T12:00:00+08:00",
+ "updated_at": "2026-12-04T16:43:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "org": [
+   "Linux 核心",
+   "Red Hat",
+   "Canonical",
+   "Debian"
+  ]
+ },
+ "summary_html": "iThome 報導，Linux 核心近日揭露存在近 21 年的 CVE-2026-139281，影響 Netfilter 連線追蹤（conntrack）子系統。攻擊者傳送帶有較長延伸標頭的特製 IPv6 分片封包，可能在封包重組時造成內部偏移量計算溢位與截斷，使連線追蹤誤判流量，讓原本應被防火牆規則擋下的封包通過，進而存取受限的網路服務，且不需要事先通過身分驗證。Linux 核心開發團隊評 CVSS 9.1，Red Hat 列為重大漏洞並同樣評 9.1，Canonical 則評 6.9 並公布受影響範圍，Debian 確認 12 與 13 受影響、尚未評分。",
+ "dive_html": "防火牆規則依賴連線追蹤，這個漏洞等於讓依賴 IPv6 限制來保護內部服務的設定失效，對有對外 IPv6 且以主機防火牆做存取控管的伺服器影響最大。各家評分差距（9.1 與 6.9）可能反映對實際利用條件的看法不同，原文未說明；建議先確認自家主機是否開啟 IPv6、有哪些服務只靠防火牆擋外部，再依發行版公告排修補順序。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 Netfilter 連線追蹤（conntrack）子系統，最早可追溯到 2006 年的 2.6.15；CVE-2026-139281；Linux 核心團隊評 CVSS 9.1、Red Hat 同為 9.1、Canonical 評 6.9；Debian 確認 12 與 13 受影響、尚未公布評分；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修補版本；Canonical 與 Debian 已公布受影響範圍，請依各發行版公告更新。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
+   "url": "https://www.ithome.com.tw/news/181021",
+   "time": "2026-12-04T12:00:00+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "消息傳出後那斯達克 100 期貨一度重挫 2%，台股由漲轉跌、軟銀股價回吐漲幅",
  "born_at": "2026-12-04T12:51:26+08:00",
  "first_reported_at": "2026-12-04T11:13:08+08:00",
- "updated_at": "2026-12-04T12:51:26+08:00",
- "version": 1,
+ "updated_at": "2026-12-04T16:43:07+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -112,15 +112,61 @@
    "kind": "media",
    "region": "北美",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "OpenAI營收疑慮拖累投資人信心　日股收黑",
+   "url": "https://www.cna.com.tw/news/afe/202612040147.aspx",
+   "time": "2026-12-04T15:01:11+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Bloomberg Markets",
+   "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+   "time": "2026-12-04T16:11:02+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "Bloomberg",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "time": "2026-12-04T12:14:12+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "168 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "family": "futurism.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-04T16:43:07+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "日本股市 12 月 4 日受 OpenAI 營收疑慮拖累收黑，終止連續 6 個交易日漲勢：日經 225 指數終場重挫 1,665.17 點、跌 2.70%，收 59,944.73 點；東證股價指數（TOPIX）下跌 69.08 點、跌 1.73%，收 3,916.37 點。彭博報導，歐洲股市同日也走低，同樣是對 AI 交易能否持續的疑慮再起。",
+   "update": "日經 225 指數 12 月 4 日重挫 2.70% 收 59,944.73 點，終止連 6 個交易日漲勢",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 4,
+  "outlets": 5,
   "regions": 3,
-  "media_weight": 6,
+  "media_weight": 9,
   "community": {
-   "hn": 0,
+   "hn": 168,
    "ptt": 0,
    "v2ex": 0
   }

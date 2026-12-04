@@ -1,0 +1,113 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0910",
+ "title": "澳洲 Woolworths 證實約 1,400 萬筆會員與顧客紀錄遭存取，暫停 Everyday Rewards 部分功能",
+ "line": "澳洲最大連鎖超市表示信用卡、銀行資料與密碼未受影響，已通報資安與個資主管機關",
+ "born_at": "2026-12-04T16:43:07+08:00",
+ "first_reported_at": "2026-12-04T12:50:41+08:00",
+ "updated_at": "2026-12-04T16:43:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "企業經營"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Woolworths"
+  ]
+ },
+ "summary_html": "澳洲與紐西蘭最大連鎖超市 Woolworths Group 12 月 4 日發布聲明，證實攻擊者存取了一個客戶資料庫，其中約有 1,400 萬筆澳洲會員與顧客紀錄，實際受影響人數仍在評估。外洩資料包含姓名、出生日期、地址、電子郵件、電話和 Everyday Rewards 會員卡號。公司表示信用卡資料、銀行資料與密碼未受影響，紐西蘭顧客不在其中，門市與線上商店照常營運，顧客仍可刷卡累點。Woolworths 稱已「控制」相關系統並保持離線，直到問題完全解決，期間暫時限制網站與 Everyday Rewards App 存取；已通報澳洲網路安全中心與資訊專員辦公室，並與資安專家調查影響範圍。The Register 指出該公司並以「網路犯罪分子未經授權存取」描述此事件。",
+ "dive_html": "外洩欄位屬於可用於釣魚與社交工程的基本個資，加上會員卡號可能被用來詐騙點數，後續一段時間出現冒充 Woolworths 的簡訊與郵件風險較高。目前原文沒有說明入侵途徑、是否有勒索或資料被公開，這些會決定後續影響；官方人數也仍是「約」數。對台灣團隊的直接影響有限，但會員資料庫與點數系統分開防護、暫停點數功能的處置，可作為自家會員系統事件應變的參考。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 1,400 萬筆澳洲會員與顧客紀錄（受影響人數仍在評估）；外洩欄位為姓名、出生日期、地址、電子郵件、電話與 Everyday Rewards 卡號；紐西蘭顧客不受影響。"
+  },
+  {
+   "name": "處置",
+   "html": "公司已將相關系統隔離並維持離線，暫時限制網站與 Everyday Rewards App 的存取，保護點數餘額；已通報澳洲網路安全中心（ACSC）與澳洲資訊專員辦公室（OAIC），並呼籲顧客留意可疑訊息。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "澳洲超市巨頭伍爾沃斯遇網攻　1400萬筆顧客紀錄恐外洩",
+   "url": "https://www.cna.com.tw/news/aopl/202612040138.aspx",
+   "time": "2026-12-04T14:38:51+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "time": "2026-12-04T16:38:40+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+   "time": "2026-12-04T15:03:00+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Woolworths Data Breach (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+   "time": "2026-12-04T12:50:41+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50756589",
+   "family": "ABC Australia",
+   "kind": "media",
+   "region": "大洋洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 4,
+  "media_weight": 7,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

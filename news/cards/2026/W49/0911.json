@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0911",
+ "title": "Rapid7 揭露 Zimbra 九個漏洞，攻擊者可在密碼重設後保留信箱存取，五個尚無公開修補",
+ "line": "Zimbra 10.1.22 只修補了 NGINX 代理的五個問題，未涵蓋研究人員列出的其餘發現",
+ "born_at": "2026-12-04T16:43:07+08:00",
+ "first_reported_at": "2026-12-04T15:26:58+08:00",
+ "updated_at": "2026-12-04T16:43:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "org": [
+   "Zimbra",
+   "Rapid7"
+  ]
+ },
+ "summary_html": "資安公司 Rapid7 12 月 3 日發布報告，詳述 Zimbra Collaboration Suite 的九個漏洞，其中五個沒有公開修補。最受關注的是一種持續存取手法：信箱遭接管的攻擊者，可濫用「loginAs」權限讓自己控制的本地帳號取得受害者信箱存取，因為對方用自己的憑證登入，之後受害者更改密碼或撤銷工作階段也無法切斷。Zimbra 在 7 月 20 日的 10.1.20 版封鎖了主要的授權路徑，但另一條舊式請求路徑仍接受相同權限，這個繞過編號 CVE-2026-137843，CVE 紀錄未列修補。Rapid7 說，這項授權在經典版介面的委派檢視中不會顯示。要利用它必須先有信箱的控制權，且受授權者須是同一台伺服器上的本地帳號；最初的立足點來自另外四個儲存型跨站腳本（XSS）漏洞。Zimbra 同日釋出 10.1.22，但依研究人員說法並未涵蓋其餘發現，目前沒有利用此問題的攻擊回報。",
+ "dive_html": "這類問題的風險在「清除後仍有後門」：處理 Zimbra 信箱遭入侵時，只重設密碼與登出工作階段不夠，必須另外檢查被授予的存取權。利用需先取得信箱控制權、受益帳號限同一伺服器，門檻不低，但自架 Zimbra 的企業若已遭 XSS 類攻擊，事後清理容易漏掉。目前五個漏洞沒有修補，建議先升級 10.1.22 處理 NGINX 問題，再把委派與授權紀錄納入稽核。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Zimbra Collaboration Suite（自架郵件與行事曆平台）；CVE-2026-137843 為繞過先前修補的授權問題，CVE 紀錄未列修補；原文未提供 CVSS 分數；利用狀態：僅揭露（目前沒有利用案例回報）。"
+  },
+  {
+   "name": "處置",
+   "html": "原廠 12 月 3 日釋出 10.1.22，但只修補 NGINX 代理的五個問題；Rapid7 建議除了變更密碼與撤銷工作階段，還要檢查信箱是否有被授予的 loginAs 權限。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "time": "2026-12-04T15:26:58+08:00",
+   "added_at": "2026-12-04T16:43:07+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
