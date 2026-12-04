@@ -622,11 +622,13 @@
     "2026-W48-0128"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.58；同事件串：莎拉杜特蒂彈劾案；相同的機構人物：Michael Poa、莎拉杜特蒂、菲律賓參議院、菲律賓眾議院）",
    "proposed": {},
    "found_at": "2026-12-04T12:51:26+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T12:54:45+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是出庭前的預告，新卡是 12 月 4 日實際出庭作證的新發展，屬不同事件"
   },
   {
    "id": "E40",
@@ -635,13 +637,15 @@
     "2026-W49-0371"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.10）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-04T12:51:26+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-04T12:54:45+08:00",
+   "resolved_by": "model",
+   "resolution": "補充內容同樣是 116 年度國防預算審議（立委提案刪凍與卓榮泰答詢），屬同一主題的新進展"
   }
  ]
 }
