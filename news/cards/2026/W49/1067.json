@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1067",
+ "title": "義大利廠商 Robco 的 iPhone 間諜軟體 UltraMob 偽裝成網路診斷 App，在 App Store 上架六個月未被發現",
+ "line": "義大利數位權利團體指 UltraMob 以「MySupport」App 在 App Store 上架約六個月，下載不到 5,000 次",
+ "born_at": "2026-12-05T16:45:07+08:00",
+ "first_reported_at": "2026-12-05T13:55:22+08:00",
+ "updated_at": "2026-12-05T16:45:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IT"
+  ],
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apple",
+   "Robco SpA",
+   "MKV Srls",
+   "Osservatorio Nessuno"
+  ],
+  "keyword": [
+   "UltraMob",
+   "間諜軟體",
+   "App Store",
+   "捷徑"
+  ]
+ },
+ "summary_html": "義大利數位權利團體 Osservatorio Nessuno 揭露，一家先前不為人知的義大利間諜軟體業者 Robco SpA，把名為 UltraMob 的間諜軟體以「MySupport」為名送進 Apple App Store，並在架上停留約六個月。該 App 宣稱協助使用者了解網路與通話異常，可顯示附近基地台並提供訊號品質資訊，由發行身分 MKV Srls 在 2026 年 3 月 31 日上架，Sensor Tower 統計下載不到 5,000 次，現已下架。研究團體認為，UltraMob 的特別之處在於具跨平台能力，且以 iOS「捷徑」（Shortcuts）自動化流程作為啟動感染的機制。相關基礎設施分為釣魚入口網站與間諜軟體網域，釣魚網站偽裝成 Very Mobile、TIM、Vodafone、WindTre、Lyca Mobile、Kena Mobile 等義大利電信業者的客服頁面。研究團體把 UltraMob 歸因於 Robco SpA，MKV Srls 只是用完即丟的發行身分，兩家公司與 Makrovision Srl 共用同一位負責人。",
+ "dive_html": "這起事件顯示商業間諜軟體可以靠一般開發者帳號通過 App Store 審查，而且用「捷徑」這類系統內建功能完成啟動，不依賴漏洞，審查很難靠特徵比對攔下。目標限於義大利用戶、規模小，對台灣團隊影響有限，但值得注意的是，歸因結論來自 Osservatorio Nessuno 的調查，原文沒有提到 Apple 或 Robco 的回應。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "針對義大利 iPhone 使用者；App 名為 MySupport，2026 年 3 月 31 日由 MKV Srls 上架，Sensor Tower 顯示下載不到 5,000 次；利用狀態：已遭利用（已有感染框架與攻擊基礎設施）；無 CVE 編號、嚴重度原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "該 App 目前已從 App Store 下架；其他處置原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "time": "2026-12-05T13:55:22+08:00",
+   "added_at": "2026-12-05T16:45:07+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

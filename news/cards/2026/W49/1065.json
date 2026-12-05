@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1065",
+ "title": "Anthropic 共同創辦人：今年多數 Claude 模型訓練算力低於 10²⁶ FLOPs，並主張 1e25 起納管大型開發商",
+ "line": "Anthropic 說今年發布的多數 Claude 模型訓練算力不到 10²⁶ FLOPs，能力提升更多來自演算法",
+ "born_at": "2026-12-05T16:45:07+08:00",
+ "first_reported_at": "2026-12-05T10:53:58+08:00",
+ "updated_at": "2026-12-05T16:45:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論",
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "person": [
+   "Sam McCandlish"
+  ],
+  "keyword": [
+   "訓練算力",
+   "FLOPs",
+   "算力門檻",
+   "預訓練損失曲線"
+  ]
+ },
+ "summary_html": "Anthropic 共同創辦人、負責規模化安全事務的 Sam McCandlish 於 12 月 4 日表示，外界普遍高估了 Anthropic 訓練 Claude 所需的算力。他指出，公司今年發布的多數 Claude 模型，包括推動能力前沿的模型，訓練算力都低於 10²⁶ FLOPs，部分模型的計算量還明顯更低。據 Latent Space AINews 整理，Anthropic 的政策論點是近期能力提升主要靠演算法改進，因此以 1e26 為門檻的規範會漏掉強大的模型，並主張把大型開發商的模型從 1e25 起納入涵蓋範圍。Anthropic 也跟進 OpenAI，公開了預訓練損失（pretraining loss）趨勢。AINews 彙整的外界反應包括：有人指出由較大教師模型蒸餾出的模型會低估總算力；有人主張規範應改看能力而非算力；也有人認為 OpenAI 與 Anthropic 的損失曲線不能直接比較。",
+ "dive_html": "這份揭露同時是政策遊說：若以算力門檻劃定監管對象，Anthropic 實際上在說現行的 1e26 線過高、應下修到 1e25。但算力數字由公司自行公布，蒸餾與合成資料讓「訓練算力」難以完整反映模型能力，這正是批評者要求改用能力門檻的理由。後續可看監管機構是否採納能力導向的指標，以及其他實驗室是否跟進公開損失曲線。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+   "url": "https://www.ithome.com/1/037/448.htm",
+   "time": "2026-12-05T15:16:41+08:00",
+   "added_at": "2026-12-05T16:45:07+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Lab Transparency, Pacing and Eval Integrity: Anthropic compute disclosure",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-12",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T16:45:07+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Lab Transparency, Pacing and Eval Integrity: Reactions to the disclosure:",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-13",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T16:45:07+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

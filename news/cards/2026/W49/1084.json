@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1084",
+ "title": "Perplexity 發現 Pipedream 遭持續入侵、停用數百個連接器並建議輪替 API 金鑰",
+ "line": "Perplexity 表示發現 Pipedream 持續遭入侵，已停用數百個連接器",
+ "born_at": "2026-12-05T16:45:07+08:00",
+ "first_reported_at": "2026-12-05T10:53:58+08:00",
+ "updated_at": "2026-12-05T16:45:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Perplexity",
+   "Pipedream",
+   "DoorDash"
+  ],
+  "keyword": [
+   "Pipedream",
+   "API 金鑰",
+   "連接器"
+  ]
+ },
+ "summary_html": "據 Latent Space AINews 彙整，Perplexity 發現 Pipedream 平台遭到持續中的入侵，已停用數百個連接器，並建議使用者輪替靜態 API 金鑰（消息出自 @Publera）。同一則整理另提到，DoorDash 揭露了一起使用自動化 AI 工具的攻擊。目前整理沒有交代入侵時間、受影響範圍與 Pipedream 方面的說法。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Pipedream 平台上的連接器與靜態 API 金鑰；受影響規模、入侵手法與 CVE 原文未提供；利用狀態：已遭利用（入侵仍在進行）"
+  },
+  {
+   "name": "處置",
+   "html": "Perplexity 已停用數百個連接器，並建議使用者輪替靜態 API 金鑰"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Infrastructure, Security and Systems Research: Security incidents",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-26",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T16:45:07+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
