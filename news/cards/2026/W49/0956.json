@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0956",
+ "title": "F5 擬以約 7 億美元收購 AI 代理安全公司 Zenity",
+ "line": "結合 F5 的流量路徑即時阻擋與 Zenity 的代理意圖與權限脈絡",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T22:22:21+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "企業經營",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "併購投資"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "F5",
+   "Zenity"
+  ],
+  "person": [
+   "Kunal Anand"
+  ],
+  "keyword": [
+   "AI 代理安全",
+   "提示注入",
+   "OWASP"
+  ]
+ },
+ "summary_html": "F5 12 月 4 日宣布將以約 7 億美元收購總部在紐約、專注 AI 代理安全的 Zenity。F5 產品長 Kunal Anand 在部落格說，AI 代理先用模型規劃、再呼叫 API、工具與其他代理，且常帶著員工的權限行動，「一個完全合法的請求仍可能是錯誤的動作」，只檢查流量「必要但已不足」，攻擊者可把指令藏在代理會處理的行事曆邀請裡，代理照做而外洩檔案與密碼。Zenity 的平台學習每個代理是什麼、能碰什麼、意圖為何，並以代理可觀察性、安全態勢管理、授權、偵測與回應、代理端點安全五項能力設定與執行邊界，但只能到各平台整合允許的範圍；F5 則提供在代理所呼叫的應用、API 與模型流量路徑上即時執行的能力，例如在行事曆邀請案例中讓代理照常讀取邀請，同時阻擋隱藏指令。雙方計畫建立回饋迴圈：F5 看到的流量遙測用來訓練 Zenity 的行為模型，Zenity 對代理的描繪則告訴 F5 的控制什麼是正常。Zenity Labs 有 30 多位威脅研究人員。交易的交割條件原文未說明。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "title": "F5 to buy AI agent security firm Zenity for about $700 million",
+   "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+   "time": "2026-12-04T22:22:21+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0952",
+ "title": "勒索組織 Redwire 向 LifeStance 病患寄信，附上外洩資料連結，宣稱竊得約 210 萬筆紀錄",
+ "line": "LifeStance 證實是第三方病患互動供應商遭入侵，稱未涉及病歷系統",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T23:52:15+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "LifeStance Health",
+   "Redwire"
+  ],
+  "keyword": [
+   "勒索",
+   "第三方供應商",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "Malwarebytes 報導，美國心理健康服務業者 LifeStance Health 的部分病患本週收到自稱 Redwire 的勒索組織直接寄來的電子郵件，信中附連結可下載外洩資料，該組織宣稱竊得約 210 萬筆病患紀錄，並列出 35.7 萬筆問卷回覆、27.95 萬筆病患評論、8,700 筆客服單與 24.5 萬筆商家據點資料。LifeStance 證實有供應商遭入侵，表示第三方未經授權存取了存放在供應商系統中的部分資料，事件似乎侷限於一家病患互動供應商，該供應商無法存取其電子病歷系統；資料包含姓名、電話與電子郵件及「其他有限資料」，目前沒有跡象顯示涉及社會安全號碼、保險號碼、財務資料或電子病歷。調查仍在進行，受影響人數尚未確定；TechCrunch 看過部分資料並對照公開紀錄驗證。收到信的人不應回覆、點連結或下載檔案。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "LifeStance Health 病患（宣稱約 210 萬筆紀錄，公司未確認人數）；外洩內容含姓名、電話、電子郵件。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修補；收到勒索信的病患不要回覆、點連結或下載附件。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Malwarebytes Labs",
+   "title": "Extortion gang emails LifeStance patients a link to leaked data",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+   "time": "2026-12-04T23:52:15+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Malwarebytes",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

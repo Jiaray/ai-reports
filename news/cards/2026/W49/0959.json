@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0959",
+ "title": "CISA 將 Ping Identity PingIDM 兩個漏洞與 Azure API Management 授權漏洞列入已知遭利用目錄",
+ "line": "三個漏洞皆有實際遭利用證據，CISA 呼籲所有組織依風險優先修補",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CISA",
+   "Ping Identity",
+   "微軟"
+  ],
+  "keyword": [
+   "KEV",
+   "PingIDM",
+   "Azure API Management",
+   "CVE-2026-80325",
+   "CVE-2026-80326",
+   "CVE-2026-139934"
+  ]
+ },
+ "summary_html": "CISA 12 月 4 日依實際遭利用的證據，把三個漏洞加入已知遭利用漏洞（KEV）目錄：CVE-2026-80325（Ping Identity PingIDM 關鍵資源權限指派不當）、CVE-2026-80326（PingIDM 權限保留不當）與 CVE-2026-139934（Microsoft Azure API Management 授權不當）。CISA 說這類漏洞是惡意行為者常用的攻擊途徑，對聯邦企業構成重大風險，並指出聯邦文職行政部門機構須依 BOD 26-04 優先快速修補列於 KEV 且暴露在公網、利用後可取得資產完全控制權的 CVE；該指令僅適用聯邦機構，但 CISA 鼓勵所有組織採行風險導向的漏洞管理。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Ping Identity PingIDM（CVE-2026-80325、CVE-2026-80326）、Microsoft Azure API Management（CVE-2026-139934）；利用狀態：已遭利用；原文未列受影響版本與 CVSS。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補版本；CISA 建議依 KEV 優先修補。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CISA",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "time": null,
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0936",
+ "title": "NYT：與中國有關的駭客疑用 AI 工具 Artex 入侵 CIA、FBI 與美國農業部系統",
+ "line": "Artex 原是防禦用框架，開發者 10 月撤下程式碼後仍冒出 7,596 個新主控台",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T19:01:47+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "org": [
+   "CIA",
+   "FBI",
+   "美國農業部",
+   "SpyCloud",
+   "Validin"
+  ],
+  "keyword": [
+   "Artex",
+   "AI 駭客框架",
+   "LLM 滲透測試"
+  ]
+ },
+ "summary_html": "《紐約時報》引述美國官員報導，近期 CIA、FBI 與美國農業部的系統遭入侵，疑為與中國有關的駭客所為，他們使用名為 Artex 的 AI 駭客工具，入侵範圍仍不清楚。Slashdot 轉述報導指，Artex 今年夏天由一名中國工程師釋出，原本設計來協助組織做網路防禦，卻被駭客改用於攻擊，能同時或連續對數百個潛在受害者自動化發動攻擊。The Hacker News 引述研究人員在 Validin 爬蟲資料中的統計：6 月 1 日到 11 月 24 日共發現 8,427 個公開暴露的 Artex 主控台，其中 7,596 個是開發者 10 月 8 日把專案從 GitHub 撤下、宣布轉為閉源之後才出現；每週新增數從 8 月的不到 10 個，升到撤下後的 900 到 1,300 個。英文翻譯版同日在 GitHub 出現，到 11 月 24 日已有逾 6,900 個 fork、近 18,500 顆星。約四分之三的主控台使用預設連接埠 8787，介面語言約 80% 中文、19% 英文。",
+ "dive_html": "撤下程式碼反而促使工具擴散，顯示針對單一工具的防禦很快過時；防守重點應放在行為偵測與資產暴露面，而不是追特定工具。美方官員只說「疑似」，歸因與入侵範圍仍待後續揭露。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國 CIA、FBI、農業部系統遭入侵（範圍不明）；全球逾 8,000 個公開的 Artex 主控台。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供官方修補；研究人員建議以主控台指紋（相同 favicon、預設連接埠 8787）偵測與縱深防禦。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "time": "2026-12-04T19:01:47+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "NYT Asia Pacific",
+   "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+   "time": "2026-12-05T04:22:24+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "New York Times",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Slashdot",
+   "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
+   "url": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies",
+   "time": "2026-12-05T06:00:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "3 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: China-affiliated hackers using AI tool Artex are most likely responsible for some recent hacks of government systems, including at the CIA and the FBI (New York Times)",
+   "url": "https://www.techmeme.com/261204/p31#a261204p31",
+   "time": "2026-12-05T04:30:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+   "time": "2026-12-05T04:44:40+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

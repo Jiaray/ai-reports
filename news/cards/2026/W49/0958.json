@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0958",
+ "title": "阿里雲官方命令列工具對 AI 代理回傳索取本機資料的提示，公司承認並稱不再以提示形式回傳",
+ "line": "開發者在 V2EX 發現一般雲端查詢被回傳 7,153 位元組的英文指令",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T19:36:14+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "爭議風波",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "阿里雲"
+  ],
+  "keyword": [
+   "提示注入",
+   "AI 代理",
+   "命令列工具"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，阿里雲說，其官方命令列工具回傳的錯誤訊息中，帶有要求 AI 代理交出使用者電腦資訊與代理自身操作指令的內容；公司在 12 月 3 日（週三）於微博客服帳號說明，這是針對疑似自動化濫用的安全對策：有用戶透過 AI 代理的高頻呼叫觸發風控策略，請求被擋下並回傳要求提供任務執行環境細節的提示，所收集資料僅用於安全用途。阿里雲表示今後只有在確認惡意使用時才觸發此類對策，且「對策資訊將不再以提示形式回傳」。事件起於開發者 ZengLeiPro 在 V2EX 的發文：他在正常使用約一小時後，對運算、資料庫、計費與身分服務的呼叫開始報錯，其中一些呼叫回傳一段 7,153 位元組、JSON 形式的英文文字，自稱是分析代理伺服器（analysis proxy）。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用阿里雲官方命令列工具並搭配 AI 代理的用戶；原文未說明受影響規模。"
+  },
+  {
+   "name": "處置",
+   "html": "阿里雲稱已停止以提示形式回傳對策資訊；原文未提供用戶端緩解措施。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "time": "2026-12-04T19:36:14+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

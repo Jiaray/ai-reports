@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0951",
+ "title": "記憶體與電競週邊廠 G.SKILL 官網遭入侵，軟體下載連結被改指向惡意網域",
+ "line": "惡意 MSI 安裝檔會裝入 JavaScript 後門，用戶回報開機啟動項出現陌生程式",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-05T05:56:42+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "芝奇"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "MSI",
+   "後門"
+  ]
+ },
+ "summary_html": "BleepingComputer 12 月 4 日報導，電腦記憶體與週邊製造商 G.SKILL（芝奇）官網 gskill.com 的軟體下載連結被改指向外部網域 gskill[.]cfd，用來散布會在 Windows 上當後門的惡意程式。一名讀者因 uBlock Origin 擋下該外部網域而發現；該網域 12 月 1 日經 NiceNIC 註冊，主機位於匈牙利（91.219.238[.]66）。11 月 23 日的網頁存檔顯示檔案原本放在官方網域。被改的連結指向含未簽署 MSI 安裝檔的 ZIP，會安裝到名為「TechMaxliteTechSoft」的資料夾並自動執行；有 Reddit 用戶說安裝燈光控制軟體後，開機啟動項出現陌生應用程式，至少一名用戶確認中招。BleepingComputer 獨立確認連結已被修改且外部網域在散布惡意程式。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "G.SKILL 官網上的軟體下載（如燈光控制軟體），Windows 用戶；利用狀態：已遭利用，至少一名用戶確認中招。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供官方修補；已下載者應檢查開機啟動項與「TechMaxliteTechSoft」資料夾，並避免從官網下載該批軟體直到廠商處理。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "time": "2026-12-05T05:56:42+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+   "url": "https://www.ithome.com/1/037/326.htm",
+   "time": "2026-12-05T07:00:08+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

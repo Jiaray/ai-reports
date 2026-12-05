@@ -5,8 +5,8 @@
  "line": "不需帳號，能連到伺服器的 HTTP(S) 即可利用，可攔截建置並竄改成果",
  "born_at": "2026-12-04T08:50:13+08:00",
  "first_reported_at": "2026-12-03T22:44:24+08:00",
- "updated_at": "2026-12-04T08:50:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -65,13 +65,46 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "time": "2026-12-05T03:18:19+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "TeamCity漏洞遭祕密冒充建置代理",
+   "url": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
+   "time": "2026-12-05T06:22:54+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-05T08:49:54+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 與 BleepingComputer 報導，這個漏洞已遭實際利用：資安業者 watchTowr 的全球誘捕網路在 JetBrains 發布修補後不到一天，就捕捉到攻擊嘗試。據 ICSDA 整理，攻擊者目前只是猜測長期運作的建置代理識別編號（通常從 1 開始遞增），再以該代理身分連線，取得伺服器傳給代理的憑證、存取權杖與機密，並可偽造建置結果、發布遭竄改的產出物。所有地端版本皆受影響，TeamCity Cloud 已在伺服器端修補；修補版本為 2026.1.7、2026.2.3 或 2026.3，無法立即升級且版本為 2021.2 以上者，可先安裝 JetBrains 提供的安全修補外掛。建議檢查 teamcity-server.log 中「of the existing agent, but different authorization token」字樣（只有權杖欄位非空的紀錄才可疑）、限制 /app/agents/ 路徑只允許合法代理 IP，若懷疑已遭入侵須輪換傳給相關建置的憑證，並視其產出物為不可信。這是今年第二個遭利用的 TeamCity 代理功能未驗證漏洞，先前 CVE-2026-63077 已於 7 月修補。",
+   "update": "TeamCity 驗證繞過漏洞 CVE-2026-136858 在修補後不到一天就遭利用，所有地端版本受影響",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

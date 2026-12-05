@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0960",
+ "title": "OpenVPN 2.7.10 修補三個漏洞：兩個可造成服務中斷，一個可讓低權限者取得 root",
+ "line": "影響 2.4.0 至 2.7.9 版，尚無 CVSS 評分，原文未提及已遭利用",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-05T06:22:54+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenVPN"
+  ],
+  "keyword": [
+   "OpenVPN",
+   "CVE-2026-142094",
+   "CVE-2026-135412",
+   "CVE-2026-142125"
+  ]
+ },
+ "summary_html": "據 iThome 與 ICSDA 整理，開源 VPN 軟體 OpenVPN 12 月 2 日發布 2.7.10 版，修補三個漏洞。CVE-2026-142094 位於 UDP 封包處理，攻擊者可傳特製封包使伺服器當機；CVE-2026-135412 只影響採用 mbedTLS 的版本，攻擊者可用超長憑證序號拖慢 TLS 交握、耗盡伺服器 CPU，兩者都導致拒絕服務；CVE-2026-142125 影響 POSIX 平台的 DNS 設定腳本機制，在特定設定下，低權限攻擊者可以 root 權限執行指令（本機權限提升）。三個漏洞影響 2.4.0 至 2.7.9 版。原文未說明完整利用細節與驗證前提，目前尚無 CVSS 評分，也未提及已被實際利用。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "OpenVPN 2.4.0 至 2.7.9；CVE-2026-142094、CVE-2026-135412（僅 mbedTLS 版本）、CVE-2026-142125（POSIX 平台）；CVSS 尚無；利用狀態：未說明；ICSDA 嚴重度：中危。"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 OpenVPN 2.7.10；優先處理使用 mbedTLS 或啟用 DNS 設定腳本的主機。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "OpenVPN三漏洞速修",
+   "url": "https://www.ithome.com.tw/news/181020",
+   "time": "2026-12-05T06:22:54+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

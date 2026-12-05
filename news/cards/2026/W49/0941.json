@@ -1,0 +1,187 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0941",
+ "title": "NIST 研議更積極的後量子遷移時程，Anthropic 論文引發的加密疑慮持續發酵",
+ "line": "NIST 稱仍對後量子標準有信心，同時將公布更積極的舊演算法淘汰時程",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T00:00:00+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論",
+   "政策法規"
+  ],
+  "org": [
+   "NIST",
+   "NSA",
+   "CISA",
+   "Anthropic",
+   "Google"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "ML-KEM",
+   "ML-DSA",
+   "PQC 遷移"
+  ]
+ },
+ "summary_html": "CyberScoop 報導，NIST 在 12 月 4 日給記者的聲明中說，已審視 Anthropic 提出的研究（指出 NIST 認可的兩個後量子演算法 ML-KEM、ML-DSA 存在新的理論弱點），仍對後量子標準的安全性有信心，但同時計畫發布更「積極」的舊加密資產淘汰時程，並說在 AI 提供更強分析工具下，有必要重新評估量子脆弱演算法還能撐多久。成功利用 Anthropic 論文所述攻擊幾乎必然需要量子電腦與難以想像的運算量。ICSDA 整理 SecurityWeek 的報導：Anthropic 本週一發表四篇論文，描述由 AI 發現、針對 ML-KEM 與 ML-DSA 底層數學的理論量子攻擊；NSA、CISA 與國家網路總監辦公室聯合聲明目前沒有立即且廣泛的威脅；NCC Group 表示要把這個數學結果變成實際攻擊，需要遠超近期可預見規模的量子運算資源；前 NSA 官員 Rob Joyce 稱橢圓曲線密碼仍穩固；英國 NCSC 維持以 2031 年為高優先系統遷移目標。ICSDA 並列出建議：盤點憑證、程式碼簽章與韌體簽章等所有用到密碼學的位置、新採購符合 CNSA 2.0、優先處理更換週期最長的韌體與硬體，並納入密碼敏捷性。Techmeme 另有 9 位 Bitcoin Core 開發者表示，將在 1 月底前起草納入後量子簽章方案的 BIP。",
+ "dive_html": "各方措辭一致：沒有被破解，但遷移時鐘變快。對開發團隊而言，真正該做的是密碼資產盤點與簽章、憑證的演算法抽換能力，而非等待實際攻擊出現；韌體與硬體信任根可能需要換設備，工期最長，宜先排。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "理論攻擊，尚無已被利用的案例；影響 ML-KEM、ML-DSA 等後量子標準與依賴長期保密、簽章與憑證的系統（ICSDA 評為中危）。"
+  },
+  {
+   "name": "處置",
+   "html": "盤點密碼資產、納入密碼敏捷性、優先處理韌體與硬體簽章、參考 NIST 後量子標準與 CNSA 2.0。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nature",
+   "title": "What’s going on with AI and Internet encryption?",
+   "url": "https://www.nature.com/articles/d41586-026-03989-x",
+   "time": "2026-12-04T00:00:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
+  },
+  {
+   "name": "CyberScoop",
+   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+   "time": "2026-12-05T01:40:19+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "time": "2026-12-04T22:14:58+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "time": "2026-12-05T00:00:11+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "728 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50762585",
+   "family": "an.dywa.ng",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI破解密碼疑慮升溫，PQC轉型刻不容緩",
+   "url": "https://www.ithome.com.tw/news/181026",
+   "time": "2026-12-05T06:22:54+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI攪局後量子密碼，專家喊別慌但快動",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "time": "2026-12-05T06:22:54+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Got PQC?",
+   "url": "https://www.gotpqc.com",
+   "time": "2026-12-04T19:50:20+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "293 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50759568",
+   "family": "gotpqc.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Nine Bitcoin Core developers say they are working to draft Bitcoin Improvement Proposals by the end of January to include a post-quantum signature scheme (Kyle Baird/The Block)",
+   "url": "https://www.techmeme.com/261204/p33#a261204p33",
+   "time": "2026-12-05T04:45:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "SCMP China",
+   "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+   "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+   "time": "2026-12-05T02:42:53+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "SCMP",
+   "kind": "media",
+   "region": "港澳",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 6,
+  "community": {
+   "hn": 728,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

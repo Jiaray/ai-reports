@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0962",
+ "title": "MiniMax 發布 M4：2.74 兆參數、每 token 啟用 660 億，Artificial Analysis 評分追平 Kimi K3.1 Pro",
+ "line": "採稀疏注意力與 SSD 卸載 KV 快取，主打在國產晶片上高效運行",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax",
+   "Artificial Analysis",
+   "華為"
+  ],
+  "keyword": [
+   "MiniMax M4",
+   "稀疏注意力",
+   "MSA2",
+   "100 萬 token"
+  ]
+ },
+ "summary_html": "MiniMax 12 月 4 日發布原生多模態模型 M4，總參數 2.74 兆、每個 token 啟用 660 億參數、上下文 100 萬 token，官方稱在程式、領域知識、RSI、晶片設計、金融與設計等任務上處於中國與開源模型的前沿，API 與 MiniMax Code 已上線，TLDR 摘要列輸入價每百萬 token 0.80 美元。官方部落格說明 M4 的 68 個注意力層全採新的稀疏注意力 MSA2，搭配 MFlashKV 把多數 KV 快取卸載到 SSD，使每 token 的 KV 快取需求比上一版降 4 倍，預填充與解碼吞吐量分別提升 4.48 倍與 8 倍；在 100 TPS 輸出速度下，部署於華為 950DT 的 M4 吞吐量是 Nvidia GB300 上 Kimi K3.1 的 3 倍（Kimi 數據引自 SemiAnalysis）。強化學習投入相當預訓練算力的 20%，沿用 CISPO 演算法，訓練 28 個領域專家再合併。Artificial Analysis 評測給出 Intelligence Index 47 分，較 M3 的 19 分高 28 分，追平 Kimi K3.1 Pro（max），且成本不到後者一半。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+   "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+   "time": "2026-12-05T04:27:32+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+   "url": "https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+   "time": "2026-12-04T20:00:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TLDR AI",
+   "title": "MiniMax M4",
+   "url": "https://minimax.io/blog/m4",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "minimax.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "schema": 3,
+ "id": "2026-W49-0950",
+ "title": "開源電子病歷 OpenEMR 揭露逾 100 個 CVE，漏洞公開後 24 小時內即遭攻擊",
+ "line": "VulnCheck：攻擊者竊取資料庫憑證、植入網頁後門，CISA KEV 目前未收錄",
+ "born_at": "2026-12-05T08:49:54+08:00",
+ "first_reported_at": "2026-12-04T21:05:24+08:00",
+ "updated_at": "2026-12-05T08:49:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "VulnCheck",
+   "CISA"
+  ],
+  "keyword": [
+   "OpenEMR",
+   "webshell",
+   "CVE"
+  ]
+ },
+ "summary_html": "VulnCheck 12 月 4 日表示，開源電子病歷與診所管理平台 OpenEMR 上個月公開了 100 多個 CVE，攻擊者在漏洞公開後 24 小時內就開始攻擊其誘捕系統，整個 11 月陸續竊取資料庫憑證並植入網頁後門（webshell）。OpenEMR 估計有約 10 萬名醫療提供者使用，服務數億名病患，用於預約、處方與醫療計費。VulnCheck 技術長 Jacob Baines 說，這是少數攻擊者以專用（或 AI 打造）的工具、多階段攻擊鏈發動的有目標攻擊，目的是竊取資料庫憑證、植入後門並建立持續存取，其中一名攻擊者還架設自己的酬載投遞基礎設施。截至 11 月 30 日，OpenEMR 的任何 CVE 都沒有出現在 CISA 已知遭利用漏洞（KEV）目錄中，包括貼文討論的 8 個漏洞與過去十年的 200 多個 CVE，Baines 因此提醒只依賴 KEV 排優先順序的組織看不到這些漏洞正在被利用。The Register 說，攻擊針對的是尚未修補的版本，使用者應盡快更新到已修補版本。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "OpenEMR 未修補版本；11 月公開 100 多個 CVE，VulnCheck 討論其中 8 個；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 OpenEMR 已修補版本；原文未提供具體版本號。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "time": "2026-12-04T21:05:24+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+   "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+   "time": "2026-12-05T03:21:23+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Attackers batter open source medical record system a day after bugs disclosed",
+   "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+   "time": "2026-12-05T05:50:23+08:00",
+   "added_at": "2026-12-05T08:49:54+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
