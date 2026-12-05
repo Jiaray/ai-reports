@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 47,
+ "next_id": 49,
  "items": [
   {
    "id": "E1",
@@ -733,6 +733,35 @@
    "note": "近一週兩張卡標題相近（相似度 0.46；相同的機構人物：Halo Studios、Methodical Games；一句話也相近（0.61））",
    "proposed": {},
    "found_at": "2026-12-05T08:49:54+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E47",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-1017",
+    "2026-W49-0838"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：Malika Bendouda、聯合國教科文組織）",
+   "proposed": {},
+   "found_at": "2026-12-05T08:57:00+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E48",
+   "kind": "merged",
+   "cards": [
+    "2026-W49-0928"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.04）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-05T08:57:00+08:00",
    "resolved_at": null
   }
  ]
