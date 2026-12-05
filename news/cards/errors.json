@@ -847,11 +847,13 @@
     "2026-W49-0173"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "經濟日報稱美光與桃園工會 12 月 4 日是自 9 月以來第 8 次調解，卡上寫第 3 次調解",
    "proposed": {},
    "found_at": "2026-12-05T16:45:07+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T16:46:09+08:00",
+   "resolved_by": "model",
+   "resolution": "經濟日報的「第 8 次」是自 9 月以來的累計調解次數，卡上「第 3 次」是桃園市勞動局交付調解的次數，計法不同，並非矛盾"
   },
   {
    "id": "E54",
@@ -860,13 +862,15 @@
     "2026-W49-0173"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.12）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-05T16:45:07+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T16:46:09+08:00",
+   "resolved_by": "model",
+   "resolution": "補充段的來源是同一勞資爭議的疑問整理，標題相似度低是因為體裁不同，仍是同一件事"
   }
  ]
 }
