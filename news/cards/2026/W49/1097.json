@@ -1,0 +1,131 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1097",
+ "title": "Chrome 宣布棄用 P-256 CA 金鑰後，工程師開始盤點並升級 SSH、PGP 金鑰，GitHub 已提供混合式後量子金鑰交換",
+ "line": "實作指南指出 GitHub SSH 自 9 月 22 日起支援 mlkem768x25519-sha256，建議逐步汰換 Ed25519",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-05T04:34:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "Google",
+   "OpenSSH"
+  ],
+  "person": [
+   "Filippo Valsorda",
+   "Seth Larson"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "SSH",
+   "Ed25519",
+   "ML-KEM",
+   "P-256"
+  ]
+ },
+ "summary_html": "在 NSA 後量子密碼諮詢與 Google 宣布棄用 ECDSA P-256 CA 金鑰後，社群出現多篇升級指南。工程師 Seth Larson 指出，Google 宣布在 2027 年 3 月 17 日後不再接受使用 ECDSA P-256 的根與中繼 CA 憑證，約 100 天的短時限、影響約 25% 網路流量，他視為「存在昂貴破解」的最強間接證據，但認為不必立刻放下一切，以三個月為期較合理；他並提供指令找出系統上使用 P-256、Ed25519 與 Curve25519 的 SSH 與 PGP 金鑰。另一篇 Post-Quantum GitHub SSH 依 Filippo Valsorda 的建議，說明 GitHub 自 2026 年 9 月 22 日起提供混合式後量子方案 mlkem768x25519-sha256；作者指出 OpenSSH 10.6 與 GitHub 都沒有純後量子選項，並教讀者用 ssh -v 檢查金鑰交換與認證，且在 ~/.ssh/config 指定 KexAlgorithms，認證上則建議淘汰 Ed25519 與小於 3072 位元的 RSA。另有 HN 與 Lobsters 貼文討論啟用後量子的 Git／SSH 遇到什麼問題與替換 Ed25519 的聲明，但素材只有標題。",
+ "dive_html": "這些指南把前面的「AI 破解加密」恐慌轉成具體操作：金鑰交換端可先靠混合式演算法降低「先收集、後解密」風險，認證金鑰則要重新產生。兩位作者都明確說明這是預防性判斷，並非已確認的實際破解；對台灣團隊，最低成本的一步是先檢查 CI、部署用的 SSH 金鑰種類，再依自家環境決定換發節奏。需留意 Seth Larson 文中的 3 月 17 日與先前報導的 3 月 15 日不同，應以 Google 官方公告為準。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Ed25519、P-256、Curve25519 長效金鑰的 SSH 與 PGP；未涉及特定 CVE 與嚴重度；利用狀態：僅揭露（作者稱是否存在昂貴的破解仍是推論）"
+  },
+  {
+   "name": "處置",
+   "html": "在 ~/.ssh/config 對 github.com 指定 KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512；金鑰認證改用較新金鑰（Seth Larson 建議三個月內處理）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Post-Quantum GitHub SSH",
+   "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "time": "2026-12-05T04:34:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "85 points",
+   "family": "bauer.codes",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "time": "2026-12-05T12:34:53+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "141 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50770294",
+   "family": "nordlenord.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "time": "2026-12-05T06:28:51+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "289 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50767789",
+   "family": "sethmlarson.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Lobsters",
+   "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
+   "url": "https://polyproto.org/blog/2026/12/04/pqc-situation",
+   "time": "2026-12-05T05:51:50+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "5 points",
+   "family": "polyproto.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 289,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

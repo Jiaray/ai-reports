@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1111",
+ "title": "OpenEuroLLM 發表首個模型 Prelude 9B：Apache 2.0 全開放，10 兆 token、35 種語言",
+ "line": "歐洲聯盟在 Leonardo 超級電腦上訓練的 9B 基礎模型，連資料與訓練設定一併釋出",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IT"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenEuroLLM",
+   "CINECA"
+  ],
+  "keyword": [
+   "Prelude 9B",
+   "開放模型",
+   "Apache 2.0",
+   "Leonardo"
+  ]
+ },
+ "summary_html": "OpenEuroLLM 聯盟發表第一個正式模型 Prelude 9B，是一個密集、純文字的基礎模型，也是新模型家族的開頭。釋出內容包含基礎模型、退火前後檢查點（指令微調版待發）、中間檢查點、訓練資料、訓練設定與程式碼、W&amp;B 訓練日誌及評測結果，全數採 Apache 2.0 授權。架構緊跟 Qwen 3（36 層、純解碼器、不共享嵌入、RoPE、WSD），在歐洲超級電腦 Leonardo（CINECA）上以 1,024 張 GPU、約 10 兆 token 訓練，使用自行訓練、針對歐洲語言的 256k SentencePiece BPE 分詞器（另有 128k 版本），上下文由 4K 延伸到支援 256k。資料涵蓋 35 種語言，80% 為英文、數學與程式碼，其餘 20% 分配給其他語言。官方稱在 Belebele、Global MMLU 等多語基準上位居開放模型前列，並提供德文、挪威文與芬蘭文的深入評測；也明確表示它沒有經過指令微調、對齊或安全過濾，沒有拒答行為，不應未經微調就當聊天機器人部署。",
+ "dive_html": "這個模型的價值在「全開」：連資料與訓練日誌都公開，對研究複現與歐洲語言模型的訓練配方比單純的權重更有參考性。但它是基礎模型且 80% 為英文與程式數學，歐洲語言的優勢只是官方自評；實際強弱要看第三方評測，以及指令版釋出後的表現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Prelude 9B: the first open model from OpenEuroLLM",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "",
+   "family": "openeurollm.eu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

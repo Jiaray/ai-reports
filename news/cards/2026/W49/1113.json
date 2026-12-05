@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1113",
+ "title": "Gemini API 推出對話中途更新系統指令與工具，不再使提示快取失效",
+ "line": "Interactions API 新增 system_input 步驟，權重等同頂層系統指令且優先於使用者訊息",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Gemini API",
+   "Interactions API",
+   "提示快取",
+   "system_input"
+  ]
+ },
+ "summary_html": "Google 12 月 3 日宣布，Gemini API 透過 Interactions API 提供對話中途更新系統指令或工具的預覽功能，且不會讓提示快取失效，讓長時間運作、動輒數十到數百回合的代理在規則、權限與可用工具改變時，不必重新讀完整段對話、也不會推高成本。過去開發者有兩種作法：把新指示放進使用者訊息，雖能保住快取，但權重不及頂層系統指令，且使用者可能模仿；或改寫系統指令與工具，則會使快取失效、模型須重新處理全部歷史，增加成本與延遲。新作法是在任一回合送出 system_input 步驟，帶上系統指令或工具變更，它與頂層系統指令有同等權威、優先於使用者訊息，前面的回合仍維持快取；使用時需在 previous_interaction_id 帶入上一回合 ID，並把 system_input 放在 user_input 之前。",
+ "dive_html": "對做長流程代理的開發者，這直接處理「權限隨流程改變」與「快取成本」之間的取捨，且 system_input 的優先權可降低提示注入式的假冒指示。目前是預覽版，且僅限 Interactions API；是否有快取折扣與可變更範圍的限制，需看官方文件細節。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "",
+   "family": "blog.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

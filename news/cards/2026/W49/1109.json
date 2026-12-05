@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1109",
+ "title": "DR Tulu 2：以模擬搜尋環境訓練深度研究代理，4B 模型在 10 項基準中 9 項達開源最佳",
+ "line": "DR-Anything 讓代理用本地檢索取代即時搜尋 API，每次 rollout 的搜尋等待縮短 233 倍",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "深度研究代理",
+   "強化學習",
+   "模擬環境",
+   "DR-Tulu2-4B"
+  ]
+ },
+ "summary_html": "深度研究（Deep Research）代理的長程強化學習很難擴大規模：反覆呼叫即時網頁搜尋 API 既慢又貴，而且很難合成超出「以實體為中心的網頁問題」的真實任務。論文受程式代理自動建環境的啟發，提出 DR-Anything 框架，同時設計研究任務與模擬的搜尋環境：給定文件集合與少量種子，由深度研究代理合成立基於文件集的問題與驗證器，並用代理可能查詢的網頁擴充本地搜尋語料。作者以此建構一般網頁搜尋、財經與科學三個領域的訓練環境；本地檢索讓每次 rollout 的搜尋等待縮短 233 倍，也省下逐次查詢的 API 費用，三個領域都沒有觀察到模擬到真實的落差。完全在模擬環境中訓練的 DR-Tulu2-4B，在 10 項基準中的 9 項創下開源深度研究代理的新紀錄，勝過體積近 10 倍的專用代理，並與近 100 倍大小的通用模型相當。",
+ "dive_html": "這提供一條降低長程 RL 訓練成本的路：把昂貴的外部工具呼叫換成可重複使用的本地模擬。若「無模擬到真實落差」能被他人複現，小模型團隊就能用有限預算訓練研究型代理。需留意的是結果來自作者挑選的 10 項基準，且本地語料是依「代理可能會查的頁面」擴充，與開放網路的分布仍可能不同。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+   "url": "https://huggingface.co/papers/2612.02821",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "+26",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

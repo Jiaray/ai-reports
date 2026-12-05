@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1092",
+ "title": "《紐時》：美官員認為入侵中情局、FBI 等系統者最可能是與中國有關的駭客，並使用 AI 駭客工具",
+ "line": "美方稱多起入侵與代理型攻擊框架 Artex 有關，CISA 與 FBI 已就該工具發出警示",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-05T18:31:17+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "國際關係"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN",
+   "CA"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "中央情報局",
+   "聯邦調查局",
+   "美國農業部",
+   "CISA",
+   "美國大學理事會"
+  ],
+  "keyword": [
+   "Artex",
+   "代理型攻擊框架",
+   "AI 駭客工具"
+  ]
+ },
+ "summary_html": "《紐約時報》引述美國官員報導，近期針對美國政府電腦系統（含中情局與 FBI 使用的敏感網路）的多起入侵，最可能由與中國有關聯的駭客所為，且使用了先進的 AI 駭客工具。報導稱，中情局等情報機構近期發現一個用於分析開源情報的非涉密系統遭入侵，初步線索包括名為 Artex 的工具；美方官員現在「更加確信」，且 FBI 國家犯罪信息中心與美國農業部的近期入侵也可能同樣使用 Artex。College Board 披露系統被入侵，稱有 Artex 或類似代理型 AI 攻擊框架的特徵；加拿大政府週一則表示，在疑似利用 AI 工具的惡意行為者攻擊後關閉部分線上服務，加方未指明攻擊者。據美國官員與專家說法，Artex 由一名中國工程師今年夏天發布，原本用於網路防禦，後被駭客用於攻擊。CISA 本週警示已在聯邦文職機關、州與地方政府及關鍵基礎設施應對多起此類事件，FBI 也表示至少自 8 月起有駭客以該工具攻擊全球組織。中國駐美大使館發言人劉暢則表示反對「借網路安全問題污衊中國」，呼籲共同制定 AI 與網路安全新規則。",
+ "dive_html": "歸因全來自匿名官員與專家，報導自己也說不清入侵嚴重程度。較確定的是 CISA 與 FBI 都已就 Artex 類「代理型攻擊框架」發出公開警示，代表這類工具把掃描與入侵串成自動流程，對暴露面多、補丁慢的組織門檻更低。台灣的開發與營運團隊可把重點放在縮短修補週期與清點公網服務，而不是等待歸因結論。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國中情局用於分析開源情報的非涉密系統、FBI 國家犯罪信息中心、美國農業部等；入侵嚴重程度與是否超出機會性試探尚不明；歸因為美方官員說法，未獲證實；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "CISA 警示代理型攻擊框架使用增加，原文未提供具體修補版本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "RFI 中文",
+   "title": "美官员称对中情局等机构系统入侵或为中国关联黑客使用AI工具所为",
+   "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261205-%E7%BE%8E%E5%AE%98%E5%91%98%E7%A7%B0%E5%AF%B9%E4%B8%AD%E6%83%85%E5%B1%80%E7%AD%89%E6%9C%BA%E6%9E%84%E7%B3%BB%E7%BB%9F%E5%85%A5%E4%BE%B5%E6%88%96%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%85%B3%E8%81%94%E9%BB%91%E5%AE%A2%E4%BD%BF%E7%94%A8ai%E5%B7%A5%E5%85%B7%E6%89%80%E4%B8%BA",
+   "time": "2026-12-05T18:31:17+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "time": "2026-12-05T19:17:04+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

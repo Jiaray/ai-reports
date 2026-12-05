@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1114",
+ "title": "Consumer Rights Wiki 整理：Google Play Integrity 讓大眾、歐盟數位身分錢包等 App 排除 GrapheneOS 等替代系統",
+ "line": "文章列出 Volkswagen 官方 App、歐盟數位身分錢包與年齡驗證 App 因要求 Play Integrity 而擋下自訂 ROM",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-05T14:44:19+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "網路平台",
+   "汽車"
+  ],
+  "org": [
+   "Google",
+   "Volkswagen",
+   "歐盟"
+  ],
+  "keyword": [
+   "Play Integrity",
+   "GrapheneOS",
+   "LineageOS",
+   "數位身分錢包"
+  ]
+ },
+ "summary_html": "Consumer Rights Wiki 的條目指出，Google 2022 年宣布以 Play Integrity API 取代 SafetyNet Attestation API，後者在 2025 年 1 月完全停用；由於 Play Integrity 依賴 Google 對裝置的認證，要求 MEETS_DEVICE_INTEGRITY 或 MEETS_STRONG_INTEGRITY 的應用只能在 Google 允許的作業系統上執行，這些等級也僅適用於 Android 13 以上裝置。條目舉例，2026 年 GrapheneOS 用戶回報 Volkswagen 官方 App 不再讓他們控制車輛，Volkswagen 客服回信說 App 只支援「具支援作業系統版本的 Android 裝置」，不支援 GrapheneOS、LineageOS 等自訂 ROM；歐盟數位身分錢包的 Android App 也強制 Play Integrity，2025 年 2 月曾有用戶在官方程式庫開單要求移除，指其讓 LineageOS、GrapheneOS、解鎖 bootloader 與舊裝置無法使用電子證件；歐盟的年齡驗證 App 在 2025 年 7 月也因要求 Google 認可的 Android 裝置或 iPhone 受批評，開發商 Scytales 回應該 App 是白標產品、Play Integrity 只是實作方可選的裝置檢查之一。條目並說明 Google 把此 API 定位為反詐欺與反濫用工具。",
+ "dive_html": "對 App 開發者與在台灣使用自訂 ROM 的用戶，重點是政府與車廠類服務開始把 Play Integrity 當成准入條件，使替代系統用戶被排除在公共與車用服務之外。這份是社群維基的整理（由消費者權益社群編輯），論點偏向使用者權利，Google 的完整說法與其他立場請以原始公告為準。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "time": "2026-12-05T14:44:19+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "341 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50770970",
+   "family": "consumerrights.wiki",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 341,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

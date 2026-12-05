@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1108",
+ "title": "PrismGuard 用結構化風險訊號取代整段判決，工具型代理攻擊成功率在 AgentDojo 由 36.58% 降到 8.26%",
+ "line": "論文把代理行為監控拆成狀態追蹤與問答式訊號評分，不需重新訓練就能調整阻擋嚴格度",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "代理安全",
+   "提示注入",
+   "AgentDojo",
+   "PrismGuard"
+  ]
+ },
+ "summary_html": "論文指出，既有的代理監控把上下文處理與判決生成綁在一起：對話記錄變長或被截斷會丟失早期限制並造成誤報，緩慢的自迴歸解碼也把單一阻擋策略寫死。PrismGuard 改以結構化風險訊號為核心：State Tracker 增量摘要已確認的歷史，分成不含判決的「任務意圖」與「執行環境」兩個欄位；Signal Guard 在一次前向傳遞中讀取狀態、待執行的工具呼叫與類型化安全問題，平行為所有答案選項評分，不需解碼任何 token；再由確定性規則組合訊號，營運者可調整阻擋嚴格度或追加新領域問題而不必重訓。在四個離線行動安全基準上最高達 91.02% F1，多步驟 STAC 攻擊上較基準高出最多 10.60 F1；閉環部署中，凍結的 Guard 讓 Qwen3.6 的攻擊成功率在 AgentDojo 由 36.58% 降至 8.26%、AgentDyn 由 36.36% 降至 15.19%，並保留 89.41% 的良性任務效能，Guard 平均等待 138.7 毫秒，比基準快 5.2 到 115 倍。",
+ "dive_html": "對要把代理接上工具與企業資料的團隊，重點是「可調嚴格度」與低延遲：在每次工具呼叫前都加一道檢查，若延遲動輒數秒就難以上線，而這裡報告的是百毫秒等級。限制是結果來自論文自選的基準與特定模型組合，面對沒見過的攻擊型態仍要靠追加問題來補，實際部署的誤報與漏報仍需自行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "+36",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

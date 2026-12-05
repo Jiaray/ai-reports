@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1110",
+ "title": "Dream-Folding-Bench：12 個前沿程式代理預測蛋白質結構，開書模式最佳平均 GDT_TS 56.9",
+ "line": "基準測試顯示程式代理在有資料庫模板時接近 AlphaFold 3，沒有模板時分數不到其一半",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "蛋白質摺疊",
+   "程式代理",
+   "CASP16",
+   "AlphaFold 3"
+  ]
+ },
+ "summary_html": "論文指出，過去一週前沿 AI 實驗室與獨立研究者陸續報告通用 AI 代理能運用蛋白質知識，完成從序列理解到蛋白質設計等任務，但程式代理在標準化目標上預測三維結構的可靠度仍不清楚。為此作者提出 Dream-Folding-Bench，要求程式代理在固定時間預算內預測全原子結構，且不得使用輔助神經網路。他們以 CASP16 目標評估來自 Google、OpenAI、Anthropic 的 12 個前沿程式代理，分為可查序列與結構資料庫的開書、不可查的閉書兩種設定。表現最好的代理 Fable 5.2 在開書設定平均 GDT_TS 為 56.9、閉書為 24.1。有資料庫時，代理在存在相近結構模板的目標上逼近 AlphaFold 3，但模板搜尋找不到匹配的目標上，平均 GDT_TS 不到 AlphaFold 3 的一半。作者也發現，Rosetta 與傳統力場的回饋在選擇同一代理兩次嘗試的優劣時，表現幾乎等同隨機。",
+ "dive_html": "數字顯示代理的能力大半來自「找模板、套模板」，沒有模板時差距很明顯；閉書 24.1 與開書 56.9 的落差也說明資料庫存取是關鍵變數。論文結尾稱「完全低估了程式代理在蛋白質摺疊上的能力」，這是作者的詮釋，從摘要的數字看更準確的說法是在有模板的子集上表現可觀，對新穎結構仍不足。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+   "url": "https://huggingface.co/papers/2612.05675",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "+24",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

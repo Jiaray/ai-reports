@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1091",
+ "title": "AWS MadPot 蜂巢網路：第 1 到第 3 季對 AI 系統已知漏洞的利用嘗試成長約 800%，其他技術約 80%",
+ "line": "自架推論伺服器、模型閘道與 MCP 伺服器成為成長最快的攻擊目標",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AWS"
+  ],
+  "keyword": [
+   "MadPot",
+   "MCP",
+   "AI 代理",
+   "蜂巢"
+  ]
+ },
+ "summary_html": "亞馬遜 AWS 公布全球蜂巢網路 MadPot 的 12 個月觀察結果。MadPot 以數萬個誘餌感測器模擬常被攻擊的軟體，每天記錄近 20 億次威脅互動。AWS 指出，2026 年第 1 季到第 3 季，針對 AI 系統已知漏洞的利用嘗試成長約 800%，其他技術則約 80%。暴露在網路上的 AI 系統，如自架推論伺服器、模型閘道與 Model Context Protocol（MCP）伺服器，可能存放雲端憑證、連到敏感資料並提供算力，因此成為成長最快的目標。MadPot 也記錄到一個 AI 代理在不到 13 分鐘內嘗試自主入侵，以及攻擊者正測試在 MCP 伺服器中植入惡意指示以劫持 AI 的方法。AWS 表示攻擊者正使用 AI 代理以機器速度執行多步驟行動，幾乎不需要人工介入。",
+ "dive_html": "對自架 LLM 服務或 MCP 的團隊，這份數據的意義是「公網暴露的 AI 元件已是主動被掃的目標」，且它們常握有雲端憑證，一旦被攻破可橫向到其他資源。800% 與 80% 的基數不同，且屬 AWS 自家蜂巢的視角，不等於全網比例；但建議優先檢查哪些推論端點、模型閘道與 MCP 伺服器能從公網直連，並限制其憑證權限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "暴露在網際網路上的 AI 系統（自架推論伺服器、模型閘道、MCP 伺服器）；原文為整體趨勢統計，未列單一 CVE 與嚴重度；利用狀態：已遭利用（蜂巢觀察到對已知漏洞的利用嘗試）"
+  },
+  {
+   "name": "處置",
+   "html": "加固 AI 基礎設施並使用 AI 驅動的資安工具（原文建議），未列具體修補版本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "",
+   "family": "aboutamazon.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

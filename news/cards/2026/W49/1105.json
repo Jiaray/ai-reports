@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1105",
+ "title": "Cocos 論壇：開發者為 Creator 3.8 屬性檢查器加入吸管取色按鈕，後改用 EyeDropper、社群改出 2.4.15 版本",
+ "line": "擴充限 Windows 桌面版，放在顏色 HexString 右側，支援跨螢幕取色與 Ctrl+Z 還原",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-02T16:05:26+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "網頁遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "person": [
+   "Boyce_Lig"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8",
+   "編輯器擴充",
+   "吸管",
+   "EyeDropper"
+  ]
+ },
+ "summary_html": "論壇帳號 Boyce_Lig 在 12 月 2 日發文分享小擴充「Cocos Color Dropper」：在 Cocos Creator 屬性檢查器的顏色列 HexString 右側加入系統風格的吸管按鈕，不必切到其他工具取色再手動填回。功能含跨螢幕取色、放大預覽與 Hex 色碼、左鍵確認、Esc 或右鍵取消、取色後可用 Ctrl+Z 還原，並保留原有透明度。適用 Cocos Creator 3.8 以上的 Windows 桌面版編輯器，環境為 3.8.8；使用方式是把 color-dropper 資料夾放進專案 extensions 目錄並在擴充管理器啟用，也可從 Extension 選單「吸管取色：重新注入」重新注入按鈕。原本採先截圖再取色，需幾秒鐘，有用戶反映取色延遲；作者其後改用 EyeDropper，不再截圖，並說會加回放大鏡。討論中有人指 GitHub 連結一度 404（作者稱當時設為私人，已修正）；用戶 648435119 說已讓 GLM 改出適配 2.4.15 的版本並附壓縮檔，也有人問為何不用 Snipaste，作者答是因為想內建。",
+ "dive_html": "這類擴充補上編輯器缺口，對 3.8.x 的 Windows 用戶是輕量可試的工具；但作者自述改用 EyeDropper 才解決延遲，且原本版本仍有放大鏡缺失，穩定性取決於後續更新。2.4.15 的移植是用戶自改、沒有官方驗證，使用前建議在副本專案試用。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "给 Cocos Creator 属性检查器加一个吸管按钮",
+   "url": "https://forum.cocos.org/t/topic/178321",
+   "time": "2026-12-02T16:05:26+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "820 瀏覽 / 19 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

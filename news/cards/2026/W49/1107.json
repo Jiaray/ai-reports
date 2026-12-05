@@ -1,0 +1,68 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1107",
+ "title": "Seoul World Model 2：用自然語言查詢驅動首爾模擬，街景到空拍視角，街景 FVD 較前代降 27.3%",
+ "line": "SWM2 把「模擬什麼、從哪個高度看」交給代理流程決定，並同時訓練街景與空拍影片",
+ "born_at": "2026-12-05T20:46:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T20:46:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "KR"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "世界模型",
+   "影片生成",
+   "地理空間"
+  ]
+ },
+ "summary_html": "這篇論文提出 Seoul World Model 2（SWM2），一個以代理（agent）方式運作的真實城市模擬器。前代 SWM1 能依檢索到的街景影像生成首爾長程影片，但需使用者自行指定文字提示與鏡頭路徑，且只有街景視角。SWM2 接收自然語言查詢後，會依地形、建物等地理空間資料推導情境限制，規劃符合情境的鏡頭高度與路線（例如淹水從上方看、倒樹從地面看），把檢索到的參考影像編修成模擬草稿，再由世界模型合成中間的動態；空拍影片則由稀疏的空中全景合成。模型以空拍與街景影片聯合訓練，鏡頭運動正規化到同一尺度。結果相較 SWM1，街景 FVD 降低 27.3%、空拍鏡頭誤差降低 65.9%，在評估的影片世界模型與影片編輯模型中模擬表現最佳。",
+ "dive_html": "新意在於把「情境推導＋鏡頭規劃」從使用者手上移到代理流程，讓同一個世界模型能跨高度控制。對城市規劃與災害推演等需要「特定地點的假設情境」的應用有參考價值；限制是依賴首爾的街景與地理資料，換城市需要類似資料，且摘要只有自家基準的比較。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://huggingface.co/papers/2612.05086",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T20:46:30+08:00",
+   "heat_raw": "+92",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
