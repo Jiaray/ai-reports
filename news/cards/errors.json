@@ -783,11 +783,13 @@
     "2026-W49-0934"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "GamesBeat 與 Reuters 標題稱台積電將再追加 1,000 億美元投資，與卡上台積電澄清總額仍為 2,650 億美元的說法不同",
    "proposed": {},
    "found_at": "2026-12-05T12:48:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T12:49:05+08:00",
+   "resolved_by": "model",
+   "resolution": "卡上已寫明川普、魏哲家說法與台積電澄清的 2,650 億美元不一致，新增的標題屬同一爭議，不需更正"
   },
   {
    "id": "E50",
@@ -797,11 +799,13 @@
     "2026-W48-0010"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.48；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-05T12:48:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T12:49:05+08:00",
+   "resolved_by": "model",
+   "resolution": "不同日期、不同地區的強風特報，各自獨立的示警"
   },
   {
    "id": "E51",
@@ -811,11 +815,13 @@
     "2026-W49-0699"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.54；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-05T12:48:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T12:49:05+08:00",
+   "resolved_by": "model",
+   "resolution": "不同日期、不同地區的強風特報，各自獨立的示警"
   },
   {
    "id": "E52",
@@ -824,13 +830,15 @@
     "2026-W49-0988"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.08）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-05T12:48:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-05T12:49:05+08:00",
+   "resolved_by": "model",
+   "resolution": "補充段講的是同一場台積電亞利桑那動土典禮（庫克、蘇姿丰、魏哲家發言），與原卡同一件事"
   }
  ]
 }
