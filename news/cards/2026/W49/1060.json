@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1060",
+ "title": "ScreenSpot-Efficiency：9,160 項任務評測 GUI 代理定位速度，所有代理在複雜介面仍遠慢於人類專家",
+ "line": "新基準與 H-GATE 指標同時衡量準確度與延遲，38 個模型都在小目標與即時任務落後人類",
+ "born_at": "2026-12-05T12:48:08+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "GUI 代理",
+   "GUI grounding",
+   "ScreenSpot-Efficiency",
+   "H-GATE"
+  ]
+ },
+ "summary_html": "論文〈Time to Ground: Can GUI Grounding Match Human Efficiency?〉指出，GUI 任務需要反覆做視覺定位，效率決定完成時間；高分代理常靠延長推理、放大與裁切換取準確度，付出明顯延遲，卻缺乏以人類為基準的系統性評測。作者提出 ScreenSpot-Efficiency（SS-E）基準，含 9,160 項取自真實螢幕錄影的任務、涵蓋 36 種情境與多種裝置，包括日常快速定位與需即時反應的任務，並請人類專家替 SS-E 與另外 4 個既有基準的每項任務標註完成時間。他們同時提出 H-GATE 指標，對照逐任務的人類基準，同時衡量準確度與延遲。評測涵蓋 5 個基準、7 種 GPU、14 個模型家族、38 個模型與 87 種推論配置：最先進的代理在簡單任務接近人類專家效率，但在小目標、複雜介面與嚴格回應時間的任務上全面落後；延長推理與放大通常降低效率，適度減少視覺 token 預算可提升部分模型效率，但過度縮減會讓準確度驟降；最有效率的模型因硬體而異，混合專家（MoE）模型顯示出效率潛力。",
+ "dive_html": "這篇的價值在把「代理能不能做對」改成「做得比人快不快」，更貼近電腦操作代理的實際採用門檻。結論對產品設計有直接含意：用更長的推理換準確度未必划算，視覺 token 預算與硬體選擇會左右體驗。限制是基準取自螢幕錄影、以人類專家時間為準，不同使用者熟練度可能影響 H-GATE 的對照；摘要也沒說明各模型的具體差距，需讀原文才能判斷。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "url": "https://huggingface.co/papers/2611.41659",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "+266",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

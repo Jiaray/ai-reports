@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1061",
+ "title": "PuzzleMixEscape：94 關 3D 密室基準顯示多模態模型「知道卻做不到」，探索加複雜謎題時通關率跌至 9.1%",
+ "line": "六個前沿 MLLM 在線索集中時通關率最高 81.8%，人類全數通關",
+ "born_at": "2026-12-05T12:48:08+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "多模態大語言模型",
+   "具身代理",
+   "密室逃脫基準",
+   "CoordMem"
+  ]
+ },
+ "summary_html": "論文〈PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act〉指出，多模態大語言模型（MLLM）走向具身代理後，必須主動探索環境、整合分散線索並在自己的行動改變環境時可靠行動，但現有基準很少區分失敗是出在找不到證據、推理或執行多階段依賴。作者提出互動式 3D 密室逃脫基準 PuzzleMixEscape，共 94 關、涵蓋 6 項核心能力與 4 個難度層級。六個前沿 MLLM 呈現「知道與做到之間的鴻溝」：線索集中時最高通關率 81.8%，但複雜謎題加上大量探索時掉到 9.1%，人類玩家則全數通關。軌跡診斷顯示，模型通常能找到關鍵線索並有目的地行動，卻難以從視覺察覺失敗的物理動作、也難維持多階段計畫。作者另提出 CoordMem 記憶架構，把記憶整理與行動選擇分開，只呈現與任務相關的脈絡，通關率提升 4.2%，把完整記憶全部塞進去則毫無增益。",
+ "dive_html": "這個基準把長程具身任務的失敗拆成可診斷的環節，對做代理與遊戲 AI 的團隊有參考價值：問題不在看不到線索，而在失敗回饋與多階段計畫的維持。CoordMem 只增加 4.2%，也提醒記憶機制的幅度有限，且「全記憶無增益」暗示盲目擴大上下文並非解方。限制是只測六個模型、基準為 3D 密室這類合成環境，能否推到真實機器人或一般電腦代理，摘要沒有回答。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+   "url": "https://huggingface.co/papers/2612.00725",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "+233",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

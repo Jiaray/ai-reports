@@ -5,8 +5,8 @@
  "line": "Qwen4 系列首個開放模型，vLLM、SGLang、Unsloth 發布當天就提供支援",
  "born_at": "2026-12-04T12:51:26+08:00",
  "first_reported_at": "2026-12-04T08:00:00+08:00",
- "updated_at": "2026-12-04T12:51:26+08:00",
- "version": 1,
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -124,9 +124,90 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem: Independent evals",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-2",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem: Local performance",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-3",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem: Day-0 serving support:",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-4",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem: Quantization and adaptation:",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-5",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem: Release",
+   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/#item-1",
+   "time": "2026-12-05T10:53:58+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-05T12:48:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 Latent Space AINews 整理，Qwen4-35B-A3B 的獨立評測與本機實測陸續出爐。Artificial Analysis 稱它在 Terminal-Bench 4.1 比前代多 16 分、CritPt v2 多 10 分，但 HLE-Diamond 退步 4 分；在 DGX Spark 以 llama.cpp 的 Q4_K_M 量化執行，每秒約 55 個 token，是 Qwen3.8-27B（11.5）的 4.8 倍，提示處理快 2.5 倍，代價是尖峰記憶體 32.5 GB（Qwen3.8-27B 為 20.2 GB），多出的約 12 GB 主要是 n-gram 表，llama.cpp 的 lazy 模式可把它放到 SSD。MTP 推測解碼在 DGX Spark 用 2 個草稿 token 約加速 34%，在 M5 晶片用 3 個最佳。day-0 支援方面，vLLM 在單張 B300、GB200、H200 與 AMD MI355X 驗證，另有 transformers、llama.cpp、oMLX；SkyRL＋vLLM＋Megatron 在 10 個 DAPO 步驟中，682,536 筆 logprob 零不一致。Unsloth 稱動態 GGUF 在 300 題混合測試中，UD-Q4_K_XL 得 95.0%，BF16 為 95.3%；Hugging Face 則正替 Pi、Hermes、OpenCode、OMP、Codex 訓練適配器。",
+   "update": "Qwen4-35B-A3B 獨立評測與本機實測出爐：DGX Spark 上每秒約 55 token，是 Qwen3.8-27B 的 4.8 倍",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 0,
   "regions": 0,

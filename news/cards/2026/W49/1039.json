@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1039",
+ "title": "OpenAI 發表預印本，宣稱以 Khovanov 同調構造出推翻光滑四維龐加萊猜想的怪異四維球面",
+ "line": "預印本稱找到無法嵌入標準四維球面的怪異緊緻四維球，尚待外部驗證",
+ "born_at": "2026-12-05T12:48:08+08:00",
+ "first_reported_at": "2026-12-05T09:08:51+08:00",
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "光滑龐加萊猜想",
+   "Khovanov 同調",
+   "怪異四維球面"
+  ]
+ },
+ "summary_html": "OpenAI 12 月 4 日在 GitHub 的 OpenAI Math 專案公布預印本〈Exotic four-spheres detected by Khovanov homology〉，宣稱構造出光滑的同倫四維球面，推翻光滑四維龐加萊猜想。論文取固定環面的 j 對平行複本（每對方向相反）所形成的曲面，當 j 取遍非負整數，這些曲面在有理 skein lasagna 模中代表線性獨立的類別；而在標準球面上，空曲面即可生成該模。作者利用 framed Khovanov 同調的黏合理論，證明每個例子的任何 handle 分解都同時需要一維與三維 handle；移除一個開的坐標球後，得到無法光滑嵌入標準四維球面的怪異緊緻四維球，且兩種障礙在與任何光滑同倫四維球做連通和後仍然成立。素材只有 OpenAI 的稿件與 Hacker News 討論（97 分），尚無獨立數學家的驗證報導。",
+ "dive_html": "光滑四維龐加萊猜想是低維拓樸少數長期懸而未決的問題，若證明成立，會是 AI 實驗室首次以自己的名義宣稱解決這類基礎數學問題，與稍早 Gemini、Claude 相關的數學成果形成同一波競賽。但目前只有廠商自行放出預印本，且證明用到較新的 Khovanov 同調工具，驗證需要拓樸學者逐步審閱；在同行確認前，比較穩妥的讀法是「宣稱」而非「已證明」。可觀察的是 OpenAI 是否公開形式化證明或獨立驗證，以及這是否影響各實驗室對「研究成果」揭露門檻的做法。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "time": "2026-12-05T09:56:13+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "120 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50769342",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "time": "2026-12-05T09:08:51+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "97 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50769076",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 120,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

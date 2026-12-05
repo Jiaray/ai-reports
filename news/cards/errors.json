@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 49,
+ "next_id": 53,
  "items": [
   {
    "id": "E1",
@@ -775,6 +775,62 @@
    "resolved_at": "2026-12-05T08:57:58+08:00",
    "resolved_by": "model",
    "resolution": "誤報：補充講同一件花蓮縣長選舉驗票首日的進度，只是標題用詞不同"
+  },
+  {
+   "id": "E49",
+   "kind": "info",
+   "cards": [
+    "2026-W49-0934"
+   ],
+   "found_by": "model",
+   "status": "suspected",
+   "note": "GamesBeat 與 Reuters 標題稱台積電將再追加 1,000 億美元投資，與卡上台積電澄清總額仍為 2,650 億美元的說法不同",
+   "proposed": {},
+   "found_at": "2026-12-05T12:48:08+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E50",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-1050",
+    "2026-W48-0010"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.48；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-12-05T12:48:08+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E51",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W49-1050",
+    "2026-W49-0699"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.54；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-12-05T12:48:08+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E52",
+   "kind": "merged",
+   "cards": [
+    "2026-W49-0988"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.08）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-05T12:48:08+08:00",
+   "resolved_at": null
   }
  ]
 }

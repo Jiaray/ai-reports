@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1063",
+ "title": "Cocos Creator 3.8.8 的 Videoplayer 在華為鴻蒙 7.0 微信中播放視窗過小，其他手機微信正常全螢幕",
+ "line": "開發者在 Mate 80 Pro 實測重現，論壇回覆建議改用商店外掛把影片貼到 UI 圖片元件上",
+ "born_at": "2026-12-05T12:48:08+08:00",
+ "first_reported_at": "2026-12-04T09:38:25+08:00",
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "微信",
+   "華為"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "Videoplayer",
+   "鴻蒙",
+   "微信小遊戲"
+  ]
+ },
+ "summary_html": "Cocos 中文社區 12 月 4 日有開發者（暱稱「无名小卒」）回報，使用 Cocos Creator 3.8.8、目標平台微信小遊戲，在華為 Mate 80 Pro（鴻蒙 7.0）上，帶有 Videoplayer 元件的影片在鴻蒙版微信中播放視窗很小，其他手機的微信則正常全螢幕，詢問如何解決。論壇上目前有 1 則回覆（暱稱 rover022），沒有官方回應：該回覆建議使用 Cocos 商店一款現成外掛，能把影片直接貼在 UI 的圖片元件上播放，涵蓋開場動畫、獎勵彈窗與引導短片，支援循環、靜音、跳轉、播完回調與本地、遠端影片，外掛售價 19.9 元。原帖沒有說明是否已向官方提報，也沒有其他鴻蒙機型或微信版本的對照。",
+ "dive_html": "這是鴻蒙微信環境與 Cocos 內建 Videoplayer 相容性的單一實測，樣本只有一台機型，不能斷定是引擎、微信或鴻蒙系統的問題。對在微信小遊戲中使用影片的 Cocos 3.8.8 團隊，實際影響是要把鴻蒙機型加入影片播放的測試清單；若不想依賴原生視窗，以外掛或自行把影片渲染到紋理，是社群提供的繞法，但外掛是付費的第三方方案，未經官方背書。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Videoplayer组件在鸿蒙微信上的适配问题",
+   "url": "https://forum.cocos.org/t/topic/178341",
+   "time": "2026-12-04T09:38:25+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "190 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

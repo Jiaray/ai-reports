@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1062",
+ "title": "Recurloop Transformer：在深度與跨 token 方向同時重用權重，113M 至 1.3B 規模最高省 2.39 倍 FLOP",
+ "line": "1.3B 版在十項任務平均與四項數學、程式基準超越 Qwen3.5-2B-Base，並釋出模型、資料與程式碼",
+ "born_at": "2026-12-05T12:48:08+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-05T12:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Recurloop",
+   "迴圈 Transformer",
+   "FLOP 效率",
+   "Parallel KV cache"
+  ]
+ },
+ "summary_html": "論文〈Recurloop Transformer: Superposition Across Depth and Tokens〉探討在參數量固定時，如何進一步提高語言模型效率：垂直方向在每個 token 內迭代共享層（深度迴圈），水平方向把每個位置的最終狀態傳給下一個 token（跨 token 迴圈）。作者指出，把兩者天真地疊在單一資料流上，會讓 token 身分與攜帶的歷史互相衝突，在相同算力下不及單純的 Looped 基準。他們依消融與機制分析提出 Recurloop：閘控的 RMS 重新縮放回饋、不對稱雙流多工，以及週期性多遍排程，保留一條不受擾動的 token 路徑。在 113M 至 1.3B 參數的各規模上，相同 token 與 FLOP 下均優於標準與迴圈基準，FLOP 效率最高 2.39 倍（不重複資料時 2.0 倍），H100 實際訓練時間加速 1.64 至 1.85 倍；1.3B 版的實體追蹤與免草稿本程式執行明顯更強，並在十項任務平均與全部四項數學、程式基準上超過 Qwen3.5-2B-Base。以 Parallel KV cache 做全前綴解碼讓推論對齊訓練，1.3B 提升 7.6 分，同時保有單遍解碼速度的 87% 至 93%。作者釋出全部模型、資料與程式碼。",
+ "dive_html": "論文的賣點是「同參數、同算力下更聰明」，與近期 Qwen4 等稀疏 MoE 走的是不同的效率路線。關鍵新意在不對稱雙流，解決深度迴圈與跨 token 迴圈疊加時的表徵衝突。限制也明顯：最大只到 1.3B，是否能在數十億到兆級參數維持優勢，摘要沒有證據；與 Qwen3.5-2B-Base 的比較來自作者自選的基準組合。若釋出的程式碼能被獨立重現，可能成為小模型訓練的參考配方。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "url": "https://huggingface.co/papers/2612.03907",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-05T12:48:08+08:00",
+   "heat_raw": "+114",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
