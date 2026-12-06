@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1184",
+ "title": "USDCraft v2：讓程式代理自我改進，生成能穩定模擬的日常物件並轉移到真實機器人",
+ "line": "以可執行的零件程式描述物件，把每次模擬失敗的修正累積進測試框架，改善後續所有物件",
+ "born_at": "2026-12-06T16:48:05+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-06T16:48:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "USDCraft",
+   "機器人模擬",
+   "DailyAct",
+   "程式代理"
+  ]
+ },
+ "summary_html": "機器人在模擬環境學習時需要可穩定模擬的日常物件，但現有生成器無法為物件的每個零件各設物理模型，即使物理模型正確，資產也常模擬不穩，且過去的修復方法逐一處理物件，一個物件的修正無法幫到下一個。USDCraft v2 把日常物件生成視為由程式代理執行的「自我改進、物理型別化的程式化建模」：代理寫出可執行的零件程式，每個零件被標為剛體、桿、殼或體積，再以耦合連接。團隊建立自我改進迴圈，把每次模擬失敗的修正都存進測試框架，改善三個模組：依材質與幾何設定各零件求解器參數的穩定性規則、不需模擬即可靜態檢查每次編輯物理合理性的驗證，以及在日常動作庫下對開發資產做的模擬內驗證。論文另建 DailyAct 基準，在日常動作下測試生成資產的穩定與功能。實驗顯示 USDCraft v2 比先前生成器產出更穩定、更能運作的物件，以其生成的可變形物件在模擬中訓練的策略成功轉移到真實機器人；自我改進在可變形物與液體上也成立，代理自行做的改進可帶到沒見過的物件。 <a href=\"https://huggingface.co/papers/2612.03411\" target=\"_blank\" rel=\"noopener\">論文</a>",
+ "dive_html": "創新在於把「修一個壞資產」改成「修整個生成流程」：修正存在共用框架裡，所以資產庫越大、後面的物件越受益，這比逐物件調參更能擴張。限制是摘要沒有給量化數字，穩定度與真實機器人轉移成功率的幅度無從判斷，且驗證集中在可變形物件與日常動作，對其他材質與任務的泛化還要看全文結果。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+   "url": "https://huggingface.co/papers/2612.03411",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-06T16:48:05+08:00",
+   "heat_raw": "+46",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

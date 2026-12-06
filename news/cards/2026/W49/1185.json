@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1185",
+ "title": "EviPilot：以程式工作區讓視覺語言模型學會取證再行動，12 項視覺基準超越基礎模型",
+ "line": "持久的 Python 工作區讓模型組合工具、計算並依執行回饋修正，無需模擬器 rollout 即可轉移",
+ "born_at": "2026-12-06T16:48:05+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-06T16:48:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "EviPilot",
+   "具身代理",
+   "VLM",
+   "強化學習"
+  ]
+ },
+ "summary_html": "具身代理要在變動環境中可靠行動，需要取得並解讀視覺證據，而有效運用感知與空間工具，必須學會何時呼叫、如何組合輸出、如何回應執行回饋。論文提出 EviPilot，一個透過統一的程式化框架串起視覺推理與環境互動的視覺語言模型：持久的 Python 工作區讓模型能組合工具、對輸出做計算並重用中間結果。訓練結合冷啟動監督微調與以可驗證答案獎勵引導的代理式強化學習；訓練時視覺輸入固定，但推理是互動式的，模型執行程式碼、檢視回饋並修改計算。所得策略不需在後訓練階段跑模擬器 rollout，即可轉移到 VIGIL 與 EmbodiedBench。在 12 項視覺基準與閉環具身評測中，EviPilot 在相同框架下優於基礎模型；軌跡分析顯示工具使用隨任務而異、能依回饋修正，並能從更新的觀察中取得證據；再對 VIGIL 訓練任務做強化學習還能進一步提升。 <a href=\"https://huggingface.co/papers/2612.05163\" target=\"_blank\" rel=\"noopener\">論文</a>",
+ "dive_html": "論文的主張是「用視覺問答訓練也能學到具身執行所需的取證能力」，這讓訓練成本落在靜態資料而非昂貴的模擬 rollout，是實務上的吸引力。但摘要沒有提供各基準的提升幅度，也沒說明與其他工具使用式代理的比較，因此改善是否顯著、是否只來自程式框架本身，需要看全文數字才能判斷。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://huggingface.co/papers/2612.05163",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-06T16:48:05+08:00",
+   "heat_raw": "+39",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

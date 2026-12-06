@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1182",
+ "title": "Linux 5.10、5.15 長期支援核心 12 月 1 日終止維護，5.x 系列全數結束",
+ "line": "目前僅剩 6.1、6.6、6.12、6.18 四條長期支援（LTS）分支，最後版本為 5.10.276 與 5.15.227",
+ "born_at": "2026-12-06T16:48:05+08:00",
+ "first_reported_at": "2026-12-06T13:34:00+08:00",
+ "updated_at": "2026-12-06T16:48:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心社群"
+  ],
+  "person": [
+   "Greg Kroah-Hartman"
+  ],
+  "keyword": [
+   "Linux 核心",
+   "LTS",
+   "5.10",
+   "5.15",
+   "終止支援"
+  ]
+ },
+ "summary_html": "據 Slashdot 轉述的報導，Linux 核心維護者 Greg Kroah-Hartman 本週在核心郵件列表寫道，這兩個版本「是一段好時光」，但使用者現在應轉用「現代」版本。Linux 5.10 與 5.15 LTS 分支原預定支援到 2026 年 12 月，kernel.org 網站已於 12 月 1 日將兩者標為終止支援（EOL），最後的維護版本 5.10.276 與 5.15.227 也在同日發布。5.10 約六年前發布，帶來 ARMv8.5 記憶體標記擴充、SM2 數位簽章演算法、ISO 15765-2:2016 CAN 傳輸協定、IGMPv3/MLDv2 多播協定與 Amazon Nitro enclaves 支援；5.15 約五年多前發布，加入 Paragon Software 的新 NTFS 實作、核心內 SMB3 伺服器 ksmbd、XFS 的 2038 年問題修正與把記憶體頁遷移到持久記憶體的能力。至此，核心上已沒有仍在維護的 5.x 版本，只剩 6.x 系列的四條 LTS 分支：6.1、6.6、6.12 與 6.18；文章也提到，這意味著離第一條 7.x 系列 LTS 核心更近了一步。",
+ "dive_html": "對仍在跑 5.10 或 5.15 的嵌入式裝置、舊版發行版或雲端映像檔而言，真正的意義是之後的核心安全漏洞不再有上游修補，需要靠發行版或廠商自己回補，風險會隨時間累積。素材沒有說明各發行版（如商用長期支援版本）各自的支援期限，因此實際遷移時間表要看所用發行版的公告。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+   "url": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life",
+   "time": "2026-12-06T13:34:00+08:00",
+   "added_at": "2026-12-06T16:48:05+08:00",
+   "heat_raw": "5 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

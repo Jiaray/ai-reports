@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1187",
+ "title": "WBench-Long：840 段第一人稱導航評測互動式世界模型，最強者 10 分鐘後重訪成功率僅 19.39%",
+ "line": "17 個開放權重模型在長時間互動中暴露出短時基準看不到的三種失效",
+ "born_at": "2026-12-06T16:48:05+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-06T16:48:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "WBench-Long",
+   "世界模型",
+   "空間記憶",
+   "基準測試"
+  ]
+ },
+ "summary_html": "互動式世界模型必須遵循導航指令並在長時間互動中保持空間記憶，但現有基準很少評測超過數分鐘的互動。論文提出 WBench-Long，含 120 個環境、840 段第一人稱導航，長度從 1 分鐘到 1 小時；評測使用共用的等時長反向動作腳本、以局部運動估計限制姿態估計漂移累積，並以閘控重訪驗證排除靜止或崩壞的輸出，指標經受控失敗測試與人類研究驗證。評測 17 個開放權重模型後發現短時基準錯過的三種失效：近半數在數分鐘內就達到原生生成上限，且重新開始後很少能回到先前去過的地方；能連續生成一小時的 9 個模型中，6 個在相同指令下旋轉誤差呈統計上顯著上升，光流分析證實其中 3 個失去轉向方向；所有架構的重訪成功率都隨兩次造訪的間隔下降，最強模型在 2 分鐘內重訪通過率為 82.52%，超過 10 分鐘僅 19.39%。 <a href=\"https://huggingface.co/papers/2612.05396\" target=\"_blank\" rel=\"noopener\">論文</a>",
+ "dive_html": "82.52% 對 19.39% 的落差說明目前世界模型的「記憶」多半是短期的，這直接限制它們用於遊戲、模擬或機器人訓練這類需要長時間一致性的場景。基準的價值在把失效拆成可量化的三種型態，後續研究能對症下藥；但評測對象全是開放權重模型，閉源系統的表現不在此列。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+   "url": "https://huggingface.co/papers/2612.05396",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-06T16:48:05+08:00",
+   "heat_raw": "+32",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
