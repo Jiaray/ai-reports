@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1154",
+ "title": "二手 Telstra 5G 路由器出廠即連上他人 Tailscale 網路並廣播使用者區網，另有監聽所有介面的免密碼 root shell",
+ "line": "捷克買家在二手平台買到 Arcadyan AW1000 路由器，發現機內已被設為他人 Tailscale 網路的出口節點",
+ "born_at": "2026-12-06T12:47:30+08:00",
+ "first_reported_at": "2026-12-05T21:59:52+08:00",
+ "updated_at": "2026-12-06T12:47:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "硬體與消費電子",
+   "電信"
+  ],
+  "org": [
+   "Telstra",
+   "Tailscale"
+  ],
+  "keyword": [
+   "二手路由器",
+   "Tailscale",
+   "後門",
+   "Arcadyan AW1000",
+   "OpenWrt"
+  ]
+ },
+ "summary_html": "作者在 2026 年 11 月下旬透過捷克二手平台 Bazoš.cz 購入一台 Telstra 5G Modem 2（Arcadyan AW1000 Ultra，內建 MediaTek T750、Fibocom FG360 5G 模組、兩組 MT7915 Wi-Fi 6、16 GB eMMC），機器跑的是 Linux 4.19.190 上的廠商版 OpenWrt 19.07.7，並開著 root SSH。收到後他以 SSH 登入檢查，發現機器已連上別人的 Tailscale 網路：被設為出口節點（exit node）、把他家的區網 192.168.1.0/24 當子網路由廣播、金鑰到期被關閉，節點名稱是 telstra-black- 加上他的姓氏。該節點建立於 11 月 25 日 13:59（捷克時間），正是他第一次在平台上聯絡賣家的那天，比雙方談妥交易早了一整天。賣家以 160 歐元賣出「全新、保固中」的黑色 V2，另加 500 捷克克朗做 O2 Connect 調整與一項未說明的「備份方案」。作者還在韌體裡發現監聽所有介面、不需密碼的 root shell，並寫有向賣家查證、判斷該機是否真被使用過的章節。",
+ "dive_html": "這起事件顯示二手網通設備的風險不只在舊韌體漏洞：賣家若預先植入 Tailscale 節點，等於握有進入買家內網的合法加密通道，且不易被一般防火牆察覺。對公司與遊戲團隊而言，採購二手路由器、辦公室測試機或 CPE 設備都應重刷韌體並檢查現有的隧道與帳號；本案是單一買家的自述，規模與賣家意圖文中未證實，不宜外推為批量攻擊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Telstra 5G Modem 2（Arcadyan AW1000 Ultra，MediaTek T750、Fibocom FG360 數據機）的二手「解鎖版」；作者說同類 ex-Telstra 機器在歐洲各地以解鎖 5G 路由器名義流通，另有「不只我這台」的段落；CVE 編號與嚴重度：原文未提供；利用狀態：未說明（作者實際發現已被連入他人 Tailscale 網路）。"
+  },
+  {
+   "name": "處置",
+   "html": "文章列有「如果你買了這型號」的檢查步驟，並另寫第二篇說明清除並改刷 Linux 6.12＋OpenWrt 25.12；具體指令本文未摘錄，以原文為準。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "time": "2026-12-05T21:59:52+08:00",
+   "added_at": "2026-12-06T12:47:30+08:00",
+   "heat_raw": "75 points",
+   "family": "blog.euhe.eu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

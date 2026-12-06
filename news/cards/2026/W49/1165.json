@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1165",
+ "title": "Grounded Policy Learning：以反事實畫面配對訓練電腦操作代理，OSWorld-Verified 成功率在 Qwen3.5-9B 上由 37.6% 升至 48.0%",
+ "line": "論文指出代理常不看當下畫面就預測動作，提出獎勵「與當前畫面相符的動作」的強化學習框架",
+ "born_at": "2026-12-06T12:47:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-06T12:47:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "電腦操作代理",
+   "強化學習",
+   "OSWorld-Verified",
+   "CUASense",
+   "Qwen3.5"
+  ]
+ },
+ "summary_html": "這篇論文指出，電腦操作代理（CUA）常做出對任務合理、但與當前螢幕不符的動作。作者認為原因在於對人類示範的模仿學習：幾乎每個示範動作都有預期效果，代理因此可以只靠指令與先前動作預測下一步，而不必讀當前畫面。他們提出 Grounded Policy Learning（GPL），用強化學習獎勵與當前畫面相符的動作，而非只是對任務合理的動作；為避免代理不看畫面也拿到獎勵，GPL 先建構反事實狀態配對，保持指令與先前動作相同，把截圖與代理動作前寫的畫面描述，與擬真的變體對照，變體是把描述中的一句換成前一畫面或下一畫面的描述，或把截圖中的一個介面元素換成另一張截圖的相似元素。作者還提出新基準 CUASense，其畫面敏感度指數衡量只編輯當前截圖時代理動作的變化。僅用 1K 筆 AgentNet 示範，GPL 讓 Qwen3.5-9B 的 OSWorld-Verified 成功率由 37.6% 升至 48.0%，UI-Venus-2-9B 由 63.6% 升至 68.3%，Qwen3.5-9B 的畫面敏感度指數由 54.7 升至 63.0。",
+ "dive_html": "論文把「代理沒在看畫面」這個失敗模式量化成可測的指標，並用反事實配對逼迫模型依賴畫面，思路可移植到其他以示範資料訓練的代理。成績只有兩個 9B 級模型、且只用 1K 示範，是否在更大模型或其他任務上維持，摘要沒有說明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Grounded Policy Learning for Computer Use Agents",
+   "url": "https://huggingface.co/papers/2612.04357",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-06T12:47:30+08:00",
+   "heat_raw": "+39",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

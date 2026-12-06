@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1163",
+ "title": "Agentic Geometric Perception：讓程式碼代理為每個樣本寫程式，在 16 個基準設定中 15 個超越最強既有方法",
+ "line": "論文提出讓代理在推論時搜尋推論流程本身，用現成程式碼代理組合既有 3D 視覺方法",
+ "born_at": "2026-12-06T12:47:30+08:00",
+ "first_reported_at": "2026-12-04T08:00:00+08:00",
+ "updated_at": "2026-12-06T12:47:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "幾何感知",
+   "程式碼代理",
+   "相機位姿估計",
+   "點追蹤",
+   "視角合成"
+  ]
+ },
+ "summary_html": "這篇 Hugging Face 論文榜上的論文探討「幾何感知」，也就是從影像與影片還原 3D 結構與運動。作者指出，現有方法無論是前饋式、最佳化式或兩者結合，推論流程都是事先設計好的，難以處理意料外的輸入或修正錯誤。他們提出 Agentic Geometric Perception：代理用測試時運算去搜尋推論流程本身。實作上，他們用一個現成的程式碼代理，輸入影像或影片、自然語言任務描述，以及既有方法作為工具，由代理為每個樣本撰寫並執行量身打造的程式，不需針對任務訓練。在涵蓋相機與物體位姿估計、點追蹤、視角合成的 12 項任務上，這個極簡實作在 16 個基準設定中的 15 個勝過最強的既有方法，準確度最高提升 5.8 倍。代理寫出的程式也呈現了有用的資訊與幾何推理組合。",
+ "dive_html": "創新點是把「選用哪些視覺方法、怎麼串接」交給代理在每個樣本上即時決定，而不是固定管線，因此單一框架就涵蓋多種任務。限制是論文摘要只提供基準成績，沒有交代每個樣本的運算成本與延遲，實務上是否划算還要看推論預算；代理生成的程式組合也提供了後續設計專用方法的線索。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "time": "2026-12-04T08:00:00+08:00",
+   "added_at": "2026-12-06T12:47:30+08:00",
+   "heat_raw": "+77",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

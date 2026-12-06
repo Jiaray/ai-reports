@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1153",
+ "title": "OpenAI 開源 mcpfs：把 MCP 伺服器掛成唯讀檔案系統，以一般 Unix 工具讀取資源與呼叫工具",
+ "line": "OpenAI 在 GitHub 釋出以 Rust 寫成的 mcpfs，標明是開發者示範、尚未達到正式環境可用",
+ "born_at": "2026-12-06T12:47:30+08:00",
+ "first_reported_at": "2026-12-05T21:06:08+08:00",
+ "updated_at": "2026-12-06T12:47:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "MCP",
+   "mcpfs",
+   "FUSE",
+   "virtio-fs",
+   "Rust"
+  ]
+ },
+ "summary_html": "OpenAI 在 GitHub 公開 mcpfs，可把一個或多個 MCP 伺服器以唯讀檔案系統的形式呈現：在本機透過 Linux FUSE 掛載，或經 vhost-user virtio-fs 提供給 Linux 客體機。使用者可用一般 Unix 工具開啟資源與技能檔，並把每個掛載出來的工具當成 shell 指令執行，用具名選項或 JSON 輸入傳參數。專案以 Rust 與 Cargo 建置，產出本機掛載（mcpfs-fusefs）、VM 後端（mcpfs-virtiofs）與客體端輔助程式（mcpfs）三個執行檔，範例涵蓋 FUSE 與 QEMU 的單伺服器、多伺服器組合，並用 OpenAI 文件的公開 MCP 伺服器示範搜尋。README 明講這是開發者示範、尚未達到正式環境可用，只應搭配信任的 MCP 伺服器；掛載時會立即處理伺服器目錄，伺服器緩慢或故障會拖慢同一掛載上所有伺服器的啟動。該貼文在 Hacker News 取得 121 分。",
+ "dive_html": "這個設計把 MCP 工具轉成檔案與指令，讓只會用 shell 的代理（或沒有 MCP 用戶端的環境）也能用同一組工具，也讓工具說明可用 `--help` 查閱，是降低 MCP 整合成本的另一條路。限制在 README 已點明：僅支援 Linux、啟動時要先處理完整目錄、信任邊界全靠使用者自行把關，因此目前較適合實驗與沙箱場景，不是現成的正式方案。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "time": "2026-12-05T21:06:08+08:00",
+   "added_at": "2026-12-06T12:47:30+08:00",
+   "heat_raw": "121 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50773105",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 121,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
