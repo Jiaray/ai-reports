@@ -941,11 +941,13 @@
     "2026-W49-0699"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.42；相同的機構人物：中央氣象署、國家災害防救科技中心；一句話也相近（0.50））",
    "proposed": {},
    "found_at": "2026-12-06T12:47:30+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-06T12:48:34+08:00",
+   "resolved_by": "model",
+   "resolution": "不同日期、不同縣市的強風特報，各是獨立的氣象署發布"
   },
   {
    "id": "E60",
@@ -955,11 +957,13 @@
     "2026-W49-0933"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.52；一句話也相近（0.68））",
    "proposed": {},
    "found_at": "2026-12-06T12:47:30+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-06T12:48:34+08:00",
+   "resolved_by": "model",
+   "resolution": "12 月 6 日與 4 日各自發布的強風特報，涵蓋地區與生效時間不同"
   },
   {
    "id": "E61",
@@ -968,13 +972,15 @@
     "2026-W49-1118"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-06T12:47:30+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-06T12:48:34+08:00",
+   "resolved_by": "model",
+   "resolution": "科技新報報導的是輝達重查台灣出貨後的供應鏈影響，與原卡同屬一件事"
   }
  ]
 }
