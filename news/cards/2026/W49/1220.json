@@ -1,0 +1,106 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1220",
+ "title": "MiniMax 伙伴日：CEO 閆俊傑稱 M4 自評僅 50 分，以 SSD 承接 KV 快取減少 HBM 依賴",
+ "line": "MiniMax 創辦人閆俊傑說明 M4 的稀疏注意力與 SSD 快取設計，稱內部只打 50 分",
+ "born_at": "2026-12-06T20:45:00+08:00",
+ "first_reported_at": "2026-12-06T17:37:08+08:00",
+ "updated_at": "2026-12-06T20:45:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax",
+   "華為",
+   "阿里巴巴平頭哥",
+   "Nvidia"
+  ],
+  "person": [
+   "閆俊傑"
+  ],
+  "keyword": [
+   "M4",
+   "MSA 稀疏注意力",
+   "MFlashKV",
+   "KV Cache",
+   "HBM"
+  ]
+ },
+ "summary_html": "MiniMax 於 12 月 6 日在上海舉辦伙伴日，創辦人閆俊傑表示，剛發布的 M4 大概率是目前國內最好的模型，但公司內部評分只有 50 分。依官方部落格，M4 是開放權重的原生多模態 MoE 模型，總參數 2.74 兆、每 token 啟用 660 億、支援百萬脈絡，並適配華為昇騰 950DT 與阿里平頭哥真武 M890。技術報告稱，在單用戶輸出 100 TPS 條件下，部署於昇騰 950DT 的 M4，推理吞吐達 Nvidia GB300 部署 Kimi K3.1 方案的 3 倍；950DT 的 HBM 容量僅為 GB300 的 50%，FP4 峰值算力約為 13%。閆俊傑說，國內 HBM 缺乏，因此 MiniMax 發明稀疏注意力 MSA（已更新到第二版），並把 KV 計算放到 SSD，配套系統為 MFlashKV：利用模型數十層、提前兩層預判需讀取的資料，再從 SSD 預取。他稱長代理任務只有約千分之二的資料需參與計算；強化學習訓練系統讓吞吐再提高 50%，目前強化學習算力只用了 20%，下一版計畫推到 50%。他也提到 M3 的失敗，說公司因此重構組織與基礎設施，讓全公司圍繞單一目標。另據證券時報，MiniMax 開源視頻模型 H3 開放權重 4 個月累計下載破 2 億次，近 30 天平均約每秒 26 次。",
+ "dive_html": "這場演講的重點是「算力受限下的工程路線」：把 KV 快取的計算轉移到 SSD，對 HBM 稀缺的國產晶片環境有直接意義，但吞吐比較的對象是自家方案對上 GB300 部署的 Kimi，條件、批次與精度未公開，3 倍數字宜視為廠商自報。自評 50 分與強化學習只用 20% 算力，也是在替下一版預留期待。可持續看的是 MFlashKV 與 MSA 是否有獨立驗證或開源實作。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "鈦媒體",
+   "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+   "url": "https://www.tmtpost.com/8230850.html",
+   "time": "2026-12-06T19:55:03+08:00",
+   "added_at": "2026-12-06T20:45:00+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+   "url": "https://www.ithome.com/1/037/750.htm",
+   "time": "2026-12-06T18:16:56+08:00",
+   "added_at": "2026-12-06T20:45:00+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层",
+   "url": "https://www.ithome.com/1/037/719.htm",
+   "time": "2026-12-06T17:37:08+08:00",
+   "added_at": "2026-12-06T20:45:00+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

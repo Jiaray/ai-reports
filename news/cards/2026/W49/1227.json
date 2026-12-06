@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1227",
+ "title": "Intel 證實 Alder、Raptor、Meteor Lake 等 CPU 的超執行緒缺陷，標示硬體「不修」",
+ "line": "Intel 勘誤文件載明超執行緒缺陷，晶片不改版，只可能靠主機板韌體緩解",
+ "born_at": "2026-12-06T20:45:00+08:00",
+ "first_reported_at": "2026-12-06T15:53:47+08:00",
+ "updated_at": "2026-12-06T20:45:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Intel"
+  ],
+  "keyword": [
+   "Hyper-Threading",
+   "Alder Lake",
+   "Raptor Lake",
+   "Meteor Lake",
+   "勘誤"
+  ]
+ },
+ "summary_html": "據 TechPowerUp 12 月 5 日報導，Intel 在 2026 年 11 月的規格更新中記載一項超執行緒缺陷：在特定微架構條件下執行長延遲指令時，同一實體核心上一個邏輯執行緒會延遲另一個的指令執行。Intel 僅表示系統軟體「可能不會如預期運作」，未公開觸發的指令、發生頻率與實際效能影響。該勘誤列為「No Fix」，不會有硬體改版。報導指 Intel 近期處理器家族已逐漸放棄超執行緒，過去也曾記載 Raptor Lake 的 RPL063 電壓請求過高導致不穩的勘誤。",
+ "dive_html": "這是功能性勘誤而非安全漏洞，目前沒有利用報導，對開發團隊多半是「效能或穩定性偶發異常」的潛在原因。若遇到無法重現的延遲抖動，可把這項勘誤列入排查，並留意主機板廠 BIOS 更新；是否需要為此關閉超執行緒，要等 Intel 或廠商公布實測影響再評估。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Alder Lake（ADL095）、Raptor Lake 與 Refresh（RPL081）、Meteor Lake（MTL085）及部分 Core Ultra 200U（ARL080）處理器，僅限啟用超執行緒的系統；原文無 CVE 與嚴重度；利用狀態：未說明（屬規格勘誤，無攻擊報導）"
+  },
+  {
+   "name": "處置",
+   "html": "Intel 標示矽晶片「No Fix」，建議主機板與筆電廠商可能以 BIOS／韌體緩解；關閉超執行緒非官方列出的解法，僅有評論者提出"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "time": "2026-12-06T15:53:47+08:00",
+   "added_at": "2026-12-06T20:45:00+08:00",
+   "heat_raw": "136 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50781892",
+   "family": "tldrdailynews.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 136,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

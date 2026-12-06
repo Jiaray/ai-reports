@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1221",
+ "title": "SQLite 作者 Hipp：3.54.1 是最後一個「純人工撰寫」版本，AI 產生的 bug 回報湧入",
+ "line": "Hipp 稱自 10 月中起 bug 回報暴增，多數由機器產生，團隊疲於分類",
+ "born_at": "2026-12-06T20:45:00+08:00",
+ "first_reported_at": "2026-12-06T19:34:00+08:00",
+ "updated_at": "2026-12-06T20:45:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SQLite"
+  ],
+  "person": [
+   "D. Richard Hipp",
+   "Bruce Li"
+  ],
+  "keyword": [
+   "SQLite 3.54.1",
+   "AI 產生 bug 回報",
+   "開源維護"
+  ]
+ },
+ "summary_html": "Slashdot 引述 HackerNoon 專訪，SQLite 作者 D. Richard Hipp 說，最新公開版本 3.54.1「100% 為人類撰寫」，且「這會是最後一個這樣的版本」。他說 10 月中旬起突然湧入大量 bug 回報，多數並非人類寫的，許多只是「人類根本碰不到的細瑣問題」，有些則是機器誤讀文件；不論真偽都得分析與分類。過去團隊一天處理三、四個 bug，現在多數日子有 10 到 20 個，有幾天超過 40 個；12 月 3 日受訪當天上午已有 13 個。他形容「我覺得這幾個月像在打仗……我得守住防線」。專訪由系統工程師 Bruce Li 撰寫，約 5,000 字。SQLite 是全球部署最廣的資料庫引擎，用於 iPhone、Android、各大瀏覽器與空巴 A350 飛行軟體。",
+ "dive_html": "這則顯示 AI 掃描程式碼降低回報成本，卻把分類成本轉嫁給少數維護者，是開源專案共同的壓力，不只 SQLite。「最後一個人類版本」的說法來自受訪者本人，是否意味他會開始使用 AI 輔助開發並未在摘要交代，需看後續版本與政策說明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "The Last Human Release of SQLite",
+   "url": "https://developers.slashdot.org/story/26/12/06/0846243/the-last-human-release-of-sqlite",
+   "time": "2026-12-06T19:34:00+08:00",
+   "added_at": "2026-12-06T20:45:00+08:00",
+   "heat_raw": "2 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
