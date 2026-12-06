@@ -36,7 +36,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | bleepingcomputer | BleepingComputer | rss | https://www.bleepingcomputer.com/feed/ |  | 30 | 是 | security_news | 新聞 | en | security |  | 2026-11-25 | 2026-12-06 |  |
 | thehackernews | The Hacker News | rss | https://feeds.feedburner.com/TheHackersNews |  | 30 | 是 | security_news | 新聞 | en | security |  | 2026-11-25 | 2026-12-06 |  |
 | ithome_security | iThome 資安 | rss | https://www.ithome.com.tw/rss | 資安,漏洞,駭客,勒索,惡意,釣魚,外洩,零時差,後門,CVE | 30 | 是 | security_news | 新聞 | zh-TW | security |  | 2026-11-25 | 2026-12-04 | 全站 feed 用資安關鍵字篩 |
-| hn_security | Hacker News | hackernews | https://news.ycombinator.com | security,vulnerability,CVE,exploit,ransomware,malware,breach,zero-day | 15 | 是 | community | 新聞 | en | security |  | 2026-11-25 | 2026-12-05 | 近 24 小時關鍵字搜尋 |
+| hn_security | Hacker News | hackernews | https://news.ycombinator.com | security,vulnerability,CVE,exploit,ransomware,malware,breach,zero-day | 15 | 是 | community | 新聞 | en | security |  | 2026-11-25 | 2026-12-06 | 近 24 小時關鍵字搜尋 |
 | lobsters_security | Lobsters | lobsters_security | https://lobste.rs/hottest.json |  | 10 | 是 | community | 新聞 | en | security |  | 2026-11-25 | 2026-12-06 | hottest 裡帶 security 標籤的 |
 | cisa_advisories | CISA | rss | https://www.cisa.gov/cybersecurity-advisories/all.xml |  | 10 | 是 | security_advisories | 新聞 | en | security |  | 2026-11-26 | 2026-12-05 | 美國官方漏洞與攻擊公告（含工控） |
 | the_record | The Record | rss | https://therecord.media/feed |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-05 | 國家級攻擊與資安政策 |
@@ -88,7 +88,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | nyt_asia | NYT Asia Pacific | rss | https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml |  | 15 | 否 | politics_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-06 | 付費牆，只有標題與摘要 |
 | npr_news | NPR News | rss | https://feeds.npr.org/1001/rss.xml |  | 10 | 是 | headlines | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-06 | NPR 新聞總覽；feed 只留 10 則 |
 | solidot | Solidot | rss | https://www.solidot.org/index.rss |  | 15 | 是 | tech_media | 新聞 | zh-CN | scitech |  | 2026-11-26 | 2026-12-06 | 中文版 Slashdot，短訊 |
-| tmtpost | 鈦媒體 | rss | https://www.tmtpost.com/rss.xml |  | 15 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2026-12-05 | 中國科技商業；feed 帶全文 |
+| tmtpost | 鈦媒體 | rss | https://www.tmtpost.com/rss.xml |  | 15 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2026-12-06 | 中國科技商業；feed 帶全文 |
 | kr36 | 36氪 | rss | https://feed.quanwenrss.com/feed/36kr-latest.xml |  | 15 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2026-12-04 | quanwenrss 代理（原站 feed 沒有時間）；每則連回 36kr.com |
 | new_sciencealert_com | ScienceAlert | rss | https://www.sciencealert.com/feed/gn/ |  | 10 | 是 | discovered | 新聞 | en-US | scitech |  | 2026-11-26 | 2026-12-06 | 2026-11-26 自動進主線；網站 https://www.sciencealert.com |
 | cna_mainland | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/mainland |  | 15 | 是 | cross_strait_news | 新聞 | zh-TW | polsoc |  | 2026-11-25 | 2026-12-06 | 中央社兩岸分類 |
@@ -97,7 +97,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | rfi_cn | RFI 中文 | rss | https://www.rfi.fr/cn/rss |  | 20 | 是 | cross_strait_news | 新聞 | zh-CN | polsoc |  | 2026-11-26 | 2026-12-06 | 法廣中文，中國與港澳台 |
 | dw_cn | DW 中文 | rss | https://rss.dw.com/rdf/rss-chi-all |  | 15 | 是 | cross_strait_news | 新聞 | zh-CN | polsoc |  | 2026-11-26 | 2026-12-06 | 德國之聲中文 |
 | guardian_us_politics | The Guardian US politics | rss | https://www.theguardian.com/us-news/us-politics/rss |  | 20 | 是 | politics_news | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-06 |  |
-| politico_eu | Politico Europe | rss | https://www.politico.eu/feed/ |  | 15 | 是 | politics_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-05 | 歐盟政治 |
+| politico_eu | Politico Europe | rss | https://www.politico.eu/feed/ |  | 15 | 是 | politics_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-06 | 歐盟政治 |
 | wsj_world | WSJ World News | rss | https://feeds.content.dowjones.io/public/rss/RSSWorldNews |  | 15 | 否 | politics_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-06 | 付費牆，只有標題與摘要；美國新聞在國際媒體池 pool_wsj |
 | guardian_society | The Guardian Society | rss | https://www.theguardian.com/society/rss |  | 20 | 是 | society_news | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-06 |  |
 | udn_money_focus | 經濟日報 | rss | https://money.udn.com/rssfeed/news/1001/5590?ch=money |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2026-12-06 | 財經要聞 |
@@ -136,7 +136,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-12-05 | 中央社影劇分類 |
 | deadline | Deadline | rss | https://deadline.com/feed/ |  | 10 | 是 | entertainment_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-06 | 則數 20→10（2026-11-26 第一次全收 12 則收 2） |
 | cna_sport | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/sport |  | 10 | 是 | sports_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-12-06 | 中央社運動分類；則數 15→10（2026-11-26 第一次全收 13 則收 2） |
-| bbc_sport | BBC Sport | rss | https://feeds.bbci.co.uk/sport/rss.xml |  | 10 | 是 | sports_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-03 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
+| bbc_sport | BBC Sport | rss | https://feeds.bbci.co.uk/sport/rss.xml |  | 10 | 是 | sports_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-06 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
 | pool_bbc_arts | BBC Entertainment & Arts | pool | https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-05 |  |
 
 ## 視角
