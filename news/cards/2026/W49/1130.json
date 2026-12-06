@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1130",
+ "title": "Mistral 推出程式代理 Vibe，主打大型程式碼庫的長時間任務，提供 macOS、Windows 桌面版",
+ "line": "Vibe 以 Mistral Large 4 驅動，宣稱能搜尋網路、檢查日誌與文件，iOS、Android 版標示即將推出",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-05T23:38:36+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "併購投資"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mistral AI"
+  ],
+  "keyword": [
+   "Mistral Vibe",
+   "Mistral Large 4",
+   "程式代理"
+  ]
+ },
+ "summary_html": "Mistral 在產品頁推出程式代理 Vibe，標語是「為龐大程式碼庫打造的程式代理」，定位為處理長時間任務、熟悉使用者知識與工具的 AI 代理。目前提供 macOS 與 Windows 下載，Linux、iOS、Android 版標示「即將推出」。頁面的示範以 Mistral Large 4 回答一個資安問題：EC2 上的文件預覽服務會抓取使用者貼上的網址，紅隊稱已取出服務的 IAM 角色憑證。代理先判斷這是伺服器端請求偽造（SSRF）攻擊面，推測鏈條終點是 169.254.169.254 的中繼資料服務，並在回答前主動搜尋 IMDSv2 預設設定與 GuardDuty 偵測相關資料，最後列出攻擊步驟、如何在日誌確認與優先修補項目。這則在 Hacker News 獲得 309 分。頁面沒有給出價格、評測數字或與其他程式代理的比較。",
+ "dive_html": "產品頁示範的是「查資料後再作答」的代理流程，而不是程式碼生成速度或評測分數，顯示 Mistral 想在長任務與工具整合上競爭，而非只拚模型基準。但頁面沒有公布價格、支援的模型與評測結果，也沒說明「大型程式碼庫」的實際規模上限，目前只能視為產品定位宣告；實際表現要等開發者試用回饋。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "time": "2026-12-05T23:38:36+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "309 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "family": "mistral.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 309,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

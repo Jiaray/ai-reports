@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1121",
+ "title": "GL.iNet 承認 11 月應變期間對客戶路由器建立反向 shell，此前研究人員曾將該 IP 視為惡意",
+ "line": "廠商稱 11 月 20 至 21 日對 170.39.226.219 的連線是自家調查與修復行動，引發未經授權存取客戶裝置的質疑",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-05T23:05:15+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "犯罪執法"
+  ],
+  "sector": [
+   "硬體與消費電子",
+   "網路平台"
+  ],
+  "org": [
+   "GL.iNet",
+   "RemoteToHome Consulting"
+  ],
+  "keyword": [
+   "GoodCloud",
+   "反向 shell",
+   "KVM",
+   "路由器"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，11 月駭客利用 GL.iNet 的 GoodCloud 遠端管理平台漏洞，把自訂惡意程式植入客戶的路由器與 KVM 裝置。事後客戶與研究人員在受感染路由器上發現以 root 權限連到 170.39.226.219 的反向 shell，當時被認為是入侵者所為。RemoteToHome Consulting 檢查 183 台路由器，發現 152 台有可疑活動。GL.iNet 在 12 月 4 日更新中承認，11 月 20 日至 21 日對該 IP 的連線（包括反向 shell）其實是自家調查與修復行動的一部分。報導指出，這引出幾個疑問：廠商如何遠端進入客戶自有裝置、使用者是否授權、這些連線是否讓裝置暴露於額外風險；原文沒有進一步說明授權依據或哪些裝置被連線。",
+ "dive_html": "這件事的風險在於「分不清攻擊者與廠商」：同一個 IP 一度被當成入侵指標，廠商承認用過，讓依賴該 IP 做封鎖或鑑識判斷的使用者可能誤判。若廠商能不經使用者同意，以 root 權限進入裝置，雲端管理平台本身就是高價值目標，擁有 GL.iNet 設備的團隊應先停用 GoodCloud 遠端管理，並比對日誌時間：只有 11 月 20 至 21 日之外的連線才較可能與攻擊者有關。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GL.iNet 路由器與 KVM 裝置，經 GoodCloud 遠端管理平台遭植入自訂惡意程式；RemoteToHome Consulting 檢查 183 台路由器，其中 152 台有可疑活動（24 台有 root 權限反向 shell、47 台有舊版持久後門、81 台有遠端指令執行跡象）。CVE 與受影響版本：原文未提供；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "GL.iNet 12 月 4 日更新聲明，說明 11 月 20 至 21 日對 170.39.226.219 的連線（含反向 shell）屬於自家調查與修復，使用者日誌可能看到外連的調查連線；具體修補版本與使用者端緩解措施，原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "time": "2026-12-05T23:05:15+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

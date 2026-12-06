@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1122",
+ "title": "FBI 警告：駭客以自主式 AI 框架攻擊政府、執法與關鍵基礎設施，自 10 月起持續",
+ "line": "AI 框架可把偵察到資料竊取的步驟自動化，但整體行動仍由人類攻擊者指揮",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-06T01:28:53+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "犯罪執法"
+  ],
+  "sector": [
+   "能源與公用事業",
+   "電信"
+  ],
+  "org": [
+   "美國聯邦調查局"
+  ],
+  "keyword": [
+   "自主式 AI 攻擊"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，美國聯邦調查局（FBI）警告，駭客正利用自主式人工智慧框架，攻擊全球的政府機關、執法單位與關鍵基礎設施組織，這類攻擊至少從 10 月起持續進行。這些工具能把從偵察到資料竊取的入侵步驟自動化，但整體行動仍由人類攻擊者主導與指揮。素材（ICSDA 整理）指出，原報導沒有提供具體框架名稱、使用的漏洞、CVE 編號、受害組織數量或實際損失。",
+ "dive_html": "FBI 特別強調「人類仍在指揮」，顯示目前的威脅是把原本需多人輪班的探測與資料整理壓縮成自動化流程，使攻擊速度與規模提高，而不是 AI 自主入侵。由於細節缺乏，防守方暫時難以對照指標，較實際的做法是檢查現有偵測是否抓得到「短時間大量探測、快速橫向移動」這類不像人的行為。這則與同日其他 AI 自動化攻擊事件（例如 DoorDash 事件）可互相參照。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "全球政府機關、執法單位與關鍵基礎設施（含能源、電信）；具體 AI 框架、漏洞、CVE、受害組織數量與外洩資料類型，原文均未提供；利用狀態：已遭利用（FBI 稱攻擊持續中）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文沒有 FBI 提供的具體處置；ICSDA 整理的一般建議為對遠端存取與特權帳號啟用多因子驗證與最小權限、集中蒐集日誌並針對大量探測與異常資料外送告警（ICSDA 觀點）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "time": "2026-12-06T01:28:53+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

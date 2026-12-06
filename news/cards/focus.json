@@ -1,12 +1,12 @@
 {
  "schema": 3,
- "built_at": "2026-12-05T20:47:32+08:00",
+ "built_at": "2026-12-06T08:44:49+08:00",
  "window_hours": 24,
  "limit": 10,
  "today": {
-  "date": "2026-12-05",
-  "new": 181,
-  "supplemented": 12
+  "date": "2026-12-06",
+  "new": 17,
+  "supplemented": 5
  },
  "cards": [
   {
@@ -14,8 +14,8 @@
    "title": "黃仁勳參院銀行委員會公開作證：承認晶片遭走私、婚外情與安全許可未申報，兩黨議員質疑可信度",
    "line": "輝達執行長在逾三小時聽證會上遭兩黨輪番追問，國會考慮傳喚輝達董事會成員",
    "born_at": "2026-12-04T08:50:13+08:00",
-   "updated_at": "2026-12-04T16:43:07+08:00",
-   "version": 3,
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 4,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -78,18 +78,75 @@
     ]
    },
    "last_update": {
-    "at": "2026-12-04T16:43:07+08:00",
+    "at": "2026-12-06T08:44:49+08:00",
     "kind": "supplement",
-    "text": "華倫聽證會後表示黃仁勳「對國會說謊、這是重罪」，馬斯克則批評聽證會只是政客作秀",
+    "text": "眾議院公布的黃仁勳閉門問詢逐字稿顯示，他在近 11 小時問答中說了 260 次「不記得」或「不知道」",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-12-03T22:57:00+08:00",
    "event_at": "2026-12-03T22:57:00+08:00",
-   "supplemented_at": "2026-12-04T16:43:07+08:00",
+   "supplemented_at": "2026-12-06T08:44:49+08:00",
    "heat_rank": 0.0,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
+  },
+  {
+   "id": "2026-W49-1035",
+   "title": "福建寧德沈海高速公路隧道貨車起火，26 人死亡",
+   "line": "12 月 4 日深夜半掛車起火釀濃煙，多數罹難者死於吸入濃煙",
+   "born_at": "2026-12-05T12:48:08+08:00",
+   "updated_at": "2026-12-05T12:48:08+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "災害與事故"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "意外事故"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "中國中央電視台",
+    "新華社"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 14,
+    "regions": 8,
+    "media_weight": 29,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T09:44:43+08:00",
+   "event_at": "2026-12-05T09:44:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.0034129692832764505,
+   "exploited": false,
+   "focus_at": "2026-12-05T12:48:08+08:00"
   },
   {
    "id": "2026-W49-0934",
@@ -166,66 +223,9 @@
    "first_reported_at": "2026-12-05T03:15:03+08:00",
    "event_at": "2026-12-05T03:15:03+08:00",
    "supplemented_at": "2026-12-05T12:48:08+08:00",
-   "heat_rank": 0.0036231884057971015,
+   "heat_rank": 0.006825938566552901,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
-  },
-  {
-   "id": "2026-W49-1035",
-   "title": "福建寧德沈海高速公路隧道貨車起火，26 人死亡",
-   "line": "12 月 4 日深夜半掛車起火釀濃煙，多數罹難者死於吸入濃煙",
-   "born_at": "2026-12-05T12:48:08+08:00",
-   "updated_at": "2026-12-05T12:48:08+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "災害與事故"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "意外事故"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "高",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "中國中央電視台",
-    "新華社"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 12,
-    "regions": 7,
-    "media_weight": 25,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "china"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-05T09:44:43+08:00",
-   "event_at": "2026-12-05T09:44:43+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.007246376811594203,
-   "exploited": false,
-   "focus_at": "2026-12-05T12:48:08+08:00"
   },
   {
    "id": "2026-W49-0987",
@@ -296,7 +296,7 @@
    "first_reported_at": "2026-12-05T02:29:17+08:00",
    "event_at": "2026-12-05T02:29:17+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.025362318840579712,
+   "heat_rank": 0.023890784982935155,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -370,7 +370,7 @@
    "first_reported_at": "2026-12-05T00:10:06+08:00",
    "event_at": "2026-12-05T00:10:06+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.028985507246376812,
+   "heat_rank": 0.027303754266211604,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -442,7 +442,7 @@
    "first_reported_at": "2026-12-05T08:51:06+08:00",
    "event_at": "2026-12-05T08:51:06+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.03260869565217391,
+   "heat_rank": 0.030716723549488054,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -510,7 +510,7 @@
    "first_reported_at": "2026-12-03T20:26:16+08:00",
    "event_at": "2026-12-03T20:26:16+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.036231884057971016,
+   "heat_rank": 0.034129692832764506,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -575,7 +575,7 @@
    "first_reported_at": "2026-12-05T01:00:48+08:00",
    "event_at": "2026-12-05T01:00:48+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.043478260869565216,
+   "heat_rank": 0.040955631399317405,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -639,7 +639,7 @@
    "first_reported_at": "2026-12-04T19:01:47+08:00",
    "event_at": "2026-12-04T19:01:47+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.050724637681159424,
+   "heat_rank": 0.04778156996587031,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -775,6 +775,76 @@
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
   {
+   "id": "2026-W49-1119",
+   "title": "Anthropic、OpenAI 發表聯合聲明：發現網路加密弱點，把自家系統遷移後量子加密提前到 2027 上半年",
+   "line": "兩家公司說弱點在測試未發布模型時各自發現，不構成立即威脅，已通報 NSA 並限制研究細節",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "資安"
+   ],
+   "thread": [
+    "AI 破解加密傳聞"
+   ],
+   "sector": [
+    "軟體與雲端",
+    "加密資產"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Anthropic",
+    "OpenAI",
+    "美國國家安全局",
+    "美國白宮"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 10,
+    "regions": 4,
+    "media_weight": 21,
+    "community": {
+     "hn": 848,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "security": [
+     "other"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T01:22:31+08:00",
+   "event_at": "2026-12-06T01:22:31+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.05802047781569966,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
    "id": "2026-W49-0939",
    "title": "美國 11 月非農就業意外減少 6,000 人，失業率降至 4.0%，前兩月合計下修 7.8 萬人",
    "line": "市場預期增加 8.6 萬至 9 萬人，交易員仍押注 Fed 下週升息",
@@ -827,9 +897,72 @@
    "first_reported_at": "2026-12-04T21:56:55+08:00",
    "event_at": "2026-12-04T21:56:55+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.06521739130434782,
+   "heat_rank": 0.06825938566552901,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
+  },
+  {
+   "id": "2026-W49-1115",
+   "title": "美軍以行刑隊處決胡德堡槍擊案兇手哈桑，為 1961 年以來首度軍事處決",
+   "line": "前陸軍少校哈桑 2009 年槍殺 13 人，12 月 5 日在德州胡德堡執行死刑",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "社會",
+    "國防與軍事"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "訴訟判決",
+    "犯罪執法"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "高",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "美國陸軍",
+    "美國最高法院"
+   ],
+   "person": [
+    "哈桑（Nidal Hasan）",
+    "川普",
+    "赫格塞斯"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 4,
+    "media_weight": 11,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T04:16:29+08:00",
+   "event_at": "2026-12-06T04:16:29+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.07508532423208192,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-0796",
@@ -890,7 +1023,7 @@
    "first_reported_at": "2026-12-04T02:23:43+08:00",
    "event_at": "2026-12-04T02:23:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.09057971014492754,
+   "heat_rank": 0.10238907849829351,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -950,7 +1083,7 @@
    "first_reported_at": "2026-12-04T20:26:06+08:00",
    "event_at": "2026-12-04T20:26:06+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.10144927536231885,
+   "heat_rank": 0.10921501706484642,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -1015,7 +1148,7 @@
    "first_reported_at": "2026-12-04T19:23:35+08:00",
    "event_at": "2026-12-04T19:23:35+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.10869565217391304,
+   "heat_rank": 0.11604095563139932,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -1087,7 +1220,7 @@
    "first_reported_at": "2026-12-04T11:13:08+08:00",
    "event_at": "2026-12-04T11:13:08+08:00",
    "supplemented_at": "2026-12-04T16:43:07+08:00",
-   "heat_rank": 0.12318840579710146,
+   "heat_rank": 0.1296928327645051,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -1157,9 +1290,143 @@
    "first_reported_at": "2026-12-03T20:38:29+08:00",
    "event_at": "2026-12-03T20:38:29+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.19202898550724637,
+   "heat_rank": 0.20136518771331058,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
+  },
+  {
+   "id": "2026-W49-1118",
+   "title": "輝達因內控重大缺失延後提交 10-Q，並重查部分在台灣的受管制產品出貨是否合規",
+   "line": "獨立董事委託外部律師調查黃仁勳與前業務主管的私人關係，台灣客戶營收占比約 26.2%",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "企業經營",
+    "國際關係"
+   ],
+   "thread": [
+    "黃仁勳 Nvidia 執行長風波"
+   ],
+   "sector": [
+    "半導體"
+   ],
+   "event": [
+    "財報營運",
+    "犯罪執法"
+   ],
+   "region": [
+    "北美",
+    "台灣",
+    "中國大陸"
+   ],
+   "taiwan": "直接",
+   "weight": "高",
+   "relevance": "高",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Nvidia",
+    "美國證券交易委員會",
+    "技嘉科技",
+    "台灣經濟部"
+   ],
+   "person": [
+    "黃仁勳",
+    "普里（Jay Puri）",
+    "黃樂"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 4,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "fin"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T23:28:43+08:00",
+   "event_at": "2026-12-05T23:28:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.23890784982935154,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1124",
+   "title": "伊朗革命衛隊稱荷莫茲海峽 5 艘油輪遭爆炸起火，指其違規走私原油、走未經授權航線",
+   "line": "英國海事貿易組織稍早通報阿聯外海 4 起油輪事件，雙方說法不同",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國防與軍事",
+    "國際關係"
+   ],
+   "thread": [
+    "美伊戰爭"
+   ],
+   "sector": [
+    "能源與公用事業",
+    "運輸與物流"
+   ],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "中東"
+   ],
+   "taiwan": "間接",
+   "weight": "高",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "伊朗革命衛隊",
+    "英國海事貿易組織（UKMTO）"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 4,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T06:20:00+08:00",
+   "event_at": "2026-12-06T06:20:00+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.310580204778157,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-1024",
@@ -1229,7 +1496,7 @@
    "first_reported_at": "2026-12-04T00:00:00+08:00",
    "event_at": "2026-12-04T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -1298,7 +1565,7 @@
    "first_reported_at": "2026-12-04T11:00:00+08:00",
    "event_at": "2026-12-04T11:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": true,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -1356,7 +1623,7 @@
    "first_reported_at": "2026-12-03T23:00:00+08:00",
    "event_at": "2026-12-03T23:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -1547,7 +1814,7 @@
    "first_reported_at": "2026-12-05T11:01:07+08:00",
    "event_at": "2026-12-05T11:01:07+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.010869565217391304,
+   "heat_rank": 0.010238907849829351,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -1556,8 +1823,8 @@
    "title": "美軍一架 F-16 在荷莫茲海峽附近墜落，飛行員由無人艇救起，初步跡象指向遭伊朗擊落",
    "line": "川普說飛行員「狀況很好」，但「沒人確切知道飛機怎麼了」",
    "born_at": "2026-12-05T08:57:00+08:00",
-   "updated_at": "2026-12-05T20:46:30+08:00",
-   "version": 2,
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 3,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1609,16 +1876,16 @@
     ]
    },
    "last_update": {
-    "at": "2026-12-05T20:46:30+08:00",
+    "at": "2026-12-06T08:44:49+08:00",
     "kind": "supplement",
-    "text": "伊朗軍方稱 F-16 是遭美軍另一架 F-16 誤擊，Mehr 已撤回伊朗擊落的說法，美方仍說原因調查中",
+    "text": "Centcom 稱 F-16 飛行員在阿曼海岸附近彈射後獲救，墜機原因調查中",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-12-05T07:12:00+08:00",
    "event_at": "2026-12-05T07:12:00+08:00",
-   "supplemented_at": "2026-12-05T20:46:30+08:00",
-   "heat_rank": 0.014492753623188406,
+   "supplemented_at": "2026-12-06T08:44:49+08:00",
+   "heat_rank": 0.013651877133105802,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -1627,8 +1894,8 @@
    "title": "武裝分子襲擊巴基斯坦 Reko Diq 銅金礦專案營地並挾持人質，含外國人",
    "line": "俾路支省首席部長稱正展開救援行動，軍方稱約 3、4 名人質且無平民或外國人傷亡",
    "born_at": "2026-12-05T08:57:00+08:00",
-   "updated_at": "2026-12-05T20:46:30+08:00",
-   "version": 2,
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 3,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -1675,16 +1942,16 @@
     ]
    },
    "last_update": {
-    "at": "2026-12-05T20:46:30+08:00",
+    "at": "2026-12-06T08:44:49+08:00",
     "kind": "supplement",
-    "text": "巴基斯坦官員稱 Reko Diq 營地襲擊已造成 5 死 14 傷，安全部隊救出 950 人，約 24 名人質仍被扣押",
+    "text": "巴基斯坦政府稱 Reko Diq 礦區襲擊已造成 8 人死亡，包括 1 名澳洲人與 2 名南非人",
     "refocus": false
    },
    "corrected_at": null,
    "first_reported_at": "2026-12-05T06:12:28+08:00",
    "event_at": "2026-12-05T06:12:28+08:00",
-   "supplemented_at": "2026-12-05T20:46:30+08:00",
-   "heat_rank": 0.014492753623188406,
+   "supplemented_at": "2026-12-06T08:44:49+08:00",
+   "heat_rank": 0.013651877133105802,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -1745,7 +2012,7 @@
    "first_reported_at": "2026-12-05T02:36:42+08:00",
    "event_at": "2026-12-05T02:36:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.021739130434782608,
+   "heat_rank": 0.020477815699658702,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -1879,7 +2146,7 @@
    "first_reported_at": "2026-12-04T02:48:34+08:00",
    "event_at": "2026-12-04T02:48:34+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.043478260869565216,
+   "heat_rank": 0.040955631399317405,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -1950,9 +2217,69 @@
    "first_reported_at": "2026-12-04T18:49:09+08:00",
    "event_at": "2026-12-04T18:49:09+08:00",
    "supplemented_at": "2026-12-05T12:48:08+08:00",
-   "heat_rank": 0.05434782608695652,
+   "heat_rank": 0.051194539249146756,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
+  },
+  {
+   "id": "2026-W49-1089",
+   "title": "英國軍情六處處長在杜哈論壇警告 AI「潛在災難性風險」，呼籲與美國科技業及中國共同設限",
+   "line": "MI6 處長梅特雷韦利說俄羅斯將以 AI 擴大認知戰，並稱英國無意對俄羅斯造成「戰略性失敗」",
+   "born_at": "2026-12-05T20:46:30+08:00",
+   "updated_at": "2026-12-05T20:46:30+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "國際關係"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "聲明評論"
+   ],
+   "region": [
+    "歐洲",
+    "中東",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "軍情六處",
+    "G20"
+   ],
+   "person": [
+    "梅特雷韦利"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 11,
+    "regions": 4,
+    "media_weight": 23,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": []
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T17:50:43+08:00",
+   "event_at": "2026-12-05T17:50:43+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.05460750853242321,
+   "exploited": false,
+   "focus_at": "2026-12-05T20:46:30+08:00"
   },
   {
    "id": "2026-W49-0992",
@@ -2008,7 +2335,7 @@
    "first_reported_at": "2026-12-05T01:38:00+08:00",
    "event_at": "2026-12-05T01:38:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.057971014492753624,
+   "heat_rank": 0.06143344709897611,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -2066,7 +2393,7 @@
    "first_reported_at": "2026-12-04T17:21:24+08:00",
    "event_at": "2026-12-04T17:21:24+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.06159420289855073,
+   "heat_rank": 0.06484641638225255,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -2124,9 +2451,131 @@
    "first_reported_at": "2026-12-05T14:34:09+08:00",
    "event_at": "2026-12-05T14:34:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.06884057971014493,
+   "heat_rank": 0.07167235494880546,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
+  },
+  {
+   "id": "2026-W49-1126",
+   "title": "紐約華裔廚師梁傑財遭少年毆打後不治，12 歲涉案少年預計被控謀殺，數千人遊行要求正義",
+   "line": "11 月 25 日他在布魯克林地鐵站遭襲，案發一週後宣告死亡，市議員要求調查是否為仇恨犯罪",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "社會"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "犯罪執法",
+    "示威抗議"
+   ],
+   "region": [
+    "北美",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "紐約市議會"
+   ],
+   "person": [
+    "梁傑財",
+    "莊蘇珊（Susan Zhuang）",
+    "孟丹尼（Zohran Mamdani）"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 4,
+    "media_weight": 10,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T21:00:10+08:00",
+   "event_at": "2026-12-05T21:00:10+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.07849829351535836,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-0861",
+   "title": "CISA 將 Acronis Backup 授權不當漏洞 CVE-2026-87887 列入已知遭利用漏洞目錄",
+   "line": "影響 cPanel & WHM 與 Plesk 的 Acronis 備份外掛，列為遭積極利用",
+   "born_at": "2026-12-04T12:51:26+08:00",
+   "updated_at": "2026-12-04T12:51:26+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "漏洞揭露"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "高",
+   "upcoming": false,
+   "org": [
+    "CISA",
+    "Acronis"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 4,
+    "media_weight": 5,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "patch"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T09:00:00+08:00",
+   "event_at": "2026-12-04T09:00:00+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.08191126279863481,
+   "exploited": true,
+   "focus_at": "2026-12-04T12:51:26+08:00"
   },
   {
    "id": "2026-W49-0836",
@@ -2189,7 +2638,7 @@
    "first_reported_at": "2026-12-04T01:13:00+08:00",
    "event_at": "2026-12-04T01:13:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.07246376811594203,
+   "heat_rank": 0.08532423208191127,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -2248,7 +2697,7 @@
    "first_reported_at": "2026-12-03T22:53:00+08:00",
    "event_at": "2026-12-03T22:53:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.07246376811594203,
+   "heat_rank": 0.08532423208191127,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -2314,7 +2763,7 @@
    "first_reported_at": "2026-12-05T01:17:57+08:00",
    "event_at": "2026-12-05T01:17:57+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.07971014492753623,
+   "heat_rank": 0.09215017064846416,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -2377,7 +2826,7 @@
    "first_reported_at": "2026-12-04T12:50:41+08:00",
    "event_at": "2026-12-04T12:50:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
+   "heat_rank": 0.09556313993174062,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -2440,69 +2889,9 @@
    "first_reported_at": "2026-12-04T00:48:33+08:00",
    "event_at": "2026-12-04T00:48:33+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.08333333333333333,
+   "heat_rank": 0.09556313993174062,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
-  },
-  {
-   "id": "2026-W49-0861",
-   "title": "CISA 將 Acronis Backup 授權不當漏洞 CVE-2026-87887 列入已知遭利用漏洞目錄",
-   "line": "影響 cPanel & WHM 與 Plesk 的 Acronis 備份外掛，列為遭積極利用",
-   "born_at": "2026-12-04T12:51:26+08:00",
-   "updated_at": "2026-12-04T12:51:26+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "資安"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "漏洞揭露"
-   ],
-   "region": [
-    "北美",
-    "全球"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "高",
-   "upcoming": false,
-   "org": [
-    "CISA",
-    "Acronis"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 4,
-    "regions": 4,
-    "media_weight": 4,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "security": [
-     "patch"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T09:00:00+08:00",
-   "event_at": "2026-12-04T09:00:00+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.09057971014492754,
-   "exploited": true,
-   "focus_at": "2026-12-04T12:51:26+08:00"
   },
   {
    "id": "2026-W49-0926",
@@ -2562,77 +2951,9 @@
    "first_reported_at": "2026-12-04T17:56:39+08:00",
    "event_at": "2026-12-04T17:56:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.09782608695652174,
+   "heat_rank": 0.10580204778156997,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
-  },
-  {
-   "id": "2026-W49-0995",
-   "title": "俄羅斯引用疑為偽造的英法領袖通話紀錄，指控歐洲密謀封鎖加里寧格勒，英法與歐盟斥為假訊息",
-   "line": "莫斯科召見英法大使並威脅報復，立陶宛稱區域安全威脅評估未變",
-   "born_at": "2026-12-05T08:57:00+08:00",
-   "updated_at": "2026-12-05T08:57:00+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "國際關係",
-    "戰爭與衝突"
-   ],
-   "thread": [
-    "俄烏戰爭"
-   ],
-   "sector": [],
-   "event": [
-    "爭議風波",
-    "聲明評論"
-   ],
-   "region": [
-    "歐洲"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "俄羅斯外交部",
-    "俄羅斯國防部",
-    "歐盟",
-    "戰爭研究所"
-   ],
-   "person": [
-    "Andy Burnham",
-    "Emmanuel Macron",
-    "Sergei Lavrov",
-    "Robertas Kaunas"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 6,
-    "regions": 3,
-    "media_weight": 12,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T21:18:34+08:00",
-   "event_at": "2026-12-04T21:18:34+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.10507246376811594,
-   "exploited": false,
-   "focus_at": "2026-12-05T08:57:00+08:00"
   },
   {
    "id": "2026-W49-0916",
@@ -2754,6 +3075,74 @@
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
   {
+   "id": "2026-W49-0995",
+   "title": "俄羅斯引用疑為偽造的英法領袖通話紀錄，指控歐洲密謀封鎖加里寧格勒，英法與歐盟斥為假訊息",
+   "line": "莫斯科召見英法大使並威脅報復，立陶宛稱區域安全威脅評估未變",
+   "born_at": "2026-12-05T08:57:00+08:00",
+   "updated_at": "2026-12-05T08:57:00+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "戰爭與衝突"
+   ],
+   "thread": [
+    "俄烏戰爭"
+   ],
+   "sector": [],
+   "event": [
+    "爭議風波",
+    "聲明評論"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "俄羅斯外交部",
+    "俄羅斯國防部",
+    "歐盟",
+    "戰爭研究所"
+   ],
+   "person": [
+    "Andy Burnham",
+    "Emmanuel Macron",
+    "Sergei Lavrov",
+    "Robertas Kaunas"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 6,
+    "regions": 3,
+    "media_weight": 12,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T21:18:34+08:00",
+   "event_at": "2026-12-04T21:18:34+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.11262798634812286,
+   "exploited": false,
+   "focus_at": "2026-12-05T08:57:00+08:00"
+  },
+  {
    "id": "2026-W49-0823",
    "title": "敘利亞海軍司令等 4 名軍官在沙烏地軍事基地喪生，敘方消息稱遭胡塞武裝攻擊",
    "line": "敘國防部稱是聯合演訓中的「意外錯誤」，胡塞稱攻擊了兩處沙國基地",
@@ -2815,7 +3204,7 @@
    "first_reported_at": "2026-12-03T21:46:45+08:00",
    "event_at": "2026-12-03T21:46:45+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.11231884057971014,
+   "heat_rank": 0.11945392491467577,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -2880,7 +3269,7 @@
    "first_reported_at": "2026-12-03T20:13:42+08:00",
    "event_at": "2026-12-03T20:13:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.11956521739130435,
+   "heat_rank": 0.12627986348122866,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -2949,9 +3338,77 @@
    "first_reported_at": "2026-12-04T00:00:00+08:00",
    "event_at": "2026-12-04T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.12681159420289856,
+   "heat_rank": 0.13310580204778158,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
+  },
+  {
+   "id": "2026-W49-1102",
+   "title": "菲律賓海防隊：中國海警船對監控「探索二號」的菲方巡邏艦發射水砲，距岸逾 100 海里",
+   "line": "菲方稱「探索二號」已在菲專屬經濟海域活動 9 天，海警船一度逼近到約 73 公尺",
+   "born_at": "2026-12-05T20:46:30+08:00",
+   "updated_at": "2026-12-05T20:47:26+08:00",
+   "version": 2,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "國防與軍事"
+   ],
+   "thread": [
+    "南海爭議"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "東南亞",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "菲律賓海岸防衛隊",
+    "中國海警"
+   ],
+   "person": [
+    "Jay Tarriela"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 10,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "china"
+    ]
+   },
+   "last_update": {
+    "at": "2026-12-05T20:47:26+08:00",
+    "kind": "correction",
+    "text": "更正：11 月 29 日揭露「探索二號」位置的是菲律賓海防隊發言人塔瑞耶拉，並非菲國防部",
+    "refocus": false
+   },
+   "corrected_at": "2026-12-05T20:47:26+08:00",
+   "first_reported_at": "2026-12-05T19:14:03+08:00",
+   "event_at": "2026-12-05T19:14:03+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.13651877133105803,
+   "exploited": false,
+   "focus_at": "2026-12-05T20:46:30+08:00"
   },
   {
    "id": "2026-W49-0827",
@@ -3016,7 +3473,7 @@
    "first_reported_at": "2026-12-03T23:35:35+08:00",
    "event_at": "2026-12-03T23:35:35+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.13043478260869565,
+   "heat_rank": 0.13651877133105803,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -3080,7 +3537,7 @@
    "first_reported_at": "2026-12-04T23:04:53+08:00",
    "event_at": "2026-12-04T23:04:53+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.13405797101449277,
+   "heat_rank": 0.14334470989761092,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -3142,9 +3599,70 @@
    "first_reported_at": "2026-12-04T06:45:20+08:00",
    "event_at": "2026-12-04T06:45:20+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.13405797101449277,
+   "heat_rank": 0.14334470989761092,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
+  },
+  {
+   "id": "2026-W49-1116",
+   "title": "曼吉奧內向法官請求判刑不超過 25 年，自稱「不是英雄」並向聯合健康保險 CEO 家屬道歉",
+   "line": "28 歲的他今年 8 月已認罪聯邦罪名，在量刑備忘錄與信中說外界對他的崇拜「不當且錯置」",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "社會"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "訴訟判決",
+    "犯罪執法"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "聯合健康保險（UnitedHealthcare）"
+   ],
+   "person": [
+    "曼吉奧內（Luigi Mangione）",
+    "湯普森（Brian Thompson）",
+    "加奈特（Margaret Garnett）"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 3,
+    "media_weight": 8,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T03:27:13+08:00",
+   "event_at": "2026-12-06T03:27:13+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.15017064846416384,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-0874",
@@ -3206,7 +3724,7 @@
    "first_reported_at": "2026-12-04T09:50:01+08:00",
    "event_at": "2026-12-04T09:50:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.14130434782608695,
+   "heat_rank": 0.15017064846416384,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -3268,7 +3786,7 @@
    "first_reported_at": "2026-12-04T03:20:01+08:00",
    "event_at": "2026-12-04T03:20:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.14130434782608695,
+   "heat_rank": 0.15017064846416384,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -3333,7 +3851,7 @@
    "first_reported_at": "2026-12-04T03:00:49+08:00",
    "event_at": "2026-12-04T03:00:49+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.14855072463768115,
+   "heat_rank": 0.16040955631399317,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -3396,9 +3914,66 @@
    "first_reported_at": "2026-12-05T00:21:13+08:00",
    "event_at": "2026-12-05T00:21:13+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.15217391304347827,
+   "heat_rank": 0.16382252559726962,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
+  },
+  {
+   "id": "2026-W49-0912",
+   "title": "台股 12 月 4 日重挫 1,079.63 點、收 40,963.46 點，外資賣超 412 億元，台積電跌 2.38%",
+   "line": "加權指數盤中高低震盪逾 1,500 點，8 大類股全數收黑",
+   "born_at": "2026-12-04T16:43:07+08:00",
+   "updated_at": "2026-12-04T16:43:07+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "金融市場"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體"
+   ],
+   "event": [],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "台積電",
+    "聯發科"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 1,
+    "media_weight": 5,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "fin"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T13:55:15+08:00",
+   "event_at": "2026-12-04T13:55:15+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.16666666666666666,
+   "exploited": false,
+   "focus_at": "2026-12-04T16:43:07+08:00"
   },
   {
    "id": "2026-W49-0818",
@@ -3466,7 +4041,7 @@
    "first_reported_at": "2026-12-04T01:05:00+08:00",
    "event_at": "2026-12-04T01:05:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.15579710144927536,
+   "heat_rank": 0.16723549488054607,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -3529,7 +4104,7 @@
    "first_reported_at": "2026-12-04T05:19:00+08:00",
    "event_at": "2026-12-04T05:19:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.15942028985507245,
+   "heat_rank": 0.17064846416382254,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -3593,7 +4168,7 @@
    "first_reported_at": "2026-12-05T00:43:38+08:00",
    "event_at": "2026-12-05T00:43:38+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.16304347826086957,
+   "heat_rank": 0.17406143344709898,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -3656,7 +4231,7 @@
    "first_reported_at": "2026-12-04T09:49:17+08:00",
    "event_at": "2026-12-04T09:49:17+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.16304347826086957,
+   "heat_rank": 0.17406143344709898,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -3718,66 +4293,9 @@
    "first_reported_at": "2026-12-04T09:06:05+08:00",
    "event_at": "2026-12-04T09:06:05+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.16304347826086957,
+   "heat_rank": 0.17406143344709898,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
-  },
-  {
-   "id": "2026-W49-0912",
-   "title": "台股 12 月 4 日重挫 1,079.63 點、收 40,963.46 點，外資賣超 412 億元，台積電跌 2.38%",
-   "line": "加權指數盤中高低震盪逾 1,500 點，8 大類股全數收黑",
-   "born_at": "2026-12-04T16:43:07+08:00",
-   "updated_at": "2026-12-04T16:43:07+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "金融市場"
-   ],
-   "thread": [],
-   "sector": [
-    "半導體"
-   ],
-   "event": [],
-   "region": [
-    "台灣"
-   ],
-   "taiwan": "直接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "台積電",
-    "聯發科"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 1,
-    "media_weight": 5,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "taiwan": [
-     "fin"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T13:55:15+08:00",
-   "event_at": "2026-12-04T13:55:15+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.16666666666666666,
-   "exploited": false,
-   "focus_at": "2026-12-04T16:43:07+08:00"
   },
   {
    "id": "2026-W49-0938",
@@ -3837,7 +4355,7 @@
    "first_reported_at": "2026-12-05T03:35:37+08:00",
    "event_at": "2026-12-05T03:35:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.17391304347826086,
+   "heat_rank": 0.18430034129692832,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -3905,69 +4423,9 @@
    "first_reported_at": "2026-12-04T01:13:53+08:00",
    "event_at": "2026-12-04T01:13:53+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.17753623188405798,
+   "heat_rank": 0.18771331058020477,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
-  },
-  {
-   "id": "2026-W49-1089",
-   "title": "英國軍情六處處長在杜哈論壇警告 AI「潛在災難性風險」，呼籲與美國科技業及中國共同設限",
-   "line": "MI6 處長梅特雷韦利說俄羅斯將以 AI 擴大認知戰，並稱英國無意對俄羅斯造成「戰略性失敗」",
-   "born_at": "2026-12-05T20:46:30+08:00",
-   "updated_at": "2026-12-05T20:46:30+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "AI",
-    "國際關係"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "聲明評論"
-   ],
-   "region": [
-    "歐洲",
-    "中東",
-    "中國大陸"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "軍情六處",
-    "G20"
-   ],
-   "person": [
-    "梅特雷韦利"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 6,
-    "regions": 2,
-    "media_weight": 13,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "ai": []
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-05T17:50:43+08:00",
-   "event_at": "2026-12-05T17:50:43+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.18115942028985507,
-   "exploited": false,
-   "focus_at": "2026-12-05T20:46:30+08:00"
   },
   {
    "id": "2026-W49-0856",
@@ -4006,9 +4464,9 @@
    "person": [],
    "form": "新聞",
    "heat": {
-    "outlets": 5,
+    "outlets": 6,
     "regions": 2,
-    "media_weight": 8,
+    "media_weight": 9,
     "community": {
      "hn": 10,
      "ptt": 0,
@@ -4028,9 +4486,133 @@
    "first_reported_at": "2026-12-04T07:11:23+08:00",
    "event_at": "2026-12-04T07:11:23+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.18840579710144928,
+   "heat_rank": 0.19112627986348124,
    "exploited": true,
    "focus_at": "2026-12-04T12:51:26+08:00"
+  },
+  {
+   "id": "2026-W49-1127",
+   "title": "歐盟外交部門主管卡拉斯：俄羅斯近期攻擊烏克蘭平民目標可能構成戰爭罪",
+   "line": "同日基輔等地遭無人機與飛彈攻擊，烏方稱至少 4 人死亡，路透稱各地攻擊已造成 12 人死亡",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "國防與軍事"
+   ],
+   "thread": [
+    "俄烏戰爭"
+   ],
+   "sector": [],
+   "event": [
+    "軍事行動"
+   ],
+   "region": [
+    "歐洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "歐盟"
+   ],
+   "person": [
+    "卡拉斯（Kaja Kallas）",
+    "澤倫斯基"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 5,
+    "regions": 2,
+    "media_weight": 12,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T19:38:12+08:00",
+   "event_at": "2026-12-05T19:38:12+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.1945392491467577,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1125",
+   "title": "真主黨領袖卡辛稱將發起無限期政治行動「捍衛存在」，不打算與黎巴嫩軍隊對抗",
+   "line": "起因是政府決定把 13 名炸藥走私嫌犯交付司法委員會，支持者已連續四天上街，部分地點與軍方爆發衝突",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "國際關係",
+    "政治"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "示威抗議",
+    "政策法規"
+   ],
+   "region": [
+    "中東"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "真主黨",
+    "黎巴嫩軍隊",
+    "黎巴嫩司法委員會"
+   ],
+   "person": [
+    "卡辛（Naim Qassem）"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 4,
+    "regions": 2,
+    "media_weight": 9,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T01:15:37+08:00",
+   "event_at": "2026-12-06T01:15:37+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.20819112627986347,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-0877",
@@ -4088,7 +4670,7 @@
    "first_reported_at": "2026-12-04T09:08:00+08:00",
    "event_at": "2026-12-04T09:08:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.19927536231884058,
+   "heat_rank": 0.20819112627986347,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -4150,7 +4732,7 @@
    "first_reported_at": "2026-12-04T19:14:00+08:00",
    "event_at": "2026-12-04T19:14:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2028985507246377,
+   "heat_rank": 0.2150170648464164,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -4210,7 +4792,7 @@
    "first_reported_at": "2026-12-03T22:43:36+08:00",
    "event_at": "2026-12-03T22:43:36+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.20652173913043478,
+   "heat_rank": 0.21843003412969283,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -4275,246 +4857,9 @@
    "first_reported_at": "2026-12-03T20:59:34+08:00",
    "event_at": "2026-12-03T20:59:34+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.20652173913043478,
+   "heat_rank": 0.21843003412969283,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
-  },
-  {
-   "id": "2026-W49-1018",
-   "title": "世衛組織癌症研究機構 IARC：吸食大麻「很可能對人類致癌」，列為 2A 級",
-   "line": "21 位專家審查證據，因證據「有限」未列為確定致癌的 1 級",
-   "born_at": "2026-12-05T08:57:00+08:00",
-   "updated_at": "2026-12-05T08:57:00+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "健康與醫療"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "研究發表"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "世界衛生組織",
-    "國際癌症研究機構",
-    "Lancet Oncology"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 6,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "scitech": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-05T02:11:06+08:00",
-   "event_at": "2026-12-05T02:11:06+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.213768115942029,
-   "exploited": false,
-   "focus_at": "2026-12-05T08:57:00+08:00"
-  },
-  {
-   "id": "2026-W49-0922",
-   "title": "OECD 上修全球成長預測：2026 年 3.2%、2027 年 3.3%，點名 AI 估值與循環融資風險",
-   "line": "OECD 把 2027 年全球成長率上修 0.3 個百分點，同時警告 AI 股市修正與高油價可能拖累成長",
-   "born_at": "2026-12-04T20:43:49+08:00",
-   "updated_at": "2026-12-04T20:43:49+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "總體經濟"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "數據發布"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "經濟合作暨發展組織"
-   ],
-   "person": [
-    "Stefano Scarpetta"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 6,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "finance": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T18:50:58+08:00",
-   "event_at": "2026-12-04T18:50:58+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.213768115942029,
-   "exploited": false,
-   "focus_at": "2026-12-04T20:43:49+08:00"
-  },
-  {
-   "id": "2026-W49-0873",
-   "title": "貝魯特真主黨支持者與黎巴嫩安全部隊衝突進入第三天，警方動用催淚瓦斯",
-   "line": "示威者施放煙火，騷動起因於黎巴嫩政府推動解除真主黨武裝",
-   "born_at": "2026-12-04T12:51:26+08:00",
-   "updated_at": "2026-12-04T12:51:26+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "戰爭與衝突",
-    "政治"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "示威抗議"
-   ],
-   "region": [
-    "中東"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "真主黨",
-    "黎巴嫩安全部隊"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 6,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "polsoc": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T08:35:06+08:00",
-   "event_at": "2026-12-04T08:35:06+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.213768115942029,
-   "exploited": false,
-   "focus_at": "2026-12-04T12:51:26+08:00"
-  },
-  {
-   "id": "2026-W49-0882",
-   "title": "澳洲聯邦法院裁定 Woolworths 以「Prices Dropped」標籤宣傳不實折扣，違反消費者法",
-   "line": "法官認定 Woolworths 先短暫調高價格再標示降價；ACCC 將於 2027 年的聽證尋求足以嚇阻的罰款",
-   "born_at": "2026-12-04T12:51:26+08:00",
-   "updated_at": "2026-12-04T12:51:26+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "企業經營"
-   ],
-   "thread": [],
-   "sector": [
-    "零售與消費"
-   ],
-   "event": [
-    "訴訟判決"
-   ],
-   "region": [
-    "大洋洲"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Woolworths",
-    "Coles",
-    "澳洲競爭與消費者委員會"
-   ],
-   "person": [
-    "Gina Cass-Gottlieb",
-    "Michael O'Bryan"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 6,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "finance": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T08:22:08+08:00",
-   "event_at": "2026-12-04T08:22:08+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.213768115942029,
-   "exploited": false,
-   "focus_at": "2026-12-04T12:51:26+08:00"
   },
   {
    "id": "2026-W49-1041",
@@ -4898,6 +5243,243 @@
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
   {
+   "id": "2026-W49-1018",
+   "title": "世衛組織癌症研究機構 IARC：吸食大麻「很可能對人類致癌」，列為 2A 級",
+   "line": "21 位專家審查證據，因證據「有限」未列為確定致癌的 1 級",
+   "born_at": "2026-12-05T08:57:00+08:00",
+   "updated_at": "2026-12-05T08:57:00+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "研究發表"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "世界衛生組織",
+    "國際癌症研究機構",
+    "Lancet Oncology"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T02:11:06+08:00",
+   "event_at": "2026-12-05T02:11:06+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.22525597269624573,
+   "exploited": false,
+   "focus_at": "2026-12-05T08:57:00+08:00"
+  },
+  {
+   "id": "2026-W49-0922",
+   "title": "OECD 上修全球成長預測：2026 年 3.2%、2027 年 3.3%，點名 AI 估值與循環融資風險",
+   "line": "OECD 把 2027 年全球成長率上修 0.3 個百分點，同時警告 AI 股市修正與高油價可能拖累成長",
+   "born_at": "2026-12-04T20:43:49+08:00",
+   "updated_at": "2026-12-04T20:43:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "總體經濟"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "數據發布"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "經濟合作暨發展組織"
+   ],
+   "person": [
+    "Stefano Scarpetta"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "finance": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T18:50:58+08:00",
+   "event_at": "2026-12-04T18:50:58+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.22525597269624573,
+   "exploited": false,
+   "focus_at": "2026-12-04T20:43:49+08:00"
+  },
+  {
+   "id": "2026-W49-0873",
+   "title": "貝魯特真主黨支持者與黎巴嫩安全部隊衝突進入第三天，警方動用催淚瓦斯",
+   "line": "示威者施放煙火，騷動起因於黎巴嫩政府推動解除真主黨武裝",
+   "born_at": "2026-12-04T12:51:26+08:00",
+   "updated_at": "2026-12-04T12:51:26+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "戰爭與衝突",
+    "政治"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "示威抗議"
+   ],
+   "region": [
+    "中東"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "真主黨",
+    "黎巴嫩安全部隊"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T08:35:06+08:00",
+   "event_at": "2026-12-04T08:35:06+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.22525597269624573,
+   "exploited": false,
+   "focus_at": "2026-12-04T12:51:26+08:00"
+  },
+  {
+   "id": "2026-W49-0882",
+   "title": "澳洲聯邦法院裁定 Woolworths 以「Prices Dropped」標籤宣傳不實折扣，違反消費者法",
+   "line": "法官認定 Woolworths 先短暫調高價格再標示降價；ACCC 將於 2027 年的聽證尋求足以嚇阻的罰款",
+   "born_at": "2026-12-04T12:51:26+08:00",
+   "updated_at": "2026-12-04T12:51:26+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "企業經營"
+   ],
+   "thread": [],
+   "sector": [
+    "零售與消費"
+   ],
+   "event": [
+    "訴訟判決"
+   ],
+   "region": [
+    "大洋洲"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Woolworths",
+    "Coles",
+    "澳洲競爭與消費者委員會"
+   ],
+   "person": [
+    "Gina Cass-Gottlieb",
+    "Michael O'Bryan"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 6,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "finance": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T08:22:08+08:00",
+   "event_at": "2026-12-04T08:22:08+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.22525597269624573,
+   "exploited": false,
+   "focus_at": "2026-12-04T12:51:26+08:00"
+  },
+  {
    "id": "2026-W49-1031",
    "title": "特斯拉「輔助駕駛」12 月 4 日起在中國大陸分批推送，屬 L2 級，首批適配 10 款車型",
    "line": "中國版為 V14.3.8，限一次性買斷、尚無訂閱，主要適用 HW4.0 車型",
@@ -4962,7 +5544,7 @@
    "first_reported_at": "2026-12-04T20:28:35+08:00",
    "event_at": "2026-12-04T20:28:35+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22826086956521738,
+   "heat_rank": 0.24232081911262798,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -5023,7 +5605,7 @@
    "first_reported_at": "2026-12-04T21:05:24+08:00",
    "event_at": "2026-12-04T21:05:24+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22826086956521738,
+   "heat_rank": 0.24232081911262798,
    "exploited": true,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -5086,7 +5668,7 @@
    "first_reported_at": "2026-12-03T22:44:24+08:00",
    "event_at": "2026-12-03T22:44:24+08:00",
    "supplemented_at": "2026-12-05T08:49:54+08:00",
-   "heat_rank": 0.22826086956521738,
+   "heat_rank": 0.24232081911262798,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -5146,7 +5728,7 @@
    "first_reported_at": "2026-12-03T22:14:17+08:00",
    "event_at": "2026-12-03T22:14:17+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.22826086956521738,
+   "heat_rank": 0.24232081911262798,
    "exploited": true,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -5212,7 +5794,7 @@
    "first_reported_at": "2026-12-05T18:35:45+08:00",
    "event_at": "2026-12-05T18:35:45+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2427536231884058,
+   "heat_rank": 0.25597269624573377,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -5279,9 +5861,72 @@
    "first_reported_at": "2026-12-04T10:18:00+08:00",
    "event_at": "2026-12-04T10:18:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2427536231884058,
+   "heat_rank": 0.25597269624573377,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
+  },
+  {
+   "id": "2026-W49-1117",
+   "title": "川普在雷根國防論壇重申：未在美國設廠的外國企業恐面臨最高 300% 關稅",
+   "line": "他點名韓國、中國、日本、墨西哥與加拿大，並說光是揚言加徵關稅就能在戰爭與和平談判中發揮作用",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "總體經濟",
+    "國際關係"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "北美",
+    "東北亞"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "雷根國防論壇"
+   ],
+   "person": [
+    "川普"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 5,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "polsoc": [
+     "intl"
+    ],
+    "finance": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T02:22:25+08:00",
+   "event_at": "2026-12-06T02:22:25+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.2627986348122867,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-1101",
@@ -5348,7 +5993,7 @@
    "first_reported_at": "2026-12-05T17:02:37+08:00",
    "event_at": "2026-12-05T17:02:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -5406,7 +6051,7 @@
    "first_reported_at": "2026-12-05T13:05:02+08:00",
    "event_at": "2026-12-05T13:05:02+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -5467,7 +6112,7 @@
    "first_reported_at": "2026-12-05T06:40:00+08:00",
    "event_at": "2026-12-05T06:40:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -5536,7 +6181,7 @@
    "first_reported_at": "2026-12-04T21:29:36+08:00",
    "event_at": "2026-12-04T21:29:36+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -5597,7 +6242,7 @@
    "first_reported_at": "2026-12-04T14:53:37+08:00",
    "event_at": "2026-12-04T14:53:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -5657,7 +6302,7 @@
    "first_reported_at": "2026-12-04T07:43:50+08:00",
    "event_at": "2026-12-04T07:43:50+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -5718,7 +6363,7 @@
    "first_reported_at": "2026-12-04T11:10:14+08:00",
    "event_at": "2026-12-04T11:10:14+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -5783,7 +6428,7 @@
    "first_reported_at": "2026-12-03T20:55:05+08:00",
    "event_at": "2026-12-03T20:55:05+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -5843,7 +6488,7 @@
    "first_reported_at": "2026-12-04T01:15:07+08:00",
    "event_at": "2026-12-04T01:15:07+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -5910,7 +6555,7 @@
    "first_reported_at": "2026-12-05T20:15:49+08:00",
    "event_at": "2026-12-05T20:15:49+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -5972,7 +6617,7 @@
    "first_reported_at": "2026-12-05T07:15:00+08:00",
    "event_at": "2026-12-05T07:15:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -6030,7 +6675,7 @@
    "first_reported_at": "2026-12-05T07:02:00+08:00",
    "event_at": "2026-12-05T07:02:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -6096,7 +6741,7 @@
    "first_reported_at": "2026-12-05T03:22:10+08:00",
    "event_at": "2026-12-05T03:22:10+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -6157,7 +6802,7 @@
    "first_reported_at": "2026-12-04T12:24:57+08:00",
    "event_at": "2026-12-04T12:24:57+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -6211,7 +6856,7 @@
    "first_reported_at": "2026-12-04T15:45:41+08:00",
    "event_at": "2026-12-04T15:45:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.32971014492753625,
+   "heat_rank": 0.3447098976109215,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -6275,7 +6920,7 @@
    "first_reported_at": "2026-12-04T11:30:16+08:00",
    "event_at": "2026-12-04T11:30:16+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.32971014492753625,
+   "heat_rank": 0.3447098976109215,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -6341,9 +6986,65 @@
    "first_reported_at": "2026-12-04T08:15:27+08:00",
    "event_at": "2026-12-04T08:15:27+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.32971014492753625,
+   "heat_rank": 0.3447098976109215,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
+  },
+  {
+   "id": "2026-W49-1066",
+   "title": "天問二號 12 月 5 日對小行星 2016HO3 首次採樣成功，預計 2027 年 4 月啟程返回地球",
+   "line": "國家航天局說天問二號在距小行星 30 公尺高度對準後觸地採樣，已獲取樣品",
+   "born_at": "2026-12-05T16:45:07+08:00",
+   "updated_at": "2026-12-05T16:45:07+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "科學"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "其他"
+   ],
+   "region": [
+    "中國大陸"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "國家航天局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 2,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "china"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T16:30:22+08:00",
+   "event_at": "2026-12-05T16:30:22+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.3583617747440273,
+   "exploited": false,
+   "focus_at": "2026-12-05T16:45:07+08:00"
   },
   {
    "id": "2026-W49-1042",
@@ -6405,7 +7106,7 @@
    "first_reported_at": "2026-12-05T09:51:13+08:00",
    "event_at": "2026-12-05T09:51:13+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -6470,7 +7171,7 @@
    "first_reported_at": "2026-12-05T06:00:01+08:00",
    "event_at": "2026-12-05T06:00:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -6532,7 +7233,7 @@
    "first_reported_at": "2026-12-05T05:56:42+08:00",
    "event_at": "2026-12-05T05:56:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": true,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -6590,7 +7291,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -6644,7 +7345,7 @@
    "first_reported_at": "2026-12-04T15:22:16+08:00",
    "event_at": "2026-12-04T15:22:16+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -6705,7 +7406,7 @@
    "first_reported_at": "2026-12-04T11:00:00+08:00",
    "event_at": "2026-12-04T11:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -6769,7 +7470,7 @@
    "first_reported_at": "2026-12-03T23:15:00+08:00",
    "event_at": "2026-12-03T23:15:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -6828,7 +7529,7 @@
    "first_reported_at": "2026-12-04T01:43:10+08:00",
    "event_at": "2026-12-04T01:43:10+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -6889,7 +7590,7 @@
    "first_reported_at": "2026-12-03T23:52:34+08:00",
    "event_at": "2026-12-03T23:52:34+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -6953,7 +7654,7 @@
    "first_reported_at": "2026-12-03T21:39:43+08:00",
    "event_at": "2026-12-03T21:39:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -7018,7 +7719,7 @@
    "first_reported_at": "2026-12-04T21:08:50+08:00",
    "event_at": "2026-12-04T21:08:50+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.391304347826087,
+   "heat_rank": 0.4061433447098976,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -7087,7 +7788,7 @@
    "first_reported_at": "2026-12-04T04:06:58+08:00",
    "event_at": "2026-12-04T04:06:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39492753623188404,
+   "heat_rank": 0.40955631399317405,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -7151,7 +7852,7 @@
    "first_reported_at": "2026-12-04T17:09:00+08:00",
    "event_at": "2026-12-04T17:09:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.39855072463768115,
+   "heat_rank": 0.4129692832764505,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -7213,7 +7914,7 @@
    "first_reported_at": "2026-12-05T18:31:17+08:00",
    "event_at": "2026-12-05T18:31:17+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4057971014492754,
+   "heat_rank": 0.4197952218430034,
    "exploited": true,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -7273,7 +7974,7 @@
    "first_reported_at": "2026-12-05T17:15:15+08:00",
    "event_at": "2026-12-05T17:15:15+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4057971014492754,
+   "heat_rank": 0.4197952218430034,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -7337,7 +8038,7 @@
    "first_reported_at": "2026-12-04T23:00:49+08:00",
    "event_at": "2026-12-04T23:00:49+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.41304347826086957,
+   "heat_rank": 0.42662116040955633,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -7394,7 +8095,7 @@
    "first_reported_at": "2026-12-03T23:37:09+08:00",
    "event_at": "2026-12-03T23:37:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.41304347826086957,
+   "heat_rank": 0.42662116040955633,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -7451,199 +8152,9 @@
    "first_reported_at": "2026-12-04T16:00:58+08:00",
    "event_at": "2026-12-04T16:00:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.427536231884058,
+   "heat_rank": 0.4402730375426621,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
-  },
-  {
-   "id": "2026-W49-0970",
-   "title": "英國 DCMS 研究：45% 兒童曾在戰利品箱花錢，政府公布四點計畫要求業界強化保護",
-   "line": "UKIE 將主導落實，PEGI 自 10 月起把含戰利品箱的純數位遊戲提高到 16 級",
-   "born_at": "2026-12-05T08:49:54+08:00",
-   "updated_at": "2026-12-05T08:49:54+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "遊戲",
-    "政治"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "政策法規",
-    "研究發表"
-   ],
-   "region": [
-    "歐洲"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "英國數位文化媒體體育部",
-    "UKIE",
-    "PEGI"
-   ],
-   "person": [
-    "Ian Murray",
-    "Nick Poole"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 2,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T21:03:29+08:00",
-   "event_at": "2026-12-04T21:03:29+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.4384057971014493,
-   "exploited": false,
-   "focus_at": "2026-12-05T08:49:54+08:00"
-  },
-  {
-   "id": "2026-W49-0925",
-   "title": "Veeam Service Provider Console 兩個重大漏洞遭利用，加拿大網安中心籲升級至 9.3.0.35057",
-   "line": "8 月已修補的 CVE-2026-58072、CVE-2026-58073 被加拿大網安中心指出已在實際攻擊中遭利用",
-   "born_at": "2026-12-04T20:43:49+08:00",
-   "updated_at": "2026-12-04T20:43:49+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "資安"
-   ],
-   "thread": [],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "漏洞揭露"
-   ],
-   "region": [
-    "北美",
-    "全球"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "高",
-   "upcoming": false,
-   "org": [
-    "Veeam",
-    "加拿大網路安全中心"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 2,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "security": [
-     "patch"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T18:50:25+08:00",
-   "event_at": "2026-12-04T18:50:25+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.4384057971014493,
-   "exploited": true,
-   "focus_at": "2026-12-04T20:43:49+08:00"
-  },
-  {
-   "id": "2026-W49-0817",
-   "title": "Activision 品管測試員批准首份工會合約：約 260 人、三年期，含加薪、限制趕工與 AI 導入護欄",
-   "line": "AQAU-CWA 歷經兩年多協商，合約也含資遣後優先召回權",
-   "born_at": "2026-12-04T08:50:13+08:00",
-   "updated_at": "2026-12-04T08:50:13+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "遊戲",
-    "勞動"
-   ],
-   "thread": [],
-   "sector": [
-    "遊戲"
-   ],
-   "event": [
-    "會談協議",
-    "人事異動"
-   ],
-   "region": [
-    "北美"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "Activision",
-    "微軟",
-    "美國通訊工人工會",
-    "AQAU-CWA"
-   ],
-   "person": [
-    "Emily Danko"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 2,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "dev": [
-     "game"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T03:30:00+08:00",
-   "event_at": "2026-12-04T03:30:00+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.4384057971014493,
-   "exploited": false,
-   "focus_at": "2026-12-04T08:50:13+08:00"
   },
   {
    "id": "2026-W49-1073",
@@ -8139,30 +8650,30 @@
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
   {
-   "id": "2026-W49-1102",
-   "title": "菲律賓海防隊：中國海警船對監控「探索二號」的菲方巡邏艦發射水砲，距岸逾 100 海里",
-   "line": "菲方稱「探索二號」已在菲專屬經濟海域活動 9 天，海警船一度逼近到約 73 公尺",
-   "born_at": "2026-12-05T20:46:30+08:00",
-   "updated_at": "2026-12-05T20:47:26+08:00",
-   "version": 2,
+   "id": "2026-W49-0970",
+   "title": "英國 DCMS 研究：45% 兒童曾在戰利品箱花錢，政府公布四點計畫要求業界強化保護",
+   "line": "UKIE 將主導落實，PEGI 自 10 月起把含戰利品箱的純數位遊戲提高到 16 級",
+   "born_at": "2026-12-05T08:49:54+08:00",
+   "updated_at": "2026-12-05T08:49:54+08:00",
+   "version": 1,
    "archived": false,
    "late": false,
    "online_only": false,
    "dup_of": null,
    "topic": [
-    "國際關係",
-    "國防與軍事"
+    "遊戲",
+    "政治"
    ],
-   "thread": [
-    "南海爭議"
+   "thread": [],
+   "sector": [
+    "遊戲"
    ],
-   "sector": [],
    "event": [
-    "軍事行動"
+    "政策法規",
+    "研究發表"
    ],
    "region": [
-    "東南亞",
-    "中國大陸"
+    "歐洲"
    ],
    "taiwan": "間接",
    "weight": "中",
@@ -8170,17 +8681,19 @@
    "urgency": "低",
    "upcoming": false,
    "org": [
-    "菲律賓海岸防衛隊",
-    "中國海警"
+    "英國數位文化媒體體育部",
+    "UKIE",
+    "PEGI"
    ],
    "person": [
-    "Jay Tarriela"
+    "Ian Murray",
+    "Nick Poole"
    ],
    "form": "新聞",
    "heat": {
-    "outlets": 1,
+    "outlets": 2,
     "regions": 1,
-    "media_weight": 3,
+    "media_weight": 2,
     "community": {
      "hn": 0,
      "ptt": 0,
@@ -8188,23 +8701,143 @@
     }
    },
    "categories": {
-    "polsoc": [
-     "china"
+    "dev": [
+     "game"
     ]
    },
-   "last_update": {
-    "at": "2026-12-05T20:47:26+08:00",
-    "kind": "correction",
-    "text": "更正：11 月 29 日揭露「探索二號」位置的是菲律賓海防隊發言人塔瑞耶拉，並非菲國防部",
-    "refocus": false
-   },
-   "corrected_at": "2026-12-05T20:47:26+08:00",
-   "first_reported_at": "2026-12-05T19:14:03+08:00",
-   "event_at": "2026-12-05T19:14:03+08:00",
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T21:03:29+08:00",
+   "event_at": "2026-12-04T21:03:29+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.45051194539249145,
    "exploited": false,
-   "focus_at": "2026-12-05T20:46:30+08:00"
+   "focus_at": "2026-12-05T08:49:54+08:00"
+  },
+  {
+   "id": "2026-W49-0925",
+   "title": "Veeam Service Provider Console 兩個重大漏洞遭利用，加拿大網安中心籲升級至 9.3.0.35057",
+   "line": "8 月已修補的 CVE-2026-58072、CVE-2026-58073 被加拿大網安中心指出已在實際攻擊中遭利用",
+   "born_at": "2026-12-04T20:43:49+08:00",
+   "updated_at": "2026-12-04T20:43:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "漏洞揭露"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "高",
+   "upcoming": false,
+   "org": [
+    "Veeam",
+    "加拿大網路安全中心"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "patch"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T18:50:25+08:00",
+   "event_at": "2026-12-04T18:50:25+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.45051194539249145,
+   "exploited": true,
+   "focus_at": "2026-12-04T20:43:49+08:00"
+  },
+  {
+   "id": "2026-W49-0817",
+   "title": "Activision 品管測試員批准首份工會合約：約 260 人、三年期，含加薪、限制趕工與 AI 導入護欄",
+   "line": "AQAU-CWA 歷經兩年多協商，合約也含資遣後優先召回權",
+   "born_at": "2026-12-04T08:50:13+08:00",
+   "updated_at": "2026-12-04T08:50:13+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "遊戲",
+    "勞動"
+   ],
+   "thread": [],
+   "sector": [
+    "遊戲"
+   ],
+   "event": [
+    "會談協議",
+    "人事異動"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Activision",
+    "微軟",
+    "美國通訊工人工會",
+    "AQAU-CWA"
+   ],
+   "person": [
+    "Emily Danko"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "dev": [
+     "game"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T03:30:00+08:00",
+   "event_at": "2026-12-04T03:30:00+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.45051194539249145,
+   "exploited": false,
+   "focus_at": "2026-12-04T08:50:13+08:00"
   },
   {
    "id": "2026-W49-1085",
@@ -8264,7 +8897,7 @@
    "first_reported_at": "2026-12-05T11:54:31+08:00",
    "event_at": "2026-12-05T11:54:31+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -8326,7 +8959,7 @@
    "first_reported_at": "2026-12-05T10:55:44+08:00",
    "event_at": "2026-12-05T10:55:44+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -8386,7 +9019,7 @@
    "first_reported_at": "2026-12-05T10:52:42+08:00",
    "event_at": "2026-12-05T10:52:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -8451,7 +9084,7 @@
    "first_reported_at": "2026-12-05T10:26:25+08:00",
    "event_at": "2026-12-05T10:26:25+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -8520,7 +9153,7 @@
    "first_reported_at": "2026-12-04T21:59:59+08:00",
    "event_at": "2026-12-04T21:59:59+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -8576,7 +9209,7 @@
    "first_reported_at": "2026-12-04T15:05:13+08:00",
    "event_at": "2026-12-04T15:05:13+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -8637,7 +9270,7 @@
    "first_reported_at": "2026-12-04T11:12:58+08:00",
    "event_at": "2026-12-04T11:12:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -8697,7 +9330,7 @@
    "first_reported_at": "2026-12-03T20:12:02+08:00",
    "event_at": "2026-12-03T20:12:02+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -8753,9 +9386,195 @@
    "first_reported_at": "2026-12-04T06:00:00+08:00",
    "event_at": "2026-12-04T06:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
+  },
+  {
+   "id": "2026-W49-1128",
+   "title": "印第安納州通報首例麻疹相關死亡，CDC 局長稱恢復美國消除麻疹地位「可能需要數年」",
+   "line": "死者為先天性麻疹，威斯康辛州數日前也通報一名嬰兒死亡，CDC 發布全國健康警示",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "健康與醫療"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "數據發布",
+    "政策法規"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "美國疾病管制與預防中心",
+    "印第安納州衛生局",
+    "威斯康辛州衛生局"
+   ],
+   "person": [
+    "施瓦茨（Erica Schwartz）"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "scitech": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T02:58:52+08:00",
+   "event_at": "2026-12-06T02:58:52+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.5017064846416383,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1129",
+   "title": "巴西要求 Google 負責 YouTube 上的 AI 假醫師廣告，衛報實測 20 分鐘即可生成「AI 護理師」賣保健品",
+   "line": "衛報記者用 AI 工具一天內生成 12 個虛擬醫護人員並製作保健品廣告，凸顯平台上假專家的審核缺口",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "健康與醫療"
+   ],
+   "thread": [],
+   "sector": [
+    "網路平台"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "全球",
+    "中南美"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Google",
+    "YouTube"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 134,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "scitech": [
+     "intl"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T20:00:27+08:00",
+   "event_at": "2026-12-05T20:00:27+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.5017064846416383,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1131",
+   "title": "YouTube 宣布「完全由 AI 生成」的音樂將不計入訂閱分潤，並提供工具讓歌手檢舉仿冒聲音",
+   "line": "YouTube 沒有移除 AI 音樂，也未說明廣告收益如何處理",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "娛樂與媒體"
+   ],
+   "thread": [],
+   "sector": [
+    "網路平台"
+   ],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "YouTube",
+    "Tidal",
+    "Variety"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": []
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T02:51:03+08:00",
+   "event_at": "2026-12-06T02:51:03+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.5017064846416383,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-1095",
@@ -8814,7 +9633,7 @@
    "first_reported_at": "2026-12-05T20:31:31+08:00",
    "event_at": "2026-12-05T20:31:31+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -8878,7 +9697,7 @@
    "first_reported_at": "2026-12-05T19:39:34+08:00",
    "event_at": "2026-12-05T19:39:34+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -8942,7 +9761,7 @@
    "first_reported_at": "2026-12-05T20:00:40+08:00",
    "event_at": "2026-12-05T20:00:40+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -9002,7 +9821,7 @@
    "first_reported_at": "2026-12-05T13:28:55+08:00",
    "event_at": "2026-12-05T13:28:55+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -9064,7 +9883,7 @@
    "first_reported_at": "2026-12-05T16:06:00+08:00",
    "event_at": "2026-12-05T16:06:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -9133,7 +9952,7 @@
    "first_reported_at": "2026-12-05T13:30:01+08:00",
    "event_at": "2026-12-05T13:30:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -9191,7 +10010,7 @@
    "first_reported_at": "2026-12-05T08:29:00+08:00",
    "event_at": "2026-12-05T08:29:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -9247,7 +10066,7 @@
    "first_reported_at": null,
    "event_at": "2026-12-05T12:48:08+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -9305,7 +10124,7 @@
    "first_reported_at": "2026-12-05T06:03:42+08:00",
    "event_at": "2026-12-05T06:03:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9367,7 +10186,7 @@
    "first_reported_at": "2026-12-05T01:49:03+08:00",
    "event_at": "2026-12-05T01:49:03+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9438,7 +10257,7 @@
    "first_reported_at": "2026-12-05T01:36:03+08:00",
    "event_at": "2026-12-05T01:36:03+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9505,7 +10324,7 @@
    "first_reported_at": "2026-12-05T03:39:23+08:00",
    "event_at": "2026-12-05T03:39:23+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9571,7 +10390,7 @@
    "first_reported_at": "2026-12-05T02:27:06+08:00",
    "event_at": "2026-12-05T02:27:06+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9634,7 +10453,7 @@
    "first_reported_at": "2026-12-05T07:53:45+08:00",
    "event_at": "2026-12-05T07:53:45+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -9691,7 +10510,7 @@
    "first_reported_at": "2026-12-05T01:48:07+08:00",
    "event_at": "2026-12-05T01:48:07+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -9745,7 +10564,7 @@
    "first_reported_at": "2026-12-05T06:52:03+08:00",
    "event_at": "2026-12-05T06:52:03+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -9805,7 +10624,7 @@
    "first_reported_at": "2026-12-04T12:20:32+08:00",
    "event_at": "2026-12-04T12:20:32+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -9865,7 +10684,7 @@
    "first_reported_at": "2026-12-04T08:45:00+08:00",
    "event_at": "2026-12-04T08:45:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": true,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -9930,7 +10749,7 @@
    "first_reported_at": "2026-12-04T08:46:03+08:00",
    "event_at": "2026-12-04T08:46:03+08:00",
    "supplemented_at": "2026-12-05T08:57:00+08:00",
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -9990,7 +10809,7 @@
    "first_reported_at": "2026-12-03T00:00:00+08:00",
    "event_at": "2026-12-03T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10051,7 +10870,7 @@
    "first_reported_at": "2026-12-03T00:00:00+08:00",
    "event_at": "2026-12-03T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10114,7 +10933,7 @@
    "first_reported_at": "2026-12-04T11:49:42+08:00",
    "event_at": "2026-12-04T11:49:42+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10174,7 +10993,7 @@
    "first_reported_at": "2026-12-04T10:00:00+08:00",
    "event_at": "2026-12-04T10:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10246,7 +11065,7 @@
    "first_reported_at": "2026-12-04T11:51:41+08:00",
    "event_at": "2026-12-04T11:51:41+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10306,7 +11125,7 @@
    "first_reported_at": "2026-12-04T10:48:30+08:00",
    "event_at": "2026-12-04T10:48:30+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -10365,9 +11184,252 @@
    "first_reported_at": "2026-12-04T07:49:46+08:00",
    "event_at": "2026-12-04T07:49:46+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
+  },
+  {
+   "id": "2026-W49-1120",
+   "title": "分析平台 Mixpanel 再爆資安事件：駭客利用第三方開源軟體漏洞入侵，部分客戶受影響",
+   "line": "Mixpanel 已修補漏洞、登出所有使用者並停用專案 API 密鑰驗證，但未公開受影響客戶數與外洩資料",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "犯罪執法"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "Mixpanel",
+    "OpenAI",
+    "CoinTracker"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T04:33:30+08:00",
+   "event_at": "2026-12-06T04:33:30+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6177474402730375,
+   "exploited": true,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1121",
+   "title": "GL.iNet 承認 11 月應變期間對客戶路由器建立反向 shell，此前研究人員曾將該 IP 視為惡意",
+   "line": "廠商稱 11 月 20 至 21 日對 170.39.226.219 的連線是自家調查與修復行動，引發未經授權存取客戶裝置的質疑",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [],
+   "sector": [
+    "硬體與消費電子",
+    "網路平台"
+   ],
+   "event": [
+    "犯罪執法"
+   ],
+   "region": [
+    "全球",
+    "中國大陸"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "GL.iNet",
+    "RemoteToHome Consulting"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T23:05:15+08:00",
+   "event_at": "2026-12-05T23:05:15+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6177474402730375,
+   "exploited": true,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1122",
+   "title": "FBI 警告：駭客以自主式 AI 框架攻擊政府、執法與關鍵基礎設施，自 10 月起持續",
+   "line": "AI 框架可把偵察到資料竊取的步驟自動化，但整體行動仍由人類攻擊者指揮",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安",
+    "AI"
+   ],
+   "thread": [],
+   "sector": [
+    "能源與公用事業",
+    "電信"
+   ],
+   "event": [
+    "犯罪執法"
+   ],
+   "region": [
+    "北美",
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "中",
+   "upcoming": false,
+   "org": [
+    "美國聯邦調查局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T01:28:53+08:00",
+   "event_at": "2026-12-06T01:28:53+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6177474402730375,
+   "exploited": true,
+   "focus_at": "2026-12-06T08:44:49+08:00"
+  },
+  {
+   "id": "2026-W49-1123",
+   "title": "Drupal 雲端平台 Acquia 遭入侵：環境變數與憑證恐外洩，客戶須撤銷並重發所有密鑰",
+   "line": "攻擊者 11 月 19 日前後進入，21 日才被發現，11 月 27 日又出現新的可疑活動",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "犯罪執法"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "高",
+   "upcoming": false,
+   "org": [
+    "Acquia",
+    "SecurityWeek"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 1,
+    "regions": 1,
+    "media_weight": 1,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-06T06:20:36+08:00",
+   "event_at": "2026-12-06T06:20:36+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.6177474402730375,
+   "exploited": true,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-1100",
@@ -10424,7 +11486,7 @@
    "first_reported_at": "2026-12-05T20:26:32+08:00",
    "event_at": "2026-12-05T20:26:32+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -10484,63 +11546,7 @@
    "first_reported_at": "2026-12-05T10:53:58+08:00",
    "event_at": "2026-12-05T10:53:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
-   "exploited": false,
-   "focus_at": "2026-12-05T16:45:07+08:00"
-  },
-  {
-   "id": "2026-W49-1066",
-   "title": "天問二號 12 月 5 日對小行星 2016HO3 首次採樣成功，預計 2027 年 4 月啟程返回地球",
-   "line": "國家航天局說天問二號在距小行星 30 公尺高度對準後觸地採樣，已獲取樣品",
-   "born_at": "2026-12-05T16:45:07+08:00",
-   "updated_at": "2026-12-05T16:45:07+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "科學"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "其他"
-   ],
-   "region": [
-    "中國大陸"
-   ],
-   "taiwan": "無",
-   "weight": "中",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": false,
-   "org": [
-    "國家航天局"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 1,
-    "regions": 1,
-    "media_weight": 1,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "scitech": [
-     "china"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-05T16:30:22+08:00",
-   "event_at": "2026-12-05T16:30:22+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10602,7 +11608,7 @@
    "first_reported_at": "2026-12-05T13:55:22+08:00",
    "event_at": "2026-12-05T13:55:22+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": true,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10662,7 +11668,7 @@
    "first_reported_at": "2026-12-05T15:26:00+08:00",
    "event_at": "2026-12-05T15:26:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10724,7 +11730,7 @@
    "first_reported_at": "2026-12-05T15:52:47+08:00",
    "event_at": "2026-12-05T15:52:47+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10733,8 +11739,8 @@
    "title": "奈及利亞高原州巴金拉迪社區遭襲，據報逾 30 人恐已身亡、約 1,000 間房屋遭焚",
    "line": "Premium Times 報導居民逃離，一名神職人員對新一輪攻擊示警",
    "born_at": "2026-12-05T16:45:07+08:00",
-   "updated_at": "2026-12-05T16:45:07+08:00",
-   "version": 1,
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 2,
    "archived": false,
    "late": false,
    "online_only": false,
@@ -10776,12 +11782,17 @@
      "intl"
     ]
    },
-   "last_update": null,
+   "last_update": {
+    "at": "2026-12-06T08:44:49+08:00",
+    "kind": "supplement",
+    "text": "奈及利亞高原州襲擊死亡人數升至 62 人，APC 與 PDP 暫停當地政治活動",
+    "refocus": false
+   },
    "corrected_at": null,
    "first_reported_at": "2026-12-05T15:22:43+08:00",
    "event_at": "2026-12-05T15:22:43+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "supplemented_at": "2026-12-06T08:44:49+08:00",
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10841,7 +11852,7 @@
    "first_reported_at": "2026-12-05T16:05:24+08:00",
    "event_at": "2026-12-05T16:05:24+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10904,7 +11915,7 @@
    "first_reported_at": "2026-12-05T16:15:40+08:00",
    "event_at": "2026-12-05T16:15:40+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -10966,7 +11977,7 @@
    "first_reported_at": "2026-12-05T07:25:02+08:00",
    "event_at": "2026-12-05T07:25:02+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -11036,7 +12047,7 @@
    "first_reported_at": "2026-12-05T08:00:14+08:00",
    "event_at": "2026-12-05T08:00:14+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -11095,7 +12106,7 @@
    "first_reported_at": "2026-12-05T01:17:37+08:00",
    "event_at": "2026-12-05T01:17:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -11155,7 +12166,7 @@
    "first_reported_at": "2026-12-05T01:11:38+08:00",
    "event_at": "2026-12-05T01:11:38+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -11220,7 +12231,7 @@
    "first_reported_at": "2026-12-05T02:59:07+08:00",
    "event_at": "2026-12-05T02:59:07+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -11283,7 +12294,7 @@
    "first_reported_at": "2026-12-05T02:00:00+08:00",
    "event_at": "2026-12-05T02:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -11343,7 +12354,7 @@
    "first_reported_at": "2026-12-05T05:45:02+08:00",
    "event_at": "2026-12-05T05:45:02+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -11400,7 +12411,7 @@
    "first_reported_at": "2026-12-05T05:00:00+08:00",
    "event_at": "2026-12-05T05:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11458,7 +12469,7 @@
    "first_reported_at": "2026-12-05T07:05:31+08:00",
    "event_at": "2026-12-05T07:05:31+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11517,7 +12528,7 @@
    "first_reported_at": "2026-12-04T20:29:00+08:00",
    "event_at": "2026-12-04T20:29:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11578,7 +12589,7 @@
    "first_reported_at": "2026-12-05T13:51:09+08:00",
    "event_at": "2026-12-05T08:49:54+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": true,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11638,7 +12649,7 @@
    "first_reported_at": "2026-12-05T06:50:04+08:00",
    "event_at": "2026-12-05T06:50:04+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11704,7 +12715,7 @@
    "first_reported_at": "2026-12-04T20:15:50+08:00",
    "event_at": "2026-12-04T20:15:50+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -11763,7 +12774,7 @@
    "first_reported_at": "2026-12-04T19:43:15+08:00",
    "event_at": "2026-12-04T19:43:15+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -11820,7 +12831,7 @@
    "first_reported_at": "2026-12-04T15:26:58+08:00",
    "event_at": "2026-12-04T15:26:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -11881,7 +12892,7 @@
    "first_reported_at": "2026-12-04T10:35:07+08:00",
    "event_at": "2026-12-04T10:35:07+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -11940,7 +12951,7 @@
    "first_reported_at": "2026-12-04T12:00:56+08:00",
    "event_at": "2026-12-04T12:00:56+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -12003,7 +13014,7 @@
    "first_reported_at": "2026-12-04T11:17:54+08:00",
    "event_at": "2026-12-04T11:17:54+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -12063,7 +13074,7 @@
    "first_reported_at": "2026-12-04T12:00:00+08:00",
    "event_at": "2026-12-04T12:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12121,7 +13132,7 @@
    "first_reported_at": "2026-12-04T11:00:00+08:00",
    "event_at": "2026-12-04T11:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12188,7 +13199,7 @@
    "first_reported_at": "2026-12-04T10:50:09+08:00",
    "event_at": "2026-12-04T10:50:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12249,7 +13260,7 @@
    "first_reported_at": "2026-12-04T10:11:37+08:00",
    "event_at": "2026-12-04T10:11:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12312,7 +13323,7 @@
    "first_reported_at": "2026-12-04T09:20:05+08:00",
    "event_at": "2026-12-04T09:20:05+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12373,7 +13384,7 @@
    "first_reported_at": "2026-12-04T08:50:00+08:00",
    "event_at": "2026-12-04T08:50:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12432,7 +13443,7 @@
    "first_reported_at": "2026-12-04T06:22:52+08:00",
    "event_at": "2026-12-04T06:22:52+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -12491,7 +13502,7 @@
    "first_reported_at": "2026-12-04T04:07:51+08:00",
    "event_at": "2026-12-04T04:07:51+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -12557,7 +13568,7 @@
    "first_reported_at": "2026-12-03T22:10:00+08:00",
    "event_at": "2026-12-03T22:10:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -12876,7 +13887,7 @@
    "first_reported_at": "2026-12-04T20:32:00+08:00",
    "event_at": "2026-12-04T20:32:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8659420289855072,
+   "heat_rank": 0.8703071672354948,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -12936,7 +13947,7 @@
    "first_reported_at": "2026-12-04T07:23:00+08:00",
    "event_at": "2026-12-04T07:23:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8659420289855072,
+   "heat_rank": 0.8703071672354948,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -12998,9 +14009,73 @@
    "first_reported_at": "2026-12-05T00:53:00+08:00",
    "event_at": "2026-12-05T00:53:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8731884057971014,
+   "heat_rank": 0.8771331058020477,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
+  },
+  {
+   "id": "2026-W49-1130",
+   "title": "Mistral 推出程式代理 Vibe，主打大型程式碼庫的長時間任務，提供 macOS、Windows 桌面版",
+   "line": "Vibe 以 Mistral Large 4 驅動，宣稱能搜尋網路、檢查日誌與文件，iOS、Android 版標示即將推出",
+   "born_at": "2026-12-06T08:44:49+08:00",
+   "updated_at": "2026-12-06T08:44:49+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "AI",
+    "開發與開源"
+   ],
+   "thread": [],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "併購投資"
+   ],
+   "region": [
+    "歐洲",
+    "全球"
+   ],
+   "taiwan": "無",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": false,
+   "org": [
+    "Mistral AI"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 0,
+    "regions": 0,
+    "media_weight": 0,
+    "community": {
+     "hn": 309,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "ai": [],
+    "dev": [
+     "software"
+    ],
+    "community": [
+     "hn"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-05T23:38:36+08:00",
+   "event_at": "2026-12-05T23:38:36+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.8873720136518771,
+   "exploited": false,
+   "focus_at": "2026-12-06T08:44:49+08:00"
   },
   {
    "id": "2026-W49-1091",
@@ -13058,7 +14133,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": true,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -13125,7 +14200,7 @@
    "first_reported_at": "2026-12-05T19:21:36+08:00",
    "event_at": "2026-12-05T19:21:36+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -13185,10 +14260,10 @@
    },
    "last_update": null,
    "corrected_at": null,
-   "first_reported_at": "2026-12-05T09:08:51+08:00",
-   "event_at": "2026-12-05T09:08:51+08:00",
+   "first_reported_at": "2026-12-05T00:00:00+08:00",
+   "event_at": "2026-12-05T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -13256,7 +14331,7 @@
    "first_reported_at": "2026-12-04T19:00:00+08:00",
    "event_at": "2026-12-04T19:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -13317,7 +14392,7 @@
    "first_reported_at": "2026-12-04T19:27:25+08:00",
    "event_at": "2026-12-04T19:27:25+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -13376,7 +14451,7 @@
    "first_reported_at": "2026-12-04T23:52:15+08:00",
    "event_at": "2026-12-04T23:52:15+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -13444,7 +14519,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": "2026-12-05T12:48:08+08:00",
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -13505,7 +14580,7 @@
    "first_reported_at": "2026-12-05T07:19:36+08:00",
    "event_at": "2026-12-05T07:19:36+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.03985507246376811,
+   "heat_rank": 0.03754266211604096,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -13569,9 +14644,68 @@
    "first_reported_at": "2026-12-05T02:53:21+08:00",
    "event_at": "2026-12-05T02:53:21+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.11231884057971014,
+   "heat_rank": 0.11945392491467577,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
+  },
+  {
+   "id": "2026-W49-0945",
+   "title": "神盾董事會通過以換股加現金收購創星電路設計 95% 股權，預計明年 2 月 1 日交割",
+   "line": "看中記憶體控制器與硬體安全設計，作為 Memory Logic Die 開發平台",
+   "born_at": "2026-12-05T08:49:54+08:00",
+   "updated_at": "2026-12-05T08:49:54+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "企業經營"
+   ],
+   "thread": [],
+   "sector": [
+    "半導體"
+   ],
+   "event": [
+    "併購投資"
+   ],
+   "region": [
+    "台灣"
+   ],
+   "taiwan": "直接",
+   "weight": "低",
+   "relevance": "中",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "神盾",
+    "創星電路設計"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 1,
+    "media_weight": 4,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "taiwan": [
+     "fin"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T20:52:13+08:00",
+   "event_at": "2026-12-04T20:52:13+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.19444444444444445,
+   "exploited": false,
+   "focus_at": "2026-12-05T08:49:54+08:00"
   },
   {
    "id": "2026-W49-1037",
@@ -13633,7 +14767,7 @@
    "first_reported_at": "2026-12-05T09:26:33+08:00",
    "event_at": "2026-12-05T09:26:33+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.18478260869565216,
+   "heat_rank": 0.1945392491467577,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -13696,68 +14830,9 @@
    "first_reported_at": "2026-12-05T05:24:38+08:00",
    "event_at": "2026-12-05T05:24:38+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.19202898550724637,
+   "heat_rank": 0.20136518771331058,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
-  },
-  {
-   "id": "2026-W49-0945",
-   "title": "神盾董事會通過以換股加現金收購創星電路設計 95% 股權，預計明年 2 月 1 日交割",
-   "line": "看中記憶體控制器與硬體安全設計，作為 Memory Logic Die 開發平台",
-   "born_at": "2026-12-05T08:49:54+08:00",
-   "updated_at": "2026-12-05T08:49:54+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "企業經營"
-   ],
-   "thread": [],
-   "sector": [
-    "半導體"
-   ],
-   "event": [
-    "併購投資"
-   ],
-   "region": [
-    "台灣"
-   ],
-   "taiwan": "直接",
-   "weight": "低",
-   "relevance": "中",
-   "urgency": "低",
-   "upcoming": true,
-   "org": [
-    "神盾",
-    "創星電路設計"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 1,
-    "media_weight": 4,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "taiwan": [
-     "fin"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T20:52:13+08:00",
-   "event_at": "2026-12-04T20:52:13+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.19444444444444445,
-   "exploited": false,
-   "focus_at": "2026-12-05T08:49:54+08:00"
   },
   {
    "id": "2026-W49-1075",
@@ -13935,7 +15010,7 @@
    "first_reported_at": "2026-12-05T14:52:21+08:00",
    "event_at": "2026-12-05T14:52:21+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -14004,7 +15079,7 @@
    "first_reported_at": "2026-12-04T18:49:13+08:00",
    "event_at": "2026-12-04T18:49:13+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -14064,7 +15139,7 @@
    "first_reported_at": "2026-12-04T06:42:03+08:00",
    "event_at": "2026-12-04T06:42:03+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -14126,7 +15201,7 @@
    "first_reported_at": "2026-12-04T06:50:27+08:00",
    "event_at": "2026-12-04T06:50:27+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.25,
+   "heat_rank": 0.2627986348122867,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -14189,7 +15264,7 @@
    "first_reported_at": "2026-12-05T03:25:01+08:00",
    "event_at": "2026-12-05T03:25:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -14253,7 +15328,7 @@
    "first_reported_at": "2026-12-04T07:05:00+08:00",
    "event_at": "2026-12-04T07:05:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -14314,7 +15389,7 @@
    "first_reported_at": "2026-12-04T04:35:00+08:00",
    "event_at": "2026-12-04T04:35:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.2971014492753623,
+   "heat_rank": 0.310580204778157,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -14372,7 +15447,7 @@
    "first_reported_at": "2026-12-04T09:51:56+08:00",
    "event_at": "2026-12-04T09:51:56+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.32971014492753625,
+   "heat_rank": 0.3447098976109215,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -14431,7 +15506,7 @@
    "first_reported_at": "2026-12-04T16:20:45+08:00",
    "event_at": "2026-12-04T16:20:45+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": false,
    "focus_at": "2026-12-04T20:43:49+08:00"
   },
@@ -14492,7 +15567,7 @@
    "first_reported_at": "2026-12-03T22:13:09+08:00",
    "event_at": "2026-12-03T22:13:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.3442028985507246,
+   "heat_rank": 0.3583617747440273,
    "exploited": true,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -14557,7 +15632,7 @@
    "first_reported_at": "2026-12-05T01:00:06+08:00",
    "event_at": "2026-12-05T01:00:06+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.40217391304347827,
+   "heat_rank": 0.41638225255972694,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -14621,7 +15696,7 @@
    "first_reported_at": "2026-12-04T21:25:01+08:00",
    "event_at": "2026-12-04T21:25:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.41304347826086957,
+   "heat_rank": 0.42662116040955633,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -14682,7 +15757,7 @@
    "first_reported_at": "2026-12-05T01:33:32+08:00",
    "event_at": "2026-12-05T01:33:32+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.41304347826086957,
+   "heat_rank": 0.42662116040955633,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -14746,7 +15821,7 @@
    "first_reported_at": "2026-12-04T21:57:23+08:00",
    "event_at": "2026-12-04T21:57:23+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.427536231884058,
+   "heat_rank": 0.4402730375426621,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -14802,67 +15877,9 @@
    "first_reported_at": "2026-12-03T23:41:34+08:00",
    "event_at": "2026-12-03T23:41:34+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.427536231884058,
+   "heat_rank": 0.4402730375426621,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
-  },
-  {
-   "id": "2026-W49-0905",
-   "title": "美國職業足球大聯盟公布 2027–28 賽季新制：五組各六隊、單一積分榜，16 隊進季後賽",
-   "line": "34 場例行賽，各組冠軍直接晉級，其餘 11 個名額依總排名決定",
-   "born_at": "2026-12-04T12:53:37+08:00",
-   "updated_at": "2026-12-04T12:53:37+08:00",
-   "version": 1,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "體育"
-   ],
-   "thread": [],
-   "sector": [],
-   "event": [
-    "政策法規"
-   ],
-   "region": [
-    "北美"
-   ],
-   "taiwan": "無",
-   "weight": "低",
-   "relevance": "低",
-   "urgency": "低",
-   "upcoming": true,
-   "org": [
-    "美國職業足球大聯盟"
-   ],
-   "person": [
-    "Alfonso Mondelo"
-   ],
-   "form": "新聞",
-   "heat": {
-    "outlets": 2,
-    "regions": 1,
-    "media_weight": 2,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "lifestyle": [
-     "intl"
-    ]
-   },
-   "last_update": null,
-   "corrected_at": null,
-   "first_reported_at": "2026-12-04T10:03:00+08:00",
-   "event_at": "2026-12-04T10:03:00+08:00",
-   "supplemented_at": null,
-   "heat_rank": 0.4384057971014493,
-   "exploited": false,
-   "focus_at": "2026-12-04T12:53:37+08:00"
   },
   {
    "id": "2026-W49-1103",
@@ -14929,6 +15946,64 @@
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
   {
+   "id": "2026-W49-0905",
+   "title": "美國職業足球大聯盟公布 2027–28 賽季新制：五組各六隊、單一積分榜，16 隊進季後賽",
+   "line": "34 場例行賽，各組冠軍直接晉級，其餘 11 個名額依總排名決定",
+   "born_at": "2026-12-04T12:53:37+08:00",
+   "updated_at": "2026-12-04T12:53:37+08:00",
+   "version": 1,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "體育"
+   ],
+   "thread": [],
+   "sector": [],
+   "event": [
+    "政策法規"
+   ],
+   "region": [
+    "北美"
+   ],
+   "taiwan": "無",
+   "weight": "低",
+   "relevance": "低",
+   "urgency": "低",
+   "upcoming": true,
+   "org": [
+    "美國職業足球大聯盟"
+   ],
+   "person": [
+    "Alfonso Mondelo"
+   ],
+   "form": "新聞",
+   "heat": {
+    "outlets": 2,
+    "regions": 1,
+    "media_weight": 2,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "lifestyle": [
+     "intl"
+    ]
+   },
+   "last_update": null,
+   "corrected_at": null,
+   "first_reported_at": "2026-12-04T10:03:00+08:00",
+   "event_at": "2026-12-04T10:03:00+08:00",
+   "supplemented_at": null,
+   "heat_rank": 0.45051194539249145,
+   "exploited": false,
+   "focus_at": "2026-12-04T12:53:37+08:00"
+  },
+  {
    "id": "2026-W49-1082",
    "title": "日媒：香港最大音樂節 Clockenflap 未見日本藝人，傳港府以場地使用條件施壓；港府否認",
    "line": "共同社引述相關人士稱港府將「排除日本藝人」列為場地使用條件，港府稱未就藝人國籍下達指示",
@@ -14985,7 +16060,7 @@
    "first_reported_at": "2026-12-05T11:23:18+08:00",
    "event_at": "2026-12-05T11:23:18+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -15047,7 +16122,7 @@
    "first_reported_at": "2026-12-05T08:30:32+08:00",
    "event_at": "2026-12-05T08:30:32+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4528985507246377,
+   "heat_rank": 0.4641638225255973,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -15107,7 +16182,7 @@
    "first_reported_at": "2026-12-05T17:14:54+08:00",
    "event_at": "2026-12-05T17:14:54+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -15173,7 +16248,7 @@
    "first_reported_at": "2026-12-04T22:09:10+08:00",
    "event_at": "2026-12-04T22:09:10+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:57:00+08:00"
   },
@@ -15236,7 +16311,7 @@
    "first_reported_at": "2026-12-05T04:37:49+08:00",
    "event_at": "2026-12-05T04:37:49+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15296,7 +16371,7 @@
    "first_reported_at": "2026-12-04T09:29:00+08:00",
    "event_at": "2026-12-04T09:29:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -15352,7 +16427,7 @@
    "first_reported_at": "2026-12-04T05:38:30+08:00",
    "event_at": "2026-12-04T05:38:30+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.4963768115942029,
+   "heat_rank": 0.5017064846416383,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -15416,7 +16491,7 @@
    "first_reported_at": "2026-12-05T09:00:00+08:00",
    "event_at": "2026-12-05T09:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -15474,7 +16549,7 @@
    "first_reported_at": "2026-12-05T10:06:04+08:00",
    "event_at": "2026-12-05T10:06:04+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -15536,7 +16611,7 @@
    "first_reported_at": "2026-12-05T10:30:47+08:00",
    "event_at": "2026-12-05T10:30:47+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -15596,7 +16671,7 @@
    "first_reported_at": "2026-12-05T09:30:37+08:00",
    "event_at": "2026-12-05T09:30:37+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -15661,7 +16736,7 @@
    "first_reported_at": "2026-12-04T22:22:21+08:00",
    "event_at": "2026-12-04T22:22:21+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15718,7 +16793,7 @@
    "first_reported_at": "2026-12-05T00:16:11+08:00",
    "event_at": "2026-12-05T00:16:11+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15779,7 +16854,7 @@
    "first_reported_at": "2026-12-04T19:36:14+08:00",
    "event_at": "2026-12-04T19:36:14+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15837,7 +16912,7 @@
    "first_reported_at": "2026-12-05T06:22:54+08:00",
    "event_at": "2026-12-05T06:22:54+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15900,7 +16975,7 @@
    "first_reported_at": "2026-12-05T06:42:19+08:00",
    "event_at": "2026-12-05T06:42:19+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -15962,7 +17037,7 @@
    "first_reported_at": "2026-12-04T21:35:35+08:00",
    "event_at": "2026-12-04T21:35:35+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16018,7 +17093,7 @@
    "first_reported_at": "2026-12-05T00:27:20+08:00",
    "event_at": "2026-12-05T00:27:20+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16074,7 +17149,7 @@
    "first_reported_at": "2026-12-04T23:41:25+08:00",
    "event_at": "2026-12-04T23:41:25+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16137,7 +17212,7 @@
    "first_reported_at": "2026-12-04T18:56:09+08:00",
    "event_at": "2026-12-04T18:56:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16199,7 +17274,7 @@
    "first_reported_at": "2026-12-05T06:38:58+08:00",
    "event_at": "2026-12-05T06:38:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16261,7 +17336,7 @@
    "first_reported_at": "2026-12-04T20:00:25+08:00",
    "event_at": "2026-12-04T20:00:25+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16324,7 +17399,7 @@
    "first_reported_at": "2026-12-05T05:06:38+08:00",
    "event_at": "2026-12-05T05:06:38+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16392,7 +17467,7 @@
    "first_reported_at": "2026-12-04T23:15:00+08:00",
    "event_at": "2026-12-04T23:15:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16456,7 +17531,7 @@
    "first_reported_at": "2026-12-04T21:00:00+08:00",
    "event_at": "2026-12-04T21:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16519,7 +17594,7 @@
    "first_reported_at": "2026-12-04T19:15:00+08:00",
    "event_at": "2026-12-04T19:15:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16582,7 +17657,7 @@
    "first_reported_at": "2026-12-04T23:42:11+08:00",
    "event_at": "2026-12-04T23:42:11+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -16636,7 +17711,7 @@
    "first_reported_at": "2026-12-04T11:00:00+08:00",
    "event_at": "2026-12-04T11:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T16:43:07+08:00"
   },
@@ -16696,7 +17771,7 @@
    "first_reported_at": "2026-12-04T11:40:53+08:00",
    "event_at": "2026-12-04T11:40:53+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -16760,7 +17835,7 @@
    "first_reported_at": "2026-12-04T10:03:43+08:00",
    "event_at": "2026-12-04T10:03:43+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -16826,7 +17901,7 @@
    "first_reported_at": "2026-12-04T09:18:09+08:00",
    "event_at": "2026-12-04T09:18:09+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -16883,7 +17958,7 @@
    "first_reported_at": "2026-12-04T10:50:15+08:00",
    "event_at": "2026-12-04T10:50:15+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -16941,7 +18016,7 @@
    "first_reported_at": "2026-12-04T07:30:02+08:00",
    "event_at": "2026-12-04T07:30:02+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:53:37+08:00"
   },
@@ -17008,7 +18083,7 @@
    "first_reported_at": "2026-12-04T00:22:57+08:00",
    "event_at": "2026-12-04T00:22:57+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -17067,7 +18142,7 @@
    "first_reported_at": "2026-12-04T11:05:26+08:00",
    "event_at": "2026-12-04T11:05:26+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -17131,7 +18206,7 @@
    "first_reported_at": "2026-12-04T10:33:10+08:00",
    "event_at": "2026-12-04T10:33:10+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -17194,7 +18269,7 @@
    "first_reported_at": "2026-12-04T09:17:21+08:00",
    "event_at": "2026-12-04T09:17:21+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -17256,7 +18331,7 @@
    "first_reported_at": "2026-12-04T01:04:49+08:00",
    "event_at": "2026-12-04T01:04:49+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -17315,7 +18390,7 @@
    "first_reported_at": "2026-12-04T06:22:52+08:00",
    "event_at": "2026-12-04T06:22:52+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -17375,7 +18450,7 @@
    "first_reported_at": "2026-12-04T06:22:52+08:00",
    "event_at": "2026-12-04T06:22:52+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": true,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -17437,7 +18512,7 @@
    "first_reported_at": "2026-12-04T02:45:01+08:00",
    "event_at": "2026-12-04T02:45:01+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.6086956521739131,
+   "heat_rank": 0.6177474402730375,
    "exploited": false,
    "focus_at": "2026-12-04T08:50:13+08:00"
   },
@@ -17621,7 +18696,7 @@
    "first_reported_at": "2026-12-05T10:00:00+08:00",
    "event_at": "2026-12-05T10:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8731884057971014,
+   "heat_rank": 0.8771331058020477,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -17680,7 +18755,7 @@
    "first_reported_at": "2026-12-04T04:00:04+08:00",
    "event_at": "2026-12-04T04:00:04+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8731884057971014,
+   "heat_rank": 0.8771331058020477,
    "exploited": false,
    "focus_at": "2026-12-04T08:53:00+08:00"
   },
@@ -17750,7 +18825,7 @@
    "first_reported_at": "2026-12-05T04:34:00+08:00",
    "event_at": "2026-12-05T04:34:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -17809,7 +18884,7 @@
    "first_reported_at": "2026-12-02T16:05:26+08:00",
    "event_at": "2026-12-02T16:05:26+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -17868,7 +18943,7 @@
    "first_reported_at": "2026-11-30T12:07:14+08:00",
    "event_at": "2026-11-30T12:07:14+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -17923,7 +18998,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -17982,7 +19057,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18037,7 +19112,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18096,7 +19171,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18157,7 +19232,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18216,7 +19291,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18276,7 +19351,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18350,7 +19425,7 @@
    "first_reported_at": "2026-12-05T14:44:19+08:00",
    "event_at": "2026-12-05T14:44:19+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T20:46:30+08:00"
   },
@@ -18410,7 +19485,7 @@
    "first_reported_at": "2026-12-05T10:53:58+08:00",
    "event_at": "2026-12-05T10:53:58+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": true,
    "focus_at": "2026-12-05T16:45:07+08:00"
   },
@@ -18465,7 +19540,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -18520,7 +19595,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -18575,7 +19650,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -18636,7 +19711,7 @@
    "first_reported_at": "2026-12-04T09:38:25+08:00",
    "event_at": "2026-12-04T09:38:25+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T12:48:08+08:00"
   },
@@ -18700,7 +19775,7 @@
    "first_reported_at": "2026-12-05T02:04:24+08:00",
    "event_at": "2026-12-05T02:04:24+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -18762,7 +19837,7 @@
    "first_reported_at": "2026-12-05T06:50:08+08:00",
    "event_at": "2026-12-05T06:50:08+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -18819,7 +19894,7 @@
    "first_reported_at": "2026-12-05T00:00:00+08:00",
    "event_at": "2026-12-05T00:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-05T08:49:54+08:00"
   },
@@ -18876,7 +19951,7 @@
    "first_reported_at": "2026-12-04T11:37:40+08:00",
    "event_at": "2026-12-04T11:37:40+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -18938,7 +20013,7 @@
    "first_reported_at": "2026-12-04T08:00:00+08:00",
    "event_at": "2026-12-04T08:00:00+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -19006,7 +20081,7 @@
    "first_reported_at": "2026-12-03T22:56:10+08:00",
    "event_at": "2026-12-03T22:56:10+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -19065,7 +20140,7 @@
    "first_reported_at": "2026-12-04T04:58:47+08:00",
    "event_at": "2026-12-04T04:58:47+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -19127,7 +20202,7 @@
    "first_reported_at": "2026-12-03T21:49:26+08:00",
    "event_at": "2026-12-03T21:49:26+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },
@@ -19186,7 +20261,7 @@
    "first_reported_at": "2026-12-03T21:40:39+08:00",
    "event_at": "2026-12-03T21:40:39+08:00",
    "supplemented_at": null,
-   "heat_rank": 0.8840579710144928,
+   "heat_rank": 0.8873720136518771,
    "exploited": false,
    "focus_at": "2026-12-04T12:51:26+08:00"
   },

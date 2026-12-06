@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1123",
+ "title": "Drupal 雲端平台 Acquia 遭入侵：環境變數與憑證恐外洩，客戶須撤銷並重發所有密鑰",
+ "line": "攻擊者 11 月 19 日前後進入，21 日才被發現，11 月 27 日又出現新的可疑活動",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-06T06:20:36+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "犯罪執法"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Acquia",
+   "SecurityWeek"
+  ],
+  "keyword": [
+   "供應鏈",
+   "憑證外洩",
+   "SAML",
+   "Acquia DAM Drupal Module"
+  ]
+ },
+ "summary_html": "Drupal 雲端平台供應商 Acquia 11 月 21 日發現遭入侵，惡意活動可能自 11 月 19 日開始。攻擊者可能複製客戶環境的設定資料，包括環境變數與登入資訊，並從 secrets.settings.php、nobackup 目錄等檔案與資料庫蒐集憑證，SAML 私密金鑰與憑證也可能受影響。Acquia 11 月 22 日起把受影響服務暫時下線，11 月 27 日又發現新的可疑活動，暫停復原作業進行圍堵，11 月 28 日恢復；11 月 30 日主要服務恢復，12 月 2 日仍有部分功能無法使用，客戶的線上網站則持續運作。Acquia 追查到多個來源 IP，但沒有公布初始入侵途徑，也沒有說明竊取的資料是否已被用於後續攻擊。",
+ "dive_html": "這類事件的實際風險不在網站是否下線，而在被複製的憑證可能連到資料庫、雲端與第三方服務，擁有者必須逐一到各服務重設，工作量遠比換 Acquia 一方的密碼大。11 月 27 日出現新可疑活動，顯示第一輪圍堵並非一次到位，因此除了輪替密鑰，也要回查 11 月 19 日以來的陌生存取。使用 Acquia 託管 Drupal 的團隊應立即做這兩件事，其餘有類似做法（把密鑰放在環境變數）的團隊可趁機評估縮短密鑰有效期。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Acquia 平台的 Cloud UI、Acquia AI、Acquia Source、Code Studio、Content Hub 與 Web Governance；客戶環境設定資料（含環境變數、登入資訊、SAML 私密金鑰與憑證）可能被複製；受影響客戶數與初始入侵途徑原文未公布，無 CVE；嚴重度：高危（ICSDA 標示）；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "Acquia 已更新自家服務憑證、撤銷 Code Studio 密鑰；客戶須撤銷並重新核發所有儲存於 Acquia 環境與管線中的憑證、重新啟用 pipelines、重建 Cloud IDE 與 Cloud CD 環境、把 Acquia DAM Drupal Module 升級到 1.1.21、到各第三方服務重設串接憑證、為 SAML 產生全新金鑰與憑證，並封鎖 Acquia 公布的可疑 IP、檢視 11 月 19 日起的存取日誌。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Acquia遭駭　客戶憑證全面換新",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "time": "2026-12-06T06:20:36+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

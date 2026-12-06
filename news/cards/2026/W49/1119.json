@@ -1,0 +1,217 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1119",
+ "title": "Anthropic、OpenAI 發表聯合聲明：發現網路加密弱點，把自家系統遷移後量子加密提前到 2027 上半年",
+ "line": "兩家公司說弱點在測試未發布模型時各自發現，不構成立即威脅，已通報 NSA 並限制研究細節",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-06T01:22:31+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "加密資產"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI",
+   "美國國家安全局",
+   "美國白宮"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "PQC",
+   "加密弱點"
+  ]
+ },
+ "summary_html": "Anthropic 與 OpenAI 12 月 5 日（週六）發表罕見的聯合聲明，確認兩家公司在測試尚未發布的模型時，各自發現了網際網路所依賴的部分密碼學存在弱點。聲明說，這些弱點「不構成立即威脅」，兩家公司已通報美國政府，並與官員密切合作；美國國家安全局（NSA）上週三因此呼籲國家安全系統立即轉向後量子密碼學（PQC）。聲明指出，這些弱點是由 AI 而非量子電腦找出的，但多半影響 PQC 打算取代的舊系統。兩家公司表示，會把自家系統遷移到 PQC 的時程從「數年後」提前到 2027 年上半年，關鍵系統更早完成；也已限制這些發現的取得、加強最強模型的安全防護，並在發布前測試模型的密碼學能力，讓資安人員有時間因應。他們同時說，不會公開所有細節，且「AI 進展很快，美國實驗室也不是唯一的研究單位」。Axios 報導，美國政府與兩家公司同日發出協調一致的聲明，想平息過去一週關於 AI 能否破解加密的警報與揣測。比特幣等加密貨幣近日大跌與此議題有關。",
+ "dive_html": "這份聲明把前幾天的傳聞變成當事公司親口確認：弱點來自 AI 測試，而不是量子電腦。對企業最實際的訊息是時程：兩家最懂模型能力的公司把自己的遷移期限定在 2027 上半年，等於替外界設了參考基準，仍停留在 RSA 或橢圓曲線的系統可能需要提前盤點。聲明沒有說明弱點屬於哪類演算法、影響多大，限制細節雖有責任揭露的理由，也讓外部無法獨立驗證「不構成立即威脅」這個判斷；這是當事方的說法。接下來該看 NSA、NIST 是否公布更明確的遷移時程，以及其他實驗室是否宣稱有類似發現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "time": "2026-12-06T01:22:31+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "848 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50775641",
+   "family": "anthropic.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "time": "2026-12-06T01:24:50+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "90 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50775658",
+   "family": "openai.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TechCrunch",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "time": "2026-12-06T04:22:40+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Verge",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "time": "2026-12-06T03:52:40+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "密碼安全受威脅　Anthropic、OpenAI加速升級防護",
+   "url": "https://www.cna.com.tw/news/ait/202612060006.aspx",
+   "time": "2026-12-06T04:19:31+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Fortune",
+   "title": "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’ while restricting access to cryptographic research",
+   "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+   "time": "2026-12-06T07:16:19+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+   "time": "2026-12-06T04:56:26+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "time": "2026-12-06T03:15:21+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+   "time": "2026-12-06T03:33:59+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+   "time": "2026-12-06T03:58:12+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "The Hacker News",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "time": "2026-12-06T02:12:30+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Axios",
+   "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+   "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+   "time": "2026-12-06T02:50:58+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 10,
+  "regions": 4,
+  "media_weight": 21,
+  "community": {
+   "hn": 848,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

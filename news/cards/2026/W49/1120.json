@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W49-1120",
+ "title": "分析平台 Mixpanel 再爆資安事件：駭客利用第三方開源軟體漏洞入侵，部分客戶受影響",
+ "line": "Mixpanel 已修補漏洞、登出所有使用者並停用專案 API 密鑰驗證，但未公開受影響客戶數與外洩資料",
+ "born_at": "2026-12-06T08:44:49+08:00",
+ "first_reported_at": "2026-12-06T04:33:30+08:00",
+ "updated_at": "2026-12-06T08:44:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "犯罪執法"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mixpanel",
+   "OpenAI",
+   "CoinTracker"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "API 密鑰"
+  ]
+ },
+ "summary_html": "Mixpanel 在 12 月 5 日（週五）發布安全更新，表示駭客利用其網頁應用程式所用的第三方開源軟體漏洞，取得未授權存取；事件從本週稍早開始，影響一部分客戶。公司說調查有外部資安專家協助，漏洞已修補。Mixpanel 沒有說明是哪個軟體的哪個漏洞、影響多少客戶、哪些資料可能外洩。這是 Mixpanel 繼 2025 年 11 月因簡訊釣魚遭入侵之後，相隔一年多再度揭露事件；去年的事件波及 OpenAI、加密貨幣追蹤服務 CoinTracker 等公司，12 月還有成人影音平台 PornHub 遭 ShinyHunters 勒索，駭客宣稱使用從 Mixpanel 竊取的歷史分析資料，但 Mixpanel 否認該資料在 11 月入侵中被竊。",
+ "dive_html": "這次廠商一次關閉專案 API 密鑰驗證、撤銷所有 OAuth 第三方連線，代表它認為憑證與整合授權是主要風險面；使用 Mixpanel 匯出或查詢 API 的團隊，現在要改用服務帳號，自動化流程可能中斷。由於受影響範圍與外洩內容都沒公開，客戶應先確認自己是否收到通知，並檢查專案是否有異常的匯出紀錄，同時對追蹤資料中是否含使用者識別資訊做盤點。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "部分 Mixpanel 客戶；受影響客戶數、外洩資料類型與被利用的漏洞，原文均未公開；利用狀態：已遭利用（廠商證實駭客取得未授權存取）。"
+  },
+  {
+   "name": "處置",
+   "html": "Mixpanel 已修補漏洞、封鎖攻擊者、登出所有使用者、輪替內部憑證，停用匯出與查詢 API 的專案 API 密鑰驗證（現只接受服務帳號），並撤銷透過 OAuth 連接的第三方應用程式存取、清除快取內容；已直接通知受影響客戶，並提醒提防索取憑證或付款的釣魚信。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "time": "2026-12-06T04:33:30+08:00",
+   "added_at": "2026-12-06T08:44:49+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
