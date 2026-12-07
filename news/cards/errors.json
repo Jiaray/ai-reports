@@ -1102,11 +1102,13 @@
     "2026-W50-0061"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：澳門旅遊局、澳門治安警察局；一句話也相近（0.42））",
    "proposed": {},
    "found_at": "2026-12-07T20:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-07T20:48:45+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是澳門 2026 年入境旅客破 2025 年紀錄與旅遊局上修預測，為同一件事重複開卡"
   },
   {
    "id": "E70",
@@ -1115,13 +1117,15 @@
     "2026-W50-0043"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-07T20:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-07T20:48:45+08:00",
+   "resolved_by": "model",
+   "resolution": "補充段是同一天台股收盤的法人買賣超與匯市資料，屬同一件事"
   }
  ]
 }
