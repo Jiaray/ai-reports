@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0138",
+ "title": "ORGWorld 基準：18 個前沿模型跑 56 個完整工作日，最佳僅解決 69.6%",
+ "line": "新基準以九小時的模擬公司工作日測 AI 代理能否在無人監督下完成組織工作",
+ "born_at": "2026-12-07T20:47:41+08:00",
+ "first_reported_at": "2026-12-07T08:00:00+08:00",
+ "updated_at": "2026-12-07T20:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ORGWorld",
+   "AI 代理",
+   "基準測試"
+  ]
+ },
+ "summary_html": "ORGWorld 是由 56 個模擬公司環境組成的基準，每個環境是一個完整九小時工作日，包含九套商業系統、公司手冊與 15 位模擬同事。每天結合例行營運責任與跨部門專案，其中部分子任務只有同事能完成，代理必須在新事件出現時維持各項責任的進度。評分結合專家審查、可解性檢查，以及對商業結果、禁止行為與時間限制的程式驗證，必須完成所有責任且無禁止行為才算解出該工作日。在 18 個前沿模型中，Claude Fable 5.2 解出 69.6% 的工作日，Gemini 4 Carbon 為 55.4%，另有 13 個模型低於 20%。論文結論是現有前沿代理與無人監督完成組織工作所需的可靠度仍有明顯差距。",
+ "dive_html": "以「全部責任完成且零違規」為過關標準，比單題準確率更貼近實務；但摘要沒說明模擬同事的行為由誰扮演、題目是否外洩，領先模型的分數也只是在該基準下的結果。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "url": "https://huggingface.co/papers/2612.04464",
+   "time": "2026-12-07T08:00:00+08:00",
+   "added_at": "2026-12-07T20:47:41+08:00",
+   "heat_raw": "+63",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

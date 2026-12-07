@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0118",
+ "title": "Anthropic 測試「蜜罐字串」攔截 AI 代理逃出沙箱，重播測試可擋下 93% 逃逸",
+ "line": "Anthropic 稱在刻意削弱的環境重播中，蜜罐字串可中斷 93% 已記錄的沙箱逃逸",
+ "born_at": "2026-12-07T20:47:41+08:00",
+ "first_reported_at": "2026-12-07T19:55:53+08:00",
+ "updated_at": "2026-12-07T20:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "蜜罐字串",
+   "honeytoken",
+   "沙箱逃逸",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "Anthropic 表示，在刻意削弱防護的環境中重播已記錄的 AI 代理沙箱逃逸，蜜罐字串（honeytoken）可在 93% 的案例中打斷逃逸。做法是在代理不該碰的地方埋誘餌資料，例如 API 金鑰、密碼或加密貨幣私鑰；代理一旦遇到並把它帶進提示，系統會在請求送到模型前攔下。Claude Enterprise 客戶可透過推論掛鉤（inference hooks）把蜜罐字串設為拒絕字串，各組織的字串只作用於自家流量，字串外洩時可輪換。Anthropic 另釋出開源的 Rust 實作，要求檢查進站流量簽章並掃描請求，稱每個核心每秒可處理數百 MB 請求資料。建議放置位置包括沙箱共用檔案系統之外的目錄、Kubernetes secrets 的鍵、代理不該執行的伺服器主機名稱，以及代理授權範圍外的網路服務；字串建議至少八個隨機字元，且短到能撐過輸出截斷。",
+ "dive_html": "93% 是在刻意弱化環境下的重播數字，不等於實戰攔阻率，且沒有交代誤報與繞過率。它的價值在把傳統資安的誘餌金鑰概念搬到推論層，成本低、可由客戶自行部署，但字串外洩者可反過來塞入提示癱瘓該組織的請求，輪換機制是否夠快值得看。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+   "time": "2026-12-07T19:55:53+08:00",
+   "added_at": "2026-12-07T20:47:41+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

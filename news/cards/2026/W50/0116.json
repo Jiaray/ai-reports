@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0116",
+ "title": "TeamViewer 籲立即修補滿分遠端程式碼執行漏洞鏈 CVE-2026-125690",
+ "line": "TeamViewer 表示該漏洞鏈可讓未驗證攻擊者遠端執行程式碼，目前無遭利用跡象",
+ "born_at": "2026-12-07T20:47:41+08:00",
+ "first_reported_at": "2026-12-07T19:35:17+08:00",
+ "updated_at": "2026-12-07T20:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "TeamViewer"
+  ],
+  "keyword": [
+   "CVE-2026-125690",
+   "遠端程式碼執行",
+   "TeamViewer"
+  ]
+ },
+ "summary_html": "TeamViewer 週一警告客戶立即修補一組漏洞鏈。BleepingComputer 報導，編號 CVE-2026-125690 的漏洞為最高嚴重度，影響 TeamViewer Remote、Tensor 與 ONE，未驗證的攻擊者可在低複雜度、不需使用者互動的情況下利用。TeamViewer 說該漏洞鏈經由漏洞賞金計畫通報，修補前沒有公開、也沒有遭利用的跡象，且沒有針對此漏洞的概念驗證程式；公司刻意不公開技術細節，讓客戶有時間更新。Hacker News 上同日也有「TeamViewer 遠端程式碼執行漏洞」的討論，得到逾百分。",
+ "dive_html": "遠端支援軟體常裝在客服與維運機器上，無需使用者操作即可利用，若有人逆向修補內容，利用程式出現的時間可能很短。有使用 TeamViewer 的團隊應先清查版本並更新；伺服器端的連線限制是暫時緩解，不是修補。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "TeamViewer Remote、TeamViewer Tensor、TeamViewer ONE；CVE-2026-125690，最高嚴重度（原文未給 CVSS 分數）；利用狀態：未說明（廠商稱無遭利用跡象、無針對此漏洞的概念驗證程式）"
+  },
+  {
+   "name": "處置",
+   "html": "更新至最新版；無法立即更新者停止所有 TeamViewer 應用與服務；廠商已加上伺服器端保護，受影響版本的裝置只接受曾連線過的夥伴，新連線須更新後才能建立（不能取代更新）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "time": "2026-12-07T20:21:42+08:00",
+   "added_at": "2026-12-07T20:47:41+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "RCE Exploit in TeamViewer",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "time": "2026-12-07T19:35:17+08:00",
+   "added_at": "2026-12-07T20:47:41+08:00",
+   "heat_raw": "101 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50793983",
+   "family": "teamviewer.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 101,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
