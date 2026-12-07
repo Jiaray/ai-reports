@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0096",
+ "title": "Apache Submarine 爆 CVSS 9.8 驗證繞過漏洞 CVE-2026-129817，專案已退役、不會修補",
+ "line": "所有版本都受影響，Apache 建議限制公開實例、稽核 API 日誌並改用 Kubeflow、MLflow 等替代方案",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T13:42:14+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache"
+  ],
+  "keyword": [
+   "CVE-2026-129817",
+   "Apache Submarine",
+   "驗證繞過",
+   "Apache Attic"
+  ]
+ },
+ "summary_html": "Apache 揭露機器學習平台 Apache Submarine 的重大漏洞 CVE-2026-129817，CVSS 9.8，屬於不當驗證，攻擊者可繞過 API 的授權規則，執行未授權操作；影響所有版本，由研究員 Gjoko Krstic 發現並通報。由於專案已於 2024 年 7 月完全退役並移入 Apache Attic，Apache 不打算發布修補。Submarine 設計用於在 Kubernetes 與 Hadoop YARN 上開發、訓練與部署機器學習工作負載，並支援 TensorFlow、PyTorch、MXNet。報導同時提到近期其他 Apache 專案的重大漏洞：Apache HTTP Server 的 mod_http2 模組有 CVSS 9.8 的未驗證遠端程式碼執行漏洞（CVE-2026-119618）已修補；Apache Axis（CVE-2026-90436）與 Apache Roller（CVE-2026-129448）也過去一個月內遭利用。",
+ "dive_html": "這是典型的「已退役專案留下永久未修補漏洞」：沒有維護者就沒有補丁，唯一的處置是汰換。實務上要先盤點內部是否仍有人沿用 Submarine（尤其是對外暴露的 ML 平台），再安排遷移到仍維護的替代方案，在遷移前以網路隔離和存取控制壓低風險。原文沒有說已被利用，但 9.8 分加上授權繞過，一旦有 PoC 流出，暴露在公網的實例會很快成為目標。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Apache Submarine 所有版本；CVE-2026-129817，CVSS 9.8，屬於不當驗證（improper authentication），可繞過 API 授權規則執行未授權操作；利用狀態：僅揭露（發現者為研究員 Gjoko Krstic）"
+  },
+  {
+   "name": "處置",
+   "html": "不會發布修補（專案已於 2024 年 7 月退役並移至 Apache Attic）。建議將公開存取的實例限縮給受信任的使用者、稽核 API 日誌找可疑活動，並考慮改用 Kubeflow、MLflow、Ray 或 KServe"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "time": "2026-12-07T13:42:14+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

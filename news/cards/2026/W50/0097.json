@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0097",
+ "title": "Inception 勒索組織宣稱竊得 AstraZeneca 75 萬名病患與 Delta 航空 43 萬筆客戶資料，真偽未證實",
+ "line": "新興勒索組織 Inception 近來已將百事可樂、AMD、麥當勞、Walmart 等列為受害者",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T11:00:00+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB",
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫藥與生技",
+   "運輸與物流"
+  ],
+  "org": [
+   "Inception",
+   "AstraZeneca",
+   "Delta Air Lines",
+   "Cybernews",
+   "SOCRadar"
+  ],
+  "keyword": [
+   "Inception",
+   "勒索軟體",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "據 Cybernews 報導，勒索軟體組織 Inception 上週公布新受害企業名單，宣稱取得藥廠 AstraZeneca 與達美航空的資料。AstraZeneca 部分，駭客稱取得近 5 萬個檔案、共 35GB，涵蓋公司文件（近 2.1 萬份，含未發表的臨床資料與醫療病歷）、超過 22.6 萬份與公司合作的美國醫師文件，以及超過 75.1 萬名美國與歐盟病患的資料，內容包括姓名、出生日期、電話、電子郵件與臨床紀錄，其中約 12.3 萬筆紀錄含完整個資。達美航空部分，駭客稱取得 43.3 萬筆客戶資料，含姓名、電話、電子郵件、超過 13.8 萬筆護照號碼、超過 8 萬筆身分證件紀錄與近 1,000 筆付款卡號。以上宣稱都尚未獲證實。依 SOCRadar 紀錄，Inception 是新興組織，自 11 月以來已把百事可樂、AMD、派拉蒙影視、麥當勞、Walmart、Costco、RBI 與 Henry Schein 等列為受害者。",
+ "dive_html": "勒索組織的宣稱往往誇大或混用舊資料，在受害企業確認前，不宜把數字當成事實；但資料欄位若屬實，含病歷與護照號碼會讓受影響者面臨長期的身分冒用風險。短短一個月列出十多家知名企業，也意味 Inception 要麼有廣泛的初始入侵管道，要麼靠第三方資料；後續看受害企業是否確認，以及外洩資料是否真的公開。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "駭客宣稱：AstraZeneca 約 35GB、近 5 萬個檔案，含超過 75.1 萬名美歐病患資料與 22.6 萬份美國醫師文件；Delta 航空 43.3 萬筆客戶資料，含超過 13.8 萬筆護照號碼與近 1,000 筆付款卡號。宣稱與資料真偽均未獲證實"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Inception駭客宣稱取得AstraZeneca 75萬、Delta航空43萬筆資料",
+   "url": "https://www.ithome.com.tw/news/181058",
+   "time": "2026-12-07T11:00:00+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

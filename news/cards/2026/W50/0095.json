@@ -1,0 +1,92 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0095",
+ "title": "Group-IB：印度關聯駭客 Patchwork 以 BADNEWS 後門鎖定巴基斯坦、中國與斯里蘭卡共 123 個組織",
+ "line": "攻擊以被盜信箱與真實文件當誘餌魚叉釣魚，目標以巴基斯坦政府、電信與 ISP 為主",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T16:28:10+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "南亞",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IN",
+   "PK",
+   "CN",
+   "LK"
+  ],
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "Group-IB",
+   "Forcepoint",
+   "Zong",
+   "中國移動"
+  ],
+  "keyword": [
+   "Patchwork",
+   "BADNEWS",
+   "DLL sideloading",
+   "魚叉式釣魚"
+  ]
+ },
+ "summary_html": "資安業者 Group-IB 揭露印度關聯的駭客組織 Patchwork（又名 Chinastrats、Dropping Elephant、Operation Hangover 等）發動多波網路間諜行動，目標包括巴基斯坦、中國與斯里蘭卡的組織，主要是巴基斯坦的政府機關、電信公司與網路服務供應商。攻擊使用多種誘餌，但遵循一致的投遞、執行、持久化與指揮控制流程，並利用被入侵的信箱與被盜的合法文件當誘餌，例如一份與巴基斯坦電信商 Zong（中國移動的全資子公司）光纖中斷有關的內部事故報告，藉此感染更多受害者。幾乎所有案例最後都植入 BADNEWS 後門，具備竊取資訊與執行檔案的能力，自 2015 年起僅見 Patchwork 使用，通常透過 DLL 側載啟動；Forcepoint 於 2016 年 8 月首次記錄它。",
+ "dive_html": "這份報告的重點是「借用受信任的組織資產」：用被盜信箱與真實內部文件寄信，會讓一般信件過濾與使用者警覺都失效。對台灣讀者直接風險不高，屬區域性間諜行動；但手法（盜用真實文件、DLL 側載）可套用在任何跨組織往來頻繁的產業，防守端應把「來自已知夥伴的信」也納入異常行為偵測。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "巴基斯坦、中國、斯里蘭卡的政府機關、電信與 ISP 等 123 個組織（Group-IB 報告）；利用狀態：已遭利用（實際攻擊活動）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體處置；可依手法留意被盜信箱寄出的附件與 DLL 側載行為"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "time": "2026-12-07T16:28:10+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

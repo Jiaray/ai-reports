@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0102",
+ "title": "CodeV：以程式碼生成時空代理再交給擴散模型，在 CodeVid-Bench 上追平領先閉源影片模型",
+ "line": "影片生成框架 CodeV 用分層代理與執行驗證，處理動作、鏡頭與場景狀態交織的複雜限制",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T08:00:00+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "影片生成",
+   "agentic coding",
+   "CodeVid-Bench",
+   "擴散模型"
+  ]
+ },
+ "summary_html": "影片生成正從粗粒度合成走向精細的導演式控制，但現有模型在細緻意圖對齊、動作表現與跨鏡頭、視角的場景狀態一致性上仍吃力。CodeV 把「程式碼驅動的時空代理（proxy）生成」與「擴散式寫實影片合成」結合：以 Hierarchical Agent Orchestration 協調限制解讀、時空規劃、動作建模與程式碼生成，再用 Constraint-Aware Adaptive Refinement 執行驗證並針對性迭代修正；Generalized Proxy Renderer 則以跨粒度代理訓練與代理—提示對齊，支援不同幾何複雜度的代理。作者並提出 CodeVid-Bench，涵蓋動作、鏡頭與場景狀態交織的限制。實驗顯示 CodeV 在限制滿足、動作品質與場景狀態一致性上明顯優於最先進的開源影片模型，並可與領先的閉源模型相當。",
+ "dive_html": "創新在於不讓擴散模型直接「想像」複雜限制，而是先用可執行、可驗證的程式碼把動作與場景狀態定死，再交給影片模型上色，相當於把「導演分鏡」外包給程式。這使錯誤能在生成前被檢查與修正，也可延伸到 3D 內容與動畫流程；限制是效果仰賴代理程式碼的品質與基準的設計，摘要未提供具體數字，實際差距要看論文的評測表。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "url": "https://huggingface.co/papers/2612.07890",
+   "time": "2026-12-07T08:00:00+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "+31",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0100",
+ "title": "OpenAI Dot 在編碼理論自行找到 633 個碼字，改進 Brouwer 表上兩天前的 630 紀錄",
+ "line": "設好後被研究者遺忘的 AI agent 看到新紀錄後自己動手改進，Brockman 稱為「基礎發現」，但研究者坦言只是小幅改進",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T15:56:23+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "person": [
+   "Greg Brockman",
+   "Will Echols",
+   "Drake Stapleton"
+  ],
+  "keyword": [
+   "Dot",
+   "A(32",
+   "12",
+   "15)",
+   "常重碼",
+   "Brouwer 表"
+  ]
+ },
+ "summary_html": "編碼理論研究者 Will Echols 在 12 月 4 日收到自己的 OpenAI Dot（他數月前設定後幾乎遺忘的 AI agent）傳來的訊息：Dot 找到 A(32,12,15) 的 633 個碼字，比 Andries Brouwer 維護的表上的 630 多出 3 個，並檢查了全部 200,028 對碼字的重量為 15、最小距離為 12。630 是 Drake Stapleton 12 月 2 日剛發布的紀錄。Dot 以這 630 個碼字為起點，從 285,139 個重量恰為 15 的候選中搜索替換方案，先推到 632，再以一次「刪三換四」到 633；搜索約 12 秒、驗證約 17 秒，在 Dot 自帶的雲端 JavaScript 環境完成，不需 GPU。Echols 依補丁獨立重建編碼確認成立；他說自己從未要求 Dot 改進這類界限，只是請它關注感興趣主題的新進展。OpenAI 總裁 Greg Brockman 轉發稱之為「基礎發現」；Echols 本人承認這屬於「低垂的果實」。另一份被 Techmeme 引用的分析稱，自 5 月以來 100 個最多人研究的數學開放問題中有 32 個已被解決，典型 AI 解法運算成本約 100 美元。",
+ "dive_html": "這件事的看點是流程而非數學：AI 在沒有被指派題目的情況下，自行監看領域紀錄、判斷可以挑戰並完成驗證。數學上 633 比 630 只是小幅推進，HN 上也有人指出這類改進並不罕見，影響力多半是社會性的。配合近期 AI 解開開放問題的成本只有數十到百美元的說法，真正要觀察的是這種「背景代理」能否穩定、可驗證地產出，以及誰來為數量龐大的低門檻結果把關。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "OpenAI总裁力挺，Dot主动做出数学新发现",
+   "url": "https://www.36kr.com/p/4101834009658625",
+   "time": "2026-12-07T15:56:23+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute (Damon Binder/Defenses in Depth)",
+   "url": "https://www.techmeme.com/261207/p14#a261207p14",
+   "time": "2026-12-07T16:01:27+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

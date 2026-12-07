@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0094",
+ "title": "Exchange Server 零時差 CVE-2026-145693 已遭利用，OWA 使用者開信即可能被執行惡意 JavaScript，尚無修補",
+ "line": "微軟發布緊急緩解措施，Exchange Server Subscription Edition 受影響，永久修補尚無時程",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T14:16:21+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "Shadowserver"
+  ],
+  "keyword": [
+   "CVE-2026-145693",
+   "Exchange Server",
+   "OWA",
+   "XSS",
+   "零時差"
+  ]
+ },
+ "summary_html": "微軟週日（12 月 6 日）公布 Exchange Server 的零時差漏洞 CVE-2026-145693，攻擊者寄送特製電子郵件，若使用者在 Outlook Web Access（OWA）中開啟且符合特定互動條件，就能在瀏覽器環境中執行任意 JavaScript；微軟稱「已偵測到利用」。The Hacker News 引述 CVSS 9.3，並指攻擊者不需要自己的帳號，漏洞在受害者的網頁信箱工作階段（瀏覽器端）觸發而非在伺服器上。受影響為 Exchange Server Subscription Edition，Exchange Online 不受影響；Exchange 2016、2019 也有漏洞但已停止支援、不會有修補。微軟表示緩解措施與先前另一個已遭利用的 XSS 漏洞 CVE-2026-42897 相同，後者已於 6 月修補；Shadowserver 追蹤到近 5,000 台對外暴露、易受 CVE-2026-42897 攻擊的 Exchange 伺服器，多數在歐洲（2,148 台）與北美（1,553 台）。",
+ "dive_html": "風險集中在仍自建 Exchange 並對外開放 OWA 的組織：利用門檻是「讓使用者開信」，不需要入侵伺服器，因此釣魚情境下很容易擴散。2016、2019 版本沒有修補，只能靠升級或停用對外 OWA，這是台灣中小企業與仍用舊版的單位最大的缺口。處置順序建議先確認 EEMS 已啟用並成功套用緩解、再清點仍用 IE 模式存取 OWA 的用戶，永久修補發布前不要假設緩解已涵蓋所有存取方式。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Exchange Server Subscription Edition 各更新層級；Exchange 2016、2019 同樣受影響但已不受支援、不會有修補；Exchange Online 不受影響。CVE-2026-145693，CVSS 9.3（The Hacker News），微軟稱為嚴重等級的偽冒（spoofing）漏洞；利用狀態：已遭利用（微軟稱「已偵測到利用」）"
+  },
+  {
+   "name": "處置",
+   "html": "微軟 12 月 6 日提供緊急緩解（非永久安全更新）；Exchange Emergency Mitigation Service（EEMS）會自動對 Exchange SE 伺服器套用緩解，永久更新無時程。緩解依賴內容安全政策（CSP），因此不保護以 Internet Explorer 或 Edge IE 模式存取的 OWA 工作階段"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "time": "2026-12-07T16:30:41+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "time": "2026-12-07T14:16:21+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

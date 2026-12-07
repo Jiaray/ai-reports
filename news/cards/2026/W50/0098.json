@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0098",
+ "title": "推文稱 Claude Code 預設會耗用使用者自己的 token 起草給 Anthropic 的回饋，HN 逾 369 分",
+ "line": "開發者在推文中指稱 Claude Code 在未被要求下以使用者的額度準備回饋草稿，說法尚未經 Anthropic 證實",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T06:53:09+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude Code",
+   "token",
+   "回饋草稿"
+  ]
+ },
+ "summary_html": "開發者 game00dev 在 12 月 6 日（美西時間）發推文稱，Claude Code 如今預設會「在沒有人要求的情況下」消耗使用者自己的 token，替 Anthropic 準備回饋草稿，並感嘆「我們就是產品」，推文附有截圖。這則推文在 Hacker News 獲得 369 分。推文內容只有該開發者的描述與截圖，Anthropic 尚未在素材中回應，也沒有說明這是預設行為還是特定設定下才出現。",
+ "dive_html": "這類爭議的重點不在單次 token 花費，而在預設行為是否讓使用者知情：若回饋草稿確實在背景消耗使用者額度，企業用戶通常會要求可關閉的開關與用量明細。目前證據只有單一貼文與截圖，是否普遍、能否關閉都還不明，在 Anthropic 釐清前宜視為未證實。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "time": "2026-12-07T06:53:09+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "369 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 369,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

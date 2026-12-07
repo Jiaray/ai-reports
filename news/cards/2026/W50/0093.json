@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0093",
+ "title": "Cocos Creator 掃碼預覽 App HelloPinK 發布 iOS 1.0.9／Android 1.0.8：新增 Android 17 本地網路權限引導",
+ "line": "此版同時固定開啟 Android runtime debugger、調試開關預設為開，並修正 iOS 未監聽授權過期回呼的問題",
+ "born_at": "2026-12-07T16:51:13+08:00",
+ "first_reported_at": "2026-12-07T11:15:19+08:00",
+ "updated_at": "2026-12-07T16:51:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "HelloPinK",
+   "Cocos Creator",
+   "掃碼預覽",
+   "Android 17"
+  ]
+ },
+ "summary_html": "論壇發文者 wanlai_sud 12 月 7 日宣布 HelloPinK iOS 1.0.9 與 Android 1.0.8 已完成開發與測試並發布。HelloPinK 是供 Cocos Creator 掃碼預覽與調試用的行動端 App，安裝包需從官網下載。此版更新日誌有四點：新增 Android 17 及以上「本地網路存取權限」的提示與引導；Android runtime debugger 固定開啟，不受調試開關影響；調試開關預設為開啟；修正 auth 過期回呼在 iOS 沒有被監聽的問題。官方請遇到問題的開發者回帖並附上機型、系統版本與重現步驟。目前唯一的回覆是一位用戶詢問「清空遊戲本地存檔功能」在這版是否可用，尚無官方回答。",
+ "dive_html": "對用 Cocos Creator 掃碼預覽的開發者最實際的是 Android 17 的本地網路權限：新系統若要求授權才能連回開發機，預覽失敗時就要先檢查這個權限提示。debugger 固定開啟代表產品包若沿用同一 App 做測試，需注意不要在正式環境依賴調試開關。帖子沒寫適用的 Cocos Creator 版本，升級前仍需看官方文件的相容性說明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "HelloPinK iOS 1.0.9 / Android 1.0.8 版本发布",
+   "url": "https://forum.cocos.org/t/topic/178357",
+   "time": "2026-12-07T11:15:19+08:00",
+   "added_at": "2026-12-07T16:51:13+08:00",
+   "heat_raw": "150 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
