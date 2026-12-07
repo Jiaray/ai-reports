@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0014",
+ "title": "CNN、CBS 報導：美國黑名單中企智譜疑仍靠輝達晶片訓練 AI，輝達東南亞「核心夥伴」有中資背景",
+ "line": "情報公司 Tesari 研究與 CBS 調查，讓外界質疑輝達出口管制落實情形",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-06T22:06:25+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "國際關係",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸",
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 晶片出口管制"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN",
+   "SG"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Nvidia",
+   "智譜",
+   "首都在線",
+   "安聯通",
+   "VSTECS",
+   "美國商務部"
+  ],
+  "person": [
+   "John Moolenaar"
+  ],
+  "keyword": [
+   "實體清單",
+   "出口管制",
+   "Blackwell"
+  ]
+ },
+ "summary_html": "CNN 獨家取得情報公司 Tesari 的研究稱，被美國商務部列入實體清單的中國 AI 業者智譜，訓練模型的算力似乎高度仰賴輝達晶片：智譜與中國雲端業者首都在線往來密切，後者把輝達列為多數運算晶片供應商，並與輝達官網列為夥伴的安聯通母公司共建資料中心。CNN 自行查閱企業資料後證實這些發現；智譜 2025 年 12 月香港 IPO 說明書稱自 2023 年 8 月起未購買受管制的輝達晶片；輝達未回應置評。美國眾院美中戰略競爭特別委員會主席穆勒納爾說，這項研究凸顯國會必須緊急通過出口管制措施。另據 CBS 調查（Slashdot 轉述），輝達在東南亞自稱的「核心策略夥伴」之一、香港總部的 VSTECS 部分為中國政府持有、與中國軍方有連結，旗下在新加坡、泰國、印尼與菲律賓擁有四家輝達夥伴晶片經銷商，並與四家被美國列管的中國實體合作；專家說對中國總部企業出售 Blackwell 級晶片需商務部許可，且審查「推定拒絕」。",
+ "dive_html": "兩份調查指向同一個缺口：管制按「買家所在地」把關，但雲端租用與第三地經銷讓終端使用者難以追蹤，這正是美方新規延伸到境外算力的原因。不過 Tesari 與 CBS 的證據是企業登記與合作關係，並未證明有受管制晶片實際交付，輝達與智譜的回應也不完整，結論仍待司法或監管調查。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型",
+   "url": "https://www.cna.com.tw/news/aopl/202612060188.aspx",
+   "time": "2026-12-06T22:06:25+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Slashdot",
+   "title": "Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military",
+   "url": "https://hardware.slashdot.org/story/26/12/05/2118251/nvidia-core-partner-is-part-owned-by-china-has-links-to-its-military",
+   "time": "2026-12-07T01:34:00+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "29 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

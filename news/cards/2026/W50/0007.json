@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0007",
+ "title": "分析 3,756 個競選網域：僅 17.9% 的 DMARC 設為強制執行，一個州級陣營 30 天遭冒名 550 封",
+ "line": "冒名信全數驗證失敗，但政策停在僅監控而未被攔截",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-07T06:17:45+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露",
+   "數據發布"
+  ],
+  "org": [
+   "CISA"
+  ],
+  "keyword": [
+   "DMARC",
+   "SPF",
+   "DKIM",
+   "郵件冒名"
+  ]
+ },
+ "summary_html": "CSO Online 引述的分析指出，某州級公職競選陣營 30 天內被郵件服務商回報 550 封冒用其網域的郵件，全數未通過 DMARC 驗證，來自 413 個海外 IP，因該網域政策為 p=none（只監控、不要求攔截），這些信仍可能被投遞。在 3,756 個競選網域中，43.6% 完全沒有 DMARC 紀錄、38.4% 僅設監控，只有 17.9% 達到強制執行；依職務，州長候選人網域為 31.6%、聯邦參議員 30.9%、聯邦眾議員 21.7%、州議員 13.3%。對照之下，企業寄件者約 42%，全球前一千萬網域為 9.09%。原文也提醒，驗證失敗不必然代表惡意，設定錯誤或合法轉寄也會造成。",
+ "dive_html": "這篇的實用價值在於「看得見但沒處理」：DMARC 報告已能回報冒名，卻因停在監控模式而沒有保護力。台灣團隊若自家網域仍是 p=none，優先順序應是盤點所有寄信來源（含行銷、客服系統）後切到 quarantine 再到 reject；數據只涵蓋美國競選網域，對企業的比較數字是原文引用。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國競選網域與一般企業網域；嚴重度中危（ICSDA 標示）；原文未說明這 550 封信造成實際損失，也未證實皆為惡意。"
+  },
+  {
+   "name": "處置",
+   "html": "把 DMARC 由 p=none 提升至 quarantine 或 reject，同步設定 SPF 與 DKIM；切換前先盤點並授權所有合法寄件來源。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "競選信箱洩底：DMARC 大門沒上鎖",
+   "url": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+   "time": "2026-12-07T06:17:45+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

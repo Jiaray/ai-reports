@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0005",
+ "title": "歐盟 ENISA 升格為 CVE 計畫第三個頂級根，與 CISA、MITRE 並列",
+ "line": "ENISA 將負責歐洲 CVE 階層的治理，現有歐洲 CNA 可自願分階段轉入",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-07T06:17:45+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "國際關係"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "org": [
+   "歐盟網路安全局",
+   "CISA",
+   "MITRE"
+  ],
+  "keyword": [
+   "CVE 計畫",
+   "頂級根",
+   "CNA"
+  ]
+ },
+ "summary_html": "歐盟網路安全局（ENISA）歷經數月輔導後，正式成為 CVE 計畫的頂級根（TL-Root），與美國 CISA、MITRE 並列。ENISA 將負責自家 CVE 階層的治理、協調與營運監督，並招募、輔導歐洲的 CNA、末路 CNA 與根單位；現有歐洲 CNA 與根可自願分階段轉入。其範圍包含由 ENISA 或歐盟 CSIRT 網路成員通報或觀察到、且未被其他 CNA 涵蓋的漏洞。ENISA 於 2024 年成為 CNA、2025 年 11 月成為根；公告後已新增數個歐洲 CNA，包括密碼管理工具 Passbolt。ENISA 人員說團隊規模很小，需要更多人力。原文沒有提到任何受害規模或遭利用情形。",
+ "dive_html": "這是漏洞資訊供應鏈的結構調整，不需立即修補。多一個頂級根讓歐洲廠商有就近的通報窗口，但團隊人手不足、各根規則是否一致，會決定資料品質與時效能否維持。銷往歐洲的台灣廠商可先確認自己的產品該向哪個 CNA 申請編號。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非漏洞事件，影響漏洞編號生態系；嚴重度低危（ICSDA 標示），處置分類為知識補充。"
+  },
+  {
+   "name": "處置",
+   "html": "無需修補；產品銷往歐洲的廠商可盤點漏洞通報窗口與適用的 CNA 範圍（ICSDA 建議）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "ENISA升格CVE第三大根",
+   "url": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
+   "time": "2026-12-07T06:17:45+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

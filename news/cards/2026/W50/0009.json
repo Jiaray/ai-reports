@@ -1,0 +1,99 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0009",
+ "title": "Dark Reading：11 月多起大型當機，從美國聯邦航空總署到微軟都源自經授權的變更出錯",
+ "line": "摘要指出根因是自家變更作業，不是外部攻擊",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-06T23:56:39+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "美國聯邦航空總署",
+   "微軟",
+   "摩根大通",
+   "富國銀行"
+  ],
+  "keyword": [
+   "變更管理",
+   "服務中斷"
+  ]
+ },
+ "summary_html": "Dark Reading 報導，11 月從美國聯邦航空總署到微軟發生多起重大服務中斷，追溯根源都是經授權的變更與升級出錯，而非外部攻擊。ICSDA 無法讀取原文全文，細節僅限摘要。Fortune 同期報導，富國銀行客戶 12 月 2 日有一段時間無法登入帳戶、查餘額或轉帳，這是 16 天內美國第二起大型銀行當機；摩根大通 11 月 16 日因軟體錯誤拖慢大半天交易、延遲 Zelle 付款，該行稱「與網路攻擊無關」，被收費的客戶仍須自行申請退款。",
+ "dive_html": "這組案例的共同點是可用性事故多來自內部變更，資安預算常集中在外部威脅、可用性演練卻較少。對團隊而言，變更審查、灰度發布與回復演練的價值與防駭相當；但各事故的具體技術原因，目前素材都沒有交代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "11 月美國聯邦航空總署與微軟發生重大服務中斷（原文摘要未提供使用者數與停機時間）；Fortune 另報導富國銀行 12 月 2 日數小時登入與轉帳受阻，摩根大通 11 月 16 日一個軟體錯誤拖慢交易並延遲 Zelle 付款。嚴重度中危（ICSDA 標示）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文摘要未提供；一般做法為變更前測試、分批上線、備妥回復計畫並演練（ICSDA 的一般性建議）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "十一月大當機：自己人搞砸自己",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "time": "2026-12-07T06:17:45+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Fortune",
+   "title": "‘It is not cyber-related’: Chase blamed a software bug for its Nov. 16 outage. Customers hit with fees still have to ask for their money back",
+   "url": "https://fortune.com/2026/12/06/chase-wells-fargo-outage-fee-refunds/",
+   "time": "2026-12-06T23:56:39+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

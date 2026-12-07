@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0011",
+ "title": "Liberty Mutual 調查第三方廠商資料外洩，新勒索組織 Redwire 寄信給客戶並稱公布 47 GB 資料",
+ "line": "駭客稱外洩 165,014 筆保險專案紀錄與 257,063 張住家照片",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-07T05:01:30+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "Liberty Mutual",
+   "Redwire"
+  ],
+  "keyword": [
+   "資料外洩",
+   "勒索",
+   "第三方廠商"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，Liberty Mutual 正調查一起涉及第三方廠商的資料外洩，起因是名為 Redwire 的新資料勒索組織週五開始寄信給客戶，稱已竊取並公布其個資。信中未要求付款，而是導向 Redwire 的暗網網站，該站聲稱公布了 47 GB 資料，含 165,014 筆保險專案紀錄與 257,063 張住家照片（居家掃描流程拍攝的內外與屋頂照片）。Liberty Mutual 向該媒體證實，事件涉及客戶在手機 App 居家理賠流程中用來提交照片的第三方廠商。",
+ "dive_html": "數字出自攻擊者網站，公司只證實事件牽涉第三方廠商，實際外洩範圍待公司通報；同一天 Principal Financial 也遭攻擊，顯示保險業近期被集中鎖定，但兩案是否相關素材沒有說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Liberty Mutual 客戶（美國大型產險公司）；駭客稱外洩姓名、住址、房屋資訊與理賠資料，及理賠居家掃描照片；數字為駭客說法，未經公司證實；利用狀態：已遭外洩（駭客自述）。"
+  },
+  {
+   "name": "處置",
+   "html": "公司稱正調查，原文未提供客戶處置建議。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "time": "2026-12-07T05:01:30+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "Premium Times 報導居民逃離，一名神職人員對新一輪攻擊示警",
  "born_at": "2026-12-05T16:45:07+08:00",
  "first_reported_at": "2026-12-05T15:22:43+08:00",
- "updated_at": "2026-12-06T08:44:49+08:00",
- "version": 2,
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -68,6 +68,30 @@
    "kind": "media",
    "region": "非洲",
    "rank": 3
+  },
+  {
+   "name": "AP (Google News fallback)",
+   "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5",
+   "time": "2026-12-07T01:51:00+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "BBC Top News",
+   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+   "time": "2026-12-07T01:18:08+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
  "log": [
@@ -78,12 +102,20 @@
    "html": "奈及利亞媒體 Premium Times 12 月 5 日報導，高原州襲擊死亡人數已升至 62 人。揭露最新傷亡數字的貝羅姆青年組織（Berom Youth Moulders Association）說，遇難者包括 58 名居民與 4 名安全人員，攻擊發生在多個社區。執政黨全民進步大會黨（APC）與主要在野黨人民民主黨（PDP）已暫停在當地的政治活動。素材摘要沒有交代攻擊者身分，這個數字來自該青年組織，尚未看到官方說法。",
    "update": "奈及利亞高原州襲擊死亡人數升至 62 人，APC 與 PDP 暫停當地政治活動",
    "refocus": false
+  },
+  {
+   "at": "2026-12-07T08:47:37+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "AP 報導，奈及利亞中北部發生同時多起槍手攻擊，死亡人數至少 72 人；BBC 引述當地團體說，暴力已蔓延至高原州至少 11 個村莊，房屋被毀、居民逃離。兩則素材都只有標題摘要，沒有攻擊者身分與官方說明，死亡人數出自媒體與當地團體說法。",
+   "update": "AP 報導奈及利亞中北部同時多起槍擊攻擊，至少 72 人遭殺害，BBC 稱暴力已波及高原州至少 11 個村莊",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0032",
+ "title": "傳 Google 內部版 Gemini 4 證明 Cohen–Lenstra 5-撓猜想，261 頁論文以 Lean 驗證",
+ "line": "DeepMind 12 月 5 日上傳兩篇論文，稱由多代理框架 Cogentic 與 Aletheia2 完成",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-07T07:59:31+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google DeepMind"
+  ],
+  "person": [
+   "Carlo Pagano"
+  ],
+  "keyword": [
+   "Cohen–Lenstra 猜想",
+   "Lean 4",
+   "Gemini 4"
+  ]
+ },
+ "summary_html": "據 36 氪（轉載新智元）報導，Google DeepMind 12 月 5 日上傳兩篇合計 261 頁的論文，主論文 191 頁證明虛二次域中 5-撓子群的平均大小精確等於 2，把 1984 年提出的 Cohen–Lenstra 猜想在 ℓ=5 的情形變成定理；70 頁的姊妹篇則給出二次域 3-撓的新上界。報導稱證明由跑在未公開的內部版 Gemini 4 上的兩套多代理框架 Cogentic 與 Aletheia2 完成，人類合作者只有康考迪亞大學助理教授 Carlo Pagano 一人。兩篇論文的主定理已由 Cogentic 端到端寫成 Lean 4 形式化程式碼並通過檢查，全程零自訂公理。報導說此前 ℓ=3 的情形在 1971 年被證明，之後 55 年無人突破 ℓ≥5。以上模型身分與細節出自中文媒體轉述，原文沒有交代 DeepMind 是否另行公開說明。",
+ "dive_html": "Lean 驗證讓「證明是否正確」不再依賴人工審查，這是和黎曼猜想事件相同的關鍵特徵；真正待驗證的是報導裡「內部版 Gemini 4」的說法，這來自轉載文而非 DeepMind 公告。若屬實，意味多代理加形式化驗證的路線已能處理數論前沿問題，並讓 Google 與 Anthropic 在 AI 數學上正面競爭。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "谷歌隐藏版Gemini 4 攻破菲奖级数论难题，261页论文通过Lean验证",
+   "url": "https://www.36kr.com/p/4099030874768647",
+   "time": "2026-12-07T07:59:31+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

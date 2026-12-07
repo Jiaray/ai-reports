@@ -1,0 +1,157 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0003",
+ "title": "路透：NSA 擬大幅限制 AI 密碼學研究，Google、OpenAI、Anthropic 已應要求暫停",
+ "line": "兩名知情人士稱 NSA 考慮要求從業者持安全許可，重大密碼破解發現須先送審",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-06T22:10:36+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "國際關係"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國國家安全局",
+   "Google",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "AI 密碼學研究",
+   "安全許可"
+  ]
+ },
+ "summary_html": "路透 12 月 6 日引述兩名知情人士報導，美國國家安全局（NSA）因擔心 AI 能找出支撐數位經濟的加密演算法漏洞，正考慮對 AI 企業的密碼學研究推出大範圍限制。潛在做法包括：要求 AI 從業者進行敏感密碼學工作時持有政府核發的安全許可、限制商用 AI 使用者尋找演算法漏洞的能力，以及所有靠 AI 取得的重大密碼破解發現須先交 NSA 審閱。消息人士稱，Google 在 11 月實質停下這類研究，Anthropic 自 10 月起擱置，OpenAI 也已暫停；NSA 已把草案規則提供給各公司。路透無法確認這些方案是否會成為正式強制規定，也不清楚由哪個機構執行。獨立資安專家 Christopher Soghoian 認為此做法行不通，因為海外 AI 公司不受限制，「數學層面的發現不可能被壟斷」。OpenAI 與 Anthropic 6 日的聯合聲明也說，延緩合規的正常研究不會阻止對手取得同類發現。Axios 等報導稱三家實驗室夏季起就曾私下向政府說明，只要算力足夠就可能破解部分現行加密。",
+ "dive_html": "這件事把「AI 找到密碼弱點」的傳聞推進到政府管制層面：若真要求安全許可與事前送審，會是 1990 年代密碼出口管制以來最嚴的一次，且衝擊 AI 公司大量聘用的外籍研究者。實際約束力取決於 NSA 能否取得法律授權，目前路透只確認草案存在；管制只限美國實驗室、對海外研究無效，是批評者最有力的論點。另一個疑慮是 NSA 兼具監聽職能，先審閱破解發現的安排會讓外界質疑漏洞是被修補還是被保留利用。台灣廠商與金融業則較可能先感受到後量子密碼遷移的時程壓力。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+   "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+   "time": "2026-12-07T06:56:58+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "time": "2026-12-07T04:29:13+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "55 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50787397",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+   "url": "https://www.techmeme.com/261206/p12#a261206p12",
+   "time": "2026-12-07T04:40:01+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+   "url": "https://www.techmeme.com/261206/p10#a261206p10",
+   "time": "2026-12-07T02:35:22+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Axios",
+   "title": "Exclusive: The NSA's secret scramble to slow down AI",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "time": "2026-12-06T22:10:36+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "36氪",
+   "title": "为了防住AI，全世界都在给互联网换锁",
+   "url": "https://www.36kr.com/p/4101426601722889",
+   "time": "2026-12-07T08:28:35+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回",
+   "url": "https://www.36kr.com/p/4101424672802050",
+   "time": "2026-12-07T08:26:12+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 6,
+  "community": {
+   "hn": 55,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0010",
+ "title": "Dark Reading：部署 AI 代理前須能說清授權者、權限範圍、停止方式與責任歸屬",
+ "line": "摘要提出四個上線前檢驗問題，非具體資安事件",
+ "born_at": "2026-12-07T08:47:37+08:00",
+ "first_reported_at": "2026-12-07T06:17:45+08:00",
+ "updated_at": "2026-12-07T08:47:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "org": [
+   "Dark Reading"
+  ],
+  "keyword": [
+   "AI 代理",
+   "權限管理",
+   "治理"
+  ]
+ },
+ "summary_html": "Dark Reading 的文章指出，企業網路中若運行 AI 代理，卻沒有人能說明誰授權它、它能更動哪些專案、如何讓它停止，以及後果由誰承擔，那麼這個代理就還沒準備好上線。ICSDA 無法讀取原文，只依摘要整理，內容沒有攻擊事件、漏洞或受害規模。",
+ "dive_html": "把代理視為擁有身分與權限的非人類使用者，套用最小權限、操作紀錄與緊急停用，是可直接落地的做法；但原文細節看不到，具體標準仍需讀原文。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "任何在網路中運行 AI 代理的組織；無具體受害者；嚴重度低危（ICSDA 標示）。"
+  },
+  {
+   "name": "處置",
+   "html": "上線前記錄授權者與核准流程、界定可變更範圍、備妥並演練停用機制、指定負責人（依摘要整理）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI代理人出事誰負責",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "time": "2026-12-07T06:17:45+08:00",
+   "added_at": "2026-12-07T08:47:37+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
