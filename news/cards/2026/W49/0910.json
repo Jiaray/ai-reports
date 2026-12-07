@@ -5,8 +5,8 @@
  "line": "澳洲最大連鎖超市表示信用卡、銀行資料與密碼未受影響，已通報資安與個資主管機關",
  "born_at": "2026-12-04T16:43:07+08:00",
  "first_reported_at": "2026-12-04T12:50:41+08:00",
- "updated_at": "2026-12-04T16:43:07+08:00",
- "version": 1,
+ "updated_at": "2026-12-07T12:46:39+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -109,13 +109,58 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+   "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
+   "time": "2026-12-07T11:41:14+08:00",
+   "added_at": "2026-12-07T12:46:39+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Australian supermarket chain Woolworths says customer data sample published online after cyberattack",
+   "url": "https://www.straitstimes.com/asia/australianz/australian-supermarket-chain-woolworths-says-customer-data-sample-published-online-after-cyberattack",
+   "time": "2026-12-07T10:30:00+08:00",
+   "added_at": "2026-12-07T12:46:39+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+   "time": "2026-12-07T09:47:43+08:00",
+   "added_at": "2026-12-07T12:46:39+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-07T12:46:39+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "12 月 7 日 Woolworths 表示，已發現一份宣稱與其顧客相關的資料樣本被公開在網路上，資料未經驗證。Guardian Australia 看到的截圖顯示，自稱「KrimCo」的人在暗網兜售 93 GB 資料，稱含 1,030 萬筆同時有電子郵件與電話的紀錄，開價 10 萬至 20 萬美元，並稱「澳洲人口不到 2,800 萬，這是澳洲最嚴重的資料外洩之一」。Woolworths 為此道歉，並說正與外部資安專家及相關政府單位持續處理；Straits Times 引述公司說法，駭客取得的是姓名、出生日期、地址、電子郵件與電話。",
+   "update": "Woolworths 證實有人在暗網兜售據稱來自此次外洩的顧客資料，樣本已被公開、尚未驗證",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 4,
-  "regions": 4,
-  "media_weight": 7,
+  "outlets": 7,
+  "regions": 5,
+  "media_weight": 14,
   "community": {
    "hn": 10,
    "ptt": 0,

@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0067",
+ "title": "PokéWorld：訓練影片世界模型跑完數小時《寶可夢 綠寶石》，夥伴回憶準確率從 31% 升到 91%",
+ "line": "論文首度研究影片世界模型在數小時遊玩中的歷史一致性，並提出三階段訓練配方",
+ "born_at": "2026-12-07T12:46:39+08:00",
+ "first_reported_at": "2026-12-07T08:00:00+08:00",
+ "updated_at": "2026-12-07T12:46:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "keyword": [
+   "影片世界模型",
+   "長程一致性",
+   "PokéLogic",
+   "Pokémon Emerald"
+  ]
+ },
+ "summary_html": "論文指出影片世界模型能依互動輸入產生合理畫面，但結果常與久遠的歷史矛盾。作者以《寶可夢 綠寶石》為場景，那裡數分鐘到數小時前的選擇會決定畫面內容與劇情事件是否發生，並據此建立 PokéLogic 基準：以標註了程式狀態的遊玩紀錄測試輸入效果、持久性與依賴歷史的事件，包括模型是否記得開場所選的夥伴寶可夢。作者發現標準訓練在長程遊戲邏輯上失敗，提出三階段配方 PokéWorld：先以短片段預訓練，再做有狀態訓練（讓模型狀態貫穿整場遊玩以訓練回憶過去事實），最後做成對 rollout 訓練（讓模型在兩種需要不同結果的歷史後，接續自己產生的畫面）。在由記錄歷史初始化的閉環測試中，夥伴回憶率從 31% 升到 91%，歷史分數從 1% 升到 86%，對照組是同骨幹、同資料與訓練步數的標準訓練；論文並分析遊戲邏輯如何在模型內部演化。",
+ "dive_html": "值得注意的是它把「世界模型能否記住前因」變成可量測的基準，而不只看畫質。遊戲是理想的測試場，因為程式狀態可以拿來當標準答案。若成果可推廣，對用生成式模型做互動內容、遊戲原型的團隊有意義；但目前只在單一遊戲、單一場景驗證，且提升幅度來自針對性的訓練設計，泛化到開放世界或不同遊戲仍未知。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "url": "https://huggingface.co/papers/2612.07628",
+   "time": "2026-12-07T08:00:00+08:00",
+   "added_at": "2026-12-07T12:46:39+08:00",
+   "heat_raw": "+16",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

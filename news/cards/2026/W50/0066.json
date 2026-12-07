@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0066",
+ "title": "MiniMax Sparse Attention 2：與 GPU 特性共同設計的稀疏注意力，MiniMax-M4 的 KV 快取比 M3 縮小 4 倍",
+ "line": "MSA2 讓稀疏注意力的理論省算量真正轉成端到端加速，已部署於 MiniMax-M4 每一層",
+ "born_at": "2026-12-07T12:46:39+08:00",
+ "first_reported_at": "2026-12-07T08:00:00+08:00",
+ "updated_at": "2026-12-07T12:46:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax"
+  ],
+  "keyword": [
+   "稀疏注意力",
+   "長上下文",
+   "KV 快取",
+   "MSA2"
+  ]
+ },
+ "summary_html": "論文指出稀疏注意力雖限制每個查詢關注的 token 數，但理論 FLOPs 下降不等於端到端加速，現代 GPU 上的實際效率取決於矩陣單元的運算強度、特殊函數硬體吞吐，以及運算、通訊與記憶體存取的調度。MiniMax Sparse Attention 2（MSA2）依這些硬體限制共同設計：主分支採用共享 KV 的 MQA，擴大查詢頭數與頭維度，以提高運算強度、攤薄 softmax 指數成本並支援細粒度區塊選擇；索引分支只用低精度矩陣乘法與 max 歸約，對多頭 logits 取最大值為區塊評分，並以學習式 softmax pooling 壓縮 key。兩層 lookahead 讓索引器使用較早的隱藏狀態，把索引評分與 KV 載入移出關鍵路徑，使解碼時可完全卸載 KV 快取。系統面另有稀疏注意力、Top-k 選擇與 KL loss 的高效 kernel，訓練端則用 MagiSparse 情境平行系統平衡因果負載。部署在 MiniMax-M4 每個注意力層後，每 token 每層的 KV 快取比 MiniMax-M3 少 4 倍，FP8 預填與解碼的稀疏注意力 TFLOP/s 分別達 MSA 的 4.48 倍與 8.00 倍。",
+ "dive_html": "新意不在稀疏選擇本身，而是把演算法決策綁到硬體瓶頸（運算強度、softmax 成本、通訊重疊），這是稀疏注意力常在論文與實際部署之間落差的原因。KV 快取縮小與可完全卸載，直接影響長上下文推論的記憶體成本與可服務並發數，對自行部署長上下文模型的團隊有參考價值。限制是摘要只給出對自家前代 MSA 與 M3 的比較，沒有與其他稀疏方案的數據，且收益綁定特定 GPU 與 FP8 內核，能否遷移到其他硬體要另行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "url": "https://huggingface.co/papers/2612.07395",
+   "time": "2026-12-07T08:00:00+08:00",
+   "added_at": "2026-12-07T12:46:39+08:00",
+   "heat_raw": "+20",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
