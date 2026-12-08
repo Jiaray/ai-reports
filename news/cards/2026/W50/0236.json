@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0236",
+ "title": "Fortra 遭「AI 驅動」網攻後撤銷所有 Cobalt Strike 授權金鑰，下載伺服器 11 月 30 日起下線",
+ "line": "公司稱客戶資料與下載套件未受影響，將以 4.13.1 版重新核發授權",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-08T15:36:09+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Fortra",
+   "CISA"
+  ],
+  "keyword": [
+   "Cobalt Strike",
+   "授權金鑰",
+   "AI 驅動攻擊",
+   "4.13.1"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，Fortra 把 Cobalt Strike 下載伺服器下線並撤銷所有授權金鑰，原因是公司所稱的「AI 驅動的資安事件」。下載伺服器於 2026 年 11 月 30 日 15:38 UTC 離線；Fortra 同時停用 Cobalt Strike、Brand Protection、Suspicious Email Analysis（SEA）與 Cloud Email Protection（CEP）的對外服務。公司表示目前沒有客戶資訊遭入侵的證據，Cobalt Strike 下載套件與客戶資料未受影響，已找外部事故應變公司協助調查。Fortra 正準備釋出會拒絕 4.13 版授權的 Cobalt Strike 4.13.1，並預計在本週底前向所有客戶核發新授權；仍在 4.13 下進行演練的安裝，在授權到期前可繼續運作。BleepingComputer 向 Fortra 詢問何時發現、攻擊者如何使用 AI、如何入侵與是否竊取資料，截稿時尚未得到回覆。報導並提到 CISA 一週前曾警告攻擊者正用代理式攻擊框架自動化網路攻擊。",
+ "dive_html": "Cobalt Strike 同時是紅隊工具與常被濫用的攻擊工具，下載與授權系統遭入侵，風險在於授權或二進位被偷後流入攻擊者手中；Fortra 全面撤銷授權的做法偏保守，顯示公司無法排除授權金鑰外洩。公司至今沒說明「AI 驅動」的具體含義與入侵途徑，這一缺口要等後續調查結果補上。使用 Cobalt Strike 做演練的台灣資安團隊，這週要留意授權更換造成的專案中斷。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Fortra 的 Cobalt Strike 授權客戶（4.13 版授權全數撤銷），以及 Brand Protection、SEA、CEP 服務；Fortra 稱客戶資料未受影響，利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "儘快遷移至 4.13.1 並取得新授權；4.13 授權到期前仍可運作"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "time": "2026-12-08T15:36:09+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

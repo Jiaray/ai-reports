@@ -1,0 +1,116 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0257",
+ "title": "Google 把 Gemini 4 的隱式快取延伸到 SSD：保留 12 小時不另收儲存費、命中仍享輸入價 95% 折扣",
+ "line": "Neon 爆紅後快取未命中成為開發者痛點，Google 稱全球未命中次數自 11 月 29 日起約減半",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-07T08:00:00+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "SemiAnalysis"
+  ],
+  "person": [
+   "Patrick Loeber",
+   "Sundar Pichai"
+  ],
+  "keyword": [
+   "Gemini 4 Neon",
+   "隱式快取",
+   "SSD",
+   "Antigravity"
+  ]
+ },
+ "summary_html": "據 36氪轉載 InfoQ 報導，Google 為 Gemini 4 系列加入基於 SSD 的持久化隱式快取：原本被逐出記憶體的快取前綴可轉存到加密 SSD，自建立起最長保留 12 小時，不額外收儲存費，命中後仍享 95% 的輸入 Token 價格折扣。Gemini API 團隊的 Patrick Loeber 披露，近期優化讓許多場景的命中率提升超過 10%，自 11 月 29 日以來全球快取未命中次數約減少一半，快取優化是團隊的最高優先事項。報導引述開發者審計：一次約 50 分鐘的編程任務出現 48 次完整快取未命中，且上下文越長未命中率越高（50 萬 Token 區間達 64.5%）。另據 TLDR 與 AINews 整理，Pichai 稱 Gemini 應用使用量創新高，Neon 上市一個月累計處理逾 100 兆 Token；Antigravity 週活達 500 萬；SemiAnalysis 測得在 Antigravity 內快取未命中占成本比重由約 80% 降到約 40%，但修正尚未到 API，API 命中率仍約 86–89%。",
+ "dive_html": "快取命中率直接決定長時間運行的代理程式的成本：AINews 引述的數字顯示，命中率由約 70% 拉到約 94%，每十億輸入 Token 成本由 1,129 美元降到 445 美元。SSD 層對會暫停再繼續的代理工作最有用，但 SemiAnalysis 指出修正尚未普及到 API，開發者短期內仍可能感受到成本差異。使用量與付費用戶成長也顯示基礎設施壓力是真實的。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
+   "url": "https://www.36kr.com/p/4103145507276290",
+   "time": "2026-12-08T15:34:56+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
+   "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+   "time": "2026-12-07T08:00:00+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "9to5google.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Adoption, Caching Economics and Rumored Successors: Usage",
+   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/#item-7",
+   "time": "2026-12-08T12:26:52+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Gemini 4 Neon: Adoption, Caching Economics and Rumored Successors: Caching measurements",
+   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/#item-8",
+   "time": "2026-12-08T12:26:52+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

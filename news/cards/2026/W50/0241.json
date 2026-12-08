@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0241",
+ "title": "研究者公開 Zoom 自有影片編解碼器的零時差遠端程式碼執行漏洞，稱目前仍未修補",
+ "line": "作者以約 60 至 70 小時逆向分析找到問題，HN 獲 181 分",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-08T09:32:55+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Zoom"
+  ],
+  "keyword": [
+   "零時差",
+   "遠端程式碼執行",
+   "影片編解碼器",
+   "zlt.dll"
+  ]
+ },
+ "summary_html": "研究者 mrbruh 發表文章稱，他找到一個仍未修補的 Zoom 零時差遠端程式碼執行漏洞，位於 Zoom 自有的影片編解碼器。他因讀到另一位研究者用 AI 在 24 小時內找到 Zoom 零時差的文章，想比較人類需多久，結果連續四天、約花 60 至 70 小時。過程中他發現 Zoom Linux 執行檔超過 300 MB、IDA Pro 找到約 50 萬個函式，改從 Windows、macOS、Android 版的模組化程式庫切入，這些第一方程式庫共匯出 7 萬個函式名稱、分布於 148 個檔案；其中 zlt.dll 含編碼器與解碼器相關字串與 .yuv 檔案格式引用，判斷是自有影片編解碼器。文章其餘細節未在此引用，Zoom 方面的回應與修補狀態文中未見。",
+ "dive_html": "這是未修補漏洞的公開揭露，研究者的重點之一是「人類逆向只要數十小時」，與 AI 輔助找漏洞的趨勢形成對照。遠端程式碼執行加上會議軟體的普及度，使風險具外溢性，但素材未提供受影響版本與利用條件，無法判斷實際可攻擊面；要等 Zoom 回應與修補公告。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Zoom 客戶端自有影片編解碼器（zlt.dll）；產品版本、CVE 與嚴重度：原文未提供；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供（作者稱漏洞仍未修補）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "time": "2026-12-08T09:32:55+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "181 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50803168",
+   "family": "mrbruh.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 181,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

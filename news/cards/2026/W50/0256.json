@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0256",
+ "title": "Anthropic 數學家 Alpöge 稱借助 Claude 取得 abc 猜想等多項數論成果，公開內容僅有 Lean 定理陳述、尚無獨立驗證",
+ "line": "他在 X 上列出 abc、有效 Mordell、Vojta 等成果，但證明部分以佔位符代替",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-08T07:34:06+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表",
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Levent Alpöge"
+  ],
+  "keyword": [
+   "abc 猜想",
+   "Vojta 猜想",
+   "Lean",
+   "Claude"
+  ]
+ },
+ "summary_html": "任職 Anthropic 的數學家 Levent Alpöge 12 月 7 日在自己的 X 帳號發文，稱他與一位暫未具名的同事「大量使用 Claude」，在他此前聲稱的廣義黎曼猜想之後取得一批數論成果，包括 abc 猜想（在數域上，一致、一階最優、Szpiro 形式）、有效 Roth、有效 Mordell 與 Vojta 猜想，並列出有效 Zilber-Pink、新的絕對 shtuki 候選概念等。他說關鍵是找到了「正確的定義」。第三方整理（explainx.ai）指出，目前公開的僅是約 41 個 Lean 檔、7,424 行的定理陳述，所有證明都以 sorry 代替，尚無獨立驗證，也找不到 Anthropic 的公司聲明。該文並提到，他先前的黎曼猜想聲稱當時有證明程式碼並獲社群驗證。HN 上兩則討論分別獲 211、14 分。",
+ "dive_html": "判斷上要分清「聲稱」與「已驗證」：只有陳述、沒有證明的 Lean 檔，無法支持 abc 猜想已被證明的說法，Alpöge 用的也是「obtained」而非「proved and verified」。這件事若屬實，將是 AI 輔助數學的又一次大幅躍進；但在證明檔公開、社群或形式化驗證完成前，應視為待驗證主張。接下來看他是否補上 Lean 證明，以及 Anthropic 是否正式表態。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+   "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
+   "time": "2026-12-08T12:07:12+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "14 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50804112",
+   "family": "explainx.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "time": "2026-12-08T07:34:06+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "211 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50802204",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 211,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

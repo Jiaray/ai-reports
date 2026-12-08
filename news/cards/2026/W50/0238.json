@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0238",
+ "title": "Apache 警告已停止維護的 Submarine 存在 CVSS 9.8 授權繞過漏洞 CVE-2026-129817，且不會發布修補",
+ "line": "新加坡網安局也呼籲停止使用，無法遷移就限制存取並檢查 API 日誌",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-08T11:00:00+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache 軟體基金會",
+   "新加坡網路安全局"
+  ],
+  "keyword": [
+   "CVE-2026-129817",
+   "Apache Submarine",
+   "授權繞過",
+   "終止支援"
+  ]
+ },
+ "summary_html": "據 iThome，Apache 軟體基金會（ASF）11 月 27 日指出，已終止維護的端對端機器學習平台 Submarine 存在重大漏洞 CVE-2026-129817，涉及身分驗證不當，攻擊者有機會繞過 API 上的授權規則，CVSS 評分 9.8，影響所有版本。由於專案已停止支援，ASF 表示不會發布修補程式，建議組織尋找替代方案，或限制對執行個體的存取、只允許受信任的使用者。新加坡網路安全局（CSA）近日也發出警告，呼籲用戶停止使用並儘速遷移；短期內無法遷移的，應限制對外公開的服務存取，只允許可信任的使用者連線，並檢查 API 事件記錄，確認是否有可疑存取或未經授權的操作。",
+ "dive_html": "這類「終止支援加滿分漏洞」的組合沒有修補路徑，唯一做法是下架或隔離。Submarine 使用面不算廣，但若有團隊把它放在可從外網存取的機器學習平台環境，授權繞過即等於讓人直接操作 API，應優先盤點是否仍有對外暴露的執行個體。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Apache Submarine 所有版本；CVE-2026-129817；CVSS 9.8；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "無修補版本（專案已終止支援）；改用替代方案，或限制存取僅允許受信任使用者並檢查 API 日誌"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
+   "url": "https://www.ithome.com.tw/news/181103",
+   "time": "2026-12-08T11:00:00+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

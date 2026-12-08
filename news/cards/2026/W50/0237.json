@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0237",
+ "title": "WhatsApp 推出可選的裝置端詐騙警示 Scam Alert：不離開手機分類、保留端對端加密",
+ "line": "功能 12 月 8 日起小範圍 beta，偵測到可疑訊息會先暫停對話並提示是否封鎖檢舉",
+ "born_at": "2026-12-08T16:47:57+08:00",
+ "first_reported_at": "2026-12-08T13:00:00+08:00",
+ "updated_at": "2026-12-08T16:47:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Meta",
+   "WhatsApp"
+  ],
+  "keyword": [
+   "Scam Alert",
+   "裝置端機器學習",
+   "端對端加密",
+   "詐騙防護"
+  ]
+ },
+ "summary_html": "據 CyberScoop，Meta 為 WhatsApp 推出以機器學習判斷詐騙的 Scam Alert，12 月 8 日起先小範圍 beta 測試，需手動在「設定 &gt; 帳號 &gt; Scam Alert」開啟。偵測到疑似詐騙時，功能會暫停該聊天，顯示對方的訊息來源地、與對方共同群組等資訊，並讓使用者選擇封鎖並檢舉，或標記為要繼續聊的對話；被標記的訊息會出現「這可能是詐騙」提示。Meta 強調三項設計原則是「僅在裝置上」「不自動回報」「使用者控制」，訊息內容不會離開裝置做分類，也不會自動回報給 WhatsApp、Meta 或任何人；只有使用者把聊天標記為信任時，才能選擇送回改善功能。The Hacker News 的摘要也描述該功能針對「不認識的人」傳來的可能詐騙訊息。",
+ "dive_html": "這是在不破壞端對端加密的前提下做內容層防護的做法：分類在裝置端完成、不外傳，可降低隱私疑慮，但也代表偵測準確度受限於裝置端模型。詐騙訊息在台灣同樣常見，若擴大推出將影響一般使用者的詐騙辨識；目前仍是 beta、預設關閉，效果與誤報率要等更大規模使用才看得出。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "WhatsApp 使用者（beta 階段小範圍，需手動開啟）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "time": "2026-12-08T15:44:42+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/",
+   "time": "2026-12-08T13:00:00+08:00",
+   "added_at": "2026-12-08T16:47:57+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
