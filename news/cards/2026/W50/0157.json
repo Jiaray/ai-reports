@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0157",
+ "title": "電商分析商 Triple Whale 遭 ARTEX 框架的 AI 代理入侵，約三分之一企業客戶受影響",
+ "line": "10 月 31 日發現入侵，7.4 萬家商家員工電郵可能外洩，波及義大利與日本品牌",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T06:22:24+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "歐洲",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "IT",
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Triple Whale",
+   "Alessi",
+   "objcts.io"
+  ],
+  "person": [
+   "Maxx Blank"
+  ],
+  "keyword": [
+   "ARTEX",
+   "AI 代理",
+   "供應鏈",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "ICSDA 引 iThome 報導，Triple Whale 10 月 31 日發現部分內部系統遭未經授權存取，11 月 1 日遏止攻擊。共同創辦人 Maxx Blank 指出，駭客利用 ARTEX 框架的 AI 代理發動攻擊，這類代理可全天候同時嘗試多種攻擊途徑。12 月 2 日公司進一步發現駭客也存取過其營運系統，涉及客戶關係管理系統中現有與過往商家名稱、聯絡資訊、內部計價用營收數據與各商家串接的服務資訊。受影響範圍涵蓋海外品牌：義大利 Alessi 因無法確認個別受害者，通知所有官方網路商店顧客；日本 objcts.io 揭露可能涉及 80,802 筆顧客資料，兩家都已停止向 Triple Whale 提供資料並通報各自的個資保護機關。原文沒有公布漏洞類型、初始入侵點，也沒有說明是否利用 SQL 注入。",
+ "dive_html": "分析平台串接眾多品牌的店面資料，一旦被攻破就連帶波及下游；Alessi 的做法顯示當無法判定個別受害者時，通報範圍只能擴大。與 Apereo 案相同，這是「AI 代理加快橫向探索」的案例，但原文沒有交代入口，目前尚無法判斷防禦上要先修補哪一類弱點。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國電商數據分析商 Triple Whale，約三分之一企業客戶受不同程度影響；可能外洩消費者姓名、電郵、電話、住址、消費金額與訂單明細，密碼、銀行帳戶與完整支付卡資料未被存取；另有多達 7.4 萬家商家的員工電郵可能外洩；利用狀態：已遭利用；原文未提供 CVE。"
+  },
+  {
+   "name": "處置",
+   "html": "公司已撤銷存取憑證並盡可能更換所有 API 權杖與金鑰，與外部鑑識專家合作；ICSDA 建議企業盤點第三方串接的權杖並落實最小權限與定期輪換。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Triple Whale遭AI代理狂攻",
+   "url": "https://www.ithome.com.tw/news/181081",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

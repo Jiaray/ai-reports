@@ -5,8 +5,8 @@
  "line": "比特幣與以太幣同步大跌，多個沉寂十多年的比特幣地址在警告後轉移資產",
  "born_at": "2026-12-03T20:46:35+08:00",
  "first_reported_at": "2026-12-03T15:36:00+08:00",
- "updated_at": "2026-12-07T16:51:13+08:00",
- "version": 6,
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 7,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -624,6 +624,55 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+   "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+   "time": "2026-12-07T10:37:57+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "19 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50790346",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Euronews",
+   "title": "Bitcoin and banks face AI encryption threat: Which assets are most at risk?",
+   "url": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk",
+   "time": "2026-12-07T23:07:11+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+   "time": "2026-12-08T03:53:26+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Nikkei Asia",
+   "title": "Bitcoin tries to regain footing after sell-off triggered by quantum risks",
+   "url": "https://asia.nikkei.com/spotlight/cryptocurrencies/bitcoin-tries-to-regain-footing-after-sell-off-triggered-by-quantum-risks",
+   "time": null,
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Nikkei Asia",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
   }
  ],
  "log": [
@@ -666,12 +715,20 @@
    "html": "比特幣 12 月 7 日亞洲盤早盤反彈約 9%，台北時間近 14 時報 47,944 美元，擺脫上週跌至 41,050.8 美元近三年低點的陰影；以太幣漲約 7% 至 1,490 美元、XRP 漲約 6% 至 0.784 美元。市場情緒改善的因素之一是媒體報導美國 NSA 考慮對 AI 驅動的密碼學研究加以限制；但目前仍無證據顯示現有加密標準已被破解。CME FedWatch 顯示本週聯準會升息一碼的機率達 96.6%，比特幣仍比 2025 年 10 月的歷史高點 126,080 美元低約 63%，幣安等平台的永續合約資金費率仍為負值，顯示期貨交易者仍在付費押注下跌。Coinbase 執行長 Armstrong 反駁「看多 AI、看空加密貨幣」的說法，稱投資人混淆了密碼學與加密貨幣，若密碼學弱點被破解，網路銀行、信用卡支付與雲端服務等依賴加密的產業衝擊更大。",
    "update": "比特幣 12 月 7 日亞洲盤反彈約 9% 至 4.79 萬美元，但仍較歷史高點低約 63%",
    "refocus": false
+  },
+  {
+   "at": "2026-12-08T08:51:29+08:00",
+   "kind": "supplement",
+   "version": 7,
+   "html": "歐洲媒體 Euronews 報導，比特幣週一在一週重挫後反彈，起因是美國警告 AI 的發現威脅現行加密；銀行與支付系統面臨同樣問題，歐盟銀行主管機關調查的歐洲銀行中，只有 8% 已有進行中的升級計畫。CNBC 的標題稱比特幣的波動已超過 FTX 崩盤時期。日經則稱比特幣在量子風險引發的賣壓後試圖重拾支撐。",
+   "update": "歐盟銀行主管機關調查顯示，只有 8% 的歐洲銀行已有進行中的加密升級計畫",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 19,
-  "regions": 6,
-  "media_weight": 36,
+  "outlets": 20,
+  "regions": 7,
+  "media_weight": 38,
   "community": {
    "hn": 39,
    "ptt": 0,

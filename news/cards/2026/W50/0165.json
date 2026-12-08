@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0165",
+ "title": "美國司法部公布檢察官評估企業 AI 防護的考量：把任務委派給 AI 不能免責",
+ "line": "指引涵蓋 AI 代理資料存取、第三方供應商風險、事件後證據保存與安全測試，未創設新法律義務",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T06:22:24+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "org": [
+   "美國司法部"
+  ],
+  "keyword": [
+   "AI 治理",
+   "AI 代理",
+   "刑事責任"
+  ]
+ },
+ "summary_html": "ICSDA 引 SecurityWeek 報導，美國司法部發布指引，說明檢察官在處理涉及 AI 不當行為的案件時，將如何評估企業的安全控管與監督機制。指引點出的風險包括：AI 代理若可存取敏感資料，可能被惡意指令劫持，或被盜憑證冒用身分；依賴第三方 AI 技術時，供應商資安管理不足會成為風險來源；採用零資料保留設定的企業，事後可能缺乏重建事件經過的證據。指引未創設新的法律義務，但明確指出把任務交給 AI 並不能讓企業或人員免除刑事責任；AI 產生非預期行為本身不等於刑事責任，及早發現並通報則可能對企業有利。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "開發、部署或使用 AI 的企業；非漏洞事件，無 CVE；不創設新的法律義務，但影響檢察官在調查、起訴決定與認罪協商時的判斷。（ICSDA：低危、知識補充）"
+  },
+  {
+   "name": "處置",
+   "html": "指引關注：AI 代理的資料存取限制、第三方 AI 供應商的安全管理與協助調查能力、零資料保留設定對事後證據的影響、含繞過防護演練的安全測試，以及偵測可疑行為與必要時關閉系統的能力；司法部不指定特定技術或測試方法。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "美司法部公布企業AI防護稽核清單",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

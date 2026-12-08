@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0166",
+ "title": "Linux 核心 CVE-2026-143532：非特權使用者可劫持他人監聽的 TCP 連接埠，v4.11 起皆受影響",
+ "line": "2017 年效能最佳化跳過衝突檢查所致，CVSS 7.8，已在 v7.4-rc4 與各穩定版修補",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T05:06:26+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心"
+  ],
+  "person": [
+   "Juan Agustin Niccolini"
+  ],
+  "keyword": [
+   "CVE-2026-143532",
+   "TCP",
+   "bind"
+  ]
+ },
+ "summary_html": "研究者 Juan Agustin Niccolini 在 oss-security 郵件列表揭露 CVE-2026-143532，漏洞源自 2017 年 v4.11 加入的一項效能最佳化，在特定情況下略過 TCP bind 的衝突檢查，使任何非特權使用者可接管另一個程式正在監聽的連接埠並接收其新連線；被劫持的程式照常運行、不會得到錯誤，其客戶端卻開始與攻擊者通訊。他在郵件中附上確定性的概念驗證。修補保留了最佳化並已推送到所有支援中的穩定版。該議題在 Hacker News 獲 338 分，Lobsters 也有文章討論。",
+ "dive_html": "多使用者主機、容器或共用開發機上，任何低權限帳號就可能攔截服務流量；單一使用者的雲端虛擬機風險較低。建議把核心更新排進本週維護，並檢查服務是否只綁 0.0.0.0 而未雙棧。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 v4.11（2017-04-30）至 v7.4-rc3（2026-11-15），不分組態；CVE-2026-143532、CVSS 3.1 為 7.8；非特權使用者、行程或沙盒應用可接管另一個程式監聽的 TCP 連接埠並收到其新連線，原程式不會收到錯誤；監聽 TCP 0.0.0.0 但未同時監聽 IPv6 的服務可被接管；利用狀態：已有 PoC（通報者提供確定性 PoC）。"
+  },
+  {
+   "name": "處置",
+   "html": "已修補於 v7.4-rc4（2026-11-22），穩定版包括 6.1.194、6.6.164、6.12.12 等（原文列出版本並不完整，以公告為準）；通報者稱所有支援中的穩定版都有修補。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+   "url": "https://agus.red/writeups/tcp-port-hijack/",
+   "time": "2026-12-08T06:03:33+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "7 points",
+   "family": "agus.red",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "time": "2026-12-08T05:06:26+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "338 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50800677",
+   "family": "openwall.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 338,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

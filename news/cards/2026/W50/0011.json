@@ -5,8 +5,8 @@
  "line": "駭客稱外洩 165,014 筆保險專案紀錄與 257,063 張住家照片",
  "born_at": "2026-12-07T08:47:37+08:00",
  "first_reported_at": "2026-12-07T05:01:30+08:00",
- "updated_at": "2026-12-07T08:47:37+08:00",
- "version": 1,
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -68,9 +68,30 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "Malwarebytes Labs",
+   "title": "Hackers claim they leaked Liberty Mutual customers’ home photos",
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
+   "time": "2026-12-07T20:36:16+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Malwarebytes",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-08T08:51:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Liberty Mutual 向 BleepingComputer 表示，事件涉及客戶在手機 App 居家理賠流程中用來提交照片的第三方廠商，範圍限於使用該服務提交照片的客戶；以簡訊或電子郵件寄送的照片不受影響，系統運作未受影響，公司已暫停 App 內該廠商服務的存取。Redwire 稱竊得的紀錄含姓名、住家地址、房屋狀況與理賠資訊，另有住家內外與屋頂照片；先前它也曾對心理健康機構 LifeStance 的病患寄出類似信件，目前在洩密網站上點名四個組織。Liberty Mutual 尚未確認被竊內容與受影響人數。",
+   "update": "Liberty Mutual 證實事件涉及理賠照片上傳的第三方廠商，並暫停該服務",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 1,
   "regions": 1,

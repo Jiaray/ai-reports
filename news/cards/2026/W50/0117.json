@@ -5,8 +5,8 @@
  "line": "NRG 向 SEC 申報，被竊的是數量未公布的客戶資料，稱未涉及財務資訊",
  "born_at": "2026-12-07T20:47:41+08:00",
  "first_reported_at": "2026-12-07T19:18:27+08:00",
- "updated_at": "2026-12-07T20:47:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -67,13 +67,34 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "NRG個資遭竊 LockBit關聯成謎",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-08T08:51:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 指出，NRG 向 SEC 的申報日期為 12 月 4 日；LockBit 11 月 30 日把 NRG 子公司 Direct Energy 列上洩密網站，並威脅 12 月 15 日公布資料，但該列名沒有資料樣本或入侵證明，NRG 申報也沒提到 Direct Energy，兩起事件是否相關不明。NRG 客戶約 800 萬，品牌包括 Reliant、Direct Energy、Green Mountain Energy 與 Vivint，受影響人數尚未公布。（ICSDA 觀點）別急著把兩件事連成同一個劇本，12 月 15 日是觀察點。",
+   "update": "LockBit 先前列名 NRG 子公司 Direct Energy 並威脅 12 月 15 日公布資料，與 NRG 事件是否有關未明",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
+  "outlets": 2,
   "regions": 1,
-  "media_weight": 1,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

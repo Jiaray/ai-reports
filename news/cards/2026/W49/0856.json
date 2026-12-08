@@ -5,8 +5,8 @@
  "line": "駭客 10 月 22 日至 11 月 25 日探測系統，密碼、完整銀行帳號與支付卡資料未外洩",
  "born_at": "2026-12-04T12:51:26+08:00",
  "first_reported_at": "2026-12-04T07:11:23+08:00",
- "updated_at": "2026-12-04T12:51:26+08:00",
- "version": 1,
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -157,15 +157,85 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "time": "2026-12-07T22:51:42+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "DoorDash data breach leaks over 273M users’ addresses",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "time": "2026-12-07T22:33:53+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Register",
+   "title": "DoorDash data haul tops 273M email addresses",
+   "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+   "time": "2026-12-08T01:42:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Have I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
+   "url": "https://www.techmeme.com/261207/p51#a261207p51",
+   "time": "2026-12-08T02:05:02+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+   "url": "https://news.ycombinator.com/item?id=50795410",
+   "time": "2026-12-07T22:06:55+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "508 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50795410",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-08T08:51:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Have I Been Pwned（HIBP）收到據稱取自 DoorDash 事件的資料，驗證含 2.739 億個不重複電子郵件地址，且不是舊外洩資料的回收；其中 56% 已出現在 HIBP 既有資料庫，約 1.205 億個為新曝光。名為「The Cabal」的新勒索組織 12 月 4 日宣稱犯案，並在勒索網站公布 690 萬列樣本，聲稱持有逾 3 億筆消費者紀錄（含姓名、地址、電郵、電郵 MD5、電話）。DoorDash 尚未公布受影響人數，目前也無使用者表示收到通知。TechCrunch 指出，資料含送餐投遞地點，屬於暴露居住或工作地點的敏感資訊。",
+   "update": "HIBP 驗證 DoorDash 外洩資料含 2.739 億個不重複電子郵件，約 1.205 億個為新曝光",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 6,
+  "outlets": 7,
   "regions": 2,
-  "media_weight": 9,
+  "media_weight": 11,
   "community": {
-   "hn": 10,
+   "hn": 508,
    "ptt": 0,
    "v2ex": 0
   }

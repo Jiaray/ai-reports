@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0158",
+ "title": "韓國 NHN Cloud 光州國家 AI 資料中心遭駭，駭客利用 Nvidia GPU 驅動程式漏洞入侵",
+ "line": "首次入侵嘗試在 11 月 29 日，公司稱尚未確認個資外洩",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T06:15:18+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "KR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "NHN Cloud",
+   "Nvidia",
+   "韓國網路振興院"
+  ],
+  "keyword": [
+   "GPU 驅動程式",
+   "hypervisor",
+   "NHN Cloud"
+  ]
+ },
+ "summary_html": "NHN Cloud 在 12 月 6 日公告確認其所營運的雲端服務遭外部未經授權存取並被植入惡意程式，已向韓國網路振興院（KISA）通報並個別通知受影響客戶。攻擊者利用 Nvidia GPU 驅動程式漏洞突破光州地區的容器環境，最初的入侵嘗試記錄在 11 月 29 日清晨約 5 時 25 分，確切入侵時間仍在調查。公司發現部分客戶實例在被入侵的 hypervisor 上有對外通訊的痕跡，但截至目前未確認有個人資料遭外送。公司已完成額外的緊急基礎設施穩定工作。韓媒指受影響的是位於光州的國家 AI 資料中心。",
+ "dive_html": "漏洞出在 GPU 驅動而非雲端平台本身，顯示 AI 資料中心的攻擊面延伸到硬體驅動與 hypervisor 隔離；使用 GPU 虛擬化的團隊要同時盯驅動與管理工具 API。在原文未提供 CVE 的情況下，無法判斷是否影響其他雲商。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "韓國雲端服務商 NHN Cloud（客戶逾 7,200 家，含韓國銀行、Coupang、HYBE 與多個政府機關）光州地區容器環境；漏洞為 Nvidia GPU 驅動程式漏洞（原文未提供 CVE）；利用狀態：已遭利用；部分客戶虛擬機有與外部系統通訊的紀錄，尚未確認個資外洩。"
+  },
+  {
+   "name": "處置",
+   "html": "NHN Cloud 已封鎖攻擊者 IP、停用被入侵管理工具的 API、隔離攻擊所用節點並撤銷疑似外洩的權限，全部雲端區域 API 已於 12 月 8 日上午 9 時（UTC+9）恢復；客戶應檢查是否與 84.32.70[.]155、66.165.226[.]43 有通訊。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "time": "2026-12-08T06:15:18+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "韓NHN Cloud資料中心遭駭！駭客利用輝達GPU驅動程式漏洞入侵",
+   "url": "https://news.cnyes.com/news/id/6683795",
+   "time": "2026-12-08T07:50:05+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

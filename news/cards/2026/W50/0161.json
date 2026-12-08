@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0161",
+ "title": "Google Formbox 表單服務存在範本注入漏洞，研究員 Simon Koeck 獲 7.5 萬美元賞金",
+ "line": "錯誤頁把使用者答案當成 Django 範本執行，進一步串接可達遠端程式碼執行",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-07T19:58:00+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AT",
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "person": [
+   "Simon Koeck"
+  ],
+  "keyword": [
+   "Formbox",
+   "伺服器端範本注入",
+   "Django",
+   "App Engine"
+  ]
+ },
+ "summary_html": "奧地利資安研究員 Simon Koeck 週一公開他如何在 Google 的表單服務發現遠端程式碼執行（RCE）漏洞，Google 付出 7.5 萬美元賞金。調查起點是 YouTube 部落格的內容安全政策（CSP）列出的表單送出網址，指向一個獨立的 App Engine 應用 Formbox，GET 與 POST 都不需驗證。表單錯誤頁雖已正確跳脫 HTML 特殊字元，但仍把使用者提交的答案當成 Django 範本運算式執行；Koeck 說 Formbox 還把儲存的表單定義交給 Python 的 eval 處理，使他得以進一步串接。The Register 稱此漏洞可能讓他取得 Google 內部服務的存取權。",
+ "dive_html": "這是典型的「輸入被當成範本」類弱點，即使輸出已跳脫，仍可能在伺服器端被執行。對自家表單、通知信或後台範本引擎，檢查是否把使用者資料直接送進範本編譯或 eval，比事後修補更便宜。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Google 託管簡易表單的 Formbox 服務（App Engine 應用，路徑 services.google.com/fb/，不需驗證即可存取）；漏洞類型為伺服器端範本注入並串接其他弱點達遠端程式碼執行；CVE：原文未提供；利用狀態：僅揭露（研究員通報、Google 發放賞金）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供技術細節以外的緩解措施；漏洞由 Google 修補。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Google pays $75K bounty for executing code in feedback forms",
+   "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+   "time": "2026-12-08T04:03:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "How I Found an RCE on www.google.com",
+   "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+   "time": "2026-12-07T19:58:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "17 points",
+   "family": "simonkoeck.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

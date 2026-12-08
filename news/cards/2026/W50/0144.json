@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0144",
+ "title": "報導：Nvidia 併購 Mellanox 時與中國監管機構的非公開協議，助 DeepSeek 以 H800 訓練出 V3",
+ "line": "黃仁勳在國會承認的「非公開協議」被指與出口管制疑慮及中國 AI 實驗室追趕有關",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T05:23:35+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "企業經營"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 晶片出口管制"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Nvidia",
+   "DeepSeek"
+  ],
+  "person": [
+   "黃仁勳"
+  ],
+  "keyword": [
+   "Mellanox",
+   "InfiniBand",
+   "H800",
+   "出口管制"
+  ]
+ },
+ "summary_html": "TechCrunch 報導，黃仁勳上週在國會答詢時稱他與中國政府之間的安排「不是祕密，是非公開協議」，這份協議如今因可能牽涉出口管制違規而受到新的檢視。2019 年 Nvidia 以 69 億美元收購 Mellanox（InfiniBand 網路設備廠）時，中國反壟斷機關要求 Nvidia 接受數項未公開條款，確保中國業者仍能取得相關技術，其中一項是 Mellanox 的關鍵技術不會移往美國，以免美方得以限制其出口。DeepSeek 2024 年發表 V3 時，技術報告說明他們用 Nvidia H800 晶片訓練，並以每節點 8 張 400G InfiniBand 網卡補足 GPU 間頻寬不足；H800 在 2023 年已被禁止出口中國。報導指 DeepSeek 自稱所用技術受上述協議約束。",
+ "dive_html": "這則把「併購條件」與「出口管制漏洞」接在一起：若網路設備技術可以不受美方管轄，限制 GPU 本身的管制效果就被削弱，這可能成為國會收緊管制的新論據。不過目前只是媒體整理，尚未見主管機關認定違規，協議全文也未公開。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "time": "2026-12-08T05:23:35+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+   "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+   "time": "2026-12-08T05:23:35+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

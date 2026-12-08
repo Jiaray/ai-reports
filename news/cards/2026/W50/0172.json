@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0172",
+ "title": "Claude Code 新增 advisor 功能：在選方案前、錯誤重複時與宣告完成前引入另一個模型提供建議",
+ "line": "使用者指定顧問模型，由 Claude 決定何時諮詢，中途開關不會使主模型提示快取失效",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T01:35:53+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Ado Kukic"
+  ],
+  "keyword": [
+   "Claude Code",
+   "advisor"
+  ]
+ },
+ "summary_html": "Anthropic 的 Ado Kukic 介紹 Claude Code 的 advisor 功能：使用者指定顧問模型，由 Claude 決定時機，包括選定方案前、同一錯誤反覆出現時、宣告完成之前。顧問能看到含每次工具呼叫與結果的完整對話並回傳建議；若建議與證據衝突，Claude 會指出而不是照辦。他說在會話中途開啟或關閉此功能，不會像切換模型那樣使主模型的提示快取失效。用法例：`claude --model sonnet --advisor opus` 做長時間重構；會話中以 `/advisor opus` 在 bug 變得頑固時啟用；在 Advising 行按 Ctrl+O 可閱讀實際建議。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+   "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+   "time": "2026-12-08T01:35:53+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

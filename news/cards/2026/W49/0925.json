@@ -5,8 +5,8 @@
  "line": "8 月已修補的 CVE-2026-58072、CVE-2026-58073 被加拿大網安中心指出已在實際攻擊中遭利用",
  "born_at": "2026-12-04T20:43:49+08:00",
  "first_reported_at": "2026-12-04T18:50:25+08:00",
- "updated_at": "2026-12-04T20:43:49+08:00",
- "version": 1,
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -93,9 +93,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Veeam一口氣補24洞，備份鑰匙差點外借",
+   "url": "https://www.ithome.com.tw/news/181086",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-08T08:51:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 另報導，Veeam 12 月 3 日為 Veeam Backup &amp; Replication 修補 24 個漏洞，其中 7 個為重大。最嚴重的 CVE-2026-108144（CVSS 9.5）影響 Windows 版備份伺服器：在 Backup Enterprise Manager 註冊程序尚未完成時，未經驗證的遠端攻擊者可能繞過驗證取得備份管理員權限。其他重大漏洞包括：已有 Backup Operator 權限者可在備份伺服器執行任意指令、低權限使用者可取回設定資料庫中的儲存憑證、可濫用 SSH 憑證在受管 Linux 主機執行指令。修補版本為 13.1.2（build 13.1.2.57）或 12.3.2 P4（build 12.3.2.4934）；原文未提到這批漏洞已遭利用。",
+   "update": "Veeam Backup & Replication 12 月 3 日修補 24 個漏洞，最嚴重者 CVSS 9.5 可讓未驗證攻擊者取得備份管理員權限",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 3,
   "regions": 2,

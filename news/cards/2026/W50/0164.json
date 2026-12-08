@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0164",
+ "title": "微軟揭露免費工具 Q-Dir、DesktopOK 遭供應鏈攻擊，經官方散布管道植入 DeviceSync 後門",
+ "line": "僅移除或重裝原軟體無法解除威脅，攻擊者還會搜尋 AI 與機器學習相關軟體",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-08T06:22:24+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "Q-Dir",
+   "DesktopOK",
+   "DeviceSync"
+  ]
+ },
+ "summary_html": "ICSDA 引 iThome 報導，微軟揭露駭客對 Windows 免費工具 Q-Dir 與 DesktopOK 發動軟體供應鏈攻擊，透過官方散布管道植入遠端存取木馬 DeviceSync，並在部分受害電腦進一步部署另一款原生後門程式，攻擊者還會特別搜尋 AI 與機器學習相關軟體。微軟提醒，僅移除或重新安裝原有軟體無法解除威脅。ICSDA 的素材沒有更多技術細節（ICSDA 觀點：攻擊者把目標延伸到個人與小型團隊常用的免費工具，並重視長期潛伏）。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows 免費工具 Q-Dir 與 DesktopOK 的官方散布管道；植入遠端存取木馬 DeviceSync，部分受害電腦另被部署一款原生後門；CVE：原文未提供；利用狀態：已遭利用。（ICSDA：中危、建議排程處理）"
+  },
+  {
+   "name": "處置",
+   "html": "ICSDA 建議立即盤點是否安裝受影響軟體、隔離可疑主機、檢查持久化機制並重設憑證與金鑰，必要時重建系統，且只從可驗證來源下載；微軟提醒僅移除或重裝無法解除威脅。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Q-Dir與DesktopOK遭供應鏈攻擊植後門",
+   "url": "https://www.ithome.com.tw/news/181085",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

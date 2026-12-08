@@ -1,0 +1,115 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0156",
+ "title": "CrowdStrike：單一駭客以 LLM 代理一週內攻入三家機構的 Apereo CAS，竊取約 9,000 組 MFA 密鑰",
+ "line": "第三次入侵時攻擊者在六分鐘內逆向出專有加密類別，疑似利用已修補、無 CVE 的 SpEL 注入漏洞",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-07T22:00:00+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "CrowdStrike",
+   "Apereo"
+  ],
+  "person": [
+   "Adam Meyers"
+  ],
+  "keyword": [
+   "Apereo CAS",
+   "SpEL 注入",
+   "ARTEX",
+   "LLM 代理"
+  ]
+ },
+ "summary_html": "CrowdStrike 反攻擊者行動部門（CAO）週一公布技術報告，描述 10 月 4 日至 9 日一名未知攻擊者以「人類引導的代理式攻擊」入侵三個使用 Apereo CAS 的組織，每次都比前一次更快、更複雜。報告稱，到第三次對三節點負載平衡叢集的入侵時，攻擊者僅用主機上既有工具，在不到六分鐘內逆向出專有加密類別，原因是持續由人類引導的 LLM 代理快速執行指令並逐次改進。證據指向 9 月已修補、沒有 CVE 的 SpEL 注入漏洞，攻擊者只要對公開登入端點送出特製主題標頭即可無需憑證執行指令。該攻擊共竊取約 9,000 組 MFA 密鑰。CrowdStrike 的 Adam Meyers 向 CyberScoop 表示，結合 LLM 與 ARTEX 這類攻擊型 AI 框架，正形成對攻擊者有利的回饋循環。The Register 的標題亦稱 AI 機器人在從過往攻擊學習後已開始偽造登入憑證。",
+ "dive_html": "此案顯示 AI 加速的是「漏洞利用後的適應速度」而非新型漏洞；沒有 CVE 讓修補管理更難追蹤，是最實際的教訓。使用開源 SSO 的團隊應確認已升級到 9 月的修補版，並假設 MFA 種子密鑰若曾暴露就必須重新註冊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Apereo CAS（開源單一登入）；該漏洞為 2026 年 9 月已修補的 Spring Expression Language 注入，無 CVE 編號，無需驗證即可由登入端點的主題標頭觸發指令執行；利用狀態：已遭利用（CrowdStrike 推斷，初始入口未直接觀察到）；受害者為一家美國物流公司、一家跨國保險公司與一家美國保險公司。"
+  },
+  {
+   "name": "處置",
+   "html": "CrowdStrike 報告未列在素材內；原文指出該漏洞 9 月已有修補，建議確認 CAS 已升級並檢視 MFA 密鑰與憑證是否需要輪替。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "time": "2026-12-08T01:50:04+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+   "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+   "time": "2026-12-07T22:00:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+   "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+   "time": "2026-12-08T06:38:15+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

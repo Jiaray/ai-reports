@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0160",
+ "title": "希臘政府 IT 基礎設施遭網攻，稅務入口 myAADE 一度離線近三小時，官方建議更換 Taxisnet 密碼",
+ "line": "攻擊週五發現並持續中，目前未發現公民個資外洩，也未指認攻擊者",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-07T22:32:00+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "GR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "希臘數位治理部",
+   "國家網路安全局"
+  ],
+  "keyword": [
+   "myAADE",
+   "Taxisnet"
+  ]
+ },
+ "summary_html": "希臘當局調查一起針對支撐線上稅務服務與數百個政府應用的國家 IT 基礎設施的網攻，攻擊週五被偵測到，各政府系統隨即採取安全措施，稅務入口 myAADE 週六被暫時下線近三小時。負責資訊系統與數位治理的秘書長 Demosthenes Anagnostopoulos 週日向公共電視 ERT 表示攻擊仍在進行，當局聚焦維持政府服務與保護個資；官員目前沒有證據顯示公民個資外洩，也未指認幕後者。週六秘書處另發聲明，把稅務服務停擺歸因於基礎設施升級，沒有明說與網攻有關。事件發生前幾天，希臘外交部與司法部已遭駭，希臘網路安全機構負責人曾指可能與已知中國駭客組織有關，當局尚未證實是否有敏感資訊被竊，或兩起事件是否相關。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "支撐希臘線上稅務服務與數百個政府應用的國家 IT 基礎設施；漏洞與 CVE：原文未提供；利用狀態：已遭利用（攻擊持續中）；目前未發現個資外洩，尚未指認攻擊者。"
+  },
+  {
+   "name": "處置",
+   "html": "官方自週一起建議公民更換 Taxisnet 密碼（用於報稅、申請補助、查社保紀錄等數百項政府服務）；當局與國家網路安全局及其他機關釐清事件性質與範圍。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "time": "2026-12-07T22:32:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

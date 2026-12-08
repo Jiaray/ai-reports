@@ -1,0 +1,111 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0155",
+ "title": "HashiCorp 兩個機器人帳號遭濫用，12 個程式庫的 CI/CD 機密外流，疑含發行簽章金鑰",
+ "line": "Aikido 稱目前未發現惡意程式碼進入正式版本，但未來的 Terraform、Vault 新版本風險升高",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-07T22:45:00+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "HashiCorp",
+   "IBM",
+   "Aikido Security"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "Terraform",
+   "Vault",
+   "簽章金鑰",
+   "GitHub Actions"
+  ]
+ },
+ "summary_html": "Aikido Security 指出，12 月 5 日有兩個 HashiCorp 機器人帳號被用來向 12 個程式庫推送惡意分支，分支內含 GitHub Actions 工作流程與 Go 測試檔，專門收集 CI/CD 機密與雲端身分權杖；帳號如何被接管，Aikido 未說明。活動在當天 UTC 下午至晚間持續數小時，執行日誌顯示至少六個專案的管線憑證外流，包括 Vault、Packer、開發者網站與 AWS、Google Cloud、Azure 的 Terraform 供應商。部分機密被印進日誌，有些日誌可公開讀取。外洩內容疑似含發行簽章金鑰、簽章服務憑證、成品庫與 Terraform Registry 權杖，以及高權限 GitHub 權杖和雲端憑證。BleepingComputer 補充，HashiCorp 於 2025 年 2 月被 IBM 以 64 億美元收購，客戶逾 4,800 家。Aikido 發布研究時，預設分支、發行分支、已發布版本與開發者網站均未發現惡意程式碼，Terraform 鎖定檔記錄的雜湊值仍能保護正在使用的版本。",
+ "dive_html": "風險集中在「下一個版本」：持有簽章金鑰與發布權杖的人可以做出通過一般簽章檢查的軟體，簽章驗證在金鑰換發前不能背書新版。對使用 Terraform 管理遊戲後端或雲端環境的團隊，優先動作是鎖版本與暫停自動升級；機器人帳號權限過大、日誌可公開讀取機密，也值得回頭檢查自家 CI。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "受影響為 HashiCorp 的 Vault、Packer、開發者網站，以及 AWS、Google Cloud、Azure 等 Terraform 供應商（Aikido 判斷 HCP 供應商極可能受影響）；無 CVE；利用狀態：已遭利用（憑證外流，惡意程式碼進入正式版本尚未發現）；HashiCorp 與 IBM 尚未公開證實。"
+  },
+  {
+   "name": "處置",
+   "html": "Aikido 建議釘住受影響供應商、Vault 與 Consul 的精確版本並提交 Terraform 鎖定檔、暫停自動升級；在 HashiCorp 確認已更換憑證前，只使用 12 月 5 日前發布的套件，且不要直接複製開發者網站上的安裝指令。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "time": "2026-12-08T02:25:28+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+   "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+   "time": "2026-12-07T22:45:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "HashiCorp 簽章金鑰遭竊 下個版本最危險",
+   "url": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

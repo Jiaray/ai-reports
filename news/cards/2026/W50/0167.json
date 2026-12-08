@@ -1,0 +1,195 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0167",
+ "title": "256 位元橢圓曲線密碼（P-256 等）恐遭 AI 攻破的揣測升溫，OpenAI 與 Anthropic 證實 AI 找到密碼學弱點",
+ "line": "兩家公司稱弱點在底層數學、不影響 NIST 後量子標準，未公布受影響演算法；專家推測仍待證實",
+ "born_at": "2026-12-08T08:51:29+08:00",
+ "first_reported_at": "2026-12-07T20:53:58+08:00",
+ "updated_at": "2026-12-08T08:51:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "加密資產",
+   "金融"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "NSA",
+   "北約",
+   "Chrome"
+  ],
+  "person": [
+   "Marin Ivezic",
+   "Mark Rutte"
+  ],
+  "keyword": [
+   "P-256",
+   "ECDLP",
+   "後量子密碼學",
+   "secp256k1"
+  ]
+ },
+ "summary_html": "OpenAI 與 Anthropic 週六聯合聲明證實，其未公開 AI 模型的測試研究人員發現了保護網際網路的部分密碼學弱點，但未說明受影響的演算法；聲明稱弱點「在底層數學中，一直存在」，不影響 NIST 後量子標準，與 Anthropic 近期格密碼論文無關，也不構成對大眾的立即威脅。兩家已通報美國政府並協調揭露內容與時程，同時限制發現的存取、強化最強模型的安全、不公布方法與確切時間線。《紐約時報》報導指 Anthropic 10 月找到橢圓曲線密碼的弱點、OpenAI 11 月大致複製，引發美國國安單位憂慮。量子科技顧問 Marin Ivezic 研判 256 位元橢圓曲線可能已在密碼學意義上被破解，並引述 Menezes 的推測，攻擊運算量可能由群大小的平方根降到立方根，P-256 強度由約 128 位元降至約 85 位元，但他也說線索不足以證實，實際展示恐需數個月。Chrome 與 Edge 已宣布 2027 年 3 月停止信任 ECDSA P-256 的 CA 金鑰，北約秘書長 Rutte 說北約「極度嚴肅」看待威脅，金融時報則稱美國企業因警告出現「恐慌與混亂」；經濟日報指台股資安概念股因此受矚目。",
+ "dive_html": "目前最確定的只有「兩家公司承認有弱點、未說是哪個」，其餘為專家推測。實務上不必賭哪個曲線先倒，而是盤點 256 位元 ECC 的使用處並備好抽換演算法的能力；比特幣、憑證簽章與 SSH 金鑰都在受關注範圍內，觀察指標是弱點細節何時公開、以及主流瀏覽器與作業系統的實際升級時程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "專家推測可能涉及 P-256、secp256k1、Curve25519（X25519、Ed25519）等質數域橢圓曲線；無 CVE；利用狀態：未說明（目前無已遭利用報告，亦無公開攻擊方法）；OpenAI 與 Anthropic 稱弱點不影響 NIST 後量子標準，且不構成對大眾的立即威脅。（ICSDA：中危、建議排程處理）"
+  },
+  {
+   "name": "處置",
+   "html": "依 ICSDA 引述專家建議：盤點 256 位元橢圓曲線的使用處、優先替換 CA 與簽章金鑰、改用 ML-DSA 等後量子簽章或以 RSA-3072、P-384 為過渡、部署混合式後量子金鑰交換、建立密碼敏捷性；以 2027 年年中為轉型時間基準。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "256位元ECC恐遭AI攻破",
+   "url": "https://www.ithome.com.tw/news/181072",
+   "time": "2026-12-08T06:22:24+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "Is 256-bit ECC broken? A running timeline with notes and commentary",
+   "url": "https://christophetd.fr/cryptopocalypse/",
+   "time": "2026-12-08T07:46:18+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "1 points",
+   "family": "christophetd.fr",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "url": "https://www.int08h.com/post/p-256-obituary/",
+   "time": "2026-12-07T21:02:00+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "342 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50794739",
+   "family": "int08h.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Help Net Security",
+   "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+   "time": "2026-12-07T20:53:58+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+   "url": "https://www.techmeme.com/261207/p61#a261207p61",
+   "time": "2026-12-08T07:50:12+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "經濟日報",
+   "title": "加密漏洞現 宏碁資訊、中華資安、昕力資7檔受矚目",
+   "url": "https://money.udn.com/money/story/5607/9926269",
+   "time": "2026-12-08T08:29:19+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "France 24",
+   "title": "What's behind growing warnings about AI and quantum risks?",
+   "url": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
+   "time": "2026-12-08T06:19:06+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+   "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+   "time": "2026-12-08T07:53:27+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Financial Times",
+   "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+   "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+   "time": "2026-12-08T00:00:14+08:00",
+   "added_at": "2026-12-08T08:51:29+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 2,
+  "media_weight": 9,
+  "community": {
+   "hn": 342,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
