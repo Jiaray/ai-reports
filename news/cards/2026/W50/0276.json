@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0276",
+ "title": "Australia Post 通報資料外洩：約 500 萬名客戶與 33.5 萬名現任及前任員工資料遭竊",
+ "line": "澳洲郵政週五偵測到攻擊，客戶姓名、地址與電郵外洩，員工另有生日與薪資資訊",
+ "born_at": "2026-12-08T20:48:08+08:00",
+ "first_reported_at": "2026-12-08T17:57:06+08:00",
+ "updated_at": "2026-12-08T20:48:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "運輸與物流"
+  ],
+  "org": [
+   "Australia Post",
+   "澳洲資訊專員辦公室"
+  ]
+ },
+ "summary_html": "總部在墨爾本的 Australia Post 在 12 月 8 日的聲明中說，公司週五（12 月 4 日）偵測到事件，攻擊者竊取約 500 萬名客戶與 33.5 萬名現任及前任員工的個人資料。客戶資料只有姓名、地址與電子郵件；員工資料另有電話、出生日期與任職資料，包括薪資與退休金基金名稱。公司強調資料不含銀行或信用卡資料，也沒有稅號、護照或駕照等身分證件，事件已受控，營運與產品服務未受影響。公司已通報澳洲資訊專員辦公室、正在調查完整範圍，並通知受影響的人，提醒騙徒可能已掌握部分個資，不要因為內容吻合就相信來訊。Reuters 同日也報導此事。",
+ "dive_html": "外洩內容以聯絡資料為主，直接盜刷風險低，但姓名、地址加郵箱足以支撐針對性的釣魚與冒用快遞通知的詐騙，員工的生日與薪資資訊則增加社交工程風險。原文只說「偵測到事件」與「已受控」，攻擊手法、入侵途徑與是否有勒索或洩露要脅都沒有交代，後續要看調查報告與澳洲主管機關的回應。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 500 萬名客戶（姓名、地址、電子郵件）、約 33.5 萬名現任與前任員工（另含電話、出生日期、任職資料，含薪資與退休金基金名稱）；銀行與信用卡資料、身分證件（稅號、護照、駕照）未外洩。"
+  },
+  {
+   "name": "處置",
+   "html": "Australia Post 稱事件已受控、營運與服務不受影響，已通報澳洲資訊專員辦公室並展開調查，通知受影響者並提醒釣魚詐騙風險，建議使用強且獨特的密碼、啟用多因素驗證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "time": "2026-12-08T17:57:06+08:00",
+   "added_at": "2026-12-08T20:48:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Australia Post says hack exposes data of 5 million customers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3Z6VVdzZ1Z1NFlYNzVjOHBfVGYzdHJVY2lHRVFEdWtqYTh2WWgwcjRCenh4NXQ0bThZcWxZUlBWc2xmRmludXd6WlZVT2QzQ1RXc01MV2toOXR1ZlNjWjk5NWhqeUZ5a1FsNHBhRk12aGw5eUo1dk9TbGxkVVh5LVh2NVFaUmRxZnpGNlZPUjVfaXJMclJ2SFRXWmZlOTNzQ3dmOWRhWm5VdmtHMVlJ?oc=5",
+   "time": "2026-12-08T19:03:57+08:00",
+   "added_at": "2026-12-08T20:48:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "微軟發布緊急緩解措施，Exchange Server Subscription Edition 受影響，永久修補尚無時程",
  "born_at": "2026-12-07T16:51:13+08:00",
  "first_reported_at": "2026-12-07T14:16:21+08:00",
- "updated_at": "2026-12-07T16:51:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-08T20:48:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -142,9 +142,30 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "time": "2026-12-08T19:35:20+08:00",
+   "added_at": "2026-12-08T20:48:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-08T20:48:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "美國網路安全暨基礎設施安全局（CISA）週一（12 月 7 日）命令聯邦機構在週四（12 月 10 日）前緩解 CVE-2026-145693。BleepingComputer 報導，微軟在週末的安全公告中說，Exchange SE 伺服器上的 Exchange 緊急緩解服務（EEMS）會自動套用緩解；無法使用 EEMS 或在隔離網路的管理員，可下載最新版 Exchange 內部部署緩解工具（EOMT），用提升權限的 Exchange 管理命令介面執行。微軟強調這是緊急緩解、不是永久修補，且無法保護以 Internet Explorer 或 Edge IE 模式存取的 OWA 工作階段，因為這些瀏覽器不支援緩解依賴的內容安全政策（CSP）。",
+   "update": "CISA 命令聯邦機構 12 月 10 日前緩解已遭利用的 Exchange 漏洞 CVE-2026-145693，微軟的緩解不含 IE 模式的 OWA",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 6,
   "regions": 4,
