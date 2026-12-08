@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0216",
+ "title": "美國務院海外付款系統 SHIFTS 兩週前遭駭下線，NBC：恐暴露情報機關掩護身分",
+ "line": "供駐外使館支付房租、學費與薪資的 SHIFTS 系統遭入侵，至今仍離線",
+ "born_at": "2026-12-08T12:44:03+08:00",
+ "first_reported_at": "2026-12-08T07:28:54+08:00",
+ "updated_at": "2026-12-08T12:44:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "美國國務院",
+   "NBC News"
+  ],
+  "keyword": [
+   "SHIFTS",
+   "聯邦網路遭駭"
+  ]
+ },
+ "summary_html": "NBC News 7 日引述兩名知情人士報導，國務院用來處理海外付款的 SHIFTS 系統約兩週前遭駭客入侵並被關閉，截至週一仍離線。各大使館用該系統支付駐外外交人員與其他員工的住房、交通、子女學費與薪資，系統停擺使國務院得另找方式支付房租與學費。NBC 報導指，取得美方帳戶清單且知道要找什麼的駭客，有可能辨識出美國情報機關使用的掩護機構，對海外行動構成風險；入侵也可能影響依賴該系統的其他聯邦機關。國務院官員對 CNBC 表示，入侵很快被發現，已立即採取必要措施保護敏感資訊，包括修補漏洞。這是近期一連串聯邦網路遭攻擊事件之一。",
+ "dive_html": "風險不在付款本身，而在帳戶與收款方名單可被拼出的關聯：若名單屬實外洩，掩護機構身分比金額更敏感。目前資訊全來自 NBC 匿名消息與官方簡短回應，入侵者身分、取得了哪些資料都未確認。後續看國務院是否公布受影響範圍，以及系統何時恢復。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國國務院的 Secure HTTP Internet File Transfer System（SHIFTS），各大使館用它處理駐外人員的住房、交通、學費與薪資付款；NBC 指可能波及依賴該系統的其他聯邦機關。入侵時間、規模與利用方式原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "系統自入侵後下線，國務院修補漏洞並尋找替代方式支付海外廠商；國務院官員說已立即採取必要措施並積極找出其他漏洞。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "美國務院付款系統遭駭　已修補漏洞並採替代措施",
+   "url": "https://www.cna.com.tw/news/aopl/202612080015.aspx",
+   "time": "2026-12-08T08:06:37+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "CNBC",
+   "title": "U.S. State Department payment system hacked, shut down: NBC",
+   "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+   "time": "2026-12-08T10:33:29+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "US State Department payment tool 'SHIFTS' breached in hack, NBC News reports",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUE9VT1AzM1RkVUV0Q0FhZ1p1YU50RDlibENyTFdid2pycVhHOHY0eExtZ1ZNTHVXSmt6Y2VTbE9JXzVrWVB4TVlXaWtPa25JclJ5RmJ2MUdfM0lwUWVtcWdOYWJRcDBObXhLcjUtR3Bad2hhWmx6OEFiMllGMnp3Y2R2QW5EeFNEX3Q0TFlxamhlWFJLd09xQ2RRSTNhSmZQM1lQNE9fNlBGQzc5TVlnMjRQMHhCSkNhc1FHaVJxWXVSX1JIOUhfQ2xWVQ?oc=5",
+   "time": "2026-12-08T07:28:54+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 8,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

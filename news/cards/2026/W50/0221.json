@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0221",
+ "title": "微軟 AD DS 提權漏洞 CVE-2026-118148 出現公開 PoC，11 月更新尚未裝的網域控制站應補",
+ "line": "CVSS 8.8，PoC 展示冒用服務帳戶 SPN，尚未證明可取得 SYSTEM 權限",
+ "born_at": "2026-12-08T12:44:03+08:00",
+ "first_reported_at": "2026-12-08T11:00:00+08:00",
+ "updated_at": "2026-12-08T12:44:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "Active Directory",
+   "CVE-2026-118148",
+   "Kerberos",
+   "PoC"
+  ]
+ },
+ "summary_html": "微軟 11 月 10 日修補的 AD DS 權限提升漏洞 CVE-2026-118148，近日在 GitHub 出現公開概念驗證程式。此漏洞源於存取控制驗證不當，CVSS 8.8，原廠說低權限帳號攻擊者可能取得 SYSTEM 權限。研究人員公開的 PoC 示範：利用電腦物件的 msDS-HostServiceAccount 屬性，把自己的電腦物件連結到其他主機使用的獨立受管理服務帳號（sMSA），再藉由變更主機名稱轉移 Kerberos 服務主體名稱（SPN），使服務票證改以攻擊者的金鑰加密，進而冒充合法服務，並可能讓原服務無法正常運作；但這份 PoC 尚未證明能取得 SYSTEM 權限。",
+ "dive_html": "修補早在一個月前，公開 PoC 的意義是降低後續研究與武器化的門檻，尚未更新的網域控制站風險上升。利用需要已有一個低權限網域帳號，所以主要威脅是入侵後的橫向移動與提權，而不是外部直接攻擊。優先序：先確認 DC 都裝了 11 月更新，再查 sMSA 與 SPN 的異常變更；PoC 與 SYSTEM 提權之間仍有落差，不要預設已能一鍵取得最高權限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows Active Directory 網域服務（AD DS），CVE-2026-118148，存取控制驗證不當造成權限提升，CVSS 8.8；利用狀態：已有 PoC（尚未證明可取得 SYSTEM）。"
+  },
+  {
+   "name": "處置",
+   "html": "安裝微軟 11 月 10 日的更新，並檢查服務帳號 SPN 是否有未授權異動。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "微軟Active Directory重大權限提升漏洞CVE-2026-118148出現公開PoC",
+   "url": "https://www.ithome.com.tw/news/181101",
+   "time": "2026-12-08T11:00:00+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0219",
+ "title": "OpenSSL 4.1.1 修補 16 個漏洞，TLS 交握記憶體耗盡與 ECH 憑證驗證缺陷較值得注意",
+ "line": "3 個 Moderate、13 個 Low，4.0、3.5、3.0 分支也有對應修補版本",
+ "born_at": "2026-12-08T12:44:03+08:00",
+ "first_reported_at": "2026-12-08T12:00:00+08:00",
+ "updated_at": "2026-12-08T12:44:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenSSL 專案"
+  ],
+  "keyword": [
+   "OpenSSL",
+   "CVE-2026-123780",
+   "CVE-2026-120665",
+   "CVE-2026-120667",
+   "ECH",
+   "QUIC"
+  ]
+ },
+ "summary_html": "OpenSSL 專案 12 月 1 日發布 4.1.1，修補 16 個漏洞，其中 3 個為 Moderate、13 個為 Low。較嚴重的 CVE-2026-123780 出在 TLS 交握期間的記憶體管理，攻擊者反覆傳送 ClientHello 可讓伺服器持續累積交握資料，最終記憶體耗盡、服務中斷。CVE-2026-120665 影響使用加密用戶端問候（ECH）的 TLS 用戶端，在特定交握重試流程中可能錯誤驗證伺服器憑證，讓能偽造 DNS 回應的攻擊者冒充目標伺服器並攔截應用程式資料。CVE-2026-120667 則是處理超過 4GB 特製憑證時的 ASN.1 堆積緩衝區溢位。其餘多涉及 QUIC 記憶體管理、加密演算法驗證與憑證處理。",
+ "dive_html": "整批沒有 High 等級，但 OpenSSL 位於幾乎所有服務的 TLS 路徑上，記憶體耗盡類漏洞對對外暴露的伺服器是最實際的風險，應優先排進修補；ECH 驗證問題只影響有啟用 ECH 的用戶端，且需能偽造 DNS，門檻較高。遊戲與後端團隊先盤點容器基底映像與靜態連結的 OpenSSL 版本，這比單看系統套件更容易漏。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "OpenSSL 多個分支（4.1、4.0、3.5、3.0）；CVE-2026-123780（TLS 交握記憶體管理，反覆傳送 ClientHello 可耗盡伺服器記憶體造成服務中斷）、CVE-2026-120665（使用 ECH 的 TLS 用戶端在交握重試時可能錯誤驗證伺服器憑證，能偽造 DNS 回應者可冒充伺服器）、CVE-2026-120667（處理超過 4GB 的特製憑證時 ASN.1 編碼出現堆積緩衝區溢位）；原文未提供 CVSS 分數；利用狀態未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 4.1.1，或使用 4.0、3.5、3.0 分支對應的修補版本，依使用分支確認。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+   "url": "https://www.ithome.com.tw/news/181106",
+   "time": "2026-12-08T12:00:00+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

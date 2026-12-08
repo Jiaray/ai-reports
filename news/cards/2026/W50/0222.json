@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0222",
+ "title": "Shadowserver：全球 332 台 Jira Data Center 暴露高風險路徑遍歷漏洞，已有利用嘗試",
+ "line": "CVE-2026-21606、21607（CVSS 4.0 皆 8.7）原廠 11 月 17 日已修補",
+ "born_at": "2026-12-08T12:44:03+08:00",
+ "first_reported_at": "2026-12-08T11:00:00+08:00",
+ "updated_at": "2026-12-08T12:44:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Atlassian",
+   "Shadowserver",
+   "加拿大網路安全中心"
+  ],
+  "keyword": [
+   "Jira Data Center",
+   "CVE-2026-21606",
+   "CVE-2026-21607",
+   "路徑遍歷"
+  ]
+ },
+ "summary_html": "Atlassian 11 月 17 日修補 Jira Software Data Center 的兩個路徑遍歷漏洞。資安監測機構 Shadowserver 12 月 6 日掃描全球網路，發現仍有 332 個帶有這兩個漏洞的 Jira Data Center 執行個體 IP 暴露在公開網路，同時在蜜罐感測器觀察到利用嘗試。加拿大網路安全中心 12 月 7 日更新公告，同樣指出觀察到針對這兩個漏洞的利用嘗試，呼籲管理者儘速升級。暴露的 IP 中美國 77 個最多，伊朗 50 個居次，其後為德國 43 個、中國 33 個；原文提醒 IP 地理位置只反映系統所在或註冊位置，不能據此推斷使用者的組織背景。",
+ "dive_html": "未經驗證即可讀檔、又已有實際利用嘗試，加上 Jira 常存放內部專案與憑證資訊，這類漏洞應視為需立即升級；數字上 332 台只是掃得到的對外暴露者，內網環境未計入。若無法即刻升級，至少先把 Jira 移出公開網路。受影響版本範圍原文只給修補版本，需對照原廠公告確認。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Jira Software Data Center，CVE-2026-21606、CVE-2026-21607（路徑遍歷，未經驗證的遠端攻擊者可讀取受保護的 Web 應用程式檔案，造成敏感資訊外洩），CVSS 4.0 皆 8.7；利用狀態：嘗試利用（Shadowserver 蜜罐與加拿大網路安全中心都觀察到）。"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 10.3.27 或 11.3.13 等修補版本。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "全球332個存在高風險漏洞的Jira Data Center執行個體暴露於公開網路",
+   "url": "https://www.ithome.com.tw/news/181097",
+   "time": "2026-12-08T11:00:00+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

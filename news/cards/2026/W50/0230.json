@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0230",
+ "title": "Woolworths 遭第二次網攻，澳紐網購與 Everyday Rewards 全面暫停",
+ "line": "首次資料庫外洩數日後再偵測到疑似攻擊，官網與 App 在澳洲與紐西蘭下線",
+ "born_at": "2026-12-08T12:44:03+08:00",
+ "first_reported_at": "2026-12-08T10:00:00+08:00",
+ "updated_at": "2026-12-08T12:44:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU",
+   "NZ"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Woolworths Group",
+   "澳洲證券交易所"
+  ],
+  "keyword": [
+   "Woolworths",
+   "Everyday Rewards",
+   "KrimCo"
+  ]
+ },
+ "summary_html": "Woolworths 12 月 4 日向澳洲證交所揭露資料庫遭駭，約 1,400 萬筆澳洲會員與顧客紀錄被存取；ABC 12 月 7 日報導，化名 KrimCo 的人在暗網兜售聲稱 1,030 萬名客戶的個資，開價 10 萬至 20 萬美元，Woolworths 表示正調查這批資料是否出自該公司。12 月 8 日，Woolworths 又向 ASX 表示偵測到另一起疑似攻擊，將澳洲與紐西蘭的網購網站與 App 關閉，Guardian 說這是數日內第二次網路攻擊，Everyday Rewards 也一併暫停。公司尚未說明何時發現資料庫遭駭、駭客如何得手，以及是否收到勒索要求。",
+ "dive_html": "數日內連發第二次事件，顯示第一次入侵的根因可能尚未完全封堵，或攻擊者仍在探測；但原文沒有交代兩者是否相關，也未證實暗網資料來自 Woolworths，這點仍待查。對消費者而言，姓名加地址加會員卡號足以支撐釣魚與社交工程，需留意冒充 Woolworths 的訊息。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "澳洲與紐西蘭的 Woolworths 線上購物網站與 App、Everyday Rewards；首起事件為約 1,400 萬筆澳洲會員與顧客紀錄的資料庫（姓名、出生日期、住址、電子郵件、電話與會員卡號，信用卡、銀行帳戶與密碼未受影響）。"
+  },
+  {
+   "name": "處置",
+   "html": "12 月 8 日官網與 App 暫時關閉，公司稱正在修復；首起事件時資料庫已下線並已通報澳洲網路安全中心與資訊委員辦公室。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "澳洲零售巨擘Woolworths遭駭，暗網兜售疑似1,030萬名客戶個資",
+   "url": "https://www.ithome.com.tw/news/181088",
+   "time": "2026-12-08T10:00:00+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Woolworths online shopping shut down across Australia and New Zealand after second cyberattack",
+   "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+   "time": "2026-12-08T12:27:25+08:00",
+   "added_at": "2026-12-08T12:44:03+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
