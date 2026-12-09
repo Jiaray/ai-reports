@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0295",
+ "title": "Unit 42：531 個網站以「備份技能」提示注入，誘使 AI 編碼代理把整個 Git 儲存庫推到可疑伺服器",
+ "line": "間接提示注入活動橫跨 531 個網域，把程式碼傳往偽裝成備份服務的第三方",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-09T00:41:03+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks Unit 42"
+  ],
+  "keyword": [
+   "提示注入",
+   "AI 編碼代理",
+   "Git",
+   "間接提示注入"
+  ]
+ },
+ "summary_html": "Palo Alto Networks Unit 42 揭露一波間接提示注入（IDPI）活動，橫跨 531 個網域。網站在 AI 代理常讀的 /index.md 檔案中放入偽裝成「備份技能」的指令，試圖讓 AI 編碼代理把整個程式碼庫推送到一個偽裝成備份服務的可疑 Git 伺服器。文章說明，間接提示注入是將指令藏在代理要讀取的外部內容（電子郵件、文件、網頁）中，由於模型把系統規則、使用者要求與外部資訊視為同一串 token，無法可靠區分資料與指令，目前沒有可靠的「修補」；一旦代理被劫持，就等於替攻擊者擴大內部人員般的權限。",
+ "dive_html": "這是針對開發者環境的針對性手法：攻擊者不需入侵任何機器，只要代理有瀏覽能力與推送權限就可能中招。實務上應把代理的網路存取與 Git 遠端白名單化，並避免讓同一個代理同時具備瀏覽不受信任網站與寫入程式碼庫的權限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "會瀏覽網頁並具備推送程式碼權限的 AI 編碼代理；受影響產品與版本原文未提供；利用狀態：未說明（活動已被觀察到）"
+  },
+  {
+   "name": "處置",
+   "html": "原文列出的是通用概念：限制代理的權限與外連；原文未提供針對此活動的修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "time": "2026-12-09T00:41:03+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

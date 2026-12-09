@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0292",
+ "title": "雀巢調查資安事件：兩個駭客組織各自宣稱入侵並公布 Entra ID 目錄樣本",
+ "line": "Emperador 索討 8,000 萬美元，The CABAL 公布近百萬筆目錄記錄",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-09T00:41:24+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CH"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "雀巢",
+   "Emperador",
+   "The CABAL",
+   "Microsoft"
+  ],
+  "keyword": [
+   "Entra ID",
+   "勒索",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "瑞士食品飲料大廠雀巢表示正在調查資安事件，已聘第三方專家評估性質與範圍，稱「目前尚未發現對營運的影響」。BleepingComputer 報導，12 月 6 日（週日）晚間，名為 Emperador 的網路犯罪集團在其勒索網站宣稱入侵雀巢，公布 218.4 KB 疑似被竊資料並索討 8,000 萬美元，聲稱竊得 51 GB、36 萬個檔案，含 Entra ID 記錄、員工證件照、付款紀錄、財務資訊、客戶個資與 SAP 工作資料。隔日另一組織 The CABAL 也宣稱入侵，公布含 987,400 筆 Entra ID 目錄記錄的 62 MB 壓縮檔；兩組織宣稱的記錄數幾乎相同（Emperador 稱 987,909 筆）。BleepingComputer 檢視兩邊樣本，確認含相符的 Entra ID 使用者記錄（帳號識別碼、姓名、電子郵件等）。",
+ "dive_html": "兩組織宣稱的記錄數與內容相符，較合理的解釋是同一份資料被兩邊取得或轉手，而非兩次獨立入侵，但原文沒有證實。雀巢尚未確認資料真偽，目錄記錄外洩的主要風險是後續針對員工的釣魚與社交工程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "雀巢的 Microsoft Entra ID 使用者目錄記錄、員工證件照、付款紀錄、財務與客戶個資、SAP 工作資料（均為駭客宣稱）"
+  },
+  {
+   "name": "處置",
+   "html": "雀巢已聘外部資安專家調查；尚未說明對使用者的處置建議"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "time": "2026-12-09T00:41:24+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

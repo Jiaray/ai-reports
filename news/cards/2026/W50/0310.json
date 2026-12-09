@@ -1,0 +1,172 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0310",
+ "title": "Google 推出 Nano Banana 3：可拆圖層、直出透明背景與 SVG，Gemini 與 Flow 同步上線",
+ "line": "Google 12 月 8 日發布新一代圖像模型，主打非破壞式編輯與圖層分離",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-09T01:00:00+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Google DeepMind"
+  ],
+  "keyword": [
+   "Nano Banana 3",
+   "圖像生成",
+   "Gemini"
+  ]
+ },
+ "summary_html": "Google 12 月 8 日（週二）發布圖像生成模型 Nano Banana 3，瞄準專業影像編輯。TechCrunch 報導，模型更擅長區分畫面中的物件，可用點選、手繪或文字提示選取並修改，改變物件顏色與字型而不影響其他區域；能把圖片拆成多個圖層、輸出透明背景、把主體拆成圖示與貼紙，並可匯出 SVG 以編輯或改寫文字，陰影會隨物件形狀與位置動態調整。所有生成圖像都帶 SynthID 浮水印。模型已用於 Gemini 應用、Google 搜尋、Google Antigravity 與 Gemini Notebook；Ultra 與 Pro 訂閱者可在 Google Pics、Docs、Slides 使用，並進入 Flow，也透過 Gemini API／Google AI Studio 提供給 Adobe、Figma、Comfy、Unreal Engine 等工具。AIHOT 整理的各平台公告顯示，Flow 支援最多 14 張參考圖與 1K／2K 生成後放大至 8K，Gemini 提供最高 2K 解析度；Krea、fal 也同日上線。Higgsfield Arena 圖像榜上，Nano Banana 3 以 1067 分（±16）與 Seedream 5.5 並列第一，勝率 57.4%，作者說排名仍可能變動。一位公眾號作者實測認為其「長板極長、偏科」：圖層拆分、透明 PNG、HEX 色號與 SVG 直出很強，但出圖品質幾乎沒有提升，並稱基模仍是 Gemini 3.6 Flash；API 8K 超分一次約 0.34 美元。",
+ "dive_html": "重點從「畫得更好」轉向「可編輯的輸出」：圖層、透明通道與 SVG 直接對準設計師與前端、遊戲素材的工作流，也讓 Adobe、Figma 等工具成為通路而非對手。實測者指出品質提升有限，加上榜單只有並列第一，優勢主要在編輯控制，而非畫質。要觀察的是 API 價格與圖層拆分在複雜場景的穩定度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "time": "2026-12-09T01:00:00+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "实测Nano Banana 3：长板极长的偏科生图模型",
+   "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws",
+   "time": "2026-12-09T08:04:49+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Google DeepMind 的 Nano Banana 3 上线 Krea 平台",
+   "url": "https://aihot.news/items/er50u20aghqjdln8tb5i4j1qc",
+   "time": "2026-12-09T06:30:03+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Nano Banana 3 开始在 Google Pics 推出",
+   "url": "https://aihot.news/items/sr8negro0jb9ce56he6n94fst",
+   "time": "2026-12-09T05:07:07+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+   "url": "https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45",
+   "time": "2026-12-09T04:29:45+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Nano Banana 3 上线 fal 平台",
+   "url": "https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv",
+   "time": "2026-12-09T02:22:38+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+   "url": "https://aihot.news/items/a9y3925nvbzocnk917rl8wrew",
+   "time": "2026-12-09T01:50:29+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+   "url": "https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c",
+   "time": "2026-12-09T01:48:24+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+   "url": "https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u",
+   "time": "2026-12-09T01:00:00+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

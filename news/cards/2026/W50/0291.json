@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0291",
+ "title": "農機大廠 AGCO 精準農業事業 PTx 遭網攻，生產受影響、部分訂單延遲",
+ "line": "AGCO 向美國證管會申報，PTx 系統自 11 月 15 日遭未授權存取",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-08T23:45:00+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "機械與工業製造"
+  ],
+  "org": [
+   "AGCO",
+   "PTx",
+   "美國證券交易委員會"
+  ],
+  "keyword": [
+   "AGCO",
+   "PTx",
+   "精準農業"
+  ]
+ },
+ "summary_html": "農機製造商 AGCO（旗下有 Fendt、Massey Ferguson、Valtra 與 PTx 品牌）向美國證券交易委員會（SEC）申報，11 月 15 日偵測到第三方未經授權存取 PTx 的部分業務與製造系統，並立即啟動事件應變。申報稱部分 PTx 設施暫時無法運作、某些 PTx 訂單的履行受影響；初步調查沒有證據顯示市面上 PTx 產品的品質或安全受影響，公司相信威脅已被控制在 PTx 內，未發現企業環境更廣泛遭入侵。PTx 提供 GPS 導航與自動轉向、自主播種、噴灑與施肥、田間監測與雲端農場管理。The Record 指 PTx 平台何時恢復尚不明確。",
+ "dive_html": "事件從發現到申報歷時近三週，營運影響已達訂單層級，說明製造業的勒索或入侵事件常先影響出貨再談資料。目前原文沒有交代攻擊者身分、是否為勒索或是否有資料外洩，後續申報若更新財務影響，才能判斷規模。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "AGCO 精準農業科技事業 PTx 的業務與製造系統；部分 PTx 設施暫停運作，訂單履行受影響；AGCO 年營收逾 100 億美元、約 22,000 名員工"
+  },
+  {
+   "name": "處置",
+   "html": "AGCO 啟動事件應變與營運持續程序，已通報執法機關與保險公司並請外部顧問調查；復原時程未定"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "time": "2026-12-09T05:55:55+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "time": "2026-12-08T23:45:00+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

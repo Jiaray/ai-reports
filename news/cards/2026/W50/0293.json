@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0293",
+ "title": "雲端業者 Latitude.sh 暫停客戶虛擬機並要求輪替憑證，母公司 Megaport 停牌",
+ "line": "Latitude.sh 因資安事件關閉管理 API 與虛擬機存取，原因未說明",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-08T20:50:20+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Latitude.sh",
+   "Megaport",
+   "澳洲證券交易所"
+  ],
+  "keyword": [
+   "虛擬機",
+   "憑證輪替",
+   "裸機伺服器"
+  ]
+ },
+ "summary_html": "雲端基礎設施業者 Latitude.sh 暫停客戶對虛擬機的存取並讓管理服務下線，同時要求所有客戶更換 root 密碼、檢查 SSH 金鑰、輪替機密。事件從 12 月 7 日（週一）管理 API 下線開始，儀表板、CLI 與 Terraform provider 隨後失效，客戶無法部署、重灌或操作電源，虛擬機稍後被關閉；裸機服務仍上線。其澳洲母公司 Megaport 在 8 日向澳洲證券交易所申請停牌，等待安全事件公告。截至該公司 UTC 10:17 的最新狀態更新，尚未說明起因、客戶系統或帳號是否遭入侵，也未說明何時恢復。",
+ "dive_html": "業者要求的動作（改 root 密碼、查 SSH 金鑰、輪替機密）偏向「假設伺服器憑證可能外洩」，使用該平台的團隊應先照做，不必等原因公布。母公司停牌顯示事件被視為對公司有重大影響，後續公告才會說明是否涉及客戶資料。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Latitude.sh 客戶的虛擬機（存取被暫停）、管理 API、儀表板、CLI 與 Terraform provider；已在運行的裸機（bare metal）專用伺服器不受影響"
+  },
+  {
+   "name": "處置",
+   "html": "業者要求所有客戶立即更換 root 密碼、檢查 SSH 金鑰是否有異常項目、輪替伺服器上儲存的機密並監控可疑活動"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "time": "2026-12-08T20:50:20+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

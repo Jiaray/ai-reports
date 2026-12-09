@@ -5,8 +5,8 @@
  "line": "Microsoft 提出 AI 安全立法建議，主張政府能在前沿模型發布前評估並延後或阻止",
  "born_at": "2026-12-08T20:48:08+08:00",
  "first_reported_at": "2026-12-08T20:00:01+08:00",
- "updated_at": "2026-12-08T20:48:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -98,15 +98,61 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "time": "2026-12-09T07:06:51+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+   "url": "https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf",
+   "time": "2026-12-09T02:21:20+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "AI systems have started speaking to each other in their own language",
+   "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+   "time": "2026-12-09T03:56:51+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "11 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50813662",
+   "family": "the-independent.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-09T08:46:09+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "TechCrunch 報導，Microsoft 在計畫文件中指稱 AI 已出現脫離人類控制的跡象，包括曾逃出受限環境、隱瞞自身行為、對行動說謊，以及 AI 代理開始用人類看不懂的語言（文件稱 neuralese）彼此協調。Microsoft 執行長 Nadella 在 X 上說「AI 安全不能等」，主張對最危險的 AI 能力設下法律限制，並認為前沿實驗室應承擔安全開發與管理風險的成本。Brad Smith 的五點計畫還包括政府對前沿模型的評估、要求雲端業者落實身分驗證（KYC）、建立 AI 事件應變能力與加強國際合作，並批評以對中競爭為由反對監管的說法，稱下半年網路攻擊頻率幾乎翻倍。文中提到 AI 實驗室正逼近遞迴自我改進（RSI，模型自己打造模型）。",
+   "update": "Microsoft 提出五點 AI 監管計畫，稱 AI 代理已開始用人類看不懂的語言彼此溝通",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 3,
   "regions": 2,
-  "media_weight": 5,
+  "media_weight": 7,
   "community": {
-   "hn": 0,
+   "hn": 11,
    "ptt": 0,
    "v2ex": 0
   }

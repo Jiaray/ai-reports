@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0296",
+ "title": "Jamf：偽裝 TradingView 的 macOS 木馬 LawfulRAT 可在隱形虛擬螢幕操控已登入的瀏覽器",
+ "line": "Rust 寫的 macOS 木馬能竊取憑證與開發者密鑰，目前尚未觀察到實際操作",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-09T06:23:11+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Jamf Threat Labs"
+  ],
+  "keyword": [
+   "LawfulRAT",
+   "macOS 木馬",
+   "TradingView",
+   "Gatekeeper"
+  ]
+ },
+ "summary_html": "Jamf Threat Labs 揭露 macOS 遠端存取木馬 LawfulRAT，偽裝成交易圖表平台 TradingView 的安裝程式；因缺少 Apple 開發者 ID 與公證，Gatekeeper 會先擋下，受害者必須在系統設定中手動按「仍要打開」才會執行。樣本以 Rust 撰寫，可在隱形虛擬顯示器上遠端操控 Chromium 系瀏覽器、把 Cookie 注入使用者設定檔的複製版本，並可竊取憑證、加密貨幣錢包與開發者及雲端密鑰。持久化有三種方式：啟動代理程式、使用者 shell 設定檔項目與全域 Git hooks；另有第二個啟動代理每五分鐘執行修復腳本（Jamf 發現腳本有錯誤）。通訊經 WebSocket 並透過 Cloudflare 轉送。Jamf 在新上傳至 VirusTotal 的樣本中發現，當時防毒引擎尚未偵測，散布網頁也未找回；其竊取目標與 MacSync、AmnesiaStealer 家族重疊，但被視為獨立家族，未歸因給任何組織。研究人員強調功能清單來自程式碼而非觀察到的活動。",
+ "dive_html": "風險集中在「使用者自己放行」這一步，Gatekeeper 已經是第一道防線；對開發團隊的特殊風險是 Git hooks 持久化，這會讓惡意指令在每次 git 操作時執行，值得納入端點檢查項目。因為尚無實際受害案例，現階段優先做的是檢查與使用者教育，而非緊急處置。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "macOS 使用者，尤其是交易與加密貨幣、開發者；ICSDA 標示中危；功能清單來自程式碼分析，受害規模未知；利用狀態：僅揭露（未見操作者下指令）"
+  },
+  {
+   "name": "處置",
+   "html": "只從官方網站或 Mac App Store 安裝；遇到要求手動按「仍要打開」的安裝程式先查證；檢查 shell 設定檔、LaunchAgents 與全域 Git hooks 是否有不明項目；懷疑感染則撤銷工作階段並輪替雲端與開發憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "假TradingView藏鬼影瀏覽器",
+   "url": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+   "time": "2026-12-09T06:23:11+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

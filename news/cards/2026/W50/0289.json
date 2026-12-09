@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0289",
+ "title": "Anthropic 禁止用 Claude 研究破解主流加密演算法，連資安認證計畫成員也適用",
+ "line": "Anthropic 12 月 8 日新增使用限制，Claude 不得用於尋找破解廣泛使用密碼學的新方法",
+ "born_at": "2026-12-09T08:46:09+08:00",
+ "first_reported_at": "2026-12-09T03:08:47+08:00",
+ "updated_at": "2026-12-09T08:46:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI",
+   "美國國家安全局"
+  ],
+  "keyword": [
+   "密碼學",
+   "橢圓曲線",
+   "後量子密碼",
+   "Claude"
+  ]
+ },
+ "summary_html": "Anthropic 12 月 8 日（週二）更新使用政策並加上防護，禁止使用者用 Claude 研究破解廣泛使用的密碼學：涵蓋對現行標準演算法的攻擊、其後量子替代方案，以及安全通訊協定的設計。TechCrunch 與 BleepingComputer 都報導，新防護已在 Mythos 5.2、Opus 5.5 與 Fable 5.2 啟用，適用所有用戶，連 Anthropic 的 Cyber Verification Program（經驗證的資安專業人員，原本可較寬鬆使用模型）成員也不例外。Anthropic 承認可能誤擋「部分未違規」的工作，例如與密碼學重疊的數學研究，並說會持續降低誤擋；不是以破解廣用演算法為目的的加密相關工作不受限。這項改變緊接在一連串事件之後：美國國家安全局（NSA）12 月 2 日發出模糊警告，呼籲企業改用後量子密碼；12 月 5 日 Anthropic 與 OpenAI 聯合聲明說明其模型的密碼學研究曾讓聯邦機構警覺；《紐約時報》週二報導兩家公司都發現橢圓曲線密碼學相關弱點。TechCrunch 另有分析文指出，外界對網路加密「已被破解」的恐慌源於訊息混亂與資訊真空，實際威脅更細緻、也離現實較遠。",
+ "dive_html": "這是模型廠商首次把「不得用來破解密碼學」寫成連認證研究者都適用的硬性規則，顯示業者把加密研究視為接近生物、化武等級的雙重用途風險，也是對 NSA 施壓的回應。代價是正當的密碼學與數學研究者可能被誤擋，Hacker News 上已有「限制研究反而有害」的批評。接下來可看 OpenAI 是否跟進、其他實驗室是否採同樣範圍，以及 NIST 後量子遷移時程是否因此提前。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "time": "2026-12-09T06:56:57+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "time": "2026-12-09T03:45:07+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic bans cryptography research using Claude",
+   "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+   "time": "2026-12-09T04:59:19+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "27 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50814500",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "time": "2026-12-09T03:08:47+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "23 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50812926",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "time": "2026-12-09T03:57:30+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "163 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50813672",
+   "family": "web.eecs.umich.edu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+   "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+   "time": "2026-12-09T05:20:00+08:00",
+   "added_at": "2026-12-09T08:46:09+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 1,
+  "media_weight": 5,
+  "community": {
+   "hn": 163,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

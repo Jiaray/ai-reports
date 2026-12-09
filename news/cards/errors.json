@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 79,
+ "next_id": 80,
  "items": [
   {
    "id": "E1",
@@ -1254,6 +1254,20 @@
    "resolved_at": "2026-12-08T20:49:10+08:00",
    "resolved_by": "model",
    "resolution": "同一起雀巢資安事件與 Emperador 勒索消息，原卡 W50-0239 已涵蓋，後開卡重複"
+  },
+  {
+   "id": "E79",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0316",
+    "2026-W50-0179"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.43；相同的機構人物：Kalshi、美國最高法院）",
+   "proposed": {},
+   "found_at": "2026-12-09T08:46:09+08:00",
+   "resolved_at": null
   }
  ]
 }
