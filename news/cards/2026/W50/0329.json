@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0329",
+ "title": "Red Hat 揭露 OpenShift 權限提升漏洞 CVE-2026-133354，CVSS 9.9",
+ "line": "OLM 自動聚合角色權限的機制設定錯誤，可能讓命名空間編輯者升到叢集管理員",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T12:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Red Hat"
+  ],
+  "keyword": [
+   "OpenShift",
+   "CVE-2026-133354",
+   "Operator Lifecycle Manager"
+  ]
+ },
+ "summary_html": "Red Hat 12 月 8 日揭露 OpenShift 容器平台權限提升漏洞 CVE-2026-133354，CVSS 3.1 評分 9.9，影響 OpenShift Container Platform 4 與 5。問題出在負責管理 Operator 生命週期的元件 Operator Lifecycle Manager（OLM）：它自動聚合 Operator 自訂資源權限時未適當限制，使擁有命名空間層級 edit 或 admin 權限的使用者，也能建立原本無權操作的特定 Operator 自訂資源，進而佈建高權限資源；在特定 Operator 設定下，攻擊者甚至可能提升到叢集管理員（cluster-admin）。Red Hat 規畫 OpenShift 5.1 起預設停用 OLM 角色權限自動聚合，並以 API 允許清單保留必要例外。",
+ "dive_html": "利用需要先具備命名空間的 edit 或 admin 帳號，對多租戶叢集與讓開發者自助部署的平台風險較高，單一租戶環境相對低。5.1 尚未推出，現有版本只能靠手動調整 OLMConfig，原文也沒有說明是否已有利用，應先盤點誰握有這些權限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "OpenShift Container Platform 4 與 5；CVE-2026-133354，CVSS 3.1 為 9.9；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "依 Red Hat 指引重新設定 OLMConfig，停用不必要的權限聚合；5.1 起預設停用"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Red Hat揭露OpenShift重大權限提升漏洞",
+   "url": "https://www.ithome.com.tw/news/181154",
+   "time": "2026-12-09T12:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

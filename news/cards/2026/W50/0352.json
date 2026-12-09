@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0352",
+ "title": "Code-Any-Shape：單張圖片一次前向生成 3D 程式，成本約為代理式方法的 1/200",
+ "line": "新視覺語言模型直接輸出可編輯的參數化 3D 程式，不必反覆渲染比對",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "3D 程式生成",
+   "GeoFunc",
+   "CAS-600K"
+  ]
+ },
+ "summary_html": "這篇論文指出，多數 3D 形狀以網格等稠密格式表示，難以編輯；以程式表達則是由參數化操作組成的結構化、可編輯形式，但現有圖像轉程式方法不是侷限於機械 CAD 模型，就是依賴迭代的渲染比對代理，推論成本高。研究團隊提出 Code-Any-Shape，一個單次前向傳遞就能生成與圖像對齊的 3D 程式的視覺語言模型。他們設計通用幾何語言 GeoFunc，建構含 617K 筆圖像—3D—程式三元組、涵蓋 19.8K 類別與五個領域的語料 CAS-600K，以及評測集 CAS-Bench，並以監督微調加上以執行結果為依據的階層式獎勵強化學習訓練。論文稱幾何準確度超越前沿閉源模型，與代理式方法相當但成本約低 200 倍，並在 CAS-Bench 與三個外部基準達到最佳成績。",
+ "dive_html": "把 3D 輸出從網格改成程式，好處是結果可編輯、可參數化，對遊戲與工業設計的資產流程比一次性網格更實用。成本降 200 倍的比較對象是代理式方法，真正落地仍取決於 GeoFunc 能涵蓋多少複雜形狀，摘要未提供各領域的細項成績。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+   "url": "https://huggingface.co/papers/2612.11712",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "+30",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

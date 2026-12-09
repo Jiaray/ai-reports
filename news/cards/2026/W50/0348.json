@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0348",
+ "title": "Cocos Creator 3.8.8 論壇技術分享：用 RenderTexture 盖印做出水彩疊色畫筆與透明橡皮擦",
+ "line": "開發者公開 2D 塗鴉畫板作法，含相機分層、顆粒遮罩與撤銷快照的記憶體估算",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T10:58:05+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "RenderTexture",
+   "橡皮擦",
+   "水彩筆刷"
+  ]
+ },
+ "summary_html": "論壇帖（發文者 ID 1111072，適用 Cocos Creator 3.8.8）分享 2D 塗鴉畫板的實作，截至素材抓取時 0 則回覆、103 次瀏覽，沒有官方回應。做法是把每條筆跡拆成一串小的筆尖 Sprite，由一台正交相機「盖印」到透明的 RenderTexture；同一套流程可以畫鉛筆、水彩與彩虹，也可換上橡皮擦材質來擦除。實作要點：一、主相機顯示底圖與筆跡 Sprite，筆尖節點放在獨立 Layer、由畫筆相機單獨渲染，相機的 targetTexture 指向 RenderTexture，首幀清成透明後改為不清除，之後持續疊印。二、盖印佇列在 update() 每幀最多取 256 枚，須在 Director.EVENT_AFTER_DRAW 回收節點，太早回收會漏畫，留到下一幀會重複盖印，水彩尤其會出現顏色自己變深。三、水彩用兩張紋理，筆尖形狀決定可著色像素，顆粒遮罩決定透明度，第二遍來回畫時半透明像素混合，重疊處加深。四、橡皮擦採 Porter–Duff destination-out 混合（來源因子 ZERO、目標因子 ONE_MINUS_SRC_ALPHA），並單獨做成材質；普通筆尖寫入紋理時 RGB 已乘過來源 Alpha，顯示時須用 ONE 與 ONE_MINUS_SRC_ALPHA，否則半透明邊緣會發暗。五、撤銷與重做按筆保存 RGBA 快照，以 readPixels() 讀回、Texture2D.uploadData() 還原；942 × 562 畫布每張快照約 2 MiB，20 張約 40 MiB，作者建議擴大畫布前先在目標設備量測讀回耗時與歷史記憶體。",
+ "dive_html": "這套做法只用 3.8 的公開 API（RenderTexture、相機 Layer 與自訂材質），不需引擎修改，對要做畫板或塗鴉類小遊戲的團隊可直接參考。需注意的是快照記憶體隨畫布面積與步數線性成長，小遊戲平台的記憶體上限比桌面嚴格，量測應在實機進行；此帖是單人分享，效能數字未附比較。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【技术分享】Cocos Creator 3.8.8 实现纹理画笔、水彩叠色和透明橡皮擦",
+   "url": "https://forum.cocos.org/t/topic/178383",
+   "time": "2026-12-09T10:58:15+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "103 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Cocos 中文社區",
+   "title": "【技术分享】Cocos Creator 3.8.8 实现纹理画笔、水彩叠色和橡皮擦",
+   "url": "https://forum.cocos.org/t/topic/178382",
+   "time": "2026-12-09T10:58:05+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "71 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

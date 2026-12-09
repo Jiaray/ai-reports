@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0330",
+ "title": "Adobe 12 月更新修補 116 個漏洞，ColdFusion XXE 漏洞 CVSS 滿分 10",
+ "line": "ColdFusion、AEM 與 Dreamweaver 的修補順序被評為等級 2",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T12:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Adobe"
+  ],
+  "keyword": [
+   "ColdFusion",
+   "CVE-2026-130526",
+   "XXE"
+  ]
+ },
+ "summary_html": "Adobe 12 月 8 日發布本月上半的例行更新，為 10 款應用系統修補共 116 個漏洞，並將 ColdFusion、Adobe Experience Manager（AEM）與 Dreamweaver 的修補順序評為等級 2（priority 2），呼籲用戶優先安排。最嚴重的是 ColdFusion 的 CVE-2026-130526，肇因是未妥善限制 XML 外部實體參照（XXE），攻擊者可能在目前使用者的執行環境中執行任意程式碼，不需要使用者互動，CVSS 評分為 10 分。",
+ "dive_html": "ColdFusion 常見於企業的舊系統與對外網站，XXE 加上免互動的程式碼執行讓攻擊面偏大，即使原文未提及已遭利用，仍宜與其他優先級高的修補一起排期。素材沒寫明確的受影響與修補版本，需對照 Adobe 公告。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Adobe ColdFusion（受影響版本原文未提供）；CVE-2026-130526，CVSS 10；另有 AEM、Dreamweaver 修補順序為等級 2；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "依 Adobe 公告安裝 12 月更新；修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Adobe修補ColdFusion滿分漏洞",
+   "url": "https://www.ithome.com.tw/news/181143",
+   "time": "2026-12-09T12:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

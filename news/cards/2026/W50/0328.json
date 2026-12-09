@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0328",
+ "title": "Chrome 159 穩定版修補 273 個漏洞，6 個屬重大風險",
+ "line": "Windows、macOS 版請更新到 159.0.8154.58／.59，Linux 與 Android 為 159.0.8154.58",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T12:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Chrome 159",
+   "瀏覽器更新"
+  ]
+ },
+ "summary_html": "Google 12 月 8 日推出 Chrome 穩定版 159，總共修補 273 個漏洞，其中 6 個為重大風險、100 個高風險、100 個中度風險，其餘 67 個為低風險。Windows 與 macOS 用戶應更新為 159.0.8154.58 或 159.0.8154.59，Linux 與 Android 用戶應更新為 159.0.8154.58。依漏洞類型統計，記憶體釋放後再存取使用（Use After Free）最多，有 64 個；不正確授權與缺乏授權分別有 41 個、23 個；未初始化資源 21 個，記憶體緩衝區溢位 15 個。",
+ "dive_html": "一次修補數百個漏洞已是 Chrome 大版本的常態，單看總數不足以判斷急迫性；原文沒有說明是否已有漏洞遭利用，團隊應以更新到修補版本為主，並留意企業環境中內嵌 Chromium 的應用是否同步升級。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Chrome 159 以前的版本；漏洞 273 個（重大 6、高 100、中 100、低 67）；CVE 編號與 CVSS 原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 159.0.8154.58／.59（Windows、macOS）或 159.0.8154.58（Linux、Android）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Google發布Chrome 159，修補273個漏洞",
+   "url": "https://www.ithome.com.tw/news/181153",
+   "time": "2026-12-09T12:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

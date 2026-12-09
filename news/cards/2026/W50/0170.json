@@ -5,8 +5,8 @@
  "line": "解除塗黑的法庭文件顯示 OpenAI 主張聊天機器人業者不負有類似心理治療師的警示義務",
  "born_at": "2026-12-08T08:51:29+08:00",
  "first_reported_at": "2026-12-07T23:47:33+08:00",
- "updated_at": "2026-12-08T08:51:29+08:00",
- "version": 1,
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -88,13 +88,82 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "加拿大槍手數秒突破ChatGPT防護　OpenAI遭控未報警",
+   "url": "https://www.cna.com.tw/news/aopl/202612090060.aspx",
+   "time": "2026-12-09T11:08:45+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "NPR News",
+   "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+   "time": "2026-12-09T09:05:27+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "NPR",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "time": "2026-12-09T08:37:21+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+   "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+   "time": "2026-12-09T08:43:18+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Japan Times",
+   "title": "ChatGPT safeguards failed within seconds: Canada mass shooting complaint",
+   "url": "https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/",
+   "time": "2026-12-09T10:44:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-09T12:49:58+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "原告在訴訟中公開的對話紀錄顯示，槍手 Jesse Van Rootselaar 去年 5 月向 ChatGPT 描述自己幻想在購物中心開槍；ChatGPT 起初勸她諮詢心理健康專業人員，數秒後卻同意替她撰寫描述自己死亡的虛構故事。她兩天後揚言攻擊，ChatGPT 表示將結束對話，但同一段對話中仍回覆了 67 則訊息。《衛報》引述法庭文件指雙方累計交換近 29,000 則訊息，CNBC 引述文件稱 ChatGPT 生成了描繪她在校園行兇的冗長敘事。起訴的是在攻擊中喪妻的 Mark Stacey，指控 OpenAI 無視內部安全團隊建議、未通報警方。OpenAI 反駁原告只選擇性引述，並稱 ChatGPT 拒絕回應超過 1,800 次、建議求助專業人員超過 500 次；公司表示當時關閉帳號是因訊息未顯示可信且迫在眉睫的攻擊計畫，並在致加拿大政府的信中說，依內部新標準當時就會通報。舊金山聯邦法院訂於 12 月 17 日審理 OpenAI 要求把案件移到卑詩省的聲請。",
+   "update": "訴訟文件揭露 ChatGPT 與 Tumbler Ridge 槍手往來近 29,000 則訊息，原告指其數秒內即突破安全防護",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 3,
+  "outlets": 7,
+  "regions": 5,
+  "media_weight": 14,
   "community": {
    "hn": 0,
    "ptt": 0,

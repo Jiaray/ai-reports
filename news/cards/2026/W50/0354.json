@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0354",
+ "title": "HarnessTax 研究：同一模型換編碼代理框架，成功率差不多，成本最多差 2.1 倍",
+ "line": "論文比較 Claude Code、Codex、Pi 三種框架，稱額外成本主要來自重複送出的系統提示與工具定義",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "編碼代理",
+   "Claude Code",
+   "Codex",
+   "Terminal-Bench"
+  ]
+ },
+ "summary_html": "論文首度系統化研究正式編碼代理框架（harness）及其組件如何影響成本與成功率。研究在 Claude Code、Codex、Pi 三種框架上評測八個模型，涵蓋 SWE-bench Lite、Terminal-Bench 2.0 與 4.0、Terminal-Bench Science 0.1。結果顯示固定模型時，框架對成功率影響不大，對成本影響卻大得多，作者稱之為「框架稅」：以 Claude Fable 5 跑 Terminal-Bench 4.0，Claude Code 的成本是 Pi 的 2.1 倍，成功率卻沒有統計上可偵測的差距；只有四個工具的 Pi 在每個基準都落在成本與成功率的帕雷托前緣。模型在非自家框架下表現也有競爭力，且常常更便宜。多出的成本大部分來自每次呼叫都重送的系統提示、工具定義與累積脈絡，包含模型從不呼叫的工具。逐一修改五個組件的實驗顯示，在 Codex 啟用子代理使 Terminal-Bench 2.0 成本增加 3.0 倍，成功率沒有提升。",
+ "dive_html": "對正在選編碼代理工具的團隊，這份數據的意義是：成功率差距主要看模型，框架選擇該用成本衡量，精簡工具集與壓縮脈絡是可操作的省錢方向。結論來自四個基準與三個框架，且作者本身並未宣稱能涵蓋所有使用情境，子代理是否值得開仍要看任務類型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+   "url": "https://huggingface.co/papers/2612.05657",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "+0",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

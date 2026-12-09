@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0353",
+ "title": "Sophon-Realtime v2 讓語音模型「邊說邊想」：Big Bench Audio 由 52.7% 升到 97.6%",
+ "line": "單一 27B 模型分飾主播與幕後製作人，答案要等推理支持才說出口",
+ "born_at": "2026-12-09T12:49:58+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-09T12:49:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "全雙工語音模型",
+   "Big Bench Audio",
+   "Sophon-Realtime"
+  ]
+ },
+ "summary_html": "語音助理必須在一秒內開口，但困難問題需要數秒推理。研究團隊在單一全雙工音訊語言模型內建分工：以「主播」逐子句說話維持節奏，同時以「製作人」角色根據使用者語音私下推理。核心是承諾策略：主播可以自由說話，但在製作人的推理支持前不得說出結論或數字。論文報告，在相同權重與 1,000 題 Big Bench Audio 上，僅此策略就讓口說答案準確率由 83.1% 升到 97.6%，撤回率由 11.6% 降到 2.2%，代價是首個聲音多 0.34 秒延遲；相較直接回答，整體結構使 Big Bench Audio 由 52.7% 升至 97.6%，VoiceBench BBH 由 68.0 升到 88.5，MMSU 由 59.2 升到 82.3，並比先想再說早 4.4 秒開口。釋出的 29B 系統以實際說出的音訊評判得 97.1%，論文稱高於公開排行榜上所有 OpenAI 即時模型；權重、程式碼與評測腳本以 Apache-2.0 釋出。",
+ "dive_html": "這種設計把語音互動中最難處理的「說出口就收不回」問題，轉成何時可以承諾答案的策略，是對延遲與正確率取捨的具體解法。不過分數來自論文自己的評測設定，且與 OpenAI 即時模型的比較只針對公開排行榜，實際對話場景的表現仍待獨立驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "url": "https://huggingface.co/papers/2612.12517",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-09T12:49:58+08:00",
+   "heat_raw": "+23",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
