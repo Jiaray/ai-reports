@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0386",
+ "title": "微軟修補 classic ASP.NET 評分 9.8 漏洞 NemesIIS（CVE-2026-142748），一個 HTTP 請求即可免登入 RCE",
+ "line": "Searchlight Cyber 與 OpenAI 模型發現的漏洞已公開完整技術細節與可用利用程式",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T14:42:54+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "Searchlight Cyber",
+   "OpenAI",
+   "Akamai",
+   "Corelight"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "ASP.NET",
+   "IIS",
+   ".NET Framework"
+  ]
+ },
+ "summary_html": "微軟在 12 月 8 日的月度更新修補 classic ASP.NET 的 CVE-2026-142748，外號 NemesIIS，評分 9.8。漏洞由 Searchlight Cyber 的一名研究人員與 OpenAI 模型合作發現，兩家公司於上週三（修補前六天）一同通報。依微軟說法，請求 URL 路徑中特製的字元可潛入 ASP.NET 在處理請求時產生並編譯的原始碼，讓伺服器執行攻擊者提供的程式碼；Akamai 指出該程式碼以 IIS 工作行程的權限執行。研究人員在預設網站未改動、只啟用 IIS 與 ASP.NET 的全新 Windows 安裝上示範，指其「單一 HTTP 請求即可利用」，並已發布完整技術細節與可用的利用程式。Corelight 描述其攻擊鏈結合路徑遍歷、無 Cookie 工作階段 URL 改寫與 VB.NET 編譯注入，並指 .NET Framework 4.6.2 起的路徑正規化變更可阻擋其中遍歷步驟。",
+ "dive_html": "公開 PoC 加上預設設定即可利用，使這類漏洞通常在數天內出現掃描與濫用；仍運行 .NET Framework 版 ASP.NET 的內部系統與老舊網站應優先盤點。細節上有出入：微軟列出的受影響版本含 4.6.2 以上，Corelight 卻說 4.6.2 的路徑正規化可阻擋遍歷步驟，建議以微軟公告的受影響組合為準。與同日修補的 IIS2Bleed 一併盤點 IIS 主機，可以一次完成。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": ".NET Framework 3.5 與 4.6.2 至 4.8.1（Windows Server 2016 至 2025 及多個 Windows 10、11 版本組合）上啟用 ASP.NET 的 IIS 伺服器，使用 classic ASP.NET 的第三方應用也可能受影響；ASP.NET Core 與 .NET 5 以上不受影響；CVE-2026-142748；CVSS 9.8；利用狀態：已有 PoC（研究人員已公開技術細節與可用利用程式）。"
+  },
+  {
+   "name": "處置",
+   "html": "安裝微軟 12 月 8 日的月度安全更新；原文未提供其他緩解措施。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "time": "2026-12-09T14:42:54+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

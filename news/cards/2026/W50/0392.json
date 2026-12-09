@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0392",
+ "title": "Google 開源 Rust 形式化驗證工具 Anneal，以 Lean 4 證明 unsafe 程式碼的記憶體安全，處於 Alpha 階段",
+ "line": "工具需要程式、形式規格與證明三項輸入，產出可人工審查的報告；HN 討論逾 250 分",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T11:30:24+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Anneal",
+   "Rust",
+   "Lean 4",
+   "形式化驗證",
+   "unsafe",
+   "未定義行為"
+  ]
+ },
+ "summary_html": "Google 在 12 月 8 日將形式化驗證工具 Anneal 開源（GitHub 上的 google/anneal，IT 之家稱「悄悄」開源），借助 Lean 4 定理證明器驗證 Rust 程式中 unsafe 程式碼的正確性，重點檢查記憶體安全與未定義行為（UB），也支援驗證開發者自行定義的邏輯約束。Anneal 需要三項輸入：待驗證的 Rust 程式、描述預期行為的形式規格，以及證明程式符合規格的數學證明；工具把 Rust 編譯器的中間表示（MIR）轉成 Lean 4 可處理的形式，再由 Lean 4 的小型證明內核檢查證明，並產出可人工審查的報告，列出已被證明、仍依賴假設與尚未驗證的部分。Google 強調，尋找證明的過程可交給 AI 代理與自動化工具，但最終仍須通過內核檢查，因此自動化產生的錯誤證明不能繞過驗證。限制方面，專案說明稱當前預設驗證主要支援 x86-64 Linux 上不涉及指標的純量 Rust 程式碼；實驗性的 Profile v2 才開始支援借用切片、陣列與原始指標，但尚未建立完整的指標別名模型。專案警告 Alpha 品質，尚不是可信賴的正確性判定，但可作為找 bug 的工具；尚未經過獨立安全審計。",
+ "dive_html": "Anneal 的實用性取決於寫規格與證明的成本：它把「Rust 通過編譯就安全」延伸到 unsafe 程式碼，但對一般業務程式幾乎沒有直接用處，主要對象是寫底層程式庫、系統元件與嵌入式的團隊。AI 代理能協助產生證明是其賣點，但目前覆蓋範圍有限（未完整支援指標），不宜把驗證結果當成生產環境的正確性保證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "谷歌开源 Rust 形式化验证工具 Anneal，尝试用数学证明代码内存安全",
+   "url": "https://www.ithome.com/1/039/315.htm",
+   "time": "2026-12-09T16:30:11+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "time": "2026-12-09T11:30:24+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "252 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50818064",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 252,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0391",
+ "title": "Niantic Spatial 發表實體世界基礎模型 Vega，宣稱重建速度快 15 倍、城市級快 500 倍",
+ "line": "Vega 用影片、空拍與感測資料重建公制尺度的 3D 場景並做視覺定位，目前開放搶先體驗申請",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T03:19:10+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Niantic Spatial"
+  ],
+  "keyword": [
+   "Vega",
+   "實體 AI",
+   "3D 重建",
+   "視覺定位",
+   "高斯潑濺"
+  ]
+ },
+ "summary_html": "Niantic Spatial 12 月 8 日在官方部落格介紹 Vega，定位為「實體 AI 的基礎模型」，目標是讓機器理解真實世界：以公制尺度重建場景，並在其中精確定位機器。官方稱，在標準輸入下重建速度比先前最佳方法快 15 倍：1 分鐘的 360 度影片約 1 分鐘完成，小型物體 55 秒，25 英畝空拍測量不到 2 分鐘，大型水下場域在單張 GPU 上 2 分 47 秒；城市級重建快 500 倍，舊金山一個 150 億高斯的場景在一個週末內建成。視覺定位地圖可在數秒內建好數百平方公尺，並宣稱在多個公開定位基準上誤差最低，也能比對夜間、極端視角甚至多年前的舊照片。應用包括現場巡檢與機器人導航、GPS 失效時的定位，以及為機器人訓練重建部署場景。官方說效能會隨訓練與算力提升，並提供搶先體驗申請。MIT Technology Review 也報導了這項發表。",
+ "dive_html": "這些速度與誤差都是廠商自述，沒有第三方評測，且比較基準是「先前最佳方法」而非具名系統，實際優勢要等外部復現。技術定位值得留意：與生成式世界模型相反，Vega 強調「重建真實」，主要市場在巡檢、機器人與 GPS 失效場景。對遊戲與 AR 開發者而言，快速取得公制尺度的場景與定位地圖是可能的應用方向，但價格與 API 條件尚未公布。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Techmeme",
+   "title": "Niantic Spatial introduces Vega, its foundation AI model that it says can create real-world 3D maps from photos, drone footage, and sensor data within minutes (Amit Katwala/MIT Technology Review)",
+   "url": "https://www.techmeme.com/261209/p3#a261209p3",
+   "time": "2026-12-09T14:00:45+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "time": "2026-12-09T03:19:10+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "390 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50813095",
+   "family": "nianticspatial.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 390,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

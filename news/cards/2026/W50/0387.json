@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0387",
+ "title": "Ivanti、SAP、WatchGuard 修補三個 CVSS 10.0 免登入漏洞，含 Ivanti ITSM 遠端執行與 SAP Commerce Cloud、Kyma",
+ "line": "三家廠商表示尚未看到攻擊；SAP 12 月更新共修補 24 個漏洞",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T14:22:09+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "DE"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ivanti",
+   "SAP",
+   "WatchGuard"
+  ],
+  "keyword": [
+   "CVE-2026-126124",
+   "CVE-2026-120171",
+   "CVE-2026-120164",
+   "Kyma",
+   "Commerce Cloud"
+  ]
+ },
+ "summary_html": "Ivanti、SAP 與 WatchGuard 在 12 月 8 日發布修補，涵蓋三個評分 10.0 且免登入即可利用的漏洞。最嚴重的是 Ivanti ITSM 的 CVE-2026-126124：服務台軟體對不可信資料反序列化，無帳號的攻擊者可遠端執行程式碼；雲端託管執行個體自 11 月 8 日起已修補，地端版需升級。另兩個在 SAP：Commerce Cloud（前 SAP Hybris，全球品牌與大型零售商用於管理網路商店）的 CVE-2026-120171 源自設定問題，攻擊者可取得內部元件存取並更動內容；Kyma API Gateway（Kubernetes 模組，用於在 BTP 平台安全暴露微服務）的 CVE-2026-120164 在 API 規則重疊時出現授權弱點，可讀寫後端紀錄。SAP 12 月更新共修補 24 個漏洞，還包含 Web Dispatcher、Commerce Cloud、SAP HANA 等產品的 5 個高嚴重度程式碼注入、記憶體損毀與憑證驗證漏洞。Ivanti 與 WatchGuard 表示尚未看到相關攻擊。",
+ "dive_html": "這批漏洞都是免登入的滿分漏洞，但至今沒有利用紀錄；ITSM 與電商平台常暴露在外網或內網核心，建議盤點是否自行託管、版本是否落後。Commerce Cloud 的問題來自設定，不代表所有部署皆受影響，需對照 SAP 公告確認自家設定；Kyma 則取決於 API 規則是否重疊。實際曝險大小取決於是否面向網際網路，原文沒有提供掃描到的暴露數量。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Ivanti IT Service Management（ITSM）地端版 2025.3、2025.4 等版本（CVE-2026-126124，不可信資料反序列化，免登入遠端執行程式碼）；SAP Commerce Cloud（CVE-2026-120171，設定問題導致可存取內部元件）與 SAP BTP Kyma API Gateway（CVE-2026-120164，API 規則重疊造成授權缺陷）；三者 CVSS 皆 10.0、免登入；利用狀態：未說明（Ivanti 與 WatchGuard 表示未見攻擊）。"
+  },
+  {
+   "name": "處置",
+   "html": "Ivanti 雲端託管的 ITSM 執行個體自 11 月 8 日起已修補，地端需安裝新版；SAP 於 12 月更新發布修補；WatchGuard 已發布修補；各產品確切修補版本原文未完整提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "time": "2026-12-09T16:25:38+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "time": "2026-12-09T14:22:09+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

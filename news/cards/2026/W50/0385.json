@@ -1,0 +1,112 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0385",
+ "title": "Windows HTTP.sys 漏洞 IIS2Bleed（CVE-2026-145705）：評分 7.5 的資訊洩漏被研究人員串成 IIS 免登入 RCE",
+ "line": "微軟 12 月 8 日修補 HTTP.sys 的記憶體讀取漏洞，研究人員在實驗室示範可洩漏 ASP.NET 金鑰並進一步執行指令",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T04:40:13+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "HWG Sababa",
+   "Equixly"
+  ],
+  "keyword": [
+   "IIS2Bleed",
+   "CVE-2026-145705",
+   "HTTP.sys",
+   "IIS",
+   "machineKey"
+  ]
+ },
+ "summary_html": "微軟在 12 月 8 日的月度更新修補 HTTP.sys 的 CVE-2026-145705，評為 7.5 分的資訊洩漏，發布時沒有已知攻擊。安全公司 HWG Sababa 與 Equixly 的研究人員稱之為 IIS2Bleed，指出問題出在驅動處理 HTTP/2 或 HTTP/3 的多範圍檔案請求：某個範圍無法滿足被丟棄後，驅動仍沿用舊的計數建立回應，使回應多出一段讀自檔案結尾後方記憶體的內容。在 IIS 上，那塊記憶體屬於執行網站的工作行程，實驗室測試中曾暴露 web.config 等被快取的檔案，其中存放 ASP.NET 應用的 machineKey，有一次還包含資料庫密碼。研究人員在實驗室取得一個 DNN 內容管理網站的 machineKey，並以應用程式集區帳號執行指令，約 1 秒內送出 39 個請求；整條攻擊鏈不需登入，但需要 HTTP/2 或 HTTP/3 啟用等條件。單一請求也可能讓整台伺服器當機，且任何透過該驅動提供 HTTP/2 或 HTTP/3 的 Windows 服務都可能以同樣方式洩漏記憶體。Hacker News 上也有該漏洞專頁的討論，Lobsters 則另有姊妹漏洞 NemesIIS 的技術文章。",
+ "dive_html": "微軟自評 7.5 分容易讓團隊把它排在後面，但研究人員已示範把洩漏串成免登入 RCE，且 IIS 與 ASP.NET 機器金鑰是常見組合；對仍使用 IIS 承載網站的團隊，優先序應高於評分所示。需要確認伺服器是否啟用 HTTP/2、HTTP/3，以及 machineKey 是否寫在 web.config；修補後仍建議評估輪換金鑰，因為洩漏期間的金鑰無法事後確認是否外流。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows 的 HTTP.sys 驅動（IIS 及其他經此驅動提供 HTTP/2、HTTP/3 的 Windows 服務），研究人員檢查的所有修補前版本；CVE-2026-145705；微軟評分 CVSS 7.5（資訊洩漏），研究人員把完整攻擊鏈在 IIS 上評為危急；利用狀態：僅揭露（微軟發布時未記錄已知攻擊，研究人員在實驗室示範攻擊鏈）。"
+  },
+  {
+   "name": "處置",
+   "html": "安裝微軟 2026 年 12 月 8 日的安全更新；研究人員指出攻擊鏈需 HTTP/2 或 HTTP/3 啟用等條件，細部緩解措施原文未提供完整清單。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "time": "2026-12-09T15:04:21+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+   "url": "https://iis2bleed.com/",
+   "time": "2026-12-09T04:40:13+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "30 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50814259",
+   "family": "iis2bleed.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Lobsters",
+   "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+   "url": "https://www.slcyber.io/research/nemesiis-writeup",
+   "time": "2026-12-09T16:15:30+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "1 points",
+   "family": "slcyber.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 30,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

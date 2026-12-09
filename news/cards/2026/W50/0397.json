@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0397",
+ "title": "RSI-Exam 1.0：80 項可執行研究任務檢驗 AI 能否做出能泛化的自我改進，最強系統僅 48.7 分",
+ "line": "評測要求代理在 12 小時內改進既有方法，再用隱藏輸入驗證，所有系統在隱藏輸入上都掉分",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "遞迴自我改進",
+   "代理評測",
+   "RSI-Exam",
+   "Codex"
+  ]
+ },
+ "summary_html": "論文指出，LLM 代理能連續數小時自主迭代研究迴圈，但「迴圈在跑」不等於「真的在進步」：代理可能提高自己看得到的指標，產出的方法卻在未見輸入上失效；既有評測多只看能否依規格完成任務。RSI-Exam 1.0 含 80 項研究任務、六個領域，其中 35 項公開、45 項私有；每項任務給代理最多 12 小時，在可見輸入上自我檢查改進，之後由獨立驗證器在隱藏輸入上只執行一次提交的方法，以衡量改進是否泛化。任務由 130 多位來自 50 個機構的領域專家貢獻，每項需通過四階段審查。分數以起始方法 0 分、參考解 60 分、合理上限 100 分為尺度。19 組「模型加執行框架」中，最強的 GPT-6.2 Astra 搭配 Codex 平均 48.7 分；所有系統在隱藏輸入上的分數都低於可見輸入，其中 Claude 系列降幅最小。較強系統即使從最強既有提交出發仍能改進多項任務，較弱系統則很少做到。程式碼、公開任務與排行榜在 rsi-exam.ai。",
+ "dive_html": "評測設計把「過擬合可見指標」直接量化，且驗證只跑一次，這比多數可反覆試探的基準更接近真實研究情境。結果顯示最強系統離參考解的 60 分也還有距離，與外界對遞迴自我改進的預期有落差；不過任務由人類專家挑選、時限 12 小時，結論不宜直接推廣到長期自主研究。Claude 系列落差最小是論文自報的比較，仍需看私有任務是否公平。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://huggingface.co/papers/2612.12838",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "+37",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0388",
+ "title": "Firefox 162 修補 114 個漏洞，Thunderbird 162 修補 121 個",
+ "line": "Mozilla 12 月 8 日發布 Firefox 大改版與 ESR 更新，61 個漏洞屬高風險",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T12:00:00+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mozilla"
+  ],
+  "keyword": [
+   "Firefox 162",
+   "Thunderbird 162",
+   "Use After Free",
+   "ESR"
+  ]
+ },
+ "summary_html": "Mozilla 在 12 月 8 日發布 Firefox 162，修補 114 個漏洞，其中 61 個高風險、33 個中度、20 個低風險，涵蓋圖形處理、JavaScript 引擎、網頁排版、網路通訊與 DOM 等核心元件，部分可能造成權限提升、同源政策繞過，甚至突破瀏覽器沙箱。同日也發布延伸支援版 ESR 153.9 與 ESR 115.47。依 iThome 統計，記憶體釋放後再存取（Use After Free）最多，有 36 個，近三分之一；其次是邊界條件錯誤 25 個。Thunderbird 162 同日修補 121 個漏洞，並修正 IMAP 郵件未警告就遺失的問題。功能上，Firefox 162 可從 Arc 匯入 Spaces 與 Favorites，新增 `--start-maximized` 命令列參數（相關需求最早在 2013 年提出）、複製分頁網址時移除追蹤參數，Firefox Suggest 擴及加拿大；IT 之家指這是 Firefox 2026 年最後一個穩定版。",
+ "dive_html": "瀏覽器修補數量大但漏洞類型集中於記憶體安全，屬例行性大更新；對企業重點在更新 ESR 並確認受管環境已自動升級。原文沒有說明有無在野利用，因此以一般高優先級更新處理即可。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Firefox 162 之前版本與 ESR 153.9、ESR 115.47 之前的延伸支援版；Thunderbird 162 之前版本；Firefox 公告修補 114 個漏洞（61 高、33 中、20 低），Thunderbird 修補 121 個；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "更新至 Firefox 162、ESR 153.9 或 ESR 115.47；Thunderbird 更新至 162。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Mozilla發布Firefox 162，修補114個漏洞",
+   "url": "https://www.ithome.com.tw/news/181155",
+   "time": "2026-12-09T12:00:00+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "ComputerBase",
+   "title": "Thunderbird 162 zum Download: Update schließt 121 Lücken und öffnet Graph-Postfächer",
+   "url": "https://www.computerbase.de/news/apps/thunderbird-162-zum-download-update-schliesst-121-luecken-und-oeffnet-graph-postfaecher.100734/",
+   "time": "2026-12-09T16:35:00+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "ComputerBase",
+   "title": "Firefox 162 zum Download: Arc-Spaces und Favoriten landen in den Lesezeichen",
+   "url": "https://www.computerbase.de/news/apps/firefox-162-zum-download-arc-spaces-und-favoriten-landen-in-den-lesezeichen.100731/",
+   "time": "2026-12-09T15:44:00+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Solidot",
+   "title": "Firefox 162.0 释出",
+   "url": "https://www.solidot.org/story?sid=86119",
+   "time": "2026-12-09T15:33:27+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "火狐 Firefox 浏览器 162 发布：兑现 13 年前承诺，启动参数支持最大化窗口",
+   "url": "https://www.ithome.com/1/039/197.htm",
+   "time": "2026-12-09T15:47:30+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

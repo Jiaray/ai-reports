@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0396",
+ "title": "ZGCM-1.5-27B 全開源論文：用公開基準診斷弱點再合成任務做後訓練，探討「刷榜」的收益與代價",
+ "line": "以 Qwen3.8-27B 為底的開源模型在多項編碼與終端基準超越更大的模型，但分數提升伴隨更長推理與冗餘工具呼叫",
+ "born_at": "2026-12-09T16:47:48+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-09T16:47:48+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "後訓練",
+   "benchmaxxing",
+   "開源模型",
+   "蒸餾",
+   "MXFP4"
+  ]
+ },
+ "summary_html": "論文研究一種「benchmaxxing」：用公開基準找出能力缺口，再針對經過污染篩選的新建任務做後訓練。作者推出 ZGCM-1.5-27B，是以 Qwen3.8-27B 為基礎的全開源模型，透過「環境—任務遞迴自我改進」把模型失敗轉成新的可執行任務與環境，並收集驗證成功的軌跡，任務涵蓋軟體工程、終端操作與科學與專業工作流程。在分布內評測上，它勝過 Ornith-1.5-122B 與 Nex-N2.5-397B，並在多數基準超過公開報告的 GLM-5.2 分數；在 ALE、OfficeQA-Pro V2 等分布外基準上與 GLM-5.2 相當。基礎設施最佳化與量化感知後訓練使訓練快 3.23 倍、MXFP4 推論快 3.16 倍。七項發現歸納三點：推論時不需要的 rollout 技能同時改善教師蒸餾與自我蒸餾；互補任務訓練能提升目標基準並遷移到相似能力任務；較高的基準分數可能以使用體驗為代價，例如推理更長、工具呼叫冗餘、在上下文視窗用完前無法交付。作者釋出模型權重、訓練資料、環境與基礎設施程式碼。",
+ "dive_html": "論文最有價值的是第三點：它承認基準分數與使用體驗可以脫鉤，這對依賴榜單選型的團隊是具體警訊。27B 模型打贏數倍規模的模型，是在「分布內」基準上，外推到實際工作負載仍要自行評測。全套資料與環境一併開源，讓其他團隊可以檢驗污染篩選是否可靠。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "url": "https://huggingface.co/papers/2612.09708",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-09T16:47:48+08:00",
+   "heat_raw": "+64",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
