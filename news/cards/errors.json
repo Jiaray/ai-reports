@@ -1279,11 +1279,13 @@
     "2026-W50-0005"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.73；相同的機構人物：MITRE、歐盟網路安全局）",
    "proposed": {},
    "found_at": "2026-12-09T12:49:58+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-09T12:50:57+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都是 ENISA 升格為 CVE 計畫頂層根機構，屬同一件事"
   },
   {
    "id": "E81",
@@ -1292,13 +1294,15 @@
     "2026-W49-0863"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-09T12:49:58+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-09T12:50:57+08:00",
+   "resolved_by": "model",
+   "resolution": "補充的來源是同一件事（行政院不副署普發 2 萬、改發 1 萬）的後續說明，標題差異只是切入點不同"
   },
   {
    "id": "E82",
@@ -1307,13 +1311,15 @@
     "2026-W50-0247"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.08）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-09T12:49:58+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-09T12:50:57+08:00",
+   "resolved_by": "model",
+   "resolution": "補充的來源是同一件事（核二核三重啟與能源配比）的後續說明，標題差異只是切入點不同"
   }
  ]
 }
