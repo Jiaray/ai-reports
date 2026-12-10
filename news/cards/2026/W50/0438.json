@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0438",
+ "title": "Cocos Creator 3.8 內建 Spine 3.8 運行時，Spine 4.3 匯出檔無法直接使用：序列帧或自帶 4.3 運行時兩條路",
+ "line": "論壇技術分享帖整理 3.8 專案接 Spine 4.3 動畫的做法與包體限制",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T18:01:10+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Spine"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8",
+   "Spine 4.3",
+   "運行時",
+   "微信小遊戲"
+  ]
+ },
+ "summary_html": "Cocos 中文社區用戶 liuliang 在 12 月 9 日的技術分享帖指出：Cocos Creator 3.8 內建的 Spine 運行時是 3.8（依官方文件版本表，v3.0 以上對應 v3.8），因此用 Spine 4.3 編輯器匯出的資料直接放進 3.8 專案跑不起來，原因是運行時讀不了而非匯出損壞。他提供兩條路：一、留在 3.8 運行時，匯出 PNG 序列帧或雪碧圖加 JSON，按帧切 SpriteFrame，不依賴 Spine 運行時；缺點是帧數多時包體與顯存上升、無法換裝換皮，且一頁 2048×2048 RGBA 圖集壓縮前約 16 MB，而微信小遊戲主包不得超過 4 MB、總包 20 MB，適合放分包或降到 12–15 fps。二、需要 4.3 的物理約束、slider 等特性時，自帶 4.3 的 spine-ts 或對應引擎綁定取代內建，匯出 JSON 或 .skel；運行時與資料版本不一致時最常見的症狀是動作錯位、網格撕裂與顏色異常而非報錯，且升級引擎時需重新驗證自訂綁定。他另提醒圖集合併、多皮膚按需載入與預乘 alpha 要真機驗證。帖中推廣作者自己的開源瀏覽器編輯器 Bone 2D；前 19 則回覆（此帖僅 1 則回覆）中沒有官方回應。",
+ "dive_html": "對仍在 3.8 的團隊，若角色動作簡單，序列帧最省事但要用分包控制包體；要用 4.x 功能就得承擔維護自訂綁定與升級重測的成本。這是社群經驗而非官方說明，實作前應以官方 Spine 版本表為準。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【技术分享】Spine 4.3 动画怎么进 Cocos Creator 3.8：两条可行路径和一个坑",
+   "url": "https://forum.cocos.org/t/topic/178385",
+   "time": "2026-12-09T18:01:10+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "134 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

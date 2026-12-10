@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0401",
+ "title": "glibc 存在 26 年的 CVE-2026-136270 可讓本機攻擊者經 setuid 程式提權，Ubuntu、Debian 已出修補",
+ "line": "glibc 未在安全執行模式清除 OUTPUT_CHARSET 環境變數，CVSS 7.8",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T22:54:01+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GNU C Library",
+   "Ubuntu",
+   "Debian",
+   "Wakefield"
+  ],
+  "keyword": [
+   "CVE-2026-136270",
+   "glibc",
+   "setuid"
+  ]
+ },
+ "summary_html": "GNU C Library（glibc）維護者 12 月 8 日揭露 CVE-2026-136270（CVSS 7.8），影響 glibc 2.2 至 2.44 版：在安全執行模式（AT_SECURE，setuid 程式的常見情境）下，函式庫未從傳給程式的環境中移除 OUTPUT_CHARSET 環境變數。攻擊者必須已能存取主機、控制程式環境並執行標準 setuid 程式，屬本機提權。以 musl 為 C 函式庫的發行版（如 Alpine）不受影響，除非另裝有漏洞版本。這是該專案同批公告 4 個漏洞中最高嚴重度者，由 Wakefield 的 Ozgun Kultekin 通報；最早受影響版本 2.2 發布於 2000 年 11 月。Ubuntu 為 26.10、26.04 LTS、24.04 LTS、22.04 LTS 提供修正的 libc6 套件，Debian 已為兩個版本發布修補。",
+ "dive_html": "需先有本機存取，風險集中在多使用者主機、共用建置機與容器逃逸後的提權。一般系統更新即可套用，優先處理有共用帳號或 CI 跑不受信任程式碼的 Linux 主機。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "glibc 2.2 至 2.44；CVE-2026-136270；CVSS 7.8；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "更新 libc6：Ubuntu 26.10 為 2.44-1ubuntu2.2、26.04 LTS 為 2.43-2ubuntu2.8、24.04 LTS 為 2.39-0ubuntu8.13；Debian 已發布兩個版本的修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "time": "2026-12-09T22:54:01+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

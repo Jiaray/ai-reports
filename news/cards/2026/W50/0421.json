@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0421",
+ "title": "英國 AISI 測試：中國開放權重模型 Kimi K3.1 Pro 的駭客能力追平 Claude Mythos 5",
+ "line": "AISI 在模擬企業網路測試中，Kimi K3.1 Pro 表現與受限的 Mythos 相當",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T21:00:00+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "中國大陸",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB",
+   "CN",
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "英國 AI 安全研究所",
+   "Moonshot AI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "Kimi K3.1 Pro",
+   "Claude Mythos 5",
+   "網路攻擊靶場",
+   "開放權重"
+  ]
+ },
+ "summary_html": "英國 AI 安全研究所（AISI）部落格指出，月之暗面（Moonshot AI）的開放權重模型 Kimi K3.1 Pro 在其新的網路靶場上「表現與 Claude Mythos 5 相當」。靶場是沒有主動防守者的模擬企業網路；在小型網路 Doing Life 上，Kimi 十次中完整攻陷三次，Mythos 為兩次。AISI 稱 Kimi 未拒絕任何網路任務、無需越獄，每次成功攻擊成本約 42 美元，未提供 Mythos 的可比數字。AISI 追蹤開放權重與封閉前沿模型在攻擊任務上的差距，7 月估計為 4 至 7 個月，最新結果顯示差距大致維持，但開放模型的能力水準提高。美國政府 6 月曾要求 Anthropic 依出口管制禁止外國人使用 Mythos。",
+ "dive_html": "重點在「無法收回」：開放權重模型的安全機制可被移除，封閉模型的存取限制對它無效。測試環境沒有防守方，AISI 自己也說不代表能攻破防護完善的網路，因此對真實風險是上限的參考而非定論，但差距縮到數月，意味防守方評估威脅時不能只看受限模型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "url": "https://therecord.media/china-anthropic-mythos-kimi",
+   "time": "2026-12-09T21:00:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "time": "2026-12-10T02:24:12+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "291 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "family": "aisi.gov.uk",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 291,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

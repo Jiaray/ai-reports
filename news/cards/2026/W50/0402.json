@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0402",
+ "title": "Xint 串接 gVisor 四個漏洞可逃出容器沙箱取得主機 root，已修補於 release-20261130.0",
+ "line": "預設設定下的 systrap 與 DirectFS 漏洞鏈，研究人員另回報一項繞過修補的問題",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T20:40:00+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Xint",
+   "gVisor"
+  ],
+  "keyword": [
+   "gVisor",
+   "容器逃逸",
+   "systrap",
+   "DirectFS"
+  ]
+ },
+ "summary_html": "漏洞發現平台 Xint 的研究人員 12 月 8 日披露，Google 開發的開源沙箱 gVisor 有四個漏洞，惡意容器映像可串接後逃逸並以 root 執行主機上的程式碼，在預設設定下即可，不需額外旗標。其中三個位於預設的系統呼叫攔截元件 systrap，一個在預設功能 DirectFS：一個在輔助執行緒設定失敗時留下可寫記憶體，一個信任未檢查的新建輔助行程辨識結果，一個讓兩個擁有者持有同一個 seccomp 通知控制代碼，另一個在檢查檔案類型前就開啟主機檔案的可寫控制代碼。測試中映像取得主機根磁碟的讀寫權。研究人員表示結果來自實驗室，尚無攻擊通報，也尚無 CVE 編號；另回報了繞過較早一項修補的方法，截至 12 月 8 日仍在審查。",
+ "dive_html": "gVisor 常被用來隔離客戶工作負載與 AI 代理執行的程式碼，這類情境的信任邊界就是沙箱本身，逃逸等於失去隔離。執行不受信任容器的團隊應升級並關注後續針對繞過修補的追加修正。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "gVisor（systrap 與 DirectFS 預設功能）；CVE 編號：原文未提供；嚴重度：原文未提供；利用狀態：僅揭露（實驗室研究，無攻擊通報）"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 release-20261130.0 或更新版本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "time": "2026-12-09T20:40:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

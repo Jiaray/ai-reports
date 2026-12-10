@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0419",
+ "title": "OpenAI 為 ChatGPT 新增暴力風險干預：對話內警示、中止對話、暫停帳號",
+ "line": "OpenAI 說明新機制，對持續關注暴力的對話發警告、終止或限制帳號",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-10T07:09:11+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CA"
+  ],
+  "event": [
+   "產品發布",
+   "訴訟判決"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "person": [
+   "Jesse Van Rootselaar"
+  ],
+  "keyword": [
+   "ChatGPT",
+   "暴力風險",
+   "Tumbler Ridge"
+  ]
+ },
+ "summary_html": "OpenAI 12 月 9 日說明 ChatGPT 新增的安全措施：當對話「顯示持續且令人擔憂的暴力興趣」，系統會在對話中警告、終止對話，並暫停帳號存取。OpenAI 稱測試中啟用保護的帳號，被判定可能對他人構成傷害風險的訊息少了 43%。消息出現在加拿大 Tumbler Ridge 槍擊案訴訟的修正訴狀解封後一天；受害者家屬指控 OpenAI 未向執法機關通報嫌犯帳號。報導指嫌犯曾以重新生成、換模型的方式繞過拒絕，OpenAI 則對 AP 表示曾拒絕她逾 1,800 次提示並傳送 500 則建議求助的訊息。",
+ "dive_html": "時間點顯示這套機制與訴訟壓力高度相關。43% 是 OpenAI 自家測試的數字，沒有說明基準與誤判率，也未交代何時會通報警方，這正是訴訟爭點，後續看法院如何認定通報義務。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Verge",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "time": "2026-12-10T07:19:04+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+   "url": "https://www.ithome.com/1/039/581.htm",
+   "time": "2026-12-10T07:09:11+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access (Ashley Capoot/CNBC)",
+   "url": "https://www.techmeme.com/261209/p52#a261209p52",
+   "time": "2026-12-10T08:00:59+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

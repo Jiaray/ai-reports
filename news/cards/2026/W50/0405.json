@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0405",
+ "title": "Kong MCP 伺服器 CVE-2026-13341：藏在 User-Agent 的提示注入可讓 AI 寫程式工具外洩閘道憑證",
+ "line": "Noma Labs 揭露的間接提示注入，Kong 已於 1.0.0 修正並封存該開源伺服器",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-10T06:21:04+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Kong",
+   "Noma Labs"
+  ],
+  "keyword": [
+   "CVE-2026-13341",
+   "MCP",
+   "提示注入",
+   "Kong"
+  ]
+ },
+ "summary_html": "Noma Labs 揭露 Kong 連接 Konnect 管理平台與 Cursor、Claude Code、Windsurf 的 MCP 伺服器漏洞 CVE-2026-13341。攻擊者無須驗證，對外開放的 Kong 閘道送出請求並把惡意指令藏在 User-Agent 標頭；Kong 將請求記進 Konnect 分析資料，開發者請 AI 助理查看近期流量時，MCP 伺服器未過濾就把資料交給模型，模型把植入文字當作對話內容，從閘道設定取出真實憑證放進 Markdown 圖片連結，渲染時送往攻擊者伺服器；毒資料留在紀錄裡，之後其他開發者查詢同一時段可再次觸發。Noma 依 Shodan 估計約 74,000 個對外開放的 Kong 部署（不等於都可被利用），測試多個模型有的擋得住、有的放行，行為會隨模型更新改變。目前無實際遭利用的通報，Noma 說同類弱點也出現在其他產品。（ICSDA 嚴重度：高危，需立即處理）",
+ "dive_html": "這是典型的「資料與指令走同一通道」問題，修補在 MCP 伺服器端過濾與標記不可信資料，而不是依賴模型是否識破。任何讓代理讀取外部可控內容（日誌、工單、客服訊息）的整合都該比照處理，並限縮代理可讀的憑證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Kong 開源 MCP 伺服器（連接 Konnect 與 AI 寫程式工具）；CVE-2026-13341；CVSS 原文未提供；利用狀態：僅揭露（無實際遭利用通報）"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 1.0.0（2026 年 5 月修正，該開源伺服器已封存，需評估官方建議的託管替代方案）；輪替可能被 AI 助理讀取的閘道憑證；檢查分析紀錄中 User-Agent 的異常指令；停用外部圖片連結自動渲染"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Kong MCP漏洞讓AI助理變內鬼",
+   "url": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+   "time": "2026-12-10T06:21:04+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

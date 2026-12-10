@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0442",
+ "title": "hindsightai/hindsight：讓代理「學習」而非只記住對話的記憶系統",
+ "line": "主打在 LongMemEval 取得最佳成績的 MIT 授權代理記憶系統",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hindsight AI"
+  ],
+  "keyword": [
+   "代理記憶",
+   "LongMemEval",
+   "MCP"
+  ]
+ },
+ "summary_html": "Hindsight 是以 Python 撰寫、MIT 授權的代理記憶系統，今日在 GitHub Trending 新增 1,573 顆星。README 稱多數記憶系統只重視回想對話歷史，Hindsight 重點在讓代理隨時間學習，並宣稱在常用的 LongMemEval 長期記憶基準取得最佳成績，數字經維吉尼亞理工大學桑加尼中心與華盛頓郵報研究合作者獨立重現，其他方案分數為廠商自報。核心概念包含 retain／recall／reflect、觀察、心智模型與記憶庫；可用 Docker 啟動伺服器，支援 25 種以上 LLM 提供者，並提供 LLM 包裝器、整合與 MCP。原開發公司 Vectorize 已改名 Hindsight AI。",
+ "dive_html": "將「反思」與心智模型獨立成記憶類型，是和單純 RAG、知識圖譜的主要差異。基準成績雖有第三方重現，仍是單一基準且資料截至今年 1 月，實際代理場景的效益要自行測；提供 MCP 與 coding agent 技能，導入成本低。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "hindsightai/hindsight - Hindsight: Agent Memory That Learns",
+   "url": "https://github.com/hindsightai/hindsight",
+   "time": null,
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "+1,573 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

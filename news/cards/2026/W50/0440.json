@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0440",
+ "title": "Unity 6.7 LTS 發布：Unity 6 最終版、提供兩年支援，並作為升級 Unity 7（CoreCLR）的橋樑",
+ "line": "Unity 7 預覽版 12 月 14 日推出，6.7 新增 Project Auditor 標出 Mono 依賴",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-10T00:00:00+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Unity"
+  ],
+  "keyword": [
+   "Unity 6.7 LTS",
+   "Unity 7",
+   "CoreCLR",
+   "Project Auditor"
+  ]
+ },
+ "summary_html": "Unity 6.7 LTS 於 12 月 9 日發布，是 Unity 6 系列的最終版本，提供兩年支援，也是升級 Unity 7 的橋樑；Unity 7 預覽版預定 12 月 14 日推出，引擎將轉到 CoreCLR 基礎，預計 2027 年初正式推出。6.7 新增 Project Auditor 視圖，標出專案中依賴 Mono 特定行為的部分，並引導從 Built-in 遷移到 URP；新專案預設啟用快速進入播放模式、Dictionary 欄位原生序列化。畫面方面，Surface Cache GI 為 URP 提供免烘焙、免 lightmap UV 的動態間接光照，Neural Texture Compression 在支援裝置上以近乎無損品質降低記憶體與下載大小。另有可讓程式代理直接在專案中工作的 Unity CLI、新的 Steam 建置設定檔、最新 XR 裝置支援、更精簡的 Android 與 iOS 建置，以及預設只允許符合 Unity Core Standards 套件的安全設定。",
+ "dive_html": "想在 2027 年升到 Unity 7 的團隊，6.7 的主要價值是提早用 Project Auditor 盤點 Mono 依賴，把遷移成本攤在升級日之前；兩年支援期也讓不急著升級的專案可以停留在 6.7。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GamesBeat",
+   "title": "Unity 6.7 LTS update completes Unity 6 and bridges to Unity 7",
+   "url": "https://gamesbeat.com/unity-6-7-lts-update-completes-unity-6-and-bridges-to-unity-7/",
+   "time": "2026-12-10T00:00:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "GamesBeat",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

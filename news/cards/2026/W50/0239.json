@@ -5,8 +5,8 @@
  "line": "營運暫未受影響；外流樣本含姓名、電郵、電話與身分證件照片",
  "born_at": "2026-12-08T16:47:57+08:00",
  "first_reported_at": "2026-12-08T16:13:57+08:00",
- "updated_at": "2026-12-08T16:47:57+08:00",
- "version": 1,
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -79,13 +79,34 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "雀巢被勒索，98萬員工資料恐曝光",
+   "url": "https://www.ithome.com.tw/news/181167",
+   "time": "2026-12-10T06:21:04+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-10T08:48:24+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 整理 iThome 報導：Emperador 於 12 月 6 日把雀巢列為受害者，聲稱握有 51 GB、約 36 萬個檔案，內容包含 987,909 筆員工資料、138,421 張員工照片、2,440 萬筆支付系統事件紀錄、35.4 萬筆員工福利資料，以及 OSCAR 財務、NestPay 與 SAP 環境資料，並威脅 12 月 26 日公開。雀巢 12 月 7 日表示已聘請第三方專家調查、營運未受影響。另有 The Cabal 組織同日也宣稱入侵並公布 Entra ID 目錄樣本；SecurityWeek 推測可能共用初始入侵掮客、成員跨團體或一方轉貼另一方資料，均屬推測。法國媒體 Cyberattaque 取得的樣本辨識出 500 個 Microsoft 帳號，欄位與 Entra ID 目錄結構相符，雀巢尚未證實外洩內容。（ICSDA 嚴重度：高危，建議排程處理）",
+   "update": "Emperador 聲稱取得雀巢 98.8 萬筆員工資料，12 月 26 日公開為限，雀巢尚未證實",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 3,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 4,
   "community": {
    "hn": 0,
    "ptt": 0,

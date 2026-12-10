@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0422",
+ "title": "Google 與 KTH 論文估算：13 台聯網量子電腦約 21 秒可破解比特幣私鑰，但硬體尚不存在",
+ "line": "論文是理論資源估算，把區塊確認前破解的機率從 61.4% 提高到 96.6%",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T20:34:13+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Google Quantum AI",
+   "瑞典皇家理工學院",
+   "比特幣安全聯盟"
+  ],
+  "keyword": [
+   "量子運算",
+   "橢圓曲線密碼學",
+   "比特幣",
+   "後量子密碼"
+  ]
+ },
+ "summary_html": "Google Quantum AI 與瑞典皇家理工學院（KTH）研究人員估計，13 台聯網的量子電腦約 21 秒可破解一把比特幣私鑰；以單一預先準備好的量子電腦則約需 292 秒。在比特幣平均每 10 分鐘出一個區塊下，交易確認前取得私鑰的機率從 61.4% 升到 96.6%，且預備好的狀態可重複用來攻擊多把私鑰。論文標題為〈Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies〉。比特幣安全聯盟（Bitcoin Security Consortium）聲明稱，論文是無新機器與實驗的理論資源估算，「對今日的比特幣沒有改變」，目前已知沒有任何一台這樣的機器，多數專家預估要到 2030 年代；比特幣開發者已在研究抗量子密碼。",
+ "dive_html": "估算指出的是風險分布：攻擊成本從「可離線慢慢算」變成「趕在確認前」，對尚未上鏈暴露公鑰以前的地址威脅有限。與近期 AI 破解橢圓曲線的傳聞疊加，市場關注會繼續聚焦後量子遷移時程。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key In 21 Seconds",
+   "url": "https://tech.slashdot.org/story/26/12/09/2143253/google-says-13-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds",
+   "time": "2026-12-10T06:00:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "35 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "url": "https://arxiv.org/abs/2612.13694",
+   "time": "2026-12-09T20:34:13+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "141 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50821821",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 141,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

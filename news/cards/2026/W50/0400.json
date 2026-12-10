@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0400",
+ "title": "HashiCorp 確認 HCP Terraform 雲端環境遭入侵並暫停服務，一週前已有 CI 機器人帳號遭濫用",
+ "line": "HashiCorp 暫停 HCP Terraform，說明自行管理與地端部署不受影響",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-10T01:01:47+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "HashiCorp",
+   "IBM",
+   "Aikido"
+  ],
+  "keyword": [
+   "HCP Terraform",
+   "CI/CD",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "IBM 旗下 HashiCorp 12 月 9 日更新資安公告，確認攻擊者未經授權存取雲端託管的 HCP Terraform 環境，並已暫停該服務以控制事件。公司尚未說明入侵時間、是否存取客戶資料或影響客戶數，表示若調查確認客戶或資料受影響才會通知；自行管理與地端部署的產品不受影響。兩天前 BleepingComputer 曾報導，兩個 HashiCorp GitHub 機器人帳號遭入侵，在 12 個程式庫發動竊取憑證的攻擊；應用程式資安公司 Aikido 發現至少 6 個程式庫（含 Vault、Packer 與 AWS、Google Cloud、Azure 的 Terraform provider）的憑證被竊，包括正式與預備環境的發行金鑰、簽章服務憑證與 GitHub 權杖。HN 上相關討論逾 380 分。",
+ "dive_html": "先前外流的發行簽章金鑰若與雲端入侵有關，下游使用者要擔心的是 provider 與工具的供應鏈信任，但目前原文並未證明兩事件相連。使用 HCP Terraform 的團隊應檢視狀態檔與雲端憑證是否需要輪替。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "HashiCorp HCP Terraform（雲端託管版）；影響客戶數與資料外洩情形原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "HashiCorp 已暫停 HCP Terraform 服務；自行管理與地端部署不受影響；是否輪替憑證原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "time": "2026-12-10T07:05:10+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "time": "2026-12-10T01:01:47+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "382 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50825254",
+   "family": "discuss.hashicorp.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 382,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

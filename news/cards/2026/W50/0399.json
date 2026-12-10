@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0399",
+ "title": "Emperador 勒索軟體用自製 SystemKiller 工具一步關閉逾 30 家廠商的資安軟體",
+ "line": "Symantec 揭露 Emperador 的 BYOVD 工具，會載入微軟簽章的核心驅動終止防護軟體",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": "2026-12-09T19:00:00+08:00",
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Symantec",
+   "Emperador",
+   "Microsoft"
+  ],
+  "keyword": [
+   "SystemKiller",
+   "BYOVD",
+   "勒索軟體"
+  ]
+ },
+ "summary_html": "Symantec 12 月 9 日發布研究：自今年 8 月才出現的勒索軟體組織 Emperador（近日聲稱攻擊雀巢並索價 8,000 萬美元）使用自製的 SystemKiller 工具，鎖定逾 30 家廠商的資安軟體，包括 Microsoft Defender、Symantec、CrowdStrike Falcon、SentinelOne、Sophos、ESET、卡巴斯基、McAfee、Trellix、趨勢科技、Bitdefender，以及 360、騰訊、火絨等中國廠商。它屬於 BYOVD（自帶易受攻擊驅動程式）類工具，載入微軟簽章的核心驅動程式來終止防護軟體；Symantec 分析師 Dick O&#x27;Brien 說，與常見範本不同之處是易受攻擊的驅動程式被編碼並打包在執行檔內，一步即可完成，通常需兩步。Symantec 另詳述 Emperador 如何入侵亞洲一家金融服務公司，再利用該存取鎖定一家相關的高科技製造商。",
+ "dive_html": "BYOVD 利用的是合法簽章的驅動程式，單靠簽章檢查擋不住；內嵌驅動讓偵測少了一個外部檔案特徵。防守方的重點是啟用微軟的易受攻擊驅動程式封鎖清單並監控驅動載入事件。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Emperador 的受害組織含亞洲金融服務與高科技製造業；工具針對逾 30 家資安廠商產品，未涉特定 CVE"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補；可由終端偵測驅動載入與服務停止行為（依原文背景推得，原文未明列）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "time": "2026-12-09T19:00:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Emerging ransomware gang uses custom tool to take out security software",
+   "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+   "time": "2026-12-09T19:00:00+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0441",
+ "title": "magnitudedev/magnitude：把模型分攤到 GPU、RAM 與 SSD 的開源推論引擎",
+ "line": "讓大型稀疏 MoE 模型在一般 Mac 與 PC 上跑起來的 Rust 推論引擎，Apache 2.0",
+ "born_at": "2026-12-10T08:48:24+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Magnitude"
+  ],
+  "keyword": [
+   "推論引擎",
+   "MoE",
+   "專家預取",
+   "Rust"
+  ]
+ },
+ "summary_html": "Magnitude 是以 Rust 撰寫的開源推論引擎（Apache 2.0），今日在 GitHub Trending 新增 1,598 顆星。它把模型分層放在 GPU 顯存、系統 RAM 與 NVMe SSD：README 指出多數大型開放模型是極度稀疏的 MoE，每個 token 只啟用約 5% 專家，引擎預測並預取接下來需要的專家，依序從 SSD 到 RAM 再到 VRAM。它在下載模型時針對使用者的晶片自動調校 kernel，並為每個模型配對最佳推測解碼草稿模型，支援 Apple Silicon、NVIDIA、AMD、Intel 或純 CPU，有桌面應用、CLI 與 Docker，並可一鍵接上 Pi、OpenCode、Hermes、Codex 等代理，另為並行代理設計彈性 KV 記憶體與共用前綴快取。",
+ "dive_html": "創新在於把「專家預取」做成分層記憶體管線，讓超過顯存的 MoE 模型也能在消費級硬體執行；逐晶片自動調校 kernel 則降低手動調參門檻。受限於 SSD 頻寬，吞吐會隨快取命中率變化，官方基準數字需自行驗證，適合想在本機跑大模型並搭配代理的開發者。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "magnitudedev/magnitude - Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "time": null,
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "+1,598 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

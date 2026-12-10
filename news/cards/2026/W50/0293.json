@@ -5,8 +5,8 @@
  "line": "Latitude.sh 因資安事件關閉管理 API 與虛擬機存取，原因未說明",
  "born_at": "2026-12-09T08:46:09+08:00",
  "first_reported_at": "2026-12-08T20:50:20+08:00",
- "updated_at": "2026-12-09T08:46:09+08:00",
- "version": 1,
+ "updated_at": "2026-12-10T08:48:24+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -70,13 +70,34 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "time": "2026-12-10T04:57:15+08:00",
+   "added_at": "2026-12-10T08:48:24+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-10T08:48:24+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "BleepingComputer 報導，Latitude.sh 的鑑識調查確認攻擊者存取過一個存放客戶資料的後台資料庫。在已檢查的約 13,000 台客戶伺服器中，20 台實體伺服器有未經授權存取、其中 5 台遭入侵，另有約 3,000 台待分析，可能出現更多受影響客戶。Megaport 向澳洲證券交易所提交公告並通報澳洲網路安全中心，已直接通知受影響客戶，並重設所有使用者驗證金鑰與憑證；遭暫停的虛擬機約占 Megaport 總運算營收的 0.3%，Megaport 稱其核心網路與服務和 Latitude 分離、未受影響。",
+   "update": "Latitude.sh 確認後台資料庫遭存取，已檢查的 1.3 萬台伺服器中 5 台遭入侵",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,
