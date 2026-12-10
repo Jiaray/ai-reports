@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0495",
+ "title": "BitterSecurity/Decepticon：開源的自主紅隊攻擊代理，終端機 CLI 搭配可自架網頁工作區",
+ "line": "專案正改寫為 Rust 並開發桌面版，同時把原本收費的網頁工作區以 Docker 映像釋出",
+ "born_at": "2026-12-10T12:50:32+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T12:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "BitterSecurity"
+  ],
+  "keyword": [
+   "Decepticon",
+   "紅隊",
+   "自主代理",
+   "Docker"
+  ]
+ },
+ "summary_html": "Decepticon 是一個開源的自主紅隊代理（語言 Python），今日在 GitHub 趨勢榜新增約 601 顆星。README 的專案狀態稱團隊正把全部程式移植到 Rust，並開發 Windows、Linux 與 macOS 的桌面程式；桌面版比預期耗時，因此先把原本收費的網頁版以免費、可自架的 Docker 映像釋出，把終端機、瀏覽器、Ghidra 與 BloodHound 整合在同一個工作區，可在瀏覽器即時看代理操作。安裝需要 Docker 與 Docker Compose v2，支援 macOS（Apple Silicon 與 Intel）、Linux（amd64 與 arm64）與 Windows（native PowerShell 或 WSL2）；以安裝腳本與 `decepticon onboard` 互動式設定（供應商、API 金鑰、模型），預設啟動 LiteLLM、PostgreSQL、Neo4j、Skillogy、LangGraph 與沙盒等核心服務，BloodHound CE、Sliver C2 與 Ghidra 等專用工作負載按需啟動。CLI 支援 `/model`、`/plan`、`/mode red`、`/mode blue`、`/resume` 等指令，並可切換為藍隊調查模式。",
+ "dive_html": "創新處在於把紅隊工作流程（掃描、逆向、橫向移動分析）交給多代理執行並用圖資料庫串起來；工程上選擇 Docker Compose 與 Rust 重寫，意味著追求可重現部署與效能。這類工具屬雙面用途：適合授權的滲透測試與防禦演練，使用前須取得明確授權，也需注意代理連到外部模型時的資料外流。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "BitterSecurity/Decepticon - Autonomous Hacking Agent for Red Team",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "time": null,
+   "added_at": "2026-12-10T12:50:32+08:00",
+   "heat_raw": "+601 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

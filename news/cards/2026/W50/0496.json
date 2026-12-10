@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0496",
+ "title": "PurpleDoubleD/locally-uncensored：免終端機與 Docker 的本機 AI 桌面工作室，整合聊天、影像影片生成與程式代理",
+ "line": "AGPL-3.0 開源、本機模式免帳號，支援 Windows、Linux、macOS 與 Android",
+ "born_at": "2026-12-10T12:50:32+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T12:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "PurpleDoubleD"
+  ],
+  "keyword": [
+   "本機 AI",
+   "AGPL-3.0",
+   "程式代理",
+   "影像生成"
+  ]
+ },
+ "summary_html": "Locally Uncensored 是以 TypeScript 寫的開源桌面應用（AGPL-3.0），今日在 GitHub 趨勢榜新增約 504 顆星。它把聊天、影像與影片生成、以及會先顯示差異（diff）再改檔的程式代理整合在同一個應用中；本機模式全部在使用者自己的機器上執行，不需要 Docker、終端機、設定檔或帳號。目前版本 3.1.6，提供 Windows 10/11（setup.exe 或 msi）、macOS 14 以上 Apple Silicon（Beta，.dmg，經 Apple 公證）、Linux（AppImage、deb、rpm）與 Android 7.0 以上（apk，尚未上架 Play 商店）。硬體需求方面，聊天在多數 8 GB 記憶體的電腦上可跑；影像需要 6 至 8 GB VRAM 的顯卡，較大的影片模型需 12 GB 以上；顯卡不足時可選用付費的 LU Cloud（15 歐元額度包、無訂閱，或每月 19 歐元的託管方案），本機模式維持免費。README 也說明 Windows 安裝程式尚無程式碼簽署憑證，會觸發 SmartScreen，並提供 SECURITY.md 驗證方式。",
+ "dive_html": "賣點是「安裝即用」的本機整合體驗，與需要自行組合 Ollama、ComfyUI 的做法相比降低門檻；限制在 macOS 版只在一台 Mac 上測過、Windows 安裝檔未簽署、影片生成吃顯卡。名稱中的「uncensored」意味著模型內容篩選由使用者自行選擇，團隊使用時要自行處理內容與合規風險。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "PurpleDoubleD/locally-uncensored - The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "time": null,
+   "added_at": "2026-12-10T12:50:32+08:00",
+   "heat_raw": "+504 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
