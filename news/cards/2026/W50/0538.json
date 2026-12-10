@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0538",
+ "title": "OpenAI 12 月 10 日 ChatGPT 網頁版與 Codex Web 大範圍出錯，已找出原因並部署修正",
+ "line": "ChatGPT 對話、Projects、GPTs 等六個元件與 Codex Web 同時異常，OpenAI 稱已定位原因",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T20:15:11+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "ChatGPT",
+   "Codex",
+   "服務中斷"
+  ]
+ },
+ "summary_html": "依 BleepingComputer 報導，ChatGPT 網頁版 12 月 10 日出現錯誤率升高，用戶回報載入對話、存取 Projects、GPTs 等功能有困難。OpenAI 狀態頁顯示事件影響六個 ChatGPT 元件與一個 Codex 元件，下載檔案、管理員主控台等也可能受影響。OpenAI 在美東時間凌晨 5 點 03 分首度通報，隨後表示已找出原因並正在部署修正，但沒有提供完全恢復的預估時間。",
+ "dive_html": "Codex Web 與 ChatGPT 同時出事，說明兩者共用後端元件，依賴 Codex 做自動化的團隊要有備援。OpenAI 只說「已找出原因」、沒有交代內容，事後檢討報告才是判斷是否再發生的關鍵。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "time": "2026-12-10T20:15:11+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

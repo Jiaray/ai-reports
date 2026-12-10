@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0534",
+ "title": "微軟揭露 ClickFix 攻擊：假驗證碼誘導加密貨幣用戶安裝惡意擴充，並濫用 OpenCode 執行攻擊者指令",
+ "line": "攻擊以 PowerShell 排程每小時重跑，讓本機 AI 代理持續執行攻擊者提示",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T18:45:54+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "微軟",
+   "OpenCode"
+  ],
+  "keyword": [
+   "ClickFix",
+   "OpenCode",
+   "惡意瀏覽器擴充"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，微軟披露一起 ClickFix 活動：目標頁面顯示假的 reCAPTCHA，指示受害者把 PowerShell 指令貼到 Windows 執行對話框。指令下載安裝程式，為瀏覽器設定檔加入偽裝成 PDF 檢視器的惡意擴充套件（可收集 Cookie 與螢幕截圖、注入攻擊者提供的 JavaScript），並啟動 PowerShell 任務執行器。任務執行器在本機未安裝時下載合法的 AI 編碼代理 OpenCode，並餵給它攻擊者控制的指令；排程工作每小時重跑安裝程式，讓代理反覆在本機執行攻擊者的提示。微軟指出，AI 代理在本機以攻擊者的提示定期運作，讓攻擊者能執行惡意的本機操作。",
+ "dive_html": "這是把合法 AI 編碼代理當成「現成後門」的案例：攻擊者不必自帶惡意程式，只要提示就能驅動。對開發團隊的啟示是，開發機上的代理工具應限制可存取的檔案與網路，並監控排程工作與瀏覽器擴充。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "以加密貨幣用戶為目標的 Windows 使用者；無 CVE，利用狀態：已遭利用（微軟揭露活動）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體處置；微軟敘述的特徵可作偵測依據（Run 對話框貼上 PowerShell、每小時重跑的排程工作、PDF 檢視器擴充）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "time": "2026-12-10T18:45:54+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

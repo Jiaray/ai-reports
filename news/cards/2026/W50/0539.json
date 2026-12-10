@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0539",
+ "title": "微軟確認 12 月 Windows 11 更新 KB5135566 造成藍牙免持通話異常，並修復 11 月更新引起的列印問題",
+ "line": "Phone Link 等依賴 HFP 的應用無法通話；列印問題已由 12 月累積更新解決",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T16:40:20+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "KB5135566",
+   "藍牙",
+   "列印",
+   "Windows 更新"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，微軟確認 2026 年 12 月 Windows 11 安全更新 KB5135566 造成部分裝置的藍牙免持設定檔（HFP）功能異常：裝置可能成功配對並連線，但免持通話功能無法使用，影響 Phone Link 等依賴免持通話的應用。另一篇報導指，微軟 12 月 9 日（週二）確認，11 月 Windows 安全更新造成的列印問題已在 12 月累積更新修復：Windows 11 為 KB5135566、Server 2025 為 KB5134635、Server 2022 為 KB5133464、Windows 10 為 KB5134642。該問題發生於列印含有高度或寬度為零的圖片的文件，主要是透過 GDI 列印 Word 文件，其他應用也可能受影響；這類「隱形」圖片常用於浮水印或版面錨定。",
+ "dive_html": "同一個 KB5135566 同時修好舊問題又引入新問題，企業 IT 在推送前最好先在小範圍試行；藍牙問題目前沒有說明解決時程。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "time": "2026-12-10T18:52:26+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "time": "2026-12-10T16:40:20+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0555",
+ "title": "Meta 開源 Universal Brain Model：一個模型讀懂 EEG、MEG、iEEG、fMRI 與 fNIRS 五種腦訊號",
+ "line": "以 11.3 萬小時腦紀錄預訓練，在 NeuralBench 的 74 項任務、60 個模型中各裝置都排第一",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T10:39:35+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Meta"
+  ],
+  "keyword": [
+   "Universal Brain Model",
+   "NeuralBench",
+   "腦機介面"
+  ]
+ },
+ "summary_html": "Meta 研究團隊在 GitHub 發布 Universal Brain Model，用同一個基礎模型處理 EEG、MEG、顱內 EEG、fMRI 與 fNIRS，各裝置各有自己的輸入層。模型以 11.3 萬小時腦紀錄預訓練，作法是重建被遮蔽的腦訊號並預測對應的刺激（文字、語音、影像、影片）；專案稱在 NeuralBench（74 項任務、60 個模型）每種裝置都排第一，且表現隨模型大小與算力提升。目前釋出的 v0.1 檢查點有 xtiny（1.6M 參數）、tiny、small、base（85M）四種，只用部分預訓練資料訓練，large（308M）標示即將推出。",
+ "dive_html": "若跨裝置泛化成立，腦機介面與臨床研究不必每種儀器各訓一個模型。目前是專案自述的基準成績，缺第三方復現，且釋出版只用部分資料訓練。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "time": "2026-12-10T10:39:35+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "259 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50832741",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 259,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

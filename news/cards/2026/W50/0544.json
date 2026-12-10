@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0544",
+ "title": "通義千問發表 Qwen-SVG：用純 SVG 程式碼統一生成圖像、影片、文字與音訊",
+ "line": "千問團隊以單一 SVG 檔承載四種模態，由瀏覽器渲染並以 JavaScript 解碼",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T19:08:13+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "阿里巴巴",
+   "通義千問"
+  ],
+  "keyword": [
+   "Qwen-SVG",
+   "多模態",
+   "SVG"
+  ]
+ },
+ "summary_html": "IT之家報導，通義千問團隊 12 月 10 日提出 Qwen-SVG，以結構化程式碼描述圖像、影片、文字與聲音，整合進同一份 SVG 檔，透過瀏覽器渲染與 JavaScript 解碼實現多模態生成。技術分四部分：CodeImage 用 path 與漸層元素畫圖；CodeVideo 以 animateTransform 或 CSS keyframes 加入運動；CodeLanguage 統一文字內容與字形，可生成書法；CodeAudio 以 MDCT 編碼的量化餘弦係數表示音訊，由 JavaScript 解碼器重建波形。團隊展示 107 行程式碼重建 73,168 個取樣點的音訊，並以哆啦 A 夢喝茶的例子把四種內容寫進同一個 SVG。團隊也說，受限於 SVG 表達能力，這仍是初步探索。",
+ "dive_html": "賣點是輸出可讀、可編輯、可組合，而不是追求像素品質，對需要程式化修改生成內容的前端與工具鏈較有意義。但團隊只展示範例、沒有給與主流影像或音訊模型的對比數字，實用性仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+   "url": "https://www.ithome.com/1/040/101.htm",
+   "time": "2026-12-10T19:08:13+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

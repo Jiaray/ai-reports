@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0545",
+ "title": "NousResearch/hermes-agent：帶學習循環與持久記憶的自主 AI 代理",
+ "line": "由 Nous Research 開發，可在 $5 VPS 到 GPU 叢集間執行並透過 Telegram 等平台對話",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "org": [
+   "Nous Research"
+  ],
+  "keyword": [
+   "Hermes Agent",
+   "AI 代理",
+   "持久記憶",
+   "技能學習"
+  ]
+ },
+ "summary_html": "GitHub Trending 單日新增約 376 顆星。依 README，Hermes Agent 自稱是「唯一具內建學習循環」的 AI 代理：能從經驗建立技能、使用中改進技能、主動提醒自己保存知識、搜尋過往對話，並在跨工作階段中累積對使用者的模型。可在 $5 VPS、GPU 叢集或閒置時成本近乎為零的無伺服器環境執行；模型不綁定（Nous Portal、OpenRouter、OpenAI 或自訂端點，以 `hermes model` 切換）。功能包括完整終端介面（TUI）、同一個閘道行程串接 Telegram、Discord、Slack、WhatsApp、Signal 與 CLI、內建 cron 排程、平行子代理、六種終端後端（本機、Docker、SSH、Modal、Daytona、Vercel Sandbox），並相容 agentskills.io 開放標準，提供批次軌跡生成與軌跡壓縮供訓練下一代工具呼叫模型。支援 Linux、macOS、WSL2 與原生 Windows 安裝。",
+ "dive_html": "創新在把「技能自生成並持續改進」做成預設行為；工程上以單一閘道統一多平台訊息，並用 FTS5 搜尋加 LLM 摘要做跨會話回憶。與其他代理框架相比，它強調閒置成本與模型中立；README 的「唯一」屬自述，記憶與技能自改進的實際品質沒有數字佐證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Hermes Agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "+376 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

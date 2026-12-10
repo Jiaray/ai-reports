@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0565",
+ "title": "PsyPhys-Bench：31 款視覺語言模型讀不出臉上的心跳與呼吸，新模型把心率誤差降到 4.9 bpm",
+ "line": "評測發現 VLM 辨識表情與眼睛狀態尚可，但生理訊號估計與接觸式感測器幾乎不相關",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T08:00:00+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "PsyPhys-Bench",
+   "視覺語言模型",
+   "生理訊號"
+  ]
+ },
+ "summary_html": "論文提出 PsyPhys-Bench，含 21 個公開資料集的 10,110 個測試項，涵蓋六種臉部與生理訊號及三種依賴這些訊號的狀態，生理標籤來自接觸式感測器。對 31 款視覺語言模型（VLM）的測試顯示，情緒與眼睛狀態的辨識遠高於隨機，視線部分可辨，但生理估計與感測器的相關係數都不超過 0.17，與模型大小或是否開啟思考模式無關；依賴視線的駕駛注意力幾乎每次都高於隨機，依賴心率的「剛運動過」幾乎都辨不出，但若把心率以文字給三個大型 VLM 它們能辨識，問題在感知端。作者指出，脈搏造成的微小膚色變化在視覺編碼器早期層被抑制，語言模型之前也沒有元件比較相鄰影格。他們在 20 億參數 VLM 的編碼器旁加入膚色平均與影格比較，稱為 PsyPhys-VLM，在未見過的資料集上心率平均誤差 4.9 bpm，辨識「剛運動過」的平衡準確率為 60.9%，其他評測 VLM 最高 52.7%。",
+ "dive_html": "論文把失敗歸因到視覺編碼器而非語言推理，修補方式很輕量，顯示不少「看不到」的能力可能是前端抽取被丟掉。結果限於論文自建的基準與 2B 模型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+   "url": "https://huggingface.co/papers/2612.13820",
+   "time": "2026-12-10T08:00:00+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "+110",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

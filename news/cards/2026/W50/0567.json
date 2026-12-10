@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0567",
+ "title": "CausalViT：以固定歷史記憶處理百萬級視覺 token 的因果視覺編碼器，LLM 預填充在 256K 上下文快 2.23 倍",
+ "line": "混合 Kimi Delta Attention 與 MoTA，搭配 PatchSelector 去除 60%–75% 視覺 token",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T08:00:00+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "CausalViT",
+   "視覺編碼器",
+   "長影片"
+  ]
+ },
+ "summary_html": "論文提出 CausalViT，一種可擴展到百萬級視覺 token 且歷史記憶固定的原生因果視覺編碼器。核心是 3:1 混合時空骨幹：幀內雙向互動、跨幀嚴格因果，其中 Kimi Delta Attention（KDA）以固定大小的遞迴狀態傳遞長程時間脈絡，Mixture-of-Time Attention（MoTA）直接存取有界的近期鄰域，並配合連續時間編碼與硬體高效核心。訓練分兩階段：先 200 億圖文對，再 50 億圖文與 100 萬小時影片文字資料。論文稱在公平比較下，圖像檢索、圖像理解（平均 +3.40）與凍結編碼器的長影片基準都超越主流視覺編碼器；搭配的 PatchSelector 去除 60%–75% 視覺 token 且準確率近乎無損，在 256K 上下文帶來 2.23 倍 LLM 預填充加速。",
+ "dive_html": "賣點是把視覺端記憶壓成固定大小，使小時級影片與串流輸入成本不隨長度暴增。所有數字都是作者自報，且與誰比較、基準細節需看原文。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "url": "https://huggingface.co/papers/2612.11463",
+   "time": "2026-12-10T08:00:00+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "+77",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

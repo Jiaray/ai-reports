@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 90,
+ "next_id": 92,
  "items": [
   {
    "id": "E1",
@@ -1433,6 +1433,34 @@
    "resolved_at": "2026-12-10T16:46:32+08:00",
    "resolved_by": "model",
    "resolution": "同一場 Fed 12 月決議，原卡已涵蓋升息、點陣圖與華許記者會，後開的卡為重複"
+  },
+  {
+   "id": "E90",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0529",
+    "2026-W50-0511"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.56；相同的機構人物：憲法法院、曹喜大、韓國國會）",
+   "proposed": {},
+   "found_at": "2026-12-10T20:48:33+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E91",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0541",
+    "2026-W49-0926"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.41；同事件串：AI 破解加密傳聞）",
+   "proposed": {},
+   "found_at": "2026-12-10T20:48:33+08:00",
+   "resolved_at": null
   }
  ]
 }

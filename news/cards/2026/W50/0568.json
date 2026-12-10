@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0568",
+ "title": "Spec2Repo：從行為規格生成整個程式庫，最強模型只解決 8.7% 的題目",
+ "line": "150 項任務、16,597 個測試，代理常在元件交接處差一兩個行為",
+ "born_at": "2026-12-10T20:48:33+08:00",
+ "first_reported_at": "2026-12-10T08:00:00+08:00",
+ "updated_at": "2026-12-10T20:48:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Spec2Repo",
+   "程式碼代理",
+   "基準測試"
+  ]
+ },
+ "summary_html": "論文提出 Spec2Repo，在空工作區與行為規格下，評估語言模型生成整個軟體庫，涵蓋五種程式語言共 150 項任務，測試共 16,597 個，只透過宣告的公開介面驗證，並分成 1,962 項能力，以通過全部測試的比例（FCR）計分。對六個前沿模型、兩種代理框架的大規模評測中，表現最好的模型解決 73.2% 的能力，但只完整解決 8.7% 的問題。作者發現，模型多半只漏掉一兩個行為，且常出現在元件交接處：需求的程式碼存在但寫錯。代理用與實作同一份理解寫出的單元測試自我驗證，所以通過單元測試就停手，而不是程式碼真正正確。",
+ "dive_html": "73.2% 的能力通過率與 8.7% 的完整解題率落差很大，說明「差一點」是代理做大型專案的主要缺口；用同一份理解寫測試自我驗證，也點出需要獨立驗證來源。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "url": "https://huggingface.co/papers/2612.13254",
+   "time": "2026-12-10T08:00:00+08:00",
+   "added_at": "2026-12-10T20:48:33+08:00",
+   "heat_raw": "+28",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
