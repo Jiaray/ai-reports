@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0447",
+ "title": "AI 驅動攻擊衝擊至少 17 州失業保險系統，7 州下線入口網站",
+ "line": "美國官員稱自 12 月 4 日起，失業給付系統出現死者申請暴增與申請人資料被改的異常",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T10:11:31+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "美國勞工部",
+   "LexisNexis Risk Solutions"
+  ],
+  "keyword": [
+   "失業保險",
+   "AI 攻擊",
+   "帳戶盜用"
+  ]
+ },
+ "summary_html": "華盛頓郵報與美聯社 12 月 9 日報導，AI 攻擊過去六天衝擊至少 17 州的失業保險系統，造成至少 7 州把入口網站下線。一名不願具名的受影響州官員告訴美聯社，美國勞工部在 9 日與各州的會議上得知這些從 12 月 4 日（週五）開始的攻擊；異常包括已故者提出的失業給付申請激增，以及申請人電子郵件與銀行資料被大量更動，各州情況不同。LexisNexis Risk Solutions 政府業務執行長 Haywood Talcove 認為攻擊可能很快、甚至已經更廣泛，並主張政府機關暫時封鎖 AI 代理；他特別擔心州稅務機關受害，攻擊者可能來自海外。勞工部未立即回覆提問。",
+ "dive_html": "死者申請與銀行資料變更是典型的詐領與帳戶接管特徵，AI 的作用應在於自動化大量填表與規避驗證。官員說法仍屬匿名轉述，攻擊手法、損失金額與是否有單一幕後組織都未公開。對線上服務團隊的啟示是：身分驗證與「資料變更」流程需要速率限制與二次驗證，而非只擋登入；下一步看勞工部是否公布損失與防護指引。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "至少 17 個美國州的失業保險系統；至少 7 州把網站下線，AP 一度發現堪薩斯、馬里蘭、密蘇里、紐澤西、賓州、南卡羅來納、南達科他、德州與威斯康辛共 9 州網站離線，但不確定都與攻擊有關；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "部分州在網站下線期間公告改以電話申請；原文未提供技術上的緩解措施"
+  }
+ ],
+ "sources": [
+  {
+   "name": "AP (Google News fallback)",
+   "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+   "time": "2026-12-10T11:20:00+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Techmeme",
+   "title": "A US official says 17+ states' unemployment sites have been hit by AI-enabled attacks since December 4, with at least seven states taking their portals offline (Geoff Mulvihill/Associated Press)",
+   "url": "https://www.techmeme.com/261209/p57#a261209p57",
+   "time": "2026-12-10T11:01:45+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "The Guardian World",
+   "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+   "time": "2026-12-10T10:11:31+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

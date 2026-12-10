@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0450",
+ "title": "CISA 將 6 個漏洞列入已遭利用清單，含 IIS 的 NemesIIS、Cisco 郵件閘道與 F5 BIG-IP APM",
+ "line": "清單同時涵蓋 WhatsApp、Linux 核心與 F5 AI Guardrails，聯邦機關須在 12 月 12 日或 23 日前修補",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T11:00:00+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "Microsoft",
+   "Cisco",
+   "F5",
+   "Meta",
+   "Searchlight Cyber"
+  ],
+  "keyword": [
+   "KEV",
+   "CVE-2026-142748",
+   "NemesIIS",
+   "CVE-2026-131530"
+  ]
+ },
+ "summary_html": "美國 CISA 12 月 9 日表示，已掌握 6 個漏洞遭積極利用的證據，將其列入已知遭利用漏洞（KEV）目錄。清單包括 WhatsApp 的 CVE-2026-23871、Linux 核心的 CVE-2026-52910、Cisco Secure Email Gateway 的 CVE-2026-131530、Microsoft .NET Framework 的 CVE-2026-142748、F5 AI Guardrails 與 Red Team 的 CVE-2026-144435，以及 F5 BIG-IP APM 的 CVE-2026-145717。其中最受關注的是 IIS 與 ASP.NET 環境的 CVE-2026-142748，發現者 Searchlight Cyber 將它命名為 NemesIIS，警告 Windows Server 2012 以上版本都受影響，攻擊者只需單一 HTTP 請求即可利用，難度不高。CISA 依 BOD 26-04 要求聯邦機關優先修補公開暴露、利用後可取得資產完全控制權的 KEV 漏洞，並要求檢查修補前是否已被入侵；該指令只適用聯邦文職機關，但 CISA 鼓勵所有組織比照辦理。",
+ "dive_html": "這份清單涵蓋的 Windows IIS、郵件閘道、F5 與 Linux 核心都是常見的對外基礎設施，台灣團隊若有使用，應以清單上的 CVE 逐項比對資產。NemesIIS 的單一請求利用門檻最低，應先處理；Cisco 郵件閘道在無緩解措施下只能升級。KEV 列入代表已有實際攻擊，優先順序應高於一般高風險漏洞。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "六個漏洞：CVE-2026-23871（WhatsApp 輸入驗證不當）、CVE-2026-52910（Linux 核心 BPF reuseport 競爭條件）、CVE-2026-131530（Cisco Secure Email Gateway 動態執行程式碼指令處理不當）、CVE-2026-142748（Microsoft .NET Framework 程式碼注入，即 NemesIIS）、CVE-2026-144435（F5 AI Guardrails 與 Red Team 的 SSRF）、CVE-2026-145717（F5 BIG-IP APM eval 注入）；嚴重度：原文未提供各項分數；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "CISA 要求聯邦文職機關依期限修補：其中 4 個為 12 月 12 日、其餘 2 個為 12 月 23 日；CISA 鼓勵所有組織以風險為基礎優先處理 KEV 漏洞；各廠商修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+   "url": "https://www.ithome.com.tw/news/181189",
+   "time": "2026-12-10T11:00:00+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "CISA",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "time": null,
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0490",
+ "title": "Cocos 4.0 音訊更新：.aac 檔可直接匯入為 AudioClip，已在 Android 12 與 OpenHarmony 模擬器驗證解碼",
+ "line": "改動已合入 4.0 引擎分支，起因是社群提交的 OpenHarmony 音訊問題與重現樣本",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-09T20:17:52+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 4.0",
+   "AudioClip",
+   "AAC",
+   "OpenHarmony"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "Cocos 中文社區論壇上，發文者 llsansun 說明，在包含此次更新的 Cocos 4.0 中，專案可直接匯入 .aac 格式的背景音樂、語音或短音效，沿用 AudioClip 與 AudioSource 的用法，省去匯入前另外轉檔的步驟。改動已合入 4.0 引擎分支，中英文手冊也已更新。用法是把 .aac 拖進編輯器資源管理器產生 AudioClip，再為場景節點加 AudioSource 並把資源拖到 Clip 屬性，勾選 Play On Awake 或在腳本中呼叫 audioSource.play()。目前驗證範圍是：同一份 .aac 樣本已在 Android 12 與 OpenHarmony 模擬器上成功解碼出有效 PCM 資料；發布前須用專案實際音訊建置，並在目標真機上確認可正常發聲。這次更新源自社群提交的 OpenHarmony 音訊問題與重現樣本；若遇到匯入失敗或播放異常，作者請附引擎版本、目標平台與可公開的最小音訊樣本。帖子只有一則回覆，內容是提醒發文者去官方群組。",
+ "dive_html": "對做微信小遊戲與鴻蒙平台的團隊，.aac 直接匯入能減少素材管線的轉檔步驟，但驗證只到模擬器，真機尤其是鴻蒙裝置的相容性仍須自行測試。此功能在 4.0（尚在 Beta）而非 3.8 系列，現階段不需要為此升級。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos 4.0 音频更新｜`.aac` 文件可以直接导入为 AudioClip",
+   "url": "https://forum.cocos.org/t/topic/178386",
+   "time": "2026-12-09T20:17:52+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "183 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

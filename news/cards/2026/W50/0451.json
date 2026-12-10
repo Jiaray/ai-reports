@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0451",
+ "title": "Cisco Secure Email Gateway 嚴重漏洞 CVE-2026-131530：未經驗證即可以 root 權限執行指令，已列入 CISA 已遭利用清單",
+ "line": "惡意郵件標頭可觸發 Anti-Spam 引擎程式碼注入，Cisco 稱無緩解措施、須升級",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T08:10:33+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "Cisco",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "CVE-2026-131530",
+   "Secure Email Gateway",
+   "AsyncOS",
+   "root RCE"
+  ]
+ },
+ "summary_html": "Cisco 12 月 9 日發布安全公告（cisco-sa-esa-code-inj-8zUTerfW），指 Cisco AsyncOS 的 Secure Email Gateway 其 Anti-Spam 引擎存在程式碼注入漏洞，未經驗證的遠端攻擊者可藉由夾帶在特定 SMTP 標頭的惡意程式碼，以 root 權限在底層作業系統執行指令；原因是郵件標頭解析的防護不足。公告指出這個弱點單獨評分偏中度，但由一串各自最多為中度的弱點組合，可讓攻擊者提權至 root，因此 Cisco 把影響評級定為 Critical。同日，CISA 把 CVE-2026-131530 列入 KEV，表示已有遭利用證據；Hacker News 上相關討論標題也稱「正遭利用」。",
+ "dive_html": "攻擊面是「經過閘道的一封惡意郵件」，不需要登入或使用者互動，位於郵件入口的設備又常被視為可信，因此一旦被控，風險會擴及內網郵件流量。CVSS 6.5 容易讓以分數排序的修補流程低估它，應依 Cisco 的 Critical 評級與 KEV 狀態處理；不能靠暫時緩解，只能升級。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Cisco Secure Email Gateway（實體與虛擬設備）；CVE-2026-131530（CWE-95）；CVSS 基本分 6.5，但 Cisco 因多個弱點串接可提權至 root，將安全影響評級定為 Critical；利用狀態：已遭利用（CISA 已列入 KEV）"
+  },
+  {
+   "name": "處置",
+   "html": "Cisco 已釋出修補軟體，修補版本號原文摘錄未提供；Cisco 稱沒有可替代的緩解措施，且修補版本可封鎖整條攻擊鏈"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "time": "2026-12-10T08:10:33+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "116 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50831338",
+   "family": "sec.cloudapps.cisco.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 116,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

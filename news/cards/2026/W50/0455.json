@@ -1,0 +1,120 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0455",
+ "title": "OpenAI 首度公布單次查詢耗資源：ChatGPT 與 Codex 耗電中位數 0.33 瓦時、平均 2.9 瓦時",
+ "line": "少數長時間高負載任務把平均耗電拉到中位數近九倍，直接用水平均是中位數近 500 倍",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T00:43:20+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "能源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Google Cloud",
+   "Azure",
+   "CoreWeave"
+  ],
+  "person": [
+   "奧特曼"
+  ],
+  "keyword": [
+   "AI 耗電",
+   "AI 用水",
+   "Codex",
+   "傑文斯悖論"
+  ]
+ },
+ "summary_html": "OpenAI 12 月 9 日發表技術報告，首度公布 ChatGPT 與 Codex 單次查詢在推論階段的電力、用水與碳排估算。以今年 7 月資料計，合併查詢的耗電中位數為 0.33 瓦時，約等於電視播放 15 秒；資料中心現場用水中位數 0.002 毫升；美國站點碳排中位數 0.15 公克二氧化碳當量。但平均耗電達 2.9 瓦時，現場用水平均 0.97 毫升，差距來自少數長時間、運算量大的任務，例如請 Codex 從實驗室數據篩選候選藥物；OpenAI 建議估算總用電應以平均值為準。美國站點發電端的間接用水中位數 0.91 毫升、平均 11 毫升。研究抽樣 7 月 0.1% 的查詢，結合 Google Cloud、Azure 與 CoreWeave 的紀錄，涵蓋其推論算力逾 27%；3 到 7 月每次查詢平均耗電下降 27%、現場用水減少 49%。報告不含 API 流量、訓練、資料中心興建與晶片製造，若把某旗艦模型預訓練成本攤到每次查詢，約再加 2.43 瓦時，也沒有公布整體用水與碳排總量。",
+ "dive_html": "這份報告的重點不在中位數，而在平均值遠高於第 90 百分位：隨著代理式、長時間任務變成主流，單位查詢的資源消耗分布會愈來愈偏斜，用「一次提問耗多少」的口徑會低估總量。未公布總量與訓練端成本，也讓外界仍無法判斷對電網與水資源的實際壓力；與 Google 去年公布的 Gemini 中位數 0.24 瓦時比較時，須留意兩家口徑並不相同。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
+   "url": "https://technews.tw/2026/12/10/openai-power-users-are-driving-up-water-and-energy-use/",
+   "time": "2026-12-10T11:30:10+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "每问一次AI，要消耗多少水和电？OpenAI发布首份详细测算报告",
+   "url": "https://www.36kr.com/p/4105860597827335",
+   "time": "2026-12-10T11:59:39+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "time": "2026-12-10T05:02:22+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "216 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50828791",
+   "family": "openai.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "AI's water use is colossal – scientists are now revealing just how big",
+   "url": "https://www.nature.com/articles/d41586-026-04017-8",
+   "time": "2026-12-10T00:43:20+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "53 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50824941",
+   "family": "nature.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 216,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

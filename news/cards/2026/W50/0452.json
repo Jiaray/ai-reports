@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0452",
+ "title": "Fortinet 證實 FortiManager 驗證繞過漏洞已遭利用，CVSS 9.6",
+ "line": "FortiManager 與 FortiAnalyzer 8.0.1 至 8.0.2 及 7.6.8 受影響，須升級或限制管理介面來源",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T09:10:32+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Fortinet"
+  ],
+  "keyword": [
+   "FortiManager",
+   "FortiAnalyzer",
+   "FG-IR-26-290",
+   "驗證繞過"
+  ]
+ },
+ "summary_html": "Fortinet 的 PSIRT 公告 FG-IR-26-290 指出，FortiManager 與 FortiAnalyzer 的管理介面存在不當驗證漏洞，未經驗證的攻擊者可透過特製 HTTP 或 HTTPS 請求執行未授權程式碼或指令。Fortinet 已在 FortiManager 上觀察到實際利用，並公布 4 個入侵指標 IP 與一個新增檔案 /tmp/a_auth_keys.bak。受影響版本為 8.0 的 8.0.1 至 8.0.2 與 7.6 的 7.6.8，7.4 與 7.2 不受影響；修補版本為 8.0.3 以上與 7.6.9 以上。若暫時無法升級，可用 local-in policy 限制可連入管理介面的來源 IP。Hacker News 標題載明 CVSS 為 9.6。",
+ "dive_html": "FortiManager 集中管理整批防火牆設定，一旦被控等同取得整個網路邊界的設定權，因此即使受影響版本範圍不大，也應優先清查 8.0.1–8.0.2 與 7.6.8。檢查 /tmp/a_auth_keys.bak 可判斷是否已被入侵，管理介面不應暴露在公網，這比單靠修補更能降低此類風險。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "FortiManager、FortiAnalyzer 及其雲端版的 8.0.1 至 8.0.2 與 7.6.8；7.4、7.2 不受影響；漏洞為管理介面的不當驗證（CWE-287），未經驗證者可透過特製 HTTP/HTTPS 請求執行未授權程式碼或指令；CVSS 9.6（依標題）；CVE 編號原文摘錄未提供；利用狀態：已遭利用（FortiManager 上已觀察到）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 8.0.3 以上或 7.6.9 以上；暫時緩解：以 local-in policy 只允許管理員 IP 連入 443，或為所有管理員設定受信任主機（只要有一位管理員未限制，裝置仍會接受管理存取）；Fortinet 公布了 4 個入侵指標 IP 與新增檔案 /tmp/a_auth_keys.bak，可用 diagnose system filesystem list tmp 檢查"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "time": "2026-12-10T09:10:32+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "93 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50831882",
+   "family": "fortiguard.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 93,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

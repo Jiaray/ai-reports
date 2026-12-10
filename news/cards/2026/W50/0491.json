@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0491",
+ "title": "Backblaze B2 檔案瀏覽頁的 LinkedIn 追蹤碼外送使用者檔名，公司已移除",
+ "line": "研究員發現點擊檔案時，檔名與上傳時間等中繼資料被送往 LinkedIn；執行長稱非刻意、也非駭客入侵",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-10T05:12:15+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Backblaze",
+   "LinkedIn"
+  ],
+  "person": [
+   "Gleb Budman",
+   "Simon Fondrie-Teitler"
+  ],
+  "keyword": [
+   "追蹤像素",
+   "B2",
+   "隱私外洩"
+  ]
+ },
+ "summary_html": "Ars Technica 報導，Backblaze 表示已移除 B2 雲端儲存服務中，會把使用者檔案中繼資料傳給 LinkedIn 的追蹤工具。上月有 Bluesky 使用者指出檔案瀏覽介面載入多個追蹤器，其中包括 LinkedIn；資安研究員 Simon Fondrie-Teitler 的截圖顯示，點擊檔名時會向 LinkedIn 廣告端點送出資料，解碼後是 JSON，其中含被點選的檔名（含路徑）與上傳時間。貼文本月傳到 Reddit，Backblaze 執行長 Gleb Budman 本週表示，該工具已從登入後的網站移除，這個問題「既非刻意、也不是駭客攻擊」。報導並指出這並非 Backblaze 首次被發現把中繼資料送給第三方：2021 年公司也曾承認誤把 Facebook 廣告像素加到登入後頁面。",
+ "dive_html": "事件根源是行銷追蹤碼被放進帶有客戶資料的登入後頁面，檔名本身就可能洩漏專案與客戶資訊。這類問題與漏洞不同，檢出需靠網路請求稽核；同一家公司第二次發生，顯示管理上缺少對登入後頁面第三方腳本的審查。用到儲存服務的團隊可檢查控制台是否載入第三方追蹤腳本。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Backblaze B2 雲端儲存服務的檔案瀏覽介面；點擊檔案時，被 base64 與 gzip 編碼的中繼資料送到 LinkedIn 廣告端點，內含被點選的檔名（含非頂層路徑）與上傳時間資訊；受影響使用者人數：原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "Backblaze 已把第三方追蹤工具從登入後的網站區域移除；公司表示仍在評估原因以避免再發生"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "time": "2026-12-10T05:12:15+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "219 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50828924",
+   "family": "Ars Technica",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 219,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

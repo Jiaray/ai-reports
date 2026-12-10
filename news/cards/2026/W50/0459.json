@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0459",
+ "title": "Weight Space Labs 發表 Theta：首個直接在神經網路權重上訓練的 30 億參數基礎模型",
+ "line": "Theta 以 5 萬個開放權重模型訓練，可把網路編碼成潛在向量並解碼回可運作的權重",
+ "born_at": "2026-12-10T12:48:25+08:00",
+ "first_reported_at": "2026-12-09T08:00:00+08:00",
+ "updated_at": "2026-12-10T12:48:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": true,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Weight Space Labs"
+  ],
+  "keyword": [
+   "Theta",
+   "權重空間學習",
+   "Hugging Face"
+  ]
+ },
+ "summary_html": "Weight Space Labs 發表 Theta，稱是首個直接以神經網路權重為資料訓練的基礎模型，屬於把權重視為一種資料型態的「權重空間學習」。Theta 為 30 億參數，用從逾 320 萬個 Hugging Face 模型中挑出的 5 萬個開放權重網路訓練，可把任何網路編碼成緊湊的潛在向量，再解碼回可運作的權重；其潛在空間平滑、可微分，能在單張 GPU 上以梯度在數秒內移動網路。官方展示的能力包括：把 5 萬個 Hugging Face 模型嵌入後，相關模型會聚在一起；重建沒見過的網路並壓縮 2 倍，例如重建的 ImageNet ResNet-50 top-1 準確率為 60.4%，在潛在空間精修 10 步後升到 67.4%（原始為 76.3%）。官方與「權重空間程式設計」（讓 LLM 讀文字化權重並推理修改，每個模型耗費數百萬 token）作對比。該文在 Hacker News 獲 511 分。",
+ "dive_html": "這是研究預覽：重建準確率仍低於原模型，距離實用的模型編輯或檢索還有距離。有意思的是它把模型譜系檢索與壓縮放進同一個潛在空間，若能擴大到更大的網路，可能成為模型管理工具；成效目前只有官方自行展示的數字。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Introducing Theta",
+   "url": "https://weightspacelabs.ai/theta/",
+   "time": "2026-12-09T08:00:00+08:00",
+   "added_at": "2026-12-10T12:48:25+08:00",
+   "heat_raw": "511 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50823377",
+   "family": "weightspacelabs.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 511,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
