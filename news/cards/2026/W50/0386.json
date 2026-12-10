@@ -5,8 +5,8 @@
  "line": "Searchlight Cyber 與 OpenAI 模型發現的漏洞已公開完整技術細節與可用利用程式",
  "born_at": "2026-12-09T16:47:48+08:00",
  "first_reported_at": "2026-12-09T14:42:54+08:00",
- "updated_at": "2026-12-10T08:48:24+08:00",
- "version": 2,
+ "updated_at": "2026-12-10T16:45:25+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -233,6 +233,18 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "iThome 資安",
+   "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
+   "url": "https://www.ithome.com.tw/news/181200",
+   "time": "2026-12-10T12:00:00+08:00",
+   "added_at": "2026-12-10T16:45:25+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
  "log": [
@@ -243,6 +255,14 @@
    "html": "漏洞公開不到 24 小時就出現攻擊。The Hacker News 引述 Previdian 的感測器資料：已有 16 個攻擊者 IP 發動 126 次利用嘗試，內容是以回應標頭或內文的特徵標記驗證能否遠端執行程式碼，Previdian 表示尚未確認有成功入侵。The Register 引述 Huntress 稱，公開後 36 小時內已有逾 1,400 個組織遭到入侵；CyberScoop 則報導攻擊在數小時內開始，數百台伺服器在管理員來得及修補前已受影響。三家說法的規模不同，來源為各自的偵測資料。Previdian 指出，此漏洞位於底層 ASP.NET 框架而非個別應用程式，.NET 5 以上與 .NET Core 不受影響。",
    "update": "NemesIIS 公開後數小時即遭攻擊，Huntress 稱 36 小時內逾 1,400 個組織受害",
    "refocus": true
+  },
+  {
+   "at": "2026-12-10T16:45:25+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "資安公司 Huntress 統計，截至 12 月 10 日 2 時 30 分（UTC），已有 2,261 臺主機、2,064 個組織受 NemesIIS 攻擊活動影響，較 12 月 9 日 21 時（UTC）的 1,579 臺、約 1,437 個組織在數小時內增加 43%。攻擊始於 12 月 9 日，多數受害伺服器被用來測試能否執行程式碼並跑基本偵察指令，少數案例出現部署 ASPX Web Shell、竊取雲端憑證與安裝 XMRig 挖礦程式。Huntress 呼籲優先修補對外公開的 IIS 伺服器並在更新後重新啟動；若已遭入侵，需檢查 ASP.NET 機器金鑰是否外洩，以免攻擊者在修補後用偽造的 ViewState 再次進入。",
+   "update": "Huntress 統計 NemesIIS 攻擊已波及 2,261 臺主機、2,064 個組織，數小時內增加 43%",
+   "refocus": false
   }
  ],
  "heat": {

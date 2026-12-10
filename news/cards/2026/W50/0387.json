@@ -5,8 +5,8 @@
  "line": "三家廠商表示尚未看到攻擊；SAP 12 月更新共修補 24 個漏洞",
  "born_at": "2026-12-09T16:47:48+08:00",
  "first_reported_at": "2026-12-09T14:22:09+08:00",
- "updated_at": "2026-12-10T08:48:24+08:00",
- "version": 2,
+ "updated_at": "2026-12-10T16:45:25+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -109,6 +109,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "time": "2026-12-10T14:41:22+08:00",
+   "added_at": "2026-12-10T16:45:25+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
  "log": [
@@ -118,6 +130,14 @@
    "version": 2,
    "html": "資安公司 Previdian 表示，在 Ivanti 公布 CVE-2026-126124 的隔天，其誘捕網路捕捉到疑似遠端程式碼執行的探測：攻擊者透過 PowerShell 執行 Windows 指令並讓主機連線到外部伺服器。Previdian 無法判斷對方鎖定的是新漏洞，還是九月已修補、同為不安全反序列化的 CVE-2026-12744 與 CVE-2026-12745（CVSS 皆 9.8），暫不公開酬載。Ivanti 表示未發現漏洞遭利用，SecurityWeek 也未找到其他公開的利用報告，因此目前只能確認一次疑似利用嘗試。修補版本：雲端或對應產品更新到 2026.3.1.3，地端 2025.3、2025.4、2026.1、2026.2 套用 2026 年 11 月安全更新（ICSDA 整理）。",
    "update": "Ivanti ITSM 滿分漏洞公布隔天，誘捕網路已捕捉疑似利用嘗試，目標漏洞未明",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-10T16:45:25+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "威脅情報公司 Previdian 表示，其全球誘捕網路在 Ivanti 公布修補的隔天，捕捉到針對 Ivanti ITSM 誘餌主機的疑似利用嘗試：一個帶有 .NET 反序列化酬載的特製 HTTP POST 請求，意圖用 PowerShell 執行 Windows 指令並對外部伺服器發出 HTTP 請求，用來確認能否遠端執行程式碼。Previdian 創辦人 Ryan Dewhurst 說明了酬載用途，但該公司表示不確定攻擊者鎖定的是 CVE-2026-126124，還是另兩個先前已揭露的 Ivanti ITSM 漏洞。Ivanti 同批公布的還有三個評分 8.8 的 SQL 注入漏洞（CVE-2026-126125 至 126127），發現者為研究人員 Mohamed Elawadly，修補版本為 ITSM 2026.3.1.3 及各地端版本的 2025.3、2025.4、2026.1、2026.2 之 11 月安全修補。",
+   "update": "Ivanti ITSM 滿分漏洞修補公布隔天，Previdian 的誘捕網路已捕捉到疑似遠端執行利用嘗試",
    "refocus": false
   }
  ],

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 89,
+ "next_id": 90,
  "items": [
   {
    "id": "E1",
@@ -1417,6 +1417,20 @@
    "resolved_at": "2026-12-10T12:51:23+08:00",
    "resolved_by": "model",
    "resolution": "同一件事：眾院 344 比 74 通過短期撥款案、參院另推套案，兩張卡內容重疊"
+  },
+  {
+   "id": "E89",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0505",
+    "2026-W50-0412"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.62；相同的機構人物：聯準會、華許）",
+   "proposed": {},
+   "found_at": "2026-12-10T16:45:25+08:00",
+   "resolved_at": null
   }
  ]
 }

@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0509",
+ "title": "Apache HTTP Server 2.4.72 修補 mod_http2 重大漏洞 CVE-2026-137827，啟用 HTTP/2 並做反向 DNS 查詢者可能被遠端執行程式碼",
+ "line": "影響 2.4.17 至 2.4.71，預設設定不受影響；這是四週內第二個 HTTP/2 模組重大漏洞",
+ "born_at": "2026-12-10T16:45:25+08:00",
+ "first_reported_at": "2026-12-10T15:27:01+08:00",
+ "updated_at": "2026-12-10T16:45:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache 軟體基金會"
+  ],
+  "keyword": [
+   "Apache HTTP Server",
+   "mod_http2",
+   "CVE-2026-137827"
+  ]
+ },
+ "summary_html": "Apache 軟體基金會於 12 月 9 日隨 2.4.72 版公布 CVE-2026-137827，該版共修補 14 個安全漏洞。問題出在處理 HTTP/2 的 mod_http2 模組：用戶端在單一連線平行送出多個請求，而請求觸及需要把用戶端 IP 反查為主機名稱的資源時，模組未能協調這些平行工作，造成堆積記憶體（heap）毀損，可使子行程當機並可能導致遠端執行程式碼。受影響版本橫跨十多年（2.4.17 至 2.4.71）。報導指這是該伺服器 HTTP/2 程式碼四週內第二個重大漏洞。Apache 的公告指出，只有同時啟用 HTTP/2 並設定會做反向 DNS 查詢的伺服器受影響，兩者預設皆未開啟：伺服器預設只提供 HTTP/1.1，HostnameLookups 預設為 Off。",
+ "dive_html": "預設不受影響降低了攻擊面，但「Require host」這類以主機名稱做存取控管的規則很常見，管理者可能沒意識到自己已進入受影響範圍。台灣團隊應先盤點是否同時開了 HTTP/2 與主機名稱型規則，再排升級；原文未說已有利用，但同一模組一個月內連出兩個重大漏洞，值得把 mod_http2 的更新列為優先項。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Apache HTTP Server 2.4.17 至 2.4.71 的 mod_http2；CVE-2026-137827；嚴重度為重大（原文未提供 CVSS 分數）；利用狀態：未說明。僅在啟用 HTTP/2 且設定會對用戶端位址做反向 DNS 查詢（例如 Require host 或 HostnameLookups On）時受影響，兩者皆非預設。"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 2.4.72；暫時緩解可停用 HTTP/2 或移除會觸發反向 DNS 查詢的設定（Require host 即使 HostnameLookups 為 Off 也會觸發查詢）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "time": "2026-12-10T15:27:01+08:00",
+   "added_at": "2026-12-10T16:45:25+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
