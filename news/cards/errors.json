@@ -1442,11 +1442,13 @@
     "2026-W50-0511"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.56；相同的機構人物：憲法法院、曹喜大、韓國國會）",
    "proposed": {},
    "found_at": "2026-12-10T20:48:33+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-10T20:52:58+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是表決前預告，新卡是表決通過的結果，屬不同階段"
   },
   {
    "id": "E91",
@@ -1456,11 +1458,13 @@
     "2026-W49-0926"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.41；同事件串：AI 破解加密傳聞）",
    "proposed": {},
    "found_at": "2026-12-10T20:48:33+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-10T20:52:58+08:00",
+   "resolved_by": "model",
+   "resolution": "一張是 Chrome、一張是蘋果的憑證政策，是不同公司的不同公告"
   },
   {
    "id": "E92",
@@ -1470,11 +1474,13 @@
     "2026-W50-0466"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：Meta、TikTok）",
    "proposed": {},
    "found_at": "2026-12-10T20:52:00+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-10T20:52:58+08:00",
+   "resolved_by": "model",
+   "resolution": "同為澳洲社群媒體禁令滿一年的報導，內容重疊，併入原卡"
   }
  ]
 }
