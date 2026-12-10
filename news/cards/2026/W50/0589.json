@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0589",
+ "title": "Cocos 論壇：CocosDashboard v2.2.2 Windows 安裝程式在 Windows 11 25H2 報 Windows Installer 服務無法存取",
+ "line": "發文者從官網下載、以管理員身分安裝仍失敗，截至素材時尚無官方回覆",
+ "born_at": "2026-12-10T20:52:00+08:00",
+ "first_reported_at": "2026-12-08T18:39:30+08:00",
+ "updated_at": "2026-12-10T20:52:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "網頁遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "keyword": [
+   "CocosDashboard",
+   "v2.2.2",
+   "Windows Installer",
+   "Windows 11"
+  ]
+ },
+ "summary_html": "Cocos 中文社區 12 月 8 日有兩個相同標題的貼文，發文者 ONG 反映從官網下載的 CocosDashboard-v2.2.2-win-091515.exe 在 Windows 11 家庭中文版 25H2（作業系統組建 26200.8037）以管理員身分安裝時，出現「Windows Installer 服務無法存取」的錯誤，提示稱只有在安全模式或 Windows Installer 未正確安裝時才發生；他說安裝其他 msi 檔都正常、也檢查過 install 已啟動。ONG 詢問官方或遇到同樣問題的人如何解決。截至素材，有 1 則回覆，前 19 則回覆裡沒有官方回應，也沒有給出可行的解法。",
+ "dive_html": "目前只有單一用戶回報，無法判斷是安裝包問題還是個別機器的 Windows Installer 設定；Cocos Dashboard 的升級者建議先確認 Windows Installer 服務狀態，並等待官方回應。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "CocosDashboard-v2.2.2-win-091515无法安装",
+   "url": "https://forum.cocos.org/t/topic/178377",
+   "time": "2026-12-08T18:39:34+08:00",
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "192 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Cocos 中文社區",
+   "title": "CocosDashboard-v2.2.2-win-091515无法安装",
+   "url": "https://forum.cocos.org/t/topic/178376",
+   "time": "2026-12-08T18:39:30+08:00",
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "123 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

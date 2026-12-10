@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0593",
+ "title": "koala73/worldmonitor：開源即時全球情報儀表板，附 REST API 與 MCP 伺服器",
+ "line": "彙整地緣政治、衝突、航運咽喉、市場與國家風險，桌面版與終端版皆可用",
+ "born_at": "2026-12-10T20:52:00+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T20:52:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "keyword": [
+   "World Monitor",
+   "情報儀表板",
+   "MCP",
+   "地緣政治"
+  ]
+ },
+ "summary_html": "GitHub Trending 單日新增約 104 顆星。README 稱 World Monitor 是即時全球情報儀表板，結合 AI 新聞彙整、地緣政治監控與基礎設施追蹤。形式有網頁（worldmonitor.app 與 tech、finance、commodity、happy、energy 變體）、Tauri 2 桌面版（Windows、macOS、Linux）、`npx worldmonitor` 終端儀表板、CLI、多語言 SDK（Python、npm、Ruby、Go、Rust）與 MCP 伺服器。功能包含 3D 地球儀（globe.gl）與 WebGL 平面地圖（deck.gl）雙地圖引擎、跨資料流關聯（軍事、經濟、災害、升級訊號）、對 31 個一級國家的即時「國家不穩定指數」（CII v14）、金融雷達（交易所、商品、加密貨幣），並可用 Ollama 在本機全離線執行。專案要求不要把 fork 冒充官方站。",
+ "dive_html": "單一程式碼產出網頁、桌面、終端與 MCP 多個介面，是它的工程特色；CII 與關聯分析的方法 README 只列名稱，準確度沒有獨立驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "koala73/worldmonitor - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "url": "https://github.com/koala73/worldmonitor",
+   "time": null,
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "+104 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

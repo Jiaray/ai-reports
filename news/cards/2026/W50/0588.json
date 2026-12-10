@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0588",
+ "title": "Cloudflare 因比利時法院命令，2027 年 1 月 2 日起停止在比利時提供 1.1.1.1 公共 DNS",
+ "line": "法院要求 Cloudflare、Google、思科封鎖侵權網站，不遵守每天罰 10 萬歐元",
+ "born_at": "2026-12-10T20:52:00+08:00",
+ "first_reported_at": "2026-12-10T18:10:33+08:00",
+ "updated_at": "2026-12-10T20:52:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "BE"
+  ],
+  "event": [
+   "訴訟判決"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Cloudflare",
+   "Google",
+   "思科",
+   "DAZN",
+   "The 12th Player",
+   "布魯塞爾商業法院"
+  ],
+  "keyword": [
+   "1.1.1.1",
+   "公共 DNS",
+   "網站封鎖",
+   "盜版"
+  ]
+ },
+ "summary_html": "Cloudflare 官方部落格表示，2027 年 1 月 2 日起 1.1.1.1 將不再回應比利時 IP 位置的請求，依賴它的個人與組織屆時將無法存取網站或應用且無任何說明，因此提前公告讓用戶更換 DNS。起因是布魯塞爾法語區商業法院應權利人 DAZN 與 The 12th Player 的請求，命令 Cloudflare、Google 與思科透過各自的公共 DNS 解析器封鎖涉嫌侵權網站，不遵守每天罰款 10 萬歐元。Cloudflare 說，在 1.1.1.1 封鎖網站需要對服務做根本性且不可行的改變，唯一可行的避免巨額罰款方式是退出比利時，已就該命令上訴並將繼續抗辯，但預期上訴期間仍要暫時下架；Quad9 最近也因類似命令退出法國。Cloudflare 稱，長期而言這類做法傷害用戶，對打擊盜版沒有實際作用。",
+ "dive_html": "這是公共 DNS 業者連續退出歐洲市場的第二例，有開發與營運風險：服務若硬編碼 1.1.1.1，在比利時的用戶會在 2027 年 1 月 2 日起直接解析失敗，需提前改設定。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "time": "2026-12-10T18:10:33+08:00",
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "355 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50836021",
+   "family": "blog.cloudflare.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 355,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

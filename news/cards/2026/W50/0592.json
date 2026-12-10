@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0592",
+ "title": "mksglu/context-mode：讓編碼代理的工具輸出不進上下文視窗的本機外掛",
+ "line": "以沙盒與 SQLite FTS5 檢索，聲稱在 36 個 10KB 以上輸出的測試中回覆中位數縮小 99.4%",
+ "born_at": "2026-12-10T20:52:00+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-10T20:52:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "keyword": [
+   "context-mode",
+   "Claude Code",
+   "上下文視窗",
+   "SQLite"
+  ]
+ },
+ "summary_html": "GitHub Trending 單日新增約 438 顆星。README 稱 Context Mode 是免費、本機運行、支援 11 個編碼代理（含 Claude Code、Codex、Gemini CLI、OpenCode、Copilot CLI 等）的外掛：代理讀檔、執行指令、抓網頁的結果通常全進上下文視窗，這個外掛改在本機沙盒執行，把完整輸出存進本機 SQLite 索引（`~/.context-mode` 每個專案一個 context.db），只把代理要求的部分回傳。功能含 Code Mode（代理寫短腳本，只有輸出進上下文）；安裝後可離線運作、零遙測。README 引用的數字：約 3.5 萬顆 GitHub 星、110 萬次 npm 下載（2026-12-10 讀取），在 36 個原始輸出 10KB 以上的基準列中，回覆中位數比原始輸出小 99.4%。外掛本身免費（原始碼公開授權），另有獨立付費的託管服務 Context Mode Gateway。",
+ "dive_html": "針對「工具輸出吃光上下文」這個實際痛點，做法是把資料留在外面、用檢索按需取回，對長時間運行的代理工作流有直接價值；99.4% 是作者自選的基準，實際節省取決於工作內容，且授權為 source-available 而非標準開源。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "mksglu/context-mode - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "url": "https://github.com/mksglu/context-mode",
+   "time": null,
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "+438 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

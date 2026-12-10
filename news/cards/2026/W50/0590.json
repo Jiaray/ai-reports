@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0590",
+ "title": "zed-industries/gpui：GPU 加速、同時支援即時與保留模式的 Rust UI 框架",
+ "line": "來自 Zed 與 Delta 的團隊，原生跑在 macOS、Windows、Linux，並可透過 WebAssembly 在瀏覽器執行",
+ "born_at": "2026-12-10T20:52:00+08:00",
+ "first_reported_at": "2026-12-10T03:05:35+08:00",
+ "updated_at": "2026-12-10T20:52:00+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "org": [
+   "Zed Industries"
+  ],
+  "keyword": [
+   "GPUI",
+   "Rust",
+   "UI 框架",
+   "GPU 加速"
+  ]
+ },
+ "summary_html": "GitHub Trending 單日新增約 918 顆星；HN 另有一則「GPUI 有了自己的專屬 repo」的討論。依 README，GPUI 是 Zed 與 Delta 創作者開發的 GPU 加速 Rust UI 框架，Apache-2.0 授權，原生支援 macOS、Windows、Linux，並透過 WebAssembly 在瀏覽器執行（iOS 為實驗性支援）。設計目標：直接使用各平台繪圖 API（Metal、DirectX 11、wgpu、WebAssembly）以 120fps 繪製；用 Flexbox 與像 Tailwind 的 Rust 方法呼叫寫版面與樣式；像 React 一樣由狀態建立元素樹，但沒有虛擬 DOM 或 hooks，更新純 Rust 結構後呼叫 `cx.notify()` 重繪。目前 pre-1.0，版本更新可能有破壞性變更，也不保證最低支援的 Rust 版本，需追最新穩定版；README 提供部分傳遞依賴（calloop、khronos-egl、windows-capture 等）修補的 `[patch.crates-io]` 設定。",
+ "dive_html": "創新在把 Zed 編輯器自用的 UI 層獨立成 repo，對想用 Rust 做高幀率桌面與瀏覽器應用的人是一個正式的選擇；但 pre-1.0 且 API 會破壞，產品使用要自行承擔跟隨成本。與同類 Rust GUI 相比，它更偏向自家編輯器需求，文件之外的社群生態還在早期。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "zed-industries/gpui - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "url": "https://github.com/zed-industries/gpui",
+   "time": null,
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "+918 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "GPUI Has Its Own Repository",
+   "url": "https://zed.dev/blog/gpui-own-repository",
+   "time": "2026-12-10T03:05:35+08:00",
+   "added_at": "2026-12-10T20:52:00+08:00",
+   "heat_raw": "260 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50827147",
+   "family": "zed.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 260,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
