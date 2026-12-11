@@ -1506,11 +1506,13 @@
     "2026-W50-0608"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.44；同事件串：黃仁勳 Nvidia 執行長風波；相同的機構人物：Jim Himes、Nvidia、美國眾議院情報委員會、黃仁勳）",
    "proposed": {},
    "found_at": "2026-12-11T12:50:15+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-11T12:51:22+08:00",
+   "resolved_by": "model",
+   "resolution": "同一場眾院情報委員會聽證與同一項輝達商業模式調整，兩張卡報導同一件事"
   },
   {
    "id": "E95",
@@ -1520,11 +1522,13 @@
     "2026-W50-0433"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-11T12:50:15+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-11T12:51:22+08:00",
+   "resolved_by": "model",
+   "resolution": "12 月 11 日新發布的強風與降雨示警及專家預報，與 12 月 10 日的示警是不同日期的更新，不算重複"
   },
   {
    "id": "E96",
@@ -1534,11 +1538,13 @@
     "2026-W50-0499"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：中央氣象署、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-11T12:50:15+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-11T12:51:22+08:00",
+   "resolved_by": "model",
+   "resolution": "同 E95，12 月 11 日新示警，與前一日示警屬不同發布"
   },
   {
    "id": "E97",
@@ -1547,13 +1553,15 @@
     "2026-W50-0374"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-11T12:50:15+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-11T12:51:22+08:00",
+   "resolved_by": "model",
+   "resolution": "立陶宛議員聯合聲明與原卡同屬立陶宛要求台灣代表處更名一事，補充歸屬正確"
   }
  ]
 }
