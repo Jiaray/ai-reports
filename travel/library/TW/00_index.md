@@ -1,6 +1,6 @@
 # TW 素材索引
 
-> 本檔＝`library/TW/` **全部都會圈分片**的輕量索引，**由 `npm run validate -- --write` 現算重生，不要手改**｜欄位定義見 `knowledge/01_material.md`「素材資料表」，都會圈見 `library/TW/01_metros.md`
+> 本檔＝`library/TW/` **全部都會圈分片**的輕量索引，**由 `npm run validate -- --write` 現算重生，不要手改**｜欄位定義見 `references/01_material.md`「素材資料表」，都會圈見 `library/TW/01_metros.md`
 
 挑出候選之後回該素材檔讀完整列。這裡不放 TL;DR、來源、地址、訂位——那些請讀原檔。
 索引值的第二段就是都會圈碼，檔案位置直接照它推：`JP-TYO-FD-〔nnn〕` → `library/JP/TYO/FD_food.md`。

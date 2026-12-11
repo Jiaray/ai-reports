@@ -8,7 +8,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - news-aggregator 產生的 `news/` 檔：`index.json`（分類設定）、`threads.json`（事件串對照表）、來源清單 `sources.md`、來源統計 `sources-stats.json` 與來源狀態頁的資料 `sources-status.json`。
 - 新聞卡（news-aggregator 的 cards.py、card_errors.py、card_index 產生）：`news/cards/<Y>/W<ww>/<NNNN>.json`（新聞卡）、`news/cards/<Y>/W<ww>/index.json`（週索引）、`news/cards/recent.json`、`news/cards/focus.json`、`news/cards/thread-index.json`、`news/cards/url-index.json`（全部卡的網址索引）、`news/cards/id-floor.json`（各週編號下限）、`news/cards/errors.json`、`news/aliases.json`、`news/adhoc/<slug>.json`（暫時頁資料）。壞檔備份（`*.broken-*`）與暫存檔（`.*.tmp`）不上傳。
 - 網站：`index.html`、`404.html`、`catalog.json`、`assets/`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`news/manifest.webmanifest`、`news/assets/`（含新聞卡頁的 `card.js`、`card.css`，列表列的 `rows.js`、`rows.css`，標籤的 `tags.js`，分類頁的 `category.js`、`category.css`，事件串頁與事件串目錄的 `thread.js`、`thread.css`，暫時頁的 `adhoc.js`、`adhoc.css`，來源狀態頁的 `sources.js`、`sources.css`，頁面地圖的 `map.js`、`map.css`，本日焦點農民曆的 `almanac.js` 與第三方 `lunar.js`），及新類別的同類檔。
-- 旅遊素材（ai-toolkit 的 trip-materials 技能產生與維護）：`travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
+- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：網站資料 `travel/data.json`（`npm run site -- --data`），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
 - `README.md`、`CLAUDE.md`、`.gitignore`、`.nojekyll`。
 
 禁止：
@@ -57,7 +57,8 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | `news/assets/tags.js` | `AIR.tags` 新聞卡標籤（新聞卡頁、列表列共用）：基本標籤 `TAGS`、加值標籤 `EXTRA` 的鍵與中文名照 news-aggregator `tags.py`；`load()` 讀 `threads.json`，`canonical`、`threadPaths` 套事件串的改名、上層；`basic`、`extra`、`fold`、`parts` 元件（事件串逐段連到事件串頁） |
 | `news/assets/look-standard.css`、`.js` | 外觀「一般」：樣式；`AIR.look` theme-color（各頁看 `A.look` 在不在決定列不列「一般」） |
 | `news/manifest.webmanifest` | 主畫面名稱「AI 頭版」 |
-| `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`）；網站目前不讀，旅遊頁面另行設計 |
+| `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
+| `travel/data.json` | 旅遊頁的資料（trip-materials `npm run site -- --data` 產生，格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、起點、約四個月的逐日營時）；網站目前不讀，旅遊頁面另行設計 |
 
 ## 資料（`news/`）
 

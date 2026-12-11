@@ -1,4 +1,4 @@
-> 本檔＝富士五湖圈（`FUJ`）的景點素材庫＋活動檔期｜資料表規格見 `knowledge/01_material.md`「素材資料表」，查證與推薦度見 `knowledge/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；地區字彙見 `library/JP/01_metros.md`「地區表」
+> 本檔＝富士五湖圈（`FUJ`）的景點素材庫＋活動檔期｜資料表規格見 `references/01_material.md`「素材資料表」，查證與推薦度見 `references/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；地區字彙見 `library/JP/01_metros.md`「地區表」
 
 ---
 

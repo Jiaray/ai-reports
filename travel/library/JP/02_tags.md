@@ -1,4 +1,4 @@
-> 本檔＝`JP` 各型別的類型標籤（封閉字彙，`src/core/vocab/shards.ts` 執行期解析）與每個標籤的停留常態｜共用標籤與停留怎麼估見 `knowledge/01_material.md`「共用標籤」「欄位判準」
+> 本檔＝`JP` 各型別的類型標籤（封閉字彙，`src/core/vocab/shards.ts` 執行期解析）與每個標籤的停留常態｜共用標籤與停留怎麼估見 `references/01_material.md`「共用標籤」「欄位判準」
 
 ## 專屬類型標籤表
 

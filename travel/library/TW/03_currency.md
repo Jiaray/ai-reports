@@ -1,4 +1,4 @@
-> 本檔＝`TW` 的幣別與價位帶（幣別表 `src/core/vocab/shards.ts` 執行期解析，價位帶表程式不讀）｜用法見 `knowledge/01_material.md`「素材資料表」
+> 本檔＝`TW` 的幣別與價位帶（幣別表 `src/core/vocab/shards.ts` 執行期解析，價位帶表程式不讀）｜用法見 `references/01_material.md`「素材資料表」
 
 ## 幣別
 

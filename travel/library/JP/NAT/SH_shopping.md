@@ -1,4 +1,4 @@
-> 本檔＝全國通行（`NAT`）的購物素材庫｜資料表規格見 `knowledge/01_material.md`「素材資料表」，查證與推薦度見 `knowledge/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；本圈的列一律 `地區＝多處`，都會圈定義見 `library/JP/01_metros.md`
+> 本檔＝全國通行（`NAT`）的購物素材庫｜資料表規格見 `references/01_material.md`「素材資料表」，查證與推薦度見 `references/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；本圈的列一律 `地區＝多處`，都會圈定義見 `library/JP/01_metros.md`
 
 ---
 

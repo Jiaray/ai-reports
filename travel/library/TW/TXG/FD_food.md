@@ -1,4 +1,4 @@
-> 本檔＝台中都會圈（`TXG`）的美食素材庫｜資料表規格見 `knowledge/01_material.md`「素材資料表」，查證與推薦度見 `knowledge/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；地區字彙見 `library/TW/01_metros.md`「地區表」
+> 本檔＝台中都會圈（`TXG`）的美食素材庫｜資料表規格見 `references/01_material.md`「素材資料表」，查證與推薦度見 `references/01_material.md`「查證」「欄位判準」「刪除」「推薦度」；地區字彙見 `library/TW/01_metros.md`「地區表」
 
 ---
 
