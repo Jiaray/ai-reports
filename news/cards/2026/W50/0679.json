@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0679",
+ "title": "Object Anchor：為每個物件設立持久空間錨點，提升生成式影片渲染的物件一致性",
+ "line": "以 InstRoPE 讓注意力在物件中心座標下運作，在開源模型中取得最佳一致性",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-11T08:00:00+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "生成式渲染",
+   "InstRoPE",
+   "HyperScene",
+   "影片生成"
+  ]
+ },
+ "summary_html": "生成式渲染把粗糙的 3D 渲染轉成擬真影片，結合 3D 圖學的空間與動作控制和影片生成模型的真實感。論文指出，只提供幾何條件能控制物件出現的位置，卻無法建立跨視角與跨時間的對應，導致物件在移動或場景重訪時外觀不一致。作者提出 Object Anchor，核心是 InstRoPE：把旋轉位置編碼加上實例身分與 6 自由度的相機到錨點轉換，為每個物件在世界座標中固定一個錨點，使注意力能在物件中心的一致參考座標下推理。為訓練與評測，團隊建立 HyperScene 資料集，包含由美術建模的真實室內場景、完整實例網格與標註，影片分 5–15 秒與 1–2 分鐘，含靜態與有物理模擬動作的物件。實驗在 MiniMax-H3 與 Wan2.1-I2V-14B 上驗證，於 PROWBench 的物件一致性與相機跟隨取得開源模型中的最佳成績。專案頁：https://genuxtech.com/research/object-anchor/",
+ "dive_html": "關鍵觀念是把「物件身分」直接寫進位置編碼，而不是靠影像特徵事後對齊，讓跨視角、跨時間的一致性有明確參照。這對遊戲、影視預演與模擬資料生成這類需要精準控制的應用有意義。限制在於結果是在作者自建的 HyperScene 與 PROWBench 上取得，摘要沒有列出具體分數，也未說明對真實拍攝場景的泛化程度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "+39",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

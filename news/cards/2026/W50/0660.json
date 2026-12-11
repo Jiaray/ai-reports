@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0660",
+ "title": "美眾院兩項法案瞄準開放權重 AI：TRACE 法案要求下載、上傳中國模型須實名，SAFE AI 法案擬禁止釋出權重",
+ "line": "社群貼文稱兩項兩黨法案最高可對平台與使用者重罰，內容尚待原始法案文本查證",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-11T02:59:11+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國眾議院",
+   "Hugging Face",
+   "GitHub",
+   "微軟"
+  ],
+  "person": [
+   "Josh Gottheimer",
+   "John Moolenaar"
+  ],
+  "keyword": [
+   "開放權重",
+   "TRACE Act",
+   "SAFE AI Act",
+   "實名查驗"
+  ]
+ },
+ "summary_html": "Hacker News 上一則獲 187 分的討論，連到推特用戶 Alexey Fateev 的貼文，貼文稱美國眾議院正推動兩項兩黨法案限制開放權重 AI 模型。其一是 12 月 9 日由議員 Josh Gottheimer 與 John Moolenaar 提出的 TRACE Act，要求 Hugging Face 與 GitHub 登記上傳、下載來自中國的強力開放模型、代理與資安工具者；貼文引用 Semafor 稱，平台最高罰 5 萬美元、使用者最高罰 1 萬美元。其二是 SAFE AI Act（108 頁），由議員 Sara Jacobs、Celeste Maloy、Don Beyer 提出，貼文稱在 CAISI 發出調查結果函後禁止美國境內釋出模型權重，每日罰 100 萬至 1,000 萬美元，並把量化、蒸餾、微調與合併也納入前沿模型。同日另有一則 HN 討論標題指美國政府與前沿 AI 實驗室正謀劃儘快「扼殺」開放權重模型。以上說法都出自社群貼文，內含對議員政治獻金的指控與強烈情緒措辭，原始法案文本與罰則細節未經查證。",
+ "dive_html": "若法案內容如貼文所述，影響會落在兩處：一是 Hugging Face、GitHub 這類託管平台須承擔實名查驗與合規成本；二是把微調、合併也算作前沿模型，可能讓下游開發者與新創面臨嚴格責任。但目前只有單一社群來源，罰款金額、適用門檻與是否只針對中國來源模型都需要看原文，不宜當成已成定案的政策。這件事與近期黃仁勳風波帶動的晶片管制升溫屬同一波國會動向，台灣開發者若依賴中國開源模型，實名查驗與下載限制是值得追蹤的風險。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "time": "2026-12-11T02:59:11+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "187 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50842509",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "time": "2026-12-11T10:39:54+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "174 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50847856",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 187,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

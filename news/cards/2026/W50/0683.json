@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0683",
+ "title": "DeepMind 發表 AlphaFold Kinome：預測激酶如何開關其他蛋白，補上 95% 磷酸化位點缺乏已知激酶的缺口",
+ "line": "只需胺基酸序列與磷酸化位點資訊，但目前為尚未同儕審查的預印本",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-10T00:00:00+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "研究發表",
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google DeepMind"
+  ],
+  "person": [
+   "Souradeep Basu"
+  ],
+  "keyword": [
+   "AlphaFold Kinome",
+   "激酶",
+   "磷酸化",
+   "虛擬細胞"
+  ]
+ },
+ "summary_html": "Google DeepMind 12 月 10 日發表 AlphaFold Kinome，一款預測某些「訊號」蛋白如何被開關的 AI 模型。激酶（kinase）會把磷酸基團接到其他蛋白特定胺基酸上，藉此開關蛋白並在細胞內傳遞訊號；訊號異常與癌症等疾病有關，也是藥物重要標的。研究人員已找出人類基因組中數百個激酶與數十萬個可磷酸化位點，但參與研究的 DeepMind 科學家 Souradeep Basu 說，約 95% 的磷酸化位點不知道是哪個激酶負責，「這使我們缺少細胞的接線圖」。過去多半從序列模式配對激酶與目標，AlphaFold Kinome 則加入激酶與目標的三維結構預測來判斷互動可能性，只用蛋白質胺基酸序列與哪些位點被磷酸化的資訊，找出最可能修飾特定位點的激酶。成果出自 DeepMind 網站上的預印本，尚未經同儕審查；Nature 稱它可能是未來虛擬細胞的組件。HN 上關於它的討論獲得 282 分。",
+ "dive_html": "若預測準確，它能把「位點—激酶」配對從實驗篩選轉為候選排序，降低找藥物標的的成本。但目前缺的是同儕審查與獨立實驗驗證，準確度、涵蓋範圍與失敗案例都沒有在素材中交代，不宜視為已證實的工具。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Nature",
+   "title": "New AlphaFold model maps hidden chemical signals in cells",
+   "url": "https://www.nature.com/articles/d41586-026-04042-7",
+   "time": "2026-12-10T00:00:00+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "time": "2026-12-10T22:04:16+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "282 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50838361",
+   "family": "deepmind.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 282,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

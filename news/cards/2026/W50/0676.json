@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0676",
+ "title": "elastic/elasticsearch：分散式 RESTful 搜尋與分析引擎，兼具向量資料庫與 RAG 用途",
+ "line": "Java 開源專案，README 提供以 Docker 一行指令啟動本機開發環境",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Elastic"
+  ],
+  "keyword": [
+   "Elasticsearch",
+   "向量搜尋",
+   "RAG",
+   "Lucene",
+   "Kibana"
+  ]
+ },
+ "summary_html": "Elasticsearch 是 Elastic 開源 Stack 的核心，定位為分散式搜尋與分析引擎、可擴展的資料儲存與向量資料庫，針對正式環境規模的效能與相關性最佳化。README 列出的用途包括檢索增強生成（RAG）、向量搜尋、全文檢索、日誌、指標、應用效能監控（APM）與安全日誌，可近即時搜尋大型資料集並整合生成式 AI 應用。入門方式為使用 Elastic Cloud 的託管服務，或自行下載安裝；本機開發與測試可執行 start-local 腳本，透過 Docker 同時啟動 Elasticsearch 與 Kibana，腳本會建立設定資料夾、產生 elastic 使用者的隨機密碼與 API 金鑰，存入 .env 檔，預設停用 HTTPS 並僅綁定 localhost，README 明確警告不得用於正式部署，並附一個月試用授權、期滿回到免費的 Basic。專案今日在 GitHub Trending 上增加 238 顆星。",
+ "dive_html": "創新性並非這個專案的賣點，上榜較可能反映 AI 檢索需求把向量搜尋與 RAG 拉回開發者視野。工程上，它是以 Lucene 為底的成熟 Java 專案，README 把本機試用與正式部署分得很清楚。對正在做 RAG 或日誌檢索的團隊，它是常見選項，但素材沒有提到授權條款與資源需求，評估時須另查。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "elastic/elasticsearch - Free and Open Source, Distributed, RESTful Search Engine",
+   "url": "https://github.com/elastic/elasticsearch",
+   "time": null,
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "+238 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

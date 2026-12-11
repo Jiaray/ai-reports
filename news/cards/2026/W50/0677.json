@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0677",
+ "title": "forcedotcom/sf-skills：Salesforce 官方整理的代理技能與外掛庫，適用 Claude Code、Codex 等工具",
+ "line": "涵蓋 Apex、Flow、LWC 與 Agentforce 的技能與範例，README 警告結構可能頻繁變動",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Salesforce"
+  ],
+  "keyword": [
+   "agent skills",
+   "Agentforce",
+   "Apex",
+   "LWC",
+   "MCP"
+  ]
+ },
+ "summary_html": "sf-skills 是 Salesforce 整理的「代理技能」與外掛庫，內含 Agentforce 代理、Lightning 應用、Flow、Apex、SOQL、Lightning Web Components、UI bundle、物件與欄位、權限集等領域的技能，以及把技能與代理、hooks、命令與 MCP 伺服器打包的 builder 外掛與範例應用，技能由 Salesforce 與社群貢獻。它為 Agentforce Vibes 最佳化，也可搭配任何支援技能的 AI 工具；README 示範 Salesforce Development 外掛（2.5.0）在 Claude Code 與 Codex CLI 中，從自然語言需求到部署 Salesforce 應用的工作流程，並列出安裝方式（Codex 需 CLI 0.145.0 以上）。專案採目錄式可執行工作流（skills/、plugins/builder/、samples/），README 提醒技能與外掛可能在版本間改名、重構或移除，不適用一般 GA 平台 API 的穩定性保證。",
+ "dive_html": "這個專案的意義是大型企業軟體廠商把平台知識包成跨工具通用的「技能」格式，與單一編輯器綁定相比，同一套技能可被不同代理使用。穩定性是限制：官方明講會頻繁變動，採用或 fork 時要預期合併衝突。今日只增 6 顆星，上榜熱度有限；實際價值取決於團隊是否已在 Salesforce 平台上用 AI 輔助開發。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "forcedotcom/sf-skills - Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "time": null,
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "+6 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

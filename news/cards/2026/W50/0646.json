@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0646",
+ "title": "傳美軍 Platform One 程式碼庫查出中國程式碼，空軍限制平台存取",
+ "line": "消息人士稱此為非計畫性、與網路安全相關的限制，戰爭部則說是計畫性升級",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-11T11:30:35+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國空軍",
+   "American Intelligence",
+   "美國戰爭部",
+   "美國網戰司令部"
+  ],
+  "person": [
+   "柴蘭"
+  ],
+  "keyword": [
+   "Platform One",
+   "軟體供應鏈",
+   "中國程式碼"
+  ]
+ },
+ "summary_html": "中央社引述路透社報導，專注國安領域的美國 AI 公司 American Intelligence，在 Platform One 部分程式中發現中國程式碼後，美國空軍已限制平台存取。據消息人士與該公司 11 月 27 日的部落格文章，這批程式碼約在 11 月通報軍方。路透社無法證實空軍是否因此限制存取；消息人士表示，這項行動非屬計畫性質，且與網路安全相關。美國戰爭部聲明指，目前正推動計畫性、高度協調的升級，以強化不同的非機密網路，部分系統計畫性短暫停機對關鍵任務能力、核心作戰平台與機密通訊網路沒有影響。American Intelligence 拒絕置評，中國駐華府大使館未立即回應。空軍限制 Platform One 存取一事，最早由空軍前軟體長柴蘭（Nicolas Chaillan）營運的新聞網站上週報導；NBC 另報導，軍方軟體開發工作在發生針對軟體供應鏈的網路行動後受限，並提到網戰司令部出現可歸因於外國對手的入侵，但指出兩起事件分別發生。",
+ "dive_html": "目前核心事實只有「某 AI 公司通報、空軍限制存取」，中國程式碼的性質（惡意植入或單純引用）、是否進入正式版本都沒有交代；官方只以計畫性升級回應，雙方說法並存，需等更多證據。若屬供應鏈滲透，影響會及於所有依賴同一平台的國防軟體專案，也呼應近期 AI 協助找出隱匿程式碼的趨勢。對一般開發團隊的啟示是供應鏈中的第三方程式碼審查，不必套用到本事件的細節。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國空軍旗艦軟體平台 Platform One 的部分程式碼庫；利用狀態、CVE、嚴重度與受影響版本原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "空軍已限制平台存取（路透稱無法證實是否因此事而限制）；戰爭部稱是計畫性升級、部分系統短暫停機，對關鍵任務能力與機密網路沒有影響。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "傳查出中國程式碼　美空軍限制旗艦軟體平台存取",
+   "url": "https://www.cna.com.tw/news/aopl/202612110076.aspx",
+   "time": "2026-12-11T11:39:38+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5",
+   "time": "2026-12-11T11:30:35+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 6,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

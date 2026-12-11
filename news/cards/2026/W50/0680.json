@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0680",
+ "title": "PyRUA-Coder 1.0：以程式碼表示動作的 27B 開放機器人代理，推論 token 少 18–45 倍",
+ "line": "完全在模擬中訓練，宣稱在未見過的雙臂機器人上零樣本即時運作",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-11T08:00:00+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "機器人代理",
+   "Residual Contextual Reasoning",
+   "RoboTwin 2.0"
+  ]
+ },
+ "summary_html": "這篇論文處理機器人代理「即時執行」與「開放世界泛化」兩難。作者觀察到，顯式推理的需求與文字式動作表示綁在一起；若改用程式碼表示動作，程式碼本身就能表達空間關係、時間相依與組合邏輯，使大量思維鏈變得多餘。據此提出殘差情境推理（RCR），以逐行語意註解取代獨立推理，把程式碼同時當成動作、推理與記憶的共同表示。基於此，團隊推出 27B 參數的開放模型 PyRUA-Coder 1.0，只在模擬中透過殘差情境蒸餾與強化學習訓練。在 5 個模擬基準上，它以 18–45 倍更低的 token 消耗勝過同尺寸的推理型代理，每輪推論約 1 秒；RCR 讓兩個未見基準的零樣本成功率比純程式碼生成分別提高 6.6 與 12.1 個百分點。在涉及未見機器人與物理引擎的 RoboTwin 2.0 上成功率為 57.1%，是最強對照的視覺語言動作或世界動作模型的 3.8 倍，同一策略也在未見過的實體雙臂機器人上零樣本即時運作。",
+ "dive_html": "論文的主張是開放世界機器人使用不需要更多顯式推理，而是更有表達力的動作表示加上精簡的情境註解。能把推論延遲壓到約 1 秒，對實體機器人部署是關鍵。需留意結果以模擬基準為主，實體機器人僅報告零樣本即時運作，摘要沒有給出實機成功率；「3.8 倍」的比較對象與評測設定也要看全文。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "+26",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

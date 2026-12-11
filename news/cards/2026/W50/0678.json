@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0678",
+ "title": "MiniMax-AI/minimax-code：開源終端機程式碼代理與本機執行環境，主打省 57% token",
+ "line": "MiniMax 開源 MCode v0.8.5，宣稱以較少 token 達到與 Claude Code 相當的品質",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": "2026-12-10T08:00:00+08:00",
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax"
+  ],
+  "keyword": [
+   "程式碼代理",
+   "MCP",
+   "ACP",
+   "Harness Engineering"
+  ]
+ },
+ "summary_html": "MiniMax Code（指令 mcode，v0.8.5）把互動式終端機程式碼代理與行程內的代理執行環境放在一起，以 MIT 授權開源，提供終端機 TUI、供 CI 使用的無介面 CLI、TypeScript 與 Python SDK，以及 ACP（Agent Client Protocol）編輯器伺服器。可用 MiniMax 帳號方案或自帶 API 金鑰，支援 OpenAI、Anthropic、Gemini 三種協定。其 Bunny 協調器（預覽版）以 SQLite 工作狀態帳本維持長壽命主對話，並支援平行 Spaces 與委派任務；預設啟用的 QuickJS WebAssembly 工具編排（run_code）可減少來回呼叫。README 附技術報告 arXiv:2612.13801：在 230 項任務上以同一個 M4 檢查點跑 8 套主流程式碼 harness，頂尖分數相近但每題 token 成本相差近 3 倍；MiniMax Code 宣稱以少 57% 的 token 達到與 Claude Code 相當的品質。",
+ "dive_html": "創新在把「harness 效率」當成獨立指標，用 token、注意力與槓桿三層衡量，而不只比模型分數；這個框架對評估各家程式碼代理的實際成本有參考價值。工程面的看點是 QuickJS 沙盒工具編排與可持久的工作狀態帳本，偏向降低長任務的重複讀取。不過 57% 的節省是作者自家技術報告的數字，且以自家 M4 檢查點為測試基準，是否能在其他模型上重現沒有交代。適合想自架或客製程式碼代理、關心 token 成本的團隊；採用前建議自行對照既有工具的實際任務成本。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "MiniMax Code",
+   "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai",
+   "time": "2026-12-10T08:00:00+08:00",
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "+201 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

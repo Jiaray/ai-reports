@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0674",
+ "title": "CISA 新增 4 個已遭利用漏洞：PAN-OS、Windows、TeamCity 與 FortiManager",
+ "line": "依 BOD 26-04，聯邦民事機關須優先修補列入 KEV 的高風險漏洞",
+ "born_at": "2026-12-11T12:50:15+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T12:50:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CISA",
+   "Palo Alto Networks",
+   "微軟",
+   "JetBrains",
+   "Fortinet"
+  ],
+  "keyword": [
+   "KEV",
+   "CVE-2026-0342",
+   "CVE-2026-105519",
+   "CVE-2026-136858",
+   "CVE-2026-147577"
+  ]
+ },
+ "summary_html": "CISA 12 月 10 日公告，依主動利用證據新增 4 個漏洞至 KEV 目錄，分別是 Palo Alto PAN-OS 的 CVE-2026-0342、Microsoft Windows 的 CVE-2026-105519、JetBrains TeamCity 的 CVE-2026-136858，以及 Fortinet FortiAnalyzer 與 FortiManager 的 CVE-2026-147577。公告提到，約束聯邦民事行政部門機關的 BOD 26-04 要求優先快速修補公開暴露、被利用後可完全控制資產的高風險漏洞，並建立機關在修補前檢查是否已遭入侵的基本期待。CISA 說該指令只適用聯邦民事機關，但鼓勵所有組織採取風險導向的做法。",
+ "dive_html": "這 4 項皆為邊界設備、管理平台或伺服器元件，且已有利用證據，對有對外暴露 PAN-OS、FortiManager、TeamCity 與 IIS 的團隊屬優先處理項目。其中 TeamCity 與 CI／CD 供應鏈相關，若伺服器對外開放，攻擊者拿到的可能不只主機權限。公告未提供各漏洞的修補版本與 CVSS，需對照廠商公告；已修補不代表未曾遭入侵，BOD 26-04 要求的「修補前是否已被攻陷」檢查值得照做。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國網路安全暨基礎設施安全局（CISA）12 月 10 日依主動利用證據，把 4 個漏洞列入已知遭利用漏洞（KEV）目錄：CVE-2026-0342（Palo Alto PAN-OS 密碼學簽章驗證不當）、CVE-2026-105519（Microsoft Windows 路徑等價解析不當）、CVE-2026-136858（JetBrains TeamCity 透過使用者可控金鑰繞過授權）、CVE-2026-147577（Fortinet FortiAnalyzer 與 FortiManager 驗證不當）；利用狀態：已遭利用；CVSS 原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "公告原文未列修補版本；CISA 表示這類漏洞是惡意行為者常用的攻擊途徑，鼓勵所有組織採風險導向的漏洞管理並優先修補 KEV 目錄中的漏洞。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CISA",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "time": null,
+   "added_at": "2026-12-11T12:50:15+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

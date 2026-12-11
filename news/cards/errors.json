@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 94,
+ "next_id": 98,
  "items": [
   {
    "id": "E1",
@@ -1497,6 +1497,63 @@
    "resolved_at": "2026-12-11T08:47:36+08:00",
    "resolved_by": "model",
    "resolution": "同一件事：Bally's 提告運動家隊，原卡已有補充段涵蓋"
+  },
+  {
+   "id": "E94",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0640",
+    "2026-W50-0608"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；同事件串：黃仁勳 Nvidia 執行長風波；相同的機構人物：Jim Himes、Nvidia、美國眾議院情報委員會、黃仁勳）",
+   "proposed": {},
+   "found_at": "2026-12-11T12:50:15+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E95",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0668",
+    "2026-W50-0433"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-12-11T12:50:15+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E96",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0668",
+    "2026-W50-0499"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-12-11T12:50:15+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E97",
+   "kind": "merged",
+   "cards": [
+    "2026-W50-0374"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-11T12:50:15+08:00",
+   "resolved_at": null
   }
  ]
 }
