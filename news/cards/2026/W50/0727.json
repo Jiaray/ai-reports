@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0727",
+ "title": "亞馬遜明年起對外銷售 Trainium AI 晶片，AWS 稱遷移 PyTorch 模型只需數週",
+ "line": "AWS 把自研晶片從租用改為直接賣給客戶，挑戰輝達 CUDA 生態與 Google TPU",
+ "born_at": "2026-12-11T20:51:04+08:00",
+ "first_reported_at": "2026-12-11T18:30:03+08:00",
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "企業經營"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "亞馬遜",
+   "AWS",
+   "輝達",
+   "Google",
+   "緯穎"
+  ],
+  "keyword": [
+   "Trainium",
+   "CUDA",
+   "ASIC",
+   "PyTorch"
+  ]
+ },
+ "summary_html": "AWS 執行長 Matt Garman 表示，客戶從輝達生態系轉向競爭晶片正變得容易：以 PyTorch 為例，把 AI 模型調整成能在 Trainium 上高效運行，如今只需數週，過去要九個月，開發者只改一行程式碼就能切換。亞馬遜執行長 Andy Jassy 先前宣布，Trainium 將從原本只能在 AWS 上租用，改為對外銷售、讓客戶部署在自家資料中心；《今周刊》報導時程為 2027 年底，經濟日報則寫明年開始，兩者說法不同。Jassy 稱若把自研晶片視為獨立事業、以對外銷售計算，年化營收規模已達 500 億美元，年增率三位數；AWS 並在 re:Invent 展示 Trainium 4 運算效能預計為前一代十倍。DIGITIMES 預估 2027 年採用 Google 平台的高階 AI 伺服器出貨占比將由今年 0.5% 升至 37%，超過輝達的 35%。報導也指 Trainium 軟體曾被企業客戶抱怨難上手，Anthropic 曾派數十名工程師協助調校；法人看好主要 ODM 緯穎受惠。",
+ "dive_html": "雲端大廠從輝達最大客戶變成競爭者，真正的關鍵不是晶片規格而是遷移成本：AWS 把 CUDA 的轉換門檻拉到「一行程式碼」是在拆輝達最深的護城河，但這是廠商自述，尚缺獨立實測。對外銷售的時程在不同報導中不一致，投資人與採購方應以亞馬遜正式公告為準。Anthropic 若長期押注 Google TPU，AWS 的自研晶片大客戶就會缺位，這也是外賣動機之一。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "經濟日報",
+   "title": "輝達的客戶不想只當客戶了！亞馬遜明年開賣AI晶片 兩大難關等著它",
+   "url": "https://money.udn.com/money/story/5612/9935126",
+   "time": "2026-12-11T20:30:45+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "經濟日報",
+   "title": "亞馬遜加快平台轉移速度、明年將開始對外販售 緯穎有望受惠",
+   "url": "https://money.udn.com/money/story/5612/9934989",
+   "time": "2026-12-11T18:30:03+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

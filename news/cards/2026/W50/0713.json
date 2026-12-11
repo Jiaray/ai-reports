@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0713",
+ "title": "Grafana 推出開放權重可觀測性模型 O11y-1 Flash 與判讀代理對話的 Gavel-1",
+ "line": "Grafana Labs 一次發布兩款專用模型，一款管基礎設施排障、一款檢查 AI 代理有沒有照指令做事",
+ "born_at": "2026-12-11T20:51:04+08:00",
+ "first_reported_at": "2026-12-11T03:37:37+08:00",
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Grafana Labs"
+  ],
+  "keyword": [
+   "可觀測性",
+   "開放權重",
+   "Qwen",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "Grafana Labs 12 月 10 日發表兩款專用 AI 模型。Grafana O11y-1 Flash 是開放權重的可觀測性模型，能在團隊自己的基礎設施上建儀表板、寫查詢並調查事故；Grafana 說它是以 Qwen3.8-27B 微調，訓練資料為 11,976 筆來自 Grafana Assistant 完整運作紀錄的助理回合（以合成資料跑內部評測任務產生）。另一款 Grafana Gavel-1 是一組決策模型，專門讀 AI 代理的對話紀錄，判斷代理是否做到使用者要求的事。Grafana 引用自家《2026 可觀測性報告》，指 80% 受訪者正在開發或營運以 LLM 為基礎的功能，最大難題是成本歸屬不清（25%）與輸出品質難預測（23%）。Grafana 的 AI 資深總監 Mat Ryer 表示，客戶可以自己決定可觀測性背後跑哪個 AI，也可選用 Grafana Cloud 的託管版本。",
+ "dive_html": "這是把「用 AI 做監控」和「監控 AI」兩條線一起賣：O11y-1 Flash 開放權重，讓不能把遙測資料送出內部網路的團隊有自架選項；Gavel-1 則切入代理上線後最難量化的品質把關。不過兩款模型的效果數字在目前讀到的內容裡沒有公開比較（原文只給了訓練資料量與使用者調查），實際是否勝過直接用通用大模型，要等評測或客戶回饋。以 27B 級別開源模型微調，也顯示垂直領域廠商傾向用小而專的模型壓低推論成本與資料外流風險。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+   "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+   "time": "2026-12-11T20:38:00+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "time": "2026-12-11T03:37:37+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "307 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50843120",
+   "family": "grafana.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 307,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0710",
+ "title": "F5 警告 BIG-IP APM 與 AI Guardrails 零時差漏洞已遭利用，CISA 列入已遭利用清單",
+ "line": "BIG-IP APM 的 CVE-2026-145717 可讓未授權攻擊者遠端執行程式碼，網路上暴露的實例逾 1.46 萬個",
+ "born_at": "2026-12-11T20:51:04+08:00",
+ "first_reported_at": "2026-12-11T17:34:17+08:00",
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "F5",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "CVE-2026-145717",
+   "CVE-2026-144435",
+   "BIG-IP APM",
+   "零時差"
+  ]
+ },
+ "summary_html": "F5 通知客戶修補 BIG-IP APM、AI Guardrails 與 AI Red Team 的漏洞，這些漏洞在修補前已被當成零時差攻擊利用。CVE-2026-145717 影響設有虛擬桌面基礎設施（VDI）設定檔的 BIG-IP APM 實例，未具權限的攻擊者可遠端執行程式碼；CVE-2026-144435 影響 F5 的企業 AI 安全產品 AI Guardrails 與 AI Red Team，具高層級管理權限的威脅行為者可藉低複雜度的伺服器端請求偽造（SSRF）存取區域網路內的 HTTP 服務。網路威脅監測機構 Shadowserver 目前追蹤到逾 1.46 萬個暴露在網路上的 BIG-IP APM 實例，但不清楚其中有多少是蜜罐或已修補。美國 CISA 週二已把兩個漏洞列入已知遭利用漏洞目錄，要求聯邦機關兩週內處理。",
+ "dive_html": "BIG-IP APM 常置於企業邊界做遠端存取，未授權即可遠端執行程式碼且已被零時差利用，風險最高；使用 VDI 設定檔的環境應優先確認版本並盤點是否對外暴露。SSRF 那個漏洞需要高權限，但若管理介面也暴露，仍可能成為橫向移動的跳板。F5 設備過去屢遭國家級與犯罪集團鎖定，建議在修補後一併檢查日誌與是否有異常設定變更。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "BIG-IP APM（設有 VDI 設定檔者）CVE-2026-145717，利用狀態：已遭利用；AI Guardrails 與 AI Red Team CVE-2026-144435（SSRF，需高層級管理權限），利用狀態：已遭利用。CVSS 分數與受影響版本：原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "F5 建議安裝最新軟體版本；具體修補版本號原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "time": "2026-12-11T17:34:17+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

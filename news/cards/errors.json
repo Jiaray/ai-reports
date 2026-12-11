@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 100,
+ "next_id": 101,
  "items": [
   {
    "id": "E1",
@@ -1594,6 +1594,20 @@
    "resolved_at": "2026-12-11T16:43:53+08:00",
    "resolved_by": "model",
    "resolution": "同為時代雜誌 2026 年度人物選 Amodei，與 2026-W50-0609 為同一件事"
+  },
+  {
+   "id": "E100",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0710",
+    "2026-W50-0450"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.46；相同的機構人物：F5、美國網路安全暨基礎設施安全局）",
+   "proposed": {},
+   "found_at": "2026-12-11T20:51:04+08:00",
+   "resolved_at": null
   }
  ]
 }

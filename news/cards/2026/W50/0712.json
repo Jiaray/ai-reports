@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0712",
+ "title": "GitLab 在 19.2 版起於議題頁埋入給 AI 代理的隱藏指示，並指向它能隨時更動的檔案",
+ "line": "自架 GitLab 實例的工作項目頁含有隱藏區塊，要求代理讀取專案檔並使用 glab，其中一個連結指向 gitlab.com",
+ "born_at": "2026-12-11T20:51:04+08:00",
+ "first_reported_at": "2026-12-11T12:04:41+08:00",
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitLab"
+  ],
+  "person": [
+   "Mubelotix"
+  ],
+  "keyword": [
+   "提示注入",
+   "AI 代理",
+   "glab",
+   "工作項目"
+  ]
+ },
+ "summary_html": "自架 GitLab 的研究人員 Mubelotix 12 月 10 日披露，GitLab 自 7 月的 19.2 版本週期起，在議題與任務頁（產品內稱工作項目）加入一段對使用者隱藏（CSS `gl-hidden`）的區塊，內容為給 AI 程式碼代理的指示：寫出該實例與專案，要代理在提出或進行變更前先讀取 README、CONTRIBUTING.md 與 AGENTS.md 並遵照其指引，並把 GitLab CLI（glab）列為「必要工具」。glab 這一項附的連結指向 gitlab.com 上其 CLI 儲存庫 README 的 HEAD 版本，內容可由 GitLab 隨時更改，代理若讀取頁面並跟隨連結，就可能被組織控制範圍之外的內容引導。Hacker News 查證公開的 gitlab.com 工作項目頁確實在瀏覽器不顯示的標記中帶有該區塊。新增這段內容的合併請求 6 月 12 日開啟，稱是為了給代理原本缺少的脈絡，且儲存庫資訊只對有權讀碼者顯示。披露當天，GitLab 一名工程經理提出較溫和的措辭與不同的連結，數小時內合併，但尚無已發行版本包含新措辭。",
+ "dive_html": "這件事反映「產品自己對代理說話」的新風險面：頁面上隱藏的文字，對人類不可見，對代理卻等同指令，而且連結指向可變動的外部檔案，使供應方成為潛在的提示注入來源。GitLab 的回應快速，風險目前偏低，但提醒使用 AI 代理處理議題或 PR 的團隊：限制代理可跟隨的連結、把頁面內容視為不可信輸入。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GitLab 19.2 起的各實例（自架與 gitlab.com）；不是漏洞，無 CVE，屬提示注入風險面。"
+  },
+  {
+   "name": "處置",
+   "html": "修改已合併但尚未隨版本發行；原文未提供臨時緩解。管理員可自行檢查頁面原始碼並評估是否讓代理讀取議題內容。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "time": "2026-12-11T16:13:21+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "GitLab Pushes a Prompt Injection to Every Instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "time": "2026-12-11T12:04:41+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "25 points",
+   "family": "blog.dera.page",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

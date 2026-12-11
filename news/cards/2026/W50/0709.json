@@ -1,0 +1,99 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0709",
+ "title": "GitHub 更新 5 月事件：駭客複製約 4,300 個內部儲存庫，未發現客戶資料受影響",
+ "line": "GitHub 完成調查，內部儲存庫外洩數量由 3,800 個上修至約 4,300 個，並在 11 個內部儲存庫執行未授權工作流程",
+ "born_at": "2026-12-11T20:51:04+08:00",
+ "first_reported_at": "2026-12-11T16:28:11+08:00",
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "TeamPCP"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "OAuth token",
+   "TanStack",
+   "Nx Console",
+   "GitHub Actions"
+  ]
+ },
+ "summary_html": "GitHub 12 月 10 日（週四）發布 2026 年 5 月資料外洩事件的完整更新：資安長 Alexis Wales 說，後續調查確認攻擊者複製了「約 4,300 個內部儲存庫」，並在 11 個內部儲存庫執行未授權的 GitHub Actions 工作流程，以取出這些流程可取得的機密；活動被評估為僅限於外洩 GitHub 內部儲存庫，以及查詢內部 GitHub API 與 Slack 空間中的機密。GitHub 說調查未發現客戶企業、組織或儲存庫的資料受影響，也沒有證據顯示攻擊者存取過這些資料。事件起因據 GitHub 5 月說明，是一名員工筆電上的 GitHub CLI OAuth token 遭竊，來源是被竄改的第三方 Visual Studio Code 擴充功能 Nx Console，該擴充功能在 TanStack npm 供應鏈攻擊中被汙染。GitHub 5 月 20 日首度揭露時估計約 3,800 個內部儲存庫外洩，並撤銷可能外洩的憑證與用於簽署 GitHub Enterprise Server 更新的私鑰。GitHub 尚未指認犯案者，網路犯罪集團 TeamPCP 曾宣稱取得 GitHub 原始碼與「約 4,000 個私有程式碼儲存庫」。GitHub 說因資料量大，委託第三方機構完整審查被複製的資料並通知了受影響客戶。",
+ "dive_html": "這起事件的路徑是「開發者工具擴充套件 → 員工 token → 內部程式碼庫」，提醒使用 VS Code 擴充功能與 npm 套件的團隊，開發機上的長效 OAuth token 與 CI 機密是供應鏈攻擊的主要入口。GitHub 強調客戶資料未受影響，這是廠商自述；外洩的內部程式碼與工作流程機密會不會成為日後攻擊的線索，要看後續是否出現相關漏洞披露。團隊可借此檢查：擴充功能來源與自動更新策略、CLI token 的範圍與期限、Actions 工作流程可取得哪些機密。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GitHub 內部約 4,300 個儲存庫（5 月初估約 3,800 個）；GitHub 稱客戶企業、組織與儲存庫的資料未受影響。"
+  },
+  {
+   "name": "處置",
+   "html": "GitHub 5 月已撤銷可能外洩的憑證與 GHES 更新簽署私鑰；更新文章說明了根因與改進措施，素材未列出完整清單。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "time": "2026-12-11T18:58:58+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "Update on the May 2026 GitHub security incident",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "time": "2026-12-11T16:28:11+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "3 points",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

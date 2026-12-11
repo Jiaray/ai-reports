@@ -5,8 +5,8 @@
  "line": "Searchlight Cyber 與 OpenAI 模型發現的漏洞已公開完整技術細節與可用利用程式",
  "born_at": "2026-12-09T16:47:48+08:00",
  "first_reported_at": "2026-12-09T14:42:54+08:00",
- "updated_at": "2026-12-10T20:48:33+08:00",
- "version": 4,
+ "updated_at": "2026-12-11T20:51:04+08:00",
+ "version": 5,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -365,6 +365,30 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "Solidot",
+   "title": "一高危 Windows 漏洞正被大规模利用",
+   "url": "https://www.solidot.org/story?sid=86144",
+   "time": "2026-12-11T17:40:27+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "微软 .NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒",
+   "url": "https://www.ithome.com/1/040/723.htm",
+   "time": "2026-12-11T19:07:13+08:00",
+   "added_at": "2026-12-11T20:51:04+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
  "log": [
@@ -391,12 +415,20 @@
    "html": "Help Net Security 12 月 10 日報導，NemesIIS（CVE-2026-142748）在微軟 12 月 9 日（週二）釋出修補後不到一天就出現利用嘗試，部分攻擊者鎖定機器金鑰（machine key）等機密，即使伺服器日後修補也能回頭再入侵。報導列出的受影響範圍為 Windows 10、11 與 Windows Server 2016、2019、2022、2025 上的 .NET Framework 3.5 與 4.6.2 至 4.8.1；ASP.NET Core 與 .NET 5 以上不受影響。微軟指出弱點位於 ASP.NET 執行階段編譯管線，第三方應用與開發框架只要使用該管線都可能受影響，要求安裝更新並重新啟動。BleepingComputer 同日稱，漏洞在修補發布數小時後即遭廣泛利用。",
    "update": "NemesIIS 修補後不到一天即出現利用嘗試，部分攻擊者竊取機器金鑰以便修補後仍能回頭",
    "refocus": false
+  },
+  {
+   "at": "2026-12-11T20:51:04+08:00",
+   "kind": "supplement",
+   "version": 5,
+   "html": "中國國家信息安全漏洞共享平台（CNVD）12 月 9 日收錄此漏洞（CNVD-2026-50953），並提醒受影響單位立即升級。依歐盟 CERT-EU 12 月 9 日公告，微軟最初披露時尚未確認有實際利用，之後 Searchlight Cyber 報告網路上已有公開概念驗證程式，GreyNoise 也監測到真實環境中的利用活動；美國 CISA 同日將其列入已知遭利用漏洞目錄。受影響的是傳統 ASP.NET 所在的 .NET Framework 3.5、4.6.2、4.7、4.7.1、4.7.2、4.8 與 4.8.1，ASP.NET Core、.NET Core 與 .NET 5 以上不受影響。IT之家提醒，採傳統 ASP.NET 的 Exchange Server（OWA）、SharePoint、WSUS、RD Web Access、AD FS 與 Citrix StoreFront 等服務也需排查底層環境。CNVD 列出的修補版本依 Windows 分支而異，例如 Windows 10 21H2／22H2、Windows 11 與 Windows Server 2022／2025 對應分支須升級至 2.0.50727.9192 或更高版本，修補後須重啟系統。",
+   "update": "此 IIS／ASP.NET 漏洞已被美國 CISA 列入已遭利用清單，Exchange、SharePoint 等依賴傳統 ASP.NET 的服務也需檢查",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 12,
-  "regions": 4,
-  "media_weight": 17,
+  "outlets": 13,
+  "regions": 5,
+  "media_weight": 18,
   "community": {
    "hn": 144,
    "ptt": 0,
