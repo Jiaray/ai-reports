@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0619",
+ "title": "Dragos：TurnTag 工控惡意程式在美國水務業攻擊中竄改 Rockwell PLC 設定",
+ "line": "7 月底的第二波攻擊鎖定 2,000 多台暴露在網際網路的 CompactLogix／ControlLogix 控制器",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T05:38:10+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "能源與公用事業",
+   "機械與工業製造"
+  ],
+  "org": [
+   "Dragos",
+   "Rockwell Automation"
+  ],
+  "keyword": [
+   "TurnTag",
+   "STRUVITE",
+   "PLC"
+  ]
+ },
+ "summary_html": "工控資安公司 Dragos 揭露一個名為 TurnTag 的新工控（ICS）惡意程式，用於攻擊美國水務部門，竄改 Rockwell Automation CompactLogix 與 ControlLogix 控制器中的數值。Dragos 把它歸因於新追蹤的威脅團體 STRUVITE。TurnTag 以 Python 寫成，被描述為「低複雜度工具」，大規模部署，既不需要憑證也不用漏洞利用就能造成破壞。惡意程式用在 7 月 26 日至 31 日那波攻擊的第二階段，目標是 2,000 多台暴露在網際網路上的 Rockwell PLC。",
+ "dive_html": "這類攻擊靠的是「控制器直接暴露且無認證」，防守重點不是修補而是不讓 PLC 面向網際網路。受害面雖在美國水務，但同樣暴露的工控設備在其他國家也可能被掃描到；素材沒說明實際造成的物理影響。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Rockwell Automation CompactLogix、ControlLogix 控制器（暴露於網際網路者，逾 2,000 台）；無 CVE（不需漏洞利用）；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供（素材片段未列出）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "time": "2026-12-11T05:38:10+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

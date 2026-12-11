@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0620",
+ "title": "Trail of Bits 與 OpenAI：Python 套件 orjson 有未修補的程式碼執行漏洞，建議改用其他 JSON 函式庫",
+ "line": "月下載量 2.38 億次，目前沒有已修補版本",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-10T23:16:49+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Trail of Bits",
+   "OpenAI"
+  ],
+  "keyword": [
+   "orjson",
+   "Python",
+   "JSON"
+  ]
+ },
+ "summary_html": "資安公司 Trail of Bits 與 OpenAI 12 月 10 日公布，Python 常用 JSON 函式庫 orjson（月下載量約 2.38 億次）存在未修補的漏洞，攻擊者可執行自己的程式碼，並改變應用程式從 JSON 讀到的內容。攻擊要成立，需要應用程式序列化或解析攻擊者可影響的資料；雙方在測試中都做出展示。目前沒有已修復的 orjson 版本，研究人員建議改用其他 JSON 函式庫。其中一個展示是同一個有效簽章的 JWT，在 Python 標準 json 模組讀成非管理員、在 orjson 讀成管理員；攻擊者需控制 token 內某個欄位名稱並持有該 token 的有效版本。",
+ "dive_html": "「解析結果與標準庫不一致」會直接影響以 JWT、簽章或 schema 驗證為基礎的授權流程，後端若用 orjson 解析、驗證層卻用別的函式庫，就有被繞過的空間。由於沒有修補版，短期只能替換或隔離不可信輸入；影響面取決於各專案是否把 orjson 放在信任邊界上。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Python orjson（所有版本，目前無修補版本；CVE 編號原文未提供）；嚴重度原文未提供；利用狀態：已有 PoC（研究人員在測試中展示）。"
+  },
+  {
+   "name": "處置",
+   "html": "改用其他 JSON 函式庫（研究人員建議）；無修補版本。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "time": "2026-12-11T01:43:18+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "time": "2026-12-10T23:16:49+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "34 points",
+   "family": "blog.trailofbits.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

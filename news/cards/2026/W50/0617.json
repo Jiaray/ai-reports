@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0617",
+ "title": "SOCRadar：外洩的勒索軟體暫存伺服器顯示 27 國共 238 台 FortiGate 防火牆已遭入侵",
+ "line": "伺服器內有被竊的防火牆設定、管理員 session cookie、企業憑證與「Contracon」加密器",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T07:15:51+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SOCRadar",
+   "Fortinet"
+  ],
+  "keyword": [
+   "FortiGate",
+   "Contracon",
+   "勒索軟體"
+  ]
+ },
+ "summary_html": "資安公司 SOCRadar 發現一台暴露在網路上的勒索軟體暫存伺服器，內容顯示攻擊者入侵 27 個國家共 238 台 Fortinet FortiGate 防火牆，目的是竊取憑證並進入企業網路以發動勒索攻擊。伺服器上有被竊的防火牆設定檔、管理員 session cookie、企業憑證、被竊資料，以及先前未見的、以「Contracon」命名的勒索軟體加密器。研究人員認為 Contracon 是某個附屬成員的私有品牌，使用 The Gentlemen 勒索軟體加密器的修改版，並搭配與 Krybit 勒索行動相關的資料竊取工具。",
+ "dive_html": "這是少見從攻擊者基礎設施反推受害者清單的案例，意義在於「防火牆本身就是入口」：設定檔與 session cookie 被竊，代表即使補丁後仍要重設憑證、檢查已建立的登入。素材沒說明入侵手法（是否用已知漏洞）與受害者名單，台灣使用者需自行檢查管理介面是否暴露。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "27 國 238 台 FortiGate 防火牆；入侵手法與 CVE 原文未提供；利用狀態：已遭利用（已入侵）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；一般做法為重設管理員憑證與 session，但素材沒明講，這裡不補。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "time": "2026-12-11T07:15:51+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

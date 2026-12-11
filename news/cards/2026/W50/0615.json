@@ -1,0 +1,151 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0615",
+ "title": "FBI 向國會通報：ShinyHunters 9 月入侵至少波及 10 萬人，含白宮人員與聯邦法官的安全審查檔案",
+ "line": "眾議員 Raskin 致函局長 Patel，指 FBI 另有 11 月 NCIC 資料庫外洩並涉掩蓋，要求年底前作證",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T00:04:53+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "政治"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "聯邦調查局",
+   "ShinyHunters",
+   "美國眾議院司法委員會"
+  ],
+  "person": [
+   "Jamie Raskin",
+   "Kash Patel"
+  ],
+  "keyword": [
+   "ShinyHunters",
+   "NCIC",
+   "外洩"
+  ]
+ },
+ "summary_html": "眾議院司法委員會首席民主黨議員 Jamie Raskin 12 月 9 日致函 FBI 局長 Kash Patel，披露 FBI 已向國會通報，ShinyHunters 勒索集團 9 月的入侵使至少 10 萬人的個資外洩，實際人數很可能顯著更多。BleepingComputer 指出，ShinyHunters 9 月曾對該媒體說，他們經由 FBI 招募網站 FBIJobs.gov 入侵，再橫向進入 FBI 管理的 AWS GovCloud，宣稱竊得 2TB 至 3TB 資料。Raskin 說外洩資料包含白宮人員、聯邦法官、國會幕僚與 FBI 探員的安全審查檔案；他並指 11 月另有一起影響國家犯罪資料中心（NCIC，收錄逾 1,800 萬筆人員與失蹤兒童等紀錄）的外洩，指 Patel「試圖掩蓋」，要求他年底前到委員會說明。",
+ "dive_html": "若屬實，外洩的是最敏感的一類資料——安全審查檔案可被用於針對性社交工程或脅迫。入口是招募網站再橫向到雲端環境，提醒面向外部的次要系統若與核心環境缺乏隔離，風險會被放大。目前 Raskin 的說法來自政治立場鮮明的國會議員，FBI 的回應與 NCIC 事件的實際範圍原文沒有交代，仍待後續。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "至少 10 萬人個資（含安全審查檔案）；NCIC 另一起事件的範圍原文未提供；利用狀態：已遭利用（已確認入侵）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；國會要求 Patel 於年底前作證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "time": "2026-12-11T03:39:59+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+   "time": "2026-12-11T01:09:00+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
+   "time": "2026-12-11T00:04:53+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "time": "2026-12-11T05:09:39+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Slashdot",
+   "title": "FBI Hack Hit More Than 100K People, Including Judges, White House Staff",
+   "url": "https://it.slashdot.org/story/26/12/10/1544202/fbi-hack-hit-more-than-100k-people-including-judges-white-house-staff",
+   "time": "2026-12-11T01:00:00+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "33 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "消息称美国联邦调查局今年 9 月以来两度遭黑客入侵",
+   "url": "https://www.ithome.com/1/040/218.htm",
+   "time": "2026-12-11T07:46:37+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 2,
+  "media_weight": 6,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

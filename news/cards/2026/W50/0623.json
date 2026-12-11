@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0623",
+ "title": "Wiz 揭露 GitHub 推送管線命令注入漏洞 CVE-2026-3854，一次 git push 即可在後端執行指令",
+ "line": "GitHub 在通報後約六小時內修補 GitHub.com，企業版隨後釋出修補",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T06:21:25+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "Wiz"
+  ],
+  "keyword": [
+   "CVE-2026-3854",
+   "GitHub Enterprise",
+   "git push"
+  ]
+ },
+ "summary_html": "Wiz 研究員在 Black Hat Europe 揭露 GitHub 內部推送管線的重大命令注入漏洞 CVE-2026-3854。使用者可控的 git push 選項被嵌入內部標頭時未過濾分號，攻擊者因此能注入欄位、覆寫安全設定，最終在 GitHub 後端執行任意指令。GitHub 在接獲通報後約六小時內修補了 GitHub.com，接著釋出企業版（GitHub Enterprise）的修補。ICSDA 把它標為高危、需立即處理的供應鏈類事件。",
+ "dive_html": "對使用 GitHub.com 的團隊，雲端端已修補、無需動作；真正需要行動的是自架 GitHub Enterprise，需確認已升到含修補的版本。素材沒說明實際遭利用的證據，但漏洞等級加上程式碼託管平台的信任位置，讓它值得列在本週修補清單前段。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GitHub（GitHub.com 與 GitHub Enterprise）；CVE-2026-3854；ICSDA 標示高危；CVSS 原文未提供；利用狀態：僅揭露（原文未見遭利用）。"
+  },
+  {
+   "name": "處置",
+   "html": "GitHub.com 已修補；企業版請升級到含修補的版本（版本號原文未提供）。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "一次 git push 就能打穿 GitHub",
+   "url": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
+   "time": "2026-12-11T06:21:25+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

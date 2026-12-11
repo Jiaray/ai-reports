@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0616",
+ "title": "Palo Alto Networks 警告 PAN-OS SAML 漏洞 CVE-2026-0342 已被利用，可讓防火牆重啟進入維護模式",
+ "line": "簽章驗證不當讓特製 SAML 回應可迫使防火牆發出未授權請求，反覆觸發會重啟",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T02:18:28+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks",
+   "Hadrian",
+   "OpenAI"
+  ],
+  "keyword": [
+   "CVE-2026-0342",
+   "PAN-OS",
+   "SAML"
+  ]
+ },
+ "summary_html": "Palo Alto Networks 發出公告，警告攻擊者正嘗試利用 PAN-OS 防火牆軟體中的高嚴重度漏洞 CVE-2026-0342。成因是 SAML 驗證功能對密碼簽章驗證不當；攻擊者送出特製的 SAML 回應，可迫使防火牆向內部服務發出未授權請求，公告指反覆觸發會使防火牆重啟並進入維護模式。漏洞由研究員 Rotem Bar、資安公司 Hadrian 與 OpenAI 在內部測試中發現。The Hacker News 引述 CVSS 8.3，並稱已在實際攻擊中被利用。",
+ "dive_html": "對有 SAML 登入的 PAN-OS 設備，風險包含服務中斷（重啟、維護模式）與內部請求偽造；因為利用已出現，優先順序高於一般 CVSS 8.3 的修補。素材沒寫明受影響的版本與修補版本，管理者需直接對照廠商公告；OpenAI 參與發現，也顯示 AI 輔助漏洞研究正在進入主流設備廠的流程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "PAN-OS（防火牆設備）SAML 驗證功能；CVE-2026-0342；CVSS 8.3（The Hacker News 引述）；受影響版本原文未提供；利用狀態：已遭利用（廠商稱有攻擊者正在嘗試利用）。"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本原文未提供，請依 Palo Alto Networks 安全公告。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "time": "2026-12-11T06:37:40+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "time": "2026-12-11T02:18:28+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

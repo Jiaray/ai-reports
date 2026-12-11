@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0621",
+ "title": "Linux 核心 TCP/IP 兩個漏洞讓一般本機使用者不需命名空間即可提權為 root",
+ "line": "Hyunwoo Kim 公布「Use-After-Rebirth」漏洞類別，上游已修補但修補會改變部分使用者空間行為",
+ "born_at": "2026-12-11T08:46:47+08:00",
+ "first_reported_at": "2026-12-11T00:23:21+08:00",
+ "updated_at": "2026-12-11T08:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Hyunwoo Kim"
+  ],
+  "keyword": [
+   "Linux 核心",
+   "CVE-2026-143204",
+   "CVE-2026-143466",
+   "容器逃逸"
+  ]
+ },
+ "summary_html": "研究員 Hyunwoo Kim 公開名為 Use-After-Rebirth 的 Linux 核心 TCP/IP 漏洞類別，涵蓋 CVE-2026-143204 與 CVE-2026-143466。一般本機使用者不需要使用者命名空間，就能在未修補的系統上提權成 root，也可用於容器逃逸。成因是 socket 在改變角色或位址家族後被重複使用、舊狀態卻殘留。上游已推出修補並進入主線，但修補會改變使用者空間介面行為，部分應用程式需要改寫。",
+ "dive_html": "不需命名空間代表常見的「關閉使用者命名空間」緩解對這類漏洞無效，多租戶主機與容器平台風險最高。修補會改變行為，上線前要在測試環境確認相依程式，這是延遲升級的主要風險。素材沒說明是否已有實際攻擊。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 TCP/IP；CVE-2026-143204、CVE-2026-143466；嚴重度標示高危；受影響核心版本原文未提供；利用狀態：已有 PoC（研究員的利用程式）。"
+  },
+  {
+   "name": "處置",
+   "html": "套用上游主線修補（發行版對應更新）；注意修補會改變部分使用者空間行為，需測試。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "time": "2026-12-11T00:23:21+08:00",
+   "added_at": "2026-12-11T08:46:47+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
