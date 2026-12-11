@@ -1,0 +1,68 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0741",
+ "title": "DietrichGebert/ponytail：讓 AI 代理「像最懶的資深工程師」只寫必要程式碼的 Skill",
+ "line": "作者宣稱 Ponytail 5 在 Claude Code 基準測試中減少 53% 程式碼、45% token，風險邏輯附測試比例升至 98%",
+ "born_at": "2026-12-11T20:53:20+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T20:53:20+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "keyword": [
+   "Claude Code",
+   "Skill",
+   "程式碼精簡",
+   "程式碼審查",
+   "基準測試"
+  ]
+ },
+ "summary_html": "Ponytail 是給程式碼代理的 Skill，原則是「只寫任務所需，絕不削減驗證、錯誤處理、安全與無障礙」，讓代理先看專案已有的元件與瀏覽器內建能力，再寫最少的程式碼。README 稱 Ponytail 5 重寫後，在 Claude Code 上以 Opus 5.5、39 項任務（含真實 FastAPI＋React 儲存庫）、每項跑 5 次，與不用該 Skill 的同一代理相比：程式碼減少 53%、時間減少 41%、成本減少 26%、token 減少 45%；有風險的邏輯附測試的比例為 98%，不使用時為 68%；在盲測比較中，其回覆以 110 比 67 勝過前一版；六項安全任務（SQL 注入、路徑穿越、偽造 token、速率限制、CSV 異常列、快取）30 次執行全數通過。範例中日期選擇器任務，未用時代理引入函式庫或手寫 335 行，使用後以既有 Input 元件加瀏覽器日期選擇器完成，10 行。功能包括重寫的 `/ponytail-review`（讀變更相關程式碼而不只看 diff）與 `/ponytail-audit`（先繪製入口與資料流再排序問題），以及 5.3 新增、顯示在 Claude Code 提示上方的「band」（任務成本、token、代理時間、重用既有程式碼比例與測試是否通過），需 Claude Code 2.1.290 以上。",
+ "dive_html": "這是常見的「用提示規則約束代理」的路線，亮點在於把測量（成本、token、測試通過）做進介面，並用基準表呈現。但所有數字都是作者自己的基準，作業系統環境、任務選擇與盲測評審方式的細節要看其 benchmarks 文件；效果是否能遷移到其他模型與程式語言，仍需自行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "DietrichGebert/ponytail - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "time": null,
+   "added_at": "2026-12-11T20:53:20+08:00",
+   "heat_raw": "+645 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0742",
+ "title": "KKKKhazix/khazix-skills：開源 7 個日常使用的 AI Skill，含多模型協作、磁碟清理與寫作風格",
+ "line": "遵循 Agent Skills 開放標準，可裝進 Claude Code、Codex 等 40 多個代理",
+ "born_at": "2026-12-11T20:53:20+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T20:53:20+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "agent-cast",
+   "多模型協作",
+   "Claude Code",
+   "Codex"
+  ]
+ },
+ "summary_html": "作者「數位生命卡茲克」開源自己每天使用的 AI Skill 集合，共 7 個：agent-cast（多模型協作，讓主助手呼叫電腦上其他 AI 出方案、挑毛病、獨立副本寫碼或審查改動）、leader（把模糊想法定義成清楚目標，讓 AI 自行跑數小時至完成）、storage-analyzer（掃描 Mac、Windows、Linux 磁碟並以三色分級給清理建議）、aihot（讓代理用一句話取得 aihot.news 的 AI 日報）、neat-freak（工作後對齊專案文件、CLAUDE.md、代理記憶並審計規則執行）、hv-analysis（橫縱分析法，產出萬字 PDF 研究報告）與 khazix-writer（以作者口吻寫公眾號長文）。README 說明這些 Skill 遵循 Agent Skills 開放標準，Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40 多個支援該標準的代理都能安裝，可在代理中直接要求安裝，或複製整個資料夾；也可用 Claude Code 與 Codex 的外掛市場安裝，並提醒要整個資料夾一起放入（含腳本與參考資料）。agent-cast 只需 Python 3.9 以上、零外部依賴，內建自動識別 15 個工具（含 Codex、Claude Code、Gemini CLI、OpenCode、Kimi Code 等），README 提醒其只讀場景靠提示約束加事後比對目錄、非系統級隔離，不應拿去審來路不明的外部程式碼。",
+ "dive_html": "這類 Skill 合集的價值在於具體、可重用的工作流（多模型交叉驗證、文件與記憶同步）而不是新技術；agent-cast 的「由主助手核實再合併」設計可供自行做多模型審查的團隊參考。需留意的是其安全說明：非硬隔離，且會讀寫檔案與聯網，使用前應審視腳本。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "KKKKhazix/khazix-skills - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "time": null,
+   "added_at": "2026-12-11T20:53:20+08:00",
+   "heat_raw": "+175 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

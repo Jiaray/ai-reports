@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0740",
+ "title": "cloudflare/security-audit-skill：把程式碼代理變成安全稽核員的多階段技能",
+ "line": "六階段、隔離代理、沙盒重現的審查流程，Cloudflare 稱是其漏洞發現工具的單一儲存庫起點",
+ "born_at": "2026-12-11T20:53:20+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T20:53:20+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "org": [
+   "Cloudflare"
+  ],
+  "keyword": [
+   "安全稽核",
+   "程式碼代理",
+   "Skill",
+   "威脅模型",
+   "漏洞發現"
+  ]
+ },
+ "summary_html": "這是 Cloudflare 公開的程式碼代理 Skill，能稽核整個程式碼庫、在 CI 中對每項變更依稽核結果審查，並可啟用「六階段、隔離代理、在沙盒中重現發現」的深入流程；README 說它是 Cloudflare 漏洞發現工具的起點，該工具後來發展成跨機群的多階段系統。使用者只需對代理說「security audit this codebase」「security review of this branch against main」或「write a threat model file」，代理會自行選擇工作流程，說明預計執行的內容、代理數量、耗時與費用，並在啟動代理、把公開套件名稱送往公告資料庫、抓取相依套件原始碼前先詢問；程式碼只會傳給使用者所選工具環境的模型提供者。輸出是安全缺陷報告，每項含攻擊路徑、影響、修復建議與第二個獨立檢查的結論，並列出只有儲存庫外程式碼才能回答的問題。README 估計中型儲存庫完整稽核約需 1 至 2.5 小時、17 至 51 美元（中等推理強度），小型儲存庫 20 至 40 分鐘；預設稽核不執行程式碼，發現是「強烈的線索而非證明」，須先確認再行動，兩次執行會找出不同缺陷，重要程式碼建議跑兩次合併。需要支援子代理的工具（OpenCode、Claude Code、Codex 或 Pi／oh-my-pi）、Node.js 18 以上與 git。",
+ "dive_html": "值得借鏡的是流程設計：用獨立代理驗證彼此的發現，並明講輸出只是線索，這比單一模型直接給「漏洞清單」更可控；報告的可信度與誤報率在 README 中沒有量化數字，僅有成本與時間估算。對一般團隊而言，主要成本是代理執行費與人工確認，單次稽核即近百美元的量級，適合用在關鍵程式碼而非每次提交；程式碼會送往所選模型供應商，也需先確認公司政策允許。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "cloudflare/security-audit-skill - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "time": null,
+   "added_at": "2026-12-11T20:53:20+08:00",
+   "heat_raw": "+453 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

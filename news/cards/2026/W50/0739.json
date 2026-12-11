@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0739",
+ "title": "xtool-org/xtool：用 SwiftPM 在 Linux、Windows 與 macOS 建置並部署 iOS 應用的跨平台 Xcode 替代工具",
+ "line": "以開放標準複製 Xcode 的簽署、安裝與 Apple Developer Services 互動功能，2.0 beta 加入熱重載",
+ "born_at": "2026-12-11T20:53:20+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-11T20:53:20+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "keyword": [
+   "SwiftPM",
+   "iOS",
+   "跨平台",
+   "Xcode 替代",
+   "熱重載"
+  ]
+ },
+ "summary_html": "xtool 是以 Swift 撰寫的跨平台（Linux／WSL／macOS）工具，目標是用開放標準複製 Xcode 的功能：把 SwiftPM 套件建置成 iOS 應用、簽署並安裝 iOS 應用、以程式方式與 Apple Developer Services 互動。命令列包含 `setup`（設定 iOS 開發環境）、`auth`（管理 Apple 開發者服務驗證）、`sdk`（管理 Darwin Swift SDK）、`new` 與 `dev`（建立並執行專案）、`ds`，以及裝置子命令如 `devices`、`install`、`uninstall`、`launch`。README 說 xtool 2.0 已進入 beta，支援熱重載、建置 Xcode 專案與編譯 macOS 應用；xtool 本身也能當 Swift 套件使用（XKit、XToolSupport），CLI 介面遵守語意化版本，但 Swift 介面不提供同樣保證。該專案單日新增約 531 顆星。",
+ "dive_html": "創新在於讓非 macOS 的開發環境也能走完 iOS 應用的建置到安裝流程，對在 Linux 或 Windows 開發 Swift 的團隊與 CI 有吸引力；工程上以 SwiftPM 為核心、並把 Apple 開發者服務的互動封裝成函式庫，可借鏡的是「開放標準取代專有工具鏈」的設計。限制是它仍依賴 Apple 帳號與開發者服務，App Store 上架與簽署的規定不因工具而改變，且 2.0 仍在 beta，功能穩定性需自行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "xtool-org/xtool - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+   "url": "https://github.com/xtool-org/xtool",
+   "time": null,
+   "added_at": "2026-12-11T20:53:20+08:00",
+   "heat_raw": "+531 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
