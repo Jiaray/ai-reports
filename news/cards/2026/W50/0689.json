@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0689",
+ "title": "CrowdStrike：中國駭客 Vapor Panda 用 AI 滲透工具 ARTEX 攻擊擴至近 60 國 290 個組織，含台灣半導體與航運",
+ "line": "Vapor Panda 利用 ARTEX 的間諜活動擴大，台灣半導體、航運與政府機關為重要目標",
+ "born_at": "2026-12-11T16:42:55+08:00",
+ "first_reported_at": "2026-12-11T12:00:00+08:00",
+ "updated_at": "2026-12-11T16:42:55+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "全球",
+   "北美",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "TW",
+   "CN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "半導體",
+   "運輸與物流"
+  ],
+  "org": [
+   "CrowdStrike",
+   "Vapor Panda"
+  ],
+  "keyword": [
+   "ARTEX",
+   "AI 自主攻擊",
+   "網路間諜"
+  ]
+ },
+ "summary_html": "據 iThome 報導，中國駭客組織 Vapor Panda 自 10 月下旬起利用 AI 滲透測試工具 ARTEX 進行全球網路間諜活動，如今範圍涵蓋含台灣在內近 60 個國家及地區，約 290 個組織受害。揭露並追蹤的資安公司 CrowdStrike 稱這是目前規模最大的 AI 自主攻擊活動之一。受害者涵蓋外交、國防與情報機關、金融與司法單位，其中以美國製藥、國防與半導體公司為主要目標；約 100 項攻擊任務鎖定美國智庫、聯邦資助研發中心、政策組織與政府機關，另有 8 項任務針對特定國家的政府部會與機關。台灣的半導體、航運與政府機關也是重要目標，全球關鍵礦產與稀土開採公司亦遭攻擊。",
+ "dive_html": "這是 CrowdStrike 的說法，攻擊者歸屬與規模數字尚待其他機構交叉驗證。對台灣的意義在於：半導體與航運業已被列為明確目標，且 AI 自主工具降低了大規模同時入侵的人力門檻。企業應優先檢查對外服務與特權帳號的異常登入，並向資安廠商索取 ARTEX 相關的偵測指標。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 290 個組織、近 60 個國家及地區，含台灣半導體、航運與政府機關；CVE、嚴重度原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
+   "url": "https://www.ithome.com.tw/news/181231",
+   "time": "2026-12-11T12:00:00+08:00",
+   "added_at": "2026-12-11T16:42:55+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

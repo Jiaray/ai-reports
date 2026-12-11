@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0686",
+ "title": "美國網戰司令部傳遭入侵兩個內部網路，國防部另停軟體開發因應供應鏈攻擊",
+ "line": "據 NBC 報導，不明攻擊者入侵美國網戰司令部兩個內部網路",
+ "born_at": "2026-12-11T16:42:55+08:00",
+ "first_reported_at": "2026-12-11T15:04:46+08:00",
+ "updated_at": "2026-12-11T16:42:55+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "美國網戰司令部",
+   "美國國防部",
+   "中央情報局",
+   "NBC"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "ARTEX"
+  ]
+ },
+ "summary_html": "BleepingComputer 引述 NBC News 報導，不明攻擊者近期入侵美國網戰司令部（USCYBERCOM），取得兩個內部網路的存取權；是否造成損害或中斷尚不清楚。國防部另因針對五角大廈軟體供應鏈的一起攻擊，暫停了軟體開發工作。國防部發言人表示，這是「經協調的計畫性升級」，暫時停機對關鍵任務能力、核心作戰平台與機密通訊網路沒有影響。報導指這是近月針對美國軍事、情報與執法機關攻擊潮的一部分：11 月底有人利用 AI 滲透測試框架 ARTEX 入侵中央情報局的一套開源情報分析系統，影響國家地理空間情報局與國家情報總監辦公室；財政部金融犯罪執法網路（FinCEN）也在同時段暫停部分系統。BleepingComputer 已向兩機關查詢，截稿時尚無回覆。",
+ "dive_html": "事件細節來自匿名消息來源，官方只以「計畫性升級」回應，未證實入侵，可信度宜保留。值得留意的是它與先前 ARTEX 入侵美國政府系統的時間重疊，但報導並未把兩者明確連結。對台灣開發團隊的直接影響有限，但若使用美方開源或供應鏈元件，應留意後續是否揭露受影響套件。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國網戰司令部兩個內部網路；影響損害程度、CVE 與嚴重度原文未提供；利用狀態：未說明（媒體引述匿名消息）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "time": "2026-12-11T15:04:46+08:00",
+   "added_at": "2026-12-11T16:42:55+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

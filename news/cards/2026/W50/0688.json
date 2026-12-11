@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0688",
+ "title": "Citrix 修補 NetScaler 六個重大漏洞，最高 CVSS 9.4，含免驗證繞過與潛在遠端程式碼執行",
+ "line": "Citrix 發布 NetScaler ADC、Gateway 與 Console 安全更新，修補多個重大漏洞",
+ "born_at": "2026-12-11T16:42:55+08:00",
+ "first_reported_at": "2026-12-11T15:06:30+08:00",
+ "updated_at": "2026-12-11T16:42:55+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Citrix",
+   "Cloud Software Group"
+  ],
+  "keyword": [
+   "NetScaler",
+   "CVE-2026-141110",
+   "CVE-2026-141111",
+   "CVE-2026-141112"
+  ]
+ },
+ "summary_html": "Citrix 針對客戶自行管理的 NetScaler ADC、NetScaler Gateway 與 NetScaler Console／SVM 發布安全更新，母公司 Cloud Software Group 表示這批修補來自導入 AI 輔助程式碼分析的更深入審查。依 The Hacker News 列出，重大漏洞包括：CVE-2026-141110（CVSS 9.4），未驗證攻擊者可繞過驗證存取受限資源，需可連到 NetScaler SVM 管理 IP；CVE-2026-141111（CVSS 9.3），Gateway 與 AAA 虛擬伺服器處理中的記憶體溢位，可能導致阻斷服務與遠端程式碼執行，需設定為 Gateway 或 AAA 虛擬伺服器；CVE-2026-141112（CVSS 9.3），負載平衡與內容切換虛擬伺服器的類似記憶體溢位問題。報導另列有其餘重大漏洞，文中細節尚未讀完。",
+ "dive_html": "NetScaler 歷來是被優先攻擊的邊界設備，這類驗證繞過與記憶體漏洞一旦有利用碼，風險很高；但多數條目有設定前提（需啟用特定虛擬伺服器或可連到管理 IP），可先盤點自身是否符合條件。處置先後：管理介面不對外、再排程更新。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "NetScaler ADC、NetScaler Gateway、NetScaler SVM／Console 的客戶自管版本；CVE-2026-141110（9.4）、-141111（9.3）、-141112（9.3）等六個重大漏洞；利用狀態：未說明；受影響版本原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "套用 Citrix 發布的安全更新；管理 IP 限制存取（具體修補版本原文未提供）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "time": "2026-12-11T15:06:30+08:00",
+   "added_at": "2026-12-11T16:42:55+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
