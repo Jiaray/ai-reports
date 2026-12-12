@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0826",
+ "title": "Google 公告 Gemini 4 自 2027 年 1 月 12 日起快取寫入費用調為基本輸入價 1.25 倍",
+ "line": "換取預設最短 5 分鐘 TTL 與 95% 的快取讀取折扣更穩定，HN 標題稱漲價 25%",
+ "born_at": "2026-12-12T12:45:49+08:00",
+ "first_reported_at": "2026-12-12T03:42:24+08:00",
+ "updated_at": "2026-12-12T12:45:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Gemini 4",
+   "提示快取",
+   "API 定價"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "Gemini API 更新日誌在 12 月 11 日公告，自 2027 年 1 月 12 日起，所有 Gemini 4 模型的快取寫入費用改為服務層級基本輸入價的 1.25 倍。作為交換，提示快取更可預測：預設最短 5 分鐘 TTL，可享 95% 的快取讀取折扣（0.05 倍）。公告說明可提前選擇退出，細節見官方文件的快取與定價章節。同一份日誌還記錄 12 月 10 日推出的 Gemini Transcribe 1，支援最長 8 小時音訊與 93 種語言，付費層價格比 gemini-3.5-transcribe 低 37%。Hacker News 貼文標題把這項調整描述為 Gemini 4 漲價 25%，但官方公告僅涉及快取寫入。",
+ "dive_html": "對大量使用長提示快取的開發者，成本變動取決於寫入與讀取的比例：寫入多、重用少的流程成本會上升，高重用的代理式工作流則因穩定的 5 分鐘 TTL 受益。HN 標題的「漲價 25%」容易讓人誤以為全面調價，實際影響要用自己的快取命中率估算。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Google raises Gemini 4 prices by 25%",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "time": "2026-12-12T03:42:24+08:00",
+   "added_at": "2026-12-12T12:45:49+08:00",
+   "heat_raw": "38 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50858149",
+   "family": "aistudio.google.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 38,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

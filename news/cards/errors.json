@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 104,
+ "next_id": 105,
  "items": [
   {
    "id": "E1",
@@ -1658,6 +1658,20 @@
    "resolved_at": "2026-12-12T08:54:14+08:00",
    "resolved_by": "model",
    "resolution": "同一件 ShinyHunters 入侵 FBI 事件，原卡已報導至少 10 萬人受影響與 Raskin 的信函，後開卡為重複。"
+  },
+  {
+   "id": "E104",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0814",
+    "2026-W50-0758"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.43；相同的機構人物：Anthropic、OpenAI、SpaceX）",
+   "proposed": {},
+   "found_at": "2026-12-12T12:45:49+08:00",
+   "resolved_at": null
   }
  ]
 }
