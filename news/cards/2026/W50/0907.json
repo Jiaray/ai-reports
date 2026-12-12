@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0907",
+ "title": "CopilotKit/OpenBot：可自架的開源 AI 同事工作區，模型與代理皆可自選",
+ "line": "由 AG-UI 作者 CopilotKit 推出，支援桌面應用、Kubernetes 部署與網頁、行動、Slack、Teams 前端",
+ "born_at": "2026-12-12T20:45:34+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-12T20:45:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CopilotKit"
+  ],
+  "keyword": [
+   "OpenBot",
+   "AG-UI",
+   "MCP",
+   "自架",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "OpenBot 是 CopilotKit（AG-UI 的作者）開發的模組化、可自架的「AI 同事」工作區，GitHub 日榜單日新增約 223 顆星，語言為 TypeScript。README 說明，使用者可自選模型：OpenAI、Claude、Gemini，或透過相容 OpenAI 的端點使用開源模型；可在 OpenBot 伺服器內執行內建 Bot，或透過 AG-UI 連接來自任一代理執行平台的既有代理，不同技術棧的代理能在同一工作區協作；工具則透過 MCP 連接，前端與後端可獨立演進。它提供免終端機、可直接安裝的方案：Apple 晶片與 Intel Mac 的 .dmg、Windows x64 安裝程式、iPhone 與 Android 行動版，並支援 Slack 與 Teams；單機版把前端與以 Docker 為基礎的後端合為一個應用程式。範本採 MIT 授權，可原樣使用、白標或深度客製。面向團隊的 OpenBot for Business 提供公司登入、角色、工具權限、核准與稽核。README 示範 Bot 使用瀏覽器與工具、以互動結果回答，並在送出前等待使用者核准。",
+ "dive_html": "它的定位是「閉源 AI 機器人」的自架替代品，賣點是治理（權限、核准、稽核）而不是模型本身；用 AG-UI 與 MCP 分層，讓既有代理可以接入而不必重寫。適合想在自家基礎設施上統一管理多個代理的團隊；限制是企業功能走商業版（OpenBot for Business），開源範本與商業版的功能邊界需看專案文件，素材沒有提供效能或使用規模的數據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "CopilotKit/OpenBot - The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "time": null,
+   "added_at": "2026-12-12T20:45:34+08:00",
+   "heat_raw": "+223 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

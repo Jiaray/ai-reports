@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0898",
+ "title": "微軟揭露疑似 Turla 的 ShadowWraith 後門：在記憶體內編譯並執行營運者傳來的 C# 程式碼",
+ "line": "微軟追蹤的 Storm-2453 以 ShadowWraith 為工具，行為在感染後才由營運者決定",
+ "born_at": "2026-12-12T20:45:34+08:00",
+ "first_reported_at": "2026-12-12T17:44:28+08:00",
+ "updated_at": "2026-12-12T20:45:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "中東",
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "RU",
+   "UA"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "Secret Blizzard"
+  ],
+  "keyword": [
+   "ShadowWraith",
+   "Turla",
+   "Storm-2453",
+   "記憶體內編譯",
+   ".NET 後門"
+  ]
+ },
+ "summary_html": "微軟 11 日表示，疑似屬於俄羅斯 Turla 間諜組織的攻擊者，正使用名為 ShadowWraith 的 Windows 後門，它會在受感染機器的記憶體內編譯並執行營運者傳來的 C# 原始碼，因此後門的行為是在感染後才由營運者決定，而不是固定在檔案中。微軟威脅情報團隊把營運者追蹤為 Storm-2453，以中等信心評估它是 Secret Blizzard（其他研究者稱 Turla）的子叢集。營運者可傳送一段程式碼執行一次，或讓後門把它編譯成留在記憶體中重複使用的模組；其他指令可調整模組輪詢間隔、增刪指揮伺服器設定、停止執行或移除植入程式與痕跡。微軟表示，Storm-2453 主要鎖定亞洲與中東的網路，它與另一個 Secret Blizzard 子叢集都積極針對烏克蘭，該組織目前的活動多集中於此。分析聚焦單一樣本：一個 64 位元 .NET 執行檔，微軟認為它在保護通訊通道，以及可選擇「執行一次或留成模組」這兩點上費心較多。微軟的分析沒有說明首次觀察時間、如何進入機器，或受影響組織數量。",
+ "dive_html": "後門把功能留給營運者臨時下發，靜態特徵與簽章難以涵蓋，防禦要靠行為偵測：例如 .NET 程序在記憶體內呼叫編譯器、異常的輪詢與對外連線。微軟標示的鎖定區域含亞洲，但素材沒有說明台灣是否在內，也沒有給出入侵途徑，台灣團隊能做的是檢查端點偵測工具是否能監控記憶體內編譯行為，並把微軟後續發布的指標納入。目前資訊偏向威脅情報描述，尚無可直接套用的修補步驟。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows 機器；感染途徑與受害組織數量原文未提供；無 CVE；利用狀態：已遭利用（微軟觀察到的實際活動）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供（微軟的技術分析聚焦在樣本行為）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "time": "2026-12-12T17:44:28+08:00",
+   "added_at": "2026-12-12T20:45:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

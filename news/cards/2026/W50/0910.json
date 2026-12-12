@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0910",
+ "title": "通義千問團隊提出 Qwen-SVG：以純程式碼統一生成視覺、語言與音訊",
+ "line": "Qwen-SVG 把文字、圖像、影片與音訊都寫成可執行程式，並在 9 項任務展示統一生成",
+ "born_at": "2026-12-12T20:45:34+08:00",
+ "first_reported_at": "2026-12-11T08:00:00+08:00",
+ "updated_at": "2026-12-12T20:45:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "通義千問團隊"
+  ],
+  "keyword": [
+   "Qwen-SVG",
+   "程式碼生成",
+   "多模態",
+   "CodeAudio"
+  ]
+ },
+ "summary_html": "論文指出，語言有明確語意，圖像、影片與音訊則以像素或波形呈現；多模態模型通常把視覺與聽覺訊號壓縮成潛在表示再與語言對齊。作者主張以可執行程式碼作為共同表示：程式碼的元素說明要渲染什麼，也開放控制結果的參數。據此提出 Qwen-SVG，把視覺、語言與音訊生成統一為單一的程式碼生成問題。CodeLanguage 把多語言文字表示為排版字元或書法輪廓，CodeImage 以路徑與漸層描述物件，CodeVideo 指定物件如何運動；為了把語音、音效與音樂放進同一份程式文件，論文提出以改良離散餘弦轉換為基礎的 CodeAudio，由 JavaScript 渲染器依量化的餘弦係數、可調增益與頻帶能量合成波形。作者在 9 項任務中展示共同的程式碼生成形式能支援統一的多模態生成。專案頁：<a href=\"https://github.com/QwenLM/Qwen-SVG\" target=\"_blank\" rel=\"noopener\">GitHub</a>。",
+ "dive_html": "創新在於跳過潛在表示，讓多模態輸出成為人與程式都能直接讀、改、組合的程式碼，編輯與重用比像素或波形直接。這與同期 3D Coding 綜述看到的「程式化內容」方向一致，但摘要沒有給出品質或效率的數字，音訊以餘弦係數合成能否達到自然音質仍待驗證。若可行，對需要大量可調整素材的 Web 與遊戲開發者會有應用空間。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-12T20:45:34+08:00",
+   "heat_raw": "+54",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-12T20:45:34+08:00",
+   "heat_raw": "",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

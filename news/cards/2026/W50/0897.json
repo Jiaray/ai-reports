@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0897",
+ "title": "微軟：NemesIIS 攻擊者用 ARTEX AI 框架在已入侵的 IIS 伺服器上搜尋機器金鑰與資料庫憑證",
+ "line": "僅修補不夠，若伺服器疑遭入侵須更換 machine key，否則攻擊者可能憑竊得金鑰保有存取",
+ "born_at": "2026-12-12T20:45:34+08:00",
+ "first_reported_at": "2026-12-12T18:10:06+08:00",
+ "updated_at": "2026-12-12T20:45:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "調查揭露",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "ARTEX",
+   "machine key",
+   "classic ASP.NET"
+  ]
+ },
+ "summary_html": "微軟 12 日（週五）表示，其威脅情報分析師在許多利用 CVE-2026-142748（NemesIIS）的攻擊中，直接觀察到名為 ARTEX 的代理式攻擊框架（AOF），並伴隨其他未辨識的框架。NemesIIS 讓任何能連到執行 .NET Framework 上 classic ASP.NET 的 IIS 伺服器的人，用單一網頁請求即可以網頁應用程式的權限執行程式碼，影響包含 Exchange Server、SharePoint Server 與以 ASP.NET 建構的第三方應用，不含 ASP.NET Core 與 .NET 5 以後版本。微軟週二已修補，約一天內開始大規模利用。攻擊者在入侵的伺服器上搜尋機器金鑰、資料庫憑證與其他機密；在其中一台伺服器上，攻擊者的程式碼被編譯約一秒後就執行第一個指令，搜尋持續 21 分鐘。微軟未說明搜尋是否成功。ARTEX 常把自己的名稱與「意圖編號」寫進指令，分析師因此得以辨識。微軟的技術分析涵蓋四台經 NemesIIS 入侵、用途各異的伺服器。",
+ "dive_html": "這則的重點是修補之後的處置：機器金鑰若已被取走，攻擊者可在補丁安裝後繼續存取，所以任何曾暴露、可能已被打入的 IIS 或 SharePoint 伺服器，除了更新還要輪替金鑰與憑證。ARTEX 從取得執行權到開始搜尋只花約一秒，顯示自動化讓入侵後的橫向動作以分鐘計，事件偵測與應變窗口更短。使用舊版 classic ASP.NET 的內部系統應優先盤點；微軟沒有說明搜尋是否得手，不能假設未遭竊取。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": ".NET Framework 上的 classic ASP.NET（IIS）；CVE-2026-142748（NemesIIS），免驗證遠端程式碼執行；利用狀態：已遭利用（大規模）；嚴重度原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "安裝週二的 .NET Framework 更新與週四針對另一個 IIS 漏洞的更新並重新開機；疑遭入侵的伺服器須更換 machine key，因為單靠修補無法移除攻擊者以竊得金鑰取得的存取"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "time": "2026-12-12T18:10:06+08:00",
+   "added_at": "2026-12-12T20:45:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
