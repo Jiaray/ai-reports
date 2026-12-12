@@ -75,7 +75,8 @@ function liveAt(p        , day        , minute        )       {
                             
                            
                               
-                                                
+                                                         
+                             
                                     
                                                
                  
@@ -194,16 +195,29 @@ function createSearch(data           ) {
   const START = Date.parse(`${meta.start}T00:00:00Z`);
   const kindName = new Map(meta.kinds.map((k) => [k.code, k.name]         ));
 
-  const tzMin = (cc        ) => {
-    const m = /^([+-])(\d{2}):(\d{2})$/.exec(meta.tz[cc] ?? meta.defaultTz);
-    return m ? (m[1] === '-' ? -1 : 1) * (Number(m[2]) * 60 + Number(m[3])) : 0;
+  // 時差照當下時刻算（有夏令時間的國家固定時差會錯）；同 `src/core/tz.ts` 的 offsetMinutes，網站端不 import core
+  const fmts = new Map                             ();
+  const tzMin = (cc        , ms        ) => {
+    const tz = meta.tz[cc] ?? 'UTC';
+    let f = fmts.get(tz);
+    if (!f) {
+      f = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' });
+      fmts.set(tz, f);
+    }
+    const parts = f.formatToParts(new Date(ms));
+    const n = (t        ) => Number(parts.find((x) => x.type === t)?.value ?? 0);
+    return Math.round((Date.UTC(n('year'), n('month') - 1, n('day'), n('hour'), n('minute'), n('second')) - Math.floor(ms / 1000) * 1000) / 60000);
   };
   const localOf = (ms        , cc        ) => {
-    const t = ms + tzMin(cc) * 60000 - START;
+    const t = ms + tzMin(cc, ms) * 60000 - START;
     const day = Math.floor(t / DAY);
     return { day, minute: Math.floor((t - day * DAY) / 60000) };
   };
-  const msOf = (day        , minute        , cc        ) => START + day * DAY + minute * 60000 - tzMin(cc) * 60000;
+  // 當地時刻 → 絕對時刻：先用當地值當 UTC 猜一次時差，再照猜到的時刻重算（切換夏令時間的那一晚才會差）
+  const msOf = (day        , minute        , cc        ) => {
+    const wall = START + day * DAY + minute * 60000;
+    return wall - tzMin(cc, wall - tzMin(cc, wall) * 60000) * 60000;
+  };
   const wdOf = (day        ) => new Date(START + day * DAY).getUTCDay();
   const dayLabel = (day        ) => { const d = new Date(START + day * DAY); return `${d.getUTCMonth() + 1}/${d.getUTCDate()}（${WD[d.getUTCDay()]}）`; };
   const isoOfDay = (day        ) => new Date(START + day * DAY).toISOString().slice(0, 10);

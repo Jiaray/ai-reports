@@ -1,10 +1,12 @@
-> 本檔＝`TW` 的國名、都會圈與地區字彙（`src/core/vocab/shards.ts` 執行期解析）｜用法見 `references/01_material.md`「素材資料表」、`references/02_collaboration.md`「層次」「索引值與分片」
+> 本檔＝`TW` 的國名、時區、語言、都會圈與地區字彙（`src/core/vocab/shards.ts` 執行期解析）｜用法見 `references/01_material.md`「素材資料表」、`references/02_collaboration.md`「層次」「索引值與分片」
 
 ## 國家
 
 | 項目 | 值 |
 |---|---|
 | `名稱` | 台灣 |
+| `時區` | `Asia/Taipei` |
+| `語言` | `zh-TW` |
 
 ## 都會圈表
 
