@@ -62,7 +62,7 @@
 [data-look=standard] .vw-seg{gap:0;background:var(--border);border:var(--hair) solid var(--border);border-radius:var(--radius-sm);overflow:hidden}
 [data-look=standard] .vw-seg button{background:var(--surface);font:400 14px/1.2 var(--font-sans)}
 [data-look=standard] .vw-seg button+button{margin-left:var(--hair)}
-/* 上一行與 report.css 的選中規則同權重又在後，會蓋掉選中深底：選中、hover 在此重寫 */
+/* 上一行與 ui.css 的選中規則同權重又在後，會蓋掉選中深底：選中、hover 在此重寫 */
 [data-look=standard] .vw-seg button[aria-pressed=true]{background:var(--vw-on-bg);color:var(--vw-on-fg);font-weight:500}
 @media(hover:hover){[data-look=standard] .vw-seg button[aria-pressed=false]:hover{background:var(--hover-bg)}}
 [data-look=standard] .vw-label{color:var(--text-3)}
@@ -173,7 +173,7 @@
 /* 回到頂端（site.js） */
 [data-look=standard] .to-top{background:var(--surface);color:var(--text-2);border:var(--hair) solid var(--border);border-radius:var(--radius)}
 [data-look=standard] .to-top:hover{background:var(--surface);color:var(--accent)}
-/* 功能鈕（bar.js、report.css）：與回到頂端同一套外框；扇面的縫與圓角由 bar.js 的 FAB_SHAPE 依外觀算 */
+/* 功能鈕（bar.js、ui.css）：與回到頂端同一套外框；扇面的縫與圓角由 bar.js 的 FAB_SHAPE 依外觀算 */
 [data-look=standard] :is(.fab-btn,.to-top){background:var(--surface);color:var(--text-2);border:var(--hair) solid var(--border);border-radius:var(--radius);box-shadow:0 6px 18px -8px rgb(0 0 0 / .22)}
 @media(hover:hover){[data-look=standard] :is(.fab-btn,.to-top):hover{background:var(--surface);color:var(--accent)}}
 [data-look=standard] .fab-layer.is-open .fab-btn{background:var(--text);border-color:var(--text);color:var(--surface)}

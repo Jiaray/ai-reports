@@ -7,8 +7,8 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 可上傳：
 - news-aggregator 產生的 `news/` 檔：`index.json`（分類設定）、`threads.json`（事件串對照表）、來源清單 `sources.md`、來源統計 `sources-stats.json` 與來源狀態頁的資料 `sources-status.json`。
 - 新聞卡（news-aggregator 的 cards.py、card_errors.py、card_index 產生）：`news/cards/<Y>/W<ww>/<NNNN>.json`（新聞卡）、`news/cards/<Y>/W<ww>/index.json`（週索引）、`news/cards/recent.json`、`news/cards/focus.json`、`news/cards/thread-index.json`、`news/cards/url-index.json`（全部卡的網址索引）、`news/cards/id-floor.json`（各週編號下限）、`news/cards/errors.json`、`news/aliases.json`、`news/adhoc/<slug>.json`（暫時頁資料）。壞檔備份（`*.broken-*`）與暫存檔（`.*.tmp`）不上傳。
-- 網站：`index.html`、`404.html`、`catalog.json`、`assets/`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`news/manifest.webmanifest`、`news/assets/`（含新聞卡頁的 `card.js`、`card.css`，列表列的 `rows.js`、`rows.css`，標籤的 `tags.js`，分類頁的 `category.js`、`category.css`，事件串頁與事件串目錄的 `thread.js`、`thread.css`，暫時頁的 `adhoc.js`、`adhoc.css`，來源狀態頁的 `sources.js`、`sources.css`，頁面地圖的 `map.js`、`map.css`，本日焦點農民曆的 `almanac.js` 與第三方 `lunar.js`），及新類別的同類檔。
-- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：旅遊頁 `travel/index.html`、網站資料 `travel/data.json`、首頁清單 `travel/focus.json`（三個都由 `npm run site -- --data` 產生，不手改），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
+- 網站：`index.html`、`404.html`、`catalog.json`、`assets/`（全站：site、ui、look-standard、bar、home、page404）、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`news/manifest.webmanifest`、`news/assets/`（含新聞卡頁的 `card.js`、`card.css`，列表列的 `rows.js`、`rows.css`，標籤的 `tags.js`，分類頁的 `category.js`、`category.css`，事件串頁與事件串目錄的 `thread.js`、`thread.css`，暫時頁的 `adhoc.js`、`adhoc.css`，來源狀態頁的 `sources.js`、`sources.css`，頁面地圖的 `map.js`、`map.css`，本日焦點農民曆的 `almanac.js` 與第三方 `lunar.js`），及新類別的同類檔。
+- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：旅遊頁 `travel/index.html`、`travel/assets/`（`travel.js`、`travel.css` 手寫；搜尋引擎 `search.js` 由 `npm run site -- --data` 產生）、網站資料 `travel/data.json`、首頁清單 `travel/focus.json`（後三個由 `--data` 產生，不手改），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
 - `README.md`、`CLAUDE.md`、`.gitignore`、`.nojekyll`。
 
 禁止：
@@ -38,27 +38,29 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 
 | 路徑 | 內容 |
 |---|---|
-| `index.html`、`assets/home.js` | 首頁：讀 `catalog.json`，每個類別一區，只放本日焦點一列（讀類別的 `focus`，新聞是 `news/cards/focus.json`）：進本日焦點的連結＋近 24 小時前 3 張，沒有就列最近一批 |
+| `index.html`、`assets/home.js`、`home.css` | 首頁：工具列（首頁｜版面）＋報頭「AI Reports」＋`catalog.json` 每個類別一區（`.hm-*`）：類別名連進去、說明、焦點清單（讀類別的 `focus`，列名取 `focus_title`）近 24 小時前 3 筆，沒有就列最近一批；三種外觀。`404.html`＋`assets/page404.js` 同一套工具列與 home.css |
 | `catalog.json` | 類別清單（`schema` 2；每個類別都有 `focus`；選用 `focus_title` 首頁那一列的名稱〔預設「本日焦點」〕、`item` 條目連結前綴〔預設 `<path>card.html#`〕）；`site.base_url` 給 publish.py 組公開網址 |
-| `assets/site.css`、`assets/site.js` | 全站藍圖樣式；`window.AIR` 共用工具（`h`、`getJSON`）、配色切換、回到頂端 |
+| `assets/site.css`、`assets/site.js` | 全站藍圖樣式（基底）；`window.AIR` 共用工具（`h`、`getJSON`）、配色（`air-theme`）與外觀（`air-look`；`looks`、`getLook`、`setLook`，換了發 `air-look` 事件）、回到頂端 |
+| `assets/ui.css` | 全站共用的報頭與版面（每頁都載，排在 site.css 後）：工具列 `.editions`、下拉面板與版面面板、地圖外觀的代幣（`--r-*`、字型、等高線報頭）、手機功能鈕與底部面板、觸控高度 |
 | `news/index.html` | 新聞共用頁：不帶 `c` 交給 front.js（本日焦點），帶 `c` 交給 report.js（分類頁） |
 | `news/card.html`、`news/assets/card.js`、`card.css` | 新聞卡頁：依 `#<編號>` 讀一張新聞卡；分類與事件時間讀它的輕量條目，事件串區塊讀 `cards/thread-index.json` 與週索引 |
 | `news/thread.html`、`news/assets/thread.js`、`thread.css` | 事件串頁（`#<事件串名>`）與事件串目錄（不帶 hash）：讀 `cards/thread-index.json`，事件串頁各卡的輕量條目依編號讀週索引；篩選標籤借 front.css 的 `.fp-fq` |
 | `news/adhoc.html`、`news/assets/adhoc.js`、`adhoc.css` | 暫時頁（`#<slug>`）：讀 `adhoc/<slug>.json`；日段樣式在 adhoc.css |
 | `news/sources.html`、`news/assets/sources.js`、`sources.css` | 來源狀態頁：讀 `sources-status.json`，全部抓取單位近 24 小時的讀取、收錄與最後一次抓取的結果；黃色提示借 report.css 的 `.stale` |
 | `news/map.html`、`news/assets/map.js`、`map.css` | 頁面地圖（`#<分類>`）：讀 `index.json` 的規則文字與 `cards/recent.json`；每頁的卡用 category.js 的 `A.category.cards`，張數同分類頁 |
-| `news/assets/bar.js` | `AIR.bar` 報頭元件：工具列、下拉面板、分類面板（`categoryMenu`；打開時讀 `cards/recent.json` 算近 24 小時張數）、事件串連結（`threadLink`）、`categories`／`rowsOf`／`rowKey`（讀 `index.json` 的分類與三排）、工具列凍結、手機功能鈕 |
-| `news/assets/report.js`、`report.css` | `?c=` 的分派（`index.json` 的分類交給 category.js；不認得的代號顯示「找不到這個分類」）、分類頁的工具列與「版面」；report.css 是新聞各頁共用的樣式：排色（`--row-watch`、`--row-other`，`data-row` 轉成 `--row-c`）、報頭、下拉面板、分類面板（`.cm-*`）、功能鈕、內文（`.row-sum`、`.row-dive`）、列表列的展開箭頭（`.peek`）、標籤（`.tg-*`）、找不到這個分類（`.wip-*`） |
+| `assets/bar.js` | `AIR.bar` 報頭元件（全站每頁都用）：「版面」下拉 `layoutPanel()`（外觀＋配色，id `vw-panel`）、工具列、下拉面板、分類面板（`categoryMenu`；打開時讀 `cards/recent.json` 算近 24 小時張數）、事件串連結（`threadLink`）、`categories`／`rowsOf`／`rowKey`（讀 `index.json` 的分類與三排）、工具列凍結、手機功能鈕 |
+| `news/assets/report.js`、`report.css` | `?c=` 的分派（`index.json` 的分類交給 category.js；不認得的代號顯示「找不到這個分類」）、分類頁的工具列與「版面」；report.css 是新聞各頁共用的樣式（排在 ui.css 後）：排色（`--row-watch`、`--row-other`，`data-row` 轉成 `--row-c`）、黃色提示條、地圖外觀的新聞內文、內文（`.row-sum`、`.row-dive`）、列表列的展開箭頭（`.peek`）、標籤（`.tg-*`）、找不到這個分類（`.wip-*`） |
 | `news/assets/category.js`、`category.css` | `AIR.category` 分類頁（`?c=<分類>`）：report.js 讀完 `index.json` 後呼叫 `render`；讀 `cards/recent.json`，收輕量條目 `categories` 有這一頁的近 7 天的卡，依分區、依天收合；報頭的「最新｜重要」排序；`cards(doc, id)` 給頁面地圖取同一批卡 |
 | `news/assets/rows.js`、`rows.css` | `AIR.rows` 新聞卡列表列（本日焦點、分類頁、事件串頁）：頁內展開、展開時才抓卡檔，展開區底部「收起」；暫時頁用不展開的 `link()`；列記號（`marks`，新聞卡頁也用）與記號說明（`legend`，各頁頁尾前）；分類名與色線（`setIndex(index)` 各頁拿到 `index.json` 後呼叫一次；`catName`、`catIds`、`lineOf`）；列表頁的分天與排序（`eventAt`、`dayOf`、`dayLabel`、`byImportance` 等，事件串頁、暫時頁也用這一套）；`*_html` 的瀏覽器端淨化與分段（`rich`、`prose`、`dive`）與編號 → 卡檔路徑（`cardPath`），新聞卡頁也用這一份 |
 | `news/assets/front.js`、`front.css` | 本日焦點（前 10 張＋各分類速覽）；過濾標籤 `.fp-fq` 的樣式在 front.css（事件串目錄借用）；本日焦點的日期與農民曆樣式 `.fp-alm`、頁尾來源狀態入口 `.fp-src` 也在 front.css |
 | `news/assets/almanac.js` | `AIR.almanac` 本日焦點的今天日期與農民曆（手機收成一行、點開才顯示宜忌與月曆）：國曆自己算；農曆、干支生肖、節日、宜忌、沖煞用 lunar.js 算，簡體逐詞轉台灣用字（`TW` 表）；當月台灣行政日曆的放假日照人事行政總處辦公日曆表的規則算（`holidays`），人事總處另行公告調整（彈性放假、補行上班）時寫進 `ADJUST` |
 | `news/assets/lunar.js` | 第三方 6tail/lunar-javascript v1.7.8（MIT）：npm 原檔，只在檔頭加授權文字，不改內容；約 430KB，只有本日焦點由 almanac.js 另外載入（同 `?v=`），其他頁不載；升版時整檔換掉、照樣加授權檔頭 |
 | `news/assets/tags.js` | `AIR.tags` 新聞卡標籤（新聞卡頁、列表列共用）：基本標籤 `TAGS`、加值標籤 `EXTRA` 的鍵與中文名照 news-aggregator `tags.py`；`load()` 讀 `threads.json`，`canonical`、`threadPaths` 套事件串的改名、上層；`basic`、`extra`、`fold`、`parts` 元件（事件串逐段連到事件串頁） |
-| `news/assets/look-standard.css`、`.js` | 外觀「一般」：樣式；`AIR.look` theme-color（各頁看 `A.look` 在不在決定列不列「一般」） |
+| `assets/look-standard.css`、`.js` | 外觀「一般」（全站）：樣式；`AIR.look` theme-color（`A.looks()` 看 `A.look` 在不在決定列不列「一般」） |
 | `news/manifest.webmanifest` | 主畫面名稱「AI 頭版」 |
 | `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
-| `travel/index.html` | 旅遊頁「現在去哪」（trip-materials `--data` 用該技能 `src/site/atlas/page.html` 產生，CSS、JS 全內嵌，不載 `assets/`、不帶 `?v=`；改版面改技能裡的樣板再重產）：讀同目錄 `data.json` |
+| `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`。trip-materials `--atlas` 把這幾個檔連同全站 CSS、JS 與資料整份內嵌成 Artifact 單頁（看到 `#trip-data` 就不讀 data.json、不放「首頁」） |
+| `travel/assets/search.js` | 搜尋與營時判斷（產生檔：trip-materials `--data` 把技能的 `src/site/atlas/query.ts`、`status.ts` 抹型別接成一段，掛 `AIR.trip`）；改了要換 `?v=` |
 | `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、起點、約四個月的逐日營時） |
 | `travel/focus.json` | 首頁旅遊區的清單 `{"schema": 1, "built_at", "cards": [{"id", "title", "focus_at"}]}`：查證日新到舊、最多 10 筆，`focus_at`＝查證日當地 0 點 |
 
@@ -104,24 +106,24 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - `data-read`：有列表列的頁（本日焦點、分類頁、事件串頁）固定設 `scan`（列表列借它的 `.peek`、`.row-title` 樣式），沒有讀法切換；其他頁不設。外觀 `data-look`：藍圖 `blueprint`（預設；防閃腳本不設，新聞各頁的 JS 會設）、地圖 `atlas`、一般 `standard`。配色 `data-theme`：自動（不存）、`light`、`dark`。
 - AI 解讀＝新聞卡的 `dive_html`（模型讀原文後的分析；摘要才是原文事實）：標籤一律寫「AI 解讀」，連結寫「看 AI 解讀」。
 - 列記號：列表列上方小字（與新聞卡頁「分類・事件時間」那一行）最前面的外框文字標籤，一個顏色一個意思——緊急（急迫性高）、遭利用（`exploited`；標了就不另標緊急）紅，重要（事件分量高）深藍，熱門（`heat_rank` ≤ 0.05 或社群熱度 HN ≥ 300 分、PTT ≥ 100 推、V2EX ≥ 50 回覆，門檻在 rows.js `HOT`）橘，切身（讀者關聯高）墨色，形式（論文、開源專案寫「專案」、長文、播客；新聞不標）虛線框灰字；更正也用紅。記號說明＝頁尾前解釋這些記號的一塊。
-- localStorage：`air-theme` 配色、`air-news-look` 外觀（新聞各頁共用）、`air-category-sort` 分類頁的排序（`new` 最新、`imp` 重要；所有分類頁共用，不進網址）、`air-thread-filter` 事件串目錄的分類篩選。
+- localStorage：`air-theme` 配色、`air-look` 外觀（全站共用）、`air-category-sort` 分類頁的排序（`new` 最新、`imp` 重要；所有分類頁共用，不進網址）、`air-thread-filter` 事件串目錄的分類篩選、`air-travel-recent` 旅遊頁最近搜尋、`air-travel-geo` 旅遊頁定位被拒過。
 
 ## 前端規則
 
 定案：
-- 旅遊頁不適用本節的藍圖、外觀切換、載入順序與 `?v=` 規則：它用自己的「旅行手帳」風格（米色格線紙、朱紅、明體標題、斜蓋的框線狀態章；使用者 2026-12-12 定案，旅遊各頁一律同一套），只照 `air-theme` 切深淺色。卡片只放名稱、星數、現在開不開、一句話與路線，其餘收進「詳細資料」；營時只看現在；不放地圖。
+- 外觀是全站基本功能（使用者 2026-12-12 定案）：藍圖、地圖、一般三種，每一頁（首頁、404、新聞各頁、旅遊頁）的工具列最右邊都有「版面」（bar.js `layoutPanel`），選擇存 `air-look` 全站共用；新頁面一律用 site.css、ui.css、look-standard.css 的代幣與元件，三種外觀都要寫，不另做風格。
 - 現有版面、配色、互動、文案都是使用者定案，改變前先問使用者（修 bug 不算）。新版面只能做成可切換的選項；預設永遠是藍圖；分類頁只用標題列（使用者定案，不放讀法切換）。藍圖的設計代幣、配色與線條不改。
 - 不重複：同一頁每個資訊只出現一次（日期、分類名、媒體名、家數、徽章出處……）；導覽的「目前位置」標示不算。新增任何顯示前先確認頁面上沒有同樣的資訊。例外：社群頁同一張卡在幾個平台有熱度，就在幾個平台區各列一次（各標該平台的熱度；使用者定案）。
 - 報頭不顯示導言。
 
 載入、快取、版本：
-- 載入順序（全部 `defer`）：site.js → bar.js → look-standard.js → tags.js → rows.js → category.js（`news/index.html` 與頁面地圖）→ report.js → almanac.js（只有 `news/index.html`，排在 front.js 前）→ front.js（新聞卡頁 card.js；事件串頁 thread.js；暫時頁 adhoc.js，不載 tags.js；來源狀態頁 sources.js，只載 site.js → bar.js → look-standard.js → sources.js；頁面地圖 map.js，載 site.js → bar.js → look-standard.js → rows.js → category.js → map.js），執行時 `window.AIR` 已在；category.js 要排在 report.js、map.js 前（直接呼叫 `A.category.render`、`A.category.cards`）；新頁面腳本同樣 `defer` 排在 site.js 後。CSS：site.css → report.css（新聞各頁共用）→ front.css（本日焦點；事件串頁借它的篩選標籤）→ rows.css（沒有 front.css 的頁排在 report.css 後）→ look-standard.css → 頁面自己的 category.css、card.css、thread.css、adhoc.css、sources.css、map.css（檔內自帶一般外觀的規則；來源狀態頁、頁面地圖只載 site.css → report.css → look-standard.css → 自己的 CSS）。
-- 每個 HTML 的 `<head>` 有 inline 防閃腳本：首次繪製前套 `air-theme`（`data-theme`＋`<meta name=color-scheme>`），新聞頁另套 `air-news-look`（`data-look`）。
+- 載入順序（全部 `defer`）：site.js → bar.js → look-standard.js → tags.js → rows.js → category.js（`news/index.html` 與頁面地圖）→ report.js → almanac.js（只有 `news/index.html`，排在 front.js 前）→ front.js（新聞卡頁 card.js；事件串頁 thread.js；暫時頁 adhoc.js，不載 tags.js；來源狀態頁 sources.js，只載 site.js → bar.js → look-standard.js → sources.js；頁面地圖 map.js，載 site.js → bar.js → look-standard.js → rows.js → category.js → map.js），執行時 `window.AIR` 已在；category.js 要排在 report.js、map.js 前（直接呼叫 `A.category.render`、`A.category.cards`）；新頁面腳本同樣 `defer` 排在 site.js 後。CSS：site.css → ui.css（全站）→ report.css（新聞各頁共用）→ front.css（本日焦點；事件串頁借它的篩選標籤）→ rows.css（沒有 front.css 的頁排在 report.css 後）→ look-standard.css → 頁面自己的 category.css、card.css、thread.css、adhoc.css、sources.css、map.css（檔內自帶一般外觀的規則；來源狀態頁、頁面地圖只載 site.css → ui.css → report.css → look-standard.css → 自己的 CSS）。首頁、404：site.css → ui.css → look-standard.css → home.css，site.js → bar.js → look-standard.js → home.js（404 是 page404.js）；旅遊頁：site.css → ui.css → look-standard.css → travel.css，site.js → bar.js → look-standard.js → search.js → travel.js。bar.js、look-standard.* 在 `assets/`。
+- 每個 HTML 的 `<head>` 有 inline 防閃腳本：首次繪製前套 `air-theme`（`data-theme`＋`<meta name=color-scheme>`），與 `air-look`（`data-look`，只寫地圖、一般；藍圖由 site.js 設）。
 - 部署後約 10 分鐘的快取空窗會混到新舊檔：不為空窗寫容錯（〈相容性〉），共用檔（bar.js、rows.js、category.js）的函式直接呼叫、不先檢查在不在。常設的只有選用模組檢查：用 `A.tags`、`A.look`、`A.almanac` 前先檢查（tags.js、look-standard.js、almanac.js 載入失敗時少該功能）。資料檔抓不到照一般錯誤處理（各頁怎麼顯示見〈頁面要點〉）。
-- `?v=`：`index.html`、`404.html`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html` 引用 `assets/`、`news/assets/` 的每個 CSS、JS 都帶 `?v=<台北日期＋兩位序號>`（例 `2026112101`）。改了任何 CSS、JS → 八個 HTML 的 `?v=` 全部換成同一個新值、一起 commit。HTML 本身仍快取 10 分鐘。
+- `?v=`：`index.html`、`404.html`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`travel/index.html` 引用 `assets/`、`news/assets/`、`travel/assets/` 的每個 CSS、JS 都帶 `?v=<台北日期＋兩位序號>`（例 `2026112101`）。改了任何 CSS、JS → 九個 HTML 的 `?v=` 全部換成同一個新值、一起 commit。HTML 本身仍快取 10 分鐘。
 
 樣式：
-- 範圍隔離：`look-standard.css` 只用 `[data-look=standard]` 開頭的選擇器；地圖寫在 `[data-look=atlas]`；`front.css` 的規則對象只限 `.fp`／`.fp-*`、`card.css` 只限 `.cd`／`.cd-*`、`rows.css` 只限 `.rw`／`.rw-*`、`category.css` 只限 `.cp`／`.cp-*`、`thread.css` 只限 `.th`／`.th-*`、`adhoc.css` 只限 `.ah`／`.ah-*`、`sources.css` 只限 `.sx`／`.sx-*`、`map.css` 只限 `.mp`／`.mp-*`（都可加 `:root[data-theme]`、`[data-look]` 前綴），不對 `:root`、html 本身設值；藍圖是不加外觀選擇器的基底樣式。report.css 的共用元件另有前綴：分類面板 `.cm-*`、標籤 `.tg-*`、找不到這個分類 `.wip-*`、工具列的事件串連結 `.ed-thread`。別頁借用的元件（事件串目錄的 `.fp-fq` 篩選標籤）樣式留在原檔，不在借用頁覆寫；一般外觀的篩選標籤寫成 `:is(.fp,.th) .fp-chip`。
+- 範圍隔離：`look-standard.css` 只用 `[data-look=standard]` 開頭的選擇器；地圖寫在 `[data-look=atlas]`；`front.css` 的規則對象只限 `.fp`／`.fp-*`、`card.css` 只限 `.cd`／`.cd-*`、`rows.css` 只限 `.rw`／`.rw-*`、`category.css` 只限 `.cp`／`.cp-*`、`thread.css` 只限 `.th`／`.th-*`、`adhoc.css` 只限 `.ah`／`.ah-*`、`sources.css` 只限 `.sx`／`.sx-*`、`map.css` 只限 `.mp`／`.mp-*`、`home.css` 只限 `.hm`／`.hm-*`、`travel.css` 只限 `.tv`／`.tv-*`（都可加 `:root[data-theme]`、`[data-look]` 前綴），不對 `:root`、html 本身設值；藍圖是不加外觀選擇器的基底樣式。report.css 的共用元件另有前綴：分類面板 `.cm-*`、標籤 `.tg-*`、找不到這個分類 `.wip-*`、工具列的事件串連結 `.ed-thread`。別頁借用的元件（事件串目錄的 `.fp-fq` 篩選標籤）樣式留在原檔，不在借用頁覆寫；一般外觀的篩選標籤寫成 `:is(.fp,.th) .fp-chip`。
 - 色線兩色：關注色 `--row-watch`、其他色 `--row-other`（report.css，淺色、深色各一組），元素寫 `data-row`（`watch`／`other`／`lens`）由 report.css 轉成 `--row-c`。列表列左緣（3px，地圖 4px）照主要主題所在的排；分類面板、各分類速覽、來源狀態頁區標題、頁面地圖的短線照分類所在的排（視角畫灰線）；一般外觀不用色線。
 - 地圖一律圓角（`--r-sm` 6px、`--r-md` 10px），條目左緣色線維持直線；藍圖一律方角。
 - 斷點用 em：窄版 `max-width:40em`、寬版 `64em`。
@@ -143,7 +145,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 
 ## 頁面要點（細節在各檔註解）
 
-- 報頭（bar.js，新聞各頁共用）：凍結的工具列＋大標題。左邊「新聞首頁」（連本日焦點 `./`；按鈕叫新聞首頁、頁名與大標題仍是本日焦點，使用者定案）、右邊一組「分類｜事件串｜版面」（組裡第一個 `margin-left:auto`，report.css；「事件串」帶 `.ed-thread`）。本日焦點不翻日期。「新聞首頁」只在本日焦點標目前位置；「事件串」連事件串目錄（`thread.html`；在事件串頁、事件串目錄標目前位置）；分類頁、新聞卡頁、暫時頁、來源狀態頁、頁面地圖的工具列都不標（分類頁、頁面地圖的目前位置標在分類面板裡）。工具列放不下就換行。bar.js 量工具列高度寫進 `--bar-h`（`scroll-padding-top`、黏頂標題讓開它；不凍結時記 0）。
+- 報頭（bar.js，全站共用；首頁是「首頁｜版面」、旅遊頁是「首頁｜旅遊｜版面」）：凍結的工具列＋大標題。左邊「新聞首頁」（連本日焦點 `./`；按鈕叫新聞首頁、頁名與大標題仍是本日焦點，使用者定案）、右邊一組「分類｜事件串｜版面」（組裡第一個 `margin-left:auto`，ui.css；「事件串」帶 `.ed-thread`）。本日焦點不翻日期。「新聞首頁」只在本日焦點標目前位置；「事件串」連事件串目錄（`thread.html`；在事件串頁、事件串目錄標目前位置）；分類頁、新聞卡頁、暫時頁、來源狀態頁、頁面地圖的工具列都不標（分類頁、頁面地圖的目前位置標在分類面板裡）。工具列放不下就換行。bar.js 量工具列高度寫進 `--bar-h`（`scroll-padding-top`、黏頂標題讓開它；不凍結時記 0）。
 - 分類（bar.js `categoryMenu`）：一顆下拉，按鈕同「版面」只放圖示與文字、不加下拉箭頭（使用者定案），圖示是一排書（兩本直立、一本斜靠）。面板欄名「新聞卡（近 7 天）」，下分三排，每排標題＋說明（`index.json` 的 `rows[].title`、`note`），排內是分類頁連結（`./?c=<分類>`，名稱取 `categories[].title`，順序照 `index.json`），文字前一條排色短線；每個分類名後靠右寫近 24 小時張數（灰字等寬數字；0 張的整列變灰但照樣能點；欄名接「・數字是近 24 小時張數」；面板打開時才抓 `cards/recent.json`，超過 5 分鐘再開才重抓，抓不到就不放數字。算法同本日焦點的時間窗：讀輕量條目 `categories` 的鍵，不收標重複、舊新聞、封存，新增或 refocus 補充在 24 小時內——和各分類速覽的「看全部 N 張」同一個數）。最下面一行「頁面地圖 ›」（`map.html`）。目前的分類（頁面地圖是「頁面地圖」那行）`aria-current=page`。面板同「版面」貼按鈕右緣展開，窄桌機超出左緣時 `fitIn` 往右移回來。手機扇面外圈「分類」（事件串目錄另有「過濾」）、「版面」，內圈新聞首頁、事件串；過濾面板標題「依分類過濾」。
 - 本日焦點（front.js）：讀 `cards/focus.json`，不翻日期、不按整點分段，一條最多 10 張的清單照 `focus.json` 的順序；條目是 rows.js 的列表列（見下），上方小字的時間寫事件時間（`event_at`，來源最早的發布時間）是多久前（滑過看完整時間；進不進時間窗與排序仍看 `focus_at`），每張一樣（沒有頭條樣式，使用者定案）；前 10 張都是事件分量高時不標「重要」記號（記號說明加註一句；有一張不是就照常標）。沒有分類過濾標籤。前 10 張之後接「各分類」速覽（使用者定案）：標題「各分類」＋「近 24 小時，每個分類最重要的 3 張；上面列過的不重列。」；照 `index.json` 的三排分塊，排名當塊標題（h3）；塊內每個分類一段，段標題（h4）「分類名 …… 看全部 N 張 ›」整條連分類頁（N＝時間窗內這個分類的張數）、黏在工具列下方，下接 3 張列表列（上方小字不列這段的分類、照樣標重要）；挑卡＝時間窗內輕量條目 `categories` 有這個分類的卡，照 rows.js `byImportance`（事件分量 → 熱度名次 → 時間）；全頁不重複（前 10 張與前面段落列過的不再列），整段被扣光寫「這個分類近 24 小時的卡都在上面。」；時間窗內沒有卡的分類合成每排最後一行「近 24 小時沒有新卡：…」；退回最近一批（時間窗內沒有卡）時不放速覽。報頭下一塊今天的日期與農民曆（almanac.js；樣式摘要另見 front.css 註解）：定案不搶新聞——小字、無底色、細框、留白壓到最少，高度約等於小日曆（桌機約 100px）；左格國曆「M 月 D 日 星期X」＋農曆月日、干支生肖年、農曆節日、沖煞（節氣不顯示，使用者定案），中格宜、忌，右格當月行政日曆（放假紅字加粗、今天畫圈，節日名稱在 title）；左右兩格照內容寬、宜忌補滿，窄版（≤ 40em）平常收成一行「11 月 26 日 星期四・農曆十月十八 ›」，點開才顯示（左國曆右日曆、宜忌移到下面一整列；展開後日期格不重寫國曆與農曆月日），桌機不變；放假規則 2026 年起適用，已照 115、116 年官方日曆表核對（放假 120、121 天）；lunar.js 最多等 3 秒，晚到的到了再補，載不到只剩國曆那一格；開著過午夜就地換成新的一天。時間窗內沒有卡時工具列上方一條黃色橫幅（`.stale`，report.css）標最後更新。開著每分鐘更新多久前，回前景重抓（前 10 張或速覽挑的卡變了才整頁重畫，只有張數變了就地改「看全部 N 張」；展開中的列保持展開）。不標「新」。清單後、頁尾前是記號說明。頁尾右邊一行來源狀態入口（使用者定案，連 `sources.html`；窄版換行到說明下面）：「今天　新增 N｜補充 N｜來源 連得上/全部 ›」——新增、補充讀 `focus.json` 的 `today`（`date` 不是台北今天寫 0）；來源＝`sources-status.json` 的主線單位（板凳、待檢、停用不算）中 `ok` 不是 false 的個數／主線單位數，有連不上時「來源」那段紅字加 ✕；最後一輪（`built_at`）超過 8 小時改寫紅字「✕ N 小時沒更新」（排程一天約 4 輪；使用者定案）。`sources-status.json` 畫完清單再抓、不擋新聞，抓不到就不放「來源」那段；每分鐘重算、回前景重抓。
 - 新聞卡列表列（rows.js，本日焦點、分類頁、事件串頁）：左緣色線（3px，地圖 4px；照主要主題〔`topic` 第一個〕所在的排：關注色、其他色，`index.json` 的 `categories[].topics` 對照）、上方小字（列記號　這頁以外的分類・時間・家數，頁面可再接一項，如社群頁的平台熱度）、標題、右邊箭頭；標題不是連結，點開在頁內展開。列記號（見〈用語〉；使用者定案）：同一種外框（1px、12px／600 字、上下 0 左右 5px 內距；藍圖直角、地圖 `--r-sm`、一般 `--radius-sm`）的文字標籤、不放圖示，手機照樣顯示字；順序固定「緊急／遭利用 → 重要 → 熱門 → 切身 → 形式」，記號與後面多留 4px、記號後面不接「・」；熱門的 `title` 寫原因（「媒體報導量在近期前 5%（26 家）」「HN 1,471 分」）。分類名灰字（一般外觀同樣灰）。「・」「、」接在前一項尾巴（`:has()`），換行時只留在行尾、不落在行首。網路討論同一種外框（墨色），不用黃底與圖示。最後一段 log 是補充的，標題下一整塊淡灰底：「更新 HH:MM」（同記號外框、墨色）＋更新句；更正淡紅底＋紅框「更正 HH:MM」（不用藍，深藍代表重要）。展開時才抓那張卡的檔（`cards/<Y>/W<ww>/<NNNN>.json`），列摘要、AI 解讀、領域欄位，最後一列「開新聞卡｜分類 X、Y（連分類頁，不列本頁的分類）｜標籤 ▾」（「標籤」打開分「基本標籤」「其他標籤」兩段；不重列這張卡的分類名與頁面已寫的事件串；事件串逐段連到事件串頁），最底下靠右一顆「收起」（收起後焦點回標題列；標題已被工具列或黏頂段標題蓋住時，把這一列捲回它們下方）；抓不到只在那一列顯示一行錯誤，收起再點開重抓。不展開的 `link()`（暫時頁）：同樣的上方小字與更新句，標題連新聞卡頁（觸控時整列可點），下接一句話（不截斷）。
@@ -163,4 +165,5 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 1. 類別代號：小寫英數與 `-`，定了不改；`assets`、`index`、`front`、`cards`、`adhoc`、`thread`、`map` 是保留字（新聞的分類代號同樣不能用）。
 2. 建 `<代號>/index.html` 與自己的資料，並提供 focus 檔（格式同 `news/cards/focus.json`：`cards` 每筆至少 `id`、`title`、`focus_at`），首頁列它的前 3 張、連到 `<代號>/card.html#<id>`（`catalog.json` 的 `item` 可換前綴、`focus_title` 換列名）。
 3. `catalog.json` 的 `categories` 加一筆（含 `focus`），首頁就會列出。
-4. 產出工具只寫自己的目錄，遵守上傳邊界。
+4. 頁面照〈前端規則〉：工具列有「版面」、三種外觀都寫。
+5. 產出工具只寫自己的目錄，遵守上傳邊界。

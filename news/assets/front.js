@@ -16,18 +16,7 @@
   const root = document.documentElement;
   const WEEK = '日一二三四五六';
   const TAIPEI_MS = 8 * 3600 * 1000;
-  // A.look 不在（look-standard.js 載入失敗）→ 不列「一般」
-  const KEY_LOOK = 'air-news-look';
-  const LOOKS = [['blueprint', '藍圖'], ['atlas', '地圖'], ...(A.look ? [['standard', '一般']] : [])];
-  function storedLook() {
-    let v = null;
-    try { v = localStorage.getItem(KEY_LOOK); } catch (e) { /* 讀不到：用預設 */ }
-    return LOOKS.some((x) => x[0] === v) ? v : LOOKS[0][0];
-  }
-  let look = storedLook();
-  const applyLook = () => root.setAttribute('data-look', look);
   root.setAttribute('data-read', 'scan');
-  applyLook();
   app.classList.add('fp');
 
   let index = null; // 抓不到＝null：分類名稱退回代號、沒有各分類速覽
@@ -365,53 +354,8 @@
   document.addEventListener('visibilitychange', refresh);
   window.addEventListener('pageshow', (e) => { if (e.persisted) refresh(); });
 
-  // ── 「版面」下拉：外觀＋配色；用 report.css 的 .dd-*／.vw-*，id 用 fp-* ──
-  // 換外觀只換 data-look（樣式全在 CSS）；view transition 淡入淡出（減少動態由 report.css 取消）
-  function setLook(v) {
-    look = v;
-    try { localStorage.setItem(KEY_LOOK, v); } catch (e) { /* 存不了：只套用本頁 */ }
-    if (!document.startViewTransition) return applyLook();
-    document.startViewTransition(applyLook).ready.catch(() => {}); // 快速連切被跳過時不報錯
-    return null;
-  }
-  function layoutPanel() {
-    const groups = [
-      ['外觀', LOOKS, () => look, setLook],
-      // 按鈕文字由 themeLabel 給（「自動」會註明目前深色或淺色）
-      ['配色', A.THEMES, A.getTheme, A.setTheme, A.themeLabel],
-    ].map(([label, list, get, set, labelOf], gi) => {
-      const buttons = list.map(([value, text]) => {
-        const b = h('button', { type: 'button' }, [text]);
-        b.addEventListener('click', () => {
-          if (value !== get()) set(value);
-          sync();
-        });
-        return [b, value];
-      });
-      const el = h('div', { class: 'vw-group', role: 'group', 'aria-labelledby': `fp-label-${gi}` }, [
-        h('span', { class: 'vw-label', id: `fp-label-${gi}` }, [label]),
-        h('div', { class: 'vw-seg' }, buttons.map((x) => x[0])),
-      ]);
-      return { el, buttons, get, labelOf };
-    });
-    // site.js 在別的分頁改配色、系統深淺改變時發 air-theme
-    function sync() {
-      groups.forEach((g) => g.buttons.forEach(([b, value]) => {
-        b.setAttribute('aria-pressed', String(value === g.get()));
-        if (g.labelOf) b.textContent = g.labelOf(value);
-      }));
-    }
-    document.addEventListener('air-theme', sync);
-    sync();
-    fpBox = B.dropdown({
-      cls: 'vw', id: 'fp-panel', title: '版面設定', closeLabel: '關閉版面設定',
-      toggleKids: [h('span', { class: 'dd-ico', html: B.ICON.sliders }), h('span', null, ['版面'])],
-      body: groups.map((g) => g.el),
-      pick: (panel) => panel.querySelector('[aria-pressed=true]') || panel.querySelector('.vw-seg button'),
-    });
-  }
 
-  layoutPanel();
+  fpBox = B.layoutPanel();
   focusMain()
     .catch((err) => { // 出錯也不能停在「載入中…」
       console.error('本日焦點載入失敗', err);

@@ -17,15 +17,6 @@
   const list = (v) => (Array.isArray(v) ? v : []);
   const valid = (iso) => typeof iso === 'string' && !Number.isNaN(Date.parse(iso));
 
-  // ── 外觀：新聞各頁共用（air-news-look）；沒有 A.look 就不列「一般」 ──
-  const KEY_LOOK = 'air-news-look';
-  const LOOKS = [['blueprint', '藍圖'], ['atlas', '地圖'], ...(A.look ? [['standard', '一般']] : [])];
-  let look = LOOKS[0][0];
-  try {
-    const v = localStorage.getItem(KEY_LOOK);
-    if (LOOKS.some((x) => x[0] === v)) look = v;
-  } catch (e) { /* 讀不到：用預設 */ }
-  root.setAttribute('data-look', look);
 
   function hashText() {
     const raw = location.hash.slice(1);
@@ -52,49 +43,6 @@
     vwBox,
   ]);
 
-  function layoutPanel() {
-    const setLook = (v) => {
-      look = v;
-      try { localStorage.setItem(KEY_LOOK, v); } catch (e) { /* 存不了：只套用本頁 */ }
-      const swap = () => root.setAttribute('data-look', v);
-      if (!document.startViewTransition) return swap();
-      document.startViewTransition(swap).ready.catch(() => {}); // 快速連切被跳過時不報錯
-      return null;
-    };
-    const groups = [
-      ['外觀', LOOKS, () => look, setLook],
-      ['配色', A.THEMES, A.getTheme, A.setTheme, A.themeLabel],
-    ].map(([label, opts, get, set, labelOf], gi) => {
-      const buttons = opts.map(([value, text]) => {
-        const b = h('button', { type: 'button' }, [text]);
-        b.addEventListener('click', () => {
-          if (value !== get()) set(value);
-          sync();
-        });
-        return [b, value];
-      });
-      const el = h('div', { class: 'vw-group', role: 'group', 'aria-labelledby': `vw-label-${gi}` }, [
-        h('span', { class: 'vw-label', id: `vw-label-${gi}` }, [label]),
-        h('div', { class: 'vw-seg' }, buttons.map((x) => x[0])),
-      ]);
-      return { el, buttons, get, labelOf };
-    });
-    function sync() {
-      groups.forEach((g) => g.buttons.forEach(([b, value]) => {
-        b.setAttribute('aria-pressed', String(value === g.get()));
-        if (g.labelOf) b.textContent = g.labelOf(value);
-      }));
-    }
-    document.addEventListener('air-theme', sync);
-    sync();
-    // id 用 vw-panel：bar.js 手機功能鈕認得它
-    vwBox = B.dropdown({
-      cls: 'vw', id: 'vw-panel', title: '版面設定', closeLabel: '關閉版面設定',
-      toggleKids: [h('span', { class: 'dd-ico', html: B.ICON.sliders }), h('span', null, ['版面'])],
-      body: groups.map((g) => g.el),
-      pick: (panel) => panel.querySelector('[aria-pressed=true]'),
-    });
-  }
 
   const head = (title, below = []) => h('header', { class: 'masthead ah-head' }, [
     h('h1', { class: 'mast-title ah-title', tabindex: '-1' }, [title]), ...below,
@@ -194,7 +142,7 @@
     if (my === ticket) show(p, moved);
   }
 
-  layoutPanel();
+  vwBox = B.layoutPanel();
   window.addEventListener('hashchange', () => {
     load(true).catch((err) => console.error('暫時頁顯示失敗', err));
   });

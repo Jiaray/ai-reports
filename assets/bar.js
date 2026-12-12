@@ -1,10 +1,11 @@
-/* 新聞頁報頭共用元件（report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。
+/* 全站報頭共用元件（首頁、旅遊頁與新聞各頁：report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。樣式在 assets/ui.css。
    1. 圖示（aria-hidden；按鈕名稱靠文字或 aria-label）
    2. 下拉 dropdown()（功能鈕開時為底部面板）
    3. 元件 categoryMenu（分類設定 categories）、toolbar、navLink、threadLink、roving。
       工具列組成：左邊「新聞首頁」（連本日焦點），右邊一組「分類｜事件串｜版面」
    4. 工具列凍結：--bar-h、.is-stuck
-   5. 手機右下角功能鈕（扇面） */
+   5. 手機右下角功能鈕（扇面）
+   7. 「版面」下拉 layoutPanel()（外觀＋配色，全站每頁都有） */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -15,6 +16,8 @@
   const ICON = {
     sliders: svg(18, 'M2.5 6H11M15 6h2.5M2.5 14H5M9 14h8.5', '<rect x="11" y="4" width="4" height="4"/><rect x="5" y="12" width="4" height="4"/>'), // 版面；方形旋鈕配藍圖方角
     close: svg(16, 'M5 5l10 10M15 5 5 15'),
+    travel: svg(18, 'M3 6.5h14v10H3zM7.5 6.5V4h5v2.5M3 10.5h14'), // 旅遊（行李箱）
+    home: svg(18, 'M3 9.5 10 3.5l7 6M5 8v8.5h10V8M8.5 16.5v-4.5h3v4.5'), // 首頁（全站入口）
     front: svg(18, 'M3 3.5h14v13H3zM6 7.5h8M6 10.5h8M6 13.5h5'), // 新聞首頁（本日焦點）：一張報紙（同網站圖示）
     // 分類：一排書（兩本直立、一本斜靠），書架上分門別類的意思；書脊橫線讓長方形看得出是書
     category: svg(18, 'M2.5 3.5H6v13H2.5zM2.5 6.5H6M2.5 13.5H6M7.5 5h3v11.5h-3zM7.5 8h3M14.9 16.5 11.2 5.1l2.85-.93 3.71 11.41z'),
@@ -282,7 +285,7 @@
       onOpen: count,
     });
   }
-  // 「事件串」→ 事件串目錄（thread.html）；current 同 navLink。ed-thread：工具列右邊一組靠它找位置（report.css）
+  // 「事件串」→ 事件串目錄（thread.html）；current 同 navLink。ed-thread：工具列右邊一組靠它找位置（ui.css）
   const threadLink = (current) => {
     const a = navLink('事件串', 'thread', 'thread.html', current);
     a.classList.add('ed-thread');
@@ -319,7 +322,7 @@
   }
 
   // ── 4. 工具列凍結 ──
-  // --bar-h 給 report.css、front.css、look-standard.css 讀，.is-stuck 給 report.css。工具列重畫是新元素→監看 #app 重找重量；
+  // --bar-h 給 ui.css、front.css、look-standard.css 讀，.is-stuck 給 ui.css。工具列重畫是新元素→監看 #app 重找重量；
   // pinned（是否 sticky）在 measure 記下，捲動時免讀樣式
   const root = document.documentElement;
   const app = document.getElementById('app');
@@ -360,8 +363,8 @@
   // ── 5. 手機右下角功能鈕 ──
   // 定案：功能鈕、扇面只有圖示，名稱（報讀器照唸）按住滑過或鍵盤聚焦時浮出；點開再點一格，或按住滑到那格放開
   // 項目讀自 #app 的工具列。每格＝clip-path 裁的按鈕（點擊範圍一起裁），格線另畫在上層 SVG
-  // root 的 has-fab、fab-open、fab-sheet 給 report.css
-  // 定案：半徑 34（中間留給 44px 功能鈕，report.css --fab-size）／98／162，一圈時 34–162
+  // root 的 has-fab、fab-open、fab-sheet 給 ui.css
+  // 定案：半徑 34（中間留給 44px 功能鈕，ui.css --fab-size）／98／162，一圈時 34–162
   const FAB_R = [34, 98, 162];
   // 縫與圓角：藍圖一整片細線分格，地圖、一般分開的圓角塊
   const FAB_SHAPE = { blueprint: { gap: 0, round: 0 }, atlas: { gap: 4, round: 6 }, standard: { gap: 4, round: 6 } };
@@ -396,7 +399,7 @@
     if (c) c.open(true, sheetHow());
   };
 
-  // → { panels 外圈, links 內圈 } 或 null。版面面板 id：report.js 等 vw-panel、front.js fp-panel
+  // → { panels 外圈, links 內圈 } 或 null。版面面板 id 一律 vw-panel（layoutPanel）
   function fabItems() {
     const bar = app && app.querySelector(':scope > .editions');
     if (!bar) return null;
@@ -408,7 +411,6 @@
     panel('cm-panel', '分類', 'category');
     if (app.querySelector('.fp-fq .fp-chip')) panels.push({ key: 'fq', label: '過濾', icon: 'filter', run: openFilter });
     panel('vw-panel', '版面', 'sliders');
-    panel('fp-panel', '版面', 'sliders');
     const links = [...bar.querySelectorAll(':scope > a.ed-link')].map((a) => {
       const ico = a.querySelector('.dd-ico');
       return { key: a.getAttribute('href'), label: a.textContent.trim(), href: a.getAttribute('href'), current: a.getAttribute('aria-current'), html: ico ? ico.innerHTML : '' };
@@ -713,5 +715,45 @@
 
   // categories(index)：分類設定（index 順序）；rowsOf(index)：三排與排內的分類；rowKey(row)：排 → data-row 值；
   // categoryMenu(index, current)：「分類」下拉；threadLink(current)：「事件串」連結
-  A.bar = { ICON, dropdown, toolbar, navLink, threadLink, categories, rowsOf, rowKey, categoryMenu, categoryCounts, roving };
+  // ── 7. 「版面」下拉（全站每一頁的工具列最右邊）：外觀＋配色，狀態在 site.js（air-look、air-theme）。
+  // id 固定 vw-panel：手機功能鈕認得它；打開時焦點移到目前選中的外觀 ──
+  function layoutPanel() {
+    const groups = [
+      ['外觀', A.looks(), A.getLook, A.setLook],
+      // 鈕字用 site.js themeLabel（「自動」註明目前深淺）
+      ['配色', A.THEMES, A.getTheme, A.setTheme, A.themeLabel],
+    ].map(([label, list, get, set, labelOf], gi) => {
+      const buttons = list.map(([value, text]) => {
+        const b = h('button', { type: 'button' }, [text]);
+        b.addEventListener('click', () => {
+          if (value !== get()) set(value);
+          sync();
+        });
+        return [b, value];
+      });
+      const el = h('div', { class: 'vw-group', role: 'group', 'aria-labelledby': `vw-label-${gi}` }, [
+        h('span', { class: 'vw-label', id: `vw-label-${gi}` }, [label]),
+        h('div', { class: 'vw-seg' }, buttons.map((x) => x[0])),
+      ]);
+      return { el, buttons, get, labelOf };
+    });
+    function sync() {
+      groups.forEach((g) => g.buttons.forEach(([b, value]) => {
+        b.setAttribute('aria-pressed', String(value === g.get()));
+        if (g.labelOf) b.textContent = g.labelOf(value);
+      }));
+    }
+    // site.js 發 air-theme、air-look（別分頁改了、系統深淺變了）時重新同步
+    document.addEventListener('air-theme', sync);
+    document.addEventListener('air-look', sync);
+    sync();
+    return dropdown({
+      cls: 'vw', id: 'vw-panel', title: '版面設定', closeLabel: '關閉版面設定',
+      toggleKids: [h('span', { class: 'dd-ico', html: ICON.sliders }), h('span', null, ['版面'])],
+      body: groups.map((g) => g.el),
+      pick: (panel) => panel.querySelector('[aria-pressed=true]'),
+    });
+  }
+
+  A.bar = { ICON, dropdown, toolbar, navLink, threadLink, categories, rowsOf, rowKey, categoryMenu, categoryCounts, roving, layoutPanel };
 })();

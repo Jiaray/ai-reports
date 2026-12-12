@@ -1,4 +1,5 @@
-/* 全站共用（window.AIR）：配色、getJSON、h()、首頁配色三鈕；回到頂端自動裝上。 */
+/* 全站共用（window.AIR）：配色、外觀（藍圖、地圖、一般）、getJSON、h()；回到頂端自動裝上。
+   「版面」下拉（外觀＋配色）是 bar.js 的 layoutPanel，每一頁的工具列最右邊都有。 */
 (function () {
   'use strict';
   var KEY = 'air-theme';
@@ -20,7 +21,7 @@
     var meta = document.querySelector('meta[name="color-scheme"]');
     if (meta) meta.content = t === 'auto' ? 'light dark' : t;
   }
-  // air-theme：themeSwitch 與 report.js／front.js 的版面面板據此更新
+  // air-theme：版面面板（bar.js layoutPanel）據此更新
   function changed() {
     document.dispatchEvent(new CustomEvent('air-theme'));
   }
@@ -41,11 +42,44 @@
     return '自動（' + (systemDark && systemDark.matches ? '深色' : '淺色') + '）';
   }
   if (systemDark && systemDark.addEventListener) systemDark.addEventListener('change', changed);
-  // 別分頁改配色 → 跟著換（e.key 為 null＝儲存區被清空）
+
+  // ── 外觀（全站共用，存 air-look）：第一個為預設；換外觀只換 <html data-look>，樣式全在 CSS。
+  // 「一般」要 look-standard.js（A.look）在才列：載入失敗時記住的 standard 退回藍圖 ──
+  var LOOK_KEY = 'air-look';
+  function looks() {
+    var list = [['blueprint', '藍圖'], ['atlas', '地圖']];
+    if (window.AIR && window.AIR.look) list.push(['standard', '一般']);
+    return list;
+  }
+  function readLook(list) {
+    var v = null;
+    try { v = localStorage.getItem(LOOK_KEY); } catch (e) { /* 無痕或停用儲存：用預設 */ }
+    var all = list || [['blueprint'], ['atlas'], ['standard']];
+    return all.some(function (x) { return x[0] === v; }) ? v : 'blueprint';
+  }
+  function applyLook(v) { root.setAttribute('data-look', v); }
+  // view transition 淡入淡出（不支援就直接換；減少動態由 ui.css 取消）
+  function setLook(v) {
+    try { localStorage.setItem(LOOK_KEY, v); } catch (e) { /* 無法儲存就只套用本頁 */ }
+    var swap = function () { applyLook(v); };
+    if (document.startViewTransition) document.startViewTransition(swap).ready.catch(function () {}); // 快速連切被跳過時不報錯
+    else swap();
+    document.dispatchEvent(new CustomEvent('air-look'));
+  }
+  function getLook() { return readLook(looks()); }
+  applyLook(readLook());
+  // look-standard.js 在後面載入：全部腳本跑完再核一次（沒有 A.look 就退回藍圖）
+  document.addEventListener('DOMContentLoaded', function () { applyLook(getLook()); });
+
+  // 別分頁改配色、外觀 → 跟著換（e.key 為 null＝儲存區被清空）
   window.addEventListener('storage', function (e) {
     if (e.key === KEY || e.key === null) {
       applyTheme(readTheme());
       changed();
+    }
+    if (e.key === LOOK_KEY || e.key === null) {
+      applyLook(getLook());
+      document.dispatchEvent(new CustomEvent('air-look'));
     }
   });
 
@@ -74,25 +108,7 @@
     return el;
   }
   // 首頁報頭的配色三鈕（新聞頁的配色在「版面」面板）
-  function themeSwitch() {
-    var g = h('div', { class: 'theme-switch', role: 'group', 'aria-label': '配色' });
-    var btns = THEMES.map(function (m) {
-      var b = h('button', { type: 'button' }, [m[1]]);
-      b.addEventListener('click', function () { setTheme(m[0]); });
-      g.appendChild(b);
-      return b;
-    });
-    function sync() {
-      var cur = readTheme();
-      btns.forEach(function (x, i) {
-        x.setAttribute('aria-pressed', String(THEMES[i][0] === cur));
-        x.textContent = themeLabel(THEMES[i][0]);
-      });
-    }
-    document.addEventListener('air-theme', sync);
-    sync();
-    return g;
-  }
+
 
   // 回到頂端：頁首一屏高的隱形哨兵捲出畫面才顯示（.is-on）。
   // 不用 CSS scroll-state 容器查詢：Safari 不支援（iPhone 是主要讀者）
@@ -130,7 +146,8 @@
   backToTop();
 
   window.AIR = {
-    h: h, getJSON: getJSON, themeSwitch: themeSwitch,
+    h: h, getJSON: getJSON,
     THEMES: THEMES, getTheme: readTheme, setTheme: setTheme, themeLabel: themeLabel,
+    looks: looks, getLook: getLook, setLook: setLook,
   };
 })();
