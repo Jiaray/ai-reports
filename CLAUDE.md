@@ -8,7 +8,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - news-aggregator 產生的 `news/` 檔：`index.json`（分類設定）、`threads.json`（事件串對照表）、來源清單 `sources.md`、來源統計 `sources-stats.json` 與來源狀態頁的資料 `sources-status.json`。
 - 新聞卡（news-aggregator 的 cards.py、card_errors.py、card_index 產生）：`news/cards/<Y>/W<ww>/<NNNN>.json`（新聞卡）、`news/cards/<Y>/W<ww>/index.json`（週索引）、`news/cards/recent.json`、`news/cards/focus.json`、`news/cards/thread-index.json`、`news/cards/url-index.json`（全部卡的網址索引）、`news/cards/id-floor.json`（各週編號下限）、`news/cards/errors.json`、`news/aliases.json`、`news/adhoc/<slug>.json`（暫時頁資料）。壞檔備份（`*.broken-*`）與暫存檔（`.*.tmp`）不上傳。
 - 網站：`index.html`、`404.html`、`catalog.json`、`assets/`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`news/manifest.webmanifest`、`news/assets/`（含新聞卡頁的 `card.js`、`card.css`，列表列的 `rows.js`、`rows.css`，標籤的 `tags.js`，分類頁的 `category.js`、`category.css`，事件串頁與事件串目錄的 `thread.js`、`thread.css`，暫時頁的 `adhoc.js`、`adhoc.css`，來源狀態頁的 `sources.js`、`sources.css`，頁面地圖的 `map.js`、`map.css`，本日焦點農民曆的 `almanac.js` 與第三方 `lunar.js`），及新類別的同類檔。
-- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：網站資料 `travel/data.json`（`npm run site -- --data`），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
+- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：旅遊頁 `travel/index.html`、網站資料 `travel/data.json`、首頁清單 `travel/focus.json`（三個都由 `npm run site -- --data` 產生，不手改），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
 - `README.md`、`CLAUDE.md`、`.gitignore`、`.nojekyll`。
 
 禁止：
@@ -39,7 +39,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | 路徑 | 內容 |
 |---|---|
 | `index.html`、`assets/home.js` | 首頁：讀 `catalog.json`，每個類別一區，只放本日焦點一列（讀類別的 `focus`，新聞是 `news/cards/focus.json`）：進本日焦點的連結＋近 24 小時前 3 張，沒有就列最近一批 |
-| `catalog.json` | 類別清單（`schema` 2；每個類別都有 `focus`）；`site.base_url` 給 publish.py 組公開網址 |
+| `catalog.json` | 類別清單（`schema` 2；每個類別都有 `focus`；選用 `focus_title` 首頁那一列的名稱〔預設「本日焦點」〕、`item` 條目連結前綴〔預設 `<path>card.html#`〕）；`site.base_url` 給 publish.py 組公開網址 |
 | `assets/site.css`、`assets/site.js` | 全站藍圖樣式；`window.AIR` 共用工具（`h`、`getJSON`）、配色切換、回到頂端 |
 | `news/index.html` | 新聞共用頁：不帶 `c` 交給 front.js（本日焦點），帶 `c` 交給 report.js（分類頁） |
 | `news/card.html`、`news/assets/card.js`、`card.css` | 新聞卡頁：依 `#<編號>` 讀一張新聞卡；分類與事件時間讀它的輕量條目，事件串區塊讀 `cards/thread-index.json` 與週索引 |
@@ -58,7 +58,9 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | `news/assets/look-standard.css`、`.js` | 外觀「一般」：樣式；`AIR.look` theme-color（各頁看 `A.look` 在不在決定列不列「一般」） |
 | `news/manifest.webmanifest` | 主畫面名稱「AI 頭版」 |
 | `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
-| `travel/data.json` | 旅遊頁的資料（trip-materials `npm run site -- --data` 產生，格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、起點、約四個月的逐日營時）；網站目前不讀，旅遊頁面另行設計 |
+| `travel/index.html` | 旅遊頁「現在去哪」（trip-materials `--data` 用該技能 `src/site/atlas/page.html` 產生，CSS、JS 全內嵌，不載 `assets/`、不帶 `?v=`；改版面改技能裡的樣板再重產）：讀同目錄 `data.json` |
+| `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、起點、約四個月的逐日營時） |
+| `travel/focus.json` | 首頁旅遊區的清單 `{"schema": 1, "built_at", "cards": [{"id", "title", "focus_at"}]}`：查證日新到舊、最多 10 筆，`focus_at`＝查證日當地 0 點 |
 
 ## 資料（`news/`）
 
@@ -90,6 +92,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - `news/adhoc.html#<slug>`：暫時頁（adhoc.js；不放進任何選單、面板或目錄，只用網址開）。
 - `news/sources.html`：來源狀態頁（sources.js；不帶參數；只從本日焦點頁尾的入口連過去，不放進任何選單、面板或目錄）。
 - `news/map.html`：頁面地圖（map.js）；`#<分類>` 打開那一段並捲過去。只從分類面板最下面一行與分類頁頁尾連過去，不放進其他選單、目錄。
+- `travel/`：旅遊頁（搜尋列開頭；空白時是例句）。`travel/#<搜尋字，encodeURIComponent>`：開頁即搜尋（首頁旅遊區連 `#<索引值>`）；`hashchange` 重搜，打字不改網址。
 - 連結一律相對路徑（站在 `/ai-reports/` 子路徑下）；`404.html` 例外，用 `/ai-reports/` 開頭的絕對路徑。
 
 ## 用語
@@ -106,6 +109,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 ## 前端規則
 
 定案：
+- 旅遊頁不適用本節的藍圖、外觀切換、載入順序與 `?v=` 規則：它用自己的「旅行手帳」風格（米色格線紙、朱紅、明體標題、斜蓋的框線狀態章；使用者 2026-12-12 定案，旅遊各頁一律同一套），只照 `air-theme` 切深淺色。卡片只放名稱、星數、現在開不開、一句話與路線，其餘收進「詳細資料」；營時只看現在；不放地圖。
 - 現有版面、配色、互動、文案都是使用者定案，改變前先問使用者（修 bug 不算）。新版面只能做成可切換的選項；預設永遠是藍圖；分類頁只用標題列（使用者定案，不放讀法切換）。藍圖的設計代幣、配色與線條不改。
 - 不重複：同一頁每個資訊只出現一次（日期、分類名、媒體名、家數、徽章出處……）；導覽的「目前位置」標示不算。新增任何顯示前先確認頁面上沒有同樣的資訊。例外：社群頁同一張卡在幾個平台有熱度，就在幾個平台區各列一次（各標該平台的熱度；使用者定案）。
 - 報頭不顯示導言。
@@ -157,6 +161,6 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 ## 新增類別
 
 1. 類別代號：小寫英數與 `-`，定了不改；`assets`、`index`、`front`、`cards`、`adhoc`、`thread`、`map` 是保留字（新聞的分類代號同樣不能用）。
-2. 建 `<代號>/index.html` 與自己的資料，並提供 focus 檔（格式同 `news/cards/focus.json`：`cards` 每筆至少 `id`、`title`、`focus_at`），首頁列它的前 3 張、連到 `<代號>/card.html#<id>`。
+2. 建 `<代號>/index.html` 與自己的資料，並提供 focus 檔（格式同 `news/cards/focus.json`：`cards` 每筆至少 `id`、`title`、`focus_at`），首頁列它的前 3 張、連到 `<代號>/card.html#<id>`（`catalog.json` 的 `item` 可換前綴、`focus_title` 換列名）。
 3. `catalog.json` 的 `categories` 加一筆（含 `focus`），首頁就會列出。
 4. 產出工具只寫自己的目錄，遵守上傳邊界。
