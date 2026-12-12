@@ -1,0 +1,106 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0772",
+ "title": "國土安全部監察長：CISA 未完成必要測試就向 96 個聯邦機構部署資安工具",
+ "line": "持續診斷與緩解（CDM）計畫的工具部署前略過多項測試",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-12T04:41:17+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "政治"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "美國國土安全部",
+   "DHS 監察長辦公室"
+  ],
+  "keyword": [
+   "CDM",
+   "持續診斷與緩解"
+  ]
+ },
+ "summary_html": "國土安全部（DHS）監察長辦公室本週三發布報告指出，美國網路安全暨基礎設施安全局（CISA）違反聯邦規定，部署未經充分測試的資安工具給 96 個聯邦機構。涉及的是持續診斷與緩解（CDM）計畫，提供資產管理、帳號與驗證管控等現成商用資安工具，2012 至 2025 年支出近 39 億美元。報告發現，在至少一個能力類別已出現效能問題後，CISA 仍未額外測試就全面部署；四個能力類別中有三個略過了作業測試與評估，原因是資源調度與無法取得必要資料庫。The Record 指出，關鍵的獨立測試合約在去年 7 月、時任國土安全部長 Kristi Noem 任內到期未續。監察長辦公室稱此舉可能讓關鍵系統暴露在風險中，也導致部署後需要昂貴的修正。",
+ "dive_html": "報告屬行政稽核，並未證實有系統因此被入侵，但顯示測試合約中斷後的流程缺口。對外部讀者的意義在於：政府資安工具的實際成效缺乏驗證，後續要看 CISA 是否補測與國會的追問。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "參與 CDM 計畫的 96 個聯邦文職行政機關；計畫 2012 至 2025 年支出近 39 億美元"
+  },
+  {
+   "name": "處置",
+   "html": "報告要求改善（細節原文未提供）；已部署工具後續需付出高成本的修正"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "time": "2026-12-12T05:22:00+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
+   "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
+   "time": "2026-12-12T04:41:17+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)",
+   "url": "https://www.techmeme.com/261211/p37#a261211p37",
+   "time": "2026-12-12T07:30:01+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

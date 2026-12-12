@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0778",
+ "title": "IBM 預估量子業務十年後年營收達 300 億美元，並擴大後量子密碼產品與服務",
+ "line": "同週 NSA 呼籲加速遷移，OpenAI 與 Anthropic 稱 AI 找出現有密碼系統數學弱點",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-12T06:22:19+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "財報營運"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "IBM",
+   "美國國家安全局",
+   "OpenAI",
+   "Anthropic",
+   "NIST"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "量子運算",
+   "密碼敏捷性"
+  ]
+ },
+ "summary_html": "SecurityWeek 報導，IBM 公布量子業務策略，預期十年內整體量子業務年營收可達 300 億美元，2030 年訂單規模逼近 50 億美元；IBM 稱約有 350 個組織已透過其客戶與夥伴網路執行量子工作負載，並預計五年內投入逾 100 億美元於量子研發、製造、合作與併購。IBM 同步擴大後量子密碼學（PQC）產品與服務，但沒有單獨公布 PQC 營收預測，300 億美元是整體量子業務而非 PQC 市場規模。文章背景是 NSA 近日呼籲加速遷移，OpenAI 與 Anthropic 則表示其 AI 模型獨立找出現有密碼系統的數學弱點，並把自家遷移期限提前至 2027 年上半年；兩家公司強調這不構成對大眾的立即威脅、也不影響 NIST 後量子標準。",
+ "dive_html": "營收預測屬廠商展望，不能直接解讀為 PQC 市場規模；真正的訊號是「AI 加速密碼分析」讓遷移時間表被迫提前。企業的瓶頸在盤點與替換密碼依賴，可能需要數年，優先處理需長期保密的資料。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "理論上涵蓋依賴 RSA 與橢圓曲線密碼學的系統（通訊、金融交易、數位簽章、軟體更新）；原文未提及已有實際攻擊或受害者"
+  },
+  {
+   "name": "處置",
+   "html": "盤點密碼資產、提升密碼敏捷性、依 NIST 後量子標準規劃遷移並優先處理高敏感與長期需保密的資料"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "IBM兩頭賺量子財，後量子加密成顯學",
+   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "time": "2026-12-12T06:22:19+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

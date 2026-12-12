@@ -1,0 +1,130 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0756",
+ "title": "密碼學研究者聯名要求 Anthropic、OpenAI 放寬限制，稱禁止 AI 用於密碼分析長期更危險",
+ "line": "數十位專家公開信反對兩家公司封鎖密碼學弱點研究",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-11T21:13:34+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "密碼學",
+   "公開信",
+   "後量子密碼",
+   "使用政策"
+  ]
+ },
+ "summary_html": "12 月 11 日，一群密碼學研究者發表公開聲明，呼籲 Anthropic 與 OpenAI 改變做法，讓密碼學界在「狹窄的防濫用保障」下使用最先進模型。聲明指出，兩家公司表示 AI 近期揭露了保護數位基礎設施的部分密碼學弱點，並因此限制使用自家模型調查廣泛使用密碼技術的安全性。研究者主張，尋找弱點是設計安全密碼與保護系統的必要工作，現有限制妨礙這項工作；公眾有權防止攻擊者利用前沿模型，但同樣需要防守方在攻擊者之前找到並修補弱點，何況攻擊者可改用其他模型。Scientific American 報導，數十位資安專家批評這些防駭措施可能拖慢讓網際網路更安全的研究。36 氪整理，Anthropic 於 12 月 8 日起禁止用戶用 Claude 開發新的或改進既有的密碼破解方法，連資安認證計畫成員也適用。兩家公司對聲明的回應，素材中沒有提到。",
+ "dive_html": "爭點在於「誰能先找到弱點」：廠商以濫用風險為由收緊，學界認為封鎖只會讓防守方失去工具。若密碼學界確有脆弱點待修，限制越久、後量子遷移的時間壓力越大。後續可看兩家公司是否推出白名單式的研究者通道。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+   "time": "2026-12-12T05:14:28+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "time": "2026-12-11T21:13:34+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "333 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50852427",
+   "family": "cryptography-letter.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+   "url": "https://www.techmeme.com/261211/p32#a261211p32",
+   "time": "2026-12-12T05:55:03+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Scientific American",
+   "title": "How encryption works, and why AI has cryptographers worried",
+   "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+   "time": "2026-12-12T04:43:00+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Scientific American",
+   "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+   "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+   "time": "2026-12-12T01:30:00+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 333,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

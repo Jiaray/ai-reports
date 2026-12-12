@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0767",
+ "title": "美媒：外國對手入侵美國網軍司令部兩個內部網路，空軍同時限制 Platform One 存取",
+ "line": "NBC 引述消息人士稱外國對手突破兩個網路，受損程度與是否取得機密不明",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-11T22:30:18+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "國防與軍事"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "航太與國防"
+  ],
+  "org": [
+   "美國網軍司令部",
+   "美國空軍",
+   "CIA",
+   "FBI",
+   "NBC News"
+  ],
+  "keyword": [
+   "Platform One",
+   "Cloud One",
+   "Artex"
+  ]
+ },
+ "summary_html": "Malwarebytes 引述 NBC News 報導，一個外國對手據稱突破美國網軍司令部（US Cyber Command）的兩個內部網路；損害程度與是否接觸機密資料尚不清楚。另據路透，空軍在一家 AI 公司發現部分程式含有中國製程式碼後，限制了軟體交付平台 Platform One 的存取，這是兩個月內第二次限制平台：上個月空軍才因入侵事件鎖定 Cloud One。報導並提到，官員懷疑與中國有關的駭客使用名為 Artex 的 AI 工具入侵了 CIA 與 FBI 網路。以上均為媒體援引匿名消息，政府尚未公開證實。",
+ "dive_html": "兩起事件若屬實，顯示軍方軟體供應鏈與網路指揮單位都成為目標。目前缺口在於：入侵何時發生、是否有機密外流、攻擊者歸因的依據，因此「與中國有關」仍是官員懷疑而非定論。對台灣的意義在於美方軍用平台的供應鏈審查可能趨嚴，波及與美國國防體系合作的軟體廠商。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國網軍司令部的兩個內部網路（NBC 報導）；空軍軟體交付平台 Platform One 存取受限"
+  },
+  {
+   "name": "處置",
+   "html": "空軍限制 Platform One 存取；其他處置原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Malwarebytes Labs",
+   "title": "Hackers reportedly breached two Pentagon networks",
+   "url": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+   "time": "2026-12-11T22:30:18+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Malwarebytes",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

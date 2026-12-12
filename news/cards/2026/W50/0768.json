@@ -1,0 +1,123 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0768",
+ "title": "Ryanair 付款供應商 APEXX 遭入侵，約 50 萬名乘客個資外洩",
+ "line": "姓名、聯絡方式與訂位代號被取得，Ryanair 稱無付款資料外洩",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-12T03:18:59+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IE",
+   "GB"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "運輸與物流"
+  ],
+  "org": [
+   "Ryanair",
+   "APEXX",
+   "Gumtree",
+   "Wizz Air",
+   "Jet2"
+  ],
+  "keyword": [
+   "第三方供應商",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "愛爾蘭廉航 Ryanair 12 月 11 日表示，其第三方付款服務商 APEXX 的資料庫約在 12 月 3 日遭未經授權者存取，約 50 萬名乘客的個人資料受影響，外洩內容包括姓名、聯絡資訊與航班訂位代號；公司稱沒有付款資訊被取得。Ryanair 已暫停透過 APEXX 處理付款，並限制受影響訂位的線上修改，以防未經授權的更動。BBC 指同日英國分類廣告平台 Gumtree 與 Wizz Air 也通報資安事件；金融時報標題稱 Ryanair、Jet2 與 Wizz Air 三家歐洲航空業者共至少 57.5 萬名客戶受影響。",
+ "dive_html": "事件再次顯示第三方付款供應商是攻擊面：單一業者被入侵，就可能同時波及多家航空公司。航班訂位代號加聯絡資料足以支撐釣魚與社交工程，因此「無付款資料」不代表風險消失。APEXX 的入侵手法與完整客戶清單尚未公布，是後續要看的缺口。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 50 萬名 Ryanair 乘客：姓名、聯絡資料、訂位代號；Ryanair 稱無付款資訊外洩"
+  },
+  {
+   "name": "處置",
+   "html": "Ryanair 暫停透過 APEXX 處理付款，並限制受影響訂位的線上變更；乘客應留意自稱航空公司的詐騙訊息（原文未明寫，不列為官方建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "time": "2026-12-12T04:16:48+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "time": "2026-12-12T08:28:04+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+   "time": "2026-12-12T08:28:21+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Ryanair passenger data exposed in third-party payment provider breach",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
+   "time": "2026-12-12T03:18:59+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 9,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

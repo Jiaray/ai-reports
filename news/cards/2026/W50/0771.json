@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0771",
+ "title": "Vite 重大漏洞 CVE-2026-140097 遭利用，攻擊者以藏在電池化學資料表中的 shellcode 部署 Havoc",
+ "line": "Unit 42 發現攻擊者濫用虛擬模組注入，Vite 上月已釋出修補",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-12T00:41:37+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks Unit 42",
+   "Vite",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "CVE-2026-140097",
+   "Havoc",
+   "Vite",
+   "shellcode 載入器",
+   "已知遭利用漏洞"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，威脅行為者正在利用 Vite（前端建置工具與開發伺服器）的重大漏洞 CVE-2026-140097（CVSS 9.1）。該漏洞為不當跳脫，攻擊者向開發伺服器送出 HTTP 請求，即可達成任意檔案讀取與遠端程式碼執行；Vite 已在上月釋出修補。Palo Alto Networks Unit 42 在 X 上表示，攻擊者「濫用虛擬模組注入」，投放以 Rust 撰寫的 shellcode 載入器，把 shellcode 藏在電池化學資料表中（隱寫術），最終在受害主機部署 Havoc 命令與控制框架。美國 CISA 在 12 月 11 日把 CVE-2026-140097 加入已知遭利用漏洞目錄，依據是已有主動利用的證據；這類漏洞被 CISA 稱為惡意行為者常用的攻擊途徑。報導沒有說明受害者規模與攻擊者身分。",
+ "dive_html": "前端開發機常把 Vite 開發伺服器綁在區網或對外，是常被忽略的攻擊面，且開發者機器通常握有雲端與程式碼庫憑證，一旦被入侵影響大於一般終端。已確認遭利用，修補已有一個月，建議盤點團隊專案的 Vite 版本與開發伺服器曝露方式。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "前端建置工具與開發伺服器 Vite；CVE-2026-140097，CVSS 9.1，不當跳脫導致任意檔案讀取與遠端程式碼執行；利用狀態：已遭利用；受影響版本原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "Vite 上月已釋出修補版本，具體版本原文未提供；CISA 12 月 11 日把它列入已知遭利用漏洞目錄，要求聯邦機構優先修補，並鼓勵所有組織依風險優先處理該目錄中的漏洞"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "time": "2026-12-12T00:41:37+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "CISA",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "time": null,
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

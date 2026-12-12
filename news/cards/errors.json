@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 101,
+ "next_id": 104,
  "items": [
   {
    "id": "E1",
@@ -1610,6 +1610,48 @@
    "resolved_at": "2026-12-11T20:54:33+08:00",
    "resolved_by": "model",
    "resolution": "原卡是 CISA 已遭利用漏洞清單的彙整，新卡聚焦 F5 官方公告、兩個漏洞細節與網路暴露數量，是不同角度的報導"
+  },
+  {
+   "id": "E101",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0756",
+    "2026-W50-0003"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；同事件串：AI 破解加密傳聞；相同的機構人物：Anthropic、OpenAI）",
+   "proposed": {},
+   "found_at": "2026-12-12T08:53:22+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E102",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0758",
+    "2026-W49-1119"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：Anthropic、OpenAI）",
+   "proposed": {},
+   "found_at": "2026-12-12T08:53:22+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E103",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0774",
+    "2026-W50-0615"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：Jamie Raskin、Kash Patel、ShinyHunters、美國眾議院司法委員會）",
+   "proposed": {},
+   "found_at": "2026-12-12T08:53:22+08:00",
+   "resolved_at": null
   }
  ]
 }

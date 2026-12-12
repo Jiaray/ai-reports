@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0770",
+ "title": "德國與烏克蘭警方查封 Chaos 勒索軟體網站，逮捕四名成員並確認其為 BlackSuit 前身團體",
+ "line": "「Checkmate 行動」瓦解其基礎設施，至少三名嫌犯仍在逃",
+ "born_at": "2026-12-12T08:53:22+08:00",
+ "first_reported_at": "2026-12-12T01:09:20+08:00",
+ "updated_at": "2026-12-12T08:53:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE",
+   "UA",
+   "US"
+  ],
+  "event": [
+   "犯罪執法"
+  ],
+  "org": [
+   "下薩克森邦刑事警察局",
+   "奧登堡檢察署",
+   "BlackSuit",
+   "Royal"
+  ],
+  "keyword": [
+   "Chaos 勒索軟體",
+   "Operation Checkmate",
+   "勒索軟體即服務"
+  ]
+ },
+ "summary_html": "德國奧登堡檢察署與下薩克森邦刑事警察局 12 月 8 日聯合發布新聞稿：Chaos 勒索軟體的暗網洩漏與勒索網站已在 11 月的國際執法行動「Checkmate 行動」中被德國警方查封，確認該集團與先前的 BlackSuit、Royal 為同一批人。烏克蘭警方逮捕了四名 24 至 34 歲的成員，扣押電腦、手機、銀行卡與現金；至少三名嫌犯仍在逃，調查持續。Chaos 約於 2025 年 2、3 月出現，採勒索軟體即服務模式，初始入侵多靠社交工程，假冒 IT 支援人員取得遠端存取，再採資料竊取加加密的雙重勒索。德方稱受害者逾 670 名，贖金要求逾 5 億美元；SecurityWeek 引述德方估計實際損失逾 3.7 億美元。其前身曾攻擊達拉斯市、美國學校、日本 Kadokawa 與坦帕灣動物園。這是該集團兩年內第二次被查獲，上次為 2025 年 7 月的 BlackSuit 行動。",
+ "dive_html": "改名重組、再被查封是勒索集團的常態，三名嫌犯在逃表示再生風險仍在。對防守方的實際啟示是社交工程：假冒 IT 支援要求遠端存取仍是主要入口，客服與行政人員的查證流程比技術防護更直接。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "德國警方稱 Chaos 以各種名稱累計波及超過 670 名受害者（德國 40 名），贖金要求總額逾 5 億美元；主要攻擊美國組織"
+  },
+  {
+   "name": "處置",
+   "html": "執法端查扣 4 台伺服器與 9 個網域；防守端建議建立遠端支援回撥查證流程、做社交工程演練（Dark Reading 整理）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "time": "2026-12-12T01:09:20+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "time": "2026-12-12T05:13:30+08:00",
+   "added_at": "2026-12-12T08:53:22+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
