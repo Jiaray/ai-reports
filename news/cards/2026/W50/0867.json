@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0867",
+ "title": "Cocos MCP Pro v0.6：AI 改場景改成「先列計畫、確認後才寫入」，目前僅在 Creator 3.8.8 實測",
+ "line": "插件讓 AI 先列出要改的節點與屬性，不滿意可整批退回，場景回到修改前",
+ "born_at": "2026-12-12T16:46:47+08:00",
+ "first_reported_at": "2026-12-12T13:36:41+08:00",
+ "updated_at": "2026-12-12T16:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos MCP Pro",
+   "Creator 3.8.8",
+   "AI 改場景"
+  ]
+ },
+ "summary_html": "開發者 jimmymjing 在 Cocos 論壇發布 Cocos MCP Pro v0.6。他指出讓 AI 改 Cocos 場景最怕的是顯示成功、實際改錯節點，因此從 v0.6 起流程改為三步：AI 先讀目前場景，列出打算改哪些節點、每個屬性改成什麼；使用者看完計畫按確認才寫入場景；不滿意就整批退回，撤回並儲存後場景檔與修改前一致。他說明這個插件只做「已上線或做到一半的專案小步修改、改錯能退」，免費的 Cocos MCP 工具較多、適合從零搭場景。作者坦言目前只在 Creator 3.8.8（macOS、Windows 11）實測，移除元件後再撤銷會遺失屬性值，預計下個版本修正，且插件不會讓 AI 不犯錯，只讓錯誤更容易被發現與退回。論壇帖尚無回覆。",
+ "dive_html": "對用 AI 改既有 Cocos 專案的團隊，確認前先看差異是降低誤改風險的實務做法；但移除元件後撤銷會丟屬性值這點在修正前，改到含元件的節點時仍要自行備份場景。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "让 AI 改已有界面，我加了一步“先出计划、你点头才写入”（Cocos MCP Pro v0.6）",
+   "url": "https://forum.cocos.org/t/topic/178399",
+   "time": "2026-12-12T13:36:41+08:00",
+   "added_at": "2026-12-12T16:46:47+08:00",
+   "heat_raw": "64 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

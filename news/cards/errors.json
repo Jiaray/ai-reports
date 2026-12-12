@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 105,
+ "next_id": 107,
  "items": [
   {
    "id": "E1",
@@ -1674,6 +1674,35 @@
    "resolved_at": "2026-12-12T12:46:52+08:00",
    "resolved_by": "model",
    "resolution": "同一則 OpenAI 目標 2027 年上半年上市的報導，原卡已涵蓋"
+  },
+  {
+   "id": "E105",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W50-0885",
+    "2026-W50-0433"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.50；相同的機構人物：中央氣象署、國家災害防救科技中心）",
+   "proposed": {},
+   "found_at": "2026-12-12T16:46:47+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E106",
+   "kind": "merged",
+   "cards": [
+    "2026-W50-0507"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.15）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-12T16:46:47+08:00",
+   "resolved_at": null
   }
  ]
 }

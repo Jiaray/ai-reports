@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0863",
+ "title": "研究者 retr0id 剖析 Sony Alpha 7 IV 相機：Linux 4.9 核心、無 IOMMU、無安全開機鏈，BootROM 疑有後門",
+ "line": "為研究 C2PA 簽章而拆解相機，發現加密金鑰同型號共用、韌體缺乏簽章驗證",
+ "born_at": "2026-12-12T16:46:47+08:00",
+ "first_reported_at": "2026-12-12T00:46:39+08:00",
+ "updated_at": "2026-12-12T16:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "漏洞揭露",
+   "研究發表"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Sony"
+  ],
+  "person": [
+   "David Buchanan"
+  ],
+  "keyword": [
+   "C2PA",
+   "BootROM",
+   "Sony Alpha 7 IV",
+   "安全開機"
+  ]
+ },
+ "summary_html": "研究者 David Buchanan（retr0id）12 月 11 日發表分析，延續他先前破解 Google C2PA 實作的工作，拿最便宜、支援 C2PA 的相機 Sony Alpha 7 IV 來看「真正的相機」怎麼做簽章。他指出相機具備 WiFi、藍牙、雲端連線與多種感測器，惡意程式理論上可竊取 WiFi 密碼、利用內建麥克風竊聽、加密照片勒索，使用 C2PA 時還有不該外洩的簽章金鑰。他列出的安全現況包括：執行已終止支援的 Linux 4.9 核心；沒有 IOMMU，週邊可透過 DMA 做出多種事；沒有安全開機鏈；eMMC 大部分內容雖加密，卻沒有簽章或驗證，且加密金鑰至少在同型號相機間相同。標題所稱 BootROM 後門的細節在後段，素材未涵蓋。",
+ "dive_html": "若金鑰同型號共用又無簽章驗證，攻擊者取得一台相機的資料後就可能適用整個機種，這使以相機簽章證明照片真實性的 C2PA 信任基礎受到質疑。實際影響要看後門的利用條件與 Sony 是否修補。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Sony's Camera BootROM Backdoor",
+   "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+   "time": "2026-12-12T00:46:39+08:00",
+   "added_at": "2026-12-12T16:46:47+08:00",
+   "heat_raw": "17 points",
+   "family": "da.vidbuchanan.co.uk",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

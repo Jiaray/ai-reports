@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0865",
+ "title": "OpenFace 上線：以 BitTorrent 永久保存開源 AI 模型與資料集，HN 衝上 953 分",
+ "line": "專案以 BitTorrent v2、HTTP WebSeeds 與 HF_ENDPOINT 鏡像保存開放權重模型",
+ "born_at": "2026-12-12T16:46:47+08:00",
+ "first_reported_at": "2026-12-11T16:57:01+08:00",
+ "updated_at": "2026-12-12T16:46:47+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenFace"
+  ],
+  "keyword": [
+   "開放權重",
+   "BitTorrent",
+   "Hugging Face 鏡像",
+   "模型存檔"
+  ]
+ },
+ "summary_html": "OpenFace 自稱是開源 AI 的「永久檔案庫」，把開放模型與資料集存放在 BitTorrent v2 種子群、HTTP WebSeeds 與可直接替換的 HF_ENDPOINT 鏡像上，採 MIT 授權、非商業、沒有中央儲存，任何人都可架設鏡像。網站提供命令列工具，可用 `openface pull` 下載並以 SHA-256 驗證權重，也能用 `openface seed-hf-cache` 把既有的 Hugging Face 快取拿來做種；另有「瀕危 Tier-0」清單，列出副本最少、需要人認養磁碟空間保存的檔案。這個專案在 Hacker News 獲 953 分。素材只含專案首頁，未說明維運者與資金來源。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "time": "2026-12-11T16:57:01+08:00",
+   "added_at": "2026-12-12T16:46:47+08:00",
+   "heat_raw": "953 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50850418",
+   "family": "openface.co",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 953,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
