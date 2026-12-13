@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0988",
+ "title": "StormBamboo 以尼泊爾—西藏洪災為餌攻擊逾 200 個藏人相關對象，用被駭政府信箱寄送 Sliver 後門",
+ "line": "Volexity 追蹤的中國關聯間諜組織在洪災一週後寄出求助釣魚信，連結指向遭入侵的印度政府與機構網站",
+ "born_at": "2026-12-13T16:48:37+08:00",
+ "first_reported_at": "2026-12-13T14:14:43+08:00",
+ "updated_at": "2026-12-13T16:48:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "南亞",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN",
+   "NP",
+   "IN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Volexity",
+   "尼泊爾巴格馬蒂省政府"
+  ],
+  "keyword": [
+   "StormBamboo",
+   "Sliver",
+   "魚叉式釣魚",
+   "網路間諜"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，一個中國關聯的威脅行為者利用 2026 年 8 月尼泊爾—西藏洪災為誘餌，針對藏人組織發動魚叉式釣魚，目的是投放開源紅隊框架 Sliver 的植入程式；標題稱目標逾 200 個。Volexity 將該組織追蹤為 StormBamboo（前稱 StormCloud），與 Bronze Highland、Daggerfly、Evasive Panda 等集群重疊，研判至少自 2012 年起活動，專攻亞洲與非洲的個人、政府與非政府組織，涵蓋中國、西藏、港澳、緬甸、菲律賓、台灣、越南、印度與馬來西亞。8 月 26 日洪災後一週，該組織向藏人組織寄信，緊急請求協助確認傷亡與失蹤者；其中一波用的是尼泊爾巴格馬蒂省政府被入侵的信箱寄出，信中連結指向同樣遭入侵的合法印度網站，包括消費者事務部、國家鄉村發展研究所、AIIMS 賴布爾分院、BSNL 與維沙卡帕特南市警局等。",
+ "dive_html": "這是典型的「用災難與可信寄件者」社交工程：寄件人是真實的政府信箱、下載點是合法政府網域，一般信譽過濾幾乎無從攔截。StormBamboo 的目標清單含台灣，但本次受害對象主要是藏人組織，對台灣企業的直接風險偏低；值得借鑑的是防禦面，應對來自政府、NGO 的「緊急求助」附件或連結一律二次確認，並監控端點上未預期出現的 Sliver 等紅隊工具。原文列出的是受駭網站清單與歸因，沒有公布受害者實際被入侵的數量。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "藏人相關組織與個人（標題稱逾 200 個目標）；攻擊者為 Volexity 追蹤的 StormBamboo，投放 Sliver 植入程式；無 CVE，嚴重度、利用狀態原文未提供，為釣魚與已遭入侵網站託管惡意檔案的活動。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體處置；一般防禦為對求助類郵件與連結二次確認，並監控 Sliver 等工具的出現。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "time": "2026-12-13T14:14:43+08:00",
+   "added_at": "2026-12-13T16:48:37+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

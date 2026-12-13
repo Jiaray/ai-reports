@@ -5,8 +5,8 @@
  "line": "UKAEA 12 月 9 日發現入侵，事件已受控，現場設施安全",
  "born_at": "2026-12-13T08:46:27+08:00",
  "first_reported_at": "2026-12-12T22:03:45+08:00",
- "updated_at": "2026-12-13T08:46:27+08:00",
- "version": 1,
+ "updated_at": "2026-12-13T16:48:37+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -112,13 +112,34 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "英國資安事件頻傳　核能所稱已控制並分階段復原",
+   "url": "https://www.cna.com.tw/news/ait/202612130086.aspx",
+   "time": "2026-12-13T14:10:22+08:00",
+   "added_at": "2026-12-13T16:48:37+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-13T16:48:37+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "中央社綜合外電指出，英國原子能研究所（UKAEA）12 月 10 日首度在官網發布簡短通報，12 日的新說明稱正與英國國家網路安全中心及外部專家密切合作、已將事件控制，要求員工與主管保持聯繫。該所是研發核融合的國家實驗室。同一時期英國資安事件接連出現：Ryanair、Wizz Air 與 Jet2 三家在歐洲營運的廉價航空昨天均通報遭網路攻擊，超過 57 萬 5,000 名乘客個資遭竊，原因是第三方支付處理商 APEXX 遭駭；英國安全事務大臣賈維士日前警告，英國企業與機構的網路安全面臨「全國檢討」。",
+   "update": "UKAEA 稱與英國國家網路安全中心合作已控制事件，同期 Ryanair 等三家航空因支付商 APEXX 遭駭外洩逾 57 萬名乘客個資",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 4,
-  "regions": 3,
-  "media_weight": 8,
+  "outlets": 5,
+  "regions": 4,
+  "media_weight": 11,
   "community": {
    "hn": 0,
    "ptt": 0,

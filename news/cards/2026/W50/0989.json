@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0989",
+ "title": "航海家 1 號重設飛行資料系統後恢復傳回工程資料，團隊找到狀態向量設定錯誤",
+ "line": "故障發生在探測器即將抵達 1 光日距離之際，目前仍維持不回傳科學資料的模式",
+ "born_at": "2026-12-13T16:48:37+08:00",
+ "first_reported_at": "2026-12-13T16:33:00+08:00",
+ "updated_at": "2026-12-13T16:48:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "其他"
+  ],
+  "org": [
+   "美國太空總署"
+  ],
+  "keyword": [
+   "航海家 1 號",
+   "飛行資料系統",
+   "FDS",
+   "狀態向量"
+  ]
+ },
+ "summary_html": "The Register 報導，美國太空總署（NASA）的航海家 1 號探測器在控制人員重設飛行資料系統（FDS）電腦後，已恢復傳回工程資料。問題出現在它即將跨過距離地球 1 光日的里程碑時：載波訊號仍在，團隊知道探測器仍在運作，但沒有資料傳回。工程師再度發現 FDS 的設定有誤，這些「狀態向量」設定錯誤使資料傳輸中止；團隊除了重設，也確認狀態向量已設定正確，但它們為何出現誤設仍不明。航海家 1 號此前也曾多次斷資料：2023 年因晶片故障傳回亂碼，工程師後來繞過受損記憶體；1981 年也曾因 FDS 設定錯誤中斷通訊。如今指令與回應的往返約需兩天。調查與健康確認仍在進行，探測器目前維持不回傳科學資料的運作模式，下一步是取得新的 FDS 記憶體傾印，用來判斷誤設的成因。",
+ "dive_html": "這次是第二次「設定錯誤」型故障，與 2023 年的硬體晶片故障性質不同，說明老舊探測器的風險不只在硬體老化，也在軟體狀態的漂移。往返兩天的延遲讓每次診斷都要慢節奏、可逆地進行，而記憶體傾印是目前判斷根因的主要依據；科學儀器何時恢復，素材沒有給出時程。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Voyager 1 resumes talking to engineers after a computer reset",
+   "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+   "time": "2026-12-13T16:33:00+08:00",
+   "added_at": "2026-12-13T16:48:37+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

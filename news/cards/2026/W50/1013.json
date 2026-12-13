@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W50-1013",
+ "title": "Search-Engine Bench：47 項任務檢驗程式代理能否自行打造搜尋引擎，多數能跑出可執行解、但難兼顧品質與延遲",
+ "line": "首個評測程式代理開發與優化搜尋引擎能力的基準，並開源資料與評測工具",
+ "born_at": "2026-12-13T16:48:37+08:00",
+ "first_reported_at": "2026-12-11T08:00:00+08:00",
+ "updated_at": "2026-12-13T16:48:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Search-Engine Bench",
+   "程式代理",
+   "搜尋引擎",
+   "RAG",
+   "評測基準"
+  ]
+ },
+ "summary_html": "論文提出 Search-Engine Bench，作為第一個評估程式代理開發與優化搜尋引擎能力的基準，共 47 項貼近實務的任務，涵蓋現代搜尋堆疊：建置與優化搜尋流程、訓練骨幹模型、開發檢索增強生成系統。每項任務把公開驗證資料上的互動式開發，與私有保留查詢上的隔離評測分開。作者評測了代表性的專有與開放權重 LLM，搭配常用的程式代理外殼。結果顯示，程式代理在多數回合能產出可執行的方案，但在配合任務特定需求、平衡搜尋品質與延遲及資源限制、有效利用驗證回饋，以及推廣到未見查詢上，仍有明顯限制。完整的基準資料與評測工具已公開，並歡迎社群貢獻擴充。",
+ "dive_html": "這個基準把「能跑」與「跑得好」分開量：多數代理能交出可執行方案，卻在品質與延遲的取捨、利用驗證回饋上失分，反映目前程式代理仍偏向「讓程式通過」而非針對指標做系統性優化。把驗證與保留查詢隔離，能降低代理針對公開資料過擬合的疑慮。摘要沒有列出各模型的具體分數，實際落差有多大要看論文結果表。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Can Coding Agents Build Search Engines?",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-13T16:48:37+08:00",
+   "heat_raw": "+32",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

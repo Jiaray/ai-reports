@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W50-1009",
+ "title": "StruC：以輪廓潛在流生成可編輯 SVG，在 SVG-Stack 上結構還原與可編輯性勝過基線",
+ "line": "把 SVG 表示成分層輪廓佔據圖加局部輪廓片段，從點陣圖還原形狀、顏色與繪製順序",
+ "born_at": "2026-12-13T16:48:37+08:00",
+ "first_reported_at": "2026-12-11T08:00:00+08:00",
+ "updated_at": "2026-12-13T16:48:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "SVG 生成",
+   "向量圖",
+   "潛在流模型",
+   "SVG-Stack"
+  ]
+ },
+ "summary_html": "要從點陣圖還原可編輯的向量圖，必須推斷底層的形狀、填色與繪製順序。論文提出 StruC，一種以圖像為條件的 SVG 生成方法，把這三項性質放進空間結構化的輪廓表示中學習：SVG 以各有序圖層上的粗輪廓佔據圖，加上帶有幾何與外觀屬性的局部輪廓片段來表示；輪廓幾何用沿輪廓空間取樣的點表示，使幾何學習與人工撰寫的曲線參數化脫鉤。結構化潛在流模型生成輪廓範圍與對應的局部內容，再解碼並組裝成支援開放筆畫、封閉形狀與複合填色的可編輯 SVG。在 SVG-Stack 資料集上，StruC 在結構還原與可編輯性上優於所評估的基線，同時保有高點陣保真度與高效推論。專案頁為 mingrui-zhao.github.io/StruC。",
+ "dive_html": "以往 SVG 生成多半把向量圖當成曲線指令序列，容易生出無法編輯的破碎路徑；StruC 改成空間結構表示，等於讓模型先學「哪裡有輪廓、在哪一層」，再生成細節。這對設計師把截圖或位圖轉成可修改素材有實際用途。摘要沒有列出具體指標，且只在 SVG-Stack 一個資料集上評測，對複雜插畫與真實照片的表現尚不明。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "url": "https://huggingface.co/papers/2612.15910",
+   "time": "2026-12-11T08:00:00+08:00",
+   "added_at": "2026-12-13T16:48:37+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
