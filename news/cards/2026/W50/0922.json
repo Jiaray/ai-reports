@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0922",
+ "title": "OpenAI 稱以內部模型解出十多個數學難題，含廣義黎曼猜想，與 Anthropic 數學家的說法重疊",
+ "line": "OpenAI 公布十多個數學問題的解法，其中廣義黎曼猜想的證明有第三方以 Lean 檢驗",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-12T23:03:36+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "麻省理工學院"
+  ],
+  "person": [
+   "Levent Alpöge"
+  ],
+  "keyword": [
+   "廣義黎曼猜想",
+   "Lean",
+   "Schanuel 猜想"
+  ]
+ },
+ "summary_html": "OpenAI 於 12 月 12 日（美東時間週六）公布對十多個長期未解數學問題的解法，涵蓋廣義黎曼猜想（ERH）、數論方程等，並有一份證明被 HN 討論為 Schanuel 猜想的證明。MIT 的 Drew Sutherland 網頁列出 OpenAI 的 ERH 證明以 Lean 4 驗證的結果：相關模組共 1,081 個、近 20 萬行 Lean 程式碼，在 192 核心機器上全部通過；該頁也註明，檢驗只確認形式化陳述成立，OpenAI 的陳述是否等同論文所宣稱的內容，是另一個問題。Anthropic 的數學家 Levent Alpöge 在 11 月 20 日已宣稱解決黎曼猜想，12 月 7 日又在 X 上說解出多個重要未解問題但未附證明；OpenAI 稱自己用另一種方法處理黎曼猜想相關問題。《科學人》報導，紐約大學數學家 Nestor Guillen 批評兩家公司像在「搶在獎金還有價值時掠奪數學」，數學界正吃力地消化這批宣稱。",
+ "dive_html": "這批宣稱的可信度差異很大：OpenAI 這邊有公開的 Lean 程式庫與第三方重跑結果，可驗證的是「形式化陳述被證明」；而陳述有沒有忠實對應原問題，仍待數學家審讀，Anthropic 那邊目前只有陳述、沒有獨立檢驗，兩者不宜等量齊觀。兩家同週密集發表，也顯示以數學成果作為模型能力展示的競賽已成常態，後續要看期刊審查、克雷數學研究所等機構是否認定，以及形式化檢驗能否成為這類宣稱的最低門檻。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+   "url": "https://www.ithome.com/1/041/063.htm",
+   "time": "2026-12-13T07:08:05+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "time": "2026-12-13T05:35:37+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "102 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50869920",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "time": "2026-12-13T06:48:46+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "86 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50870672",
+   "family": "math.mit.edu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Scientific American",
+   "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+   "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+   "time": "2026-12-13T08:20:00+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
+   "time": "2026-12-12T23:03:36+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
+  "community": {
+   "hn": 102,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0932",
+ "title": "GitHub 2026 年 1–11 月漏洞賞金達 96.7 萬美元，AI 輔助獵洞使投稿量增逾一倍",
+ "line": "Wiz 因 CVE-2026-3854 拿下史上最高 10 萬美元，GitHub 要求報告附可運作 PoC",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-13T06:28:00+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "數據發布",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "Wiz",
+   "HackerOne"
+  ],
+  "keyword": [
+   "CVE-2026-3854",
+   "漏洞賞金",
+   "AI 獵洞"
+  ]
+ },
+ "summary_html": "據 SecurityWeek（ICSDA 整理），GitHub 公布 2026 年 1 月 1 日至 11 月 30 日共發出 96 萬 7,280 美元漏洞賞金，超過 2025 年全年的 75 萬 6,278 美元；收到 4,100 件投稿，較去年增加一倍以上，部分原因是研究人員利用 AI 找弱點。Wiz 團隊因發現上述 CVE-2026-3854 獲得史上最高的 10 萬美元獎金。為應對 AI 產出的低品質報告，GitHub 要求報告必須附可運作的概念驗證，並在提交前驗證工具輸出；自 2016 年轉至 HackerOne 以來累計獎金已超過 720 萬美元。",
+ "dive_html": "數字顯示 AI 讓「找洞」的成本下降，投稿量與獎金同步攀升，而平台端的對策是提高報告驗證門檻。對有漏洞通報計畫的團隊而言，受理與分級流程將先於漏洞本身成為瓶頸；另一方面同樣的工具也在攻擊者手上，修補節奏要跟著加快。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "CVE-2026-3854：GitHub 內部 Git 基礎設施處理 git push 的管線中的重大遠端程式碼執行漏洞，影響 github.com、GitHub Enterprise Cloud 與 GitHub Enterprise Server；原文未提供 CVSS，未提及已遭利用；ICSDA 標示中危"
+  },
+  {
+   "name": "處置",
+   "html": "使用 GitHub Enterprise Server 者請查閱 GitHub 官方公告確認修補狀態；原文未提供修補版本號"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI獵洞狂潮，GitHub賞金逼近百萬美元",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "time": "2026-12-13T06:28:00+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

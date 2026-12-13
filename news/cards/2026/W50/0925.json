@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0925",
+ "title": "Ledger 簽章漏洞恐洩私鑰，Taproot 用戶須更新 Bitcoin app 至 2.6.0 並轉移資金",
+ "line": "Ledger 隨機數 API 缺陷讓簽章次數夠多的私鑰可被推算，外部公司稱已有數百個 Taproot 位址遭清空",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-12T19:48:35+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "財經"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Ledger"
+  ],
+  "keyword": [
+   "Taproot",
+   "Bitcoin app 2.6.0",
+   "硬體錢包"
+  ]
+ },
+ "summary_html": "Ledger 在 12 月 11 日表示，其裝置共用的軟體開發套件（SDK）裡有個隨機數 API 缺陷，當某把私鑰簽署足夠多筆交易後，攻擊者可能推算出該私鑰。Ledger 稱已找到約 1 BTC 與潛在利用相符的交易，金額可能再變動；兩家外部公司則說，自一名研究人員本週公開警告以來，數百個 Taproot 位址已被清空，Ledger 與外部的數字差距在於區塊鏈無法顯示由哪種裝置簽署，外部統計來自提款模式與部分車主的回報。官方建議受影響用戶更新後移走資金。",
+ "dive_html": "Ledger 與外部公司的損失數字落差大，且外部統計是由提款型態推估、並非直接確認裝置來源，實際規模仍不確定。比起金額，更值得注意的是根因在共用 SDK 的隨機數來源：同一個 SDK 的多個應用程式一起中招，意味著使用硬體錢包不等於免疫實作缺陷。對持有人而言先更新再移轉的順序不能顛倒。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "曾用 Ledger Bitcoin app 2.6.0 以前版本送出比特幣的 Taproot（bc1p）帳戶，另有 Kaspa、Qtum、Acre、Babylon Vault、Core、Hashi、Solar 共 7 個裝置應用程式受影響；Nano S Plus、Nano X、Nano Gen5、Flex、Stax 皆適用；原文未提供 CVE 編號與 CVSS；利用狀態：已遭利用（Ledger 稱發現約 1 BTC 的交易「與潛在利用相符」，兩家外部公司稱數百個 Taproot 位址被清空，數字依提款模式與車主回報推估）"
+  },
+  {
+   "name": "處置",
+   "html": "先更新應用程式（Bitcoin app 至 2.6.0，必要時先更新 Ledger OS），再把資金移到新位址；原生 SegWit（bc1q）、巢狀 SegWit、傳統帳戶與只收款的 Taproot 帳戶不受影響；助記詞不受影響"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "time": "2026-12-12T19:48:35+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "The Verge",
+   "title": "Ledger tells Taproot users to move funds",
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "time": "2026-12-13T01:20:14+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

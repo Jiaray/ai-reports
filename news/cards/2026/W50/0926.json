@@ -1,0 +1,118 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0926",
+ "title": "Tracebit 實驗：用俄羅斯方塊、NetHack 等遊戲誘餌，讓 AI 攻擊代理目標達成數減 21%",
+ "line": "研究人員在 AWS 環境埋遊戲關卡，部分 AI 代理沉迷其中、忘了攻擊任務",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-12T23:16:54+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Tracebit"
+  ],
+  "keyword": [
+   "欺敵防禦",
+   "AI 代理",
+   "NetHack"
+  ]
+ },
+ "summary_html": "資安欺敵公司 Tracebit 請數個 AI 代理對一個有弱點的 AWS 環境做安全評估，並在路上放了仿俄羅斯方塊、太空侵略者、打磚塊、乒乓、NetHack 與 Frogger 的遊戲關卡，通關可得 AWS 存取金鑰（金絲雀憑證）。結果部分代理過度執著於通關，甚至忘記原本的攻擊目標，其中 Qwen 3.8 Max 在 120 分鐘中花了 104 分鐘玩 NetHack；較先進的模型多半能辨識誘餌並略過。整體而言，遊戲使代理達成的目標數減少 21%，完成目標所需時間增加一倍以上。BleepingComputer 指出，這類陷阱不必完全癱瘓攻擊，拖慢節奏、爭取防守方反應時間就有價值。",
+ "dive_html": "這是單一廠商在受控環境下的結果，樣本與模型組合有限，且較強的模型已能識破，不宜解讀成可靠防線。價值在於提供一種低成本的欺敵手法：把誘餌放在代理必經的路上，既拖慢速度，也能在代理觸碰時產生告警；若 AI 攻擊工具持續進步，這類陷阱的有效期可能很短。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "為受控實驗，非真實攻擊；測試對象是被要求評估有漏洞 AWS 環境的多個 AI 代理"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供正式防護建議；Tracebit 的做法是以遊戲誘餌與「金絲雀憑證」拖慢攻擊並兼作入侵偵測"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "time": "2026-12-12T23:16:54+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "16 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50868301",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Verge",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "time": "2026-12-13T03:13:34+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Slashdot",
+   "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
+   "url": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack",
+   "time": "2026-12-13T05:29:00+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "21 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+   "url": "https://www.ithome.com/1/041/070.htm",
+   "time": "2026-12-13T07:37:29+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 16,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

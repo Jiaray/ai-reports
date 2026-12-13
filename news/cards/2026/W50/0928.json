@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0928",
+ "title": "研究者揭露聯發科 mt_wifi 無線基地台驅動的 WPA2/WPA3 認證繞過等多項缺陷",
+ "line": "專有驅動在核心內處理認證，研究者在 GL.iNet 路由器上實測可在不知密碼下繞過認證",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-13T01:42:47+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "聯發科",
+   "GL.iNet",
+   "OpenWrt"
+  ],
+  "keyword": [
+   "mt_wifi",
+   "WPA3 SAE",
+   "認證繞過"
+  ]
+ },
+ "summary_html": "研究者 Mohammed al-Ramadany 在 oss-security 郵件列表公布，聯發科專有的 mt_wifi AP 驅動不使用 hostapd，而是在核心內自行執行認證、四向握手、SAE 與 WPS。他在自己的 GL.iNet GL-MT6000 路由器上、以不知道 Wi-Fi 密碼的裝置實測，發現 WPA2/WPA3 認證繞過、SAE 金鑰還原與未認證阻斷服務等問題，並說公布前未先通知廠商。該文在 Hacker News 獲 265 分、Lobsters 也有討論。",
+ "dive_html": "風險取決於有多少路由器真的使用這個驅動版本，目前只有研究者對單一機種的實測，其他品牌的受影響範圍尚待廠商確認。由於是在核心內實作認證，漏洞攻擊面比使用者空間更敏感；在廠商修補前，家用與辦公室環境能做的有限，可先確認設備是否為聯發科方案並追蹤韌體更新。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "聯發科專有 Wi-Fi AP 驅動 mt_wifi（測試版本 7.6.7.1，用於 GL.iNet GL-MT6000 韌體 4.11.4）；研究者稱也出現在 ASUS、小米、TP-Link、Cudy 等路由器原廠韌體；問題含 WPA2/WPA3 認證繞過、SAE 金鑰還原、未認證阻斷服務；原文未提供 CVE 與 CVSS；利用狀態：已有 PoC（研究者在自有裝置空中實測，未事先通知廠商）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供廠商修補；研究者建議可行的出路是改用 OpenWrt 與開源 mt76 驅動"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+   "url": "https://subjective.work/blog/saenguine/en.html",
+   "time": "2026-12-13T07:29:40+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "1 points",
+   "family": "subjective.work",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "time": "2026-12-13T01:42:47+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "265 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50867581",
+   "family": "openwall.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 265,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

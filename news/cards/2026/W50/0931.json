@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0931",
+ "title": "遭英國制裁的 Cryptomus 第五度改名 Enigmoss，內建備援網域機制規避查封",
+ "line": "開發套件會自動取得替換支付網域與結帳品牌，使制裁追蹤更難",
+ "born_at": "2026-12-13T08:46:27+08:00",
+ "first_reported_at": "2026-12-13T06:28:00+08:00",
+ "updated_at": "2026-12-13T08:46:27+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "財經"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB",
+   "CA",
+   "RU"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Cryptomus",
+   "Enigmoss"
+  ],
+  "keyword": [
+   "制裁規避",
+   "備援網域",
+   "支付套件"
+  ]
+ },
+ "summary_html": "依 KrebsOnSecurity 報導（經 ICSDA 整理），涉及為俄羅斯銀行處理數十億美元交易、遭英國制裁的加密貨幣交易所 Cryptomus 正進行第五次改名，新品牌為 Enigmoss；先前名稱包括 Xeltox Enterprises、Certa Payments 與 Heleket。制裁前後，平台透過 Global Domain Group LLC 註冊數十個支付相關網域，多數指向同一個位於波蘭的伺服器；其四個 API 開發套件上架 GitHub、Packagist、npm 與 PyPI，內建備援網域，主網域被查封或封鎖時，商家伺服器可在數秒內取得簽署過的替換網域並改變結帳品牌。加拿大曾對 Cryptomus 開出創紀錄的 1.76 億加幣罰款，英國則凍結其在英資產。",
+ "dive_html": "這是把殭屍網路式的韌性設計用於金流的案例，意味靠封鎖單一網域或品牌的制裁效果有限。對開發團隊的實際風險在供應鏈：若專案引入來路不明的支付 SDK，對外網域可能在執行階段被動態替換，應審查套件的網路行為。（ICSDA 觀點：合規團隊應把這類供應鏈風險納入盡職調查。）",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "為支付處理與制裁規避議題（ICSDA 標註中危、知識補充）；Cryptomus 自 2022 年處理逾 70 億美元交易，部分原使用 Heleket 的商家已改用 Enigmoss；非漏洞，無 CVE"
+  },
+  {
+   "name": "處置",
+   "html": "ICSDA 建議金融與合規單位建立受制裁實體的別名與關聯網域清單、導入第三方支付套件前審查原始碼與對外連線"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "遭制裁交易所 Cryptomus 改走殭屍網路式換皮",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "time": "2026-12-13T06:28:00+08:00",
+   "added_at": "2026-12-13T08:46:27+08:00",
+   "heat_raw": "",
+   "family": "Krebs on Security",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
