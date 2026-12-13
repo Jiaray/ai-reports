@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0965",
+ "title": "華為昇騰開源軟體大會：DeepSeek、MiniMax 等大模型廠商與昇騰深化適配，發起開源生態倡議",
+ "line": "昇騰 12 日在北京開大會，宣布多家模型廠商完成適配並發起開源共建倡議",
+ "born_at": "2026-12-13T12:48:19+08:00",
+ "first_reported_at": "2026-12-13T10:53:45+08:00",
+ "updated_at": "2026-12-13T12:48:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "活動賽事"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "華為",
+   "DeepSeek",
+   "MiniMax",
+   "中國電信",
+   "中國移動",
+   "中國聯通"
+  ],
+  "person": [
+   "張熙偉"
+  ],
+  "keyword": [
+   "昇騰",
+   "超節點",
+   "vLLM",
+   "PyTorch"
+  ]
+ },
+ "summary_html": "IT 之家報導，2026 昇騰開源軟體大會 12 日在北京舉行，華為副總裁張熙偉致辭。除 DeepSeek 外，其他大模型廠商也在算子、推理、訓練適配與超節點等層面與昇騰合作：MiniMax M4 聯合昇騰創新 MSA2 與 MFlashKV 技術，據稱單一 Token 所需 KV 容量下降 4 倍；模型 K3.1 Pro 已在昇騰超節點完成 0Day 推理適配；中國電信的 Xing4.1-Preview 千億參數 MoE 模型則針對昇騰超節點設計。昇騰並與開放原子開源基金會、中國信通院、全球計算聯盟等機構，以及模型廠商、行業客戶與高校，發起開源軟體生態共建倡議，內容包括推進算子、框架、模型分層原生，支持主流模型昇騰原生訓練，並以 SIG 與技術委員會機制共定技術路標。張熙偉表示昇騰將支撐下一代 10T 級模型預訓練，全面擁抱 Triton、PyTorch、vLLM、SGLang、verl 等第三方社群，並提供數十萬張開發板、數萬卡的社群算力資源。",
+ "dive_html": "這場大會的訊息是中國模型廠商正把昇騰當成主要訓練與推理平台之一，並用開源社群與社群算力降低移轉成本。不過報導給的 4 倍 KV 容量、0Day 適配都是廠商自述，缺少獨立評測與實際部署規模；若要判斷替代 Nvidia 的進度，要看後續是否有公開基準與大型訓練案例。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+   "url": "https://www.ithome.com/1/041/108.htm",
+   "time": "2026-12-13T10:53:45+08:00",
+   "added_at": "2026-12-13T12:48:19+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

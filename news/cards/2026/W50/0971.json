@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0971",
+ "title": "Home Assistant 2026.12.2 緊急修補 orjson 重大漏洞，Nabu Casa 暫停舊版遠端存取",
+ "line": "Trail of Bits 披露 orjson 漏洞，Home Assistant 稱沒有證據遭利用",
+ "born_at": "2026-12-13T12:48:19+08:00",
+ "first_reported_at": "2026-12-13T01:04:55+08:00",
+ "updated_at": "2026-12-13T12:48:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Home Assistant",
+   "Nabu Casa",
+   "Trail of Bits",
+   "Open Home Foundation"
+  ],
+  "keyword": [
+   "orjson",
+   "Home Assistant 2026.12.2",
+   "ESPHome",
+   "Music Assistant"
+  ]
+ },
+ "summary_html": "Home Assistant 官方部落格呼籲使用者立即更新到 2026.12.2：12 月 10 日，資安研究團隊 Trail of Bits 公開披露 Python JSON 函式庫 orjson 的嚴重漏洞，據其公告可在序列化不受信任資料時造成任意程式碼執行，並讓攻擊者改變應用程式解析 JSON 時讀到的內容。Home Assistant 使用 orjson 處理 JSON，官方表示沒有證據顯示任何實例遭利用，並已發布 2026.12.2。作為預防措施，Nabu Casa 已停用 2026.12.1 及更舊版本透過 Home Assistant Link（原 Home Assistant Cloud）的遠端存取，並以電子郵件通知使用者；更新後即恢復。Open Home Foundation 的開發者同時為 Home Assistant 與 Supervisor、Music Assistant、ESPHome 等受影響專案準備更新。",
+ "dive_html": "漏洞出在底層函式庫，意味著任何使用 orjson 且解析不受信任 JSON 的 Python 專案都該檢查依賴版本，而不只 Home Assistant。Nabu Casa 直接切斷舊版遠端存取，顯示廠商判斷利用風險足夠高。自架使用者尤其是把實例暴露在網際網路的，應先更新；團隊也可在 CI 掃描 orjson 版本。修補版本號與 orjson 的 CVE 需看 Trail of Bits 公告，此處原文未提供。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Home Assistant Core/OS/Container 2026.12.1 及更舊版本、Supervisor、Music Assistant、ESPHome（使用 orjson）；CVE 編號與 CVSS 原文未提供；利用狀態：僅揭露（官方稱無利用證據）"
+  },
+  {
+   "name": "處置",
+   "html": "更新至 2026.12.2（HAOS 於設定頁檢查更新、容器版更新映像）；舊版遠端存取已被 Nabu Casa 暫停，更新後恢復"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "time": "2026-12-13T01:04:55+08:00",
+   "added_at": "2026-12-13T12:48:19+08:00",
+   "heat_raw": "196 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50867211",
+   "family": "home-assistant.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 196,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

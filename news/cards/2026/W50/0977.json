@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0977",
+ "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2：《流亡黯道 2》離線角色配置規劃器",
+ "line": "以 Lua 實作的 MIT 授權社群專案，可計算傷害與防禦並規劃天賦樹、技能與裝備",
+ "born_at": "2026-12-13T12:48:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-13T12:48:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "PathOfBuildingCommunity"
+  ],
+  "keyword": [
+   "Path of Exile 2",
+   "build planner",
+   "Lua",
+   "DPS 計算"
+  ]
+ },
+ "summary_html": "Path of Building 2 是《Path of Exile 2》的離線角色配置（build）規劃器，專案以 Lua 寫成、採 MIT 授權，今日在 GitHub Trending 新增 108 顆星。README 列出的功能：完整的攻擊與防禦計算，可估算技能 DPS、持續傷害、生命／魔力／能量護盾總量，並納入光環、增益、充能、詛咒與怪物抗性，也計算生命與魔力保留；支援幾乎所有技能與輔助寶石、多數天賦與裝備詞綴、召喚物與組隊支援；天賦樹規劃支援珠寶與永恆珠寶、替代路徑追蹤，並與傷害計算整合，可匯入 pathofexile.com 與 PoEPlanner 的天賦樹連結；技能規劃可切換輔助技能、自動套用鑲嵌寶石詞綴；裝備規劃可直接貼上遊戲內物品、搜尋交易網站最有價值的裝備、查詢遊戲內獨特物品資料庫，並提供製作系統與稀有裝備範本。其他功能包括從既有角色匯入、產生分享碼與自動更新。",
+ "dive_html": "創新與價值：把遊戲內複雜的數值機制轉成可離線模擬的計算器，讓玩家在投入資源前驗證配置，核心是計算引擎與資料庫與遊戲版本同步的維護成本。工程面：README 提到「支援幾乎所有、多數」與「支援項以藍色、不支援以紅色」標示，顯示邊界是透明的，是這類社群工具常見的做法。影響：主要對 PoE2 玩家有價值，對開發者的借鏡是「可視化顯示計算是否完整」與社群共同維護資料；限制是依賴官方資料與遊戲更新節奏。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2 - ",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "time": null,
+   "added_at": "2026-12-13T12:48:19+08:00",
+   "heat_raw": "+108 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

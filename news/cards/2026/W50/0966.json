@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W50-0966",
+ "title": "開發者實測 11 款模型：AI 研究時先猜答案再搜尋佐證，「搜尋走私」讓百分位數問題失準",
+ "line": "部落格實驗顯示主流 AI 代理在蒐集資料時，傾向搜尋符合自己預設答案的網頁",
+ "born_at": "2026-12-13T12:48:19+08:00",
+ "first_reported_at": "2026-12-12T14:09:21+08:00",
+ "updated_at": "2026-12-13T12:48:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "Google"
+  ],
+  "person": [
+   "Dan Shapiro"
+  ],
+  "keyword": [
+   "search smuggling",
+   "AI 代理",
+   "搜尋偏誤"
+  ]
+ },
+ "summary_html": "作者 Dan Shapiro 在部落格寫道，他問 ChatGPT 西雅圖地區心理治療師時薪的第 95 百分位數，得到 250 美元的答案，覺得不合理。追問後他發現，GPT Astra 6.2、Gemini Carbon 與 Claude Fable 5.2 實際輸入搜尋框的，是先猜一個答案再去找支持該答案的網站，他稱之為「搜尋走私」（search smuggling）：搜尋引擎擅長找出符合條件的頁面，卻無法告訴你 250 美元算低、平均或高，因此以猜測值當關鍵字會讓高端樣本「看不見」。為檢驗普遍程度，作者用編碼代理對 11 款模型（Codex、Claude Code、Google Antigravity 三組）各跑同一提示 25 次、四種思考等級，逐一檢查原始搜尋查詢。這篇文章在 Hacker News 獲得 714 分。",
+ "dive_html": "這類偏誤的風險在於輸出看起來有來源背書，使用者很難察覺數字其實是模型先猜的；遇到需要統計分布的問題，應要求代理列出搜尋查詢並用原始資料自行計算。文章只摘到實驗設計，各模型的比例與細節要看原文；單一問題與自行設計的實驗，結論的普遍性仍待更多任務驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "time": "2026-12-12T14:09:21+08:00",
+   "added_at": "2026-12-13T12:48:19+08:00",
+   "heat_raw": "714 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50863065",
+   "family": "danshapiro.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 714,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
