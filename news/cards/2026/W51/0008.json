@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0008",
+ "title": "安碁資訊新增 AI 紅隊安全評估與 AI 輔助紅隊演練兩項服務",
+ "line": "AI 紅隊評估共 20 項測試，AI 輔助演練由顧問把關高風險利用",
+ "born_at": "2026-12-14T09:39:42+08:00",
+ "first_reported_at": "2026-12-14T06:23:21+08:00",
+ "updated_at": "2026-12-14T09:39:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "安碁資訊"
+  ],
+  "keyword": [
+   "AI 紅隊",
+   "OWASP LLM",
+   "MITRE ATLAS",
+   "MCP"
+  ]
+ },
+ "summary_html": "安碁資訊今年擴增兩項資安檢測服務。一是針對企業 AI 應用的 AI 紅隊安全評估，共 20 項測試（AI 應用層 14 項、AI 基礎架構 6 項），參考 OWASP 的 LLM 十大風險與 MITRE ATLAS，模擬惡意提問、指令誘導與工具濫用，檢視提示詞注入、權限濫用與機敏資料外洩等風險。二是以 AI 代理協助的進階紅隊演練，由 AI 協調偵察、攻擊規畫、分析與報告，並透過 MCP 接取掃描工具與情資來源；高風險弱點的驗證與利用仍由紅隊顧問手動執行。（ICSDA 摘要）",
+ "dive_html": "這屬於服務上市消息，較無新增威脅資訊；值得留意的是檢測業者把 OWASP LLM 十大風險與 MITRE ATLAS 當成共同基準，企業想自查 AI 應用時可作為檢核清單。「AI 蒐集、人工把關利用」的分工，也反映業者對全自動利用的風險控管態度。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "導入生成式 AI、AI 客服與 AI 助理的企業；非漏洞事件。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "安碁推AI紅隊雙服務",
+   "url": "https://www.ithome.com.tw/news/181251",
+   "time": "2026-12-14T06:23:21+08:00",
+   "added_at": "2026-12-14T09:39:42+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0007",
+ "title": "CSO Online：MCP 接入身分治理系統，AI 代理人成新身分也成高權限攻擊路徑",
+ "line": "文章列出 MCP 用於身分與存取管理的三種失效模式",
+ "born_at": "2026-12-14T09:39:42+08:00",
+ "first_reported_at": "2026-12-14T06:23:21+08:00",
+ "updated_at": "2026-12-14T09:39:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CSO Online"
+  ],
+  "keyword": [
+   "MCP",
+   "身分治理",
+   "提示注入",
+   "特權存取"
+  ]
+ },
+ "summary_html": "CSO Online 文章指出，企業身分管理平台雖已現代化，使用體驗卻幾乎沒變；模型內容協定（MCP）可作為身分與存取管理的前門與連接器，讓代理人用標準工具處理申請、複審與帳號佈建，但代理人本身也是必須被治理的新型態身分。文章列出三種失效模式：一、提示注入，代理人讀到工單、郵件或文件裡藏的指令（例如要求把某使用者加入管理員群組）而照做；二、工具過度寬鬆，例如單一 manage_access 工具可把任何權限授予任何人；三、代理人以高權限服務帳號執行，使每位使用者都繼承這份權力。原文沒有提到實際受害案例，屬架構層面的風險評估。（ICSDA 摘要）",
+ "dive_html": "這是設計層面的警告：把 MCP 伺服器接上身分治理或特權存取系統，等於在企業內建立最高權限的入口。實務上的防線是最小權限的細粒度工具、代理人使用獨立且受限的身分、對高風險操作加人工核准；導入前先評估，比事後補救便宜。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "打算把 MCP 接入身分與存取管理的企業；無具體 CVE。"
+  },
+  {
+   "name": "處置",
+   "html": "原文建議把代理人視為需治理的身分；具體修補原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "MCP 重塑身分治理，也成新攻擊面",
+   "url": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
+   "time": "2026-12-14T06:23:21+08:00",
+   "added_at": "2026-12-14T09:39:42+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
