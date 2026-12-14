@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0119",
+ "title": "Mailbird Next 官方安裝檔與內建更新遭植入惡意程式，4.38.2 版 64 位元 Windows 受影響",
+ "line": "同版號的正版與被竄改封包並存，更新到 4.39.1 才能偵測並移除",
+ "born_at": "2026-12-14T20:44:13+08:00",
+ "first_reported_at": "2026-12-14T18:59:08+08:00",
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mailbird"
+  ],
+  "person": [
+   "Michael Bodekaer"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "Mailbird Next",
+   "4.38.2"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，Mailbird 在週末表示，重新打造的 Mailbird Next 部分官方 Windows 安裝檔與內建更新被改動並含有惡意程式，讓潛在攻擊者能進入受影響電腦，公司無法確認是否有人實際利用。正版與被竄改的封裝版本號相同，所以僅看 4.38.2 無法判斷是否感染。公司說有限數量的使用者受影響且都已通知，並逆向分析了惡意程式，稱它是「廣泛存取型」、不特別針對 Mailbird 的郵件或資料。4.39.1 於週末發布，更新說明列為重要安全更新。以上細節來自以執行長 Michael Bodekaer 名義發布的安全公告；公司未提到舊版 Mailbird 客戶端。",
+ "dive_html": "正版與惡意封包共用版號，等於讓一般使用者無法自查，只能靠新版的偵測機制；這是供應鏈攻擊的典型難點。目前缺少竄改方式、持續時間與受影響人數，使用 4.38.2 的人保守起見應直接升級並檢查帳號憑證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Mailbird Next 4.38.2（11 月 19 日發布）的部分 64 位元 Windows 官方安裝檔與內建更新；Mac 與行動版不受影響；公司未提供受影響人數，也未說明竄改起訖時間。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 4.39.1（含）以上：更新會偵測惡意程式、顯示資安警示並移除；更新後沒有警示代表沒找到該惡意程式。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "time": "2026-12-14T18:59:08+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "當地媒體報導 2 人死亡，鄰近煤礦與礦業業者協助救援",
  "born_at": "2026-12-14T12:49:35+08:00",
  "first_reported_at": "2026-12-14T10:15:28+08:00",
- "updated_at": "2026-12-14T12:49:35+08:00",
- "version": 1,
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -90,13 +90,46 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 2
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "印度東部煤礦驚爆已知2死　約50人受困搜救困難",
+   "url": "https://www.cna.com.tw/news/aopl/202612140168.aspx",
+   "time": "2026-12-14T16:01:46+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "BBC World",
+   "title": "Race to find survivors as dozens feared trapped in India coal mine",
+   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+   "time": "2026-12-14T14:57:45+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-14T20:44:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "中央社引述 India Today 報導，西孟加拉邦阿散索爾的地下煤礦 13 日晚間發生甲烷氣體爆炸，已知至少 2 人死亡，另有約 50 人受困；印度快報引述官員稱，爆炸時現場有 82 名工人，4 人獲救、均有燒燙傷，兩具遺體已運出。國家災害應變部隊、邦災害應變部隊與經營礦場的東方煤田公司組成救援隊，但礦井主通風扇與排氣裝置被炸毀，甲烷濃度超標、機具若產生火花恐再度引爆，救援推進困難。初步調查指甲烷累積到一定濃度後接觸採礦炸藥而引爆，確切原因仍待釐清。邦長艾德希卡里說正設法排出毒氣並指示不得中斷營救。",
+   "update": "印度阿散索爾煤礦爆炸已知 2 死、約 50 人受困，通風設備損毀且甲烷濃度過高使救援受阻",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 4,
+  "outlets": 4,
+  "regions": 4,
+  "media_weight": 9,
   "community": {
    "hn": 0,
    "ptt": 0,

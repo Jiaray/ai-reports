@@ -5,8 +5,8 @@
  "line": "僅修補不夠，若伺服器疑遭入侵須更換 machine key，否則攻擊者可能憑竊得金鑰保有存取",
  "born_at": "2026-12-12T20:45:34+08:00",
  "first_reported_at": "2026-12-12T18:10:06+08:00",
- "updated_at": "2026-12-12T20:45:34+08:00",
- "version": 1,
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -67,13 +67,46 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "Help Net Security",
+   "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+   "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+   "time": "2026-12-14T20:18:45+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "一個微軟漏洞讓NASA也失守！2名駭客用AI入侵美國約80個政府機關",
+   "url": "https://news.cnyes.com/news/id/6693083",
+   "time": "2026-12-14T19:19:22+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-14T20:44:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "路透 12 月 14 日報導，兩名駭客利用 NemesIIS 並借助 AI 入侵約 80 個美國聯邦、州與地方政府機關，受害者包括 NASA、能源部、專利商標局、橡樹嶺國家實驗室、內華達國家安全試驗場與聯邦法院；駭客自己的紀錄顯示已竊取 NASA 登入憑證與電子郵件信箱檔案，整體損害仍待釐清。事件曝光是因為兩人意外把作業紀錄放上公開網路，SOCRadar、Hudson Rock、Infrawatch 因而追查到，SOCRadar 與 Hudson Rock 估計光這兩人的潛在受害者就逾 300 個；SOCRadar 執行長 Huzeyfe Onal 稱 AI 可讓駭客行動速度最高達過去的 100 倍。肯塔基州政府證實已隔離受影響伺服器，能源部稱正在評估並已採取保護措施，NASA 不評論個案，FBI 拒絕置評。Help Net Security 另引述 Sophos 與 Huntress 確認，已有攻擊者在遭入侵的 IIS 伺服器上部署勒索軟體。",
+   "update": "NemesIIS 遭兩名駭客借 AI 入侵約 80 個美國政府機關，含 NASA 與能源部，Sophos、Huntress 並確認已有勒索軟體部署",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

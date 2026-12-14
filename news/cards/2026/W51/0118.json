@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0118",
+ "title": "勤業眾信證實美國員工薪資資料遭入侵，含社會安全碼與銀行帳號",
+ "line": "Deloitte 通知員工：9 月 21 日有未經授權者存取薪資紀錄，目前未發現資料外流",
+ "born_at": "2026-12-14T20:44:13+08:00",
+ "first_reported_at": "2026-12-14T18:40:07+08:00",
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "Deloitte"
+  ],
+  "person": [
+   "Jonathan Gandal"
+  ],
+  "keyword": [
+   "資料外洩",
+   "薪資資料"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，Deloitte 正通知員工，攻擊者曾在 9 月存取其薪資紀錄與個人資料。公司在通知信中說，9 月 21 日發現當天有未經授權的第三方取得部分人員薪資紀錄的內部資料，已立即阻斷存取並展開調查，同時通報執法機關。外洩資料包含姓名、社會安全碼、出生日期、金融帳號與銀行匯款代碼或公司信用卡號，以及薪酬資訊。Deloitte 表示未發現資料外流到網路或遭濫用，也未將事件歸因給特定組織，截至報導前沒有勒索軟體集團宣稱負責。公司稱事件只影響美國分公司，董事總經理 Jonathan Gandal 對彭博說沒有客戶或客戶系統受影響，事件已通報監管機關與執法單位。",
+ "dive_html": "事件發生在 9 月、12 月才發出通知，延遲約三個月；外洩欄位含社會安全碼與銀行帳號，對員工的身分盜用與詐騙風險高，這比「未發現外流」的說法更關鍵。目前缺少入侵途徑與受影響人數，是判斷規模的主要缺口。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "僅美國分公司的人員薪資紀錄；外洩欄位含姓名、社會安全碼、出生日期、金融帳號與銀行匯款代碼、公司信用卡號（不含到期日與安全碼）及薪酬資訊。Deloitte 全球員工近 50 萬人，原文未說明受影響人數。"
+  },
+  {
+   "name": "處置",
+   "html": "Deloitte 於 9 月 21 日發現並阻斷存取，聘請外部資安專家調查並通知執法單位；12 月 12 日（週五）寄出通知信。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "time": "2026-12-14T18:40:07+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

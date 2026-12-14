@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0120",
+ "title": "Etherscan 證實部分伺服器遭 NemesIIS 與 IIS2Bleed 漏洞入侵",
+ "line": "以太坊區塊鏈瀏覽器 Etherscan 稱已修補並輪換金鑰，影響範圍仍在調查",
+ "born_at": "2026-12-14T20:44:13+08:00",
+ "first_reported_at": "2026-12-14T18:03:00+08:00",
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Etherscan",
+   "微軟"
+  ],
+  "person": [
+   "ZachXBT"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "IIS2Bleed",
+   "CVE-2026-145705"
+  ]
+ },
+ "summary_html": "Etherscan 週一表示，檢視基礎設施後發現部分伺服器遭到 NemesIIS 與 IIS2Bleed 兩個近期揭露漏洞利用，已啟動補救，包含修補、輪換金鑰與憑證及強化防護；事件範圍與潛在影響仍在調查，也沒有說明幕後是誰、有無存取內部資料。區塊鏈調查員 ZachXBT 在 X 上質疑，這是想釣魚使用者的攻擊者，還是想去匿名化使用者鏈上活動的國家級攻擊者。報導並指，NemesIIS 自上週公開後遭到大規模利用，Previdian 的感測器記錄到來自 75 國、3,504 個來源 IP 的逾 26 萬 3,430 次攻擊嘗試，部分攻擊與 Mallox、Sorry 勒索軟體、雲端憑證竊取程式與以 Rust 寫的後門 TdAgent 有關。",
+ "dive_html": "區塊鏈瀏覽器的使用者行為紀錄具高價值，ZachXBT 提的去匿名化假設值得關注，但目前沒有證據，只能當作待查方向。也顯示 NemesIIS 的攻擊面已從政府機關擴及加密產業，仍在跑舊版 IIS 的團隊應優先確認補丁與機器金鑰輪換。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Etherscan 部分伺服器；利用 ASP.NET 的 NemesIIS（CVE-2026-142748，CVSS 9.8，遠端程式碼執行）與 IIS 的 IIS2Bleed（CVE-2026-145705）。是否存取內部資料、幕後是誰，原文皆未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "Etherscan 已套用修補、輪換安全金鑰與憑證並強化基礎設施；呼籲使用者提防釣魚、勿分享私鑰與助記詞。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "time": "2026-12-14T18:03:00+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

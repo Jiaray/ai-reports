@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0122",
+ "title": "微軟證實 12 月 Windows 11 安全更新可能安裝失敗，出現 0x800f081f 錯誤",
+ "line": "10 月 28 日後曾裝過更新的 24H2 以上裝置，安裝 KB5135566 可能卡在 99% 後失敗",
+ "born_at": "2026-12-14T20:44:13+08:00",
+ "first_reported_at": "2026-12-14T19:46:23+08:00",
+ "updated_at": "2026-12-14T20:44:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "意外事故",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "KB5135566",
+   "0x800f081f",
+   "Windows 11"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，微軟表示正在調查 2026 年 12 月安全更新在部分 Windows 裝置上反覆安裝失敗的問題，影響範圍涵蓋裝了 10 月以來更新的系統。微軟在週五的服務警示中說，這個已知問題出現在 Windows 11 24H2 以後的裝置，更新可能下載成功但安裝失敗，有時在 99% 才出錯，並顯示 0x800f081f；問題可能發生在裝過 10 月 28 日或之後發布的更新（如 KB5127936）的裝置上。報導列出今年多次更新安裝問題：3 月撤下有 0x80073712 錯誤的預覽更新，5 月修正 0x800f0922 錯誤，6 月與 11 月也分別出現其他錯誤碼。",
+ "dive_html": "安全更新裝不上等於漏洞維持開放，尤其在 NemesIIS 等漏洞正被大規模利用的此刻，企業 IT 需要確認受影響機器有沒有替代的緩解措施。今年已是第五次類似問題，顯示更新品質管控的缺口反覆出現，但本則沒有交代受影響比例。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "執行 Windows 11 24H2 以後版本、且曾安裝 2026 年 10 月 28 日（含）之後更新（例：KB5127936）的裝置；12 月累積更新 KB5135566 可能下載成功但安裝失敗，錯誤碼 0x800f081f，有時卡在 99%。"
+  },
+  {
+   "name": "處置",
+   "html": "微軟 12 月 12 日（週五）發出服務警示、正在調查；原文未提供修復版本或緩解辦法。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "time": "2026-12-14T19:46:23+08:00",
+   "added_at": "2026-12-14T20:44:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
