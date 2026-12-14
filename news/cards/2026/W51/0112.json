@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0112",
+ "title": "LingSante-3.1-flash 開放權重醫療模型：560B 參數 MoE，啟用 25B",
+ "line": "論文以三階段訓練與多教師同策略蒸餾，強化醫療推理與臨床決策執行",
+ "born_at": "2026-12-14T16:46:39+08:00",
+ "first_reported_at": "2026-12-14T08:00:00+08:00",
+ "updated_at": "2026-12-14T16:46:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "inclusionAI"
+  ],
+  "keyword": [
+   "LingSante",
+   "MoE",
+   "多教師蒸餾",
+   "醫療推理"
+  ]
+ },
+ "summary_html": "論文提出開放權重的混合專家（MoE）模型 LingSante-3.1-flash，總參數 560B、每個 token 啟用 25B，目標是強化醫療推理與專業判斷，同時保留通用能力。訓練分三階段：預訓練混合醫療與通用語料（含精選的 2.4T token 醫療語料）；中期訓練以診斷路徑、病例報告與工具使用軌跡連結臨床證據、診斷推理與代理互動；後訓練把醫療推理、行為對齊與長程互動轉成可驗證任務。作者再以多教師同策略蒸餾（MOPD）把各專項強化學習的能力整合進單一模型，並提出探索式 MOPD（E-MOPD）保留與教師偏好不同但有效的學生解法。摘要稱模型在醫療與通用領域的複雜推理與代理任務表現強勁，權重已公開於 Hugging Face。",
+ "dive_html": "這篇的重點不在參數規模，而在把「該查什麼、何時行動」納入訓練，讓模型處理會隨證據演進的臨床流程，而非單題問答。MOPD 處理的是多專項強化學習的任務失衡與教師衝突，這個整合手法可能比醫療領域本身更具通用價值。摘要未提供具體基準數字，臨床安全性與實際部署效果仍待獨立評測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "url": "https://huggingface.co/papers/2612.16318",
+   "time": "2026-12-14T08:00:00+08:00",
+   "added_at": "2026-12-14T16:46:39+08:00",
+   "heat_raw": "+85",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

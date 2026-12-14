@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0087",
+ "title": "美國會擬推「一毫秒點名」追蹤 Nvidia 晶片，防堵流向中國",
+ "line": "眾議員福斯特提出以回應延遲判斷晶片位置的構想，國會拚在年底前把相關法案併入國防授權法案",
+ "born_at": "2026-12-14T16:46:39+08:00",
+ "first_reported_at": "2026-12-14T05:55:15+08:00",
+ "updated_at": "2026-12-14T16:46:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 晶片出口管制"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "美國國會",
+   "Nvidia",
+   "阿里巴巴",
+   "百度"
+  ],
+  "person": [
+   "比爾·福斯特",
+   "黃仁勳"
+  ],
+  "keyword": [
+   "晶片安全法案",
+   "出口管制",
+   "Blackwell",
+   "一毫秒測試"
+  ]
+ },
+ "summary_html": "科技新報整理報導指出，美國國會正研擬更嚴格的晶片追蹤機制。眾議員比爾·福斯特（Bill Foster）構想由中央伺服器對 Nvidia 高階 AI 晶片「每日點名」：回應時間在 1 毫秒內，依光速極限可推算晶片距離不超過約 150 公里；若延遲或失聯，可能代表設備已被轉移。這項構想與《晶片安全法案》相呼應，該法案要求商務部導入硬體級追蹤，但條文並未指定採用光速測試；議員正拚在年底休會前，把它與凍結高階晶片出口 18 個月的《AI 監督法案》等一併納入年度國防授權法案。報導引述智庫估計，中國企業約 22% 的 AI 運算能力來自走私晶片。黃仁勳在國會聽證提出對非盟國地區改供完整伺服器系統、保留法律所有權並持續監控位置的模式。另有民間研究者比對開源模型檔案、阿里巴巴開源專案的效能診斷紀錄與百度已刪除的程式碼註解，指出三條獨立線索顯示中國業者已接觸 Blackwell 硬體，但這些資料無法證明晶片所有權或是否透過合法遠端租用取得。",
+ "dive_html": "光速測試便宜、無法偽造，但只能在晶片消失後示警，無法事前攔截；純軟體定位則容易被走私者偽造，兩者互補而非取代。Nvidia 從質疑追蹤可行性轉為歡迎反轉運工具，顯示在國會壓力下，業者已把「可驗證的出貨去向」視為保住中國以外市場的成本。公開數據只能指出痕跡，仍不足以區分走私與合法遠端租用，後續要看法案能否在 NDAA 談判中保留硬體追蹤條款。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+   "url": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+   "time": "2026-12-14T16:30:41+08:00",
+   "added_at": "2026-12-14T16:46:39+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+   "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+   "time": "2026-12-14T05:55:15+08:00",
+   "added_at": "2026-12-14T16:46:39+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50881873",
+   "family": "WSJ",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

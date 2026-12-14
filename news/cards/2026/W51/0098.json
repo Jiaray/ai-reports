@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0098",
+ "title": "Mitel 更新 MiCollab 強化腳本，稱 MiCollab 與 MiVB SVI 漏洞已遭利用但尚無修補",
+ "line": "廠商評估漏洞整體嚴重度為重大，建議對外暴露的系統立即套用緩解措施",
+ "born_at": "2026-12-14T16:46:39+08:00",
+ "first_reported_at": "2026-12-14T15:48:35+08:00",
+ "updated_at": "2026-12-14T16:46:39+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "Mitel",
+   "美國 CISA"
+  ],
+  "keyword": [
+   "MiCollab",
+   "MiVoice Business",
+   "強化腳本",
+   "已遭利用"
+  ]
+ },
+ "summary_html": "Mitel 12 月 10 日釋出更新版 MiCollab 強化腳本，增加相容性，用於降低 MiCollab 與 MiVoice Business Solution Virtual Instance（MiVB SVI）漏洞遭利用的風險。Mitel 在公告中說這些漏洞正被積極利用，要求位於不受信任網路可存取的系統「不得延誤」地套用緩解措施。受影響產品為 MiCollab 10.3（10.3.0.18）及更早版本，以及 MiVB SVI R2.1.0.9 及更早版本。Mitel 沒有公開攻擊細節、幕後攻擊者或規模，但承認整體嚴重度為重大，並稱正在開發安全更新。報導並提到數週前美國 CISA 已把五個 Mitel MiCollab 漏洞列入已知遭利用清單。",
+ "dive_html": "無修補檔、只有緩解腳本，代表在更新釋出前唯一可控的是縮小暴露面：確認 MiCollab 是否對網際網路開放、改走 VPN 或限制來源，並檢視日誌有無異常存取。使用 Mitel 通訊系統的台灣企業或總機服務商應優先盤點。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "MiCollab 10.3（10.3.0.18）及更早、MiVB SVI R2.1.0.9 及更早；CVE 與 CVSS 原文未提供；利用狀態＝已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本尚未釋出；先套用 Mitel 的強化設定與腳本，限制對不受信任網路的暴露"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "time": "2026-12-14T15:48:35+08:00",
+   "added_at": "2026-12-14T16:46:39+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

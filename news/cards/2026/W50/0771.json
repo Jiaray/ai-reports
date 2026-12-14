@@ -5,8 +5,8 @@
  "line": "Unit 42 發現攻擊者濫用虛擬模組注入，Vite 上月已釋出修補",
  "born_at": "2026-12-12T08:53:22+08:00",
  "first_reported_at": "2026-12-12T00:41:37+08:00",
- "updated_at": "2026-12-12T08:53:22+08:00",
- "version": 1,
+ "updated_at": "2026-12-14T16:46:39+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -97,9 +97,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "time": "2026-12-14T15:57:25+08:00",
+   "added_at": "2026-12-14T16:46:39+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-14T16:46:39+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "The Hacker News 12 月 14 日報導，攻擊者利用 Vite 漏洞 CVE-2026-140097（CVSS 9.1）植入新的後門程式，目標是竊取 Anthropic Claude、OpenAI Codex、Google Antigravity 與 Gemini CLI 等 AI 程式設計工具的憑證與權杖。成功利用的前提是 Vite 開發伺服器透過 `--host` 或 `server.host` 設定對網路開放。資安公司 Lupovis 指出，後門在開發者自己的開發伺服器內監聽隱藏路徑 `/_sw_rpc`，會優先取得 Claude Code 登入資訊（含 macOS 鑰匙圈中的副本）、Codex 權杖與 Google OAuth 權杖，並針對 `.env` 檔、AWS、Kubernetes 設定等檔案。",
+   "update": "Vite 漏洞 CVE-2026-140097 遭利用，後門鎖定 Claude Code、Codex 等 AI 工具憑證",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 2,
   "regions": 2,
