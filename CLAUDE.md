@@ -59,9 +59,9 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | `assets/look-standard.css`、`.js` | 外觀「一般」（全站）：樣式；`AIR.look` theme-color（`A.looks()` 看 `A.look` 在不在決定列不列「一般」） |
 | `news/manifest.webmanifest` | 主畫面名稱「AI 頭版」 |
 | `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
-| `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`。trip-materials `--atlas` 把這幾個檔連同全站 CSS、JS 與資料整份內嵌成 Artifact 單頁（看到 `#trip-data` 就不讀 data.json、不放「首頁」） |
+| `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`。搜尋「地區＋時間＋類型」（「新宿 晚餐」）或貼座標（定位鈕代填），座標換成最近的地區；不放地圖、不算距離，卡片只連 Google 地圖 |
 | `travel/assets/search.js` | 搜尋與營時判斷（產生檔：trip-materials `--data` 把技能的 `src/site/atlas/query.ts`、`status.ts` 抹型別接成一段，掛 `AIR.trip`）；改了要換 `?v=` |
-| `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、起點、約四個月的逐日營時） |
+| `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、各國地區中心、8 天的逐日營時） |
 | `travel/focus.json` | 首頁旅遊區的清單 `{"schema": 1, "built_at", "cards": [{"id", "title", "focus_at"}]}`：查證日新到舊、最多 10 筆，`focus_at`＝查證日當地 0 點 |
 
 ## 資料（`news/`）
@@ -106,7 +106,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - `data-read`：有列表列的頁（本日焦點、分類頁、事件串頁）固定設 `scan`（列表列借它的 `.peek`、`.row-title` 樣式），沒有讀法切換；其他頁不設。外觀 `data-look`：藍圖 `blueprint`（預設；防閃腳本不設，新聞各頁的 JS 會設）、地圖 `atlas`、一般 `standard`。配色 `data-theme`：自動（不存）、`light`、`dark`。
 - AI 解讀＝新聞卡的 `dive_html`（模型讀原文後的分析；摘要才是原文事實）：標籤一律寫「AI 解讀」，連結寫「看 AI 解讀」。
 - 列記號：列表列上方小字（與新聞卡頁「分類・事件時間」那一行）最前面的外框文字標籤，一個顏色一個意思——緊急（急迫性高）、遭利用（`exploited`；標了就不另標緊急）紅，重要（事件分量高）深藍，熱門（`heat_rank` ≤ 0.05 或社群熱度 HN ≥ 300 分、PTT ≥ 100 推、V2EX ≥ 50 回覆，門檻在 rows.js `HOT`）橘，切身（讀者關聯高）墨色，形式（論文、開源專案寫「專案」、長文、播客；新聞不標）虛線框灰字；更正也用紅。記號說明＝頁尾前解釋這些記號的一塊。
-- localStorage：`air-theme` 配色、`air-look` 外觀（全站共用）、`air-category-sort` 分類頁的排序（`new` 最新、`imp` 重要；所有分類頁共用，不進網址）、`air-thread-filter` 事件串目錄的分類篩選、`air-travel-recent` 旅遊頁最近搜尋、`air-travel-geo` 旅遊頁定位被拒過。
+- localStorage：`air-theme` 配色、`air-look` 外觀（全站共用）、`air-category-sort` 分類頁的排序（`new` 最新、`imp` 重要；所有分類頁共用，不進網址）、`air-thread-filter` 事件串目錄的分類篩選、`air-travel-recent` 旅遊頁最近搜尋。
 
 ## 前端規則
 

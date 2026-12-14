@@ -1,6 +1,6 @@
-/* 旅遊頁「現在去哪」（travel/）：搜尋列打地名、想找的、條件，列出那一刻開著的素材。
-   搜尋與營時判斷在 search.js（trip-materials 的 src/site/atlas/query.ts、status.ts 抹型別產生，掛 AIR.trip）；
-   資料：頁面自帶 #trip-data（Artifact 單頁）就用它，否則讀同目錄 data.json。
+/* 旅遊頁「現在去哪」（travel/）：搜尋列打地區、時間、想找的（「新宿 晚餐」），或貼座標（「定位」鈕代填），列出那一刻開著的素材。
+   座標只換成最近的地區，不放地圖、不算距離；卡片連 Google 地圖。
+   搜尋與營時判斷在 search.js（trip-materials 的 src/site/atlas/query.ts、status.ts 抹型別產生，掛 AIR.trip）；資料讀同目錄 data.json。
    工具列（首頁｜旅遊｜版面）用 bar.js；樣式在 travel.css（.tv-*，藍圖、地圖、一般三種外觀）。
    網址 #<搜尋字>：開頁即搜尋（首頁旅遊區連 #<索引值>）；之後打字不改網址。 */
 (() => {
@@ -8,9 +8,8 @@
   const A = window.AIR;
   const B = A.bar;
   const T = A.trip;
-  const { clock, distLabel, norm } = T;
+  const { clock, norm } = T;
   const app = document.getElementById('app');
-  const inline = document.getElementById('trip-data');
   const $ = (id) => document.getElementById(id);
 
   function el(tag, attrs, ...kids) {
@@ -29,19 +28,19 @@
   };
   const ico = (k, cls) => { const s = el('span', { class: cls || 'tv-ico' }); s.innerHTML = ICO[k]; return s; };
 
-  // ── 骨架：工具列＋報頭＋搜尋列（黏在工具列下方）＋結果；Artifact 單頁沒有「首頁」（連不回網站） ──
+  // ── 骨架：工具列＋報頭＋搜尋列（黏在工具列下方）＋結果 ──
   const vwBox = B.layoutPanel();
   const toolbar = B.toolbar([
-    inline ? null : B.navLink('首頁', 'home', '../', null),
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('旅遊', 'travel', './', 'page'),
     vwBox,
   ]);
   const q = el('input', {
     id: 'q', type: 'search', enterkeyhint: 'search', autocomplete: 'off', spellcheck: 'false',
-    placeholder: '地名＋想找的：河口湖 美食 開著', 'aria-label': '搜尋：地名、想找的、條件、關鍵字',
+    placeholder: '地區＋想找的：新宿 晚餐', 'aria-label': '搜尋：地區、時間、想找的、條件、關鍵字，或貼座標',
     role: 'combobox', 'aria-expanded': 'false', 'aria-controls': 'sugg', 'aria-autocomplete': 'list',
   });
-  const locBtn = el('button', { class: 'tv-loc', id: 'locate', type: 'button', title: '用我現在的位置搜尋', 'aria-label': '用我現在的位置搜尋' }, ico('locate'), el('span', { class: 'tv-loc-t' }, '定位'));
+  const locBtn = el('button', { class: 'tv-loc', id: 'locate', type: 'button', title: '用我現在的位置找最近的地區', 'aria-label': '用我現在的位置找最近的地區' }, ico('locate'), el('span', { class: 'tv-loc-t' }, '定位'));
   const clearBtn = el('button', { class: 'tv-clear', id: 'clear', type: 'button', 'aria-label': '清空', hidden: true }, ico('close'));
   app.replaceChildren(
     toolbar,
@@ -61,17 +60,16 @@
   );
 
   // ── 資料 ──
-  const ready = inline ? Promise.resolve(JSON.parse(inline.textContent)) : A.getJSON('data.json');
-  ready.then(start, (err) => {
+  A.getJSON('data.json').then(start, (err) => {
     $('res').replaceChildren(el('li', { class: 'load-error', role: 'alert' }, `旅遊資料載入失敗（${err.message}），重新整理再試一次。`));
   });
 
   function start(DATA) {
   const S = T.createSearch(DATA);
   const { places, meta } = DATA;
-  const TYPE_WORD = { origin: '起點', scope: '範圍', when: '時間', kind: '型別', tag: '標籤', cond: '條件', dist: '範圍', word: '關鍵字', id: '索引值', hint: '提示' };
+  const TYPE_WORD = { area: '地區', scope: '範圍', when: '時間', kind: '型別', tag: '標籤', cond: '條件', word: '關鍵字', id: '索引值', hint: '提示' };
   const PAGE = 30;
-  const EXAMPLES = ['河口湖 美食 開著', '在淺草 甜點', '新宿 居酒屋', '富士 ★5', '嘉義市 景點', '台中 美食'];
+  const EXAMPLES = ['新宿 晚餐', '台中 早餐', '河口湖 美食 開著', '淺草 甜點', '富士 ★5', '嘉義市 景點'];
 
   // 最近搜尋存 localStorage（存不了照常用）；開頁不還原上次搜尋，預設不選條件
   const KEY = 'air-travel-recent';
@@ -162,16 +160,12 @@
 
   const opened = new Set();
   const hasCost = (p) => !!p.cost && p.cost !== '未查';
-  const dwellText = (p) => (p.dwell ? `${p.dwell[0] === p.dwell[1] ? p.dwell[0] : `${p.dwell[0]}–${p.dwell[1]}`} 分` : '');
-  /** 一筆＝一列（同新聞列表列）：上方小字（狀態記號　收開時間・型別・地區・星數）、名稱（點開在頁內展開）＋路線、一句話 */
+  /** 一筆＝一列（同新聞列表列）：上方小字（狀態記號　收開時間・型別・地區・星數）、名稱（點開在頁內展開）＋Google 地圖、一句話 */
   function row(j) {
     const p = j.p;
     const st = status(j);
     const qs = encodeURIComponent([p.local || p.name, /^見\s/.test(p.addr) ? '' : p.addr].filter(Boolean).join(' '));
     const search = `https://www.google.com/maps/search/?api=1&query=${qs}`;
-    // 路線只帶目的地：Google 地圖從手機現在位置算；沒座標就開地圖搜尋
-    const route = p.lat === null ? null : `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`;
-    const dwell = dwellText(p);
     const open = opened.has(p.id);
     const tg = el('button', { class: 'tv-tg', type: 'button', 'aria-expanded': String(open), 'aria-controls': `tv-d-${p.id}`, 'data-more': p.id },
       el('span', { class: 'tv-name' }, p.name), p.local && p.local !== p.name ? el('span', { class: 'tv-local' }, p.local) : '', ico('chev', 'tv-ico tv-chev'));
@@ -184,14 +178,12 @@
         p.stars ? el('span', { class: 'tv-stars', 'aria-label': `推薦度 ${p.stars} 星` }, '★'.repeat(p.stars)) : ''),
       el('div', { class: 'tv-title' },
         el('h2', { class: 'tv-h' }, tg),
-        el('a', { class: 'tv-go', href: route || search, target: '_blank', rel: 'noopener noreferrer' }, route ? '路線' : '地圖', ico('ext', 'tv-ico tv-ext'))),
+        el('a', { class: 'tv-go', href: search, target: '_blank', rel: 'noopener noreferrer' }, '地圖', ico('ext', 'tv-ico tv-ext'))),
       p.tldr ? el('p', { class: 'tv-line' }, p.tldr) : '',
       el('dl', { class: 'tv-detail', id: `tv-d-${p.id}`, hidden: !open },
         st.sub ? el('dt', {}, '現在') : '', st.sub ? el('dd', {}, `${st.word}${st.main ? `，${st.main}` : ''}；${st.sub}`) : '',
         el('dt', {}, '開放時間'), el('dd', {}, md(p.hours || '未查')),
-        el('dt', {}, '地址'), el('dd', {}, md(p.addr || '未查'), p.approx ? '（約略位置）' : '', ' ',
-          el('a', { href: search, target: '_blank', rel: 'noopener noreferrer' }, 'Google 地圖', ico('ext', 'tv-ico tv-ext'))),
-        dwell ? el('dt', {}, '停留') : '', dwell ? el('dd', {}, dwell) : '',
+        el('dt', {}, '地址'), el('dd', {}, md(p.addr || '未查')),
         hasCost(p) ? el('dt', {}, '花費') : '', hasCost(p) ? el('dd', {}, md(p.cost)) : '',
         p.book ? el('dt', {}, '訂位') : '', p.book ? el('dd', {}, md(p.book)) : '',
         p.tags.length ? el('dt', {}, '標籤') : '', p.tags.length ? el('dd', {}, p.tags.join('・')) : '',
@@ -199,14 +191,11 @@
         el('dt', {}, '查證'), el('dd', {}, `${p.checked}・${p.id}`)));
   }
 
-  // 捷徑：點了加進搜尋列、再點拿掉；同組（型別、範圍）只留一個
-  const isRange = (x) => x.type === 'dist';
+  // 捷徑：點了加進搜尋列、再點拿掉；同組（型別、★）只留一個
   const QUICK = [
     ...['美食', '景點', '購物', '體驗'].map((k) => ({ label: k, tip: `只看${k}`, match: (x) => x.type === 'kind' && x.label === k, drop: (x) => x.type === 'kind', add: k })),
     { label: '開著', tip: '現在開著的', match: (x) => x.type === 'cond' && x.label === '開著', add: '開著' },
     { label: '★5', tip: '只看推薦度 ★5', match: (x) => x.type === 'cond' && x.label.startsWith('★★★★★'), drop: (x) => x.type === 'cond' && x.label.startsWith('★'), add: '★5' },
-    { label: '1 km', match: (x) => x.type === 'dist' && x.label === '1 km 內', drop: isRange, add: '1km' },
-    { label: '3 km', match: (x) => x.type === 'dist' && x.label === '3 km 內', drop: isRange, add: '3km' },
   ];
   const quickOn = (c, toks) => toks.some(c.match);
   function quickToggle(c, toks) {
@@ -232,10 +221,11 @@
     }
     rows.push(el('div', { class: 'tv-exrow' }, el('span', { class: 'tv-exlab' }, '試試'),
       el('div', { class: 'tv-exs' }, ...EXAMPLES.filter((t) => !shownRecent.includes(t)).map((t) => chip(t, 'tv-ex')))));
-    const gram = [['起點', '河口湖・在淺草・新宿附近・貼座標或地圖網址・「定位」鈕'], ['範圍', '東京・富士・台中・1km・3km'],
-      ['找什麼', '美食・景點・購物・體驗・拉麵・#夜景'], ['條件', '開著・來得及・★5']];
+    const gram = [['地區', '新宿・淺草・河口湖・嘉義市'], ['範圍', '東京・富士・台中（整個圈）'],
+      ['位置', '貼座標「35.690, 139.700」或按「定位」，換成最近的地區'], ['時間', '早餐・晚餐・明天・後天・晚上 8 點'],
+      ['找什麼', '美食・景點・購物・體驗・拉麵・#夜景'], ['條件', '開著・★5']];
     return el('li', { class: 'tv-intro' },
-      el('p', { class: 'tv-lead' }, '地名、想找的、條件，空白隔開打在一起。'),
+      el('p', { class: 'tv-lead' }, '地區、時間、想找的、條件，空白隔開打在一起。'),
       ...rows,
       el('details', { class: 'tv-gram' }, el('summary', {}, '寫法'),
         el('dl', {}, ...gram.flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)]))));
@@ -252,10 +242,10 @@
 
     $('toks').replaceChildren(...tokens.map((t) => {
       const x = el('button', { type: 'button', 'aria-label': `拿掉 ${t.label}` }, ico('close'));
-      x.addEventListener('click', () => { if (t.type === 'origin') setLocMsg(''); setQuery(removeRaw(q.value, t.raw)); });
+      x.addEventListener('click', () => { if (t.type === 'area') setLocMsg(''); setQuery(removeRaw(q.value, t.raw)); });
       return el('span', { class: 'tv-tok', 'data-t': t.type }, el('b', {}, TYPE_WORD[t.type]), t.label, x);
-    }), r && !query.origin && !query.scope && !query.words.length && !query.ids.length && !query.tags.size
-      ? el('span', { class: 'tv-tok', 'data-t': 'hint' }, '還沒有起點：加個地名，或打店名、關鍵字找全庫') : '');
+    }), r && !query.areas.length && !query.scope && !query.words.length && !query.ids.length && !query.tags.size
+      ? el('span', { class: 'tv-tok', 'data-t': 'hint' }, '還沒有地區：加個地名或座標，或打店名、關鍵字找全庫') : '');
 
     $('quick').replaceChildren(...QUICK.map((c) => {
       const b = el('button', { class: 'tv-q', type: 'button', title: c.tip || null, 'aria-pressed': String(quickOn(c, tokens)) }, c.label);
@@ -278,7 +268,7 @@
       return;
     }
 
-    const where = query.origin ? `${query.origin.label}${r.radius === Infinity ? '' : ` ${distLabel(r.radius)} 內`}` : query.scope ? '這一圈' : '全庫';
+    const where = query.areas.length ? query.areas.map((a) => a.region).join('、') : query.scope ? '這一圈' : '全庫';
     const openPill = el('button', { class: 'tv-pill', 'data-st': 'open', type: 'button', 'aria-pressed': String(query.open) }, `營業中 ${r.counts.open}`);
     openPill.addEventListener('click', () => quickToggle(QUICK.find((c) => c.label === '開著'), tokens));
     $('sum').replaceChildren(
@@ -295,11 +285,8 @@
       more.addEventListener('click', () => { shown += PAGE; render(); });
       items.push(el('li', { class: 'tv-pager' }, more));
     }
-    if (r.nearest && r.nearest.length) {
-      items.push(el('li', { class: 'tv-empty' }, `範圍內沒有，下面是全庫最近的 ${r.nearest.length} 筆（最近的在 ${distLabel(r.nearest[0].meters)} 外）`));
-      items.push(...r.nearest.map(row));
-    } else if (!r.shown.length) {
-      items.push(el('li', { class: 'tv-empty' }, r.all.length ? '篩完沒有了：拿掉「開著」，或放大範圍。' : '找不到：換個字，或拿掉一兩個條件。'));
+    if (!r.shown.length) {
+      items.push(el('li', { class: 'tv-empty' }, r.all.length ? '篩完沒有了：拿掉「開著」，或換整個圈（東京、台中）。' : '找不到：換個字，或拿掉一兩個條件。'));
     }
     $('res').replaceChildren(...items);
   }
@@ -349,78 +336,31 @@
   });
   $('clear').addEventListener('click', () => { setLocMsg(''); setQuery('', { keepFocus: true }); });
 
-  // 定位：Claude Artifact 不給定位權限（直接拒、不跳詢問），頁面解不開。
-  // 被拒過就改當「貼位置」：讀剪貼簿的座標或地圖網址；讀不到就聚焦搜尋列、說明去哪複製。
+  // 定位：拿到座標就填進搜尋列（換掉原本的地區、範圍），交給搜尋換成最近的地區；拿不到請使用者自己貼座標
   function setLocMsg(kind, ...nodes) {
     const m = $('locMsg');
     m.className = `tv-msg ${kind}`;
     m.replaceChildren(...nodes);
     m.hidden = !kind;
   }
-  const COPY_WAYS = [
-    ['Google 地圖', 'https://www.google.com/maps', '長按地圖上的空白處（不要按在藍點或店名上），掉下紅色圖釘後，座標在上方搜尋框或下方卡片（往上滑），點一下就複製。'],
-    ['iPhone 指南針 app', null, '最下方就是座標，長按 → 拷貝。'],
-    ['Apple 地圖', 'https://maps.apple.com/', '點藍點 → 分享 → 拷貝。'],
-    ['都不方便', null, '直接打附近的地區名，例如「淺草」「河口湖」。'],
-  ];
-  // 每次產生新節點：同一節點不能放兩處
-  const copyHow = () => el('ul', { class: 'tv-howto' }, ...COPY_WAYS.map(([name, href, how]) => el('li', {},
-    href ? el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, `${name} ↗`) : el('b', {}, name), `：${how}`)));
-    const GEO_KEY = 'air-travel-geo';
-  let geoBlocked = false;
-  try { geoBlocked = localStorage.getItem(GEO_KEY) === '1'; } catch (e) { /* 記不住就每次重試 */ }
-  function setGeoBlocked(v) {
-    geoBlocked = v;
-    try { if (v) localStorage.setItem(GEO_KEY, '1'); else localStorage.removeItem(GEO_KEY); } catch (e) { /* 同上 */ }
-    const label = v ? '把複製的座標或地圖網址貼進來當起點' : '用我現在的位置搜尋';
-    locBtn.querySelector('.tv-loc-t').textContent = v ? '貼位置' : '定位';
-    locBtn.title = label;
-    locBtn.setAttribute('aria-label', label);
-  }
-  setGeoBlocked(geoBlocked);
-  // 先問瀏覽器：featurePolicy（Chrome）說不准就切貼位置；permissions 為 granted＝換到能定位的地方開
-  if (document.featurePolicy?.allowsFeature && !document.featurePolicy.allowsFeature('geolocation')) setGeoBlocked(true);
-  navigator.permissions?.query({ name: 'geolocation' }).then((st) => { if (st.state === 'granted') setGeoBlocked(false); }).catch(() => {});
-
-  /** 只換起點，其餘條件留著 */
-  function useOrigin(lat, lng) {
+  function useCoords(lat, lng) {
     let v = qi.value;
-    for (const t of S.parse(v).tokens) if (t.type === 'origin' || t.type === 'scope') v = removeRaw(v, t.raw);
-    setQuery(`${lat.toFixed(5)}, ${lng.toFixed(5)} ${v}`);
+    for (const t of S.parse(v).tokens) if (t.type === 'area' || t.type === 'scope') v = removeRaw(v, t.raw);
+    setQuery(`${lat.toFixed(4)}, ${lng.toFixed(4)} ${v}`);
   }
-  function locate() {
+  locBtn.addEventListener('click', () => {
+    if (!navigator.geolocation) { setLocMsg('warn', el('b', {}, '這個瀏覽器不能定位。'), ' 直接貼座標（緯度, 經度），或打地區名。'); return; }
     locBtn.setAttribute('aria-busy', 'true');
     setLocMsg('info', '定位中…');
     navigator.geolocation.getCurrentPosition((pos) => {
       locBtn.removeAttribute('aria-busy');
-      const { latitude, longitude, accuracy } = pos.coords;
-      useOrigin(latitude, longitude);
-      setLocMsg(accuracy > 300 ? 'warn' : 'info', `已用目前位置當起點（誤差約 ${distLabel(accuracy)}${accuracy > 300 ? '，結果可能偏，到戶外或開 Wi-Fi 再按一次' : ''}）`);
+      setLocMsg('');
+      useCoords(pos.coords.latitude, pos.coords.longitude);
     }, (err) => {
       locBtn.removeAttribute('aria-busy');
-      if (err.code === 1) {
-        setGeoBlocked(true);
-        setLocMsg('warn', el('b', {}, '這裡拿不到定位（Claude 的頁面不開放）。'), ' 鈕已改成「貼位置」：先複製你的位置再按它。', copyHow());
-      } else setLocMsg('warn', el('b', {}, err.code === 3 ? '定位逾時。' : '定位失敗。'), ' 再按一次，或複製位置貼進來。', copyHow());
-    }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
-  }
-  function pasteHelp(why) {
-    const retry = el('button', { class: 'tv-link', type: 'button' }, '再試一次定位');
-    retry.addEventListener('click', () => { setGeoBlocked(false); locate(); });
-    setLocMsg('warn', el('b', {}, why), copyHow(), '複製好之後長按搜尋列貼上，或再按「貼位置」。', retry);
-  }
-  locBtn.addEventListener('click', () => {
-    if (!geoBlocked && navigator.geolocation) { locate(); return; }
-    // readText 要在點擊當下呼叫（之前不能 await），否則瀏覽器不當使用者手勢
-    const read = navigator.clipboard?.readText ? navigator.clipboard.readText() : Promise.reject(new Error('no clipboard'));
-    read.then((text) => {
-      const o = S.parse(text || '').query.origin;
-      if (o && !o.place) { useOrigin(o.lat, o.lng); setLocMsg('info', `已用貼上的位置當起點：${o.label}`); }
-      else pasteHelp('剪貼簿裡沒有座標或地圖網址。');
-    }, () => {
-      qi.focus();
-      pasteHelp('這裡讀不到剪貼簿。');
-    });
+      setLocMsg('warn', el('b', {}, err.code === 1 ? '定位被拒。' : err.code === 3 ? '定位逾時。' : '定位失敗。'),
+        err.code === 1 ? ' 到瀏覽器設定允許定位，或直接貼座標（緯度, 經度），或打地區名。' : ' 再按一次，或直接貼座標、打地區名。');
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 60000 });
   });
 
   $('res').addEventListener('click', (e) => {
