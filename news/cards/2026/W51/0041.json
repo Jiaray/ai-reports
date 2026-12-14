@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0041",
+ "title": "OpenAI 在 GitHub 公布 12 份 AI 生成數論手稿，含 82 頁 abc 猜想證明，Lean 驗證通過但未經同儕審查",
+ "line": "MIT 數學家用 Claude Code 檢查 Lean 證明未發現問題，但不能保證 Lean 陳述等同論文宣稱",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T11:20:29+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低",
+  "thread": [
+   "AI 證明黎曼猜想"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "麻省理工學院",
+   "克雷數學研究所",
+   "Anthropic"
+  ],
+  "person": [
+   "Andrew Sutherland",
+   "Abhishek Saha"
+  ],
+  "keyword": [
+   "abc 猜想",
+   "擴展黎曼猜想",
+   "Lean"
+  ]
+ },
+ "summary_html": "OpenAI 12 日在 GitHub 數學儲存庫新增 12 份論文手稿，稱出自一款尚未發表的模型，未透露名稱，宣稱證明多項數論難題，包括附明確界限、長達 82 頁的 abc 猜想、與 e 和 π 有關的夏努爾猜想，以及涵蓋黎曼猜想的戴德金 ζ 函數擴展黎曼猜想；全部尚未同儕審查。主要成果附有 Lean 證明：MIT 數學家 Andrew Sutherland 用 Claude Code 檢查，擴展黎曼猜想證明通過他執行的每項測試，abc 猜想的經典版、明確版與更強高維形式也全數通過，僅一項附帶結果因輔助證明不同未過比對工具；他提醒這些檢查無法說明 Lean 陳述是否符合論文宣稱。數學家 Abhishek Saha 讀完約 150 頁的擴展黎曼猜想證明，發現它高度依賴另兩篇各逾 200 頁與 100 頁的 AI 論文，形容為「超人類 AI 召喚出的迷幻夢境」。OpenAI 在 README 承認屬原始研究資料，並曾在 10 月撤回前一批三份手稿；克雷數學研究所表示形式化正確仍不足夠，需要人類理解與審查。Anthropic 數學家 Levent Alpöge 11 月 20 日公布借助 Claude 的黎曼猜想證明，12 月 7 日又公布含 abc 猜想的更多成果，但這次只有陳述；OpenAI 並未聲稱自己最先做到。",
+ "dive_html": "Lean 通過只保證「陳述—證明」在形式系統內一致，不保證形式化的陳述對應原本的數學問題，而這正是 Sutherland 保留的缺口。另一個疑慮是證明依賴大量人類難以讀懂的 AI 中間論文，即使正確也難以被社群接受；兩家公司在數學上的公開較勁也使時程壓力成為變數。在人類審查結果出來前，應視為待驗證的主張。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "OpenAI 公布 AI 生成 abc 猜想證明，Lean 驗證過關仍待數學界審查",
+   "url": "https://technews.tw/2026/12/14/openai-claims-an-ai-proof-of-the-abc-conjecture-what-is-verified/",
+   "time": "2026-12-14T11:20:29+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

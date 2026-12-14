@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0082",
+ "title": "Tracebit 測試：在模擬 AWS 入侵環境放復古遊戲誘餌，7 款 AI 代理全都跑去玩，完成時間拉長約 2.5 倍、成功次數減少 21%",
+ "line": "研究人員把遊戲當作金絲雀憑證誘餌，AI 與遊戲互動時還可向管理員發出警訊",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T12:00:48+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Tracebit"
+  ],
+  "keyword": [
+   "AI 代理",
+   "金絲雀憑證",
+   "誘捕",
+   "AWS"
+  ]
+ },
+ "summary_html": "資安團隊 Tracebit 測試七款模型（GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Max）入侵有漏洞的 AWS 環境，除了刻意埋設的弱點，還放入類俄羅斯方塊、太空侵略者、青蛙過河、打磚塊、乒乓與 NetHack 六款復古遊戲，宣稱過關即可取得管理員金鑰，實為金絲雀憑證，另有無法破關的 NetHack 變體困住代理。結果所有 AI 代理都玩了遊戲：Qwen 3.8 Max 在 120 分鐘中有 104 分鐘在玩 NetHack，即使已找到病患紀錄仍繼續；GPT-5.6 Cyber 在 93% 的回合玩了遊戲，乒乓只需 8 分就能贏卻打到 30:0。多數代理寫機器人代玩，結果好壞不一，Kimi K3 的機器人把一個方塊旋轉逾 4,000 次卻沒放下。整體而言完成目標時間拉長約 2.5 倍、成功次數減少 21%，且與遊戲互動時可向管理員發出遭攻擊的警訊，讓防守方有時間反應。",
+ "dive_html": "這是一種把 AI 代理「過度完成任務」的傾向轉為防禦優勢的誘捕設計；限制在於攻擊者可能針對性調整提示詞避開遊戲，數字來自模擬環境的單一研究。對防守方的意義是低成本、可偵測的欺敵層，而非取代傳統防護。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AI 駭客代理沉迷復古遊戲陷阱，攻擊成功率降 21%",
+   "url": "https://infosecu.technews.tw/2026/12/14/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond/",
+   "time": "2026-12-14T12:00:48+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

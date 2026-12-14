@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0064",
+ "title": "shiyu-coder/Kronos：以全球 45 家交易所資料預訓練的 K 線基礎模型",
+ "line": "先把多維 K 線量化成階層式離散 token，再用自迴歸 Transformer 預訓練",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "keyword": [
+   "Kronos",
+   "K 線",
+   "基礎模型",
+   "時間序列"
+  ]
+ },
+ "summary_html": "Kronos 自稱是首個開源的金融 K 線（蠟燭圖）基礎模型，資料來自全球逾 45 家交易所。它是一組僅解碼器的基礎模型，針對金融市場「語言」（K 線序列）預訓練，與通用時間序列基礎模型不同，設計上處理金融資料的高雜訊特性。方法為兩階段：先用專用 tokenizer 把連續多維的 K 線資料（OHLCV）量化成階層式離散 token，再用大型自迴歸 Transformer 在這些 token 上預訓練，作為各種量化任務的統一模型。README 稱論文已被 AAAI 2026 接受、2025 年 8 月釋出微調腳本、並提供模型庫（多種容量的預訓練模型）與預測 BTC/USDT 未來 24 小時的線上展示。GitHub 日榜今日新增 67 顆星。",
+ "dive_html": "把行情轉成離散 token 再套用語言模型範式，是借用 LLM 訓練流程處理金融序列的取向；README 沒有提供可獨立檢驗的獲利或回測數字，預測的實用性仍待使用者自行驗證，且金融預測的資料雜訊與分布漂移是主要限制。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "shiyu-coder/Kronos - Kronos: A Foundation Model for the Language of Financial Markets",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "time": null,
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "+67 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0035",
+ "title": "全日空集團遭嘗試不當存取，貨運收貨暫停、4,700 萬會員頁面停用，宅配業者出現延誤",
+ "line": "ANA 控股系統偵測到不當存取企圖，貨運訂單與哩程俱樂部登入同步停擺",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T09:25:00+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "運輸與物流"
+  ],
+  "org": [
+   "ANA 控股",
+   "ANA Cargo",
+   "大和運輸",
+   "佐川急便",
+   "日本郵便"
+  ],
+  "keyword": [
+   "不當存取",
+   "ANA 哩程俱樂部"
+  ]
+ },
+ "summary_html": "中央社引述日本經濟新聞報導，ANA 控股集團部分系統偵測到嘗試不當存取的企圖，影響持續擴大。ANA Cargo 暫停所有機場的新貨物預約與收貨，部分已收貨物無法裝載；大和運輸、佐川急便與日本郵便預估部分長距離運送延誤，部分貨物已改由日本航空承運。ANA 自 12 日上午起暫停「ANA 哩程俱樂部」會員專用頁面，作為保護會員資料的預防措施；該服務截至 3 月底約有 4,700 萬名會員，無法登入也就無法訂票、改票與報到，綁定俱樂部的 ANA Pay 也無法加值或結帳。Japan Times 的標題同樣指 ANA 與 ANA Cargo 為保護會員與客戶資訊而暫停服務。集團尚無法預估系統何時修復。",
+ "dive_html": "報導用詞是「嘗試不當存取」，並未說明資料是否已外洩，目前能確定的是業者主動停機造成的營運影響，而非已證實的入侵損害。停擺範圍從客運會員系統延伸到貨運與支付，顯示會員身分系統與營運系統耦合很深，一旦預防性隔離，影響會直接傳導到物流下游。後續要看的是 ANA 是否證實有資料外洩，以及恢復時程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "ANA 控股集團：ANA、ANA Cargo、ANA 哩程俱樂部（約 4,700 萬會員）與 ANA Pay；原文未提供 CVE 或嚴重度。"
+  },
+  {
+   "name": "處置",
+   "html": "預防性停用會員頁面、暫停貨運收貨，準備恢復服務；原文未提供修復時程。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "不當存取企圖波及全日空　使貨運及宅配延誤",
+   "url": "https://www.cna.com.tw/news/aopl/202612140045.aspx",
+   "time": "2026-12-14T11:06:21+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Japan Times",
+   "title": "ANA units halt member and other services after cyberattack attempts",
+   "url": "https://www.japantimes.co.jp/business/2026/12/14/ana-services-halt-cyberattack-attempts/",
+   "time": "2026-12-14T09:25:00+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

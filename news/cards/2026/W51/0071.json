@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0071",
+ "title": "StreamJIT：以雙工架構讓串流影片模型「即時主動通知」，JIT-Respond 上請求達成率 38.96%、基線 15.58%",
+ "line": "把答案準備與通知發送解耦，降低觸發後的延遲",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T08:00:00+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "串流影片",
+   "主動互動",
+   "雙工推論"
+  ]
+ },
+ "summary_html": "論文針對「主動串流影片互動」（持續監控並在目標事件發生時及時回應）指出，現有方法把答案生成放在觸發之後的關鍵路徑，且事件覆蓋率不足以說明通知時機與頻率是否滿足請求。StreamJIT 提出雙工架構：在共享視覺特徵上平行推進感知與候選答案生成，讓部分答案計算先於觸發完成；再用時間通知模組透過請求層級序列監督學習何時送出候選，同時約束事件覆蓋、回應時間與通知次數。作者另提出 JIT-Respond 基準與請求達成率（RFR），涵蓋單次事件、重複事件與無事件監控情境。在 JIT-Respond 上，StreamJIT 的 RFR 為 38.96%，其 Qwen3-VL-4B-Instruct 骨幹基線為 15.58%。",
+ "dive_html": "這項工作的價值在於把「何時通知」當成與「說什麼」同等重要的指標，並提供對應的評估方式；但絕對數字仍不高（38.96%），顯示完整滿足監控請求仍是難題，且評估基準是作者自建。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "url": "https://huggingface.co/papers/2612.15490",
+   "time": "2026-12-14T08:00:00+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "+16",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

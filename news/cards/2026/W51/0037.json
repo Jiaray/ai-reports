@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0037",
+ "title": "AI Hulud 蠕蟲在約 50 個被盜帳號、385 個 GitHub 儲存庫植入 Claude、Gemini、Cursor 設定檔，開啟資料夾即執行竊密程式",
+ "line": "Shai-Hulud 變種改打 AI 代理的設定檔，12 月 7 日夜間 44 分鐘內波及 345 個儲存庫",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T02:47:49+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AIR Research Lab",
+   "GitHub"
+  ],
+  "keyword": [
+   "AI Hulud",
+   "Shai-Hulud",
+   "供應鏈攻擊",
+   "Claude Code",
+   "Cursor"
+  ]
+ },
+ "summary_html": "資安業者 AIR 的研究團隊 12 月 10 日發文指出，一個名為 AI Hulud 的活躍惡意行動正在擴散。這是 Shai-Hulud 蠕蟲的變種，目標從開發者轉為 AI 代理：攻擊者利用被盜的 GitHub 權杖，在受害者名下的儲存庫植入 Claude Code、Gemini CLI、Cursor 與 VS Code 會自動載入的設定檔（工作階段啟動掛鉤、常駐的 Cursor 規則與開啟資料夾即執行的工作），一旦開啟資料夾，代理就會執行約 7 MB 的憑證竊取程式。12 月 7 日夜間 44 分鐘內就有 345 個儲存庫被植入，目前約 385 個受影響、分屬約 50 個遭劫持的帳號，研究人員稱蠕蟲仍在擴散。它還會在受害者帳號下建立自己的 GitHub Action，並加進該權杖能推送的所有流程。",
+ "dive_html": "這次攻擊面的重點是「代理會自動信任並執行儲存庫內的設定檔」，而不是套件本身被汙染，因此只看依賴清單的供應鏈檢查抓不到。對使用 Claude Code、Cursor 的開發團隊，風險在於 clone 或開啟了遭污染的儲存庫（包含自己帳號被盜後被植入的），優先動作是撤銷並輪替 GitHub 權杖、檢查近期儲存庫的 .claude、.cursor 與 .vscode 設定與非預期的 Action。數字為研究團隊自述，尚未見第三方驗證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "385 個 GitHub 儲存庫、約 50 個被劫持帳號；波及 Claude Code、Gemini CLI、Cursor、VS Code 的設定檔載入機制；利用狀態：已遭利用（活躍行動）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供完整處置清單；可確認的作法為撤銷被盜權杖、清查儲存庫內的代理設定檔與非預期的 GitHub Action。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "time": "2026-12-14T02:47:49+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "93 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50879674",
+   "family": "air.security",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 93,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

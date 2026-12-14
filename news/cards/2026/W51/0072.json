@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0072",
+ "title": "WaveRL：以波形為共同介面的強化學習，把專用 TTS 的表現力蒸餾到大型音訊語言模型",
+ "line": "不需共享語音詞表，在 VStyle 上相對提升 8.4% 與 9.1%",
+ "born_at": "2026-12-14T12:49:35+08:00",
+ "first_reported_at": "2026-12-14T08:00:00+08:00",
+ "updated_at": "2026-12-14T12:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "語音生成",
+   "蒸餾",
+   "GRPO",
+   "音訊語言模型"
+  ]
+ },
+ "summary_html": "論文指出大型音訊語言模型（LALM）在聲音表現力上仍落後專用 TTS，而傳統逐 token 的 on-policy 蒸餾需要師生輸出表示相容，LALM 與 TTS 的語音 tokenizer 與碼本不同使之難以直接對齊。WaveRL 以波形作為共同介面：把學生生成的語音解碼成波形，再由凍結的 TTS 教師編碼，並以教師對候選語音的條件對數似然作為聲學獎勵，結合語意獎勵與語音品質約束，用 GRPO 最佳化學生。在 Fun-Audio-Chat-8B 與 StepAudio2-mini 上，VStyle Overall 分別相對提升 8.4% 與 9.1%，EchoMind VES 分別提升 5.6% 與 4.4%，VoiceBench 結果顯示通用語音理解與互動能力大致保留。",
+ "dive_html": "關鍵新意是用「波形 + 教師似然」取代 token 對齊，讓不同 tokenizer 的模型也能互相蒸餾，降低跨系統遷移門檻。限制是提升幅度為個位數百分比，且依賴教師 TTS 的品質與獎勵設計。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+   "url": "https://huggingface.co/papers/2612.18324",
+   "time": "2026-12-14T08:00:00+08:00",
+   "added_at": "2026-12-14T12:49:35+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
