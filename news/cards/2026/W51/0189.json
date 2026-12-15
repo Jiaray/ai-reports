@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0189",
+ "title": "heygen-com/hyperframes：用 HTML 寫影片、輸出確定性 MP4 的開源 AI 影片編輯框架",
+ "line": "免費 Apache 2.0 框架，可由 CLI、Claude Code、Codex 等代理，或內建 Studio 應用操作",
+ "born_at": "2026-12-15T08:56:28+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-15T08:56:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "HeyGen"
+  ],
+  "keyword": [
+   "HyperFrames",
+   "AI 影片編輯",
+   "HTML 渲染",
+   "Claude Code",
+   "Codex"
+  ]
+ },
+ "summary_html": "HyperFrames 是 HeyGen 的開源 AI 影片編輯器，今日在 GitHub Trending 新增 1,514 顆星，主要語言 TypeScript。README 說明它的核心是免費開源（Apache 2.0）的框架，把 HTML、CSS、JavaScript、媒體與可定位時間軸的動畫轉成確定性（deterministic）的 MP4，不需要 React。使用方式有四種：在瀏覽器使用的 HyperFrames Studio（免費帳號即可，描述影片或丟入自己的素材，由內建代理製作與修改）、可在 Mac、Windows、Linux 安裝的 Studio 應用、用 `npx skills add heygen-com/hyperframes` 把技能加入 Claude Code、Codex、Cursor、Gemini CLI 等代理或手動使用 CLI，以及在 Claude、ChatGPT 或 Grok 聊天中使用（測試版；ChatGPT 限 Business、Enterprise 與 Edu 工作區，Claude 的連接器目錄中已列出）。Studio 有免費方案，新網頁帳號一次最多 20,000 點數；Pro 方案每月 25 美元，增加頂級影片、圖像、語音與音樂模型（HeyGen Video 1、Seedance 2.5、Lyria 3 Pro 等）與每月 25,000 點數。README 列出的用途包括 TikTok 與 Instagram 的品牌 UGC 影片、影片 Podcast 剪輯、產品示範與發布影片、無臉解說影片，以及「重製你喜歡的影片」。",
+ "dive_html": "創新處在於把影片製作改為「可由程式與代理操作的網頁技術棧」：影片就是一個 HTML 專案，修改字幕或剪輯只需改那一段，且輸出可重現，這比以時間軸為主的剪輯軟體更適合由代理自動修改。工程上，「確定性渲染」與「可定位動畫」是重點，使結果可預測，適合納入版本控制與 CI。限制是最頂級模型與點數需要付費的 Studio，開源框架本身的渲染品質與效能，README 沒有提供數字，也沒有說明與 Remotion 等既有方案的差異，要看實際專案評估。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "heygen-com/hyperframes - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "time": null,
+   "added_at": "2026-12-15T08:56:28+08:00",
+   "heat_raw": "+1,514 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

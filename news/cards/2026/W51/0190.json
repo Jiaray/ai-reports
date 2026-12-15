@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0190",
+ "title": "openai/skills：Codex 技能目錄（已標示棄用，改由 OpenAI Plugins 取代）",
+ "line": "README 要求改用 OpenAI Plugins 儲存庫與「Build plugins」指南，技能可做成僅含技能的外掛",
+ "born_at": "2026-12-15T08:56:28+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-15T08:56:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Codex",
+   "Agent Skills",
+   "skill-installer",
+   "外掛"
+  ]
+ },
+ "summary_html": "openai/skills 是 OpenAI 為 Codex 整理與發布技能（Agent Skills）的目錄，主要語言 Python，今日在 GitHub Trending 新增 95 顆星。README 開頭標示「此儲存庫已棄用」，要用最新的 Codex 技能與外掛範例請改看 OpenAI Plugins 儲存庫，要新增自己的技能請依「Build plugins」指南建立僅含技能的外掛。內文說明 Agent Skills 是由指示、腳本與資源組成的資料夾，供 AI 代理發現並用於特定任務，主張「寫一次、到處使用」；Codex 用技能把團隊與個人可重複使用的能力打包。`.system` 內的技能會自動安裝在最新版 Codex，精選或實驗性技能可用 Codex 內的 `$skill-installer` 依名稱安裝（預設 `skills/.curated`，實驗性的要指定資料夾或 GitHub 目錄網址），安裝後須重啟 Codex；各技能的授權放在各自目錄的 LICENSE.txt。",
+ "dive_html": "這個儲存庫上榜的原因不是新功能，而是它被標為棄用後仍有關注，可能是開發者在找 Codex 技能範例；實際應用應改看 OpenAI Plugins 儲存庫，避免採用已過時的安裝流程。對自家要發布技能的團隊來說，訊號是技能分發的主軸正從「技能目錄」轉為「外掛」，具體相容性與遷移方式 README 只指向另一個儲存庫，沒有細節。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "openai/skills - Skills Catalog for Codex",
+   "url": "https://github.com/openai/skills",
+   "time": null,
+   "added_at": "2026-12-15T08:56:28+08:00",
+   "heat_raw": "+95 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
