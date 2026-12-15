@@ -94,6 +94,7 @@
   let vwBox = null;
   let cmBox; // 「分類」下拉：index 到了建一次（undefined＝還沒建）
   const toolbar = () => B.toolbar([
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('新聞首頁', 'front', './', null),
     cmBox,
     B.threadLink(null),

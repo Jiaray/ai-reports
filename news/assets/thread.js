@@ -90,6 +90,7 @@
   let cmBox; // undefined＝還沒建
   let vwBox = null;
   const toolbar = (current) => B.toolbar([
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('新聞首頁', 'front', './', null),
     cmBox,
     B.threadLink(current),

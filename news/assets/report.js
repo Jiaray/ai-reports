@@ -20,6 +20,7 @@
 
   // 工具列（bar.js）：新聞首頁（連本日焦點）　右邊一組：分類｜事件串｜版面
   const editions = () => B.toolbar([
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('新聞首頁', 'front', './', null),
     cmBox,
     B.threadLink(null),

@@ -11,7 +11,9 @@
    "title": "新聞簡報",
    "description": "每天從公開新聞來源彙整的繁體中文新聞卡。",
    "path": "news/",
-   "focus": "news/cards/focus.json"
+   "focus": "news/cards/focus.json",
+   "icon": "front",
+   "cta": "看本日焦點"
   },
   {
    "id": "travel",
@@ -20,7 +22,14 @@
    "path": "travel/",
    "focus": "travel/focus.json",
    "focus_title": "最近查證",
-   "item": "travel/#"
+   "item": "travel/#",
+   "search": {
+    "label": "搜尋旅遊素材：地區、時間、想找的",
+    "placeholder": "地區＋想找的：新宿 晚餐",
+    "target": "travel/#"
+   },
+   "icon": "travel",
+   "cta": "打開旅遊搜尋"
   }
  ]
 }

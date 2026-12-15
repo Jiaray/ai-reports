@@ -37,6 +37,7 @@
   const TITLE = '本日焦點';
   // 工具列：新聞首頁（＝這頁，aria-current=page；按鈕叫新聞首頁、頁名仍是本日焦點，使用者定案）　右邊一組：分類｜事件串｜版面
   const toolbar = () => B.toolbar([
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('新聞首頁', 'front', './', 'page'), cmBox, B.threadLink(null), fpBox,
   ]);
 

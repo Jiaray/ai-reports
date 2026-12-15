@@ -35,6 +35,7 @@
   let cmBox = null;
   let vwBox = null;
   const toolbar = () => B.toolbar([
+    B.navLink('首頁', 'home', '../', null),
     B.navLink('新聞首頁', 'front', './', null),
     cmBox,
     B.threadLink(null),
