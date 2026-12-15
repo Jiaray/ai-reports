@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0211",
+ "title": "Genymobile/scrcpy：免 root、免安裝 App，用電腦鍵盤滑鼠鏡像並操控 Android 裝置的開源工具",
+ "line": "透過 USB 或 TCP/IP 鏡像畫面與音訊，宣稱延遲 35 至 70 毫秒",
+ "born_at": "2026-12-15T12:50:08+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-15T12:50:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Genymobile"
+  ],
+  "keyword": [
+   "scrcpy",
+   "Android",
+   "螢幕鏡像",
+   "USB 偵錯"
+  ]
+ },
+ "summary_html": "scrcpy（發音「screen copy」）是以 C 語言撰寫的開源應用，可經 USB 或 TCP/IP 鏡像 Android 裝置的影片與音訊，並用電腦的鍵盤與滑鼠控制；不需要 root、不需要在裝置上安裝 App，支援 Linux、Windows 與 macOS。README 列出的特色包括輕量、畫面 30 至 120 fps、解析度 1920×1080 以上、延遲 35 至 70 毫秒、約 1 秒顯示第一個畫面、不在裝置上留下任何東西，以及無帳號、無廣告、不需網路。功能含音訊轉送（Android 11 以上）、錄影、關閉裝置螢幕的鏡像、雙向複製貼上、可調畫質、相機鏡像（Android 12 以上）、作為網路攝影機（V4L2，僅 Linux）、模擬實體鍵盤滑鼠（HID）、手把支援與 OTG 模式。使用前提是裝置至少 API 21（Android 5.0），並須啟用 USB 偵錯；部分裝置（尤其小米）需額外開啟「USB 偵錯（安全設定）」才能用鍵鼠控制。官方強調此 GitHub repo 是唯一官方來源，勿從其他網站下載。",
+ "dive_html": "它上榜（今日新增 174 顆星）的原因多半是長期可靠且無依賴的使用體驗：不用裝裝置端 App、延遲低，適合開發者在實機測試、錄製與展示。限制在須開 USB 偵錯，且個別廠牌可能需額外權限；README 提醒勿使用非官方下載。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Genymobile/scrcpy - Display and control your Android device",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "time": null,
+   "added_at": "2026-12-15T12:50:08+08:00",
+   "heat_raw": "+174 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

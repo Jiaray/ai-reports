@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0205",
+ "title": "Counterpoint：中美頂尖 AI 模型差距僅 2 至 4 個月，但中國 AI 晶片仍落後 Nvidia 約兩年",
+ "line": "報告認為中國靠 Nvidia 晶片與集群補足算力，國產晶片受限於先進製造產能",
+ "born_at": "2026-12-15T12:50:08+08:00",
+ "first_reported_at": "2026-12-15T11:30:07+08:00",
+ "updated_at": "2026-12-15T12:50:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN",
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Counterpoint Research",
+   "Nvidia",
+   "中芯國際",
+   "長鑫存儲",
+   "華為"
+  ],
+  "person": [
+   "Brady Wang"
+  ],
+  "keyword": [
+   "出口管制",
+   "開放權重模型",
+   "HBM3"
+  ]
+ },
+ "summary_html": "市場研究機構 Counterpoint Research 最新報告指出，儘管美國多年實施出口管制，中國 AI 大模型與美國頂尖模型的差距已縮小到僅 2 至 4 個月，但中國 AI 晶片整體仍落後 Nvidia 約兩年。Counterpoint 副總監 Brady Wang 表示，模型差距能維持很小，關鍵在中國開發者仍高度依賴 Nvidia 晶片與 CUDA 生態系訓練最先進模型，並透過晶片串聯成集群、改善軟體堆疊、從海外取得記憶體補足算力缺口；國產晶片目前可支援大規模推論，但尖端訓練短期仍離不開 Nvidia。報告認為，最大障礙已從晶片設計轉為先進製造產能：受 EUV 管制影響，中芯國際以 DUV 多重曝光基本量產 7 奈米級晶片，但產能短缺預料持續到 2028 年底；長鑫存儲的 HBM3 仍在試產，落後全球約兩個世代。報告預估，透過軟硬體整合（例如針對華為昇騰優化 DeepSeek 模型）、更大規模集群與較低電力與人力成本，中國有望在 2028 年把推論成本拉近到 Nvidia 水準。另引 OpenRouter 12 月報告，七家中國開發者的模型過去一年處理了開放權重模型 83% 的 token。",
+ "dive_html": "報告把競爭拆成「模型」與「製造」兩層：前者靠演算法與集群快速追趕，後者受設備管制卡在產能，因此政策效果主要體現在規模而非能力上限。對台灣而言，這支持「先進製程與封裝仍是關鍵槓桿」的判斷，但預測 2028 年推論成本拉近屬分析師推估，依賴多項假設。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Anue 鉅亨網",
+   "title": "Counterpoint：中美AI模型差距僅2至4個月　但中國AI晶片仍落後輝達約兩年",
+   "url": "https://news.cnyes.com/news/id/6693674",
+   "time": "2026-12-15T11:30:07+08:00",
+   "added_at": "2026-12-15T12:50:08+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

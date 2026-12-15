@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0238",
+ "title": "OpenOCRv2：不到 5,000 萬參數的開源通用 OCR，在 35 項任務中 29 項進入前三",
+ "line": "以三個異質標註器共識建出 6,000 萬張辨識裁切圖的資料引擎，搭配 9M 偵測器與 22M／37M 辨識器",
+ "born_at": "2026-12-15T12:50:08+08:00",
+ "first_reported_at": "2026-12-15T08:00:00+08:00",
+ "updated_at": "2026-12-15T12:50:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "OpenOCR",
+   "OCR",
+   "文字偵測",
+   "視覺語言模型"
+  ]
+ },
+ "summary_html": "OpenOCRv2 技術報告指出，通用視覺語言模型做 OCR 容易產生幻覺、文字定位不準且難以部署在邊緣裝置，而專用 OCR 系統受模型能力限制。作者結合文字偵測與辨識的改進，以及依異質模型預測建立的大規模自動化資料引擎：對齊三個異質標註器在文字實例層級的預測，選出共識轉錄並保留有效文字區域，把 1,200 萬張以上圖片轉成 6,000 萬以上辨識裁切圖與 800 萬以上偵測圖，加上既有開源資料後共有 900 萬以上偵測圖與 9,000 萬以上辨識裁切圖。模型由 9M 參數的低秩輪廓偵測器，搭配 37M 參數的自迴歸（AR）辨識器或 22M 參數的 CTC 辨識器組成。在與八個專用 OCR 系統與七個視覺語言模型比較的 35 項任務中，AR 流程在專用 OCR 比較裡有 29 項排名前三；每條流程不到 5,000 萬參數，推論速度與領先系統相當。",
+ "dive_html": "其價值在於用共識式標註降低資料成本、以小模型取代大型 VLM 做 OCR，適合需要在邊緣端、低延遲與低幻覺的場景。摘要沒有交代各任務的具體分數與語言覆蓋細節，採用前應對自己的文件類型做評測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+   "url": "https://huggingface.co/papers/2612.19433",
+   "time": "2026-12-15T08:00:00+08:00",
+   "added_at": "2026-12-15T12:50:08+08:00",
+   "heat_raw": "+12",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

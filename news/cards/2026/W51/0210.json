@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0210",
+ "title": "Phaser 4.3.0「Arrakis」釋出：Matter 物理休止門檻、攝影機跟隨 lerp 與 Timeline 完成時機等多項破壞性變更",
+ "line": "本版含 32 項新功能、34 項變更與 175 項修正，既有使用 Matter 或攝影機跟隨的遊戲行為會改變",
+ "born_at": "2026-12-15T12:50:08+08:00",
+ "first_reported_at": "2026-12-11T00:03:13+08:00",
+ "updated_at": "2026-12-15T12:50:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Phaser"
+  ],
+  "keyword": [
+   "Phaser 4.3.0",
+   "Matter Physics",
+   "Camera follow lerp",
+   "Timeline",
+   "TweenChain"
+  ]
+ },
+ "summary_html": "Phaser 4.3.0（代號 Arrakis，12 月 10 日發布）包含 32 項新功能、34 項變更與 175 項錯誤修正；GitHub 發布頁列出破壞性變更與全部修正，其餘見完整 Change Log。破壞性變更包括：一、Matter 物理的休止門檻預設值 `restingThresh` 由 4 改為 2、`restingThreshTangent` 由 6 改為約 2.449（6 的平方根），以符合 Matter；舊值是在 Phaser 升級到 Matter 0.19 之前針對速度平方設定的，升級後改以速度本身比較，造成過多碰撞被視為休止、物體太早停止彈跳；新值下彈性係數 0.9 的球在測試中彈跳 13 次而非 3 次，堆疊物體的沉降也略有不同，需要舊行為可在 `physics.matter` 設定舊值。二、移植 Matter 的複合剛體慣量修正，複合與凹形剛體旋轉更真實、更穩定，`Body.scale` 採相同計算。三、攝影機跟隨（`startFollow`、`setLerp`、`lerp` 屬性）的 lerp 值改為與幀率無關，視為 60 fps 下每幀向目標移動的量並乘上幀間隔；60 fps 遊戲不變，但在高更新率螢幕上調好 lerp 的遊戲，現在追蹤會變慢（Fix #7352）。四、Timeline 現在要等所有事件執行完、且其啟動的 Tween 都結束才會完成或循環，原本在最後一個事件執行時就發出 COMPLETE（無限循環的 Tween 不會被等待；需舊行為可在該事件加 run 回呼，Fix #7159）。五、`TweenChain.remove` 更名為 `TweenChain.removeTween`。",
+ "dive_html": "對 Phaser 4 專案而言，Matter 的休止門檻與攝影機 lerp 是會直接改變手感的變動，升級前應回歸測試彈跳物體與相機追蹤；Timeline 完成時機的調整則可能讓依賴 COMPLETE 事件觸發場景切換的程式延後執行。引擎在 H5 與小遊戲上的升級成本主要在這些行為差異，而非 API 破壞。原文摘要未列出完整新功能清單，細節需對照官方 Change Log。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Phaser Releases",
+   "title": "Phaser v4.3.0",
+   "url": "https://github.com/phaserjs/phaser/releases/tag/v4.3.0",
+   "time": "2026-12-11T00:03:13+08:00",
+   "added_at": "2026-12-15T12:50:08+08:00",
+   "heat_raw": "",
+   "family": "Phaser",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

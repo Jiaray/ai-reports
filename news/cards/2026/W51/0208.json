@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0208",
+ "title": "RustCrypto 的 ecdsa 0.17.0 在 P-521 預雜湊簽章中重用 RFC 6979 nonce，可導致私鑰外洩（RUSTSEC-2026-0675）",
+ "line": "預雜湊轉換取錯位元窗口，使僅低 7 位元不同的兩個雜湊共用同一個 nonce",
+ "born_at": "2026-12-15T12:50:08+08:00",
+ "first_reported_at": "2026-12-15T07:01:42+08:00",
+ "updated_at": "2026-12-15T12:50:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "RustSec",
+   "RustCrypto"
+  ],
+  "keyword": [
+   "ecdsa",
+   "P-521",
+   "RFC 6979",
+   "RUSTSEC-2026-0675",
+   "nonce 重用"
+  ]
+ },
+ "summary_html": "RustSec 12 月 14 日發布 RUSTSEC-2026-0675（12 月 9 日通報）。ecdsa 0.17.0 把預雜湊轉成訊息純量 z 時用錯位元窗口：對訂階不是整數位元組的曲線（實務上只有 NIST P-521，階為 521 位元、欄位元素 66 位元組），`bytes2scalar` 保留的是前 66 位元組的低 521 位元；而 FIPS 186-5、SEC1 與 RFC 6979 的 bits2int 要保留最左邊 521 位元。rfc6979 crate 本身實作正確，因此同一次簽章內，nonce k 由最左 521 位元推導，被簽的 z 卻取自低 521 位元，兩者只在第 7 至 520 位元一致。結果是兩個預雜湊若最左 521 位元相同、只差低 7 位元，就會得到同一個 nonce 而簽出不同的 z，符合 nonce 重用特徵，可導致私鑰被推算。CVSS 向量 AV:N/AC:H，機密性與完整性影響均為高。修補版本為 0.17.1。",
+ "dive_html": "影響面窄：只有使用 ecdsa 0.17.0、走 P-521 且以預雜湊簽章的程式才受影響，P-256 與 P-384 不受此錯誤影響。但 nonce 重用一旦發生就足以洩漏私鑰，已簽出的簽章與長期金鑰需視為可能暴露，除了升級，還要評估是否輪替金鑰。原文摘要未交代實際攻擊所需條件的細節，AC:High 反映了攻擊者需讓目標對特定雜湊簽章。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "crates.io 的 ecdsa crate 0.17.0（Unaffected 版本為 &lt;0.17.0-rc.23）；僅影響 NIST P-521 曲線的預雜湊簽章；CVSS 7.4（HIGH）；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 ecdsa 0.17.1 以上"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+   "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+   "time": "2026-12-15T07:01:42+08:00",
+   "added_at": "2026-12-15T12:50:08+08:00",
+   "heat_raw": "3 points",
+   "family": "rustsec.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
