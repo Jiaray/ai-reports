@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0296",
+ "title": "SENS：以「需求驅動合成」讓 Qwen3-4B 自我演化，數學平均提升 24.28 個百分點",
+ "line": "用 KL 散度找出能力缺口、合成針對性題目，九輪自我生成後 AIME2024 由 28.96% 升至 60.42%",
+ "born_at": "2026-12-15T16:50:24+08:00",
+ "first_reported_at": "2026-12-15T08:00:00+08:00",
+ "updated_at": "2026-12-15T16:50:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "自我演化",
+   "同策略蒸餾",
+   "GRPO",
+   "Qwen3-4B",
+   "合成資料"
+  ]
+ },
+ "summary_html": "論文指出，LLM 要持續自我演化，需要不斷產生適合模型當前狀態的訓練資料，而非依賴靜態語料或手動拉高表面複雜度。SENS（Self-Evolution via Needs-Driven Synthesis）以模型強化學習後的副本，用逐 token 的 KL 散度揭露能力缺口，在固定流程內合成針對性題目，再以同策略蒸餾（OPD）與強化學習（RL）迭代。基礎模型先分成學生與教師兩份，在 1,024 題外部數學題上做一次冷啟動 RL，之後完全不用外部題庫、僅靠固定整數直譯器運作；每輪訓練合成器放大師生條件散度，經 OPD 傳遞偏好、結合散度與可驗證準確度優勢重選 RL 題目，再由學生副本跑 GRPO 形成下一輪教師。在 Qwen3-4B 上經九輪自我生成，六項數學基準平均比冷啟動教師高 24.28 個百分點、達 68.05%（AIME2024 由 28.96% 到 60.42%），並可遷移到幾何與連續數學（占 AIME 淨增益的 45.33%）及零樣本程式任務。",
+ "dive_html": "創新點在於用師生機率分佈的差距，而不是人工難度分級，來決定下一輪要合成什麼題目，使資料生成與模型缺口對齊。結果集中在小模型與數學任務；固定整數直譯器的環境讓答案可驗證，這也是它能脫離外部題庫的前提，能否推廣到沒有程式化驗證器的領域仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "url": "https://huggingface.co/papers/2612.20551",
+   "time": "2026-12-15T08:00:00+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "+21",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

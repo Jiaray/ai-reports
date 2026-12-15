@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0263",
+ "title": "Barnes & Noble 通報資料外洩：電商行銷平台 Yotpo 遭駭，客戶姓名與聯絡資料外洩",
+ "line": "美國連鎖書店稱外洩的是評論服務商 Yotpo 的資料，不含付款資訊，並已下架 Barnes & Noble Press 網站",
+ "born_at": "2026-12-15T16:50:24+08:00",
+ "first_reported_at": "2026-12-15T15:29:12+08:00",
+ "updated_at": "2026-12-15T16:50:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Barnes & Noble",
+   "Yotpo"
+  ],
+  "keyword": [
+   "資料外洩",
+   "供應鏈攻擊",
+   "釣魚"
+  ]
+ },
+ "summary_html": "美國書店連鎖 Barnes &amp; Noble 12 月 15 日（週一發出通知）向顧客警告，電商行銷平台 Yotpo 遭駭客入侵，導致其資料外洩。Yotpo 負責 bn.com 與 papersource.com 的評論與評分，該公司僅向其提供名字、姓氏、電子郵件，部分情況下含電話號碼，Barnes &amp; Noble 說付款資料不在其中。通知也警告，外洩的姓名、聯絡方式與訂單細節可能被用於釣魚信件或簡訊，並提醒不要點擊連結或回覆可疑訊息，公司不會要求以郵件或簡訊提供密碼或付款資料。Barnes &amp; Noble 另因這起攻擊下架了 Barnes &amp; Noble Press 網站，客戶暫時無法登入與管理專案。該公司尚未說明受影響人數與入侵方式，也未歸因於特定組織，截至報導時沒有勒索團體或集團宣稱負責。",
+ "dive_html": "這是典型第三方供應鏈外洩：受害資料來自行銷與評論外包商，而非零售商自己的系統。風險集中在針對訂單內容客製化的釣魚攻擊，使用者需提防「提到自己訂單」的訊息。對採用第三方評論、行銷腳本的開發團隊，應盤點供應商取得哪些欄位並做最小化。受影響規模與入侵原因尚未揭露，需待 Yotpo 與公司後續說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Barnes &amp; Noble（含 bn.com、papersource.com）客戶；外洩欄位為名字、姓氏、電子郵件、部分電話；受影響人數原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "公司呼籲勿點擊可疑連結並提防釣魚簡訊與郵件；已下架 Barnes &amp; Noble Press 網站；其餘原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "time": "2026-12-15T15:29:12+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

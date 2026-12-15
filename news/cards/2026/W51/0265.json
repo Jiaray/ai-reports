@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0265",
+ "title": "報告稱從模型權重指紋辨識出 6 家中國實驗室使用 Blackwell，估計中國大陸有 2.7 萬至 4 萬顆",
+ "line": "Will DePue 的「檢查點鑑識」稱騰訊、阿里新模型帶 Blackwell 痕跡，估算方法遭批評",
+ "born_at": "2026-12-15T16:50:24+08:00",
+ "first_reported_at": "2026-12-14T08:00:00+08:00",
+ "updated_at": "2026-12-15T16:50:24+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低",
+  "thread": [
+   "AI 晶片出口管制"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Nvidia",
+   "騰訊",
+   "阿里巴巴",
+   "DeepSeek",
+   "Promontory Labs"
+  ],
+  "person": [
+   "Will DePue",
+   "Andrew Gritsevskiy"
+  ],
+  "keyword": [
+   "Blackwell",
+   "B300",
+   "檢查點鑑識",
+   "出口管制"
+  ]
+ },
+ "summary_html": "Will DePue 於 12 月 12 日發布、14 日更新的「Checkpoint Forensics 2」稱，從已公開的模型權重數值型態，辨識出騰訊 Hy4-flash 與阿里巴巴 Qwen4-35B-A3B 帶有 Nvidia 受出口管制的 Blackwell GPU 指紋，加上 11 月報告中的 DeepSeek、Moonshot AI、MiniMax 與螞蟻集團，共 6 家中國 AI 實驗室。報告引用 Andrew Gritsevskiy 12 月 9 日的研究，指阿里巴巴的「L20D」標示其實是偽裝的 B300；阿里公開的效能日誌中，90 個 GPU 識別碼有 48 個與烏蘭察布（內蒙古）或上海的主機名稱並列，共回收 121 個不同的 Blackwell 識別碼。作者以情境推估，全球中國營運者可取得約 12.6 萬顆資料中心級 Blackwell，其中 2.7 萬至 4 萬顆在大陸；他強調這不是全國普查，也無法證明晶片實際位置與取得方式。據 AINews 整理，投資人 Gavin Baker 認為這僅占約 1,000 萬顆已售 Blackwell 的 0.27%～0.4%，批評者則質疑定位與外推方法。",
+ "dive_html": "報告的證據只能說明「訓練權重時用過哪一代硬體」，作者自己也承認無法證明晶片位置、來源，因此對走私規模的推論仍屬情境假設，不是核實事實。它的意義在於提供了可重複的公開鑑識方法，會被用在華府對 Nvidia 的審查與出口管制討論；爭議則集中在外推方法，Baker 的比例換算顯示數量本身相對全球出貨量並不大。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+   "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+   "time": "2026-12-14T08:00:00+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "unemploymentlabs.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Industry and Policy: Blackwell smuggling dispute",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-49",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

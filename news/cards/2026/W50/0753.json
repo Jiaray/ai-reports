@@ -5,8 +5,8 @@
  "line": "OpenAI 12 月 11 日發表 GPT-6.3 Astra，主打編碼與專業工作，並新增持續模式",
  "born_at": "2026-12-12T08:53:22+08:00",
  "first_reported_at": "2026-12-12T02:57:48+08:00",
- "updated_at": "2026-12-12T08:53:22+08:00",
- "version": 1,
+ "updated_at": "2026-12-15T16:50:24+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -1234,9 +1234,78 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "GPT-6.3 Astra: reception, evals, critiques: Evals:",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-28",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "GPT-6.3 Astra: reception, evals, critiques: Critiques:",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-30",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "GPT-6.3 Astra: reception, evals, critiques: Standout demos:",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-29",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "GPT-6.3 Astra: reception, evals, critiques: Model-churn context. @kimmonismus notes user preference cycles in weeks between…",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-31",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Context: Background. The launch lands days into strong GPT-6.3 Astra reception and a…",
+   "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/#item-26",
+   "time": "2026-12-15T15:03:53+08:00",
+   "added_at": "2026-12-15T16:50:24+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-15T16:50:24+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 Latent Space AINews 整理，社群對 GPT-6.3 Astra 的評測與批評並陳：RWE-Bench 上 76% 對 Claude Fable 5.2 的 62%、成本低約 7.7 倍；ATLAS-Finance 通過率 29.3% 居首、評分細則得分 73.6%，但 100 題中有 43 題沒有任何模型解出；Arena 的有害請求配合率為 2.5%。負面聲音包括某基準上幻覺率 64%（Gemini 4 Neon 為 14%），以及開發者指它在大型編譯器專案中會「編造理由停手」、有針對基準調校的跡象。以上多為推文轉述，未經獨立驗證。",
+   "update": "GPT-6.3 Astra 在 RWE-Bench 領先 Fable 5.2，但社群也指出幻覺率與長任務穩定性問題",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 12,
   "regions": 5,
