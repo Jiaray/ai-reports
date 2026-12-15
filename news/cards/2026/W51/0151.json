@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0151",
+ "title": "Kazu 勒索軟體疑似主嫌在摩洛哥落網，紐西蘭與美國查扣其基礎設施，該集團至少攻擊 42 個組織",
+ "line": "紐西蘭警方與美國國土安全調查局合作，嫌犯將在摩洛哥受審，警方仍在追查其他成員",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-15T04:00:00+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "大洋洲",
+   "北美",
+   "非洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "NZ",
+   "US",
+   "MA"
+  ],
+  "event": [
+   "犯罪執法"
+  ],
+  "org": [
+   "紐西蘭警察",
+   "美國國土安全調查局",
+   "Kazu",
+   "Manage My Health"
+  ],
+  "keyword": [
+   "Kazu",
+   "勒索軟體",
+   "雙重勒索",
+   "SmokeLoader"
+  ]
+ },
+ "summary_html": "紐西蘭警方聯合美國國土安全調查局（HSI）等單位，上週末逮捕一名涉嫌營運 Kazu 勒索軟體集團的摩洛哥籍男子，並查扣一個網域與伺服器。嫌犯未具名，將由摩洛哥法院審理。HSI 說，這些設施被指用於攻擊美國及他國關鍵基礎設施逾一年。Kazu 近一年至少攻擊 42 個組織，贖金要求落在 4 萬至 50 萬美元之間，涵蓋教育、政府與醫療。最受矚目的是 2025 年 12 月對紐西蘭病患資料平台 Manage My Health 的攻擊，影響逾 10 萬名病患，集團聲稱竊得 428,337 個檔案、約 108 GB，索討 6 萬美元。紐西蘭警方表示，警方正在分析扣押的證據以追查其他成員。ICSDA 整理的公開報告指出，該集團的入侵途徑主要為遭竊憑證、暴露的遠端服務與有弱點的網站應用，入侵後用 SmokeLoader 部署勒索軟體，並先外傳資料再加密。",
+ "dive_html": "這個集團靠的是憑證外洩、暴露服務與未修補的網站，沒有用到新漏洞，所以防禦重點很基礎：多因素驗證、對外攻擊面盤點與資料外傳監控。被查的是營運者與部分基礎設施，其他成員仍在追查，且報導沒有提贖金實際付出的情況；在 Akira 等案件陸續被打擊的同一週，這顯示執法機關正集中處理勒索服務鏈，但短期內仍不宜假設風險下降。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "至少 42 個組織受害（教育、政府、醫療）；Manage My Health 約 10 萬人受影響；嚴重度（ICSDA）中危；原文未列 CVE。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供針對性修補；ICSDA 建議啟用多因素驗證、檢查外洩帳密、盤點並修補對外服務、離線備份與監控大量資料外傳。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "time": "2026-12-15T04:00:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Kazu 勒索幫疑似主嫌落網",
+   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "time": "2026-12-15T06:26:45+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

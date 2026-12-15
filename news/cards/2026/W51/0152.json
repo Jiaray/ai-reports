@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0152",
+ "title": "美國醫療影像大廠 RadNet 連續三個月爆資安事件，十二月波及 DeepHealth 雲端環境、干擾臨床作業",
+ "line": "申報文件顯示三起事件入口各不相同，公司尚未確認資料是否遭竊",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-15T06:26:45+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "RadNet",
+   "DeepHealth",
+   "美國證券管理機構"
+  ],
+  "keyword": [
+   "eRAD",
+   "DeepHealth",
+   "醫療影像",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "RadNet 向美國證券管理機構申報，過去三個月每月都發現資安事件。10 月，攻擊者利用旗下 eRAD 醫療影像工作流程軟體舊版本的漏洞，存取一家 DeepHealth 客戶的資料，病患資料可能暴露，但沒有證據顯示其他客戶環境受影響；11 月事件牽涉協助本地部署 eRAD 做資料傳輸的第三方伺服器，病患紀錄可能外洩、臨床流程未受影響，RadNet 已把服務移到另一台伺服器並停用可能暴露的憑證；12 月事件發生在 DeepHealth 雲端環境，事件應變造成部分客戶與影像中心的臨床活動中斷，截至 12 月 11 日仍在恢復服務。RadNet 在美國 11 個州經營逾 400 個診斷影像中心，申報文件未量化受影響病患數，也未點名攻擊者或漏洞編號。公司說觀察到 AI 輔助的入侵嘗試增加，但沒有把這些事件特定歸因於 AI。",
+ "dive_html": "三起事件入口不同（舊版軟體、第三方節點、雲端環境），顯示問題比較像整體資產與供應商管理，而不是單一漏洞。對一般軟體團隊的對照是：還在跑舊版、由第三方代管的資料傳輸節點與憑證輪替，往往最先出事；原文並未說三起為同一攻擊者，也未證實資料被竊，不宜過度推論。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "RadNet（美國 11 州逾 400 個影像中心）與 DeepHealth 客戶；舊版 eRAD 漏洞（原文未列 CVE）、第三方傳輸伺服器、DeepHealth 雲端環境；嚴重度（ICSDA）高危；是否資料遭竊尚未確認。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補版本；公司已移轉受影響服務並停用可能暴露的憑證；ICSDA 建議更新到受支援版本、輪替憑證並演練臨床備援。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "RadNet連三月遭襲影像中心告急",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "time": "2026-12-15T06:26:45+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

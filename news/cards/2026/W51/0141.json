@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0141",
+ "title": "Microsoft 365 再爆服務中斷：西歐 Azure Front Door 路由層出問題，Teams、SharePoint、OneDrive 受影響",
+ "line": "微軟剛解決週末的 Azure 故障，14 日又調查新問題，Outlook 暫未列入受影響名單",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-14T23:21:29+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "Microsoft 365",
+   "Teams",
+   "Azure Front Door",
+   "服務中斷"
+  ]
+ },
+ "summary_html": "微軟 12 月 14 日表示正在調查一起影響多項 Microsoft 365 服務的新中斷，涵蓋 Teams、SharePoint Online、OneDrive for Business、Office for the web、Microsoft 365 管理中心、Defender for Office 365 與 Microsoft Graph，使用者可能在查看檔案、開啟文件、進入聊天或會議時遇到錯誤或延遲。微軟在 X 上說，已確認問題出在「影響西歐的 Azure Front Door 網路路由層」，仍在調查根本原因與緩解方式；多數通報來自歐洲，完整影響範圍仍在調查。Outlook 目前不在受影響名單，與 11 月那次讓電子郵件與 Teams 全球癱瘓逾一天的故障不同。狀態頁指出微軟正嘗試把請求改導至備用基礎設施，部分服務已有恢復。這發生在微軟剛於週一解決週末的 Azure 中斷之後；微軟稱先前那次故障與軟體元件錯誤有關，不是網路攻擊，並未說明兩起事件是否相關。",
+ "dive_html": "兩起事件間隔不到三天，且這次直接點名 Azure Front Door 路由層，顯示 Microsoft 365 對共用網路層的依賴；若兩者同源，影響面會比單一服務故障更大，但微軟尚未證實。對仰賴 Teams、SharePoint 做日常協作的團隊，實務上要確認是否有不依賴單一地區入口的備援溝通管道。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "time": "2026-12-15T01:49:03+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "Azure 刚恢复，微软多个 Microsoft 365 服务又崩了",
+   "url": "https://www.ithome.com/1/041/829.htm",
+   "time": "2026-12-15T07:20:06+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "time": "2026-12-14T23:21:29+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "252 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50891222",
+   "family": "status.cloud.microsoft",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 252,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

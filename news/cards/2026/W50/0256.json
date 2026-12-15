@@ -5,8 +5,8 @@
  "line": "他在 X 上列出 abc、有效 Mordell、Vojta 等成果，但證明部分以佔位符代替",
  "born_at": "2026-12-08T16:47:57+08:00",
  "first_reported_at": "2026-12-08T07:34:06+08:00",
- "updated_at": "2026-12-08T16:47:57+08:00",
- "version": 1,
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -106,13 +106,58 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Nature",
+   "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+   "url": "https://www.nature.com/articles/d41586-026-04079-8",
+   "time": "2026-12-14T00:00:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
+  },
+  {
+   "name": "Nature",
+   "title": "Is mathematics solved? How AI took over a field in four years",
+   "url": "https://www.nature.com/articles/d41586-026-04090-z",
+   "time": "2026-12-14T00:00:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
+  },
+  {
+   "name": "Scientific American",
+   "title": "Anthropic’s game-changing math results verified by independent mathematician",
+   "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+   "time": "2026-12-15T03:20:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-15T08:54:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "《科學人》報導，麻省理工學院數學家蘇瑟蘭（Andrew Sutherland）表示，12 月 12 日 Alpöge 把 12 月 7 日貼文所列 41 項主張的 Lean 證明檔寄給他，他已「驗證全部 41 項」；這與卡上「尚無獨立驗證」的說法不同，已有第三方查核過形式化證明。另一邊，《自然》報導 OpenAI 12 月 12 日也放出一批預印本，宣稱證明 abc 猜想、擴展版黎曼猜想與 Vojta 猜想的強形式，這批結果尚未獨立驗證；伯克利、卡內基美隆等校研究者稱結果之間相互關聯，建立在 OpenAI 先前的計算複雜度成果上，劍橋大學的巴雷托（Kevin Barreto）形容像是「外星天才模型」才會自主追求的路線。《科學人》也指出，這些證明已引發 Anthropic 與 OpenAI 的公開較勁。",
+   "update": "MIT 數學家蘇瑟蘭已驗證 Anthropic 數學家 Alpöge 公布的 41 項數論證明的 Lean 檔",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 549,
    "ptt": 0,

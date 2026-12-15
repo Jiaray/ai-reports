@@ -1,0 +1,124 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0156",
+ "title": "國際調查指美國資安公司 Kryptos Logic 是 Intellexa「Predator」間諜軟體零時差漏洞的主要供應者",
+ "line": "國際特赦組織與 Lighthouse Reports 稱，2021 至 2024 年的 iOS 與 Android 零時差都有其參與",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-14T20:53:18+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "org": [
+   "Kryptos Logic",
+   "Intellexa",
+   "國際特赦組織",
+   "Lighthouse Reports",
+   "美國財政部"
+  ],
+  "keyword": [
+   "Predator",
+   "零時差",
+   "間諜軟體",
+   "制裁"
+  ]
+ },
+ "summary_html": "國際特赦組織資安實驗室與調查媒體 Lighthouse Reports 12 月 14 日發表調查，指美國資安公司 Kryptos Logic 在至少 2021 至 2024 年間，為 Intellexa 的 Predator 間諜軟體提供入侵手機所用的零時差漏洞利用程式。《The Register》形容調查認為它是 iOS 與 Android 零時差的主要提供者之一，「沒有他們，Predator 就沒用」。Kryptos Logic 向調查承認曾與 Intellexa 有業務往來，稱在得知美國財政部制裁後停止合作，但沒有說明是哪一次制裁或何時得知；公司也反駁調查把漏洞、利用程式、駭客工具、惡意軟體與監控技術混為一談，稱自己沒有販售「駭客工具」或惡意程式，並未回應具體發現。調查並未指控 Kryptos Logic 製造或販售間諜軟體。美方對 Intellexa 的行動包括 2023 年 7 月商務部把四家相關公司列入實體清單，及財政部 2024 年 3 月 5 日與 9 月 16 日兩批制裁。",
+ "dive_html": "這則的重點是供應鏈責任：被制裁的間諜軟體廠商，其漏洞來源可能是一家美國公司，涉及出口管制與制裁合規的灰色地帶。Kryptos Logic 的回應只承認往來並爭辯措辭，未處理調查具體內容，後續是否有美國主管機關跟進要看接下來的動作；對一般開發團隊的直接影響有限。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "受影響為 Predator 間諜軟體攻擊的 iOS 與 Android 目標；涉及的具體漏洞、CVE 原文未列；利用狀態：曾遭利用（2021–2024）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修補措施；調查針對供應鏈責任。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "time": "2026-12-14T21:16:33+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+   "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+   "time": "2026-12-15T00:34:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "U.S. cybersecurity company was key zero-day supplier to spyware maker Intellexa",
+   "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/",
+   "time": "2026-12-14T20:53:18+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "21 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50889155",
+   "family": "securitylab.amnesty.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "time": "2026-12-15T01:30:31+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "203 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50893491",
+   "family": "lighthousereports.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 203,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0142",
+ "title": "微軟研究：Claude Opus 5.5 只改 0.04–0.39% 權重就消除 Qwen 模型的拒答行為，但 Fool's Gold 防禦仍有效",
+ "line": "研究讓 AI 代理經 MCP 工具直接編輯權重，改動量比 Heretic 消融少 34 至 223 倍",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-15T01:01:03+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Anthropic",
+   "MIT CSAIL"
+  ],
+  "person": [
+   "Mark Russinovich"
+  ],
+  "keyword": [
+   "拒答消融",
+   "開放權重",
+   "Fool's Gold",
+   "Sparbliterate",
+   "Heretic"
+  ]
+ },
+ "summary_html": "微軟 Azure 研究人員在微軟研究博客發表實驗：給 Claude Opus 5.5 模型權重與幾個 MCP 工具（餵入資料、觀察激活值、編輯權重），沒有梯度或訓練迴圈，它就找到只需改動 0.04–0.39% 的儲存權重即可消除 Qwen3-14B 與 Qwen3.5-27B 的拒答行為；編輯後 HarmBench 拒答率為 0%，MMLU 與 IFEval 變動不超過 0.1 點。對照的自動消融工具 Heretic 在同樣模型上要改 8.8–13.3% 與約 9–15% 的儲存數值，Opus 的改動量少 34 至 223 倍。研究接著測試名為 Fool&#x27;s Gold 的訓練式防禦：該防禦不靠拒答，而是在看似有用的有害回答中埋入致命缺陷；編輯後這類缺陷仍保留在 53–96% 的回答中，未啟用防禦時只有 0–32%。研究團隊把方法包裝成工具列 Sparbliterate，並在另外五個模型上重現，同時說明工作靈感來自 MIT CSAIL 的「權重空間程式設計」：該研究曾讓代理人改動 Qwen3.5-0.8B 的 0.016% 權重，使其 MATH-500 分數由 7.9% 升至 48.1%。作者表示，移除開放權重模型拒答的工具早已公開，這項工作並未引入新風險，而是揭示更小、更有針對性的機制，讓防禦研究跟上。",
+ "dive_html": "這項結果說明依賴拒答訓練的開放權重模型防護很脆弱：代理人能找到比人類設計的消融方法更精細的編輯，且對基準表現幾乎沒有損傷，使這類移除難以靠檢查模型能力來發現。Fool&#x27;s Gold 的意義是把防護從「模型說不」改成「即使被越獄也給出無法使用的答案」，不過這一點只在作者自己的測試上成立，且缺陷是否真能在現實中被使用者辨識、是否會被後續攻擊繞過，文章沒有交代。企業若要發布開放權重模型，防禦設計看來需要假設拒答機制會被移除。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+   "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+   "time": "2026-12-15T01:01:03+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

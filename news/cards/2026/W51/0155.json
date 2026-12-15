@@ -1,0 +1,163 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0155",
+ "title": "NemesIIS 漏洞遭大規模利用，約 80 個美國政府機構被以 AI 駭客工具 Artex 入侵，含 NASA 與能源部",
+ "line": "微軟 12 月 8 日已發布緊急修補，但攻擊在漏洞揭露後數小時內開始，另有勒索軟體集團跟進",
+ "born_at": "2026-12-15T08:54:08+08:00",
+ "first_reported_at": "2026-12-14T22:31:00+08:00",
+ "updated_at": "2026-12-15T08:54:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "NASA",
+   "美國能源部",
+   "美國專利商標局",
+   "SOCRadar",
+   "InfraWatch"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "IIS",
+   "Artex"
+  ]
+ },
+ "summary_html": "安全公司 SOCRadar 與 InfraWatch 偵測到，駭客利用微軟 IIS 的 NemesIIS 漏洞（CVE-2026-142748）與 AI 駭客工具 Artex，入侵至少 80 個政府系統。TechCrunch 指出，該漏洞可讓攻擊者不需帳密就控制伺服器；微軟 12 月 8 日發布緊急修補，但許多網站來不及安裝，攻擊在揭露後數小時內就大規模展開。研究者能掌握受害名單，是因為攻擊者的 Artex 系統暴露在網路上；兩家公司都說攻擊者的筆記以中文書寫，但幕後身分不明。據路透社查閱資料，NASA、國家公園管理局、能源部等網域在內，美國專利局證實遭「非常有限」的入侵，聯邦法院與州、地方機關也受影響；Dawn 引述路透稱含另外近 80 個聯邦、州與地方機關。《The Register》報導，從入侵、植入網頁後門到取得 SYSTEM 層級執行僅需不到 13 小時；另據 Unit 42，已有勒索軟體集團利用同一漏洞，Ars Technica 稱研究人員回報有數百個第三方系統被入侵。",
+ "dive_html": "這件事的風險不只在漏洞本身（免登入遠端執行），而在 AI 工具把「揭露到大規模利用」的時間縮到數小時，修補窗口等於沒有。凡是對外開放 IIS 的台灣團隊（包含代管他人系統的廠商）應先確認修補狀態、再排查網頁後門與異常程序；宏碁資訊遭同一波攻擊的案例（見另一則新聞）說明台灣企業也在受害範圍內。AI 工具暴露在網路上讓研究者得以追出受害名單，這種攻擊者的失誤能否持續出現沒有保證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "IIS（classic ASP.NET）NemesIIS，CVE-2026-142748；已遭利用；約 80 個美國政府系統受害，另有數百個暴露系統；嚴重度原文未提供 CVSS。"
+  },
+  {
+   "name": "處置",
+   "html": "微軟已於 12 月 8 日發布緊急修補程式，尚未更新的 IIS 伺服器應立即修補並檢查是否已遭入侵。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "time": "2026-12-15T06:32:08+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "time": "2026-12-15T00:38:52+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Register",
+   "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+   "time": "2026-12-15T05:15:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "time": "2026-12-14T22:31:00+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Ars Technica",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "time": "2026-12-15T05:38:06+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "15 comments",
+   "family": "Ars Technica",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+   "url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+   "time": "2026-12-15T07:16:26+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Dawn",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "url": "https://www.dawn.com/news/2051228/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+   "time": "2026-12-15T03:09:32+08:00",
+   "added_at": "2026-12-15T08:54:08+08:00",
+   "heat_raw": "",
+   "family": "Dawn",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
