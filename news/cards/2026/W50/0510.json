@@ -5,8 +5,8 @@
  "line": "超市、郵政、銀行與醫療業同週受害，Woolworths 網購數日後仍未恢復",
  "born_at": "2026-12-10T16:45:25+08:00",
  "first_reported_at": "2026-12-10T14:07:25+08:00",
- "updated_at": "2026-12-15T16:50:24+08:00",
- "version": 7,
+ "updated_at": "2026-12-15T20:53:05+08:00",
+ "version": 8,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -442,6 +442,30 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 2
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "time": "2026-12-15T19:14:19+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "NPR News",
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "time": "2026-12-15T17:30:15+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "NPR",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
  "log": [
@@ -492,12 +516,20 @@
    "html": "Woolworths 12 月 15 日表示，網攻已讓生鮮供應出現缺口：肉類、蔬果與牛奶短缺，昆士蘭與阿得雷德門市最嚴重，雪梨與大墨爾本地區也有缺貨，部分門市貨架空蕩、告示牌歸因於「犯罪分子的網路攻擊」；實體門市照常營業，線上購物平台仍無法使用，公司稱是為保護顧客關閉部分系統而導致供貨延遲，並預告未來幾天購物體驗將時好時壞。外電引述公司說法，駭客入侵的資料庫存有約 1,400 萬筆顧客資料，含姓名、地址與出生日期。《衛報》報導，攻擊事件在 Woolworths 揭露 10 多天後仍未停歇，Nib travel、新南威爾斯警方網站、Tafe 與新州法律扶助局是最新通報受害的單位，新州警方正調查法律扶助局事件；澳洲監管機關也呼籲金融業者強化網路防禦。",
    "update": "Woolworths 網攻讓肉類、蔬果與牛奶供應中斷，澳洲攻擊潮波及 Nib travel、新州警方網站與法律扶助局",
    "refocus": false
+  },
+  {
+   "at": "2026-12-15T20:53:05+08:00",
+   "kind": "supplement",
+   "version": 8,
+   "html": "Woolworths 15 日向澳洲證交所（ASX）公告，自 12 月 8 日第二起事件開始，到 13 日止集團銷售額受影響約 1.8 億澳幣，其中澳洲食品業務約 1.4 億澳幣；在電商營運與系統功能恢復前，銷售與獲利預期還會再受影響，完整財務衝擊取決於中斷的時間與範圍。BleepingComputer 指出，Woolworths 兩週前另外揭露一起入侵，攻擊者存取一個最多含 1,400 萬名澳洲客戶資料的資料庫，但財務資訊與登入憑證未受影響；公司稱兩起攻擊沒有影響實體門市營運，並與澳洲信號局、國家網路安全辦公室等單位合作。公司沒有說明何時發現入侵，也沒有說是否收到贖金要求。",
+   "update": "Woolworths 向澳洲證交所公告，第二起網攻使 12 月 8 日至 13 日銷售損失約 1.8 億澳幣，其中澳洲食品約 1.4 億澳幣",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 12,
+  "outlets": 14,
   "regions": 7,
-  "media_weight": 23,
+  "media_weight": 26,
   "community": {
    "hn": 0,
    "ptt": 0,

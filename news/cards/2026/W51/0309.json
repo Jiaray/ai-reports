@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0309",
+ "title": "Guardio 揭露 SoftSeal：攻擊者濫用 Microsoft 365 功能，讓偽造 100 多個品牌的釣魚信通過驗證",
+ "line": "約兩個月的攻擊發出逾 5 萬封信，Guardio 估計約六分之一的前一萬大網域可被同法偽造",
+ "born_at": "2026-12-15T20:53:05+08:00",
+ "first_reported_at": "2026-12-15T20:31:29+08:00",
+ "updated_at": "2026-12-15T20:53:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Guardio Labs",
+   "Microsoft",
+   "Gmail"
+  ],
+  "person": [
+   "Shaked Biner"
+  ],
+  "keyword": [
+   "SoftSeal",
+   "釣魚",
+   "SPF",
+   "ARC",
+   "Microsoft 365"
+  ]
+ },
+ "summary_html": "Guardio Labs 揭露一種名為 SoftSeal 的釣魚手法：約兩個月期間，攻擊者利用標準 Microsoft 365 功能，寄出冒充 100 多個知名品牌且通過郵件驗證的釣魚信，即使這些品牌的郵件驗證設定都正確。攻擊者備有一個惡意設定的免費 Microsoft 365 帳號與一批拋棄式網域；每封信經由內部部署的入站連接器進入，帶有偽造的 Received 標頭，其中的 IP 取自目標品牌 SPF 記錄。Enhanced Filtering for Connectors 信任該標頭並標記 spf=pass，接著 Microsoft 以 ARC 簽章密封了這個偽造的判定，信件經共用的外送 IP 池寄出，Return-Path 仍是品牌網域，因這些外送伺服器被品牌 SPF 授權，Gmail 的檢查同樣通過，信件直接進入收件匣、沒有警告。Guardio 說任何 SPF 記錄包含 spf.protection.outlook.com 的網域都能被這樣偽造，估計約佔全球前 1 萬大網域的六分之一，並計得 101 個品牌、超過 5 萬封此類信件。",
+ "dive_html": "這個案例的問題在於信任鏈：Microsoft 簽了一個攻擊者自己寫的驗證結果，使傳統「SPF/DKIM 通過就可信」的判斷失效。對網域擁有者而言，自己的郵件設定正確並不足以防止被冒名；收信端不能只看驗證通過，仍需內容與行為偵測。處置是否已由 Microsoft 修正，報導節錄沒有交代，需要追蹤官方回應。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Microsoft 365 並在 SPF 納入 spf.protection.outlook.com 的網域（約佔前 1 萬大網域的六分之一）；已遭利用，Guardio 計得 101 個品牌、逾 5 萬封"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing  over 100 brands",
+   "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+   "time": "2026-12-15T20:31:29+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

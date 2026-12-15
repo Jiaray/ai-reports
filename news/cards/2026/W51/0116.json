@@ -5,8 +5,8 @@
  "line": "DeepSeek 把網頁、App 與 API 的 Flash 模型換成新版 1214，主打並行工具調用與電腦操作能力",
  "born_at": "2026-12-14T20:44:13+08:00",
  "first_reported_at": "2026-12-14T19:49:22+08:00",
- "updated_at": "2026-12-14T20:44:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-15T20:53:05+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -182,13 +182,34 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "DeepSeek稱透過輝達晶片更新最先進模型",
+   "url": "https://www.cna.com.tw/news/acn/202612150166.aspx",
+   "time": "2026-12-15T14:57:25+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-15T20:53:05+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "DeepSeek 14 日在官網說明新版 V4.1-Flash-1214 由 Nvidia GPU 與華為昇騰 950DT 聯合訓練，並稱基準測試顯示整體性能可媲美參數規模數倍於它的開源模型，但與海外頂尖模型仍有差距。報導指出，DeepSeek 沒有披露用了哪些 Nvidia 晶片，也沒有說明取得晶片的方式；此前 Nvidia 對中國直接銷售受限，美國檢察官正在追查涉嫌走私的團夥，川普政府也推出措施，限制美國境外資料中心業者向中國 AI 客戶提供 Nvidia 晶片（取得相應許可者除外）。",
+   "update": "DeepSeek 稱新版 V4.1-Flash-1214 由 Nvidia 與華為晶片聯合訓練，但沒有說明用了哪些 Nvidia 晶片、如何取得",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 3,
-  "regions": 1,
-  "media_weight": 3,
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 6,
   "community": {
    "hn": 1834,
    "ptt": 0,

@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0306",
+ "title": "Microsoft 為 Windows 開機失敗再發緊急熱修補：12 月熱修補更新導致部分企業裝置出現 0xC0000428",
+ "line": "受影響的是已啟用熱修補的 Windows Server 2025 與 Windows 11 24H2 以後版本",
+ "born_at": "2026-12-15T20:53:05+08:00",
+ "first_reported_at": "2026-12-15T16:47:51+08:00",
+ "updated_at": "2026-12-15T20:53:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft"
+  ],
+  "keyword": [
+   "熱修補",
+   "0xC0000428",
+   "KB5144098",
+   "KB5143994"
+  ]
+ },
+ "summary_html": "Microsoft 週一在訊息中心說明，安裝 2026 年 12 月 Windows 熱修補更新（KB5135659、KB5143587 或 KB5143900）的少數企業裝置重新開機後無法啟動，顯示錯誤 0xC0000428，原因是開機時 Windows 無法驗證部分已熱修補驅動程式的簽章。問題只影響已加入熱修補、執行 Windows Server 2025 或 Windows 11 24H2 以後版本的企業系統；Microsoft 稱只在自家環境內的少數企業裝置觀察到，沒有外部回報。公司正對已加入熱修補的企業裝置自動安裝帶外熱修補：Windows 11 26H2、25H2、24H2 為 KB5144098，Windows Server 2025 為 KB5143994，The Register 指出修補不需重新啟動。報導並提到，11 月的安全熱修補更新（KB5131077）曾導致 Windows Server 2025 當機，Microsoft 當時也推出過緊急熱修補。",
+ "dive_html": "這是熱修補機制一個月內第二次需要緊急補救，對靠熱修補避免停機的團隊而言，「修補本身造成無法開機」是最不能接受的風險。好消息是目前只在 Microsoft 內部環境觀察到，且修補自動推送、不需重開；有納入熱修補的伺服器管理者仍應確認修補已套用，並在大量部署前保留一批裝置觀察。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "已啟用熱修補的企業版 Windows Server 2025、Windows 11 24H2 及以後版本；非漏洞，屬更新造成的啟動失敗，利用狀態未說明"
+  },
+  {
+   "name": "處置",
+   "html": "Microsoft 自動推送帶外熱修補 KB5144098（Windows 11 26H2、25H2、24H2）與 KB5143994（Windows Server 2025）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "time": "2026-12-15T16:47:51+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Microsoft hotpatches a hotpatch again",
+   "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+   "time": "2026-12-15T20:02:00+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0307",
+ "title": "ESET 揭露自我傳播蠕蟲 NemesIIS Autohunt：自動掃描並攻擊未修補的 IIS／ASP.NET 伺服器",
+ "line": "蠕蟲利用 CVSS 9.8 的 CVE-2026-142748，Microsoft 已在 12 月 8 日修補",
+ "born_at": "2026-12-15T20:53:05+08:00",
+ "first_reported_at": "2026-12-15T16:55:30+08:00",
+ "updated_at": "2026-12-15T20:53:05+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN",
+   "RU",
+   "GB",
+   "KR"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ESET",
+   "Microsoft",
+   "AhnLab",
+   "Blackfish Security"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "IIS",
+   "ASP.NET",
+   "蠕蟲"
+  ]
+ },
+ "summary_html": "ESET 週一揭露一隻名為 NemesIIS Autohunt 的自我傳播蠕蟲，專門發現、攻擊並回報連網的 Microsoft IIS／ASP.NET 伺服器，利用的是 .NET Framework 的 NemesIIS 漏洞（CVE-2026-142748，CVSS 9.8，免登入遠端程式碼執行），Microsoft 已於 12 月 8 日修補。蠕蟲支援攻擊者指定目標，也能自動選擇受害者：約 70% 機率從 34 個偏好國家挑選（含美國、中國、俄羅斯、英國、法國、德國、日本等），完整目標集合涵蓋 74 國；它向 Ipdeny 服務取得各國 IP 區段，隨機選一個 /16 網段，以 512 個並行執行緒掃描 80 與 443 埠，辨識主機後嘗試利用並投放載入程式，再向 C2 回報。ESET 沒有說明下一階段惡意程式的功能；因進度訊息使用簡體中文，推測操作者來自中國。AhnLab 研究員 14 日在南韓發現使用不同載荷網址的另一個變種。Solidot 轉述的報導指出，受影響的美國政府單位包括 NASA、能源部、專利局與國家公園管理局等。漏洞公開數小時內即有攻擊者用來部署 Web shell、挖礦程式與勒索軟體，並竊取 ASP.NET 機器金鑰。",
+ "dive_html": "蠕蟲讓這個漏洞的利用從人工變成全網自動掃描，未修補的對外 IIS 伺服器風險由「可能被打」變成「很快會被打」。台灣使用 IIS 與 ASP.NET 的遊戲後台與官網團隊應優先確認補丁，並視同已可能被入侵：檢查 Web shell、異常排程與機器金鑰輪替，因為攻擊者已會竊取金鑰以維持存取。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "未修補的 IIS／ASP.NET 伺服器（.NET Framework），CVE-2026-142748（NemesIIS），CVSS 9.8；已遭利用，並出現自動化蠕蟲"
+  },
+  {
+   "name": "處置",
+   "html": "安裝 Microsoft 12 月 8 日釋出的修補；Solidot 引述建議管理員確認所有補丁已安裝並檢查日誌"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "time": "2026-12-15T16:55:30+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "time": "2026-12-15T17:27:30+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Solidot",
+   "title": "针对微软 IIS 漏洞的攻击在扩大",
+   "url": "https://www.solidot.org/story?sid=86170",
+   "time": "2026-12-15T17:02:26+08:00",
+   "added_at": "2026-12-15T20:53:05+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
