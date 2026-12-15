@@ -252,12 +252,11 @@
   ];
   const MARK = new Map(MARKS.map((m) => [m[0], m]));
   const markEl = (k, title, text) => h('span', { class: `rw-mk ${MARK.get(k)[1]}`, title: title || null }, [text || MARK.get(k)[2]]);
-  // c 的記號節點（照固定順序）；omit：不標的鍵（本日焦點前幾張都是分量高時不標 'imp'）
-  function marks(c, omit) {
+  // c 的記號節點（照固定順序）
+  function marks(c) {
     if (!c || typeof c !== 'object') return [];
-    const skip = new Set([].concat(omit || []));
     const out = [];
-    const add = (k, yes, title, text) => { if (yes && !skip.has(k)) out.push(markEl(k, title, text)); };
+    const add = (k, yes, title, text) => { if (yes) out.push(markEl(k, title, text)); };
     const exp = c.exploited === true;
     add('exp', exp, '漏洞已遭實際攻擊利用');
     add('urg', !exp && c.urgency === '高', '急迫性高：要馬上動作');
@@ -302,7 +301,6 @@
   //   page：這頁本身的分類代號（字串或陣列）：上方小字、最後一列都不列（本日焦點不給，全部都列）
   //   time：上方小字的時間節點（用 time() 做）；cats:false＝上方小字不列分類（事件串頁）
   //   extra：上方小字接在家數後的字串（社群頁的平台熱度「85 推」）
-  //   omit：不標的記號鍵（見 marks）
   //   known：頁面上已寫的字（事件串頁的事件串路徑「上層 › 子事件串」），展開後的標籤不重列
   //   tag：外層元素（預設 article；放進 <ol> 時給 li）；id
   // 回傳外層元素（data-id＝編號、data-fq＝分類代號空白分隔，給頁面過濾；data-row＝色線）；編號不對或沒有標題回 null
@@ -311,7 +309,7 @@
   function topLine(c, o, others, tag) {
     const outlets = c.heat && Number.isInteger(c.heat.outlets) && c.heat.outlets > 0 ? c.heat.outlets : 0;
     return h(tag, { class: 'rw-mt' }, [
-      ...marks(c, o.omit),
+      ...marks(c),
       ...(o.cats === false ? [] : others.map((s) => h('span', { class: 'rw-ty' }, [catName(s)]))),
       o.time || null,
       outlets ? h('span', { class: 'rw-n' }, [`${outlets} 家`]) : null,
@@ -423,10 +421,9 @@
   //   cards：false＝只列六個記號（新聞卡頁：更新、更正、網路討論在頁上另有寫法）
   //   line：false＝不寫左緣色線那句（事件串頁、新聞卡頁沒有色線；一般外觀由 look-standard.css 藏）
   //   after：記號後面接什麼（預設「分類、時間、報導家數」）
-  //   front：本日焦點前幾張不標重要時的張數（0＝沒有這句）
   function legend(o = {}) {
     const upd = (fix) => h('span', { class: `rw-up${fix ? ' is-fix' : ''}` }, [h('span', { class: 'rw-up-k' }, [fix ? '更正 HH:MM' : '更新 HH:MM'])]);
-    const items = MARKS.map(([k, , , def]) => [markEl(k), k === 'imp' && o.front ? `${def}本日焦點的前 ${o.front} 張都是，所以不另標。` : def]);
+    const items = MARKS.map(([k, , , def]) => [markEl(k), def]);
     if (o.cards !== false) {
       items.push(
         [upd(false), '之後有補充；灰底那一行是最後一次補充的重點。'],
@@ -446,7 +443,7 @@
 
   // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。cardPath(id)：編號 → 卡檔路徑。
   // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（分類頁 category.js、暫時頁 adhoc.js 同一套）
-  // marks(c, omit)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
+  // marks(c)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
   // setIndex(index)：讀 index.json 的分類（名稱、色線）；catName(id)、catIds(c)、lineOf(c)：分類名、卡的分類代號、色線（watch／other／null）
   A.rows = {
     row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,

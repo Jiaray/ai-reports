@@ -48,14 +48,13 @@
 /* 強制色彩：底色被換掉 → 按下的標籤加外框 */
 @media(forced-colors:active){.fp-chip[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-4px}}
 
-/* ── 本日焦點：一條清單（不按整點分段），條目是 rows.js 的列表列 ── */
+/* ── 本日焦點：報頭與農民曆之下只有各分類，條目是 rows.js 的列表列 ── */
 .fp-focus{margin-top:var(--space-4)}
 .fp-list{margin:0;padding:0;list-style:none}
 
-/* ── 各分類速覽（front.js overview）：前 10 張之後，照三排分塊（上方細線＋較大間距；排名當塊標題），
+/* ── 各分類（front.js overview）：本日焦點唯一的內容（焦點新聞併進所屬分類），照三排分塊（上方細線＋較大間距；排名當塊標題），
    塊內每個分類一段：段標題「分類名 …… 看全部 N 張 ›」整條連分類頁、黏在工具列下方，下接 3 張列表列；每塊最後一行「近 24 小時沒有新卡：…」。
    段標題前的短線用分類所在排的顏色（塊的 data-row）；列表列的色線照各卡的主要主題（rows.css） ── */
-.fp-map{margin-top:48px;padding-top:var(--space-4);border-top:2px solid var(--color-text)}
 .fp-map-h{margin:0;font:700 26px/1.25 var(--font-heading);letter-spacing:.04em;color:var(--color-text)}
 .fp-map-sub{margin:4px 0 0;font:400 13.5px/1.6 var(--font-body);color:var(--color-neutral-600)}
 .fp-row{margin-top:var(--space-8);padding-top:var(--space-2);border-top:1px solid var(--color-neutral-300)}

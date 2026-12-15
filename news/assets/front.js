@@ -1,7 +1,7 @@
-/* 本日焦點（news/，不帶 c；帶 c 的交給 report.js）：讀 cards/focus.json，取看的當下往回 window_hours（24）小時內的前 limit（10）張新聞卡；
-   一張都沒有時列整份的前 limit 張並標最後更新。不按日期翻頁、不按整點分段：一條清單照 focus.json 的順序；
+/* 本日焦點（news/，不帶 c；帶 c 的交給 report.js）：讀 cards/focus.json，看的當下往回 window_hours（24）小時內的新聞卡；
+   一張都沒有時改用整份並標最後更新。不按日期翻頁。內容只有「各分類」：照 index.json 的三排分塊，每個分類最重要的 3 張；
+   焦點（focus.json 順序的前 limit〔10〕張）一定列進它第一個所屬的分類（那個分類可多於 3 張），不另列一條頂部清單（使用者 2026-12-15 定案）。
    條目是 A.rows 的列表列（頁內展開）。不標「新」（依每台裝置的瀏覽紀錄算，碰到用詞規則）。其他網址參數不認，一律顯示本日焦點。
-   前 limit 張之後接「各分類」速覽：照 index.json 的三排分塊，時間窗內每個分類最重要的 3 張（扣掉上面列過的）。
    報頭下有今天的日期與農民曆（A.almanac，almanac.js；lunar.js 開頁就另載，最多等 3 秒，晚到的到了再補上那一塊）。
    頁尾右邊是來源狀態入口（連 sources.html）：focus.json 的 today＋sources-status.json（畫完清單再抓，不擋新聞；抓不到就不放來源那段）。
    依賴 A.bar（bar.js 報頭元件）、A.rows（rows.js 列表列）；A.look、A.almanac 選用（載入失敗就少該功能）。 */
@@ -54,31 +54,29 @@
   }
 
   // ── 本日焦點（cards/focus.json）──
-  // 卡已由 card_index 排好序（事件分量 → 熱度 → 時間）、擋掉標重複與舊新聞（late）；這裡只依看的當下切時間窗，
-  // 一條清單照原順序（不按整點分段：同一個整點的條目會被拆散）
+  // 卡已由 card_index 排好序（事件分量 → 熱度 → 時間）、擋掉標重複與舊新聞（late）；這裡只依看的當下切時間窗
   const FOCUS_PATH = 'cards/focus.json';
   const CARD_RE = /^\d{4}-W\d{2}-\d{4}$/;
   let focus = null; // focus.json
-  let focusKey = ''; // 畫面上的 是否近期｜編號｜各分類挑的卡｜built_at：換了才整頁重畫
+  let focusKey = ''; // 畫面上的 是否近期｜各分類挑的卡｜built_at：換了才整頁重畫
   const num = (v, d) => (typeof v === 'number' && v > 0 ? v : d);
   const focusAt = (c) => Date.parse(c.focus_at || c.born_at);
   const focusCards = () => (focus && Array.isArray(focus.cards) ? focus.cards : []).filter((c) => c && typeof c === 'object'
     && CARD_RE.test(c.id || '') && typeof c.title === 'string' && c.title && !c.dup_of && c.late !== true && !Number.isNaN(focusAt(c)));
   const windowHours = () => num(focus && focus.window_hours, 24);
   const limit = () => Math.floor(num(focus && focus.limit, 10));
-  // → { cards, recent, plan }：時間窗內的前 limit 張；一張都沒有 → 整份的前 limit 張、recent=false、沒有速覽。
-  // plan＝各分類速覽要列的（見 plan()）。比現在晚（裝置時鐘慢）也算在窗內
+  // → { n, recent, plan }：卡池＝時間窗內的卡；一張都沒有 → 整份（最近一批）、recent=false。n＝卡池張數；
+  // plan＝各分類要列的（見 plan()；焦點＝卡池照 focus.json 順序的前 limit 張）。比現在晚（裝置時鐘慢）也算在窗內
   function pickFocus(now) {
     const all = focusCards();
     const inWindow = all.filter((c) => now - focusAt(c) <= windowHours() * 3600000);
-    if (!inWindow.length) return { cards: all.slice(0, limit()), recent: false, plan: null };
-    const cards = inWindow.slice(0, limit());
-    return { cards, recent: true, plan: plan(inWindow, new Set(cards.map((c) => c.id))) };
+    const pool = inWindow.length ? inWindow : all;
+    return { n: pool.length, recent: inWindow.length > 0, plan: plan(pool, new Set(pool.slice(0, limit()).map((c) => c.id))) };
   }
-  // 前 limit 張、各分類挑的卡（與那個分類有沒有卡）換了才整頁重畫；只有「看全部 N 張」的 N 變了就地改（tickFocus），
+  // 各分類挑的卡（與那個分類有沒有卡）換了才整頁重畫；只有「看全部 N 張」的 N 變了就地改（tickFocus），
   // 窗內每滑出一張卡就整頁重畫會讓畫面跳動
   const keyOf = (picked) => [
-    picked.recent, picked.cards.map((c) => c.id).join(),
+    picked.recent, picked.n > 0,
     (picked.plan || []).flatMap((r) => r.secs).map((p) => (p.n ? p.pick.map((c) => c.id).join('+') || '0' : '-')).join('/'),
     (focus && focus.built_at) || '',
   ].join('|');
@@ -175,26 +173,27 @@
     return el;
   };
 
-  // 一張新聞卡＝列表列（rows.js）：本頁不屬於哪個分類，上方小字與展開後的「分類」列全部；每列一樣，沒有頭條樣式。
-  // omit：清單全是事件分量高時不標「重要」（每張都有就沒有區別；記號說明裡註明）
-  const cardRow = (c, now, omit) => R.row(c, { time: agoTime(c, now), tag: 'li', omit });
-
-  // ── 各分類速覽：前 limit 張之後，照 index.json 的三排分塊（排名當塊標題），塊內每個分類最重要的 PER 張 ──
-  // 挑卡＝時間窗內輕量條目 categories 有這個分類的卡，照 rows.js byImportance（事件分量 → 熱度名次 → 時間）。全頁不重複：上面列過的不再列
+  // ── 各分類：照 index.json 的三排分塊（排名當塊標題），塊內每個分類最重要的 PER 張 ──
+  // 挑卡＝卡池裡輕量條目 categories 有這個分類的卡：還沒列過的焦點全收，不滿 PER 張再照 rows.js byImportance
+  // （事件分量 → 熱度名次 → 時間）補；段內照 byImportance 排。全頁不重複：一張卡只列在第一個挑到它的分類
   const PER = 3;
   const has = (c, id) => Boolean(c.categories && typeof c.categories === 'object' && !Array.isArray(c.categories)
     && Object.prototype.hasOwnProperty.call(c.categories, id));
-  // pool：時間窗內的卡；used：上面已列的編號（會加進這裡挑的）→ [{ r: 排, secs: [{ cat, n: 窗內張數, pick: 要列的卡 }] }]；
-  // 沒有分類設定或窗內沒有卡 → null
-  function plan(pool, used) {
+  // pool：卡池；top：焦點的編號 → [{ r: 排, secs: [{ cat, n: 卡池裡這個分類的張數, pick: 要列的卡 }] }]；
+  // 沒有分類設定或卡池是空的 → null
+  function plan(pool, top) {
     const rows = B.rowsOf(index);
     if (!pool.length || !rows.length) return null;
     const imp = R.byImportance();
+    const used = new Set();
     return rows.map((r) => ({
       r,
       secs: r.cats.map((cat) => {
         const all = pool.filter((c) => has(c, cat.id));
-        const pick = all.filter((c) => !used.has(c.id)).sort(imp).slice(0, PER);
+        const left = all.filter((c) => !used.has(c.id));
+        const hot = left.filter((c) => top.has(c.id));
+        const rest = left.filter((c) => !top.has(c.id)).sort(imp).slice(0, Math.max(0, PER - hot.length));
+        const pick = hot.concat(rest).sort(imp);
         pick.forEach((c) => used.add(c.id));
         return { cat, n: all.length, pick };
       }),
@@ -202,8 +201,9 @@
   }
   const seeAll = (n) => `看全部 ${n} 張`;
   const nameOf = (cat) => cat.title || cat.id;
-  function overview(ps, now) {
+  function overview(ps, now, recent) {
     if (!ps) return null;
+    const span = recent ? `近 ${windowHours()} 小時` : '最近一批';
     const block = ({ r, secs }) => {
       const hid = `fp-r-${r.id}`;
       const empty = secs.filter((p) => !p.n);
@@ -218,15 +218,15 @@
             h('h4', { class: 'fp-sec-h', id: sid }, [h('a', { class: 'fp-sec-a', href: `./?c=${encodeURIComponent(cat.id)}` }, [
               h('span', { class: 'fp-sec-t' }, [nameOf(cat)]), h('span', { class: 'fp-sec-n' }, [seeAll(n)]),
             ])]),
-            rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個分類近 ${windowHours()} 小時的卡都在上面。`]),
+            rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個分類${span}的卡都列在前面的分類裡。`]),
           ]);
         }),
-        empty.length ? h('p', { class: 'fp-map-empty' }, [`近 ${windowHours()} 小時沒有新卡：${empty.map((p) => nameOf(p.cat)).join('、')}`]) : null,
+        empty.length ? h('p', { class: 'fp-map-empty' }, [`${span}沒有新卡：${empty.map((p) => nameOf(p.cat)).join('、')}`]) : null,
       ]);
     };
     return h('section', { class: 'fp-map', 'aria-labelledby': 'fp-map-h' }, [
       h('h2', { class: 'fp-map-h', id: 'fp-map-h' }, ['各分類']),
-      h('p', { class: 'fp-map-sub' }, [`近 ${windowHours()} 小時，每個分類最重要的 ${PER} 張；上面列過的不重列。`]),
+      h('p', { class: 'fp-map-sub' }, [`${span}，每個分類最重要的 ${PER} 張；焦點新聞全收（可多於 ${PER} 張），同一張只列一次。`]),
       ...ps.map(block),
     ]);
   }
@@ -242,7 +242,7 @@
   function renderFocus() {
     const now = Date.now();
     const picked = pickFocus(now);
-    const { cards, recent } = picked;
+    const { recent } = picked;
     focusKey = keyOf(picked);
     const rowOf = (el) => (el && el.closest ? el.closest('#main [data-id]') : null);
     const opened = new Set([...app.querySelectorAll('#main [data-id]')].filter((el) => el.querySelector('details[open]')).map((el) => el.dataset.id));
@@ -252,16 +252,14 @@
     const almOpen = Boolean(app.querySelector(':scope > .fp-alm.is-open'));
     const built = Date.parse(focus && focus.built_at);
     // 時間窗內沒有卡：同非當期提示的黃條，標最後更新
-    const note = cards.length && !recent ? h('p', { class: 'stale' }, [
+    const note = picked.n && !recent ? h('p', { class: 'stale' }, [
       h('span', { class: 'stale-ico', html: B.ICON.warn }),
       h('span', null, [`過去 ${windowHours()} 小時沒有新的新聞卡，以下是最近一批${Number.isNaN(built) ? '' : `・最後更新 ${stamp(built)}`}`]),
     ]) : null;
-    // 前 limit 張都是事件分量高（平常如此）→ 不標「重要」；有一張不是就照常標，記號說明也不寫那句
-    const allImp = cards.length > 0 && cards.every((c) => c.weight === '高');
-    const rows = cards.map((c) => cardRow(c, now, allImp ? ['imp'] : null)).filter(Boolean);
-    const main = h('main', { id: 'main', class: 'fp-focus' }, rows.length
-      ? [h('ol', { class: 'fp-list', role: 'list' }, rows), overview(picked.plan, now)].filter(Boolean)
-      : [h('p', { class: 'fp-empty-note', role: 'status' }, ['本日焦點還沒有新聞卡。'])]);
+    const map = overview(picked.plan, now, recent);
+    const main = h('main', { id: 'main', class: 'fp-focus' }, map
+      ? [map]
+      : [h('p', { class: 'fp-empty-note', role: 'status' }, [picked.n ? '分類設定載入失敗，重新整理再試一次。' : '本日焦點還沒有新聞卡。'])]);
     show([
       note,
       toolbar(),
@@ -269,10 +267,10 @@
       AL ? AL.render(today(), { open: almOpen }) : null,
       main,
       // 記號說明（rows.js）
-      rows.length ? R.legend({ front: allImp ? rows.length : 0 }) : null,
+      map ? R.legend() : null,
       // 退回最近一批時不寫「過去 N 小時內」（黃條已說明這段時間沒有新卡）
       h('footer', { class: 'foot' }, [h('span', { class: 'foot-left' }, [
-        note ? `本日焦點依重要程度取前 ${limit()} 張` : `本日焦點列出過去 ${windowHours()} 小時內新增或補充的新聞卡，依重要程度取前 ${limit()} 張`,
+        note ? `本日焦點依重要程度列出每個分類的前 ${PER} 張` : `本日焦點列出過去 ${windowHours()} 小時內新增或補充的新聞卡，依重要程度列出每個分類的前 ${PER} 張`,
       ]), srcEntry(now)]),
     ]);
     document.title = `${TITLE}｜AI Reports`;
