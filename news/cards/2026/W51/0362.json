@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0362",
+ "title": "疑似 AI 代理利用 Citrix NetScaler SVM 重大漏洞 CVE-2026-141110（CVSS 9.4），六小時內竊取設定檔",
+ "line": "Defused Cyber 稱單一 AI 滲透代理輪替三個 IP 執行公開 PoC",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-15T20:35:00+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Citrix",
+   "Defused Cyber"
+  ],
+  "keyword": [
+   "CVE-2026-141110",
+   "NetScaler SVM",
+   "AI 代理",
+   "驗證繞過"
+  ]
+ },
+ "summary_html": "資安公司 Defused Cyber 指出，有「代理式」威脅行為者正在利用剛修補的 Citrix NetScaler Service Virtual Machine（SVM）重大漏洞 CVE-2026-141110（CVSS 9.4），該漏洞讓未經驗證的攻擊者繞過驗證控制並存取受限資源，成功利用需能連到 NetScaler SVM 管理介面。Defused Cyber 在 X 上表示，一個 AI 滲透測試代理輪替三個 IP，執行公開的 PoC，接著花六小時做偵察、竊取設定檔、測試對外連線、建立 bind shell 並進行竄改。Citrix 上週已釋出修補版本，包括 NetScaler ADC 與 Gateway 14.1-73.64 以上、13.1-64.43 以上，FIPS 版 14.1-73.64、13.1-37.296 以上，以及 SVM 14.1-73.64、13.1-64.43 以上。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Citrix NetScaler ADC／Gateway／SVM 14.1、13.1 等版本的 CVE-2026-141110，CVSS 9.4；利用狀態：已遭利用（Defused Cyber 觀察到）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 14.1-73.64、13.1-64.43 以上（FIPS 版見上）；限制 SVM 管理介面存取、避免暴露在不受信任網路"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "time": "2026-12-15T20:35:00+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

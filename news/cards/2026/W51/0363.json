@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0363",
+ "title": "VMware vCenter 重大驗證繞過漏洞 CVE-2026-123903 遭利用，攻擊者劫持 SSO 目錄並竊取 SAML 簽章私鑰",
+ "line": "CISA 已將其列入已遭利用清單，要求聯邦機關週五前修補",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T06:21:04+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "JP"
+  ],
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Broadcom",
+   "CISA",
+   "Hive Pro"
+  ],
+  "keyword": [
+   "CVE-2026-123903",
+   "vCenter",
+   "SSO",
+   "SAML"
+  ]
+ },
+ "summary_html": "一名未具名、疑似使用 AI 輔助的犯罪者，可能另有其他人，利用 VMware vCenter 目錄服務的重大驗證繞過漏洞 CVE-2026-123903（CVSS 9.8），劫持單一登入（SSO）目錄並竊取 SAML 權杖簽章私鑰。Broadcom 在感恩節前揭露該漏洞，同時還有另外三個重大漏洞，並敦促客戶升級到已修補版本的 vCenter。CISA 週二把這個漏洞加入已遭利用漏洞目錄，聯邦機關須在週五前修補；CISA 警告，具網路存取能力的未驗證遠端攻擊者可繞過驗證、執行未授權的特權目錄操作，可能建立管理員帳號並取得 vCenter SSO 的敏感資訊。弱點與漏洞管理公司 Hive Pro 指出，日本至少一個組織已遭此攻擊。Broadcom 未立即回應有關利用範圍與入侵後行動的詢問。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "VMware vCenter 目錄服務 CVE-2026-123903，CVSS 9.8；利用狀態：已遭利用（CISA KEV）；日本至少一個組織受害"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 Broadcom 釋出的 vCenter 修補版本；原文未提供具體版本號"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "time": "2026-12-16T06:21:04+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

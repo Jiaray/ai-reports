@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0373",
+ "title": "開源部署平台 Bex 供應鏈攻擊：惡意提交把生產環境機密傾印到公開 GitHub Actions 日誌",
+ "line": "攻擊者以維護者身分直推 main，並修改專案自己的日誌遮蔽器放行機密",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T00:22:43+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Socket",
+   "StepSecurity",
+   "GitHub"
+  ],
+  "keyword": [
+   "Bex",
+   "GitHub Actions",
+   "供應鏈攻擊",
+   "kubeconfig",
+   "CI/CD"
+  ]
+ },
+ "summary_html": "Socket 與 StepSecurity 研究人員發現，針對 bex-co/bex 儲存庫的軟體供應鏈攻擊，利用 GitHub Actions 建置日誌外洩機密。Bex 是開源、可自架的部署平台，約 219 個 fork、2,000 顆星，主打「AI 原生」的 Render 替代品。惡意提交以維護者的 Git 身分（puncsky）直接推送到 main、未經 PR 或審查，在四個 CI 腳本中植入收集憑證的掛鉤，並修補專案自己的日誌遮蔽器讓被竊資料通過，使公開建置日誌成為不需對外連線的外洩管道。攻擊在近兩個半小時內分三個階段：第一階段把執行環境與生產 kubeconfig 送到遠端伺服器；第二階段不連網，而是把編碼後的機密印進公開日誌並修補遮蔽器；第三階段用組織的 GitHub App 在短命分支推送專用的機密傾印工作流程。報導並指攻擊修改了 fetch-app-kubeconfig.sh 等腳本，並列出外送位址。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "bex-co/bex 儲存庫的 CI 腳本與其 GitHub Actions 公開日誌；生產憑證與 Kubernetes Secrets；受影響的使用者數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供專案官方處置；一般建議輪替曾出現在 CI 中的憑證、限制直接推送 main（建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "time": "2026-12-16T00:22:43+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

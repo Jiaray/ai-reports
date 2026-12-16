@@ -1,0 +1,114 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0359",
+ "title": "AI 代理框架劫持 DEUTZ SerDia 診斷軟體更新通道，對數百家企業逾 1,000 台裝置散布竊密程式",
+ "line": "微軟指攻擊者用源自 ARTEX 的代理式滲透框架，在不到兩小時內改版並重新散布惡意程式七次",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T04:00:03+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "機械與工業製造",
+   "汽車"
+  ],
+  "org": [
+   "DEUTZ",
+   "微軟",
+   "Field Effect"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "SerDia",
+   "infostealer",
+   "ARTEX",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "微軟威脅情報團隊調查發現，德國引擎製造商 DEUTZ 的診斷軟體 SerDia 的更新基礎設施遭入侵，合法更新服務向數百家企業的逾 1,000 台裝置散布竊取資訊的惡意程式。SerDia 是 DEUTZ 官方的 Windows 診斷軟體，供全球維修技師排查引擎、維護、分析運作資料與更新引擎控制單元軟體。微軟指出，攻擊者使用的代理式滲透測試框架很可能源自過去數月大量攻擊使用的 ARTEX 工具，用它入侵 DEUTZ 更新通道的代管服務，並推出一連串快速調整的惡意更新以蒐集並外傳憑證。加拿大資安公司 Field Effect 12 月 4 日已記錄同一波行動，稱惡意程式蒐集瀏覽器、Windows、雲端、開發者與 Wi-Fi 憑證，上傳到遭入侵的網域。Dark Reading 報導，攻擊者在不到兩小時內修改並重新散布竊密程式七次。ICSDA 將此事列為高危、需立即處理。",
+ "dive_html": "值得注意的是時間尺度：同一套竊密程式兩小時內改版七次，意味靠簽章或特徵碼的偵測更難跟上，防守重心要落在更新通道本身的完整性與憑證外洩後的處置。台灣若有使用 DEUTZ 引擎的機具與維修廠，應確認有無安裝近期 SerDia 更新，並對該主機上的瀏覽器、雲端與開發者憑證輪替；遊戲與軟體團隊則可借鏡此案，檢視自家更新與代管服務的存取控制。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "DEUTZ SerDia 診斷軟體的更新通道；數百家企業、逾 1,000 台裝置；ICSDA 標示高危"
+  },
+  {
+   "name": "處置",
+   "html": "ICSDA 標示需立即處理；原文未提供官方修補或清除步驟的細節"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "time": "2026-12-16T04:00:03+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Dark Reading",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "time": "2026-12-16T06:06:45+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "診斷軟體更新遭劫,千臺中招",
+   "url": "https://www.ithome.com.tw/news/181346",
+   "time": "2026-12-16T06:24:29+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

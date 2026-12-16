@@ -1,0 +1,137 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0364",
+ "title": "研究者公開 iOS 沙盒逃逸零日 hotd0g，稱 Apple 數月未修；影響 iOS 15.0 至 27.3 RC",
+ "line": "作者放棄賞金，指 7 月通報後 Apple 沒有修補或回應",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T00:03:32+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple"
+  ],
+  "person": [
+   "lostfnm"
+  ],
+  "keyword": [
+   "hotd0g",
+   "iOS",
+   "沙盒逃逸",
+   "零日",
+   "siriactionsd"
+  ]
+ },
+ "summary_html": "研究者（GitHub 帳號 lostfnm）公開名為 hotd0g 的 iOS 沙盒逃逸零日漏洞鏈，宣稱影響 iOS 15.0 至 27.3（RC）。依其說明，惡意應用程式可讀寫 /private/var/mobile 下 Containers、Media 與 Library 等路徑及其中屬 mobile 使用者的內容，但不含鑰匙圈、TCC 與即時健康資料。漏洞利用快捷指令背景服務 siriactionsd 的 XPC 介面，再與 PhotosFileProvider 的另一個錯誤串接以擴大影響。他表示，Apple 自夏季（Techmeme 引述為 7 月）收到通報後一直未修補，因此放棄賞金、選擇公開，以免被別人搶先；Slashdot 與 MacRumors 轉述，截至 12 月 14 日尚未確認有修補或 CVE 編號。此漏洞需惡意應用程式已在裝置上執行；HN 討論逾 1,700 分。",
+ "dive_html": "這是「已公開、尚無修補」的本機提權類漏洞，對一般使用者的風險主要來自安裝不可信應用；對重視裝置上資料的團隊（含企業 MDM、遊戲 App 的本機儲存），短期能做的是限制側載與不明來源安裝。是否有人已在實際攻擊中利用，原文沒有說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "iOS 15.0 至 27.3（RC）的沙盒逃逸（hotd0g）；利用狀態：已有 PoC（公開）；無 CVE；惡意應用須已在裝置上"
+  },
+  {
+   "name": "處置",
+   "html": "Apple 尚未釋出修補；原文未提供官方緩解措施"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "time": "2026-12-16T00:03:32+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "1713 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50906571",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Register",
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "time": "2026-12-16T05:58:23+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "MacRumors",
+   "title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+   "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+   "time": "2026-12-16T06:04:52+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "MacRumors",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "iOS Zero-Day 'Hotd0g' Lets Malicious Apps Access Private Data From Other Apps",
+   "url": "https://it.slashdot.org/story/26/12/15/1652259/ios-zero-day-hotd0g-lets-malicious-apps-access-private-data-from-other-apps",
+   "time": "2026-12-16T02:00:00+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "9 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July (Bill Mann/CyberInsider)",
+   "url": "https://www.techmeme.com/261215/p38#a261215p38",
+   "time": "2026-12-16T03:20:04+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 1713,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

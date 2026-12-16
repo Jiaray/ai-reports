@@ -1,0 +1,112 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0360",
+ "title": "NemesIIS 漏洞出現自動蠕蟲 Autohunt，ESET 見數十個感染實例、48 台伺服器 91 個 Web shell",
+ "line": "蠕蟲會自動尋找並利用對外的 IIS／ASP.NET 伺服器，已見挖礦程式 payload",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T01:46:26+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "ESET",
+   "ICSDA"
+  ],
+  "person": [
+   "Anton Cherepanov"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "Autohunt",
+   "蠕蟲",
+   "IIS"
+  ]
+ },
+ "summary_html": "ESET 研究人員指出，攻擊者利用微軟 .NET Framework 重大程式碼注入漏洞 NemesIIS（CVE-2026-142748）時，使用名為 NemesIIS Autohunt 的蠕蟲，自動化尋找受害者並感染。ESET 的 Anton Cherepanov 說，蠕蟲設計用來發現、利用並回報對外的 Microsoft IIS／ASP.NET 網站伺服器，並投放下載器以取得並執行其他惡意程式，不同受害者可能收到不同 payload；部分案例看到攻擊者部署門羅幣挖礦程式。ESET 觀察到「幾十個」蠕蟲實例，以及分布在 48 台易受攻擊伺服器上的 91 個 Web shell，並表示因視野僅限於執行 ESET 軟體的系統，實際規模可能更大。蠕蟲疑由使用簡體中文的作者撰寫，所有進度與狀態訊息都是簡體中文。該漏洞自 12 月 8 日揭露後已遭大規模利用；ICSDA 另列有案例在 57 秒內於 IIS 伺服器部署勒索軟體，標示高危、需立即處理。",
+ "dive_html": "蠕蟲讓這個漏洞從「被針對性利用」變成「網際網路持續掃描」，未修補且對外的 IIS 伺服器被找到只是時間問題，優先順序應高於一般漏洞。使用 IIS 承載後台、活動頁或帳號服務的台灣團隊，應先盤點對外主機並確認修補版本，再追查已有的 Web shell 與異常出站連線。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Microsoft .NET Framework／IIS／ASP.NET 伺服器的 NemesIIS（CVE-2026-142748）；利用狀態：已遭利用（含蠕蟲自動化）；ICSDA 標示高危"
+  },
+  {
+   "name": "處置",
+   "html": "立即套用微軟修補、檢查是否有可疑 Web shell；ICSDA 標示需立即處理；細節原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dark Reading",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "time": "2026-12-16T01:46:26+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "time": "2026-12-16T03:44:59+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "NemesIIS蠕蟲獵殺IIS，57秒落地勒索",
+   "url": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+   "time": "2026-12-16T06:24:29+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

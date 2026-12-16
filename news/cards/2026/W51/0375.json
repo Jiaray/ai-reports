@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0375",
+ "title": "OpenAI 提出「動態怪機編程」利用技術：模型在攻擊執行時讀取目標堆記憶體並即時調整 payload",
+ "line": "在 NGINX HTTP/2 漏洞高負載測試中，硬編碼利用腳本每次停擺，GPT-6 Cyber 每次都達成程式碼執行",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T02:00:00+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "動態怪機編程",
+   "weird machine programming",
+   "GPT-6 Cyber",
+   "NGINX",
+   "漏洞利用"
+  ]
+ },
+ "summary_html": "OpenAI 提出名為「動態怪機編程」（dynamic weird machine programming）的漏洞利用增強技術：AI 模型能針對當下的活目標動態客製 payload 與利用手法，例如依洩漏的堆記憶體內容採取不同行動。「怪機」概念源自 2011 年 Dartmouth 教授 Sergey Bratus 等人的論文，指由程式碼片段、CPU 運算與程式狀態組成的計算結構。據 AIHOT 整理，在針對 NGINX HTTP/2 漏洞的高負載測試中，硬編碼的利用腳本每次都停止，使用 GPT-6 Cyber 的智能體在同樣條件下每次都實現程式碼執行，並能在執行時判斷 AVX-512 支援。The Register 指出，AI 能加速漏洞發現早已確立，但把漏洞變成可用攻擊通常需要大量工夫；OpenAI 的方法降低這項成本，使防守方能反應的時間更短。",
+ "dive_html": "這項研究的重點是「漏洞利用的自動化與可靠度」：以往修補延遲可靠的是利用開發需要人力，如今這段時間可能縮短，影響的是修補 SLA 與優先順序。數字來自 OpenAI 自己的測試，測試環境與樣本原文沒有細述，仍需外部驗證；但對防守方的訊號是「揭露到可利用」的窗口會更短。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非單一漏洞；測試對象為 NGINX HTTP/2 漏洞，CVE 編號與版本原文未提供；利用狀態：研究環境示範"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體防護措施"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "time": "2026-12-16T08:27:41+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "AIHOT",
+   "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+   "url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+   "time": "2026-12-16T02:00:00+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

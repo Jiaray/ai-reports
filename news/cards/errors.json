@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 120,
+ "next_id": 124,
  "items": [
   {
    "id": "E1",
@@ -1914,6 +1914,62 @@
    "resolved_at": "2026-12-15T20:54:38+08:00",
    "resolved_by": "model",
    "resolution": "新卡報導的是 HCP Terraform 服務恢復、關閉 auto-apply 與憑證輪替等新進展，與原卡的入侵與暫停服務是同一事件的不同階段，不是重複報導"
+  },
+  {
+   "id": "E120",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0345",
+    "2026-W51-0167"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：Trevor McFadden、美國司法部）",
+   "proposed": {},
+   "found_at": "2026-12-16T08:50:21+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E121",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0352",
+    "2026-W51-0241"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.54；同事件串：AI 晶片出口管制；相同的機構人物：Nvidia、字節跳動、阿里巴巴、騰訊、黃仁勳）",
+   "proposed": {},
+   "found_at": "2026-12-16T08:50:21+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E122",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0400",
+    "2026-W51-0234"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.45；相同的機構人物：石崇良、衛生福利部、食品藥物管理署）",
+   "proposed": {},
+   "found_at": "2026-12-16T08:50:21+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E123",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0401",
+    "2026-W51-0174"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.41；同事件串：以色列組閣）",
+   "proposed": {},
+   "found_at": "2026-12-16T08:50:21+08:00",
+   "resolved_at": null
   }
  ]
 }

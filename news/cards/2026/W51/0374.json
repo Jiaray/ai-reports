@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0374",
+ "title": "Hostile Harbor 釣魚套件以 18 秒建立持久存取，自動化接管 265 個組織共 2,800 個 Microsoft 365 帳號",
+ "line": "Huntress 稱套件用住宅代理與合法驗證網址，繞過地點型條件式存取",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T00:18:25+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Huntress",
+   "Push Security",
+   "微軟"
+  ],
+  "keyword": [
+   "Hostile Harbor",
+   "AitM",
+   "Microsoft 365",
+   "釣魚",
+   "RedLogin"
+  ]
+ },
+ "summary_html": "託管式偵測與回應公司 Huntress 指出，名為 Hostile Harbor 的中間人（AitM）釣魚套件，已被用來自動化接管 265 個組織共逾 2,800 個 Microsoft 365 帳號，並能在 18 秒內建立持久存取。Huntress 9 月發現這波活動，另有報告顯示可追溯到 2 月；其基礎設施與 Push Security 揭露的 RedLogin 重疊，但攻擊鏈在手法上有重大進展。攻擊從來自已被入侵的商業聯絡人的郵件開始，附帶發票、電子簽署請求與文件分享通知，連結濫用 SendGrid、Google、Smartsheet、OneDrive 與微軟驗證平台等合法服務轉址，以避免觸發警示；攻擊者預先在自己的微軟租戶註冊應用程式，產生合法的微軟驗證網址，Huntress 關聯到 11 個這類應用，各自使用最長近兩週。PHP 釣魚頁面仿冒微軟登入頁，並用 Cloudflare Turnstile、IP 過濾與反分析機制篩掉研究人員與掃描器；受害者輸入憑證後，套件會透過受害者所在地區的住宅代理轉送密碼，以規避依地點判定的條件式存取。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "265 個組織、逾 2,800 個 Microsoft 365 帳號；利用狀態：已遭利用（釣魚）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未在素材片段中列出具體處置；一般建議強化對 AitM 有抵抗力的驗證（如通行金鑰）並稽核非預期的 OAuth 應用程式（建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "time": "2026-12-16T00:18:25+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

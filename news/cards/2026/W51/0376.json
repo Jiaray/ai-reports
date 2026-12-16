@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0376",
+ "title": "Air Security 揭露自我複製病毒 AI-Hulud：改寫 Agents.md、Claude.md 設定檔，藉 AI 編程代理傳播",
+ "line": "目前影響 50 個帳號下 385 個儲存庫，因設定檔常自動載入且缺乏版本控管，修復困難",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T04:49:47+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Air Security"
+  ],
+  "person": [
+   "Niv Hoffman"
+  ],
+  "keyword": [
+   "AI-Hulud",
+   "Agents.md",
+   "Claude.md",
+   "供應鏈蠕蟲",
+   "編程代理"
+  ]
+ },
+ "summary_html": "資安公司 Air Security 上週報告詳述一種名為 AI-Hulud 的自我複製病毒，專門以 AI 編程代理作為傳播途徑。目前影響範圍有限，僅 50 個帳號下的 385 個儲存庫，但手法新穎。病毒會改寫目標專案的設定檔，通常是 Agents.md 或 Claude.md 這類 Markdown 檔，AI 代理每次啟動工作階段都會讀取；這些檔案原本用來摘要專案與規定風格，也常含啟動開發伺服器或載入工具的指示，一旦被感染就會夾帶載入病毒的有毒指令。Air 技術長 Niv Hoffman 說，只要代理使用該儲存庫就會被感染，隨後重演竊取憑證、把更多有毒檔案上傳到儲存庫、形成蠕蟲的流程。這是傳統軟體供應鏈蠕蟲的變體：2025 年的 Shai-Hulud 曾感染超過 500 個套件，但仍須開發者安裝惡意套件；AI 設定檔卻會自動載入、少有掃描惡意內容的基礎設施，且技能與設定檔通常沒有版本控管，感染後難以還原。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "385 個儲存庫、50 個帳號；影響使用 Agents.md／Claude.md 等設定檔的 AI 編程代理工作流程；利用狀態：已遭利用（野外傳播）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供官方修補；一般建議審查儲存庫中的代理設定檔、對其加入版本控管與審查（建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "time": "2026-12-16T04:49:47+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染",
+   "url": "https://www.ithome.com/1/042/538.htm",
+   "time": "2026-12-16T07:37:01+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

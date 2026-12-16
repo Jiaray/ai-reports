@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0381",
+ "title": "Nvidia 推出首款開放權重決策模型 Nemotron 3.5 Decision，對標新創 TypeSafe AI 的 Jev",
+ "line": "約 80 億參數、可在 Hugging Face 下載並以自有資料後訓練",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T01:25:00+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nvidia",
+   "TypeSafe AI",
+   "Hugging Face"
+  ],
+  "keyword": [
+   "Nemotron 3.5 Decision",
+   "決策模型",
+   "開放權重",
+   "Jev"
+  ]
+ },
+ "summary_html": "Nvidia 週二推出 Nemotron 3.5 Decision，這是一款約 80 億參數、權重開放、可客製的決策模型（Techmeme 引述 The New Stack 稱約 8.5B、128K token 上下文、含快速與精準兩種模式，並以 Mistral 為基礎）。決策模型針對簡單重複的任務，例如評估決策機率，以高速、低成本取代一般大型語言模型，通常與 AI 智能體搭配。TypeSafe AI 今年 9 月發布 Jev 並定義了這個品類；據報導，截至 11 月，決策模型（絕大多數為 Jev）已占 Vercel AI Gateway 全部模型請求的四分之一。與閉源的 Jev 不同，使用者可在 Hugging Face 免費下載，並用自有資料後訓練；模型針對 Nvidia 硬體調校，可在智能體動作前做安全檢查，並把低機率決策轉給更大的模型或人工。Nvidia 表示 CrowdStrike、Docusign、SAP、ServiceNow 等企業已在使用。亞馬遜也推出小型開放權重決策模型，微軟、Google 在各自雲端提供閉源版本，Cloudflare、Perplexity 同樣有相關產品。",
+ "dive_html": "",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "time": "2026-12-16T05:34:10+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "对标 Jev！英伟达推出其首款开源决策模型 Nemotron 3.5 Decision",
+   "url": "https://www.ithome.com/1/042/532.htm",
+   "time": "2026-12-16T07:20:38+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Nvidia releases Nemotron 3.5 Decision, an open ~8.5B-parameter decision model with a 128K-token context window and fast and accurate modes (Frederic Lardinois/The New Stack)",
+   "url": "https://www.techmeme.com/261215/p34#a261215p34",
+   "time": "2026-12-16T01:25:00+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

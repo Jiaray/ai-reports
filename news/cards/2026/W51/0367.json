@@ -1,0 +1,120 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0367",
+ "title": "英國超市 Sainsbury's 旗下 Food to Order 網站遭入侵，客戶姓名、地址、電話與電郵被取得",
+ "line": "公司稱密碼、Nectar 資料與支付卡號未受影響，主網站與 App 不在受影響範圍",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-15T21:07:23+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Sainsbury's",
+   "Tesco"
+  ],
+  "keyword": [
+   "資料外洩",
+   "Food to Order",
+   "零售業網攻"
+  ]
+ },
+ "summary_html": "英國第二大超市 Sainsbury&#x27;s 寄信告知客戶，其 Food to Order 平台遭入侵，客戶的姓名、電子郵件、住家地址與電話號碼被存取。公司表示事件只影響 Food to Order 客戶，該平台與主要的 Groceries Online 網站與 App，以及 Occasions 與 Chop Chop 服務分開運作；密碼、Nectar 資料與支付卡號沒有被存取，公司已迅速控制並處理事件，網站目前安全、可照常使用。Guardian 報導該網站用於預訂聖誕食品，數千名客戶個資被取得；The Register 指出事件發生在競爭對手 Tesco 揭露其快速配送服務發生資料外洩的數天後。ITPro 指出這是英國知名品牌近來一連串遭攻擊事件的最新一起：投資公司 AJ Bell 與 Hargreaves Lansdown 上週也證實資料外洩，Ryanair、Virgin Atlantic 與 Jet2 等航空公司則在第三方支付供應商遭入侵後受影響。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Sainsbury&#x27;s Food to Order 客戶；外洩欄位為姓名、電子郵件、住家地址、電話號碼；受影響人數原文僅稱數千人（Guardian）"
+  },
+  {
+   "name": "處置",
+   "html": "Sainsbury&#x27;s 稱已控制並處理事件、通知客戶；受影響客戶宜留意釣魚郵件與詐騙電話（建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ITPro",
+   "title": "Sainsbury's reveals customer data stolen in cyber attack",
+   "url": "https://www.itpro.com/cyber-resilience/cyber-attacks/sainsburys-cyber-attack-supermarket-chain-confirms-customer-data-stolen-in-cyber-attack-heres-what-we-know-so-far",
+   "time": "2026-12-15T23:29:02+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "ITPro",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Register",
+   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+   "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+   "time": "2026-12-15T22:51:57+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
+   "time": "2026-12-15T21:07:23+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+   "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+   "time": "2026-12-16T00:08:57+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 1,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

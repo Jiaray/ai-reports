@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0361",
+ "title": "趨勢科技證實日本資源伺服器因 NemesIIS 漏洞遭入侵，夥伴入口網站帳號與密碼外洩",
+ "line": "趨勢科技在修補過程中發現單一伺服器受影響，已直接通知受影響對象",
+ "born_at": "2026-12-16T08:50:21+08:00",
+ "first_reported_at": "2026-12-16T00:00:30+08:00",
+ "updated_at": "2026-12-16T08:50:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "趨勢科技",
+   "微軟"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "夥伴入口網站",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "趨勢科技在日文網站發布資安公告，證實是 NemesIIS（CVE-2026-142748）攻擊的受害者之一。該漏洞自 12 月 8 日揭露後遭大規模利用，使攻擊者入侵數千台伺服器、竊取憑證並部署勒索軟體與其他惡意程式。趨勢科技表示，已找出集團內逾 5 萬項可能受該漏洞影響的資產並採取防禦措施，雖然早期偵測並遏止了攻擊嘗試，攻擊者仍從一台受影響的 Microsoft IIS 伺服器竊走客戶資訊。公司向 BleepingComputer 說明，受害的是日本的一台資源伺服器，是在修補與緩解 NemesIIS 的過程中發現，並已處理該伺服器、直接通知受影響對象。外洩資料與夥伴入口網站有關，包括姓名、公司名稱、電子郵件、使用者名稱與夥伴入口網站登入密碼。夥伴入口網站提供業務夥伴取得銷售工具、訓練資源與授權資訊。公司並稱正確認其 SaaS 產品與服務已妥善緩解與防護。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "趨勢科技日本資源伺服器（Microsoft IIS）；外洩資料為夥伴入口網站相關姓名、公司、電子郵件、使用者名稱與登入密碼；數量原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "趨勢科技已處理受影響伺服器並通知受影響對象；使用該夥伴入口網站者宜更換密碼（原文未明確建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "time": "2026-12-16T00:00:30+08:00",
+   "added_at": "2026-12-16T08:50:21+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
