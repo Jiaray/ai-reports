@@ -1986,11 +1986,13 @@
     "2026-W50-0328"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "iThome 報導 Chrome 159 於 12 月 15 日更新修補 236 個漏洞，卡上寫 273 個",
    "proposed": {},
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "12 月 8 日的 Chrome 159 初版修補 273 個漏洞，15 日的後續更新另修補 236 個，是不同版本"
   },
   {
    "id": "E125",
@@ -2000,11 +2002,13 @@
     "2026-W51-0059"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：中央氣象署、吳德榮）",
    "proposed": {},
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "14 至 15 日與 16 至 17 日是不同時段的強風特報，各自獨立"
   },
   {
    "id": "E126",
@@ -2014,11 +2018,13 @@
     "2026-W51-0066"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.45；相同的機構人物：Praveen Choudhary、摩根士丹利）",
    "proposed": {},
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡報導同一份摩根士丹利報告，預估 2027 年澳門博收年減 3%"
   },
   {
    "id": "E127",
@@ -2027,13 +2033,15 @@
     "2026-W50-0705"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.11）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "補充內容是同一事件的後續表態，並非另一件事"
   },
   {
    "id": "E128",
@@ -2042,13 +2050,15 @@
     "2026-W51-0220"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.12）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "補充內容是同一法案在眾議院的進度，並非另一件事"
   },
   {
    "id": "E129",
@@ -2057,13 +2067,15 @@
     "2026-W51-0320"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-16T12:50:46+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-16T12:55:32+08:00",
+   "resolved_by": "model",
+   "resolution": "補充內容是同一則 Nvidia AI 融資報導的後續融資安排，並非另一件事"
   }
  ]
 }
