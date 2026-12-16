@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0478",
+ "title": "Oracle Database XML DB 24 年舊漏洞 Oracle24Shell（CVE-2026-127507，CVSS 9.8）：免登入即可在伺服器執行作業系統指令",
+ "line": "Oracle 12 月例行更新已修補，影響 19c、21c、23ai 多個版本",
+ "born_at": "2026-12-16T16:50:56+08:00",
+ "first_reported_at": "2026-12-16T14:26:32+08:00",
+ "updated_at": "2026-12-16T16:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Oracle",
+   "Xint",
+   "趨勢科技 Zero Day Initiative"
+  ],
+  "keyword": [
+   "Oracle24Shell",
+   "CVE-2026-127507",
+   "XML DB"
+  ]
+ },
+ "summary_html": "資安公司 Xint 揭露 Oracle Database 的 XML DB 元件存在漏洞，命名為 Oracle24Shell：只要能連到資料庫網路、不需有資料庫帳號，攻擊者即可在主機上執行作業系統指令。漏洞編號 CVE-2026-127507，Oracle 評為 9.8 分（嚴重），無需登入也無需使用者互動。受影響版本為 19.3 至 19.32、21.3 至 21.24、23.4.0 至 23.26.3；修補版本為 19.33 以上、23.26.4 以上，21c 以 12 月更新（My Oracle Support CPU465）涵蓋。Oracle 已在 12 月例行安全更新修補。趨勢科技 Zero Day Initiative 收到通報後轉交廠商，技術說明指出問題出在 XML DB 讀取授權標頭的方式：畸形輸入使長度計算產生負值，造成越界寫入一個位元組；Xint 的分析展示可在一個版本上將其轉為以 Oracle 帳號身分執行指令。公開公告沒有列出確切修補版本號，需查廠商的客戶修補文件。",
+ "dive_html": "無需帳號、遠端可達且評分 9.8，只要資料庫可被內網以外連到就屬高風險，優先順序應高於一般月更。由於公告不列確切 build，單看版本字串無法確認已修補，需對照 Oracle 客戶文件。素材未提及已遭利用，利用狀態為未說明。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Oracle Database 19c（19.3–19.32）、21c（21.3–21.24）、23ai（23.4.0–23.26.3）；CVE-2026-127507；CVSS 9.8；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 19.33 以上、23.26.4 以上，21c 套用 12 月更新（CPU465）；對照廠商客戶修補文件確認 build"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "time": "2026-12-16T14:26:32+08:00",
+   "added_at": "2026-12-16T16:50:56+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

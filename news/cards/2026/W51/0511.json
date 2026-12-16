@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0511",
+ "title": "Cocos 4 新增溫控系統（thermal）一期：可依負載調整帧率與 3D 渲染解析度，緩解 Android 微信小遊戲發熱與掉幀",
+ "line": "官方實測：鎖 30 FPS 後降 3D 渲染倍率至 0.70，近 30 分鐘電池溫度少升 5.3 ℃",
+ "born_at": "2026-12-16T16:50:56+08:00",
+ "first_reported_at": "2026-12-16T14:17:33+08:00",
+ "updated_at": "2026-12-16T16:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "微信小遊戲"
+  ],
+  "keyword": [
+   "Cocos 4",
+   "thermal",
+   "custom-pipeline",
+   "溫控",
+   "渲染倍率"
+  ]
+ },
+ "summary_html": "Cocos 引擎團隊（論壇帳號 MagicX）在論壇發文介紹 Cocos 4 新增的溫控系統（`thermal`），讓遊戲在負載變化時切換畫質檔位：先減什麼、最多降到哪一檔由開發者決定，何時降檔與恢復可交給引擎或由遊戲自行掌控。一期以 Android 設備上使用自訂渲染管線（custom-pipeline）的微信小遊戲為主，引擎內建兩項調節：目標帧率與 3D 場景渲染解析度（UI 維持原解析度），專案也可透過回呼把粒子數量、裝飾性彈幕等納入同一套檔位。官方在 OPPO Pad mini 上疊加 8 層全屏平面、兩輪都鎖 30 FPS、起始電池溫度 26.6 ℃：第 10 分鐘左右把 3D 渲染倍率從 1.00 調到 0.70 的一輪，近 30 分鐘為 33.2 ℃，維持原倍率的為 38.5 ℃，少升 5.3 ℃，代價是 3D 畫面較不清晰。在小米 15 上保持 60 FPS 目標、只降解析度，平均帧率由 44.7 提到 59.5 FPS，約 10 分鐘溫升只少 0.8 ℃，因此建議想降熱先鎖帧。在紅米 K30 短測中，渲染倍率 1.00 降到 0.70，GPU 吃重場景帧率由 25 升到 48 FPS，但每帧用 JS 更新 1,400 個立方體的 CPU 場景只從 37 變到 38 FPS。官方範例以 `thermal.enable({ minFrameRate: 30, minScale: 0.70 })` 與 `setDowngradeLadder` 設定降檔階梯，把裝飾彈由 10 顆減為 4 顆；只做手動切檔時勾選基礎模組 thermal 即可。論壇顯示 7 則回覆。",
+ "dive_html": "對做微信小遊戲的 Cocos 開發者而言，實測結論有實用價值：降熱優先鎖帧，掉帧若來自 CPU 端腳本負載，降解析度幫助有限，要靠減少物件。一期限定 Android 與 custom-pipeline，使用既有管線的專案暫不適用；實測為官方自行測試、機型有限。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos 4 温控系统一期｜动态调节帧率与画质，缓解微信小游戏发热和掉帧",
+   "url": "https://forum.cocos.org/t/topic/178438",
+   "time": "2026-12-16T14:17:33+08:00",
+   "added_at": "2026-12-16T16:50:56+08:00",
+   "heat_raw": "286 瀏覽 / 7 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

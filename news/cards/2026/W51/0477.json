@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0477",
+ "title": "ESET 揭露 Rust 撰寫的 UEFI 清除器 RandReaper，2026 年 3 月攻擊以色列國防關聯企業",
+ "line": "親伊朗風格的攻擊者以開機前階段惡意程式覆寫硬碟資料，初始入侵方式不明",
+ "born_at": "2026-12-16T16:50:56+08:00",
+ "first_reported_at": "2026-12-16T15:14:09+08:00",
+ "updated_at": "2026-12-16T16:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中東"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IL",
+   "IR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "航太與國防"
+  ],
+  "org": [
+   "ESET"
+  ],
+  "person": [
+   "Martin Smolár"
+  ],
+  "keyword": [
+   "RandReaper",
+   "UEFI wiper",
+   "Rusty Boots"
+  ]
+ },
+ "summary_html": "ESET 指出，一個與伊朗相關的新威脅組織（ESET 追蹤為 Rusty Boots）使用以 Rust 撰寫的 UEFI 清除器 RandReaper，攻擊一家與國防產業有關的以色列營建與設備製造公司，事件發生在 2026 年 3 月下旬。ESET 研究員 Martin Smolár 表示，這個活動無法歸因於已知 APT 組織，也不常見伊朗相關組織鎖定開機前階段，但惡意程式的形式與功能與伊朗相關組織的開發能力相符；受害者收到的希伯來文訊息措辭與圖像，也暗示行動可能部分出於意識形態敵意。初始入侵管道與惡意程式如何被執行均不明；該程式未簽章，會被預設啟用的 UEFI Secure Boot 擋下，ESET 未發現繞過 Secure Boot 的跡象。惡意程式以 CPU 的 RDRAND 指令產生亂數，改寫系統上所有區塊裝置；若 CPU 不支援該指令則不清除資料。",
+ "dive_html": "清除器鎖定 UEFI 階段，一旦得手連作業系統重灌都難救，但本案因 Secure Boot 而需要已具備高權限的前置入侵。歸因僅為 ESET 的推斷，一般遊戲與軟體團隊直接風險低，重點是確保 Secure Boot 啟用。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "一家與國防產業有關的以色列營建與設備製造公司；CVE 原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體修補；Secure Boot 預設啟用會阻擋未簽章的惡意程式"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "time": "2026-12-16T15:14:09+08:00",
+   "added_at": "2026-12-16T16:50:56+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0517",
+ "title": "CISA：VMware Tools 驗證繞過漏洞 CVE-2023-20867 已被勒索軟體集團利用，要求依廠商指示緩解或停用",
+ "line": "這個 2023 年修補的漏洞早在 2023 年 6 月即列入 KEV，如今被標為勒索軟體活動使用",
+ "born_at": "2026-12-16T16:50:56+08:00",
+ "first_reported_at": "2026-12-16T16:29:14+08:00",
+ "updated_at": "2026-12-16T16:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CISA",
+   "VMware",
+   "Mandiant"
+  ],
+  "keyword": [
+   "CVE-2023-20867",
+   "VMware Tools",
+   "KEV",
+   "勒索軟體",
+   "UNC3886"
+  ]
+ },
+ "summary_html": "CISA 週二更新已遭利用漏洞（KEV）清單，指出 VMware Tools 的驗證繞過漏洞 CVE-2023-20867 現已確認被用於勒索軟體攻擊，但沒有提供攻擊細節。這個漏洞位於 vgauth 模組，只有取得 ESXi root 權限的攻擊者才能利用；VMware 2023 年 6 月發布修補時說明，完全淪陷的 ESXi 主機可讓 VMware Tools 無法驗證主機對客體的操作，影響客體虛擬機的機密性與完整性。Mandiant 追蹤的中國網路間諜組織 UNC3886 早在至少 2021 年底就把它與 vCenter 重大漏洞 CVE-2023-34048 串連用於零時差攻擊，竊取客體虛擬機文件，並在 ESXi 主機部署 VirtualPita 與 VirtualPie 後門。CISA 於 2023 年 6 月將其列入 KEV，並給聯邦機關三週修補。CISA 要求依廠商指示緩解、遵循 BOD 22-01 指引，若無緩解措施則停用產品。",
+ "dive_html": "利用前提是已掌握 ESXi root，所以這比較像攻擊鏈中的橫向移動環節；曾使用 VMware 虛擬化的團隊應檢查是否已套用 2023 年的修補，並收斂 ESXi 管理權限。CISA 僅標示使用於勒索軟體，未指名組織與規模。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "VMware Tools vgauth 模組；CVE-2023-20867；CVSS 原文未提供；利用狀態：已遭利用（勒索軟體活動）"
+  },
+  {
+   "name": "處置",
+   "html": "依廠商 2023 年 6 月修補指示套用修補；無緩解措施則停用產品（CISA 要求）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "time": "2026-12-16T16:29:14+08:00",
+   "added_at": "2026-12-16T16:50:56+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
