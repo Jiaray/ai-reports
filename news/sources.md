@@ -17,12 +17,12 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pts | 公視新聞網 | rss | https://news.pts.org.tw/xml/newsfeed.xml |  | 15 | 是 | headlines | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-25 | 2026-12-16 | 全站 feed（沒有分類 feed） |
 | nature | Nature | rss | https://www.nature.com/nature.rss |  | 15 | 是 | papers | 論文 | en | scitech,deepread |  | 2026-11-26 | 2026-12-15 | 研究與新聞混合；時間只有日期 |
 | cna_local | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/local |  | 15 | 是 | society_news | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-26 | 2026-12-16 | 中央社地方分類 |
-| malwarebytes | Malwarebytes Labs | rss | https://www.malwarebytes.com/blog/feed/index.xml |  | 5 | 是 | security_news | 新聞 | en | security,lifestyle |  | 2026-11-26 | 2026-12-15 | 詐騙與消費者資安 |
+| malwarebytes | Malwarebytes Labs | rss | https://www.malwarebytes.com/blog/feed/index.xml |  | 5 | 是 | security_news | 新聞 | en | security,lifestyle |  | 2026-11-26 | 2026-12-16 | 詐騙與消費者資安 |
 | time_mag | TIME | rss | https://time.com/feed/ |  | 10 | 是 | politics_news | 新聞 | en | polsoc,deepread |  | 2026-11-26 | 2026-12-16 | feed 帶全文 |
-| new_nypost_com | New York Post | rss | https://nypost.com/feed/ |  | 10 | 是 | discovered | 新聞 | en-US | polsoc,finance,scitech,community |  | 2026-11-26 | 2026-12-15 | 2026-11-27 自動進主線；網站 https://nypost.com |
+| new_nypost_com | New York Post | rss | https://nypost.com/feed/ |  | 10 | 是 | discovered | 新聞 | en-US | polsoc,finance,scitech,community |  | 2026-11-26 | 2026-12-16 | 2026-11-27 自動進主線；網站 https://nypost.com |
 | techcrunch | TechCrunch | rss | https://techcrunch.com/feed/ |  | 20 | 是 | tech_media | 新聞 | en | ai,scitech |  | 2026-11-26 | 2026-12-16 | 新創、募資、AI 產品 |
 | the_register | The Register | rss | https://www.theregister.com/headlines.atom |  | 15 | 是 | tech_media | 新聞 | en | security,scitech |  | 2026-11-26 | 2026-12-16 | 企業 IT、雲端與資安；feed 帶全文 |
-| propublica | ProPublica | rss | https://www.propublica.org/feeds/propublica/main |  | 5 | 是 | society_news | 新聞 | en | polsoc,deepread |  | 2026-11-26 | 2026-12-15 | 調查報導 |
+| propublica | ProPublica | rss | https://www.propublica.org/feeds/propublica/main |  | 5 | 是 | society_news | 新聞 | en | polsoc,deepread |  | 2026-11-26 | 2026-12-16 | 調查報導 |
 
 ## 關注
 
@@ -40,7 +40,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | lobsters_security | Lobsters | lobsters_security | https://lobste.rs/hottest.json |  | 10 | 是 | community | 新聞 | en | security |  | 2026-11-25 | 2026-12-15 | hottest 裡帶 security 標籤的 |
 | the_record | The Record | rss | https://therecord.media/feed |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-16 | 國家級攻擊與資安政策 |
 | cyberscoop | CyberScoop | rss | https://cyberscoop.com/feed/ |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-16 | 美國資安政策 |
-| helpnetsecurity | Help Net Security | rss | https://www.helpnetsecurity.com/feed/ |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-15 |  |
+| helpnetsecurity | Help Net Security | rss | https://www.helpnetsecurity.com/feed/ |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-16 |  |
 | darkreading | Dark Reading | rss | https://www.darkreading.com/rss.xml |  | 10 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2026-12-16 |  |
 | gamesindustry | GamesIndustry.biz | rss | https://www.gamesindustry.biz/feed |  | 30 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-25 | 2026-12-16 |  |
 | pocketgamerbiz | PocketGamer.biz | rss | https://www.pocketgamer.biz/index.rss |  | 30 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-25 | 2026-12-16 |  |
@@ -51,7 +51,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | agbrief | Asia Gaming Brief | rss | https://agbrief.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-16 |  |
 | casinoorg | Casino.org News | rss | https://www.casino.org/news/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-16 |  |
 | github_trending | GitHub Trending | github | https://github.com/trending |  | 25 | 是 | github_trending | 開源專案 | en | dev |  | 2026-11-25 | 2026-12-16 | 日榜全收 |
-| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-15 |  |
+| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-16 |  |
 | phaser | Phaser Releases | rss | https://github.com/phaserjs/phaser/releases.atom |  | 40 | 是 | engines_media | 新聞 | en | dev |  | 2026-11-25 | 2026-12-15 |  |
 | gamefromscratch | GameFromScratch | rss | https://gamefromscratch.com/feed/ |  | 40 | 是 | engines_media | 新聞 | en | dev |  | 2026-11-25 | 2026-12-15 |  |
 | gamedeveloper | Game Developer | rss | https://www.gamedeveloper.com/rss.xml |  | 40 | 是 | engines_media | 新聞 | en | dev |  | 2026-11-25 | 2026-12-16 |  |
@@ -73,7 +73,6 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pool_wsj | WSJ | pool | https://feeds.content.dowjones.io/public/rss/RSSUSnews |  | 30 | 否 | international_pool | 新聞 | en | polsoc,finance |  | 2026-11-25 | 2026-12-16 |  |
 | pool_dawn | Dawn | pool | https://www.dawn.com/feeds/home/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-16 |  |
 | pool_rappler | Rappler | pool | https://www.rappler.com/feed/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-16 |  |
-| pool_premium_times | Premium Times | pool | https://www.premiumtimesng.com/feed |  | 10 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-13 | 則數 30→10（2026-11-26 第一次全收 15 則收 0） |
 | pool_nikkei_asia | Nikkei Asia | pool | https://asia.nikkei.com/rss/feed/nar |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-16 |  |
 | pool_scmp_china | SCMP China | pool | https://www.scmp.com/rss/4/feed |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-16 |  |
 | pool_japan_times | Japan Times | pool | https://www.japantimes.co.jp/feed/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-16 |  |
@@ -106,7 +105,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pool_ft | Financial Times | pool | https://www.ft.com/rss/home |  | 30 | 否 | international_pool | 新聞 | en | finance |  | 2026-11-25 | 2026-12-16 |  |
 | fed_monetary | 聯準會 | rss | https://www.federalreserve.gov/feeds/press_monetary.xml |  | 5 | 是 | policy_official | 新聞 | en | finance | 是 | 2026-11-26 | 2026-12-10 | 貨幣政策新聞稿；量少，釘選 |
 | bloomberg_markets | Bloomberg Markets | rss | https://www.bloomberg.com/feeds/markets/news.rss |  | 20 | 否 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2026-12-16 | 付費牆，只有標題與摘要 |
-| fortune | Fortune | rss | https://fortune.com/feed/fortune-feeds/?id=3230629 |  | 10 | 是 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2026-12-15 | feed 帶全文 |
+| fortune | Fortune | rss | https://fortune.com/feed/fortune-feeds/?id=3230629 |  | 10 | 是 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2026-12-16 | feed 帶全文 |
 | cn21jingji | 21 世紀經濟報道 | rss | https://feed.quanwenrss.com/feed/21caijing-home.xml |  | 15 | 是 | finance_coverage | 新聞 | zh-CN | finance |  | 2026-11-26 | 2026-12-16 | quanwenrss 代理；每則連回 21jingji.com |
 | hn_front | Hacker News | hackernews | https://news.ycombinator.com |  | 20 | 是 | hn_front | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-16 | 首頁 |
 | arstechnica | Ars Technica | rss | https://feeds.arstechnica.com/arstechnica/index |  | 20 | 是 | tech_media | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-16 |  |
@@ -115,7 +114,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pool_bbc_technology | BBC Technology | pool | https://feeds.bbci.co.uk/news/technology/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-16 |  |
 | pool_guardian_technology | The Guardian Technology | pool | https://www.theguardian.com/uk/technology/rss |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-16 |  |
 | techmeme | Techmeme | rss | https://www.techmeme.com/feed.xml |  | 15 | 否 | tech_curated | 新聞 | en | scitech |  | 2026-11-26 | 2026-12-16 | 編輯挑的當日要聞；每則連到 Techmeme 頁，原文連結在摘要裡 |
-| cna_tech | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/technology |  | 15 | 是 | tech_media | 新聞 | zh-TW | scitech |  | 2026-11-26 | 2026-12-15 | 中央社科技分類 |
+| cna_tech | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/technology |  | 15 | 是 | tech_media | 新聞 | zh-TW | scitech |  | 2026-11-26 | 2026-12-16 | 中央社科技分類 |
 | slashdot | Slashdot | rss | https://rss.slashdot.org/Slashdot/slashdotMain |  | 10 | 是 | tech_media | 新聞 | en | scitech |  | 2026-11-26 | 2026-12-16 | 社群投稿、編輯摘要；每則連到 Slashdot 討論頁 |
 | macrumors | MacRumors | rss | https://feeds.macrumors.com/MacRumors-All |  | 10 | 是 | tech_media | 新聞 | en | scitech |  | 2026-11-26 | 2026-12-16 | Apple 消息 |
 | ithome_cn | IT 之家 | rss | https://www.ithome.com/rss/ |  | 20 | 是 | tech_media | 新聞 | zh-CN | scitech |  | 2026-11-26 | 2026-12-16 | 中國科技新聞，一天 60 則以上 |
@@ -146,6 +145,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 
 | 代號 | 名稱 | 抓法 | 網址 | 查詢 | 則數 | 正文 | 區塊 | 形式 | 語言 | 分類 | 釘選 | 加入日期 | 最近收錄 | 備註 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| pool_premium_times | Premium Times | pool | https://www.premiumtimesng.com/feed |  | 10 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-13 | 則數 30→10（2026-11-26 第一次全收 15 則收 0） |
 | cisa_advisories | CISA | rss | https://www.cisa.gov/cybersecurity-advisories/all.xml |  | 10 | 是 | security_advisories | 新聞 | en | security |  | 2026-11-26 | 2026-12-12 | 美國官方漏洞與攻擊公告（含工控） |
 | gamesbeat | GamesBeat | rss | https://gamesbeat.com/feed/ |  | 30 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-25 | 2026-12-11 |  |
 | cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-12-11 | 中央社影劇分類 |
