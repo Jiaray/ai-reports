@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0552",
+ "title": "InnovatorVL-v2：基於 Qwen3.5-9B 的 90 億參數多模態模型，22 項基準領先所有比較對象",
+ "line": "以資料策展、失敗導向合成與視覺證據校準強化學習，把科學理解平均分提高 17.70",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T08:00:00+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "InnovatorVL-v2",
+   "Qwen3.5-9B",
+   "多模態",
+   "VEC-RL"
+  ]
+ },
+ "summary_html": "InnovatorVL-v2 是建在 Qwen3.5-9B-Base 上的 90 億參數稠密多模態模型，訓練流程以系統化策展公開多模態語料為核心，結合資料挑選、指令合成、混合比例最佳化與詞元層級的信用分配。持續預訓練階段以遞迴自我改進引導資料評分與保留範圍搜尋；監督微調階段則針對開發集錯誤的題型，做「失敗導向」的合成，產生有證據支撐的指令，與原指令一併篩選。混合比例以改寫自 MergeMix 的模型合併代理、依基準內排名決定。強化學習階段提出視覺證據校準強化學習（VEC-RL），用「結果條件視覺信用」把序列層級的優勢重新分配到各詞元。在 22 項基準上，模型的一般、科學、空間理解平均分分別為 80.18、59.71 與 61.56，三類均領先所有比較基線；相較 Qwen3.5-9B，一般與科學平均各提高 3.32 與 17.70 分，22 項中有 21 項勝出。",
+ "dive_html": "最大的提升出現在科學理解（+17.70），而一般能力只增加 3.32，顯示收益主要來自針對科學題型的資料與獎勵設計，而不是底座變強。這條路線（以開發集錯誤回頭合成資料）對想在小模型上做垂直領域的團隊有參考價值。需留意比較基線的選擇與基準污染風險，論文摘要沒有說明這些，實用性仍須自行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "url": "https://huggingface.co/papers/2612.21257",
+   "time": "2026-12-16T08:00:00+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+31",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

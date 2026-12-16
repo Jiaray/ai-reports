@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0548",
+ "title": "aquasecurity/trivy：掃描容器、程式庫與雲端環境漏洞、錯誤設定、機密與 SBOM 的開源掃描器",
+ "line": "一個工具涵蓋映像檔、檔案系統、Git 儲存庫、虛擬機映像與 Kubernetes 等目標",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Aqua Security"
+  ],
+  "keyword": [
+   "Trivy",
+   "漏洞掃描",
+   "SBOM",
+   "IaC",
+   "容器安全"
+  ]
+ },
+ "summary_html": "Trivy 是以 Go 撰寫、由 Aqua Security 維護的開源安全掃描器。README 把功能分成「掃描目標」與「掃描器」：目標包括容器映像、檔案系統、遠端 Git 儲存庫、虛擬機映像與 Kubernetes；掃描器可找出作業系統套件與軟體依賴（SBOM）、已知漏洞（CVE）、基礎設施即程式碼（IaC）問題與錯誤設定、敏感資訊與機密，以及軟體授權。它支援多數常見程式語言、作業系統與平台。安裝可用 brew install trivy、docker run aquasec/trivy 或下載執行檔；整合項目含 GitHub Actions、Kubernetes operator 與 VS Code 外掛。一般用法為 trivy &lt;目標&gt; [--scanners ...] &lt;對象&gt;，例如 trivy image python:3.4-alpine、trivy fs --scanners vuln,secret,misconfig myproject/、trivy k8s --report summary cluster。README 提醒，每次推送到 main 分支都會產生 canary 建置，可能含嚴重錯誤，不建議用於生產環境。今日新增 48 顆星。",
+ "dive_html": "Trivy 的價值在於用單一 CLI 與一致的參數涵蓋映像、程式碼庫與叢集的多種掃描，適合放進 CI 流程做依賴與機密檢查。它同時出現在今天資安新聞中多起供應鏈與套件遭惡意植入的背景下，對自架 CI 與容器化的團隊是實用的防線。README 沒有提供掃描速度或誤報率數據，實際效能與資料庫更新頻率仍需自行評估。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "aquasecurity/trivy - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "url": "https://github.com/aquasecurity/trivy",
+   "time": null,
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+48 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

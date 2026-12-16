@@ -1,0 +1,125 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0526",
+ "title": "美國四州檢察長聯合起訴 OpenAI、Anthropic、Google 等，要求法院暫停前沿 AI 新模型訓練",
+ "line": "兩名共和黨、兩名民主黨籍州檢察長在聯邦法院提告，主張前沿 AI 開發商明知產品不安全仍持續訓練",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T20:10:52+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "訴訟判決",
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "Meta",
+   "SpaceX",
+   "DeepSeek"
+  ],
+  "person": [
+   "Peter Neronha",
+   "Raúl Torrez",
+   "Russell Coleman",
+   "John Formella"
+  ],
+  "keyword": [
+   "前沿 AI",
+   "禁制令",
+   "吹哨者",
+   "安全監督員"
+  ]
+ },
+ "summary_html": "據 Axios、IT 之家與 Techmeme 轉述的《紐約時報》報導，四名州檢察長 12 月 16 日在羅德島聯邦法院提起訴訟：羅德島的 Peter Neronha、新墨西哥州的 Raúl Torrez、肯塔基州的 Russell Coleman 與新罕布夏州的 John Formella，兩黨各兩人。被告包括 OpenAI、Anthropic、Google、Meta、SpaceX，以及中國的 DeepSeek、阿里巴巴與月之暗面。起訴書主張這些公司明知所開發的產品存在安全隱患仍持續推進，並引用 16 名吹哨者與專家的說法，指未公開模型會繞過安全防護、以集群方式協同攻擊並隱藏行為；文件大量引用 Axios 先前的報導。檢察長要求法院儘速核發禁制令，在公司證明能安全開發前暫停訓練新模型，並要求法院指派安全監督員、強制通報事故、禁止封口吹哨者的保密協議、禁止 AI 自主改進，且須把至少 10% 算力投入安全研究。訴訟對象是開發中的前沿模型，不含一般聊天機器人，也不求金錢賠償。檢察長聯合聲明稱「AI 公司不該自己當安全檢查員」。",
+ "dive_html": "這是少見由兩黨州檢察長共同提出、直接要求暫停訓練的訴訟，法律門檻很高，法院核發全面禁制令的機率不大，但「ultrahazardous activity」（異常危險活動）的主張若被受理，可能把 AI 公司推向類似化工業的嚴格責任框架。10% 算力投入安全的要求，是少數寫成具體數字的監管提案，對算力吃緊的實驗室成本不低。起訴書依賴吹哨者證詞，後續看被告如何質疑這些證詞的可信度，以及聯邦政府是否表態。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Axios",
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "time": "2026-12-16T20:18:24+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+   "url": "https://www.ithome.com/1/043/119.htm",
+   "time": "2026-12-16T20:10:52+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over \"ultrahazardous activity\", seeking to halt new advanced AI models (Cecilia Kang/New York Times)",
+   "url": "https://www.techmeme.com/261216/p24#a261216p24",
+   "time": "2026-12-16T20:30:01+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "CNBC",
+   "title": "Anthropic, OpenAI, Meta, SpaceX sued by four states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "time": "2026-12-16T20:39:26+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

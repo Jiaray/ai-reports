@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0554",
+ "title": "Touch in the Loop：TouchAtlas 資料集與 TouchCompass 多時間尺度視觸覺世界動作模型",
+ "line": "在接觸密集操作任務上，真機平均分 73.75，比最強基線高 23 分",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T08:00:00+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "觸覺",
+   "世界動作模型",
+   "機器人操作",
+   "TouchAtlas"
+  ]
+ },
+ "summary_html": "論文發表 TouchAtlas，一個大規模視覺—觸覺—語言—動作資料集，含 32,081 條多模態軌跡、涵蓋 105 項任務與 26 種接觸行為，記錄同一任務內的多種策略、不同任務限制下共通的接觸行為，結果包括成功、恢復、部分成功與失敗。作者並提出 TouchCompass，一種階層式視觸覺世界動作建模範式，把觸覺回饋同時接進執行與預測層，跨三個時間尺度：慢速模組聯合預測未來視覺觀測、觸覺訊號與動作；快速模組用即時觸覺修正當下動作；中間模組彙整即時觸覺與修正結果成「互動狀態」，調節下一個動作區塊的去噪過程。真機實驗中，TouchCompass 平均任務分數 73.75，比最強基線高 23 分，再以 TouchAtlas 額外預訓練可升到 79.75；對接觸擾動穩健，也能推廣到未見過的物體與起始位置。專案頁提供資料、程式碼與模型。",
+ "dive_html": "這項工作的亮點是同時釋出資料與方法，而且資料刻意保留失敗與恢復軌跡，對訓練接觸豐富的操作（插拔、組裝）比只收成功示範更有價值。「用觸覺修正動作」的快慢分層設計，反映世界模型要在控制頻率上用上即時感測。限制是結果出自作者自己的真機任務組合，通用性與基線公平性要看完整論文。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+   "url": "https://huggingface.co/papers/2612.13532",
+   "time": "2026-12-16T08:00:00+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+27",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

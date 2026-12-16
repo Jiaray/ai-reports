@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0527",
+ "title": "清華博士後張凱羿發表 37 頁預印本，宣稱給出橢圓曲線離散對數問題的 L[1/2] 時間經典算法",
+ "line": "預印本含 Lean 4 驗證與數學證明，但尚未經同儕審查，HN 與中文科技媒體廣泛討論",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T11:48:24+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "清華大學"
+  ],
+  "person": [
+   "Kaiyi Zhang（張凱羿）"
+  ],
+  "keyword": [
+   "橢圓曲線",
+   "離散對數",
+   "密碼學",
+   "L[1/2]",
+   "Lean 4"
+  ]
+ },
+ "summary_html": "清華大學的 Kaiyi Zhang（張凱羿）12 月 16 日在 GitHub 發布 37 頁研究預印本〈Elliptic Curve Discrete Logarithms in L[1/2] Time〉，宣稱給出適用於任意有限域上橢圓曲線離散對數問題的次指數時間古典算法：給定光滑橢圓曲線上的點 P、Q，求最小的 x 使 [x]P=Q；輸入不提供點的階或其分解，結果涵蓋質數域與擴張域，含特徵 2 與 3。預印本列出兩個定理：定理 1.1 在單一確定性圖靈機磁帶上的最壞情況時間為 L_q[1/2, c]（c 為某個絕對正常數），作者稱早先已用 Lean 4 證明涵蓋整個機器；定理 1.2 的常數為 √12，由第 3 至 10 節與附錄 A 的數學證明支撐，Lean 補充檔只驗證特定情形，完整算法沒有端對端的 Lean 驗證。第二種算法透過對數位向量球面上的橢圓網權重求和來孤立解，並把這些和化為格點高斯和。作者強調所有時間估計皆為漸近結果，並提供英文證明導讀、中文導讀與交互式比較檔。36 氪以「一人一 AI」報導，稱這可能「撕開現代密碼學核心難題的一道口子」。",
+ "dive_html": "如果成立，這會是對橢圓曲線密碼學安全性假設的重大挑戰，因為目前對一般橢圓曲線公認的古典攻擊是指數時間的；但這是單一作者的預印本，沒有經過同儕審查，作者自己也承認完整算法沒有端對端的形式化驗證，且結果是漸近的，不等於可攻破實際參數（如 256 位元曲線）。短期內不需要因此更換金鑰，但值得追蹤密碼學界的獨立驗證與反駁。與 AI 輔助數學證明的報導連動，社群對「AI 協助的大型證明是否可靠」也存在疑慮。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "清华博士后单人论文刷屏，37页详解椭圆曲线密码学核心难题",
+   "url": "https://www.36kr.com/p/4114741581727234",
+   "time": "2026-12-16T19:04:45+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+   "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+   "time": "2026-12-16T11:48:24+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "142 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50914594",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 142,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0532",
+ "title": "英國零售集團 CDS Superstores 證實遭駭：The Range、Homebase、Wilko 客戶資料外洩",
+ "line": "The Range 客戶的姓名、聯絡方式與部分卡片資訊被存取，完整卡號與 CVV 未受影響",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T19:45:00+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "CDS Superstores",
+   "The Range",
+   "Homebase",
+   "Wilko"
+  ],
+  "keyword": [
+   "資料外洩",
+   "客戶資料",
+   "釣魚風險"
+  ]
+ },
+ "summary_html": "經營 The Range、Homebase 與 Wilko 的英國 CDS Superstores 揭露遭網路攻擊，BBC 引述公司說法稱有未經授權的第三方存取其系統。據 The Register，The Range 客戶的姓名、電子郵件與電話受影響，訂單編號與配送、帳單地址也可能被存取；以卡片付款者，可能有限度的付款資訊被存取，包括持卡人姓名、有效期限、卡別與遮蔽後的卡號。CDS 表示完整卡號、CVV 與銀行帳戶資料未受影響。The Range 帳號密碼是加密儲存，但公司仍建議客戶預防性更改密碼。Homebase 與 Wilko 客戶的帳號與付款資訊未受影響，但姓名、電子郵件、配送地址、電話與訂單編號可能被存取。公司警告，犯罪者可能用外洩資訊冒充其品牌、銀行或其他可信機構。",
+ "dive_html": "外洩資料以聯絡資訊與訂單細節為主，最大風險是後續釣魚與冒充客服詐騙，而非直接盜刷。對一般電商開發團隊，值得借鏡的是公司把「密碼已加密」與「仍建議更換」分開講，並明確列出哪些欄位未受影響。攻擊入口與時間軸原文沒有說明，影響人數也未公布。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "CDS Superstores 旗下 The Range（帳號與訂單資料、有限卡片資訊）、Homebase 與 Wilko（姓名、聯絡方式、訂單編號）客戶；人數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "公司建議 The Range 客戶更換密碼並提防冒充品牌或銀行的詐騙訊息"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+   "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+   "time": "2026-12-16T19:45:00+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+   "time": "2026-12-16T20:01:59+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

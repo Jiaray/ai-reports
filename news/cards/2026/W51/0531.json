@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0531",
+ "title": "GitLab 修補 ExifTool 嚴重漏洞 CVE-2026-151084：特製圖片中繼資料可觸發 Perl 程式碼執行",
+ "line": "GitLab CE／EE 19.6.4、19.5.11、19.4.13 修補，自架環境需確認 ExifTool 13.68 以上",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T19:24:34+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitLab"
+  ],
+  "keyword": [
+   "CVE-2026-151084",
+   "ExifTool",
+   "GitLab",
+   "Perl"
+  ]
+ },
+ "summary_html": "據 The Hacker News，GitLab 釋出 Community Edition 與 Enterprise Edition 安全更新，修補 Image::ExifTool 函式庫中的嚴重漏洞 CVE-2026-151084，影響 Perl 版 ExifTool 13.20 至 13.68 之前的版本。GitLab 說明，該漏洞在複製標籤時，會對影像中繼資料內特製 JSON 物件求值 Perl 程式碼；在 GitLab 中，特定條件下可能造成程式碼執行。受影響的 GitLab CE／EE 版本為 18.7.0 至 19.4.13 之前、19.5 至 19.5.11 之前，以及 19.6 至 19.6.4 之前；修補版為 19.6.4、19.5.11 與 19.4.13，GitLab.com 已完成修補。官方 Linux 套件與容器映像已內含修補後的 ExifTool；自行編譯安裝者需升級 GitLab 並確保使用 ExifTool 13.68 以上，修補同時強化了 GitLab 呼叫 ExifTool 的參數。GitLab 另發布威脅偵測規則，監控 Workhorse 在移除 JPEG 或 TIFF 上傳檔中繼資料時出現 Perl 執行錯誤的紀錄。原文未說明是否已遭利用。",
+ "dive_html": "這個攻擊面落在「使用者可上傳圖片」的常見功能，只要自架 GitLab 允許不受信任的使用者上傳，風險就存在；自行編譯的環境最容易漏掉，因為 ExifTool 是獨立依賴。建議優先升級對外開放註冊的實例，並以 GitLab 提供的 Workhorse 日誌規則回頭檢查是否出現可疑上傳。利用狀態原文未說明，應先視為可能被研究者快速重現。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GitLab CE／EE 18.7.0 至 19.4.13 前、19.5 至 19.5.11 前、19.6 至 19.6.4 前；Image::ExifTool 13.20 至 13.68 前；CVE-2026-151084；嚴重度「嚴重」（CVSS 分數原文未提供）；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 19.6.4、19.5.11 或 19.4.13；自行編譯者確保 ExifTool 13.68 以上；可用 GitLab 提供的 Workhorse 日誌偵測"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "time": "2026-12-16T19:24:34+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

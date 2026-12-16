@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0529",
+ "title": "SAP NetWeaver AS ABAP 滿分漏洞 CVE-2026-120017 遭利用，攻擊者可偽造 SAML 回應冒充任意使用者",
+ "line": "Onapsis 在修補約一個月後偵測到利用，攻擊者以特權帳號為目標",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T18:24:02+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SAP",
+   "Onapsis"
+  ],
+  "keyword": [
+   "CVE-2026-120017",
+   "SAP NetWeaver",
+   "SAML",
+   "驗證繞過"
+  ]
+ },
+ "summary_html": "據 The Hacker News 引述 SAP 安全公司 Onapsis，攻擊者正在利用 SAP NetWeaver AS ABAP 與 ABAP Platform 的最高嚴重度漏洞 CVE-2026-120017（CVSS 10.0），SAP 已在上個月修補。Onapsis 在 12 月第二週偵測到利用活動，距修補約一個月。這是 SAML 2.0 服務提供者中的驗證繞過：系統在特定設定下未充分驗證傳入的驗證斷言，未經驗證的攻擊者可送出特製資料，偽造有效的驗證回應並以任意 ABAP 使用者登入，包括特權帳號，成功後可造成整個系統遭入侵，並可能波及相連系統。根本原因是缺少對傳入斷言簽章的驗證。攻擊條件是能連到 Assertion Consumer Service（ACS）或啟用 SAML 2.0 登入的 ICF 服務，並知道一個既有使用者名稱。",
+ "dive_html": "利用發生在修補釋出約一個月後，是典型的「補丁差距」窗口：沒有立即套用 11 月更新的 SAP 環境現在處於高風險。攻擊只需知道使用者名稱，門檻很低，且可冒充特權帳號，會直接危及財務與供應鏈資料。使用 SAP 的台灣製造與跨國企業應先確認是否啟用 SAML 2.0 登入並已套用修補，優先處理對外暴露的 ACS／ICF 服務。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "SAP NetWeaver AS ABAP 與 ABAP Platform；CVE-2026-120017；CVSS 10.0；利用狀態：已遭利用（Onapsis 偵測）"
+  },
+  {
+   "name": "處置",
+   "html": "SAP 已於上個月釋出修補，建議立即套用；限制對 ACS 與啟用 SAML 2.0 的 ICF 服務的對外暴露（修補版本號原文未提供）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "time": "2026-12-16T18:24:02+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

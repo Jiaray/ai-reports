@@ -1,0 +1,71 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0549",
+ "title": "gofiber/fiber：以 Fasthttp 為底、仿 Express 風格的 Go Web 框架（v3）",
+ "line": "訴求零記憶體配置與高效能，需要 Go 1.26 以上，並提供 fiber migrate 從 v2 升級",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Fiber",
+   "TechEmpower"
+  ],
+  "keyword": [
+   "Fiber",
+   "Go",
+   "Fasthttp",
+   "Web 框架",
+   "v3"
+  ]
+ },
+ "summary_html": "Fiber 是受 Express 啟發、建在 Go 最快 HTTP 引擎 Fasthttp 之上的 Web 框架，設計目標是簡化開發並兼顧效能與零記憶體配置。README 指出 v3 需要 Go 1.26 以上，安裝方式為 go get -u github.com/gofiber/fiber/v3；從 v2 升級可安裝 Fiber CLI，執行 fiber migrate --to v3 自動遷移，之後仍要檢查變更並重跑測試。官方範例用 fiber.New() 建立應用、定義根路徑 GET 路由並在 3000 埠回應 &quot;Hello, World&quot;。README 特別提醒「零配置」的代價：fiber.Ctx 回傳的值預設不是不可變的、會在後續請求中被重複使用，因此只能在處理函式內使用這些值、不可保留引用。功能包含路由、靜態檔案、中介層、樣板引擎、WebSocket、Server-Sent Events、限流器等，效能測試引用 TechEmpower。專案定位是讓從 Node.js 轉到 Go 的新手降低學習曲線。今日新增 27 顆星。",
+ "dive_html": "對從 Express 轉向 Go 的團隊，Fiber 的 API 風格熟悉，但 Ctx 值會被重複使用這點與標準庫 net/http 的語意不同，是常見的踩坑來源（例如把 ctx 內的字串丟進 goroutine）。v3 對 Go 1.26 的版本要求也意味著升級需同步更新工具鏈。README 沒有列出具體基準數字，效能比較須看 TechEmpower 結果。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "gofiber/fiber - ⚡️ Express inspired web framework written in Go",
+   "url": "https://github.com/gofiber/fiber",
+   "time": null,
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+27 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

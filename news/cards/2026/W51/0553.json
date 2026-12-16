@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0553",
+ "title": "Sage Evolve：以雙迴圈與黑箱評測避免洩漏的開源自我演化後訓練框架",
+ "line": "讓評測元件獨立於訓練回饋演化，350 億參數 MoE 模型在 RULER 128K 達 97.8",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": "2026-12-16T08:00:00+08:00",
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "自我演化",
+   "後訓練",
+   "Sage Atlas",
+   "MoE",
+   "RULER"
+  ]
+ },
+ "summary_html": "論文認為，自我演化式後訓練的關鍵不在訓練執行，而在評測能否持續揭露真正的能力缺口，因為靜態且公開的基準很快飽和，也容易被過度擬合或鑽評分規則漏洞。作者提出開源框架 Sage Evolve，採雙迴圈架構，把模型最佳化與動態能力觀測配對：觀測持續引導訓練的優先順序，而評測元件 Sage Atlas 獨立於訓練回饋演化，以避免洩漏與投機。Sage Atlas 把評測從固定測驗改為動態題庫、從單一基準改為能力矩陣、從白箱曝光改為黑箱隔離，並以因果一致性檢查、固定錨點與版本化封存支撐。執行端用實驗樹記憶、嚴格資料閘門與跨輪技能蒸餾，把診斷轉成迭代更新。套用在 350 億參數、啟用 30 億的 MoE 模型後，Sage-Evolve-35B-A3B 優於多代基線，並在公開基準取得 RULER 128K 97.8、MRCR v2 256K 95.8、IFBench 84.2。",
+ "dive_html": "論文抓到自我改進流程的核心風險：模型若能看到評測，進步多半是對基準的適應。把評測做成黑箱並獨立演化，是可借鏡的工程設計，也呼應近期對 AI 自動化研發的監管關注。摘要未揭露訓練成本與對照基線的完整名單，這些公開基準數字的可比性仍待檢視。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "url": "https://huggingface.co/papers/2612.24800",
+   "time": "2026-12-16T08:00:00+08:00",
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+29",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

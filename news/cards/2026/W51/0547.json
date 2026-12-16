@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0547",
+ "title": "Zaneris/passenger：內建步退除錯、熱重載與分析器的免費開源 C#／.NET IDE",
+ "line": "以 Avalonia 打造，支援 Windows、macOS、Linux，並提供 MCP 伺服器讓程式碼代理驅動",
+ "born_at": "2026-12-16T20:51:03+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-16T20:51:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Avalonia",
+   "GitHub"
+  ],
+  "keyword": [
+   "Passenger",
+   "C# IDE",
+   "Hot Reload",
+   "步退除錯",
+   "MCP",
+   ".NET 11"
+  ]
+ },
+ "summary_html": "Passenger 是用 C# 寫成、以 Avalonia 打造的免費開源 C#／.NET IDE，採 MIT 授權，支援 Windows、macOS 與 Linux，介面含英文及另外 10 種語言，README 稱不需帳號、授權碼，也沒有遙測。它基於 .NET 11，能讀 C# 15 並照原樣逐步執行 runtime async。主打功能包括：「步退除錯」——每次除錯都會記錄執行過程，停在任一中斷點（含未處理例外）時可逐步回看導致該狀態的呼叫與數值；附熱重載的除錯器，支援把修改套入執行中的程式、同時除錯多個程式、反編譯程式庫與不中斷的快照點；CPU 與記憶體分析（呼叫樹、火焰圖、堆積快照比較）；DB Deck 資料庫工具（支援 SQLite、PostgreSQL、SQL Server、MySQL、MongoDB、Redis、DynamoDB 等）；Windows Forms 設計器與 Avalonia、WPF、.NET MAUI 的 XAML 即時預覽；覆蓋率與持續測試；容器與 Aspire 除錯；Blazor WebAssembly 瀏覽器內除錯；並可跑 xUnit、NUnit、MSTest、TUnit 與 Godot 的 GdUnit4 等測試。README 稱 Claude Code、Codex、GitHub Copilot、Antigravity 或任何 MCP 代理，都能透過 Passenger 建置、測試、除錯與分析，並試用它做出的應用或遊戲。專案今日新增 521 顆星，最新版本為 0.5.7。",
+ "dive_html": "創新在於把通常出現在付費 IDE 的「時間回溯式除錯」與 Profiler 直接內建，且以 MCP 讓 AI 代理能操作除錯與分析流程，而不只是讀寫檔案，這是少見的方向。工程面以 Avalonia 實現三平台一致介面，對 Unity、Godot（C#）與 .NET 開發者是值得追蹤的替代品。限制是專案版本為 0.5.7，成熟度與擴充生態仍待驗證，且許多功能（步退記錄的效能成本、Hot Reload 的邊界情況）README 沒有提供量化數據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Zaneris/passenger - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "url": "https://github.com/Zaneris/passenger",
+   "time": null,
+   "added_at": "2026-12-16T20:51:03+08:00",
+   "heat_raw": "+521 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
