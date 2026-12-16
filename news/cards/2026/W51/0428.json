@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0428",
+ "title": "估值 200 億美元的 AI 資料標註新創 Mercor 傳遭駭，Google 暫停合作",
+ "line": "《富比士》據知情人士報導，攻擊手法與範圍未明，OpenAI、Google 是否受影響也不確定",
+ "born_at": "2026-12-16T12:50:46+08:00",
+ "first_reported_at": "2026-12-16T09:10:01+08:00",
+ "updated_at": "2026-12-16T12:50:46+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mercor",
+   "Google",
+   "OpenAI",
+   "Meta",
+   "Anthropic",
+   "富比士"
+  ],
+  "keyword": [
+   "AI 供應鏈",
+   "資料標註",
+   "LiteLLM"
+  ]
+ },
+ "summary_html": "據《富比士》報導，估值 200 億美元的 AI 資料標註新創 Mercor 在 11 月底遭到駭客攻擊，可能波及 OpenAI 與 Google 等客戶。知情人士稱 Google 已因此暫停合作（與 Mercor 先前被指向中國 AI 實驗室提供資料的爭議無關），並正調查；Mercor 在 11 月 30 日起平台連續數日大當機後，已動員全體團隊處理。Mercor 為 OpenAI、Anthropic 等公司提供電腦科學、醫療、法律等領域的專家標註資料。這不是它第一次出事：今年 3 月曾證實與開源專案 LiteLLM 相關的大規模攻擊造成重大外洩，Meta 隨後暫停合作，據稱至今未恢復；Mercor 上月才宣布完成 7.5 億美元募資、估值 200 億美元。",
+ "dive_html": "標註供應商手上有各家實驗室的任務設計與評測資料，一旦外洩，影響的是多家模型廠的訓練與評估流程，而不只是單一客戶。短短九個月內兩次事件、兩家大客戶暫停合作，會把「供應商安全稽核」推成 AI 公司採購的前置條件；但目前連攻擊是否取得客戶資料都不明，應避免過度推論。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Mercor 與其重要客戶（OpenAI、Google 等）；攻擊手法、完整範圍與 Google 相關資料是否外洩，原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "Google 已暫停與 Mercor 的合作並展開調查；Mercor 動員全體團隊搶修；三方均拒絕置評。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "估值 200 億美元 AI 新創 Mercor 驚傳遭駭，波及 OpenAI 與 Google 合作緊急喊卡",
+   "url": "https://infosecu.technews.tw/2026/12/16/mercor-hack-affects-openai-google/",
+   "time": "2026-12-16T11:00:10+08:00",
+   "added_at": "2026-12-16T12:50:46+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
+   "url": "https://www.techmeme.com/261215/p51#a261215p51",
+   "time": "2026-12-16T09:10:01+08:00",
+   "added_at": "2026-12-16T12:50:46+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

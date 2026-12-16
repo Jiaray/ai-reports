@@ -5,8 +5,8 @@
  "line": "更新另含重新設計的健康 App、iPhone Duo 新功能，並在 iOS 27.2 加入 App 替換功能",
  "born_at": "2026-12-15T08:54:08+08:00",
  "first_reported_at": "2026-12-15T02:32:19+08:00",
- "updated_at": "2026-12-15T12:50:08+08:00",
- "version": 2,
+ "updated_at": "2026-12-16T12:50:46+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -267,6 +267,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "iThome 資安",
+   "title": "Apple發布iOS與iPadOS 27.3版，修補137個漏洞",
+   "url": "https://www.ithome.com.tw/news/181365",
+   "time": "2026-12-16T11:00:00+08:00",
+   "added_at": "2026-12-16T12:50:46+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
  "log": [
@@ -277,12 +289,20 @@
    "html": "中央社報導，蘋果 12 月 15 日推出的 27.3 版軟體更新讓 Siri AI 新增支援繁體中文、挪威文、土耳其文與越南文四種語言，可整合行事曆、訊息、郵件、Safari、照片、備忘錄、地圖、天氣與健康等原生 App；iPad 的相機 App 也新增 Siri 模式，可查詢餐點營養資訊或把傳單上的活動加入行事曆。MacRumors 報導，App Store 新增「團體購買」（Group Purchases），單一買家可替最多 100 人購買支援的 App 訂閱，開發者可訂單價或設最多五個階層的團購折扣，被邀請成員不用付款，買家須為閒置席位付費，可隨時增加席位或在下次續訂前移除。AIHOT 整理，Apple Intelligence 在中國上線後，用戶可在系統設定啟用阿里巴巴千問，經 Siri 提問並用視覺智慧詢問照片內容，系統在送出問題、照片或文件前會先徵求同意。另有 Fitness+「健身房肌力訓練」，提供 4 週漸進式個人化計畫。",
    "update": "iOS 27.3 的 Siri AI 新增繁體中文支援，App Store 並開放單人購買最多 100 人的訂閱",
    "refocus": false
+  },
+  {
+   "at": "2026-12-16T12:50:46+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "iThome 整理，iOS 與 iPadOS 27.3 一共修補 137 個漏洞，WebKit 與相關 Web 元件最多（28 個），其次為 Model I/O（12 個）與 Kernel（9 個），ImageIO、AppleJPEG 與 Audio 等影音元件合計 14 個；類型以越界讀寫與 UAF 等記憶體安全問題居多，另有型別混淆、競爭條件與整數溢位。值得注意的有 Kernel 的 CVE-2026-132409（App 可能取得 root 權限）、BackBoardServices 的 CVE-2026-145401（無特殊權限的 App 可能記錄其他 App 的按鍵輸入，包括安全輸入模式欄位），以及 libxslt 的 CVE-2026-125350：Google 在 Chrome 157 更新中已修補同一漏洞並稱已遭實際利用，但 Apple 公告未說明是否也被用於攻擊 iOS 或 iPadOS。",
+   "update": "iOS 與 iPadOS 27.3 一次修補 137 個漏洞，其中 libxslt 漏洞在 Chrome 已被實際利用",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 9,
+  "outlets": 10,
   "regions": 4,
-  "media_weight": 12,
+  "media_weight": 13,
   "community": {
    "hn": 0,
    "ptt": 0,

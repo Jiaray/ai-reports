@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 124,
+ "next_id": 130,
  "items": [
   {
    "id": "E1",
@@ -1978,6 +1978,92 @@
    "resolved_at": "2026-12-16T08:51:25+08:00",
    "resolved_by": "model",
    "resolution": "原卡為卡拉斯行前預告，新卡報導 15 日與拉皮德會面的實際內容與表態"
+  },
+  {
+   "id": "E124",
+   "kind": "info",
+   "cards": [
+    "2026-W50-0328"
+   ],
+   "found_by": "model",
+   "status": "suspected",
+   "note": "iThome 報導 Chrome 159 於 12 月 15 日更新修補 236 個漏洞，卡上寫 273 個",
+   "proposed": {},
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E125",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0440",
+    "2026-W51-0059"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.49；相同的機構人物：中央氣象署、吳德榮）",
+   "proposed": {},
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E126",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0443",
+    "2026-W51-0066"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.45；相同的機構人物：Praveen Choudhary、摩根士丹利）",
+   "proposed": {},
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E127",
+   "kind": "merged",
+   "cards": [
+    "2026-W50-0705"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.11）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E128",
+   "kind": "merged",
+   "cards": [
+    "2026-W51-0220"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.12）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E129",
+   "kind": "merged",
+   "cards": [
+    "2026-W51-0320"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-16T12:50:46+08:00",
+   "resolved_at": null
   }
  ]
 }
