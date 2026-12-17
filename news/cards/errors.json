@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 137,
+ "next_id": 139,
  "items": [
   {
    "id": "E1",
@@ -2190,6 +2190,35 @@
    "resolved_at": "2026-12-17T12:48:36+08:00",
    "resolved_by": "model",
    "resolution": "同一件事：北檢起訴 Shopline 商線等公司與負責人，後開的卡與原卡重複"
+  },
+  {
+   "id": "E137",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0666",
+    "2026-W51-0520"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.45；同事件串：G20 邁阿密峰會；相同的機構人物：外交部、川普、新華社、盧比歐、習近平、陸委會）",
+   "proposed": {},
+   "found_at": "2026-12-17T16:50:04+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E138",
+   "kind": "merged",
+   "cards": [
+    "2026-W51-0496"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.08）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-17T16:50:04+08:00",
+   "resolved_at": null
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0692",
+ "title": "HF 論文：Attention Misalignment 基準顯示，所有受測 LLM 預測用戶下一輪關注焦點的 top-1 命中率低於 46%",
+ "line": "研究提出「用戶注意力預測」任務與 4 萬餘輪真實對話基準",
+ "born_at": "2026-12-17T16:50:04+08:00",
+ "first_reported_at": "2026-12-17T08:00:00+08:00",
+ "updated_at": "2026-12-17T16:50:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "用戶注意力預測",
+   "多輪對話",
+   "對話基準",
+   "人機互動"
+  ]
+ },
+ "summary_html": "論文指出，AI 助理的回覆常夾帶超出用戶當下關注的內容，迫使用戶自己篩選重點，形成「注意力錯位」。作者定義「用戶注意力預測」任務，建立含 40,375 輪真實對話的基準，檢驗模型能否預測使用者在後續回覆中明確表達的焦點。結果顯示近半數對話輪次的焦點落在上一則回覆結尾之前，而焦點之後的新內容被主動採用的比例不到 1%。受控多輪實驗顯示，限制每輪接收量會降低任務成功率、甚至使協作崩壞；在不改動回覆文字的前提下，把精準預測的焦點前置，可減少對話輪數並恢復完成率。但現有方法預測不準：所有受測 LLM 在這類中段焦點輪次的 top-1 命中率都低於 46%，且準確度不隨通用能力穩定提升；使用者畫像、長期記憶與個人代理框架增益有限，監督式微調能捕捉部分訊號，卻帶來位置捷徑與災難性遺忘。",
+ "dive_html": "這篇的實用價值在於把「回覆太長、重點被埋」量化為可評測的任務，並證明只調整資訊順序就能降低互動成本，對做對話產品的團隊是低成本可試的方向。限制是基準來自單一資料來源的真實對話，泛化到其他場景未知；摘要也未說明人類標註的一致性。命中率低於 46% 且不隨模型能力提升，暗示這不是單靠放大模型就能解決的問題。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "url": "https://huggingface.co/papers/2612.11568",
+   "time": "2026-12-17T08:00:00+08:00",
+   "added_at": "2026-12-17T16:50:04+08:00",
+   "heat_raw": "+80",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
