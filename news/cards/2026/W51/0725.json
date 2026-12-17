@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0725",
+ "title": "Barracuda 郵件安全閘道器重大漏洞遭利用，攻擊者取得 root 並清除日誌",
+ "line": "Barracuda 稱已有 ESG 設備遭入侵、植入持久性惡意檔案，並已釋出修補",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T16:36:28+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Barracuda"
+  ],
+  "keyword": [
+   "Barracuda ESG",
+   "root",
+   "日誌清除"
+  ]
+ },
+ "summary_html": "據 Barracuda 昨日說明，攻擊者已利用 Barracuda Email Security Gateway（ESG）設備的一個重大漏洞取得 root 權限、植入持久性的惡意檔案，並刪除日誌紀錄。ESG 是用來過濾組織電子郵件的設備。公司已釋出修補。素材摘要在此截斷，漏洞編號與受害規模未見。",
+ "dive_html": "郵件閘道器位於組織信件的必經路徑，取得 root 又清日誌，意味著事後鑑識難度高，單純套用修補不足以確認設備是否已遭植入。使用 ESG 的團隊應在修補後檢查持久性檔案與異常外連，並視需要重建設備；沒有使用該產品的團隊無直接影響。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Barracuda Email Security Gateway（ESG）設備；CVE 編號、受影響版本、嚴重度分數原文未提供（來源稱為重大漏洞）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "Barracuda 已釋出修補；其他緩解措施原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "time": "2026-12-17T16:36:28+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

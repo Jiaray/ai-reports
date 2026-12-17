@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0726",
+ "title": "GhostBroker Android 惡意程式經假投資平台散布，內建逾 133 個提權漏洞利用碼",
+ "line": "BleepingComputer 報導新型惡意程式以大量 exploit 取得裝置 root",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T18:00:00+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "GhostBroker",
+   "Android",
+   "提權"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，一種名為 GhostBroker 的新 Android 惡意程式透過詐騙性質的投資平台散布，內含超過 100 個（標題稱 133 個）漏洞利用碼，用來取得裝置的 root 權限。素材摘要僅此，利用的具體漏洞、受害地區與目的未見。",
+ "dive_html": "以大量舊有 exploit 輪流嘗試提權的做法，主要威脅尚未更新系統修補的 Android 裝置；散布靠假投資平台引流，核心防線仍是不側載未知 App 與維持系統更新。素材資訊有限，風險程度無法進一步判斷。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Android 裝置；利用的漏洞編號、受影響機型與規模原文未提供；散布管道為假投資平台"
+  },
+  {
+   "name": "處置",
+   "html": "避免從非官方來源安裝 App；其餘處置原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "time": "2026-12-17T18:00:00+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

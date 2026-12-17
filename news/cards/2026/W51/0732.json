@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0732",
+ "title": "Jeff Dean、LeCun 等 1,700 多名研究者聯名反對 TRACE 法案，稱下載開放權重模型須實名將窒礙開源",
+ "line": "草案要求下載外國開放權重模型或其微調版先做身分驗證，違規平台最高罰每次 5 萬美元",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T10:59:38+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國國會",
+   "Hugging Face",
+   "a16z",
+   "Nvidia"
+  ],
+  "person": [
+   "Jeff Dean",
+   "Yann LeCun",
+   "Andrew Ng"
+  ],
+  "keyword": [
+   "TRACE Act",
+   "H.R. 11301",
+   "開放權重"
+  ]
+ },
+ "summary_html": "據 Latent Space AINews 整理，Jeff Dean、Yann LeCun、Andrew Ng、Sarah Hooker，以及 a16z、Hugging Face、Unsloth、Nvidia 副總裁與 1,700 多名研究者簽署公開信，敦促國會否決兩黨共同提出的 TRACE 法案（H.R. 11301）。依整理中的描述，法案要求下載外國開放權重模型或以其為基礎的美國微調版本時須完成 KYC：提供姓名、驗證過的電子郵件與電話、記錄 IP，上傳還須政府身分證件，平台違規每次最高罰 5 萬美元。Hacker News 上也有同一份法案文件被貼出，標題主張該法案會讓前沿開放權重模型難以為繼。以上描述來自社群整理，法案條文以原文為準。",
+ "dive_html": "這類 KYC 條款若成立，等於把開放權重模型的下載從匿名公共財變成受管制的出口行為，直接影響 Hugging Face 這類託管平台與依賴開源模型的工程團隊；罰則設在平台端，會促使平台過度合規。聯署名單橫跨學界、創投與晶片廠，說明反對面不只是開源社群。不過目前只是兩黨提案，素材沒有說明審議進度，真正的風險要看是否被併入國防授權或其他必過法案。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Industry, M&A, Financing, and Policy: Open-Weights Coalition Opposes TRACE Act (H.R. 11301)",
+   "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/#item-20",
+   "time": "2026-12-17T16:45:17+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "time": "2026-12-17T10:59:38+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "39 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50929977",
+   "family": "sarajacobs.house.gov",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 39,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

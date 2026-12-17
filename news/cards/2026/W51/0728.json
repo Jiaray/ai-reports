@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0728",
+ "title": "ESET 揭露新型 Android 與 iOS 惡意程式，經假投資平台 AuroraEx 竊取加密資產",
+ "line": "詐騙者以仿冒投資平台誘使受害者安裝先前未見的行動端竊幣程式",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T18:00:00+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "ESET"
+  ],
+  "keyword": [
+   "AuroraEx",
+   "加密資產",
+   "iOS",
+   "Android"
+  ]
+ },
+ "summary_html": "The Record 報導，ESET 研究人員辨識出先前未記錄的惡意程式，以名為 AuroraEx 的假投資平台作為管道，提供給以加密資產為目標的受害者，涵蓋 Android 與 iOS 兩個平台。素材摘要未說明惡意程式的運作方式與受害規模。",
+ "dive_html": "假投資平台搭配雙平台竊幣程式，延續詐騙集團把社交工程與行動惡意程式結合的作法；iOS 端出現惡意程式通常意味著透過企業憑證或非官方發行管道，能否擴散取決於使用者是否繞過官方商店。素材有限，細節待 ESET 報告確認。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Android 與 iOS 使用者；受害規模、受影響版本原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "避免安裝來路不明的投資 App；其餘原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "time": "2026-12-17T18:00:00+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

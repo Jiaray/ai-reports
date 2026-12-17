@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0730",
+ "title": "微軟證實 Windows HTTP.sys 漏洞 IIS2Bleed（CVE-2026-145705）已遭利用，可竊取 ASP.NET 金鑰與連線字串",
+ "line": "Patch Tuesday 已修補的資訊洩露漏洞，微軟稱 12 月 16 日起有可靠的利用證據",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T19:19:46+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "IIS2Bleed 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟"
+  ],
+  "keyword": [
+   "IIS2Bleed",
+   "CVE-2026-145705",
+   "HTTP.sys",
+   "ASP.NET"
+  ]
+ },
+ "summary_html": "微軟 12 月 17 日（美東時間 16 日）警告，近期修補的 Windows HTTP.sys 核心驅動高嚴重度漏洞正遭攻擊者利用。該漏洞暱稱 IIS2Bleed、編號 CVE-2026-145705，成因是越界讀取，可讓未經授權的攻擊者使 IIS 伺服器當機或取得遠端程式碼執行，也可用於竊取 ASP.NET 的 machineKey 加解密與驗證金鑰、備份檔、資料庫連線字串與密碼，針對 SharePoint、Exchange 的 Outlook on the Web 等 ASP.NET 應用。微軟在 12 月 8 日的公告中將其標為資訊洩露，並在後續更新中確認自 12 月 16 日起有「可靠的利用證據」。",
+ "dive_html": "洩漏 machineKey 讓攻擊者可偽造 ViewState 等簽章資料，通常是後續遠端執行的跳板，因此單看「資訊洩露」分類會低估風險。已有多起 NemesIIS 與 IIS 相關入侵報導，未修補的 IIS 伺服器在同一時期面臨疊加風險；使用 IIS／ASP.NET 的團隊應先修補，並在確認曾暴露時輪換 machineKey 與連線憑證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows HTTP.sys 核心驅動，影響 IIS 伺服器上的 ASP.NET 應用（如 SharePoint、Exchange 的 Outlook on the Web）；CVE-2026-145705；性質為越界讀取，微軟評為高嚴重度（CVSS 分數原文未提供）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "套用 12 月 Patch Tuesday 的安全更新；原文提及聯邦機關須依指示處理，詳細日期原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "time": "2026-12-17T19:19:46+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

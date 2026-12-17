@@ -1,0 +1,68 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0767",
+ "title": "串流影片理解：僅用近期畫面的基線就能匹敵複雜記憶系統，新方法以互補式 on-policy 自我蒸餾改進",
+ "line": "論文質疑歷史記憶的必要性，提出互補式自我蒸餾訓練串流影片理解模型",
+ "born_at": "2026-12-17T20:49:35+08:00",
+ "first_reported_at": "2026-12-17T08:00:00+08:00",
+ "updated_at": "2026-12-17T20:49:35+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "串流影片理解",
+   "自我蒸餾",
+   "MLLM"
+  ]
+ },
+ "summary_html": "串流影片理解（SVU）要求多模態大型語言模型在固定記憶預算下，針對不斷延伸的影片串流回答問題。多數方法依賴壓縮與檢索歷史資訊，但論文指出只用近期畫面的簡單基線就能與這些複雜記憶系統相當，因此重新檢視歷史記憶是否有效，並提出以互補式 on-policy 自我蒸餾結合過去與當下資訊的訓練方法。素材摘要在此截斷，具體提升幅度未見。",
+ "dive_html": "這篇的價值在於提醒基線強度：若僅用近期畫面就能追平記憶機制，許多串流理解的增益可能來自評測設定而非記憶設計。方法細節與實驗數字不在摘要內，不能判斷自我蒸餾的實際增益。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "url": "https://huggingface.co/papers/2612.26075",
+   "time": "2026-12-17T08:00:00+08:00",
+   "added_at": "2026-12-17T20:49:35+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
