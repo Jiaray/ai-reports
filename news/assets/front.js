@@ -1,5 +1,5 @@
 /* 本日焦點（news/，不帶 c；帶 c 的交給 report.js）：讀 cards/focus.json，看的當下往回 window_hours（24）小時內的新聞卡；
-   一張都沒有時改用整份並標最後更新。不按日期翻頁。內容只有「各分類」：照 index.json 的三排分塊，每個分類最重要的 3 張；
+   一張都沒有時改用整份並標最後更新。不按日期翻頁。內容只有各分類速覽（不放標題、說明與排名）：照 index.json 的三排分塊，每個分類最重要的 3 張；
    焦點（focus.json 順序的前 limit〔10〕張）一定列進它第一個所屬的分類（那個分類可多於 3 張），不另列一條頂部清單（使用者 2026-12-15 定案）。
    條目是 A.rows 的列表列（頁內展開）。不標「新」（依每台裝置的瀏覽紀錄算，碰到用詞規則）。其他網址參數不認，一律顯示本日焦點。
    報頭下有今天的日期與農民曆（A.almanac，almanac.js；lunar.js 開頁就另載，最多等 3 秒，晚到的到了再補上那一塊）。
@@ -174,7 +174,7 @@
     return el;
   };
 
-  // ── 各分類：照 index.json 的三排分塊（排名當塊標題），塊內每個分類最重要的 PER 張 ──
+  // ── 各分類：照 index.json 的三排分塊（塊間細線，不寫排名），塊內每個分類最重要的 PER 張 ──
   // 挑卡＝卡池裡輕量條目 categories 有這個分類的卡：還沒列過的焦點全收，不滿 PER 張再照 rows.js byImportance
   // （事件分量 → 熱度名次 → 時間）補；段內照 byImportance 排。全頁不重複：一張卡只列在第一個挑到它的分類
   const PER = 3;
@@ -205,18 +205,17 @@
   function overview(ps, now, recent) {
     if (!ps) return null;
     const span = recent ? `近 ${windowHours()} 小時` : '最近一批';
+    // 不放「各分類」標題、說明與排名（使用者 2026-12-17 定案）：排只剩塊與塊之間的細線，排名留給輔助技術（aria-label）
     const block = ({ r, secs }) => {
-      const hid = `fp-r-${r.id}`;
       const empty = secs.filter((p) => !p.n);
-      return h('section', { class: 'fp-row', 'data-row': B.rowKey(r.id), 'aria-labelledby': hid }, [
-        h('h3', { class: 'fp-row-h', id: hid }, [r.title || r.id]),
+      return h('section', { class: 'fp-row', 'data-row': B.rowKey(r.id), 'aria-label': r.title || r.id }, [
         ...secs.filter((p) => p.n).map(({ cat, n, pick }) => {
           // 同分類頁：上方小字不列這段的分類
           const rows = pick.map((c) => R.row(c, { page: cat.id, time: agoTime(c, now), tag: 'li' })).filter(Boolean);
           const sid = `fp-s-${cat.id}`;
           return h('section', { class: 'fp-sec', 'aria-labelledby': sid, 'data-c': cat.id }, [
             // 段標題黏在工具列下方；整條連到分類頁（N＝時間窗內這個分類的張數）
-            h('h4', { class: 'fp-sec-h', id: sid }, [h('a', { class: 'fp-sec-a', href: `./?c=${encodeURIComponent(cat.id)}` }, [
+            h('h2', { class: 'fp-sec-h', id: sid }, [h('a', { class: 'fp-sec-a', href: `./?c=${encodeURIComponent(cat.id)}` }, [
               h('span', { class: 'fp-sec-t' }, [nameOf(cat)]), h('span', { class: 'fp-sec-n' }, [seeAll(n)]),
             ])]),
             rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個分類${span}的卡都列在前面的分類裡。`]),
@@ -225,11 +224,7 @@
         empty.length ? h('p', { class: 'fp-map-empty' }, [`${span}沒有新卡：${empty.map((p) => nameOf(p.cat)).join('、')}`]) : null,
       ]);
     };
-    return h('section', { class: 'fp-map', 'aria-labelledby': 'fp-map-h' }, [
-      h('h2', { class: 'fp-map-h', id: 'fp-map-h' }, ['各分類']),
-      h('p', { class: 'fp-map-sub' }, [`${span}，每個分類最重要的 ${PER} 張；焦點新聞全收（可多於 ${PER} 張），同一張只列一次。`]),
-      ...ps.map(block),
-    ]);
+    return h('section', { class: 'fp-map', 'aria-label': '各分類' }, ps.map(block));
   }
   // 列的卡沒變、只有張數變了：就地改「看全部 N 張」（N 變 0 的會換鍵、整頁重畫）
   function syncCounts(ps) {

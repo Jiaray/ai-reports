@@ -118,10 +118,8 @@
 @media(hover:hover){[data-look=standard] :is(.fp,.th) .fp-chip[aria-pressed=false]:hover{background:var(--surface);color:var(--accent)}}
 [data-look=standard] :is(.fp,.th) .fp-fq-clear{color:var(--link)}
 /* 各分類（front.css 的 .fp-map）：系統字、不用排色短線；段標題粗底線 */
-[data-look=standard] .fp-map-h{font:var(--fw-head) clamp(20px,.8vw + 17px,24px)/1.3 var(--font-sans);letter-spacing:0;color:var(--text-head)}
-[data-look=standard] :is(.fp-map-sub,.fp-sec-none,.fp-map-empty){font-family:var(--font-sans);letter-spacing:0;color:var(--text-3)}
-[data-look=standard] .fp-row{border-top:var(--hair) solid var(--border)}
-[data-look=standard] .fp-row-h{font:var(--fw-head) 17px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-head)}
+[data-look=standard] :is(.fp-sec-none,.fp-map-empty){font-family:var(--font-sans);letter-spacing:0;color:var(--text-3)}
+[data-look=standard] .fp-row+.fp-row{border-top:var(--hair) solid var(--border)}
 [data-look=standard] .fp-sec-h{border-bottom:2px solid var(--text)}
 [data-look=standard] .fp-sec-t{font:700 15px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-head)}
 [data-look=standard] .fp-sec-t::before{content:none}
