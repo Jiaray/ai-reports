@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0579",
+ "title": "Linux 核心 kTLS 提權漏洞「Dirty Wrap」CVE-2026-145930：一般使用者可取得 root，另有容器逃逸回報",
+ "line": "漏洞程式碼自核心 v4.20（2018 年）起就存在，主流發行版受影響",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T03:26:51+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心"
+  ],
+  "keyword": [
+   "Dirty Wrap",
+   "CVE-2026-145930",
+   "kTLS",
+   "容器逃逸"
+  ]
+ },
+ "summary_html": "研究人員揭露 Linux 核心中負責為程式處理 TLS 加密的 kTLS 元件存在漏洞「Dirty Wrap」（CVE-2026-145930），本機一般權限使用者可藉此取得 root。另有一位研究人員回報，在特定條件下可利用它從 Docker 容器逃逸到主機。Lobsters 上的貼文標題寫明，受影響範圍涵蓋從核心 v4.20（2018 年）到 v7.4-rc6 的所有核心。The Hacker News 稱多個主流發行版受影響，但摘要沒有列出實際版本、修補狀態或是否已遭利用，也沒有受害規模。這是本機提權，攻擊者需先取得低權限帳號或容器內執行環境。",
+ "dive_html": "提權漏洞常與其他入口串接：被盜帳號、有問題的網站程式或共用主機租戶取得低權限後，再用它一步拿下整台機器。容器與主機共用核心，核心有洞就可能破壞隔離，因此跑容器、多人共用的伺服器與測試環境應先修補。利用狀態與修補版本目前不明，應優先查發行版安全公告。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 kTLS，v4.20（2018）至 v7.4-rc6（依 Lobsters 貼文標題）；CVE-2026-145930；利用狀態：未說明（有容器逃逸回報）"
+  },
+  {
+   "name": "處置",
+   "html": "套用發行版發布的核心更新並重新開機；修補前縮減本機登入帳號、收緊容器權限"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "time": "2026-12-17T03:26:51+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "time": "2026-12-17T06:54:22+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "4 points",
+   "family": "seclists.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

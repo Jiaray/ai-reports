@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0606",
+ "title": "16 個假冒 Solidity 工具的 Open VSX 套件藏木馬，以以太坊合約取得下載網址並把酬載藏在 JPEG",
+ "line": "Unit 42 揭露針對 Windows、macOS、Linux 開發者的供應鏈攻擊，套件累積逾 20 萬次安裝紀錄",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T06:25:06+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Unit 42",
+   "Open VSX"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "Solidity",
+   "以太坊智慧合約",
+   "JPEG 隱寫"
+  ]
+ },
+ "summary_html": "ICSDA 資安日報整理 iThome 報導：Palo Alto Networks 旗下 Unit 42 揭露一起軟體供應鏈攻擊，駭客在 Open VSX 市集散布 16 個假冒 Solidity 開發工具的惡意延伸套件，鎖定 Windows、macOS 與 Linux 開發環境；套件下架前累積逾 20 萬次安裝紀錄，疑似遭灌水，Unit 42 今年 4 月調查時已全數下架。套件仿冒熱門 Solidity 套件並提供正常的程式碼靜態檢查功能。macOS 與 Linux 版植入以 Go 開發的惡意程式，分別透過 LaunchAgent 與 systemd 服務自動啟動；Windows 版修改登錄檔，每次登入執行惡意指令碼，並經以太坊遠端程序呼叫服務查詢智慧合約以取得下一階段指令碼的下載網址，即使下載伺服器被封鎖，合約內網址仍可更新。後續指令碼下載一張可正常開啟的 JPEG，圖片資料結束後附有混淆的程式碼，解碼後把約 11.8 MB 的 .NET 木馬直接載入記憶體執行，不寫入 DLL。其中兩個套件部署的 Go 惡意程式與今年 9 月 SleepyDuck 攻擊活動所用程式完全相同，但尚無足夠證據確認兩起活動直接相關。ICSDA 標示嚴重度「高危」、處置「需立即處理」。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "安裝這 16 個假冒 Solidity 延伸套件的開發者（Windows、macOS、Linux）；實際受害人數不明；漏洞編號：無（非漏洞）；ICSDA 嚴重度高危"
+  },
+  {
+   "name": "處置",
+   "html": "清查開發機是否安裝過這些套件並移除；檢查登錄檔、LaunchAgent、systemd 自動啟動項目與 IDE 異常子行程；若遭入侵，隔離並更換憑證與存取權杖；建立延伸套件白名單並核對發布者身分"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "假Solidity套件藏木馬於JPEG",
+   "url": "https://www.ithome.com.tw/news/181389",
+   "time": "2026-12-17T06:25:06+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

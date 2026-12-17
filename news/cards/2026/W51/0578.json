@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0578",
+ "title": "Cisco 警告 ASA、FTD 防火牆 VPN 網頁伺服器 CVSS 10.0 漏洞 CVE-2026-131524 已遭利用",
+ "line": "遠端未驗證攻擊者可能以 root 執行程式碼，影響啟用 IKEv2 遠端存取 VPN 或 SSL VPN 的設備",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T02:49:03+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Cisco"
+  ],
+  "keyword": [
+   "Cisco ASA",
+   "Cisco FTD",
+   "CVE-2026-131524",
+   "VPN"
+  ]
+ },
+ "summary_html": "Cisco 警告 Secure Firewall ASA 與 FTD 軟體存在滿分漏洞 CVE-2026-131524（CVSS 10.0），源於 VPN 網頁伺服器對內部緩衝區處理不當，遠端未驗證攻擊者送出特製 HTTP 請求，即可能導致當機（DoS），或以 root 權限執行任意程式碼而完全控制設備。設備只要啟用帶 client services 的 IKEv2 遠端存取 VPN 或 SSL VPN 即受影響，管理員可用「show running-config」尋找 crypto ikev2 enable … client-services 與 webvpn enable 設定；Secure Firewall Management Center（FMC）不受影響。Cisco 說，這是在處理技術支援案件時發現，且確認 2026 年 11 月已遭實際利用；雖然漏洞到今天才公開，但已在 2026 年 9 月的安全強化公告所列的軟體版本中修補。The Hacker News 稱受害規模、攻擊者身分原文未提供。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Cisco Secure Firewall ASA、FTD 軟體（啟用 IKEv2 RA VPN client services 或 SSL VPN 者）；CVE-2026-131524、CVSS 10.0；利用狀態：已遭利用（2026 年 11 月起，依 Cisco）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 Cisco 2026 年 9 月安全強化公告所列、已含修補的軟體版本；先盤點啟用遠端存取 VPN 的設備並檢查日誌"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "time": "2026-12-17T03:04:36+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "time": "2026-12-17T02:49:03+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

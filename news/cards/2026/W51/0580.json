@@ -1,0 +1,99 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0580",
+ "title": "Redis 證實開發系統遭入侵：兩名工程師 GitHub 帳號遭冒用，攻擊者另取走 26 個客戶資料庫備份",
+ "line": "惡意工作流程觸及 Linux 套件簽署金鑰，Redis 稱尚未發現套件或映像檔遭竄改並已更換簽署金鑰",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-16T20:54:08+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Redis",
+   "GitHub",
+   "StepSecurity"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "GitHub Actions",
+   "套件簽署金鑰"
+  ]
+ },
+ "summary_html": "Redis 12 月 16 日證實其開發系統遭入侵。據兩家資安公司表示，攻擊者週一利用兩名 Redis 工程師的 GitHub 帳號，向 Redis 九個程式碼儲存庫推送傾印機密的工作流程，其中兩個觸及用來簽署 Redis Linux 套件的建置環境。Redis 聲明，攻擊者確實取得部分機密，並另外取得 26 個客戶資料庫的備份資料（HN 標題稱 8.4 MB）；沒有發現官方用戶端函式庫受影響，目前也未確認套件或容器映像檔遭竄改，版本審查仍在進行。Redis 追溯，入侵可回推至 12 月 13 日：攻擊者先進入一個管理軟體測試結果的服務，並用遭盜用的存取金鑰讀取儲存的憑證，隨後才以遭盜用的 GitHub 權杖推送，聲明並未點名任何工程師帳號，也未說明最初如何取得立足點。StepSecurity 追查指出，最嚴重的暴露來自 Redis 維護的壓測工具 memtier_benchmark，其 12 月 8 日釋出版本的簽署工作載入了 packages.redis.io 的 APT 索引私鑰。Redis 已更換開源版簽署金鑰、為 APT 與 RPM 分別建立金鑰，改用 AWS KMS 產生簽章，並重新簽署目前 packages.redis.io 上的 APT 與 RPM 套件。",
+ "dive_html": "這是典型的 CI 機密外洩路徑：能寫入儲存庫就能新增工作並讀到環境中的機密，所以簽署金鑰不該放在 GitHub Actions。Redis 改用 KMS 讓私鑰不進入 CI，是值得借鏡的做法。對使用 packages.redis.io 安裝的團隊，需留意舊金鑰失效後的簽章驗證設定。目前「無竄改」是 Redis 到目前審查範圍內的說法，尚未完結。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Redis 開發系統與九個儲存庫；26 個客戶資料庫備份遭取走；官方套件與映像檔尚未發現竄改；漏洞編號：無；利用狀態：已遭入侵"
+  },
+  {
+   "name": "處置",
+   "html": "若從 packages.redis.io 安裝或更新 Redis，依 Redis 公告更新信任金鑰；檢查自家 GitHub Actions 的機密範圍與簽署金鑰存放位置"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "time": "2026-12-16T20:54:08+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "time": "2026-12-17T02:45:47+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "241 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50923985",
+   "family": "redis.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 241,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

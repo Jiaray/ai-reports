@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0567",
+ "title": "Google 推出前沿資安模型 Gemini Titanium，僅限審核通過的夥伴使用",
+ "line": "Google 稱五組研究者用它在 48 小時內找出逾 100 個關鍵系統零時差漏洞",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T00:00:35+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Google DeepMind"
+  ],
+  "person": [
+   "Raluca Ada Popa"
+  ],
+  "keyword": [
+   "Gemini Titanium",
+   "Fairwind Beacon",
+   "零時差漏洞"
+  ]
+ },
+ "summary_html": "Google 12 月 16 日發表首個專為資安打造的前沿模型 Titanium（Gemini Titanium），先開放給少數夥伴機構，不是公開上市。Google 說它針對七類資安工作設計：漏洞發掘、漏洞利用、滲透測試、漏洞修補、惡意程式逆向、資安營運輔助與 AI 紅隊演練。公司稱，把模型交給五位資安研究者與團隊後，他們在 48 小時內於「網際網路關鍵系統」中找出超過 100 個零時差漏洞；在 WebExploitBench、SRE Bench 與 SEC-bench Pro 等基準上，Titanium 也勝過 OpenAI 的 GPT Astra 與 Anthropic 的 Claude Fable。Google 同時擴充既有的 Fairwind 受信夥伴計畫，新增面向關鍵基礎設施防禦與專業測試的 Fairwind Beacon 層級，供經審核的政府機關、關鍵基礎設施業者與資安公司使用。Google DeepMind 的 Raluca Ada Popa 在部落格寫道，攻擊者開始用代理自動化攻擊，標準防禦已不夠。Titanium 承接 10 月底發表的 Gemini 4 Carbon，後者並非專用資安模型，但已強化資安能力。",
+ "dive_html": "限制存取是和 OpenAI、Anthropic 近期資安模型相同的做法，反映業界把「攻擊能力可能外溢」視為發布門檻。可信度上，100 個零時差與基準領先都是 Google 自己的說法，原文沒有交代漏洞的嚴重度分布、確認方式與其他模型的比較條件。對防守方的意義在於，能拿到 Beacon 層級的組織與拿不到的組織之間，漏洞發掘速度可能出現落差。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "time": "2026-12-17T03:52:28+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "time": "2026-12-17T06:01:11+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Slashdot",
+   "title": "Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Critical Vulnerabilities In 48 Hours",
+   "url": "https://tech.slashdot.org/story/26/12/16/1656251/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+   "time": "2026-12-17T01:00:00+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "44 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+   "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+   "time": "2026-12-17T00:00:35+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "time": "2026-12-17T00:03:28+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "628 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "family": "blog.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "CNBC",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "time": "2026-12-17T00:39:42+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 1,
+  "media_weight": 5,
+  "community": {
+   "hn": 628,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

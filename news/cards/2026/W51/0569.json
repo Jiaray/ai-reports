@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0569",
+ "title": "ARC Prize 公布核驗結果：GPT-6.3 Astra 在 ARC-AGI-3 以廠商適配接法拿下 100%，標準框架 83.0%",
+ "line": "兩種測法的差異在跨步推理狀態是否保留，標準框架成績 83.0% 刷新榜首",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T03:41:49+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ARC Prize",
+   "OpenAI"
+  ],
+  "keyword": [
+   "ARC-AGI-3",
+   "GPT-6.3 Astra",
+   "基準測試"
+  ]
+ },
+ "summary_html": "ARC Prize 公布 OpenAI GPT-6.3 Astra 在 ARC-AGI（Verified）的核驗成績：ARC-AGI-3 在廠商適配接法（provider adapter）下為 100.0%，花費 1.29 萬美元；在標準測試框架下為 83.0%，花費 2.21 萬美元，ARC Prize 稱這是標準框架的最高分。其他兩代題庫的成績為 ARC-AGI-2 95.8%（每題 0.66 美元）與 ARC-AGI-1 98.5%（每題 0.17 美元）。據新智元報導，標準框架要求單步無狀態作答，廠商適配接法則允許模型保留跨步推理狀態並自動壓縮記憶，所以成本反而較低；同榜的 Claude Fable 5.2 高檔約 79%、中檔約 73%，前代 GPT-6 Astra 極高檔約 60%。ARC-AGI-3 把模型放進從未見過的回合制互動環境中現學現用，人類基準線設為 100%。",
+ "dive_html": "100% 與 83% 兩個數字不能放在同一張排行裡比：前者允許保留跨步狀態，是廠商自行適配的結果；後者的標準框架才是和其他模型可比的成績。真正的訊號是互動式推理題在一年內從個位數百分比推到八成以上，但這仍是單一基準測驗，不能直接等同通用能力。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩",
+   "url": "https://aihot.news/items/fs8xncfrkzytocys6yoyqj01u",
+   "time": "2026-12-17T03:41:49+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "刚刚，GPT-6.3满分通关ARC-AGI-3，同日攻克丘成桐四极小球面猜想",
+   "url": "https://www.36kr.com/p/4115563759847176",
+   "time": "2026-12-17T08:26:39+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0577",
+ "title": "FortiWeb 嚴重漏洞 CVE-2026-142383 修補後遭攻擊：資安業者觀察到駭客建立後門管理員帳號、竊取設定",
+ "line": "驗證繞過漏洞 CVSS 9.8，Fortinet 12 月 9 日已修補，公開 PoC 後出現攻擊嘗試",
+ "born_at": "2026-12-17T08:49:36+08:00",
+ "first_reported_at": "2026-12-17T00:36:21+08:00",
+ "updated_at": "2026-12-17T08:49:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Fortinet",
+   "Lava Security"
+  ],
+  "person": [
+   "Gwendal Guegniaud"
+  ],
+  "keyword": [
+   "FortiWeb",
+   "CVE-2026-142383",
+   "路徑穿越",
+   "驗證繞過"
+  ]
+ },
+ "summary_html": "Fortinet 在 12 月 9 日揭露並修補 FortiWeb 管理介面的路徑穿越漏洞 CVE-2026-142383（CVSS 9.8），遠端未驗證攻擊者可繞過驗證並以管理員身分執行請求。該漏洞由 Fortinet 產品安全研究員 Gwendal Guegniaud 使用 Claude Mythos 模型在內部發現。受影響版本為 FortiWeb 8.0.2 至 8.0.5（修補於 8.0.6）、7.6.5 至 7.6.9（7.6.10）、7.4.10 至 7.4.13（7.4.14）與 7.2.12（7.2.13）。新創資安公司 Lava Security 12 月 16 日表示，公開 PoC 約在 12 月 13 日出現，其 12 月 15 日上線的蜂巢（honeypot）在兩小時內記錄到第一次攻擊嘗試，共來自八個來源；攻擊者建立後門管理員帳號、竊取裝置設定與儲存的密碼，並嘗試進入內部應用程式。Fortinet 的公告並未註明漏洞已遭利用；Help Net Security 稱這次攻擊繞過了先前的修補。",
+ "dive_html": "FortiWeb 是放在網站前的 WAF，一旦管理介面被接管，攻擊者可拿到設定與憑證再橫向進入內網，因此風險高於單純的設備當機。Lava Security 的觀察來自蜂巢，無法直接代表實際受害規模；對自家有對外開放管理介面的團隊來說，優先順序是：先確認版本、立即升級、再檢查是否出現陌生管理員帳號。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "FortiWeb 8.0.2–8.0.5、7.6.5–7.6.9、7.4.10–7.4.13、7.2.12；CVE-2026-142383、CVSS 9.8；利用狀態：已有 PoC、嘗試利用（Lava Security 蜂巢觀察，Fortinet 公告未註明遭利用）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 FortiWeb 8.0.6、7.6.10、7.4.14 或 7.2.13 以上版本；檢查是否有陌生管理員帳號與設定異動"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "time": "2026-12-17T04:42:34+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Help Net Security",
+   "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+   "time": "2026-12-17T00:36:21+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Critical Fortinet authentication bypass flaw under attack",
+   "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+   "time": "2026-12-17T02:26:52+08:00",
+   "added_at": "2026-12-17T08:49:36+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
