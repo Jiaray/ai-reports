@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0639",
+ "title": "獨立基準 RadAIBench：8 個前沿與醫療 AI 模型在完整胸腹部 CT 報告上失敗率達 81% 至 93%",
+ "line": "作者以 70 組 CT 測試，窄任務表現亮眼但完整報告仍遠不及放射科醫師",
+ "born_at": "2026-12-17T12:47:25+08:00",
+ "first_reported_at": "2026-12-16T19:02:32+08:00",
+ "updated_at": "2026-12-17T12:47:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "RadAIBench",
+   "Nvidia"
+  ],
+  "person": [
+   "Geoffrey Hinton"
+  ],
+  "keyword": [
+   "RadAIBench",
+   "CT 報告",
+   "放射科"
+  ]
+ },
+ "summary_html": "一位放射科從業者建立獨立、盲測的公開基準 RadAIBench，比較 8 個前沿與醫療 AI 模型在 356 張 X 光、CT、MRI 影像上的表現，並搭配真實放射科醫師口述報告。作者指出，在窄任務上模型表現亮眼：肢體 X 光骨折偵測前段模型約能抓到 90%，在胸腔積液、心臟肥大等明顯發現上也得分高。但在 70 組胸部與腹部 CT（30 組非顯影胸部 CT、40 組急診腹部 CT）的完整報告測試中，模型每次只拿到 48 張軸向切片、排成 12 張接觸圖，並以高推理強度運行；Nvidia 的原生 3D 專用模型 NV-Reason-CT 則直接讀完整 3D 影像。HN 標題稱 AI 在完整 CT 報告上失敗率為 81% 至 93%。作者自述並非反 AI，每天使用 AI，並指出真實放射學不是六項是非題清單。",
+ "dive_html": "這是單一作者的基準，餵給通用模型的 48 張切片限制可能低估能力，結論不應外推為「AI 不能做放射科」。它提醒的重點是評測方式：窄清單分數高，不代表能產出臨床可用的完整報告；評估醫療 AI 應看完整任務，而非單項偵測率。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "time": "2026-12-16T19:02:32+08:00",
+   "added_at": "2026-12-17T12:47:25+08:00",
+   "heat_raw": "561 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50917761",
+   "family": "radaibench.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 561,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

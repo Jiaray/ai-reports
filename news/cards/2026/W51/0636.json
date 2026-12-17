@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0636",
+ "title": "PHP 發布 8.5.12 等四個版本修補兩個免驗證遠端程式碼執行漏洞，mod_php 風險最高",
+ "line": "CVE-2026-109618 與 CVE-2026-109619 影響所有處理網頁請求的 PHP 安裝，官方呼籲立即更新",
+ "born_at": "2026-12-17T12:47:25+08:00",
+ "first_reported_at": "2026-12-17T03:56:01+08:00",
+ "updated_at": "2026-12-17T12:47:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "PHP 安全團隊"
+  ],
+  "keyword": [
+   "PHP",
+   "CVE-2026-109618",
+   "CVE-2026-109619",
+   "mod_php",
+   "PHP-FPM"
+  ]
+ },
+ "summary_html": "PHP 官方公告，PHP 8.5.12、8.4.27、8.3.36 與 8.2.35 修補兩個可導致免驗證遠端程式碼執行的重大漏洞，呼籲所有使用者立即更新。受影響範圍涵蓋所有處理網頁請求的 PHP 安裝，包括 PHP-FPM、Apache mod_php、php-cgi、FrankenPHP 與 LiteSpeed；官方認為 mod_php 風險最高，且有已展示的利用方式：免驗證請求可在任何應用程式碼執行前觸發攻擊。兩個漏洞為：CVE-2026-109618（GHSA-w8hw-w9fx-j79w），記憶體不足處理可能在內部請求資料僅部分初始化時中斷 PHP，後續清理誤把無效資料當有效；CVE-2026-109619（GHSA-6wmf-4rv5-p3rp），請求專屬的內部狀態在底層記憶體釋放後仍存在，同一 worker 處理後續請求時可能在正常初始化前使用該過期狀態。Linux 發行版與 LTS 廠商已事先取得修補；PHP 8.1 及更早版本不再有官方更新，但因嚴重性，安全團隊為 7.4、8.0 與 8.1 提供最小化的原始碼回移修補。無法立即更新時，官方列出可降低特定攻擊路徑暴露面的措施（例如對 CVE-2026-109618 設定 memory_limit=-1，並盡量以 php_admin_value 之類方式避免被應用覆寫），但強調只有更新才是完整解法。",
+ "dive_html": "免驗證 RCE 加上 mod_php 可在應用程式碼之前觸發，意味著不必有應用層漏洞就可能被打，對仍跑 PHP 的網站與後台服務屬最高優先處置。HN 此文獲 176 分，顯示社群高度關注。台灣仍有大量舊版 PHP 站點，若在不受支援的 8.1 以前版本，應確認供應商的回移修補或規劃升級；暫時緩解僅限縮部分路徑，不應拖延更新。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "PHP 8.5、8.4、8.3、8.2 修補版之前的版本，以及不再受支援的 8.1 及更早版本；CVE-2026-109618、CVE-2026-109619；嚴重度為官方稱「重大」（CVSS 原文未提供）；利用狀態：mod_php 有已展示的免驗證利用，是否已遭實際攻擊原文未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "更新至 PHP 8.5.12、8.4.27、8.3.36 或 8.2.35；舊版向發行版或 LTS 廠商詢問回移修補，或使用官方提供的最小回移（7.4、8.0、8.1）；暫時緩解不能取代更新。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Upcoming Critical PHP Security Release",
+   "url": "https://www.php.net/archive/2026.php",
+   "time": "2026-12-17T03:56:01+08:00",
+   "added_at": "2026-12-17T12:47:25+08:00",
+   "heat_raw": "176 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50925121",
+   "family": "php.net",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 176,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
