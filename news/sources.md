@@ -208,7 +208,6 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | atlas_obscura | Atlas Obscura | rss | https://www.atlasobscura.com/feeds/latest |  | 5 | 是 | life_news | 新聞 | en | lifestyle |  | 2026-11-26 |  | 旅行與冷知識 |
 | cell | Cell | rss | https://www.cell.com/cell/current.rss |  | 5 | 否 | papers | 論文 | en | deepread |  | 2026-11-26 |  | 每期目錄；文章頁擋抓取（403），用 feed 摘要 |
 | pragmatic_engineer | The Pragmatic Engineer | rss | https://blog.pragmaticengineer.com/rss/ |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-26 |  | 軟體團隊與產業；部分付費 |
-| nl_memia | Memia | newsletter | https://memia.substack.com/feed |  | 3 | 是 | newsletter_picks | 新聞 | en | ai |  | 2026-11-25 | 2026-11-26 | AI 電子報，每期拆成每則 |
 | sciencenews | Science News | rss | https://www.sciencenews.org/feed |  | 20 | 是 | science_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-11-26 |  |
 | import_ai | Import AI | rss | https://importai.substack.com/feed |  | 15 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-25 |  |  |
 | nl_bensbites | Ben's Bites | newsletter | https://www.bensbites.com/feed |  | 3 | 是 | newsletter_picks | 新聞 | en | ai |  | 2026-11-25 |  | AI 電子報，每期拆成每則 |
@@ -245,3 +244,4 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | new_neowin_net | Neowin | rss | https://www.neowin.net |  | 10 | 是 | discovered | 新聞 |  | scitech |  | 2026-11-26 |  | 發現 1 次；卡 @359；檢查未過 3 次，停用：網站抓不到（HTTP 403） |
 | xbox_wire | Xbox Wire | rss | https://news.xbox.com/en-us/feed/ |  | 10 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-26 |  | 使用者 2026-11-26 移除；官方公告 |
 | playstation_blog | PlayStation Blog | rss | https://blog.playstation.com/feed/ |  | 10 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-26 |  | 使用者 2026-11-26 移除；官方公告 |
+| nl_memia | Memia | newsletter | https://memia.substack.com/feed |  | 3 | 是 | newsletter_picks | 新聞 | en | ai |  | 2026-11-25 | 2026-11-26 | AI 電子報，每期拆成每則；2026-12-17 使用者停用：一期拆約 230 則、上線三週沒有收錄 |
