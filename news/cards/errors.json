@@ -2199,11 +2199,13 @@
     "2026-W51-0520"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.45；同事件串：G20 邁阿密峰會；相同的機構人物：外交部、川普、新華社、盧比歐、習近平、陸委會）",
    "proposed": {},
    "found_at": "2026-12-17T16:50:04+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-17T16:51:05+08:00",
+   "resolved_by": "model",
+   "resolution": "同一場川習四會後中美說法歧異的報導，原卡已含川普稱幾乎沒討論台灣的補充，屬重複開卡"
   },
   {
    "id": "E138",
@@ -2212,13 +2214,15 @@
     "2026-W51-0496"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.08）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-17T16:50:04+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-17T16:51:05+08:00",
+   "resolved_by": "model",
+   "resolution": "國科會沙崙園區保育規畫與環團批評草鴞棲地補償是同一件事，只是來源標題措辭不同"
   }
  ]
 }
