@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0877",
+ "title": "Broadcom 一次修補 13 個 VMware 漏洞，含 4 個 CVSS 9.3 重大漏洞，其中一項為 VM 逃逸",
+ "line": "ESX、Workstation、Fusion 等產品受影響，CVE-2026-149556 可由 VM 內管理員在主機執行程式碼",
+ "born_at": "2026-12-18T16:47:32+08:00",
+ "first_reported_at": "2026-12-18T13:18:19+08:00",
+ "updated_at": "2026-12-18T16:47:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Broadcom",
+   "VMware"
+  ],
+  "keyword": [
+   "CVE-2026-149556",
+   "VM 逃逸",
+   "SVGA"
+  ]
+ },
+ "summary_html": "Broadcom 週四發布更新，修補 VMware ESX、vCenter、Workstation、Fusion 與 Remote Console 的 13 個漏洞，其中 4 個為 CVSS 9.3 的重大漏洞，可在系統上執行任意程式碼。CVE-2026-149556 為 SVGA 虛擬顯示卡的堆積越界存取，具本機管理權限、且啟用 3D 加速的 VM 內攻擊者可在主機上執行程式碼，Broadcom 在補充 FAQ 中將其定性為 VM 逃逸。CVE-2026-149557 為 9PFS 共用資料夾堆積溢位（預設關閉），CVE-2026-149558 為 VMXNET3 越界寫入，CVE-2026-149568 則可透過誘使使用者開啟特製連結觸發。The Register 稱前三者可在主機執行程式碼，並把 SVGA 漏洞列為最嚴重者。",
+ "dive_html": "利用條件多半要求攻擊者已在客體機取得管理權限，所以首要風險是多租戶或不受信任工作負載的環境；桌面版 Workstation／Fusion 的特製連結漏洞則需要使用者互動。若環境無法立即升級，先停用不必要的 3D 加速與共用資料夾，是 FAQ 指出的低成本緩解。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "VMware ESX、vCenter、Workstation、Fusion、Remote Console 等；4 個重大漏洞：CVE-2026-149556（SVGA 虛擬顯示卡記憶體越界存取，ESX／Workstation／Fusion，需 VM 啟用 3D 加速）、CVE-2026-149557（9PFS 共用資料夾堆積溢位，預設關閉）、CVE-2026-149558（VMXNET3 越界寫入）、CVE-2026-149568（誘使使用者開啟特製連結），均為 CVSS 9.3；利用狀態：未說明（原文未提及遭利用）"
+  },
+  {
+   "name": "處置",
+   "html": "套用 Broadcom 發布的更新；補充 FAQ 指出停用 3D 圖形可降低 CVE-2026-149556 的暴露，但每台啟用 3D 的 VM 需重開客體作業系統"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "time": "2026-12-18T13:18:19+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "time": "2026-12-18T14:11:16+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

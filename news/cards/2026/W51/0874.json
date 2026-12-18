@@ -1,0 +1,124 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0874",
+ "title": "1Password 公布 11 月外洩根因：開發者受假面試騙下載惡意程式，GitHub 權杖被盜後客戶帳戶資料遭竊",
+ "line": "攻擊者從 LinkedIn 假招募官入手，最終把未經審核的程式推上生產環境匯出客戶紀錄",
+ "born_at": "2026-12-18T16:47:32+08:00",
+ "first_reported_at": "2026-12-18T01:40:40+08:00",
+ "updated_at": "2026-12-18T16:47:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "1Password",
+   "GitHub",
+   "LinkedIn"
+  ],
+  "keyword": [
+   "假面試",
+   "供應鏈",
+   "GitHub CLI OAuth 權杖",
+   "CI/CD 機密"
+  ]
+ },
+ "summary_html": "1Password 17 日公布 11 月資料外洩的根因分析。11 月初有人在 LinkedIn 冒充招募官，向一名開發者提出歐洲大型金融科技公司的後端職缺與「現場寫程式」測驗；開發者 11 月 14 日在個人電腦下載了含攻擊者惡意程式的專案。攻擊者利用既有 SSH 連線轉進該開發者只部署了部分防護工具的 1Password Linux 裝置，竊取其對公司內部 GitHub 組織的 GitHub CLI OAuth 權杖，複製私有儲存庫並取得 CI/CD 機密與 GitHub App 私鑰。攻擊者再推送一個標籤，因標籤保護規則設定不當而繞過核准，流水線把程式部署到生產環境；惡意程式加入資料庫匯出、更改 API 路徑並移除測試等步驟。公司 11 月 25 日已揭露外洩，這次報告補上入侵手法。",
+ "dive_html": "這起事件的關鍵弱點是「個人裝置上的開發者憑證」與「標籤保護設定失誤」兩處，而不是密碼管理器本身的加密。對台灣開發團隊的啟示在於：開發者的長效 OAuth 權杖與 CI/CD 機密應縮短效期、限縮範圍，發布標籤必須強制審核，並避免在含公司憑證的機器上執行外來面試題。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "1Password 客戶的姓名、電子郵件、帳號與用戶 ID、SRP 協定參數、邀請／佈建／帳號復原權杖與內部帳號中繼資料遭竊；公司稱未發現加密保險庫或其金鑰被存取"
+  },
+  {
+   "name": "處置",
+   "html": "公司已回滾服務並公布根因報告；原文未提供客戶端需採取的具體動作"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "time": "2026-12-18T16:13:51+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "time": "2026-12-18T14:04:58+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "假面試成資安破口，1Password 揭露遭駭始末",
+   "url": "https://infosecu.technews.tw/2026/12/18/1password/",
+   "time": "2026-12-18T15:16:35+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Technical analysis of the November 2026 security incident",
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "time": "2026-12-18T01:40:40+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "172 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50939388",
+   "family": "1password.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
+  "community": {
+   "hn": 172,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

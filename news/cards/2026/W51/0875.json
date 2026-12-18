@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0875",
+ "title": "ServiceNow AI 平台嚴重漏洞 CVE-2026-138442（CVSS 9.3）已遭有限度利用，免驗證即可繞過沙箱執行程式碼",
+ "line": "廠商已修補託管實例並通知受影響客戶，自架與夥伴須自行升級",
+ "born_at": "2026-12-18T16:47:32+08:00",
+ "first_reported_at": "2026-12-18T13:21:43+08:00",
+ "updated_at": "2026-12-18T16:47:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ServiceNow"
+  ],
+  "keyword": [
+   "CVE-2026-138442",
+   "沙箱逃逸"
+  ]
+ },
+ "summary_html": "ServiceNow 發布更新，修補 AI 平台的三個漏洞，其中 CVE-2026-138442（CVSS 9.3）是沙箱逃逸，免驗證使用者即可繞過腳本沙箱限制並執行任意程式碼。據 CVE.org 的描述，廠商在修補前偵測到「有限度的利用」，並已直接通知受影響客戶；但未公開攻擊開始時間、受影響組織數，也未說明攻擊是否成功。另兩個漏洞為 CVE-2026-133518（CVSS 6.9，存取控制缺陷，未驗證者在特定情況下可建立、修改或刪除實例資料）與 CVE-2026-129922（CVSS 8.7，XSS）。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "ServiceNow AI Platform 的 Zurich、Australia、Brazil 版本線（如 Zurich Patch 12 W46 前後版本、Australia Patch 5–9、Brazil Patch 2）；CVE-2026-138442，CVSS 9.3，沙箱逃逸、免驗證任意程式碼執行；利用狀態：已遭利用（廠商稱偵測到有限度利用）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至已修補版本；託管實例已由廠商更新，夥伴與自架客戶已取得更新。另修補 CVE-2026-133518（CVSS 6.9，存取控制）與 CVE-2026-129922（CVSS 8.7，XSS）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "time": "2026-12-18T13:21:43+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

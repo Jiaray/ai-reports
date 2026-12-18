@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 148,
+ "next_id": 150,
  "items": [
   {
    "id": "E1",
@@ -2366,6 +2366,33 @@
    "resolved_at": "2026-12-18T12:51:15+08:00",
    "resolved_by": "model",
    "resolution": "兩張是不同時段的強風特報（17 日下午至 18 日晚上與 18 日上午至 19 日晚上），屬各自生效的示警，並非同一件事重複開卡"
+  },
+  {
+   "id": "E148",
+   "kind": "info",
+   "cards": [
+    "2026-W51-0420"
+   ],
+   "found_by": "model",
+   "status": "suspected",
+   "note": "AP 引述消息人士稱兩名拉瓜迪亞機場管制員是被停職而非解僱，與卡上「已遭解僱」不同",
+   "proposed": {},
+   "found_at": "2026-12-18T16:47:32+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E149",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0865",
+    "2026-W51-0817"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.41；同事件串：普發現金爭議；相同的機構人物：立法院、總統府、郭雅慧）",
+   "proposed": {},
+   "found_at": "2026-12-18T16:47:32+08:00",
+   "resolved_at": null
   }
  ]
 }

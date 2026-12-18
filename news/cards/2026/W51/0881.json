@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0881",
+ "title": "Anthropic 與 Arm 共推「模型硬體標準」MHS，已有 200 家客戶，英飛凌、恩智浦參與測試",
+ "line": "Anthropic 把 MCP 的思路延伸到實體設備，讓大模型直接操作工廠與實驗室硬體",
+ "born_at": "2026-12-18T16:47:32+08:00",
+ "first_reported_at": "2026-12-18T16:26:50+08:00",
+ "updated_at": "2026-12-18T16:47:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "GB"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "Anthropic",
+   "Arm",
+   "英飛凌",
+   "恩智浦"
+  ],
+  "keyword": [
+   "Model Hardware Standard",
+   "MHS",
+   "MCP",
+   "物理 AI"
+  ]
+ },
+ "summary_html": "Anthropic 於 12 月 16 日宣布與晶片設計公司 Arm 共同推進「模型硬體標準」（Model Hardware Standard，MHS），把兩年前以 MCP 在軟體世界驗證的做法延伸到實體硬體。據彭博社報導，MHS 仍在研究預覽階段，Anthropic 稱已有 200 家客戶使用，涵蓋生命科學、航太與機器人。英飛凌、恩智浦、優傲機器人、斗山機器人、亞馬遜 AWS、甲骨文，以及丹納赫、凱杰、帝肯等已參與技術測試或產品適配；目前公開的合作名單中沒有中國大陸企業。MHS 的核心是一套標準化硬體驅動，把設備操作抽象成讀寫等基本指令，工程師可用自然語言描述設備能力、參數與安全限制，自動產生供 AI 查閱的設備參考文件；智慧體可經 MCP、命令列或 API 呼叫設備，高速操作則改由確定性腳本執行。Anthropic 稱實驗室或工廠整合硬體通常要數週到數月，MHS 有望縮到數小時甚至數分鐘；華盛頓大學接入六台設備不到一週，卡內基美隆大學讓一類劑量反應實驗的速度提升到約三倍。",
+ "dive_html": "這是把 MCP 的「統一接口」策略從軟體搬到硬體，競爭點不在模型本身，而在誰定義設備與 AI 之間的介面。200 家客戶與主要 MCU、機器人廠商參與，讓它有機會成為事實標準；但目前仍是研究預覽，Anthropic 自述的整合時間縮短幅度也未經第三方驗證。中國大陸廠商缺席，後續是否出現並行標準，值得追蹤。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "刚刚，Anthropic联手Arm抢定物理AI标准，英飞凌、恩智浦等200家客户先行，宇树G1已接入相关框架",
+   "url": "https://www.36kr.com/p/4117343054024961",
+   "time": "2026-12-18T16:26:50+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

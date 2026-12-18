@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0876",
+ "title": "SonicWall 修補 SMA 1000 管理 API 驗證繞過漏洞 CVE-2026-152654（CVSS 9.8），疑似已有利用嘗試",
+ "line": "影響 12.4.x 韌體，管理介面可達者免驗證可讀取設定，部分情況可接管作業系統",
+ "born_at": "2026-12-18T16:47:32+08:00",
+ "first_reported_at": "2026-12-18T13:21:26+08:00",
+ "updated_at": "2026-12-18T16:47:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "SonicWall",
+   "Anthropic"
+  ],
+  "keyword": [
+   "CVE-2026-152654",
+   "SMA 1000"
+  ]
+ },
+ "summary_html": "SonicWall 發布安全修補，處理 SMA 1000 系列的嚴重漏洞 CVE-2026-152654（CVSS 9.8）。公告指出，12.4.x 韌體的管理主控台 REST API 存在驗證繞過，能連到管理介面的遠端未驗證攻擊者可讀取設備設定並更改與安全相關的設定；若 SSH 可連線，還可能接管底層作業系統。漏洞由 Anthropic 技術人員 Vlad Stolyarov 發現並通報。SonicWall 表示知悉疑似針對此漏洞的利用嘗試，但對客戶系統造成影響仍未證實。",
+ "dive_html": "",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "SonicWall SMA 1000 系列 6210、7210、8200v 執行 12.4.3-03670（platform-hotfix）及更舊版本；CVE-2026-152654，CVSS 9.8，管理主控台 REST API 驗證繞過；利用狀態：嘗試利用（廠商稱知悉疑似利用嘗試，客戶系統遭影響尚未證實）。12.5.* 與 SMA 100 系列不受影響"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 12.4.3-04052（platform-hotfix）或更新版本；暫時緩解為限制管理介面只對受信任管理網段開放、SSH 只開放特定管理員位址，並檢查來自管理網段外的管理 API 請求"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "time": "2026-12-18T13:21:26+08:00",
+   "added_at": "2026-12-18T16:47:32+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
