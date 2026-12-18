@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0843",
+ "title": "Cocos 官方 AI 編輯器 PinK 0.0.2.4 Beta：加入文生 3D、自動綁骨、116 個編輯器工具與 Cocos 4 粒子子發射器",
+ "line": "PinK Beta 新增 3D 生成、遠端 Bundle 內建伺服器，並升級到 VS Code 1.145.3 工作台",
+ "born_at": "2026-12-18T12:49:52+08:00",
+ "first_reported_at": "2026-12-18T09:53:08+08:00",
+ "updated_at": "2026-12-18T12:49:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "PinK",
+   "Cocos 4",
+   "Cocos Creator",
+   "Beta",
+   "OpenPaaS",
+   "MCP"
+  ]
+ },
+ "summary_html": "Cocos 論壇 12 月 18 日發布 PinK 0.0.2.4 Beta 版更新日誌，官方稱這是 Beta，功能仍在完善、可能有已知或未知問題。主要新增：- 資產：可預覽 `*.model.ts`、`*.model.js` 構築的模型，存檔後可重建，也可拖入場景或在 Inspector 選為腳本組件；支援 glTF `KHR_texture_transform` 擴充的 rotation 與 texCoord。- Agent 與 Chat：本機 Chat 可依任務載入內建 Skills，涵蓋場景、資源、Prefab、2D 介面、2D 玩法與 OpenPaaS 構建；支援文生 3D、單圖與多視圖生 3D、模型綁骨檢查、自動綁骨、動畫預設與生成；內建 Chat 的 116 個編輯器工具統一走視窗級介面，寫入許可綁定到具體呼叫與參數，中文確認卡片列出對象與影響。- 影像：高清生圖、模型自動路由與四視圖拆分，拆分結果可用於 3D 建模。- 構建：可用內建伺服器提供遠端 Bundle，並開放平台構建選項，包括 Windows 原生平台設定與 SUDV2 內建伺服器選項。- Cocos 4：粒子系統新增時間縮放、子發射器（可由碰撞觸發）、批次處理與碰撞；動畫支援全域與元件級時間縮放，局部光源新增邊緣衰減參數，內建景深改進圓盤模糊並新增高斯濾波選項。- 工作台升級到 VS Code 1.145.3；計費支援 DeepSeek-V4.1-Flash 忙閒時計價與快取計費。- 修正：編輯器內預覽偶發黑屏與掉幀、Hierarchy／Assets 面板選單與貼上、場景相機拖動等問題。貼文共 8 則回覆，素材未提供回覆內容。",
+ "dive_html": "這版把 PinK 從「編輯器內的 AI 對話」推向可處理 3D 生成、綁骨與構建的完整工具鏈，重點是寫入許可綁定到單次呼叫與參數，降低 AI 改專案時誤寫的風險。更新日誌同時含 Cocos 4 的粒子與景深功能，使用 Cocos 4 預覽版的團隊可試；仍是 Beta 且項目多為新功能，生產專案不宜貿然切換，並需留意論壇已有 PinK 的 glb 貼圖與九宮格回報。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "PinK 0.0.2.4 Beta 版本发布",
+   "url": "https://forum.cocos.org/t/topic/178463",
+   "time": "2026-12-18T09:53:08+08:00",
+   "added_at": "2026-12-18T12:49:52+08:00",
+   "heat_raw": "199 瀏覽 / 8 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

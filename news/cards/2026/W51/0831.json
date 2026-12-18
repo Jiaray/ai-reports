@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0831",
+ "title": "macOS securityd 可被任何本機程序取得 System 鑰匙圈主金鑰，macOS 27.3 已修補",
+ "line": "研究者公開的 PoC 顯示非管理員、沙盒程序也能經舊版 CSSM API 取出主金鑰並離線解密",
+ "born_at": "2026-12-18T12:49:52+08:00",
+ "first_reported_at": "2026-12-18T06:02:08+08:00",
+ "updated_at": "2026-12-18T12:49:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple"
+  ],
+  "person": [
+   "Nicolas Seriot"
+  ],
+  "keyword": [
+   "macOS",
+   "securityd",
+   "System 鑰匙圈",
+   "CSSM"
+  ]
+ },
+ "summary_html": "研究者 Nicolas Seriot 公開分析指出，macOS 的 `/usr/sbin/securityd` 在 macOS 15.7.4 到 macOS 27.3 beta 2 之間存在問題：本機程序呼叫舊版 CSSM 鑰匙圈 API 的 `CSSM_DeriveKey` 並把憑證參數設為 NULL，就能無需提示地取得 System 鑰匙圈的主金鑰，非管理員與沙盒內的呼叫端也可行，取得的金鑰可離線解密 System 鑰匙圈內的項目，例如 Wi-Fi 密碼與私鑰。作者指出，原始碼中 `KeychainDatabase::extractMasterKey()` 雖接收憑證參數卻從未使用，雖然註解寫著要強制重新驗證，實際上沒有驗證。文章列出兩個概念驗證程式，並指受保護目錄（如 ~/Downloads、~/Desktop）下執行會因 TCC 而失敗。作者標示 macOS 27.3 已修補；文中沒有提到已被實際利用，CVE 編號與 CVSS 原文未提供。",
+ "dive_html": "這是本機提權／資料外洩類問題，需先取得本機執行權限，所以較適合與其他入侵鏈組合（例如惡意軟體落地後讀取 Wi-Fi 與服務憑證），風險隨使用 macOS 的開發機數量上升；Apple iOS 27.3 已在近日釋出，macOS 開發機應一併更新。文章公開了可重現程式，修補前缺口有被模仿的可能，建議優先更新含公司 Wi-Fi 或憑證的開發筆電。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "macOS 15.7.4 至 macOS 27.3 beta 2 的 securityd；本機程序即可取得 System 鑰匙圈主金鑰；CVE 與 CVSS 原文未提供；利用狀態：已有 PoC。"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 macOS 27.3。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "macOS securityd hands the System keychain master key to any process",
+   "url": "https://seriot.ch/security/macos_securityd_system.html",
+   "time": "2026-12-18T06:02:08+08:00",
+   "added_at": "2026-12-18T12:49:52+08:00",
+   "heat_raw": "4 points",
+   "family": "seriot.ch",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
