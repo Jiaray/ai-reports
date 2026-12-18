@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0938",
+ "title": "NVIDIA/physicsnemo：以 PyTorch 為基礎的物理 AI 與科學機器學習開源框架",
+ "line": "提供氣象、空氣動力、結構力學等領域的訓練配方，支援 ShardTensor 領域平行",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "keyword": [
+   "PhysicsNeMo",
+   "物理機器學習",
+   "PyTorch",
+   "ShardTensor",
+   "MeshGraphNet"
+  ]
+ },
+ "summary_html": "NVIDIA PhysicsNeMo 是以 PyTorch 為基礎的開源框架，用於物理機器學習、科學機器學習與工程科學 AI，提供可重用的函式庫元件與端到端訓練配方，安裝指令為 `pip install &quot;nvidia-physicsnemo[cu13]&quot;`。README 列出的應用涵蓋：統一外部空氣動力學（表面與體積模型）、StormCast 區域天氣生成預報、半導體封裝底部填充預測、結構與碰撞動力學代理模型、地球物理的擴散式全波形反演、心血管流場降階預測、資料中心氣流與熱設計、金屬燒結變形預測。專案強調三點：PyTorch 原生且可組合；支援網格、點雲、圖與巢狀物理場等科學表示；ShardTensor 領域平行，可與 DDP 或 FSDP2 並用，把單一高解析度樣本拆到多張 GPU。生態系另有 PhysicsNeMo Curator 等資料準備工具。主要語言 Python，當日新增 37 顆星。",
+ "dive_html": "這是 NVIDIA 以 GPU 軟體棧延伸到科學計算的又一個入口：賣點是把現有 PyTorch 流程直接用在網格與物理場資料，並以領域平行解決單一樣本太大的問題。README 沒有列出相對傳統數值模擬的速度或精度數字，採用前需要自行用領域資料驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "NVIDIA/physicsnemo - PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "time": null,
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "+37 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

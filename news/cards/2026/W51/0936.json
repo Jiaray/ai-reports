@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0936",
+ "title": "Leonxlnx/cinetic：讓編碼代理以程式生成動態設計影片的 Cinetic Studio",
+ "line": "提供給 Codex 與 Claude Code 的技能與外掛，能寫腳本、做動畫、配樂並檢查輸出",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "Cinetic Studio",
+   "Remotion",
+   "動態設計",
+   "編碼代理",
+   "技能"
+  ]
+ },
+ "summary_html": "Cinetic v3 是給編碼代理使用的動態設計技能：使用者給代理一份簡報（產品發表、功能示範、更新或解說），Cinetic Studio 協助代理寫腳本、替插圖加動畫、配合音樂剪輯並檢查輸出，成品包括影片與可修改的原始碼。README 的展示是一支 60 秒、1080p60 的短片，附字幕與片尾。安裝方式：獨立技能用 `npx skills add Leonxlnx/cinetic --skill cinetic-studio`，或把 skills/cinetic-studio 複製到代理的技能資料夾；Codex CLI 與 Claude Code 皆有外掛（透過各自的 plugin marketplace 指令），外掛同時包含 Studio 與 Cinetic 2 Remotion 套件。本機算圖工具需要 Python 3.10 以上與含 libx264 的 FFmpeg，完整功能還要安裝 numpy、scipy、skia-python、uharfbuzz 與 opencv-python-headless。README 也給了範例提示與可直接修改的片段（例如把字樣的墨色從 Cobalt 改成 Coral 並算單格預覽）。主要語言 TypeScript，當日新增 812 顆星。",
+ "dive_html": "它代表「技能包」型專案的走向：不是獨立應用，而是把一套創作流程封裝成可被不同編碼代理載入的指令與工具。實用性取決於本機算圖環境與代理能否穩定遵循流程；README 沒有提供算圖速度或品質的量化比較。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Leonxlnx/cinetic - Cinematic launch films and motion design from code, directed by your coding agent.",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "time": null,
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "+812 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

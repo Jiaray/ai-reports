@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 150,
+ "next_id": 151,
  "items": [
   {
    "id": "E1",
@@ -2400,6 +2400,21 @@
    "resolved_at": "2026-12-18T16:48:48+08:00",
    "resolved_by": "model",
    "resolution": "兩張卡講的是不同事件：一張是總統府對總預算三讀時程的喊話，另一張是立法院朝野協商同意普發現金先予動支提案"
+  },
+  {
+   "id": "E150",
+   "kind": "merged",
+   "cards": [
+    "2026-W51-0861"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-18T20:50:11+08:00",
+   "resolved_at": null
   }
  ]
 }

@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0953",
+ "title": "Recurva 以巢狀迴圈框架讓遞迴自我改進可稽核，CyberGym 重現率從 28.47% 升至 42.87%",
+ "line": "新框架將自我改進拆成內外層迴圈並隔離保留評估，案例顯示內層更新會過擬合可見回饋",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "遞迴自我改進",
+   "Recurva",
+   "CyberGym",
+   "Harness^2"
+  ]
+ },
+ "summary_html": "論文指出，遞迴自我改進（RSI）的遞迴效果很少被明確呈現：任務進步無法區分是更好的系統還是更好的改進者，系統狀態、任務與預算不同時難以歸因，優化過程消耗的回饋也可能掩蓋泛化不佳。研究團隊提出 Recurva，用於設計、執行、除錯與稽核 RSI 演算法的基礎設施，核心是與演算法無關的巢狀迴圈協議：每一層是自足的自我改進迴圈，外層優化其下的改進機制，並以執行內層迴圈評估每個候選；以模組化迴圈層將方法可見回饋（X）與密封的保留評估（Y）分開，並配合跨層巢狀策略、階層式資源計量、不可變快照與持久事件日誌。案例中，他們在 Recurva 上實作兩層的 Harness^2 演算法，使 CyberGym 重現率從 28.47% 提高到 42.87%，但在缺少客觀線上回饋、基線餘裕有限的 Harvey LAB 上沒有顯著增益。對保留規則做 A/B 測試顯示，篩選門檻落在量測雜訊內，內層更新會過擬合可見回饋、無法推廣到保留任務。Recurva 將開源。",
+ "dive_html": "這篇的實用價值是方法論：把可見回饋與保留評估硬性分開，能避免自我改進系統「自己考自己」而高估成果。單一案例只在其中一個基準有效，說明增益依賴任務是否有客觀回饋，不能外推為通用的自我改進能力。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "+39",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

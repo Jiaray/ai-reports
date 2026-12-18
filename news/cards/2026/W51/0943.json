@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0943",
+ "title": "資助俄國官方駭客組織 Sector16 攻擊油氣控制系統的 Revenskii 被判 100 個月",
+ "line": "美國法院判處 31 歲俄籍男子 100 個月徒刑，他曾出資並欲向包括俄政府的買家兜售入侵成果",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T18:31:24+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "犯罪與司法"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "RU"
+  ],
+  "event": [
+   "犯罪執法"
+  ],
+  "sector": [
+   "能源與公用事業"
+  ],
+  "org": [
+   "美國聯邦調查局",
+   "美國司法部",
+   "Sector16"
+  ],
+  "person": [
+   "Artem Revenskii"
+  ],
+  "keyword": [
+   "SCADA",
+   "工業控制系統",
+   "Sector16"
+  ]
+ },
+ "summary_html": "美國聯邦法院判處 31 歲的莫斯科男子 Artem Vladimirovich Revenskii（網名 Digit）100 個月徒刑。他自 2025 年 11 月起在美國羈押，5 月認罪，罪名為共謀電信詐欺、共謀蓄意破壞受保護電腦與嚴重身分盜竊。美國司法部稱，他在 2025 年 2 月至 10 月間與被指為俄羅斯政府支持的駭客組織 Sector16 合作，同意協助其販售服務，並出資 7,000 至 10,000 美元支持其在烏克蘭、歐洲與美國的駭客行動，另曾試圖把其中一項攻擊賣給包含俄羅斯政府在內的買家。Sector16 針對 SCADA 系統，期間至少入侵 4 至 7 個美國系統，包括北達科他州一處油氣設施；一名成員曾進入美國最大的鑽油平台，之後在仍與潛在買家洽談時失去存取。FBI 網路部門主管 Brett Leatherman 稱，針對關鍵基礎設施的攻擊危及社區、企業與公共安全。ITPro 的報導補充，涉案的還有烏克蘭與其他歐洲地區的油氣基礎設施。",
+ "dive_html": "值得注意的是出資者角色：此案顯示國家級駭客組織的服務被犯罪市場當作可買賣的商品，且受害面是 OT 系統。對一般軟體團隊影響低，工控與能源業則應重新檢視 SCADA 對外暴露面與遠端存取管控。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國、烏克蘭與歐洲的油氣工業控制系統與 SCADA 系統（至少 4 至 7 個美國系統）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供處置建議；本案為判決新聞"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+   "time": "2026-12-18T18:55:29+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "ITPro",
+   "title": "Russian national sentenced after attacks on oil and gas infrastructure",
+   "url": "https://www.itpro.com/cyber-resilience/cyber-crime/russian-national-sentenced-after-attacks-on-oil-and-gas-infrastructure",
+   "time": "2026-12-18T18:31:24+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "ITPro",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

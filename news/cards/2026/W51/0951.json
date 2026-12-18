@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0951",
+ "title": "AASIST4 語音深偽偵測器在 15 項基準達 4.05% 等錯誤率，約為最佳公開系統的四分之一",
+ "line": "以 26,000 小時、42 個語料庫訓練的偵測器，並發布 76 個系統的公開排行榜",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "語音深偽",
+   "AASIST4",
+   "W2V-BERT 2.0",
+   "Speech Anti-Spoofing Arena"
+  ]
+ },
+ "summary_html": "論文指出，語音深偽偵測器在自家基準上看似已解決，但遇到新生成器、新語言與新通道的音訊就會失效。研究團隊提出 AASIST4：以 W2V-BERT 2.0 前端搭配放大加深的 AASIST 圖形後端，用 40 多種語言、42 個語料庫共 26,000 小時資料訓練。在 15 項公開測試基準上，合併等錯誤率（EER）為 4.05%，比能在全部基準評分的最佳已發布偵測器（16.3%）低約四倍；在 20 個測試集中有 16 個居冠，其中 10 個低於 1%。對 80 多個模型的研究顯示：前端影響最大、訓練資料而非架構造成與既有系統的差距、資料擴增不可或缺（沒有時合併 EER 上升 59%）、KAN 層在大規模下沒有幫助。剩餘難題包括未見過的生成器家族、對抗式濾波、單元選擇與商用聲音。團隊同時推出 Speech Anti-Spoofing Arena（76 個系統、34 個資料集的開放排行榜）與三個新基準 LRLspoof、EchoOfDysarthria、RuASD，並釋出模型、程式碼與資料。",
+ "dive_html": "這篇的價值在於把「泛化」當成主要問題：結論是資料多樣性比模型架構更能縮小差距，對要部署反詐騙語音驗證的團隊是直接的訓練資料策略參考。限制是剩餘弱點正是新型生成器與商用聲音，意味著偵測仍會落後於生成技術，需要持續更新。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "url": "https://huggingface.co/papers/2612.23279",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "+220",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

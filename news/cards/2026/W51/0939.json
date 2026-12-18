@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0939",
+ "title": "Deloitte 美國分部薪資資料外洩，近 39 萬名員工的社會安全碼與銀行帳號被竊",
+ "line": "Deloitte 通報 9 月入侵事件，共 389,450 人資料受影響，稱客戶系統未受波及",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T18:20:40+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "企業經營"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "Deloitte",
+   "德州檢察長辦公室"
+  ],
+  "keyword": [
+   "資料外洩",
+   "薪資資料",
+   "社會安全碼"
+  ]
+ },
+ "summary_html": "會計與顧問巨擘 Deloitte 本週向德州檢察長辦公室通報，9 月的一次入侵導致近 39 萬名員工的薪資資料遭竊，總計 389,450 人受影響，其中德州居民 37,296 人。公司表示於 9 月 21 日偵測到未經授權的第三方存取部分人事薪資記錄，隨即阻斷存取並展開調查，並通知執法單位，12 月 18 日（週五）起寄發外洩通知信。外洩資料包括姓名、社會安全碼、出生日期、薪酬資訊，以及金融帳戶與銀行匯款代碼，或公司信用卡卡號（不含到期日與安全碼）。Deloitte 稱被竊資料尚未被濫用或公開外流；董事總經理 Jonathan Gandal 對 BleepingComputer 表示，事件只影響美國分部內部人事薪資記錄，「沒有客戶或客戶系統受影響」。攻擊手法與是否有勒索未在素材中說明。",
+ "dive_html": "資料含社會安全碼加銀行帳戶資訊，足以用於身分盜用與薪資轉帳詐騙，受影響員工應留意釣魚與帳戶異動。事件發生在 9 月、卻到 12 月才對外通報，時間差與入侵途徑原文未交代；Deloitte 對「客戶未受影響」的說法目前只有公司自述。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Deloitte 美國分部人事薪資記錄，共 389,450 人（德州 37,296 人）；利用狀態：未說明攻擊手法"
+  },
+  {
+   "name": "處置",
+   "html": "公司已阻斷存取、通知執法機關並寄發外洩通知；受影響員工的後續保護措施（如信用監控）原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "time": "2026-12-18T18:20:40+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

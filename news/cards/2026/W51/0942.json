@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0942",
+ "title": "疑似伊朗駭客以仿冒大西洋理事會與 CBS News 網站，向智庫與前官員散布 macOS、Windows 後門",
+ "line": "Iru 揭露疑似伊朗間諜行動，以假訪談與會議預約為餌，手法含 ClickFix",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T19:37:38+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中東",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IR",
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "org": [
+   "Iru",
+   "大西洋理事會",
+   "CBS News",
+   "蘭德公司"
+  ],
+  "keyword": [
+   "ClickFix",
+   "DotNetAgent",
+   "RandApp",
+   ".NET Native AOT",
+   "網路間諜"
+  ]
+ },
+ "summary_html": "資安業者 Iru 揭露一波疑似伊朗的網路間諜行動，利用仿冒大西洋理事會（Atlantic Council）與 CBS News 的頁面，託管 macOS 與 Windows 後門，目標研判是智庫研究員、前官員與外部專家。最早活動跡象出現於 2026 年 7 月。仿冒的大西洋理事會入口網站（meet.atlanticcouncil[.]co）會顯示假的 Cloudflare 驗證，以 ClickFix 手法誘使 Mac 訪客在終端機貼上指令，下載名為 RandApp 的程式，再作為通道安裝名為 DotNetAgent 的後門。該後門以 .NET Native AOT 建置，偽裝成更新檢查器安裝為 LaunchAgent，每 300 秒啟動並在隨機 60 至 120 秒後輪詢外部伺服器，取得執行命令、下載與上傳任務。誘餌網站也對 Windows 訪客提供另一個 C++ 後門（umpdc.dll），與 DotNetAgent 沒有程式碼層面的重疊。Iru 指 7 月與 12 月的基礎設施針對同一批對象，並模仿這些專家日常的會議與來賓預約流程；將行動歸因於伊朗是「疑似」判斷。",
+ "dive_html": "這是針對性間諜行動，對一般遊戲與軟體開發團隊的直接風險有限，但 ClickFix 式的「請貼上這行指令」誘騙已被多個組織採用，值得納入資安教育。歸因僅為研究機構的評估，攻擊者的身分與目標範圍仍有待其他機構交叉驗證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "智庫研究員、前官員與外部專家（macOS 與 Windows）；利用狀態：已遭利用（針對性攻擊，受害數字原文未提供）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體緩解；一般原則是勿在終端機貼上網頁要求的指令，並核對會議邀請網域"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "time": "2026-12-18T19:37:38+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

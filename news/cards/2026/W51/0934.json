@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0934",
+ "title": "Google 開放 EmbeddingGemma for Biomedicine，單一嵌入空間整合醫學影像、臨床文字與單細胞資料",
+ "line": "Google DeepMind 釋出輕量開放的生醫多模態嵌入模型，可離線私有部署",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T01:00:00+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "醫療照護"
+  ],
+  "org": [
+   "Google DeepMind"
+  ],
+  "keyword": [
+   "EmbeddingGemma",
+   "MedGemma 2",
+   "嵌入模型",
+   "RAG"
+  ]
+ },
+ "summary_html": "Google DeepMind 於 12 月 17 日發布 EmbeddingGemma for Biomedicine，一個為健康 AI 開發者與研究人員設計的開放、輕量多模態嵌入模型。它把 EmbeddingGemma 2 的裝置端多模態架構帶到生醫領域，將醫學影像、臨床文字與單細胞基因表現資料映射到共享嵌入空間，用於私有、本機的搜尋、分類、分群與代理應用。搭配 MedGemma 2 等開放模型，可建立資料不出機構環境的地端檢索增強生成（RAG）與代理式 RAG。Google 指出，通用嵌入模型多以網頁文字與一般照片訓練，常抓不到醫學術語與臨床縮寫，而病患資料常須留在院內防火牆或本機，因此需要私有的替代方案。",
+ "dive_html": "對醫療機構而言，重點在「可離線」：能把敏感資料留在院內仍做多模態檢索，降低上雲的合規門檻。素材沒有提供評測數字或模型大小，實際檢索品質是否勝過通用模型仍待外部驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Google AI Blog",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "time": "2026-12-18T01:00:00+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "Google",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

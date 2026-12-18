@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0944",
+ "title": "針對約 40 家美英銀行客戶的釣魚套件專為即時語音詐騙設計，需操作者放行才顯示釣魚頁",
+ "line": "urlscan 揭露套件以工作量證明驗證與誘餌頁過濾掃描器，並附 Telegram 軟體電話",
+ "born_at": "2026-12-18T20:50:11+08:00",
+ "first_reported_at": "2026-12-18T18:12:36+08:00",
+ "updated_at": "2026-12-18T20:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "GB"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "urlscan",
+   "Chase",
+   "Wells Fargo",
+   "Bank of America",
+   "Barclays"
+  ],
+  "keyword": [
+   "vishing",
+   "釣魚套件",
+   "工作量證明",
+   "Jugged"
+  ]
+ },
+ "summary_html": "urlscan 威脅研究團隊發現一套針對約 40 家美英銀行客戶的釣魚套件，只有在人工操作者放行訪客後才呈現釣魚頁面，研判設計用途是即時語音釣魚（vishing）：來電者引導受害者逐步操作。被仿冒的品牌包括 Chase、Wells Fargo、Bank of America、USAA、Navy Federal Credit Union、Charles Schwab、TD Bank、Barclays 與 Santander。每家銀行有各自的子網域，集中在少數網域上，部分網域已有多年掃描紀錄、疑似近期被改作他用。載入前訪客會先看到「Verifying」頁，要求瀏覽器完成工作量證明挑戰，不執行 JavaScript 的 HTTP 客戶端與爬蟲會被過濾；即使通過，掃描結果最常見的仍是三種誘餌之一：「CS:GO Skins」粉絲頁、「Domain parked」停放頁或「Caseportal Holdings」網站。同一批伺服器也託管以 Telegram 為基礎的軟體電話、預載假銀行簡訊的雙向簡訊工具，以及透過 Telegram 販售的通話與簡訊工具家族「Jugged」。",
+ "dive_html": "這類套件把自動化掃描偵測的優勢拿掉：頁面只在人工操作的短暫窗口出現，使依靠網址信譽與沙箱掃描的防禦大幅失效。對台灣團隊而言，這是防詐驗證設計要考慮的方向，但素材只涉及美英銀行，直接影響低。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "約 40 家美英銀行的客戶；利用狀態：已遭利用（釣魚活動，受害人數原文未提供）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；一般原則是不依來電者指示在網頁輸入憑證，並以銀行官方管道回撥"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+   "time": "2026-12-18T18:12:36+08:00",
+   "added_at": "2026-12-18T20:50:11+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
