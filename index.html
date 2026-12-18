@@ -1,31 +1,29 @@
 <!doctype html>
-<html lang="zh-Hant" data-blockbg="paper">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<script>/* 防閃 */try{var t=localStorage.getItem('air-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);document.querySelector('meta[name=color-scheme]').content=t}var l=localStorage.getItem('air-look');if(l==='atlas'||l==='standard')document.documentElement.setAttribute('data-look',l)}catch(e){}</script>
+<script>/* 防閃（首頁不跟外觀，只套配色） */try{var t=localStorage.getItem('air-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);document.querySelector('meta[name=color-scheme]').content=t}}catch(e){}</script>
 <meta name="robots" content="noindex,nofollow">
 <title>AI Reports</title>
-<meta name="description" content="AI 從公開資料整理出的資訊：新聞簡報、旅遊。">
+<meta name="description" content="AI 從公開資料整理出的資訊：新聞、旅遊。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23153048'/%3E%3Cpath d='M9 11h14M9 16h14M9 21h9' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400..700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=2026121701">
-<link rel="stylesheet" href="assets/ui.css?v=2026121701">
-<link rel="stylesheet" href="assets/look-standard.css?v=2026121701">
-<link rel="stylesheet" href="assets/home.css?v=2026121701">
-<script src="assets/site.js?v=2026121701" defer></script>
-<script src="assets/bar.js?v=2026121701" defer></script>
-<script src="assets/look-standard.js?v=2026121701" defer></script>
-<script src="assets/home.js?v=2026121701" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400..900&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=2026121801">
+<link rel="stylesheet" href="assets/home.css?v=2026121801">
+<script src="assets/site.js?v=2026121801" defer></script>
+<script src="travel/assets/search.js?v=2026121801" defer></script>
+<script src="assets/home.js?v=2026121801" defer></script>
 </head>
 <body>
 <a class="skip-link visually-hidden" href="#main">跳到主要內容</a>
-<div class="wrap" id="app">
-<p class="loading" role="status">載入中…</p>
-<noscript><p><a href="news/">新聞簡報</a>・<a href="travel/">旅遊</a>（開啟 JavaScript 可看最新清單）</p></noscript>
+<div class="hm" id="app">
+<h1 class="hm-brand">AI Reports</h1>
+<main id="main" class="hm-doors"><noscript><p class="hm-msg"><a href="news/">新聞</a>、<a href="travel/">旅遊</a>（開啟 JavaScript 可看今天的內容）</p></noscript></main>
+<p class="hm-foot">內容由 AI 從公開來源整理，可能有誤</p>
 </div>
 </body>
 </html>

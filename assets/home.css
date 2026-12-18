@@ -1,103 +1,58 @@
-/* 首頁（home.js）與 404。規則對象只限 .hm／.hm-*（可加 [data-look] 前綴）。
-   每個類別一區 .hm-sec：入口 .hm-door（整塊連進類別頁，實心色塊＋按鈕樣的 .hm-cta）、搜尋列 .hm-find、焦點清單（整列可點、右邊 ›）。
-   寬版兩區並排（.hm-grid），窄版上下疊。藍圖是基底：入口用檔案夾標籤的代幣（--tab-bg、--tab-fg、--tab-span，同 site.css .sec-tab），方角；
-   地圖、一般在後面兩段，照新聞頁同一套代幣（ui.css、look-standard.css）。 */
-.hm-grid{display:grid;gap:var(--space-8) var(--space-6);margin-top:var(--space-6)}
-@media(min-width:40em){.hm-grid{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}}
-.hm-sec{display:flex;flex-direction:column;min-width:0}
-
-/* ── 入口 ── */
-.hm-door{--door-bg:var(--tab-bg);--door-fg:var(--tab-fg);--door-sub:var(--tab-span);
-  display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-2);min-height:15.5em;padding:var(--space-6);
-  background:var(--door-bg);color:var(--door-fg);text-decoration:none;overflow-wrap:break-word;word-break:normal}
-.hm-sec[data-cat=travel] .hm-door{--door-bg:var(--color-accent-700);--door-sub:color-mix(in srgb,var(--door-fg) 82%,var(--door-bg))}
-.hm-ico{display:block;margin-bottom:var(--space-2);color:var(--door-sub)}
-.hm-ico svg{display:block;width:34px;height:34px;stroke-width:1.3}
-.hm-t{margin:0;font:700 30px/1.2 var(--font-heading);letter-spacing:.04em}
-.hm-note{margin:0;font:400 14.5px/1.65 var(--font-body);color:var(--door-sub)}
-.hm-stat{font:500 14px/1.4 var(--font-body);color:var(--door-sub)}
-.hm-stat b{font:700 22px/1 var(--font-heading);color:var(--door-fg);font-variant-numeric:tabular-nums}
-.hm-cta{display:inline-flex;align-items:center;gap:10px;margin-top:auto;padding:10px 14px 10px 18px;background:var(--door-fg);color:var(--door-bg);font:700 15.5px/1.2 var(--font-body);letter-spacing:.02em}
-.hm-arr{font:400 24px/.7 var(--font-heading);transition:translate .15s ease}
-.hm-door:hover .hm-arr,.hm-door:focus-visible .hm-arr{translate:4px 0}
-.hm-door:hover,.hm-sec[data-cat=travel] .hm-door:hover{--door-bg:var(--color-accent-800)}
-.hm-door:focus-visible{outline:3px solid var(--color-accent-600);outline-offset:3px}
-
-/* ── 搜尋列：細框輸入格接實心鈕 ── */
-.hm-find{display:flex;margin:var(--space-3) 0 0}
-.hm-q{flex:1;min-width:0;height:46px;margin:0;padding:0 var(--space-3);border:1px solid var(--color-text);border-right:0;border-radius:0;background:transparent;color:var(--color-text);font:500 16px/1 var(--font-body);-webkit-appearance:none;appearance:none}
-.hm-q::placeholder{color:var(--color-neutral-600);opacity:1}
-.hm-q:focus{outline:2px solid var(--color-accent-600);outline-offset:-2px}
-.hm-find-go{flex:none;height:46px;padding:0 var(--space-6);border:1px solid var(--color-text);border-radius:0;background:var(--color-text);color:var(--color-bg);font:700 15px/1 var(--font-body);cursor:pointer}
-.hm-find-go:hover{background:var(--color-accent-800);border-color:var(--color-accent-800)}
-.hm-find-go:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
-
-/* ── 焦點清單 ── */
-.hm-fh{display:flex;align-items:baseline;gap:8px;margin:var(--space-6) 0 0;padding:0 0 6px;border-bottom:2px solid var(--color-text);font:600 15px/1.3 var(--font-heading);letter-spacing:.04em;color:var(--color-text)}
-.hm-fn{margin-left:auto;font:500 12.5px/1.3 var(--font-body);letter-spacing:0;color:var(--color-neutral-600)}
-.hm-list{margin:0;padding:0;list-style:none}
-.hm-list>li{border-bottom:1px solid var(--color-divider)}
-.hm-it{position:relative;display:flex;flex-direction:column;gap:3px;padding:var(--space-3) 28px var(--space-3) var(--space-2);color:var(--color-text);text-decoration:none}
-.hm-it::after{content:"›";position:absolute;right:8px;top:50%;translate:0 -50%;font:400 22px/1 var(--font-heading);color:var(--color-neutral-600)}
-.hm-it:hover{background:var(--color-accent-100)}
-.hm-it:hover::after{color:var(--color-accent-700)}
-.hm-it:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:-2px}
-.hm-it-t{font:600 16px/1.55 var(--font-body)}
-.hm-it-m{font:400 13px/1.5 var(--font-body);color:var(--color-neutral-600)}
-.hm-it-m time{font-variant-numeric:tabular-nums}
-.hm-none{margin:var(--space-3) 0;color:var(--color-neutral-600)}
-.hm-404{margin:var(--space-6) 0 0;font:400 16px/1.8 var(--font-body)}
-.hm-404 a{margin-right:var(--space-4);font-weight:600}
-@media(max-width:40em){
-  .hm-door{min-height:0;padding:var(--space-4)}
-  .hm-t{font-size:26px}
-  .hm-cta{margin-top:var(--space-2)}
+/* 首頁（home.js）：兩扇門。規則對象只限 .hm／.hm-*（可加 :root[data-theme] 前綴）。
+   首頁不跟三種外觀（使用者 2026-12-18 定案）：只有這一套樣式，深淺色照 air-theme（site.js），沒存就跟系統。
+   每個類別一扇門 .hm-door（整扇連進類別頁）：大字 .hm-word＋一句會變的話 .hm-hook（小字 .hm-sub、大字 .hm-main 各最多兩行）。
+   寬版並排、窄版上下疊，都剛好一個畫面；門的顏色照順序輪四組（--d1…--d4）。左上角品牌 .hm-brand、右下角頁尾 .hm-foot 疊在門上。
+   home.js 寫入 --hm-n（門數，大字照它縮）與 --hm-foot（頁尾字色＝最後一扇門的小字色）。 */
+.hm{
+  --d1-bg:#1d2733;--d1-fg:#eef1f4;--d1-sub:#a7b3bf;
+  --d2-bg:#e4ebe2;--d2-fg:#1c241e;--d2-sub:#56635a;
+  --d3-bg:#2e2638;--d3-fg:#f1eef5;--d3-sub:#b5abc2;
+  --d4-bg:#e7e9ee;--d4-fg:#1f232a;--d4-sub:#5c6470;
+  --hm-pad:clamp(1.5rem,4vw,3.5rem);
+  position:relative;min-height:100vh;min-height:100svh;background:var(--d1-bg)
 }
-@media(pointer:coarse){.hm-it{min-height:44px}.hm-cta{min-height:44px}}
-@media(prefers-reduced-motion:reduce){.hm-arr{transition:none}}
-@media(forced-colors:active){.hm-door{border:2px solid LinkText}.hm-cta{border:1px solid LinkText}.hm-find-go{border-color:ButtonText}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hm{
+  --d1-bg:#141b23;--d1-fg:#e7ebef;--d1-sub:#8d9aa6;
+  --d2-bg:#1b221d;--d2-fg:#e3e9e2;--d2-sub:#8c998f;
+  --d3-bg:#1f1a26;--d3-fg:#ebe7f0;--d3-sub:#9a90a8;
+  --d4-bg:#1a1d22;--d4-fg:#e4e7eb;--d4-sub:#8a929c
+}}
+:root[data-theme=dark] .hm{
+  --d1-bg:#141b23;--d1-fg:#e7ebef;--d1-sub:#8d9aa6;
+  --d2-bg:#1b221d;--d2-fg:#e3e9e2;--d2-sub:#8c998f;
+  --d3-bg:#1f1a26;--d3-fg:#ebe7f0;--d3-sub:#9a90a8;
+  --d4-bg:#1a1d22;--d4-fg:#e4e7eb;--d4-sub:#8a929c
+}
 
-/* ── 地圖：入口是圓角淡色卡、右下角等高線、主色按鈕；清單是淡底卡片（同新聞列表列的地圖樣式） ── */
-[data-look=atlas] .hm-door{--door-bg:var(--color-accent-100);--door-fg:var(--color-text);--door-sub:var(--color-neutral-700);
-  border:1px solid var(--color-accent-200);border-radius:var(--r-md);background:var(--contour-img) right -60px bottom -80px/300px auto no-repeat,var(--door-bg)}
-[data-look=atlas] .hm-sec[data-cat=travel] .hm-door{--door-bg:var(--color-neutral-200);border-color:var(--color-neutral-300)}
-[data-look=atlas] .hm-door:hover{--door-bg:var(--color-accent-200)}
-[data-look=atlas] .hm-sec[data-cat=travel] .hm-door:hover{--door-bg:var(--color-neutral-300)}
-[data-look=atlas] .hm-ico{color:var(--color-accent-600)}
-[data-look=atlas] .hm-t{font:700 28px/1.2 var(--font-heading);letter-spacing:.01em}
-[data-look=atlas] .hm-stat b{font-family:var(--font-num);color:var(--color-accent-700)}
-[data-look=atlas] .hm-cta{border-radius:var(--r-sm);background:var(--color-accent-600);color:var(--color-bg)}
-[data-look=atlas] .hm-door:focus-visible{border-radius:var(--r-md)}
-[data-look=atlas] .hm-q{border:1px solid var(--color-divider);border-right:0;border-radius:var(--r-md) 0 0 var(--r-md);background:var(--color-neutral-100)}
-[data-look=atlas] .hm-find-go{border-color:var(--color-accent-600);border-radius:0 var(--r-md) var(--r-md) 0;background:var(--color-accent-600);color:var(--color-bg)}
-[data-look=atlas] .hm-find-go:hover{background:var(--color-accent-700);border-color:var(--color-accent-700)}
-[data-look=atlas] .hm-fh{border-bottom:0;font-family:var(--font-heading);letter-spacing:.02em}
-[data-look=atlas] .hm-list{display:grid;gap:6px;margin-top:2px}
-[data-look=atlas] .hm-list>li{border:0}
-[data-look=atlas] .hm-it{padding-left:12px;border-radius:var(--r-md);background:var(--color-neutral-200)}
-[data-look=atlas] .hm-it:hover{background:var(--color-accent-100)}
-[data-look=atlas] .hm-it-t{font:700 15.5px/1.5 var(--font-heading)}
+.hm-doors{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);min-height:100vh;min-height:100svh}
+.hm-door{--d-bg:var(--d1-bg);--d-fg:var(--d1-fg);--d-sub:var(--d1-sub);
+  display:flex;flex-direction:column;justify-content:flex-end;min-width:0;padding:var(--hm-pad) var(--hm-pad) calc(var(--hm-pad) + 1.4rem);
+  background:var(--d-bg);color:var(--d-fg);text-decoration:none;overflow:hidden;overflow-wrap:break-word;word-break:normal}
+.hm-door:nth-child(4n+2){--d-bg:var(--d2-bg);--d-fg:var(--d2-fg);--d-sub:var(--d2-sub)}
+.hm-door:nth-child(4n+3){--d-bg:var(--d3-bg);--d-fg:var(--d3-fg);--d-sub:var(--d3-sub)}
+.hm-door:nth-child(4n+4){--d-bg:var(--d4-bg);--d-fg:var(--d4-fg);--d-sub:var(--d4-sub)}
+/* 大字：兩扇門時約 13vw；門越多越小 */
+.hm-word{margin:0 0 1.4rem;font:900 clamp(4rem,calc(26vw / var(--hm-n, 2)),11rem)/.95 var(--font-body);letter-spacing:-.02em}
+/* 那句話保留固定高度（小字、大字各最多兩行，超過截斷），並排的門大字才對齊；上下疊（窄版）不必對齊，不保留 */
+.hm-hook{max-width:26em;min-height:6.3em;margin:0;font:500 clamp(1rem,.9rem + .4vw,1.2rem)/1.6 var(--font-body)}
+.hm-sub,.hm-main{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hm-sub{margin-bottom:.35rem;font-size:.85em;color:var(--d-sub)}
+.hm-nw{white-space:nowrap}
+.hm-door:hover .hm-main,.hm-door:focus-visible .hm-main{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.hm-door:focus-visible{outline:3px solid currentColor;outline-offset:-10px}
 
-/* ── 一般：系統字、白底細框卡、連結藍按鈕（同 look-standard.css 的代幣） ── */
-[data-look=standard] .hm-door,[data-look=standard] .hm-sec[data-cat=travel] .hm-door{--door-bg:var(--surface);--door-fg:var(--text-head);--door-sub:var(--text-2);border:1px solid var(--border);border-radius:var(--radius)}
-[data-look=standard] .hm-door:hover,[data-look=standard] .hm-sec[data-cat=travel] .hm-door:hover{--door-bg:var(--hover-bg)}
-[data-look=standard] .hm-ico{color:var(--text-3)}
-[data-look=standard] .hm-t{font:var(--fw-head) clamp(22px,.8vw + 19px,28px)/1.3 var(--font-sans);letter-spacing:0}
-[data-look=standard] .hm-note{font:var(--fw-body) 15px/1.7 var(--font-sans);letter-spacing:var(--ls-body)}
-[data-look=standard] .hm-stat{font:400 14px/1.4 var(--font-sans)}
-[data-look=standard] .hm-stat b{font:700 20px/1 var(--font-sans)}
-[data-look=standard] .hm-cta{border-radius:var(--radius-sm);background:var(--link);color:var(--surface);font:600 15px/1.2 var(--font-sans);letter-spacing:0}
-[data-look=standard] .hm-door:hover .hm-cta{background:var(--accent)}
-[data-look=standard] .hm-door:focus-visible{outline-color:var(--focus);border-radius:var(--radius)}
-[data-look=standard] .hm-q{border:1px solid var(--border);border-right:0;border-radius:var(--radius-sm) 0 0 var(--radius-sm);background:var(--surface);font-family:var(--font-sans)}
-[data-look=standard] .hm-q:focus{outline-color:var(--focus)}
-[data-look=standard] .hm-find-go{border-color:var(--link);border-radius:0 var(--radius-sm) var(--radius-sm) 0;background:var(--link);color:var(--surface);font:600 15px/1 var(--font-sans)}
-[data-look=standard] .hm-find-go:hover{background:var(--accent);border-color:var(--accent)}
-[data-look=standard] .hm-fh{border-bottom:var(--hair) solid var(--border);font:700 15px/1.4 var(--font-sans);letter-spacing:0;color:var(--text-head)}
-[data-look=standard] .hm-fn{font:400 13px/1.4 var(--font-sans);color:var(--text-3)}
-[data-look=standard] .hm-list>li{border-bottom:var(--hair) solid var(--border)}
-[data-look=standard] .hm-it:hover{background:var(--hover-bg)}
-[data-look=standard] .hm-it-t{font:var(--fw-head) 16px/1.5 var(--font-sans);letter-spacing:0;color:var(--text-head)}
-[data-look=standard] .hm-it-m{font:400 13px/1.5 var(--font-sans);color:var(--text-3)}
-[data-look=standard] :is(.hm-it,.hm-find-go):focus-visible{outline-color:var(--focus)}
-[data-look=standard] .hm-404 a{color:var(--link)}
+.hm-brand{position:absolute;z-index:1;top:clamp(1.2rem,3vw,2rem);left:var(--hm-pad);margin:0;font:600 14px/1 var(--font-body);letter-spacing:.04em;color:var(--d1-sub);pointer-events:none}
+.hm-foot{position:absolute;z-index:1;right:var(--hm-pad);bottom:.9rem;margin:0;font:400 12px/1.4 var(--font-body);color:var(--hm-foot,var(--d2-sub));pointer-events:none}
+/* 目錄讀不到、沒開 JavaScript：只剩一行連結 */
+.hm-msg{margin:0;padding:6rem var(--hm-pad) 0;font:500 16px/1.8 var(--font-body);color:var(--d1-fg)}
+.hm-msg a{color:inherit;text-decoration:underline;text-underline-offset:.25em}
+
+@media(max-width:40em){
+  .hm{--hm-pad:1.2rem}
+  .hm-doors{grid-auto-flow:row;grid-auto-rows:minmax(0,1fr)}
+  .hm-door{padding-top:3rem}
+  .hm-word{font-size:clamp(4.2rem,22vw,6rem);margin-bottom:.9rem}
+  .hm-hook{min-height:0}
+  .hm-foot{left:var(--hm-pad);right:auto;bottom:.7rem}
+}
+@media(forced-colors:active){.hm-door{border:2px solid LinkText}}

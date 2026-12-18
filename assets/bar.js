@@ -1,4 +1,4 @@
-/* 全站報頭共用元件（首頁、旅遊頁與新聞各頁：report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。樣式在 assets/ui.css。
+/* 全站報頭共用元件（404、旅遊頁與新聞各頁：report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js；首頁不用），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。樣式在 assets/ui.css。
    1. 圖示（aria-hidden；按鈕名稱靠文字或 aria-label）
    2. 下拉 dropdown()（功能鈕開時為底部面板）
    3. 元件 categoryMenu（分類設定 categories）、toolbar、navLink、threadLink、roving。

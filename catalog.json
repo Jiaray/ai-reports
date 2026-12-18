@@ -1,5 +1,5 @@
 {
- "schema": 2,
+ "schema": 3,
  "site": {
   "title": "AI Reports",
   "description": "AI 從公開資料整理出的資訊。",
@@ -8,28 +8,15 @@
  "categories": [
   {
    "id": "news",
-   "title": "新聞簡報",
-   "description": "每天從公開新聞來源彙整的繁體中文新聞卡。",
+   "title": "新聞",
    "path": "news/",
-   "focus": "news/cards/focus.json",
-   "icon": "front",
-   "cta": "看本日焦點"
+   "focus": "news/cards/focus.json"
   },
   {
    "id": "travel",
    "title": "旅遊",
-   "description": "日本、台灣推薦度 ★4 以上的景點、美食、購物與體驗；搜尋地名，看現在開不開。",
    "path": "travel/",
-   "focus": "travel/focus.json",
-   "focus_title": "最近查證",
-   "item": "travel/#",
-   "search": {
-    "label": "搜尋旅遊素材：地區、時間、想找的",
-    "placeholder": "地區＋想找的：新宿 晚餐",
-    "target": "travel/#"
-   },
-   "icon": "travel",
-   "cta": "打開旅遊搜尋"
+   "focus": "travel/focus.json"
   }
  ]
 }

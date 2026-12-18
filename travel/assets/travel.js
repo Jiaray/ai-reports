@@ -2,7 +2,7 @@
    座標只換成最近的地區，不放地圖、不算距離；卡片連 Google 地圖。
    搜尋與營時判斷在 search.js（trip-materials 的 src/site/atlas/query.ts、status.ts 抹型別產生，掛 AIR.trip）；資料讀同目錄 data.json。
    工具列（首頁｜旅遊｜版面）用 bar.js；樣式在 travel.css（.tv-*，藍圖、地圖、一般三種外觀）。
-   網址 #<搜尋字>：開頁即搜尋（首頁旅遊區連 #<索引值>）；之後打字不改網址。 */
+   網址 #<搜尋字>：開頁即搜尋；之後打字不改網址。 */
 (() => {
   'use strict';
   const A = window.AIR;

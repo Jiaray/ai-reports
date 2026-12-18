@@ -2,7 +2,7 @@
    版面面板（外觀＋配色，bar.js 的 layoutPanel）、地圖外觀的代幣與報頭、手機功能鈕與底部面板、觸控高度。
    藍圖本體在 site.css，一般外觀在 look-standard.css；新聞各頁另有 news/assets/report.css。
    非預設外觀的規則寫在對應段裡（同權重後者蓋前者） */
-/* ── 報頭 ── 工具列上方不畫粗線（三種外觀一樣，使用者定案）；.editions+.masthead 只動新聞頁，首頁、404 的 .masthead 不變。放不下就換行（不做橫向捲動） */
+/* ── 報頭 ── 工具列上方不畫粗線（三種外觀一樣，使用者定案）；.editions+.masthead 只動新聞頁，404 的 .masthead 不變。放不下就換行（不做橫向捲動） */
 .editions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2)}
 .editions+.masthead{border-top:0;padding-top:0}
 /* 工具列凍結：.is-stuck、--bar-h 由 bar.js 寫入 */
@@ -85,7 +85,7 @@
 
 /* ── 外觀：地圖 ── */
 [data-look=atlas] .masthead{display:flex;flex-direction:column;border-top:0;border-bottom:1px solid var(--color-divider);padding:var(--space-8) 0 var(--space-4);background-image:var(--contour-img);background-repeat:no-repeat;background-size:560px auto;background-position:right -80px top -40px}
-/* 定案：新聞頁大標題縮 85%（藍圖 56→47.6、窄 40→34px，蓋過 site.css；地圖 46→39.1、窄 34→28.9px）；site.css 那條首頁、404 也用，不動 */
+/* 定案：新聞頁大標題縮 85%（藍圖 56→47.6、窄 40→34px，蓋過 site.css；地圖 46→39.1、窄 34→28.9px）；site.css 那條 404 也用，不動 */
 .mast-title{font-size:47.6px}
 @media(max-width:40em){.mast-title{font-size:34px}}
 [data-look=atlas] .mast-title{font:700 39.1px/1.1 var(--font-heading);margin:0}

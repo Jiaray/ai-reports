@@ -1,146 +1,99 @@
-/* 首頁：工具列（首頁｜版面）＋報頭＋catalog.json 每個類別一區（.hm-sec；寬版兩欄並排，窄版上下疊）。
-   每區最上面是入口 .hm-door（整塊連進類別頁）：圖示（catalog 的 icon，bar.js 的 ICON）、類別名、說明、今天的量（focus 檔有 today 才寫）、
-   按鈕樣的 cta（預設「進入<類別名>」）。入口下接搜尋列（類別有 search 才放；送出到 <search.target><搜尋字>，空白就進類別頁）、
-   焦點清單（讀類別的 focus；列名取 focus_title，預設「本日焦點」）近 24 小時的前 3 筆，沒有就列最近一批：
-   每列整列連 <item><id>（預設 <path>card.html#；旅遊是 travel/#，開頁即搜尋該索引值），標題＋灰字「時間・補充」
-   （META：新聞＝這張卡的分類名，讀 <path>index.json；旅遊＝國家・型別，從索引值拆）。
-   樣式在 home.css（.hm-*，三種外觀）。 */
+/* 首頁：兩扇門（catalog.json 每個類別一扇，畫在 index.html 的 main.hm-doors）。每扇＝大字（類別名）＋一句會變的話（鉤子），整扇連進類別頁。
+   不放工具列、不跟三種外觀（使用者 2026-12-18 定案）；深淺色照 air-theme（site.js）。樣式在 home.css（.hm-*）。
+   鉤子回 { sub: 小字那行（字串，或字串與節點的陣列）, main: 大字那行 } 或 null（只留大字）：
+   - news：本日焦點時間窗（focus.json 的 window_hours）裡最重要的一則，排法同 rows.js byImportance（事件分量 → 熱度名次 → 事件時間）；
+     時間窗內沒有卡就取整份（最近一批）。「今天 N 張」讀 focus.json 的 today（日期不是台北今天算 0）。
+   - travel：讀 <path>data.json，用旅遊頁同一份營業判斷（travel/assets/search.js 的 AIR.trip）隨機挑一個現在開著的地方，
+     數量照那一國算、時間寫那一國當地時間；都休息了或資料讀不到，退回 focus 檔第一筆（最近查證）。
+   - 其他類別：focus 檔第一筆（「最近：」）。
+   離開超過 5 分鐘再回前景，重抓 focus 與資料、重挑一個地方。 */
 (() => {
   'use strict';
   const A = window.AIR;
   const h = A.h;
-  const B = A.bar;
   const app = document.getElementById('app');
-  const vwBox = B.layoutPanel();
-  const toolbar = () => B.toolbar([B.navLink('首頁', 'home', './', 'page'), vwBox]);
+  const main = document.getElementById('main');
+  const HOUR = 36e5;
+  const STALE = 5 * 60e3;
 
-  const DAY = 864e5;
-  const pad = (n) => String(n).padStart(2, '0');
-  // [大字, 小字]：兩天內寫「17｜小時前」「5｜分鐘前」，再早寫「12/13」（旅遊的查證日是當地 0 點，照字面寫日期、不換時區）
-  function when(iso) {
-    const t = Date.parse(iso);
-    if (Number.isNaN(t)) return ['', ''];
-    const ago = Date.now() - t;
-    const m = /^\d{4}-(\d{2})-(\d{2})T00:00:00/.exec(iso);
-    if (!m && ago >= 0 && ago < 2 * DAY) {
-      return ago < 3600e3 ? [String(Math.max(1, Math.round(ago / 60e3))), '分鐘前'] : [String(Math.floor(ago / 3600e3)), '小時前'];
-    }
-    if (m) return [`${+m[1]}/${+m[2]}`, ''];
-    const d = new Date(t);
-    return [`${d.getMonth() + 1}/${d.getDate()}`, ''];
-  }
-  const full = (iso) => {
-    const d = new Date(iso);
-    return Number.isNaN(+d) ? '' : `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
-  };
+  // 台北今天 YYYY-MM-DD（en-CA 的日期格式就是這樣）
+  const taipeiDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+  // 同 rows.js：高、中、低 → 0、1、2，沒標 3；heat_rank 沒有排後；時間新到舊
+  const LEVEL = new Map([['高', 0], ['中', 1], ['低', 2]]);
+  const level = (v) => (LEVEL.has(v) ? LEVEL.get(v) : 3);
+  const heatRank = (c) => (typeof c.heat_rank === 'number' && Number.isFinite(c.heat_rank) ? c.heat_rank : 2);
+  const ms = (iso) => { const t = Date.parse(iso); return Number.isNaN(t) ? -Infinity : t; };
+  const byImportance = (a, b) => level(a.weight) - level(b.weight) || heatRank(a) - heatRank(b) || ms(b.event_at) - ms(a.event_at);
 
-  // 條目標題下的灰字：類別代號 → { load(類別) 先讀的資料, line(條目, 資料) }
-  // 型別碼＝trip-materials 的封閉字彙（travel/library/<CC>/02_tags.md）；國名照旅遊頁的寫法（Intl 的 zh-Hant-TW 寫「南韓」，旅遊頁寫「韓國」）
-  const TRIP_TYPE = { FD: '美食', SP: '景點', SH: '購物', EX: '體驗' };
-  const TRIP_COUNTRY = { KR: '韓國' };
-  let region = null;
-  try { region = new Intl.DisplayNames(['zh-Hant-TW'], { type: 'region' }); } catch (e) { /* 舊瀏覽器只寫型別 */ }
-  const META = {
-    news: {
-      load: (c) => A.getJSON(`${c.path}index.json`).then((d) => new Map((d.categories || []).map((x) => [x.id, x.title])), () => new Map()),
-      line: (x, names) => Object.keys(x.categories || {}).map((k) => names.get(k)).filter(Boolean).join('、'),
-    },
-    travel: {
-      load: () => Promise.resolve(null),
-      line: (x) => {
-        const [cc, , type] = String(x.id).split('-');
-        const country = TRIP_COUNTRY[cc] || (region && /^[A-Z]{2}$/.test(cc || '') ? region.of(cc) : '');
-        return [country, TRIP_TYPE[type]].filter(Boolean).join('・');
-      },
-    },
-  };
+  const first = (f) => (f && Array.isArray(f.cards) && f.cards[0]) || null;
+  const fallback = (c, f) => (first(f) ? { sub: '最近：', main: first(f).title } : null);
 
-  // 入口上的今天的量（focus 檔有 today 才寫）：「今天新增 60 張・補充 8 張」
-  function today(f) {
-    const t = f && f.today;
-    if (!t || typeof t.new !== 'number') return null;
-    const d = new Date();
-    const same = t.date === `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-    const n = same ? t.new : 0;
-    const s = same ? t.supplemented || 0 : 0;
-    return h('span', { class: 'hm-stat' }, [
-      '今天新增 ', h('b', null, [String(n)]), ' 張', s ? '・補充 ' : null, s ? h('b', null, [String(s)]) : null, s ? ' 張' : null,
-    ]);
-  }
-
-  function finder(c) {
-    const s = c.search;
-    if (!s || !s.target) return null;
-    const input = h('input', {
-      class: 'hm-q', type: 'search', name: 'q', autocomplete: 'off', enterkeyhint: 'search',
-      placeholder: s.placeholder || '', 'aria-label': s.label || `搜尋${c.title}`,
-    });
-    const form = h('form', { class: 'hm-find', role: 'search', action: c.path }, [
-      input, h('button', { class: 'hm-find-go', type: 'submit' }, ['搜尋']),
-    ]);
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const q = input.value.trim();
-      location.href = q ? `${s.target}${encodeURIComponent(q)}` : c.path;
-    });
-    return form;
-  }
-
-  // 一個類別＝入口（整塊連進去：圖示、類別名、說明、今天的量、按鈕樣的「看本日焦點 ›」）＋搜尋列＋焦點清單（每列整列可點、右邊 ›）
-  function section(c, f, extra, i) {
+  function news(c, f) {
     const cards = (f && f.cards) || [];
-    const name = c.focus_title || '本日焦點';
-    const item = c.item || `${c.path}card.html#`;
-    const meta = META[c.id];
-    const fresh = cards.filter((x) => Date.now() - Date.parse(x.focus_at) <= DAY);
-    const list = (fresh.length ? fresh : cards).slice(0, 3);
-    const hid = `hm-${pad(i + 1)}`;
-    const icon = c.icon && B.ICON[c.icon];
-    return h('section', { class: 'hm-sec', 'data-cat': c.id, 'aria-labelledby': hid }, [
-      h('a', { class: 'hm-door', href: c.path }, [
-        icon ? h('span', { class: 'hm-ico', html: icon }) : null,
-        h('h2', { class: 'hm-t', id: hid }, [c.title]),
-        c.description ? h('p', { class: 'hm-note' }, [c.description]) : null,
-        today(f),
-        h('span', { class: 'hm-cta' }, [c.cta || `進入${c.title}`, h('span', { class: 'hm-arr', 'aria-hidden': 'true' }, ['›'])]),
-      ]),
-      finder(c),
-      h('h3', { class: 'hm-fh' }, [name, h('span', { class: 'hm-fn' }, [fresh.length ? '近 24 小時' : '最近'])]),
-      list.length
-        ? h('ol', { class: 'hm-list', role: 'list' }, list.map((x) => {
-          const [big, unit] = when(x.focus_at);
-          const line = meta ? meta.line(x, extra) : '';
-          return h('li', null, [h('a', { class: 'hm-it', href: `${item}${encodeURIComponent(x.id)}` }, [
-            h('span', { class: 'hm-it-t' }, [x.title]),
-            h('span', { class: 'hm-it-m' }, [
-              h('time', { datetime: x.focus_at, title: full(x.focus_at) }, [`${big}${unit ? ` ${unit}` : ''}`]),
-              line ? `・${line}` : null,
-            ]),
-          ])]);
-        }))
-        : h('p', { class: 'hm-none' }, ['還沒有內容。']),
-    ]);
+    if (!cards.length) return null;
+    const win = (f.window_hours || 24) * HOUR;
+    const fresh = cards.filter((x) => Date.now() - ms(x.focus_at) <= win);
+    const top = [...(fresh.length ? fresh : cards)].sort(byImportance)[0];
+    const t = f.today;
+    const n = t && t.date === taipeiDay() && typeof t.new === 'number' ? t.new : 0;
+    const sub = !fresh.length ? '最近一批，最受關注的是' : n ? `今天 ${n} 張，最受關注的是` : '近 24 小時最受關注的是';
+    return { sub, main: top.title };
   }
 
-  function paint(kids) {
-    app.replaceChildren(
-      toolbar(),
-      h('header', { class: 'masthead' }, [h('h1', { class: 'mast-title' }, ['AI Reports'])]),
-      h('main', { id: 'main', class: 'hm' }, [h('div', { class: 'hm-grid' }, kids)]),
-      h('footer', { class: 'foot' }, [
-        h('span', { class: 'foot-left' }, ['內容由 AI 從公開來源整理，可能有誤，請以原文為準']),
-        h('span', { class: 'foot-right' }, ['AI Reports']),
-      ]),
-    );
+  async function travel(c, f) {
+    const recent = first(f);
+    let data = null;
+    try { data = A.trip ? await A.getJSON(`${c.path}data.json`) : null; } catch (e) { /* 讀不到就退回最近查證 */ }
+    if (!data) return recent ? { sub: '最近查證的是', main: recent.title } : null;
+    const S = A.trip.createSearch(data);
+    const open = S.run(S.parse('').query, Date.now()).all.filter((j) => j.rank === 0);
+    if (!open.length) return recent ? { sub: '現在各地都休息了，最近查證的是', main: recent.title } : null;
+    const j = open[Math.floor(Math.random() * open.length)];
+    const n = open.filter((x) => x.p.country === j.p.country).length;
+    const country = (data.meta.countries && data.meta.countries[j.p.country]) || j.p.country;
+    const lead = `${country}現在 ${A.trip.clock(j.minute)}，${n} 個地方開著，像是`;
+    // 「地區＋的」不拆行（不然「的」常常單獨掉到下一行）
+    const sub = j.p.region && j.p.region !== '多處' ? [lead, h('span', { class: 'hm-nw' }, [`${j.p.region}的`])] : [lead];
+    return { sub, main: j.p.name };
   }
 
-  paint([h('p', { class: 'loading', role: 'status' }, ['載入中…'])]);
-  A.getJSON('catalog.json').then((cat) => Promise.all((cat.categories || []).map((c) => Promise.all([
-    A.getJSON(c.focus).then((f) => f, () => null),
-    META[c.id] ? META[c.id].load(c) : null,
-  ]).then(([f, extra]) => [c, f, extra])))).then((cats) => {
-    paint(cats.map(([c, f, extra], i) => section(c, f, extra, i)));
+  const HOOKS = { news, travel };
+  let doors = [];
+  let loadedAt = 0;
+
+  function fill(hook, r) {
+    hook.replaceChildren(...(r ? [h('span', { class: 'hm-sub' }, [].concat(r.sub)), h('span', { class: 'hm-main' }, [r.main])] : []));
+  }
+  // 每扇門各抓各的：一扇的資料壞了不擋另一扇
+  function hooks() {
+    loadedAt = Date.now();
+    return Promise.all(doors.map(async ({ c, hook }) => {
+      let r = null;
+      try {
+        const f = c.focus ? await A.getJSON(c.focus).catch(() => null) : null;
+        r = await (HOOKS[c.id] || fallback)(c, f);
+      } catch (e) { r = null; }
+      fill(hook, r);
+    }));
+  }
+
+  A.getJSON('catalog.json').then((cat) => {
+    const cats = (cat.categories || []).filter((c) => c && c.title && c.path);
+    doors = cats.map((c) => {
+      const hook = h('p', { class: 'hm-hook' });
+      return { c, hook, el: h('a', { class: 'hm-door', href: c.path, 'data-cat': c.id }, [h('h2', { class: 'hm-word' }, [c.title]), hook]) };
+    });
+    app.style.setProperty('--hm-n', String(Math.max(1, doors.length)));
+    app.style.setProperty('--hm-foot', `var(--d${((doors.length - 1) % 4 + 4) % 4 + 1}-sub)`);
+    main.replaceChildren(...doors.map((d) => d.el));
+    return hooks();
   }).catch((err) => {
-    paint([h('p', { class: 'load-error', role: 'alert' }, [`目錄載入失敗（${err.message}），重新整理再試一次。`])]);
+    main.replaceChildren(h('p', { class: 'hm-msg', role: 'alert' }, [
+      `目錄載入失敗（${err.message}），重新整理再試一次，或直接看 `, h('a', { href: 'news/' }, ['新聞']), '、', h('a', { href: 'travel/' }, ['旅遊']), '。',
+    ]));
+  });
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && doors.length && Date.now() - loadedAt > STALE) hooks();
   });
 })();
