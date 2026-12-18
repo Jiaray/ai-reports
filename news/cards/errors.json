@@ -2279,11 +2279,13 @@
     "2026-W51-0420"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "工會稱拉瓜迪亞機場兩名管制員並未因提早離崗遭解僱，與卡上「已遭解僱」的說法不一致",
    "proposed": {},
    "found_at": "2026-12-18T08:53:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-18T08:54:38+08:00",
+   "resolved_by": "model",
+   "resolution": "卡上「已遭解僱」有 AP、衛報、華爾街日報、路透多家報導支持，新素材只有工會單方說法，不足以更正"
   },
   {
    "id": "E143",
@@ -2293,11 +2295,13 @@
     "2026-W51-0590"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：Nvidia、台積電、美光）",
    "proposed": {},
    "found_at": "2026-12-18T08:53:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-18T08:54:38+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是 12 月 16 日的反彈，新卡是 12 月 17 日的另一個交易日，並非同一件事"
   },
   {
    "id": "E144",
@@ -2307,11 +2311,13 @@
     "2026-W51-0658"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.51；相同的機構人物：川普、美國司法部、美國國會）",
    "proposed": {},
    "found_at": "2026-12-18T08:53:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-18T08:54:38+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡 W51-0658 是川普否決，新卡是國會推翻否決並成為法律，是不同發展"
   },
   {
    "id": "E145",
@@ -2321,11 +2327,13 @@
     "2026-W50-0986"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.42；相同的機構人物：拉加德、歐洲中央銀行、英格蘭銀行）",
    "proposed": {},
    "found_at": "2026-12-18T08:53:08+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-18T08:54:38+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是 ECB 決議前的預測，新卡是實際升息決議，不是同一件事"
   }
  ]
 }
