@@ -1,0 +1,190 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0787",
+ "title": "Anthropic 公布數百條 AI 提出的生物學「猜想」，提供最高 1 億美元資助外部驗證",
+ "line": "Claude 智能體分析公開基因資料兩個月，產出數萬個候選發現，首批 270 條公開",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-17T00:00:00+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "醫藥與生技"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Dario Amodei"
+  ],
+  "keyword": [
+   "Claude Conjectures",
+   "基因體",
+   "FRIDGE",
+   "AI 科學發現"
+  ]
+ },
+ "summary_html": "Anthropic 12 月 17 日公布名為 Claude Conjectures 的目錄，收錄 270 條由 Claude 智能體從公開基因體資料中提出的研究候選，並設立最高 1 億美元的資助計畫與 Claude 額度，請外部科學家獨立驗證。Axios 報導，Anthropic 的分子生物學家兩個月來用 AI 智能體分析公開資料，這些猜想涉及基因編輯與免疫學等領域，尚未經實驗證實；公司另發表技術論文，稱有「初步證據」支持其中四項假說，包括可能的新胺基酸與新的 RNA 剪接機制，並釋出能兼顧速度與準確度比對蛋白質形狀的開源工具。據 AIHOT 整理，其中一個 RNA 引導的 DNA 切割酶家族 FRIDGE，在智能體提出後兩週內即獲 Anthropic 團隊實驗驗證。中文媒體引述 Amodei 的信稱，Claude 已挖出數萬條候選，公司自己的實驗室驗證不來。Axios 提醒，這些發現未經同儕審查，且不清楚有多少屬真正突破，Anthropic 也承認它們建立在前人研究之上。",
+ "dive_html": "這件事的看點是 AI 公司把「假說生成」與「實驗驗證」拆開：生成端幾乎不受限，瓶頸變成濕實驗室的產能，所以用資助金去外包驗證。目前可核實的只有少數幾項初步證據與一個內部驗證案例，270 條中絕大多數仍是未驗證的計算推測，「數萬條」的規模與「第 23 種胺基酸」之類的說法多出自媒體轉述，應等論文與外部實驗結果。對產業而言，真正的檢驗是外部團隊的重現率；若命中率偏低，這類智能體的價值會落在縮小候選範圍，而非直接產生發現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Nature",
+   "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+   "url": "https://www.nature.com/articles/d41586-026-04156-y",
+   "time": "2026-12-17T00:00:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
+  },
+  {
+   "name": "Axios",
+   "title": "Anthropic reveals trove of biological targets identified by AI",
+   "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+   "time": "2026-12-18T01:19:21+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "36氪",
+   "title": "Dario Amodei亲笔信：Claude挖出数万生物猜想，愿砸1亿美元验证",
+   "url": "https://www.36kr.com/p/4116931555084289",
+   "time": "2026-12-18T07:58:37+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "刚刚，Claude破译生命密码，神秘Model 7引爆270个生物学猜想",
+   "url": "https://www.36kr.com/p/4116931138767109",
+   "time": "2026-12-18T07:54:50+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+   "url": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries",
+   "time": "2026-12-18T07:00:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "7 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+   "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+   "time": "2026-12-18T04:13:29+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "time": "2026-12-18T01:05:34+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "457 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50938868",
+   "family": "anthropic.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Fortune",
+   "title": "Anthropic’s AI agents make tens of thousands of possible biology discoveries. The company is offering scientists $100 million to test them",
+   "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+   "time": "2026-12-18T01:00:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Scientific American",
+   "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
+   "url": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
+   "time": "2026-12-18T04:00:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
+   "time": "2026-12-18T02:40:32+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 8,
+  "community": {
+   "hn": 457,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

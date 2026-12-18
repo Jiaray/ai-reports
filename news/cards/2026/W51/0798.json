@@ -1,0 +1,107 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0798",
+ "title": "美國國務院疑遭網攻，據內部備忘錄下線部分系統並展開調查",
+ "line": "國務院未證實遭入侵，只提及上週微軟 IIS 漏洞出現後的因應",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T04:23:11+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "美國國務院",
+   "微軟",
+   "美國司法部"
+  ],
+  "keyword": [
+   "IIS",
+   "NemesIIS",
+   "政府機關遭駭"
+  ]
+ },
+ "summary_html": "路透社披露的美國國務院內部備忘錄顯示，因疑似發生網路安全事件，國務院下線了部分系統，網路安全事件應變小組正在調查，受影響系統在調查與修復期間保持停用。國務院沒有正面回應是否遭駭，而是提到微軟 IIS 軟體上週曝出漏洞後的因應，稱「迅速採取有力措施，部署補丁並增設安全防護」；發言人皮戈特（Tommy Pigott）也沒有證實事件，只說世界各地都有人試圖入侵政府與企業系統，院方持續調整防護。事件的嚴重程度、影響範圍與起因目前都無法確定。IT之家整理指出，該漏洞 12 月 9 日披露，許多受害機構至今未修復；若確為駭客攻擊，國務院將連續兩週被曝遭入侵，本月早些時候已有一款供駐外使館使用的支付工具遭入侵。此外，包括美國國家航空暨太空總署、能源部與專利商標局在內的數十個機構遭入侵，司法部 16 日證實也受影響；Wiz 稱這個 IIS 漏洞是近年被最廣泛利用的漏洞之一。",
+ "dive_html": "事件本身資訊極少：既沒有證實入侵，也沒有指出受影響系統，因此目前只能視為與 NemesIIS 攻擊潮同期出現的「疑似」事件，不應直接當成又一個確定的受害案例。值得觀察的是國務院的回應刻意連結 IIS 漏洞，暗示處置方向是修補與隔離；對使用 IIS／ASP.NET 的團隊，這再度說明該漏洞的利用規模與速度，仍應優先確認修補與是否已被入侵。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國國務院部分系統（具體系統與規模：原文未提供）；是否遭駭：未證實"
+  },
+  {
+   "name": "處置",
+   "html": "部分系統下線、事件應變小組調查中；使用 IIS 的團隊應確認已套用微軟 12 月修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "美国国务院疑遭网络攻击，下线部分系统并展开调查",
+   "url": "https://www.ithome.com/1/043/802.htm",
+   "time": "2026-12-18T07:32:21+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "US State Dept takes systems offline after potential security incident",
+   "url": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+   "time": "2026-12-18T04:23:11+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "16 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50942041",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
+   "time": "2026-12-18T05:40:07+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 16,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

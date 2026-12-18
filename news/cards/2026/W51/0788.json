@@ -1,0 +1,118 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0788",
+ "title": "Mistral 發布開放權重模型 Mistral 5 Nano 與 Flash 預覽版，與 Nvidia 合作、對標中國模型",
+ "line": "Nano 為 95B 參數、Flash 為 422B，官方稱 Flash 與 DeepSeek 最新模型相當",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-17T20:00:06+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR",
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mistral",
+   "Nvidia",
+   "DeepSeek"
+  ],
+  "person": [
+   "Pierre Stock"
+  ],
+  "keyword": [
+   "開放權重",
+   "Mistral 5",
+   "NemoChonks",
+   "Artificial Analysis"
+  ]
+ },
+ "summary_html": "法國新創 Mistral 12 月 17 日發布代號「NemoChonks」的 Mistral 5 系列預覽版，包含 Nano 與 Flash 兩款開放權重模型，與 Nvidia 及 Nemotron Coalition 合作、從頭預訓練。官方資料顯示，Nano 為 95B 參數（啟用 7B），可在單張 Nvidia Hopper GPU 上執行；Flash 為 422B 參數（啟用 24B），在 Artificial Analysis 智慧指數得分 40.4。Mistral 科學副總 Pierre Stock 對 TechCrunch 表示，Flash 與 DeepSeek 本週發布的 V4.1 Flash 相當，但不及 Moonshot 的 Kimi K3.1，而後者的參數量約為 Flash 的七倍；Nano 以約主流前沿模型十分之一的體量，表現與 Anthropic 的 Claude Haiku 5.5 相當。Stock 稱 Nano 適合需要大量 token 的高頻工作，Flash 則適合金融、智能體工程與網路防禦。這是上一代旗艦發布四個月後的新版本。",
+ "dive_html": "Mistral 把賣點放在「同等能力、更小體量」，主打在歐美陣營對中國開源模型的競爭力；但性能比較幾乎都出自 Mistral 自己與 Artificial Analysis 的指數，且 Flash 在 Stock 本人的說法中仍低於 Kimi K3.1，所謂「領先中國」要等獨立基準與實際部署成本驗證。對工程團隊而言，Nano 能單卡 Hopper 執行是可直接評估的實用指標，授權條款與實測延遲、成本才是能否取代現有開放模型的依據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "time": "2026-12-18T02:29:37+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+   "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+   "time": "2026-12-17T20:00:06+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "time": "2026-12-18T02:33:57+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "891 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50940325",
+   "family": "mistral.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed \"NemoChonks\" and developed with Nvidia, claiming Flash beats US open models (Mistral Blog)",
+   "url": "https://www.techmeme.com/261217/p51#a261217p51",
+   "time": "2026-12-18T03:10:01+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 891,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

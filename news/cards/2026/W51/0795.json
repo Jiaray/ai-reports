@@ -1,0 +1,95 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0795",
+ "title": "Booking.com 通報第三方身分驗證供應商資料外洩，證件資料與驗證影像恐被存取",
+ "line": "公司稱自家系統未受影響，但未說明供應商名稱與受影響人數",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T00:42:39+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "觀光"
+  ],
+  "org": [
+   "Booking.com"
+  ],
+  "keyword": [
+   "身分驗證",
+   "第三方供應商",
+   "個資外洩",
+   "證件影像"
+  ]
+ },
+ "summary_html": "Booking.com 向受影響者發出的外洩通知指出，一家第三方身分驗證服務供應商遭未經授權者存取，可能外洩使用者先前在驗證流程提交的個人資料，包括證件上的個資、驗證時提交的影像與驗證結果。通知稱 Booking.com 自己的系統未受影響，供應商已完成調查、補救與隔離並加強安全措施，公司正監控調查與供應商的回應。Booking.com 沒有公布供應商名稱，也沒有說明外洩的具體證件類型；外洩發生時間、受影響人數，以及事件是否涉及其他客戶，目前不清楚。公司提醒受影響者留意要求個資或轉帳的釣魚電郵、電話與簡訊，使用獨立密碼，並定期檢查帳單與帳號活動。Hacker News 上相關貼文的標題稱外洩恐涉及護照、身分證與自拍照，該說法在 BleepingComputer 報導中未得到確認。",
+ "dive_html": "這是典型的供應鏈資料外洩：被攻破的是被委外的 KYC 供應商，而非平台本身，但證件影像與自拍屬於難以更換的資料，一旦被拿去做身分冒用，風險比一般密碼外洩長。對把身分驗證委外的團隊，重點是檢視合約中的資料保存期限與刪除義務，以及供應商資料最小化；Booking.com 尚未交代的受影響人數與時間點，是判斷規模的關鍵缺口。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Booking.com 曾提交身分驗證資料的使用者，第三方供應商（未具名）；受影響人數：原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "供應商已隔離並補救；使用者留意釣魚、使用獨立密碼、檢查帳單"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "time": "2026-12-18T04:19:23+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Booking.com breach exposes user passports, ID cards, and selfies",
+   "url": "https://cryptobriefing.com/booking-com-breach-passports-id-selfies/",
+   "time": "2026-12-18T00:42:39+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "26 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50938488",
+   "family": "cryptobriefing.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 26,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

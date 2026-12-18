@@ -5,8 +5,8 @@
  "line": "CVE-2026-109618 與 CVE-2026-109619 影響所有處理網頁請求的 PHP 安裝，官方呼籲立即更新",
  "born_at": "2026-12-17T12:47:25+08:00",
  "first_reported_at": "2026-12-17T03:56:01+08:00",
- "updated_at": "2026-12-17T12:47:25+08:00",
- "version": 1,
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -105,15 +105,73 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "time": "2026-12-17T22:55:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "time": "2026-12-17T22:22:02+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "220 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50936130",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "time": "2026-12-18T00:38:25+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "PHP預告夜間大修補重大漏洞待揭曉",
+   "url": "https://www.ithome.com.tw/news/181432",
+   "time": "2026-12-18T06:20:55+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-18T08:53:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "The Hacker News 12 月 17 日報導，PHP 團隊這次在所有受支援版本修補共 15 個安全缺陷，其中 5 個評為嚴重（Critical），另有 3 個高風險；修補版本為 PHP 8.2.37、8.3.38、8.4.29、8.5.14 與 8.6.1。5 個嚴重漏洞包括 CVE-2026-151070（CVSS 4.0 為 9.3，SQL 注入）、CVE-2026-150630、CVE-2026-151113 與 CVE-2026-150691（皆為 9.2，分別為 use-after-free 與不完整清理導致的記憶體損毀等）。其中兩個自 2003 年與 2005 年起就存在於 Apache 模組，在伺服器設定允許時，無帳號的攻擊者可讓 worker 程序當機，並已展示可執行指令。PHP 安全團隊表示，評為嚴重的問題「需要非預設設定或少見的部署方式」，且公告中沒有任何一則回報已有實際攻擊。此外，Hacker News 上有 CVE-2026-128988（舊字元集下的 shell 跳脫繞過，可造成指令注入）的討論貼文，但素材只有標題。上述修補版本與原卡所列版本不同，以官方公告為準。",
+   "update": "PHP 這輪共修補 15 個漏洞、5 個為嚴重，團隊稱嚴重者需非預設設定且尚無攻擊回報",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 3,
-  "regions": 3,
-  "media_weight": 3,
+  "outlets": 5,
+  "regions": 4,
+  "media_weight": 5,
   "community": {
-   "hn": 176,
+   "hn": 220,
    "ptt": 0,
    "v2ex": 0
   }

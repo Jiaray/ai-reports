@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0796",
+ "title": "Node.js 26.15.1 修補 JSON.parse 嚴重記憶體損毀漏洞，免驗證攻擊者可使程式當機、並已展示可執行程式碼",
+ "line": "影響 26.x 所有先前版本，Node.js 24 與 22 不受影響",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T03:02:47+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Node.js",
+   "V8"
+  ],
+  "keyword": [
+   "Node.js 26",
+   "JSON.parse",
+   "V8",
+   "記憶體損毀"
+  ]
+ },
+ "summary_html": "Node.js 專案 12 月 17 日公告，Node.js 26.15.1 修補 JSON.parse() 中的一個嚴重記憶體損毀漏洞，影響 26.x 系列所有先前版本。JSON.parse() 由 Node.js 內建的 V8 引擎實作，V8 團隊先前已在上游修復，26.15.1 是把修補帶進 26.x。專案稱，遠端且未經驗證的攻擊者只要能把 JSON 送進 Node.js 26 應用程式，就能讓行程當機；而且依私下通報給專案的內容，已被展示可在伺服器上執行任意程式碼。Node.js 24 與 22 因搭載較舊的 V8、不含受影響程式碼，不受影響、不需處理。The Hacker News 的整理另指出，專案呼籲 26 系列使用者升級並重新啟動。素材沒有提供 CVE 編號與 CVSS 分數，也沒有說明是否已有實際攻擊。",
+ "dive_html": "JSON.parse 幾乎出現在每個 API 與 webhook 的第一道處理，加上免驗證，風險面很廣；但受影響範圍限定在 26.x，使用 22、24 等 LTS 的服務不必處理，可先盤點容器映像與建置流程中有沒有隱藏的 26.x。升級後必須重新啟動，否則舊版仍在記憶體中運作。目前沒有已遭利用的說法，但專案方說攻擊碼已在私下通報中可執行，補丁公開後被逆向的時間通常很短，對外服務宜優先處理。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Node.js 26.x 全系列（26.15.1 之前）；CVE 編號與 CVSS：原文未提供；利用狀態：未說明（私下通報的攻擊碼已被專案重現）"
+  },
+  {
+   "name": "處置",
+   "html": "升級至 Node.js 26.15.1 或更新版本並重新啟動；Node.js 24、22 不需處理"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "time": "2026-12-18T03:48:21+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+   "time": "2026-12-18T03:02:47+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "43 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50940790",
+   "family": "nodejs.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 43,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

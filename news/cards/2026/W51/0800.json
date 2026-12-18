@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0800",
+ "title": "Go 1.28 釋出候選版：省略可推斷的複合字面值型別、建置約快 20%，新增 SIMD API 與 sync.Counter",
+ "line": "發行說明預告 2027 年 2 月正式推出，並加速轉向後量子密碼學",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T01:08:18+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Go 團隊"
+  ],
+  "keyword": [
+   "Go 1.28",
+   "SIMD",
+   "WebAssembly",
+   "後量子密碼",
+   "net/http"
+  ]
+ },
+ "summary_html": "Go 團隊釋出 Go 1.28 候選版，發行說明（仍標示為草稿）預告正式版預計 2027 年 2 月推出，Hacker News 上該文獲 164 分。語言方面，編譯器可推斷時可省略重複的複合字面值型別；建置普遍約快 20%（改善建置並行度、減少泛型編譯工作），物件檔約小 20%，建置快取修剪也更智慧，可降低多個代理並行或沙盒、小型 VM 的磁碟用量。WebAssembly 新增 32 位元的 wasip1/wasm32 移植，並提供 WebAssembly stack switching 的實驗性支援以產生更小更快的二進位檔。效能與診斷方面，新增可移植的 SIMD API 與各架構專用 API、sync.Counter（避免高頻更新計數器的競爭）以及更貼近實際 RAM 占用的程序記憶體剖析；net/http 新增強化的表單解析 API 以防範過大輸入，net/http.Transport 的連線池改寫，使 HTTP/1 與 HTTP/2 有一致的上限並減少多餘的 HTTP/2 連線。安全方面，為 sum.golang.org 新增 ML-DSA-44 驗證、收緊 TLS 預設與 256 位元橢圓曲線的控制，ML-KEM、ML-DSA 與 SHA-3 也有最佳化，並新增自動的 TLS 憑證撤銷檢查。發行說明另預告兩項工具鏈實驗，其中之一是 GOEXPERIMENT=vetfiles。",
+ "dive_html": "對 Go 團隊最有感的是建置速度與磁碟用量的改善，尤其在 CI 與容器環境；net/http.Transport 連線池改寫則屬行為變更風險，升級前應在有大量 HTTP/2 連線的服務上回歸測試。後量子密碼與撤銷檢查會改變 TLS 預設行為，需要確認內部 CA 與舊環境是否相容。這是候選版與草稿說明，細節與最終行為仍可能調整，建議等正式版再套用到正式環境。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Go 1.28 Release Candidate is released",
+   "url": "https://go.dev/doc/go1.28",
+   "time": "2026-12-18T01:08:18+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "164 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50938897",
+   "family": "go.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 164,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

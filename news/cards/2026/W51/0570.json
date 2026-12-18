@@ -5,8 +5,8 @@
  "line": "示範以程式量測像素與字體還原打碼內容，也有測試稱可從手指動作推測密碼",
  "born_at": "2026-12-17T08:49:36+08:00",
  "first_reported_at": "2026-12-17T07:56:00+08:00",
- "updated_at": "2026-12-17T08:49:36+08:00",
- "version": 1,
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -74,13 +74,58 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Register",
+   "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+   "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+   "time": "2026-12-18T05:06:00+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "The Verge",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "time": "2026-12-18T08:37:57+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+   "url": "https://www.techmeme.com/261217/p55#a261217p55",
+   "time": "2026-12-18T04:01:08+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-18T08:53:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "英國科技媒體 The Verge 12 月 17 日嘗試重現網路上流傳的 GPT-6.3 Astra 影片，結果好壞參半，但部分示範經得起測試。文章指出，不少影片來源不明、真偽存疑，常在轉貼時失去脈絡，也難以證明結果出自 6.3 Astra。The Register 則引述評測平台 Intelligence（DesignArena）的小型測試：團隊用 5 段拍到拇指動作、完全遮住螢幕的影片，Astra 在 4 段中於 10 次猜測內猜中四位數 iPhone 密碼，其中 3 段在前 4 次就中；這些是模型產生的猜測，並非實際輸入手機。同一測試中，Gemini 4 Neon 只猜中 1 段，Claude Opus 5.5 起初拒絕全部 5 項任務、之後也沒猜中。影片是用 MacBook 網路攝影機拍的，Intelligence 成員稱在公共場合或視訊通話中不被察覺地拍到類似畫面是可行的。",
+   "update": "The Verge 重現部分 GPT-6.3 Astra 病毒式示範，結果好壞參半；測試平台稱它在 5 段遮住螢幕的影片中猜中 4 組 iPhone 密碼",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 4,
   "community": {
    "hn": 0,
    "ptt": 0,

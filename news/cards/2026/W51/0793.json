@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0793",
+ "title": "Abnormal AI 分析 DarkApex 釣魚套件：以裝置代碼授權竊取 Microsoft 365 帳號，再由 AI 代寫商務郵件詐騙",
+ "line": "研究依據是還原的瀏覽器端程式碼，並非觀察到實際攻擊",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T06:20:55+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "Abnormal AI",
+   "Microsoft"
+  ],
+  "keyword": [
+   "DarkApex",
+   "裝置代碼授權",
+   "BEC",
+   "Microsoft 365",
+   "釣魚套件"
+  ]
+ },
+ "summary_html": "資安公司 Abnormal AI 分析截獲的 DarkApex 程式碼，指出這套釣魚套件把 Microsoft 365 被盜帳號管理與 AI 輔助結合：它有 18 個仿冒頁面，假冒 Microsoft 應用程式、Adobe 與 Docusign 等品牌，全部使用「裝置代碼授權」，要求受害者把頁面上的代碼輸入 Microsoft 真正的登入頁；帳號到手後，主控台集中管理工作階段、權杖與信箱工具，並能把有時效的部分存取權限分給其他操作者。進行商務電子郵件詐騙（BEC）時，主控台會先掃描收件匣，列出與付款相關的郵件串與聯絡人，再要求 AI 產生量身訂做的草稿並附上建議策略，草稿可譯成 19 種語言。Abnormal 對主控台結合被盜帳號管理與 AI 有高度信心，對 BEC 功能用於金融詐騙只有中等信心；相關的 BlackApex 在 11 月 16 至 20 日有四個活動，向 83 個組織的 222 個信箱寄出 315 封郵件。DarkApex 與 BlackApex、SPY 套件都借用開源工具 GraphSpy 的部分元件。（ICSDA 評為中危、建議排程處理）",
+ "dive_html": "裝置代碼授權的特點是使用者看到的是 Microsoft 的真實登入頁，網址檢查無從發現異常，問題在於輸入的代碼把權限交給了攻擊者。對使用 Microsoft 365 的團隊，具體防線是以條件式存取封鎖裝置代碼登入（保留管控嚴格的例外）。由於研究來自還原程式碼、而非實際攻擊觀察，現階段應視為警訊而非已大規模發生的威脅；帳號被入侵時還要撤銷權杖與工作階段，並清查收件匣規則與轉寄設定，否則修補後仍可能持續被利用。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Microsoft 365 的組織；BlackApex 相關活動：83 個組織（79 個在美國、1 個在英國）；DarkApex 實際受害者：原文未提供；ICSDA 嚴重度：中危"
+  },
+  {
+   "name": "處置",
+   "html": "以條件式存取封鎖裝置代碼登入、撤銷權杖與工作階段、清查收件匣規則與轉寄；財務變更付款請求以事先約定管道回頭確認"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI 幫駭客寫詐騙信",
+   "url": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
+   "time": "2026-12-18T06:20:55+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

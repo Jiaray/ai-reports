@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0797",
+ "title": "資安公司揭露 1Password 自動填入選單可被網頁側信道偷出姓名、信箱與卡號前後四碼",
+ "line": "卡號與姓名洩漏已修補，信箱在預設設定下仍會洩漏",
+ "born_at": "2026-12-18T08:53:08+08:00",
+ "first_reported_at": "2026-12-18T01:43:42+08:00",
+ "updated_at": "2026-12-18T08:53:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "1Password",
+   "Terra Security"
+  ],
+  "person": [
+   "Oren Yomtov"
+  ],
+  "keyword": [
+   "自動填入",
+   "側信道",
+   "瀏覽器擴充",
+   "密碼管理器"
+  ]
+ },
+ "summary_html": "資安公司 Terra Security 的研究員 Oren Yomtov 12 月 17 日公布，1Password 瀏覽器擴充的自動填入選單，在密碼庫解鎖期間，會向使用者造訪的任何網頁洩漏姓名、電子郵件與每張已儲存卡片的前四碼與後四碼；頁面可在欄位與選單都隱藏的情況下於背景完成。原理是：選單內容被封在網頁 JavaScript 看不到的封閉 shadow root 中，保護依然有效，但頁面仍能量測選單的高度；1Password 會依輸入內容過濾選單項目，頁面便逐字猜測並觀察選單是否仍存在，藉此判斷已儲存資料是否含有該字串。1Password 已在 8.12.48.25 版修補卡號位數洩漏、在 8.12.50.20 版修補姓名洩漏，但電子郵件在預設設定下仍會洩漏。研究員建議使用者更新擴充功能，並關閉「在自動填入建議中顯示電子郵件與使用者名稱」。該文在 Hacker News 獲 292 分。",
+ "dive_html": "這類側信道的重點是：即使內容被瀏覽器隔離，只要介面尺寸或存在與否是可觀察的，就能被當成判斷「有沒有」的神諭。實際風險是惡意頁面在使用者不知情下蒐集個資輪廓，利於後續釣魚，但需要密碼庫解鎖且逐字猜測，攻擊成本不低。1Password 對信箱的暫時不修補，讓設定變更成為目前唯一能封住該洩漏的手段；使用此類擴充功能的團隊應更新版本並檢查該設定。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "1Password 瀏覽器擴充（8.12.48.25 以前洩漏卡號位數；8.12.50.20 以前洩漏姓名）；信箱洩漏在預設設定下仍存在；CVE 與 CVSS：原文未提供；利用狀態：已有 PoC 示範頁"
+  },
+  {
+   "name": "處置",
+   "html": "更新至 8.12.50.20 或更新版本，並關閉「在自動填入建議中顯示電子郵件與使用者名稱」"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "time": "2026-12-18T01:43:42+08:00",
+   "added_at": "2026-12-18T08:53:08+08:00",
+   "heat_raw": "292 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50939439",
+   "family": "terra.security",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 292,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
