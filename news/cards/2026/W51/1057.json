@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1057",
+ "title": "ESPA 讓 1.6T 參數模型跑在 24 GB 筆電 GPU，748B 模型跑在 12 GB 手機",
+ "line": "以階層式專家快取等三項技術降低資料搬移，解碼最高比 oMLX 快 15 倍",
+ "born_at": "2026-12-19T12:47:38+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "裝置端推論",
+   "專家快取",
+   "MoE",
+   "個人助理"
+  ]
+ },
+ "summary_html": "ESPA 是一套在消費級裝置上運行的高效且安全的個人助理系統，核心想法是把輸入 token 分塊，並把模型權重分散到整個記憶體階層，而非只靠傳統分配給大模型推論的記憶體，再以計算與資料搬移重疊、預測快取重用來提高吞吐量。它整合三項設計：LUMI 階層式專家快取引擎，讓超出裝置記憶體的模型仍能位元級精確推論；Log-Structured Context，以增量快取重用消除重複處理上下文；FusedSearch，把多輪檢索合併為單一受限操作，降低上下文開銷與資料搬移。系統並以沙盒執行落實使用者授權才能存取敏感個資。論文稱 ESPA 能在配備 24 GB GPU 的筆電上跑 1.6T 參數模型、在 12 GB 記憶體手機上跑 748B 參數模型，分別比先前本機系統能承載的模型大 2.1 倍與 16 倍；解碼最高比 oMLX 快 15 倍，後續首 token 時間由 3 秒降到 0.1 秒以下，回傳給模型的檢索文字量減少 6.3 倍。",
+ "dive_html": "創新在把「記憶體階層」整體當作模型容量，而不是把模型塞進顯存，配合快取預測使稀疏專家模型在小裝置可用；若數字可重現，對隱私敏感的本機代理很有吸引力。限制是摘要只談推論速度與模型大小，沒有說明品質、功耗與實際使用的延遲分布，且仰賴專家稀疏性，稠密模型未必受益。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://huggingface.co/papers/2612.29160",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "+63",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

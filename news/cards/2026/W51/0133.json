@@ -5,8 +5,8 @@
  "line": "Skydive 讓 ChatGPT 即時看著螢幕畫面、邊聽邊執行，先開放 macOS 的 Pro 與 Business Premium 用戶",
  "born_at": "2026-12-15T08:54:08+08:00",
  "first_reported_at": "2026-12-15T02:00:00+08:00",
- "updated_at": "2026-12-19T08:50:32+08:00",
- "version": 3,
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -751,6 +751,43 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "科技新報",
+   "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+   "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+   "time": "2026-12-19T11:15:07+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+   "url": "https://www.ithome.com/1/044/405.htm",
+   "time": "2026-12-19T11:07:34+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "time": "2026-12-18T13:30:04+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "280 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50947359",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -769,12 +806,20 @@
    "html": "12 月 18 日，OpenAI 宣布 Skydive 的語音電腦操控模式擴及 ChatGPT 桌面版 Windows；原本只有 Pro（月費 100 美元起）與 Business Premium 用戶能用，即日起到 2027 年 1 月 2 日，Plus（月費 20 美元）與 Business Standard 用戶每週也可免費試用一小時。使用前須授權錄製音訊與螢幕內容，OpenAI 稱不會保存螢幕影像或音訊。《The Verge》記者實測稱它「又快又幾乎令人毛骨悚然地好用」。",
    "update": "OpenAI 把 Skydive 擴及 Windows 版 ChatGPT，並讓 Plus 與 Business Standard 用戶到 1 月 2 日前每週免費試用一小時",
    "refocus": false
+  },
+  {
+   "at": "2026-12-19T12:47:38+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "開源專案 Dive Makeup 把 Skydive 式的「即時螢幕標註加語音導覽」做成跨平台替代品：以 Go 撰寫、Apache-2.0 授權，執行時記憶體約 30 MB，支援 macOS 14 以上、Windows 10 與 11 及 Linux（Wayland、X11），可自帶模型（BYOK）或在本機跑。專案 README 對照 Skydive 發表時僅支援新版 macOS，主打更廣的系統支援與可稽核。該專案在 Hacker News 獲 280 分，Notebookcheck 也報導；它定位為桌面 AI 導師，並非完整複製 Skydive 的電腦操作速度。",
+   "update": "開源專案 Dive Makeup 推出約 30 MB 的 Go 版 Skydive 替代品，支援 macOS、Windows 與 Linux",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 16,
+  "outlets": 17,
   "regions": 6,
-  "media_weight": 21,
+  "media_weight": 22,
   "community": {
    "hn": 966,
    "ptt": 0,

@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1059",
+ "title": "AutoCV-Bench：前沿模型自主打造視覺系統平均達人類參考水準，Claude Fable 5.2 領先",
+ "line": "46 個應用級電腦視覺題，委派給固定編碼代理可在降低 59% token 成本下小幅提分",
+ "born_at": "2026-12-19T12:47:38+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "AutoCV-Bench",
+   "電腦視覺",
+   "自主代理"
+  ]
+ },
+ "summary_html": "AutoCV-Bench 不把前沿模型當預測器，而是檢驗它們能否自主進行電腦視覺工程、打造可部署的視覺系統。基準含 46 個應用級問題，橫跨 6 個領域，各附人類專家參考解與算力預算。論文以四個前沿模型分兩種角色評測：獨立 CV 代理（端到端開發）與 CV 專家（指導固定的編碼代理）。整體而言，前沿模型勝過編碼代理基線，平均達到人類參考水準，但排名隨設定而異：Claude Fable 5.2 在獨立 CV 代理領先，Gemini 4 Neon 在 CV 專家角色最佳，委派使分數由 68.9 升到 69.5，同時 token 成本降低 59%。表現較差的執行中，75% 仍選對了合適的專用模型家族，品質取決於問題表述、視覺表徵、空間分解與調適；隱藏分布偏移、雜訊標籤與需訓練的多模型管線仍然困難。模型也會用直接視覺檢視資料、遮罩與誤差疊圖來改進管線。",
+ "dive_html": "結論把前沿模型的角色從「取代專用視覺模型」改成「自動打造更好的專用模型」，對想用代理建立視覺流程的團隊是可操作的方向。不過 46 題的規模有限，68.9 與 69.5 的差距很小，成本降低才是主要賣點；排名在不同設定間翻轉，也顯示單一排行榜不足以選型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://huggingface.co/papers/2612.29408",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "+39",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

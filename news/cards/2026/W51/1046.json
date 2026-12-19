@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1046",
+ "title": "Cockroach Labs 宣布新版 CockroachDB 將改為閉源，稱 AI 使公開原始碼帶來新的資安與法律風險",
+ "line": "資料庫廠商由「原始碼可見」收回原始碼，Hacker News 獲 268 分",
+ "born_at": "2026-12-19T12:47:38+08:00",
+ "first_reported_at": "2026-12-19T04:50:26+08:00",
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cockroach Labs"
+  ],
+  "keyword": [
+   "CockroachDB",
+   "閉源",
+   "授權",
+   "原始碼保護"
+  ]
+ },
+ "summary_html": "Cockroach Labs 在官方部落格宣布，新版本的 CockroachDB 將不再公開原始碼。公司回顧，CockroachDB 起初是開源專案，2019 年改採 Business Source License，2024 年再整合為 CockroachDB Software License，過程中一直維持原始碼公開（「source available」）。這次改變的理由有兩項：一是資安——公司稱 AI 已改變程式碼被消費、分析與重製的方式，大型語言模型能以過去難以想像的規模與速度挖出實作細節與架構模式，使公開程式碼中的漏洞比修補更快被發現與利用，並以其經歷過的 Mythos 事件為例，稱公開原始碼又要防禦 AI 輔助分析「等於一手被綁住」；二是法律——AI 成為寫程式與衍生程式碼的核心後，著作權等傳統保護的框架進入不確定領域，公開的程式庫可能被大規模監控並功能性重製。文章可見部分沒有說明從哪個版本開始閉源、既有版本的授權與社群版的處理，這些細節原文未提供。貼文在 Hacker News 獲 268 分。",
+ "dive_html": "這是少數以「AI 讓開放原始碼的安全成本上升」為主要理由收回原始碼的案例，也可能被其他商業開源廠商援引。不過這與公司商業授權、防止雲端或競爭者重製的長期動機重疊，素材只呈現公司自己的說法；使用者要看的是自架或二次開發的授權條件、既有版本的支援期限，以及社群是否出現分支。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "time": "2026-12-19T04:50:26+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "268 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50957123",
+   "family": "cockroachlabs.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 268,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

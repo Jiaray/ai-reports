@@ -5,8 +5,8 @@
  "line": "新輕量模型在 Artificial Analysis 指數得 55 分，比 Hydrogen 高 5 分，編碼回合最快 2 倍",
  "born_at": "2026-12-19T08:50:32+08:00",
  "first_reported_at": "2026-12-18T08:00:00+08:00",
- "updated_at": "2026-12-19T08:50:32+08:00",
- "version": 1,
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -170,13 +170,46 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "36氪",
+   "title": "刚刚，Gemini Helium来了",
+   "url": "https://www.36kr.com/p/4118320609660928",
+   "time": "2026-12-19T08:51:14+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+   "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+   "time": "2026-12-19T10:27:24+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-19T12:47:38+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Google 12 月 18 日發布 Gemini Helium，定位為高吞吐量工作負載、平行子代理與日常辦公任務的輕量主力模型，將取代 11 月 12 日才上線的 Gemini 4 Hydrogen。Google 稱，預設思考檔以少 40% 以上的輸出 token 追平 Hydrogen 最高智慧分數；依內部測試，部分程式任務成本可降 20% 至 30%、完成一次編碼回合最快為兩倍，開發者取消或還原修改的次數少 40%。Artificial Analysis Intelligence Index 得 55 分，高於 Hydrogen 的 50 分；Arena WebDev 為 1,755 分對 1,699 分，GraphWalks 長上下文推理從 58.5% 升到 86.8%。新增「minimal」思考檔供路由、標記等重視延遲的工作。單價與 Hydrogen 相同（每百萬輸入 1.50 美元、輸出 7.50 美元，上下文 100 萬 token），據 The New Stack，低於 OpenAI GPT-6.2 Sol 與 Anthropic Claude Sonnet 5.5 的每百萬 2 美元與 10 美元牌價約 25%。Helium 已在 Gemini API、AI Studio、Antigravity 與 Gemini for Business 推出，Hydrogen 仍保留在 API。多數比較數據來自 Google 自己，節省幅度屬內部估計。",
+   "update": "Google 發布 Gemini Helium，稱預設檔少用 40% 以上輸出 token 即追平前代最高分，單價不變",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 3,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 7,
   "community": {
    "hn": 592,
    "ptt": 0,

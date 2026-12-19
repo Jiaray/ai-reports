@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1030",
+ "title": "Anthropic 宣布下一代 Opus 起封鎖 LLM 預訓練研究，稱「不受歡迎但為安全該做」",
+ "line": "Claude 將拒絕協助預訓練資料、架構、最佳化器等工作，並調整公開模型的訓練方式",
+ "born_at": "2026-12-19T12:47:38+08:00",
+ "first_reported_at": "2026-12-19T09:45:19+08:00",
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "山姆·麥坎德利許"
+  ],
+  "keyword": [
+   "預訓練",
+   "遞迴自我改進",
+   "Claude Opus",
+   "安全防護"
+  ]
+ },
+ "summary_html": "Anthropic 共同創辦人暨負責擴展安全主管山姆·麥坎德利許（Sam McCandlish）12 月 18 日發文宣布擴大 Claude 在 AI 研究上的防護：從下一代 Opus 模型起，封鎖 LLM 預訓練研究，涵蓋訓練資料、分詞器、模型架構、最佳化器與擴展規律，不論模型規模。公司並稱，自 Claude Fable 5.2 發布以來，已針對公開模型的訓練做過調整，以減緩每代新模型在 LLM 研發能力上的進步速度；兩項措施的目標，是讓公開模型在這方面不要大幅超過 Claude Opus 5.5。Anthropic 強調並非全面禁止 AI 研究：金融模型、推薦系統、詐欺偵測等非 LLM 的程式與機器學習工作不受影響，多數強化學習與核心運算（kernel）研究在下一代 Opus 也不直接封鎖，但未來可能擴大範圍。被封鎖的請求會在介面中顯示，使用者可改用較早期的 Claude 模型繼續，API 開發者可選擇啟用這項切換；公司承認封鎖並不完美，可能誤傷部分與 LLM 訓練相關的工作。據鉅亨網整理，Anthropic 也把下一次重大預訓練計畫延到最早 2027 年 1 月。麥坎德利許寫道，擔心 AI 自行找出提升 AI 的演算法後難以保密，也不希望 Claude 協助威權政府縮小與民主國家的差距；他同時承認 6 月曾推出一項不告知使用者的安全機制是「錯誤的選擇」，之後已改為明示回退到較早模型。",
+ "dive_html": "這是主要實驗室首次公開把「某類研究」直接列為產品禁區，而且禁的是自家模型加速自己下一代的環節，顯示 Anthropic 把「AI 加速 AI 研發」視為近期要管的風險，而非遠期假設。實務上衝擊最大的是做開源模型、訓練框架或評測的團隊：被擋時只能退回舊模型，等於把最新模型的能力差距留給不受此限的對手。公告自承偵測不完美、可能誤判，且防護依賴 Anthropic 自己的分類，外界無從驗證封鎖範圍；也要看 OpenAI、Google 是否跟進，否則單一公司的自我設限可能只改變用戶選擇、不改變整體進度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+   "url": "https://www.ithome.com/1/044/408.htm",
+   "time": "2026-12-19T11:20:13+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "Anthropic祭出重大AI安全限制！下一代Opus封鎖大模型預訓練研究 防止AI加速打造更強AI",
+   "url": "https://news.cnyes.com/news/id/6699113",
+   "time": "2026-12-19T12:00:16+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be \"unpopular\" but \"the right thing to do for safety\" (Sam McCandlish/Anthropic)",
+   "url": "https://www.techmeme.com/261218/p46#a261218p46",
+   "time": "2026-12-19T10:41:56+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic expands Claude safeguards on AI research",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+   "time": "2026-12-19T11:28:00+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Hacker News",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "time": "2026-12-19T09:45:19+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "149 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50960304",
+   "family": "anthropic.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
+  "community": {
+   "hn": 149,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

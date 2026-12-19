@@ -1,0 +1,119 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1029",
+ "title": "Anthropic 在 GitHub 開源研究預覽語言 Rattle，主打可驗證到機器碼的類 Rust 語言",
+ "line": "依賴型別、需證明的合約與自舉編譯器，但官方標明不維護且未經安全審計",
+ "born_at": "2026-12-19T12:47:38+08:00",
+ "first_reported_at": "2026-12-19T00:15:01+08:00",
+ "updated_at": "2026-12-19T12:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Sujay Jayakar"
+  ],
+  "keyword": [
+   "Rattle",
+   "形式化驗證",
+   "依賴型別",
+   "Rust",
+   "AnTT"
+  ]
+ },
+ "summary_html": "Anthropic 在 GitHub 公開 anthropics/rattle 儲存庫（Apache 2.0 授權），據《機器之心》經 36氪報導，倉庫建於美國時間 12 月 17 日，由 Anthropic 技術人員 Sujay Jayakar 完成首次提交，數小時內獲約 7,000 顆星，在 Hacker News 獲 605 分、引發逾 300 則留言。README 開宗明義標示這是「研究預覽」，不維護、不接受外部貢獻，且未經安全審計，不得用於部署或驗證不受信任的程式碼。Rattle 是類 Rust 的依賴型別（dependently-typed）語言，目標有三：正確性——支援從原始碼一路驗證到在目標處理器上執行的位元組，預設有記憶體安全，並可擴及大型系統的功能正確性證明；編譯快——除錯版建置比 Rust 快 10 倍，增量建置從編輯到產出二進位檔不到 100 毫秒；執行快——表達力與 Rust 相當，適用系統程式設計，並有「完全驗證、自舉」的 O3 後端，效能可比 LLVM O3。倉庫含三項主要產物：Rattle 語言本身（編譯器、程式邏輯、標準庫與範例）、AnTT（撰寫合約與證明用的依賴型別論與證明助手）、以及用 Lean 與 AnTT 寫成的 x86 處理器與 Linux 行程形式模型。函式以 requires、ensures 合約標註，合約以 AnTT 表達。Anthropic 稱這是為 LLM 寫出大部分程式碼的時代設計，隨模型變聰明可協助機械化越來越複雜的證明。36氪另指，Rattle 自身是靠 Rust 工具鏈啟動與編譯出來的。HN 上另有貼文指出這個「已驗證」的 Rattle 解析器出現三個錯誤，獲 368 分，內容素材未提供。",
+ "dive_html": "這比較像一項押注「AI 寫大多數程式碼、人類改為審查證明」的研究方向，而不是要取代 Rust 的產品：把編譯器、證明助手與硬體模型一起開源，意味著驗證鏈要從 CPU 指令語意往上建立。實用上要等的是三個條件：官方不維護、不接受貢獻，生態與工具鏈短期不會形成；「10 倍快」是設計目標而非公開基準；而 HN 上針對「已驗證」解析器的三個錯誤回報，正好顯示驗證結論只在規格與信任基底正確時成立。系統程式團隊現階段適合當研究與觀察對象，不宜導入。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍",
+   "url": "https://www.36kr.com/p/4118543804600585",
+   "time": "2026-12-19T11:30:57+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "刚刚，Anthropic开源编程语言Rattle！Rust危？",
+   "url": "https://www.36kr.com/p/4118320614428935",
+   "time": "2026-12-19T09:27:46+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "time": "2026-12-19T00:15:01+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "605 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50953345",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "time": "2026-12-19T07:17:24+08:00",
+   "added_at": "2026-12-19T12:47:38+08:00",
+   "heat_raw": "368 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50958822",
+   "family": "modulovalue.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 605,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
