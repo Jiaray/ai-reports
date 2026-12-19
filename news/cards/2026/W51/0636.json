@@ -5,8 +5,8 @@
  "line": "CVE-2026-109618 與 CVE-2026-109619 影響所有處理網頁請求的 PHP 安裝，官方呼籲立即更新",
  "born_at": "2026-12-17T12:47:25+08:00",
  "first_reported_at": "2026-12-17T03:56:01+08:00",
- "updated_at": "2026-12-18T08:53:08+08:00",
- "version": 2,
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -166,6 +166,31 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "PHP一口氣補15洞，五個嚴重",
+   "url": "https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html",
+   "time": "2026-12-19T06:25:27+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022",
+   "url": "https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022",
+   "time": "2026-12-18T19:48:45+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "36 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50950142",
+   "family": "bloatberg.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -176,12 +201,20 @@
    "html": "The Hacker News 12 月 17 日報導，PHP 團隊這次在所有受支援版本修補共 15 個安全缺陷，其中 5 個評為嚴重（Critical），另有 3 個高風險；修補版本為 PHP 8.2.37、8.3.38、8.4.29、8.5.14 與 8.6.1。5 個嚴重漏洞包括 CVE-2026-151070（CVSS 4.0 為 9.3，SQL 注入）、CVE-2026-150630、CVE-2026-151113 與 CVE-2026-150691（皆為 9.2，分別為 use-after-free 與不完整清理導致的記憶體損毀等）。其中兩個自 2003 年與 2005 年起就存在於 Apache 模組，在伺服器設定允許時，無帳號的攻擊者可讓 worker 程序當機，並已展示可執行指令。PHP 安全團隊表示，評為嚴重的問題「需要非預設設定或少見的部署方式」，且公告中沒有任何一則回報已有實際攻擊。此外，Hacker News 上有 CVE-2026-128988（舊字元集下的 shell 跳脫繞過，可造成指令注入）的討論貼文，但素材只有標題。上述修補版本與原卡所列版本不同，以官方公告為準。",
    "update": "PHP 這輪共修補 15 個漏洞、5 個為嚴重，團隊稱嚴重者需非預設設定且尚無攻擊回報",
    "refocus": false
+  },
+  {
+   "at": "2026-12-19T08:50:32+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "CSO Online 報導，PHP 團隊 12 月 17 日針對所有受支援版本再修補 15 個漏洞，其中 5 個為嚴重，涉及遠端程式碼執行、命令注入與 SQL 注入：CVE-2026-151113 與 CVE-2026-150630（CVSS 皆 9.2）為 mod_php 的記憶體問題，程式碼可追溯到 2005 與 2003 年；CVE-2026-128988 可繞過 escapeshellcmd() 或 mail() 第五個參數的字元跳脫；CVE-2026-151070 在 mysqlnd 使用 gb18030 字元集時可造成 SQL 注入；CVE-2026-150691 為 OPcache JIT 在編譯程序被終止後留下過期指標。PHP 說這五個都需要非預設設定或少見環境才會觸發，也沒有利用回報；PHP-FPM 與 PHP-CGI 不走受影響的 Apache 模組路徑。ICSDA 列出的修補版本為 PHP 8.2.37、8.3.38、8.4.29、8.5.14 或 8.6.1，建議優先處理對外伺服器，並盤點是否用 mod_php、virtual()／SSI、gb18030 連線與 OPcache JIT。Hacker News 另有討論串稱最新一個 PHP 漏洞利用只對 2022 年後發行的版本有效。",
+   "update": "PHP 再修補 15 個漏洞、含 5 個嚴重，PHP 稱需非預設設定且尚無攻擊回報",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 5,
+  "outlets": 6,
   "regions": 4,
-  "media_weight": 5,
+  "media_weight": 6,
   "community": {
    "hn": 220,
    "ptt": 0,

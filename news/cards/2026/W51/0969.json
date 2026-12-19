@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0969",
+ "title": "雲端會計平台 FreshBooks 因資安威脅下線超過 24 小時，稱目前未發現客戶帳戶資料受影響",
+ "line": "公司最初稱緊急維護，12 月 18 日承認為資安事件，預計週末才可能恢復",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-19T05:11:31+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CA"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "FreshBooks"
+  ],
+  "keyword": [
+   "服務中斷",
+   "雲端會計"
+  ]
+ },
+ "summary_html": "提供會計、發票、支付處理、費用與薪資服務的雲端平台 FreshBooks，12 月 17 日起讓系統下線，客戶超過 24 小時無法存取客戶資料、發票與帳務紀錄。公司 17 日上午 9 時 21 分的狀態頁最初寫「緊急維護」，之後多次更新都沒有恢復時程；12 月 18 日承認「17 日發現有資安威脅試圖攻擊系統，我們先隔離系統以防萬一」，並稱正在全面檢視，「目前沒有跡象顯示帳戶資料受影響」。公司說服務在週五仍不可用，週末才有機會恢復。受影響的包含網頁平台與行動 App。",
+ "dive_html": "這類為了防止擴散而整體下線的處置，代價是客戶端的業務中斷，例如開不了發票、對不了帳；對依賴 SaaS 的小型企業，風險在於沒有離線備援與替代流程。受影響範圍與攻擊類型尚未揭露，公司對資料是否外洩的說法是「目前沒有跡象」，後續調查結果仍可能改變。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "FreshBooks 雲端會計平台與行動 App，全部客戶；原文未提供漏洞或攻擊細節。"
+  },
+  {
+   "name": "處置",
+   "html": "公司隔離系統並進行調查；原文未提供客戶端需採取的措施。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "time": "2026-12-19T05:11:31+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "会计发票管理平台 FreshBooks 遭黑客入侵，公司临时关闭云端系统及移动平台 App",
+   "url": "https://www.ithome.com/1/044/367.htm",
+   "time": "2026-12-19T08:05:14+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

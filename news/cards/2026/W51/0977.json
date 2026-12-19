@@ -1,0 +1,114 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0977",
+ "title": "FBI 指假公司 CITA Lab 是北韓 TraderTraitor 門面；Binance 稱 63 億美元失竊案即是此公司假面試所致",
+ "line": "自 7 月起針對區塊鏈與加密貨幣公司 DevOps 員工，以假徵才與「程式碼審查測試」植入惡意程式",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-18T22:20:00+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "KP"
+  ],
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "FBI",
+   "Binance",
+   "CITA Lab",
+   "TraderTraitor"
+  ],
+  "keyword": [
+   "假面試",
+   "供應鏈",
+   "加密貨幣竊盜"
+  ]
+ },
+ "summary_html": "FBI 12 月 17 日晚間發布警示，指名為 CITA Lab 的假公司是北韓駭客組織 TraderTraitor 的門面，自 7 月起以假徵才與「程式碼審查測試」誘騙區塊鏈與加密貨幣公司的 DevOps 人員，受害者被導到惡意程式碼庫，造成憑證竊取、權限提升與虛擬資產被盜。CITA Lab 自稱區塊鏈基礎設施商，在官網與 LinkedIn 發布職缺並主動聯絡員工；FBI 說與該行動有關的基礎設施已在 10 月下線，並已通知數家員工受影響的加密貨幣公司，呼籲接觸過 CITA Lab 者通報。《彭博》報導，Binance 說 CITA Lab 就是那家在其 63 億美元失竊案中、以假面試針對一名員工的新創公司；該公司在 10 月中、案發前數週還發表過加強企業防禦的建議文章。",
+ "dive_html": "這是把招募流程當攻擊面的社交工程，目標是持有關鍵系統權限的工程師；與近期 1Password 因假面試中招的事件手法相同，顯示針對開發者的假求職測試已成為常見管道。團隊面對外部「程式碼審查測試」，應在隔離環境執行，且不用工作機。63 億美元金額與 Binance 的歸因目前來自彭博報導引述公司說法。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "區塊鏈與加密貨幣公司的 DevOps 與開發人員；Binance 為受害者之一（失竊 63 億美元，依彭博）。"
+  },
+  {
+   "name": "處置",
+   "html": "FBI 建議接觸過 CITA Lab 者向其通報；原文未提供其他技術措施。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "time": "2026-12-18T22:20:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Bloomberg Markets",
+   "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+   "time": "2026-12-19T03:00:09+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "Bloomberg",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Techmeme",
+   "title": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg)",
+   "url": "https://www.techmeme.com/261218/p29#a261218p29",
+   "time": "2026-12-19T03:40:01+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

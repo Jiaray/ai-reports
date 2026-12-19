@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0978",
+ "title": "微軟把關鍵產品轉向後量子密碼的時程由 2029 年提前到 2027 年底，稱 AI 加速了加密威脅",
+ "line": "微軟加入後量子密碼聯盟，並與 Amazon、Google、OpenAI 等聯合聲明支持加速採用",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-19T01:00:00+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規",
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "美國國家安全局",
+   "Linux 基金會",
+   "後量子密碼聯盟"
+  ],
+  "person": [
+   "Mark Russinovich"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "混合密碼",
+   "PQC"
+  ]
+ },
+ "summary_html": "微軟 12 月 18 日宣布，把旗下關鍵產品與服務全面轉向後量子密碼（PQC）與混合密碼的目標，從 2029 年提前至 2027 年底。Azure 技術長 Mark Russinovich 在部落格稱，提前的原因是「AI 加速的威脅環境」，前沿 AI 公司的發現顯示 AI 能找出現行加密底層數學的新攻擊；原本的驅動力是量子運算，新增的 AI 風險使加速更確定。美國國家安全局本月稍早已建議廠商加快採用 PQC，微軟是支持該指引的公司之一。微軟並加入主要由 Linux 基金會運作的後量子密碼聯盟，目標是建立以設定更新而非改寫應用程式即可更換演算法的標準，也與 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、OpenAI、Oracle 共同聲明支持加速採用。IT 之家補充，Google 與 Mozilla 本月稍早宣布瀏覽器將逐步棄用 P-256 標準。",
+ "dive_html": "微軟的時程提前縮短了後量子遷移的緩衝，對依賴微軟平台與 TLS 的企業意味著演算法替換要提早規劃，「可用設定更換演算法」的加密靈活性會變成採購要求。這項決定主要依據 AI 公司的未公開發現與 NSA 的建議，細節外界尚難驗證，應把它視為廠商風險評估而非已證實的破解。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "微軟關鍵產品與服務的加密遷移；非特定漏洞。"
+  },
+  {
+   "name": "處置",
+   "html": "微軟採混合密碼（傳統加後量子演算法並行）；原文建議企業跟進盤點加密依賴並規劃遷移。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "time": "2026-12-19T01:00:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+   "url": "https://www.ithome.com/1/044/372.htm",
+   "time": "2026-12-19T08:24:38+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+   "url": "https://www.techmeme.com/261218/p33#a261218p33",
+   "time": "2026-12-19T04:40:03+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "CNBC",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "time": "2026-12-19T03:58:58+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+   "time": "2026-12-19T01:10:31+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

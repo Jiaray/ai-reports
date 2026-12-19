@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0973",
+ "title": "MITRE 公布 2026 CWE Top 25：首度納入 KEV 與 EPSS，命令注入升至第 2、CSRF 跌到第 44",
+ "line": "分析的 CVE 由 3.9 萬筆增至 8.2 萬筆，缺少身分驗證從第 21 名升至第 4 名",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-19T06:25:27+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "MITRE",
+   "CISA",
+   "FIRST"
+  ],
+  "keyword": [
+   "CWE Top 25",
+   "KEV",
+   "EPSS",
+   "命令注入"
+  ]
+ },
+ "summary_html": "MITRE 12 月 16 日公布 2026 年 CWE Top 25 最危險軟體弱點榜，分析的 CVE 紀錄由去年的 3 萬 9,080 筆增至 8 萬 1,550 筆，並首度在原本的 CVE 數量與平均 CVSS 之外，加入 CISA 已知遭利用漏洞（KEV）入列數量與 FIRST 的 EPSS 平均分數。榜單變動：XSS（CWE-79）仍居首，作業系統命令注入（CWE-78）從第 9 升到第 2，與 XSS 只差 0.05 分，儘管 CVE 數量為 2,034 筆、少於 XSS 的 7,945 筆；關鍵功能缺少身分驗證（CWE-306）從第 21 升到第 4，存取控制不當（CWE-284）從第 19 升到第 5，程式碼注入（CWE-94）從第 10 升到第 6；CSRF（CWE-352）從第 3 跌到第 44，對應 1,272 筆 CVE 卻只有 1 筆列入 KEV，平均 EPSS 為 0.2%。記憶體越界寫入從第 5 降到第 12、越界讀取從第 8 降到第 20；新進榜的 5 項中 3 項與身分驗證與權限管理有關。MITRE 提醒排名下降不等於威脅降低，也可能是攻擊難以偵測。",
+ "dive_html": "排名方法改為納入「實際被利用」的指標，讓注入與缺少驗證這類易被武器化的弱點上升，對開發團隊的意義是程式碼審查與測試的優先順序應向這幾類傾斜，而不是只按 CVE 數量或 CVSS。CSRF 大跌可能是真的少被利用，也可能是看起來像正常使用者操作而沒被偵測，不能據此移除防護。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "影響全球軟體開發與弱點管理的優先順序，非特定產品或版本。"
+  },
+  {
+   "name": "處置",
+   "html": "把命令注入、SQL 注入、缺少驗證與存取控制不當列入審查重點；修補排序同時參考 CVSS、KEV 與 EPSS；原文提醒不要因 CSRF 排名下降就移除防護。（ICSDA 重點整理）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "最危險弱點榜單大洗牌",
+   "url": "https://www.ithome.com.tw/news/181487",
+   "time": "2026-12-19T06:25:27+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

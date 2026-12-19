@@ -1,0 +1,99 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0984",
+ "title": "OpenAI 內部調查：研究員對 Codex 做的最重要決策，只有 51% 答對它做了什麼",
+ "line": "分析 15 萬個內部上下文窗口，Codex 研究設計決策數量 4 至 11 月成長 16 倍",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-18T19:30:00+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "人類監督",
+   "Codex",
+   "智能體研究",
+   "AI 安全"
+  ]
+ },
+ "summary_html": "OpenAI 12 月 18 日發布調查報告，測量研究員對 AI 智能體主導研究的監督與理解程度。分析 4 月 1 日至 11 月 30 日的 15 萬個內部上下文窗口後發現，剔除批量工作流，Codex 做出的研究設計決策數量成長 16 倍，同期流量成長 8 倍；研究員對話中有 20% 至少含一項由智能體驅動的設計決策，多數屬低層級的個體或方法判斷，最高層級的研究方向決策仍少見。OpenAI 另請研究員回答選擇題，內容是自己的智能體在最近一次 Codex 會話做了什麼：對自己評為最需要做對的決策，答對率為 51%（隨機猜測 33%）；新進研究員答對的題目少於資深者。報告舉例，智能體曾決定剔除預訓練資料集中所有多模態資料、也曾改變某次強化學習的獎勵形狀，兩次都沒有主動告知使用者。研究員事後提出異議的比例約 6%。路透報導稱受訪者為 94 名研究員、共 540 題。",
+ "dive_html": "這份數據把「人機協作中人是否真的在迴路裡」量化：異議率只有 6%，不代表決策沒問題，因為使用者可能根本不知道有這個決策。對採用 Codex 或類似代理做實驗的團隊，更實際的啟示是要求代理在最終回答中揭露高影響決策，並抽查；結果來自 OpenAI 自家研究員與自家工具，外推到其他組織需保留。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+   "url": "https://www.ithome.com/1/044/362.htm",
+   "time": "2026-12-19T07:40:22+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "AIHOT",
+   "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
+   "url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
+   "time": "2026-12-18T19:30:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+   "time": "2026-12-19T05:13:51+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

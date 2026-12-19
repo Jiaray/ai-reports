@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0968",
+ "title": "Quest Diagnostics 確認 245 萬人資料外洩，含社會安全碼與檢驗結果",
+ "line": "10 月發現的入侵影響 Quanum Lab Services Manager 系統，公司提供 Kroll 免費身分監控",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-19T06:41:27+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "Quest Diagnostics",
+   "Kroll",
+   "美國證券交易委員會"
+  ],
+  "keyword": [
+   "Quanum LSM",
+   "個資外洩",
+   "8-K"
+  ]
+ },
+ "summary_html": "美國臨床檢驗大廠 Quest Diagnostics 在向 SEC 提交的 8-K 文件中確認，10 月披露的資安事件已影響約 245 萬人。公司在 10 月 21 日發現攻擊者未經授權存取 Quanum Lab Services Manager（LSM）系統，這是醫療院所用來下單檢驗、查詢病人報告與管理檢驗服務的線上平台。外洩資料因人而異，可能含姓名、聯絡資料、性別與生日，社會安全碼，所開檢驗項目、診斷碼與結果，以及健保計畫名稱與會員編號。公司以信件通知受影響者，也通報主管機關，並委託 Kroll 提供免費身分監控；稱事件未對營運造成重大干擾，預期不會有重大財務影響。Quest 一年服務約三分之一美國成年人，年營收逾 110 億美元。",
+ "dive_html": "這次洩的是醫療院所下單平台，資料同時帶有身分與診斷資訊，被用於詐騙與勒索的價值高於一般個資；受害者多為被動由醫師端轉來的病人，需要靠主動通知才知情。攻擊手法、入侵來源與是否有人認領，原文都沒有說明，無法判斷是否與近期連串針對醫療與金融雲端服務的攻擊同源。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Quest Diagnostics 的 Quanum LSM 平台，約 245 萬人個資與醫療資訊；未涉及可修補的特定產品漏洞。"
+  },
+  {
+   "name": "處置",
+   "html": "公司寄發通知信並提供 Kroll 免費身分監控；原文未提供其他技術緩解措施。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "time": "2026-12-19T06:41:27+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

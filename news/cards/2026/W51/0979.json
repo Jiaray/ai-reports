@@ -1,0 +1,186 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0979",
+ "title": "Google 推出 Gemini Helium 取代僅上線一個月的 Gemini 4 Hydrogen，改用元素命名、定價不變",
+ "line": "新輕量模型在 Artificial Analysis 指數得 55 分，比 Hydrogen 高 5 分，編碼回合最快 2 倍",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Google DeepMind"
+  ],
+  "keyword": [
+   "Gemini Helium",
+   "Gemini 4 Hydrogen",
+   "Artificial Analysis"
+  ]
+ },
+ "summary_html": "Google 12 月 18 日發布 Gemini Helium，定位為高吞吐量工作負載、平行子代理與複雜日常任務的輕量模型，將逐步取代 11 月 12 日才上線的 Gemini 4 Hydrogen，也開始放棄版本號、改用元素名稱。Google 稱，預設思考檔的智慧得分與 Hydrogen 最高檔相當，輸出 token 少 40% 以上；內部即時編碼測試中，中等思考檔預估成本降 20% 至 30%，xhigh 檔完成編碼回合最快為兩倍，開發者取消或回退的比例減少 40%。Artificial Analysis Intelligence Index 得 55 分，高於 Hydrogen 五分；Zapier AutomationBench v1.5 為 52%（Hydrogen 44%），HLE-Diamond 在 xhigh 檔為 64.7%。新增 minimal 思考檔，與 low、medium、high、xhigh 並列。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；據 CNBC，比 OpenAI、Anthropic 同級模型低 25%。模型即日起進入 Gemini 應用、搜尋 AI Mode、Workspace 與 API。",
+ "dive_html": "兩次輕量模型相隔約五週，加上取消版本號，顯示 Google 想把模型更新變成持續滾動，而不是大版本發表；對開發者來說，競爭點從單價轉到「同樣品質用更少 token」，成本要看實際輸出量而非標價。基準多為廠商自報或內部測試，「同級最強」的說法有待第三方獨立驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "time": "2026-12-19T00:33:45+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "38 comments",
+   "family": "Ars Technica",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+   "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+   "time": "2026-12-19T00:36:39+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+   "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+   "time": "2026-12-19T00:33:50+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+   "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+   "time": "2026-12-19T00:00:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Google prepares Gemini Helium and Antigravity Agents menu",
+   "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "testingcatalog.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "time": "2026-12-19T00:33:12+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "592 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50953587",
+   "family": "blog.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "time": "2026-12-19T00:24:46+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "86 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50953462",
+   "family": "docs.cloud.google.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Gemini Helium",
+   "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+   "time": "2026-12-18T23:59:32+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "16 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50953138",
+   "family": "aistudio.google.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+   "url": "https://news.cnyes.com/news/id/6698989",
+   "time": "2026-12-19T07:50:02+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "CNBC",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "time": "2026-12-19T03:20:57+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 5,
+  "community": {
+   "hn": 592,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

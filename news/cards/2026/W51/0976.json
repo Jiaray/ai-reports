@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0976",
+ "title": "英國稅務機關 HMRC 因未修補 2017 年漏洞，850 萬人資料被竊卻未被通知，遭資訊委員會申誡",
+ "line": "攻擊者利用 Oracle WebLogic 的 CVE-2017-10271，HMRC 稱接受調查結論「全部」",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-18T23:22:00+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "調查揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "英國稅務海關總署",
+   "英國資訊委員會",
+   "英國國家網路安全中心",
+   "Oracle"
+  ],
+  "person": [
+   "John-Paul Marks"
+  ],
+  "keyword": [
+   "CVE-2017-10271",
+   "WebLogic",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "據 The Record，英國資訊委員會（Information Commission）12 月 18 日申誡英國稅務海關總署（HMRC）：HMRC 在 2023 年 3 月得知一台伺服器存在 Oracle WebLogic 的 CVE-2017-10271（2017 年披露、「易被利用」的漏洞），當時認為風險可接受，因為預計很快遷出該資料中心；遷移期限延後，同年稍晚駭客利用該漏洞入侵並未被偵測，竊取 850 萬人的姓名與住址。英國國家網路安全中心在 2024 年 1 月、攻擊者最後活動紀錄三個月後才通知 HMRC。截至報導，這 850 萬人仍未被告知。HMRC 常務次長 John-Paul Marks 稱接受調查「全部」結論，並說沒有客戶帳戶被存取、也無財務損失證據，已修補問題、強化檢查與監控並汰換舊技術。Hacker News 討論串獲 339 分。",
+ "dive_html": "案例顯示「已知漏洞因即將遷移而暫緩修補」的風險決策，一旦遷移延遲就失效；更大的治理問題是發現入侵後長期沒有通知受影響者。對企業來說，延後修補必須設定到期條件與覆核，且被遷移的舊系統要有補償性管控。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "HMRC 一台運行 Oracle WebLogic 的伺服器，CVE-2017-10271；嚴重度原文未提供；利用狀態：已遭利用；約 850 萬人姓名與住址外洩。"
+  },
+  {
+   "name": "處置",
+   "html": "HMRC 稱已修復並強化監控；原文未提供對受影響者的通知時程。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "time": "2026-12-18T23:22:00+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "339 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50955223",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 339,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

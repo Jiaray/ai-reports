@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 151,
+ "next_id": 154,
  "items": [
   {
    "id": "E1",
@@ -2417,6 +2417,49 @@
    "resolved_at": "2026-12-18T20:51:23+08:00",
    "resolved_by": "model",
    "resolution": "補充的 CNN 報導與原卡同為美國對古巴施壓與軍事規劃，是同一件事，標題相似度低只是用字不同"
+  },
+  {
+   "id": "E151",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-0985",
+    "2026-W51-0786"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：SpaceX、xAI、馬斯克）",
+   "proposed": {},
+   "found_at": "2026-12-19T08:50:32+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E152",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-1000",
+    "2026-W51-0543"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.59；相同的機構人物：FDJ United、Joel Häkämies、Veikkaus、芬蘭國家警察委員會；一句話也相近（0.76））",
+   "proposed": {},
+   "found_at": "2026-12-19T08:50:32+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E153",
+   "kind": "merged",
+   "cards": [
+    "2026-W51-0850"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
+   "proposed": {
+    "log_index": 2
+   },
+   "found_at": "2026-12-19T08:50:32+08:00",
+   "resolved_at": null
   }
  ]
 }

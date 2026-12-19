@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W51-0972",
+ "title": "訂房平台 Hostelworld 旅客資料遭竊，詐騙者以 WhatsApp 假付款頁誘騙重複付款",
+ "line": "12 月 10 日有人利用訂房相關漏洞取得姓名、聯絡方式與訂房資料，12 日起出現詐騙訊息",
+ "born_at": "2026-12-19T08:50:32+08:00",
+ "first_reported_at": "2026-12-19T06:25:27+08:00",
+ "updated_at": "2026-12-19T08:50:32+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "觀光"
+  ],
+  "org": [
+   "Hostelworld"
+  ],
+  "person": [
+   "Joshua Rogers"
+  ],
+  "keyword": [
+   "個資外洩",
+   "WhatsApp 詐騙",
+   "社交工程"
+  ]
+ },
+ "summary_html": "全球青年旅館訂房平台 Hostelworld 證實，12 月 10 日有未經授權的第三方利用與旅客訂房相關的漏洞，取得姓名、電子郵件、電話、訂房日期與住宿資訊。自 12 月 12 日起，旅客陸續收到 WhatsApp 訊息，內容與真實訂房相符，要求點擊連結確認否則失去訂位，連結導向預先填好姓名、信箱與電話的假付款頁，已有人輸入卡號並損失金錢。平台稱密碼與付款資料未外洩，沒有公布受影響人數與漏洞類型；英國《The Sun》宣稱約 30 萬名客戶受影響，來源不明。研究員 Joshua Rogers 12 月 13 日即通報，據報導 15 日客服仍說調查未指向自家系統。同期執行長 Gary Morrison 宣布卸任，原文指出沒有證據顯示相關。（ICSDA 觀點）GDPR 要求 72 小時內通報，時間交代不清使合規成為焦點。Hostelworld 在 180 多國列出約 1.65 萬間青年旅館。",
+ "dive_html": "資料雖不含密碼與卡號，姓名、住宿與入住日期已足夠做出可信度很高的詐騙劇本，風險在於受害者容易被「不確認就取消訂位」的催促說服。對旅宿與訂房業者，教訓是訂房 API 與介面的授權檢查，以及一旦發現異常要儘快公布時間軸；受影響人數目前沒有可靠數字。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Hostelworld 旅客的姓名、電子郵件、電話、訂房日期與住宿資訊；人數未公布；漏洞細節原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "忽略 WhatsApp 要求重新付款的訊息，Hostelworld 稱不會透過 WhatsApp 溝通訂房；改用官方 App 核對，已輸入卡號者聯絡發卡銀行。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Hostelworld 外洩,詐騙直達WhatsApp",
+   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+   "time": "2026-12-19T06:25:27+08:00",
+   "added_at": "2026-12-19T08:50:32+08:00",
+   "heat_raw": "",
+   "family": "bitdefender.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
