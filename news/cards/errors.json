@@ -2426,11 +2426,13 @@
     "2026-W51-0786"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：SpaceX、xAI、馬斯克）",
    "proposed": {},
    "found_at": "2026-12-19T08:50:32+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-19T08:54:54+08:00",
+   "resolved_by": "model",
+   "resolution": "同一件 Grok 賭博與自殺訴訟，原卡 2026-W51-0786 已涵蓋，後開的卡重複"
   },
   {
    "id": "E152",
@@ -2440,11 +2442,13 @@
     "2026-W51-0543"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.59；相同的機構人物：FDJ United、Joel Häkämies、Veikkaus、芬蘭國家警察委員會；一句話也相近（0.76））",
    "proposed": {},
    "found_at": "2026-12-19T08:50:32+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-19T08:54:54+08:00",
+   "resolved_by": "model",
+   "resolution": "同為 FDJ United 取得芬蘭 5 張執照，原卡 2026-W51-0543 已涵蓋，後開的卡重複"
   },
   {
    "id": "E153",
@@ -2453,13 +2457,15 @@
     "2026-W51-0850"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-19T08:50:32+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-19T08:54:54+08:00",
+   "resolved_by": "model",
+   "resolution": "補充是同一交易日（12 月 18 日）台股的法人買賣、成交量與週線資料，與原卡同一件事，來源標題差異只是盤中與收盤報導"
   }
  ]
 }
