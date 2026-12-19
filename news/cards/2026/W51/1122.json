@@ -1,0 +1,68 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1122",
+ "title": "sickn33/agentic-awesome-skills：超過 3,800 個 AI 編程代理可重用技能，並提供本機目錄探索與計畫預覽",
+ "line": "前身為 Antigravity Awesome Skills，相容 Codex、Claude Code、Cursor、Gemini CLI 等工具",
+ "born_at": "2026-12-19T20:48:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-19T20:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "SKILL.md",
+   "AAS Core",
+   "MCP",
+   "Claude Code"
+  ]
+ },
+ "summary_html": "Agentic Awesome Skills（AAS）是以 Python 為主的技能函式庫，README 稱收錄 3,858 個以上可安裝技能，每個 SKILL.md 讓 AI 編程代理有可重複的方式處理一項任務，如審查 PR 或規劃資料庫遷移；專案前身為 Antigravity Awesome Skills，是社群營運、不隸屬於任何公司。目前版本為 V22.7.0，AAS Core 支援本機目錄檢視、由代理自行挑選、技術堆疊驗證與計畫預覽，套用與復原功能仍屬實驗；aas_core 的 npm 發布被永久停用，改由 GitHub Releases 提供 Core 與目錄。相容工具包括 Codex、Claude Code、Cursor、Gemini CLI、GitHub Copilot、Antigravity、Kiro、OpenCode 等；可用 GitHub CLI 安裝個別技能並釘選到某個發行版，也可在 Codex 或 Claude Code 本機執行 AAS Core。授權為原創程式碼 MIT、原創文字 CC BY 4.0，匯入的技能適用第三方條款。目錄另有主題瀏覽、套件組合與工作流程、穩定技能清單 Manifest v1，並列出多家贊助與支持單位。",
+ "dive_html": "對導入多種編程代理的團隊，這類大型技能庫的價值是省去重寫常見流程，但 3,800 多個技能的品質與安全邊界差異很大，匯入的第三方技能適用各自條款，使用前必須審查內容，尤其是會被代理自動執行的指令。README 自己標示套用與復原仍屬實驗，代表目前較適合當目錄參考而非生產自動化的依賴。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "sickn33/agentic-awesome-skills - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "time": null,
+   "added_at": "2026-12-19T20:48:26+08:00",
+   "heat_raw": "+83 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

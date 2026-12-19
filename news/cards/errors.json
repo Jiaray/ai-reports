@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 154,
+ "next_id": 155,
  "items": [
   {
    "id": "E1",
@@ -2466,6 +2466,20 @@
    "resolved_at": "2026-12-19T08:54:54+08:00",
    "resolved_by": "model",
    "resolution": "補充是同一交易日（12 月 18 日）台股的法人買賣、成交量與週線資料，與原卡同一件事，來源標題差異只是盤中與收盤報導"
+  },
+  {
+   "id": "E154",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-1105",
+    "2026-W51-0649"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.41；相同的機構人物：NCDR、中央氣象署）",
+   "proposed": {},
+   "found_at": "2026-12-19T20:48:26+08:00",
+   "resolved_at": null
   }
  ]
 }

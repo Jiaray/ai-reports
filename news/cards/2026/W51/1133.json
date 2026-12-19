@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1133",
+ "title": "Codar-Bio-Bench：20 項生物資訊開放研究任務檢驗 AI 代理，15 組設定中僅 95 次達嚴格通過",
+ "line": "評測看報告、圖表與執行紀錄是否經得起查證，發現可重現性比問題設定低 46.9 個百分點",
+ "born_at": "2026-12-19T20:48:26+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T20:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "生物資訊",
+   "AI 代理評測",
+   "基準",
+   "可重現性"
+  ]
+ },
+ "summary_html": "開放式生物資訊研究可有多種站得住腳的分析，評測代理就必須看它如何論證，而非比對單一答案。Codar-Bio-Bench 包含 20 項使用公開資料集（0.39 MB 至 16.4 GB）的研究，代理在沙盒中自選並執行分析，再提交報告、圖表與來源表格；多模態評審依 347 項研究準則與 62 個圖表單元評分，並核對圖與來源及執行紀錄中的引述。15 種設定共 300 次執行：8 個代理搭配 DeepSeek-V4.1-Flash-1017 的平均分差 34.61 分（44.70 至 79.32），8 個模型在 Codar 上差 34.68 分（57.09 至 91.76）。模型比較的 160 次執行中 120 次得分達 70 以上，但同時滿足驗證要求、算嚴格通過的僅 95 次；跨代理平均，可重現性比問題設定低 46.9 個百分點，圖表易讀性比圖表選擇低 29.4 個百分點。",
+ "dive_html": "摘要最有價值的結論是「分數高不等於做過驗證」：四分之一以上的高分執行沒過嚴格檢查，單看總分會高估代理的科學可靠度。對想用代理跑分析流程的團隊，這提醒要另外檢查可重現性與圖表來源。基準規模只有 20 項研究，且評審本身是模型，評分偏差仍待觀察。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+   "url": "https://huggingface.co/papers/2612.25928",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T20:48:26+08:00",
+   "heat_raw": "+18",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

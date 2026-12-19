@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1118",
+ "title": "0x4m4/hexstrike-ai：讓 AI 代理透過 MCP 自動調用 150 多種資安工具的滲透測試平台",
+ "line": "v6.0 以多代理架構與決策引擎串接 Claude、GPT 等 MCP 客戶端，涵蓋網路、網頁、雲端與二進位工具",
+ "born_at": "2026-12-19T20:48:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-19T20:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "org": [
+   "OTT Cybersecurity"
+  ],
+  "keyword": [
+   "MCP",
+   "滲透測試",
+   "FastMCP",
+   "AI 代理",
+   "漏洞挖掘"
+  ]
+ },
+ "summary_html": "HexStrike AI MCP Agents 是以 Python 實作的 MCP（Model Context Protocol）伺服器，README 稱目前為 v6.0，由 OTT Cybersecurity LLC 擁有與開發，今日在 GitHub 日榜新增 654 顆星。它讓 Claude、GPT、Copilot 等相容 MCP 的 AI 代理，經 FastMCP 協定連線後，自動執行自動化滲透測試、漏洞探索、賞金獵人流程與資安研究。架構圖列出智慧決策引擎（工具選擇、參數最佳化、攻擊鏈探索）、12 個以上自主 AI 代理（如 BugBounty、CTF 解題、CVE 情報、利用程式生成代理）與視覺引擎（即時儀表板、進度視覺化、漏洞卡片），以及 150 個以上資安工具，分為網路 25 個以上、網頁應用 40 個以上、雲端 20 個以上、二進位 25 個以上、CTF 20 個以上與 OSINT 20 個以上；另有智慧快取、資源最佳化與錯誤恢復的進階程序管理。運作流程為：AI 代理連線、決策引擎分析目標並選擇測試策略、代理自主執行評估、依結果即時調整、輸出含漏洞卡片與風險分析的視覺化報告；安裝方式為複製儲存庫、建立虛擬環境並以 pip 安裝相依套件。",
+ "dive_html": "它代表「讓模型直接握有攻擊性資安工具箱」的路線，對紅隊與賞金獵人是效率工具，但同樣的能力也降低了自動化攻擊的門檻，使用必須在取得授權的範圍內。README 的數字與功能是專案自述，未提供效能或誤報率資料；導入時要特別評估代理的權限邊界與執行紀錄，避免誤打未授權目標。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "0x4m4/hexstrike-ai - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "time": null,
+   "added_at": "2026-12-19T20:48:26+08:00",
+   "heat_raw": "+654 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1117",
+ "title": "Cocos 論壇：開發者以 AI 輔助寫出 MIT 授權的 C++ 輕量 3D 引擎，編輯器用 SolidJS、暫不支援網頁",
+ "line": "發文者 qcdong 表示引擎與編輯器完全開源，目前不打算支援 2D，也沒有網頁與小遊戲輸出",
+ "born_at": "2026-12-19T20:48:26+08:00",
+ "first_reported_at": "2026-12-19T13:37:11+08:00",
+ "updated_at": "2026-12-19T20:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator",
+   "開源引擎",
+   "SolidJS",
+   "GLTF",
+   "C++"
+  ]
+ },
+ "summary_html": "Cocos 中文社區用戶 qcdong 發文，稱借助 AI 開發了一款輕量級 3D 遊戲引擎，採組件式開發，使用過 Cocos Creator 或 Unity 的人應該熟悉。底層為 C++，腳本用 TypeScript，編輯器用網頁技術 SolidJS 開發，渲染在 C++ 實作的底層進行（無瀏覽器）。功能包括可視化場景編輯、組件系統、Prefab、執行期修改與檢查場景組件，支援地形編輯、物理模擬與 GLTF 匯入，內建多個示範專案，引擎與編輯器皆以 MIT 授權開源。回覆中，用戶 850670990 詢問能否接入各渠道的小遊戲，qcdong 回答 C++ 底層目前不支援網頁，之後會讓 AI 修改；3293612927 建議支援動態蒙皮與多任務 AI 整合，並稱自己已轉向 PixiJS。qcdong 另表示檔案格式會盡量設計成 AI 可直接讀寫，不打算做 MCP；編輯器只是給人觀察 AI 工作結果；目前不打算支援 2D，介面直接用 SolidJS，UI 動畫之後再補簡單的 CSS 動畫。共 7 則回覆，沒有官方帳號回應。",
+ "dive_html": "這是個人專案、且目前沒有網頁與小遊戲輸出，對以微信與抖音小遊戲為主的 Cocos 開發者沒有直接替代性。值得注意的是作者的設計取向：檔案格式為 AI 直接讀寫而設計、編輯器退為觀察工具，反映部分社群開發者想繞開 Cocos 的編輯器工作流，與官方推 PinK 與 AI 整合的方向不同。成熟度與維護能否持續，從貼文看不出來。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【开源】我用AI写了一个CocosCreator",
+   "url": "https://forum.cocos.org/t/topic/178472",
+   "time": "2026-12-19T13:37:11+08:00",
+   "added_at": "2026-12-19T20:48:26+08:00",
+   "heat_raw": "215 瀏覽 / 7 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
