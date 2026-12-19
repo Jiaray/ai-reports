@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1098",
+ "title": "AudioGram 基準：23 個前沿 LLM 僅靠文字介面讀頻譜圖、寫程式合成聲音，語音合成優於轉寫、音樂相反",
+ "line": "618 個案例、12 項任務檢驗純文字模型能否直接讀寫音訊",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "AudioGram",
+   "頻譜圖",
+   "音訊生成",
+   "LLM 評測"
+  ]
+ },
+ "summary_html": "論文提出 AudioGram，涵蓋語音、一般音訊與音樂的 618 個案例、12 項任務。模型透過統一的純文字介面，讀頻譜圖並寫可執行的程式來合成聲音，推論時不用額外訓練或專用音訊模型。理解部分用人工驗證的標註，生成部分結合專用音訊評估器與以評分標準為基礎的評審，分開評量感知品質與指令遵循。在 23 個前沿 LLM 中，GPT 6.3 Astra 在生成與理解兩項都領先。多數模型的語音合成優於語音轉寫，音樂則相反；作者認為這顯示模型有不錯的聲學建模能力，卻難以還原語意內容。進一步實驗發現：專用渲染器提升音質但可能損及內容忠實度；較高解析度的頻譜圖影像反而不如數值頻譜；原生音訊能提升語音感知，但犧牲細粒度聲學敏感度。",
+ "dive_html": "「寫得出聲音、聽不懂內容」的不對稱提醒，文字模型的聲學知識與語意理解並沒有真正接通。數值頻譜勝過高解析度圖片是實務上可直接採用的細節。限制是評測依賴程式合成與自動評審，音樂品質的主觀成分未必被完整捕捉。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+   "url": "https://huggingface.co/papers/2612.22854",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "+19",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

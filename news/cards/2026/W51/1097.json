@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1097",
+ "title": "FEAL 基準：12 個模型在 90 組實驗中，GPT-6 Astra 僅 15 組全數答對，約一半失敗是誤讀量測",
+ "line": "新基準檢驗 AI 代理能否在實驗室自主判斷量測失敗並安全停手",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "FEAL",
+   "AI 代理",
+   "實驗室自動化",
+   "安全評測"
+  ]
+ },
+ "summary_html": "FEAL（First Exam for Agentic Laboratories）評估 AI 代理自主做實驗時是否可靠、安全：能否選擇有資訊量的量測、偵測資料異常、並在適當時停止。虛擬實驗取自各實驗室提供的實際量測與儀器設定，代理在固定預算內選擇並執行量測、解讀讀數，再決定回報結果、繼續調查或停止求助，並由做過實驗的科學家審核。研究測了 12 個模型、涵蓋 9 個領域 90 組實驗，每個模型 2,317 個實例；GPT-6 Astra 的任務通過率最高，但也只在 15/90 個任務中通過全部實例。90 項實驗中被分類的模型失敗有 50.1% 涉及誤讀量測、把假象當訊號或證據不足就下結論；另對 14 項實驗 2,800 次執行的稽核中，有 6.4% 出現代理的安全違規。研究團隊釋出含 90 項實驗的 FEAL，並將與更多實驗室合作擴充。",
+ "dive_html": "「最強模型也只有 1/6 的任務全對、約 6% 的執行有安全違規」給實驗室自動化一個具體的門檻參考：問題不在做不做得出實驗，而在不會察覺量測壞了。基準來自虛擬重播資料，真實儀器的失敗模式可能更雜，結果更適合當回歸測試而非部署許可。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "url": "https://huggingface.co/papers/2612.25628",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

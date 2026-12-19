@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1089",
+ "title": "馬斯克稱 Grok 4.8 下週發布、Grok 4.9 約 3 至 4 週後，另一個 3.6T 模型 12 月 24 日開訓",
+ "line": "xAI 公布三款模型的密集發布節奏；Mistral 5 評測亮眼但授權與相容性遭批評",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "FR"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "xAI",
+   "Mistral AI",
+   "Nvidia"
+  ],
+  "person": [
+   "馬斯克"
+  ],
+  "keyword": [
+   "Grok 4.8",
+   "Mistral 5",
+   "Agent Arena"
+  ]
+ },
+ "summary_html": "據 Latent Space AINews 整理，馬斯克表示：Grok 1.7T 正在強化學習階段，將於下週以 Grok 4.8 發布（他稱「尚非領先模型」）；一個迴圈式的 Grok 1.8T 下週完成預訓練，3 至 4 週後以 Grok 4.9 發布；迴圈式的 Grok 3.6T 在平安夜開始訓練。另一則為 Mistral 5 後續：在 Agent Arena 上，Mistral 5 Flash（4,220 億參數、啟用 240 億）以 1,162 分落在帕雷托前緣，每任務 0.18 美元，在較短時間內勝過 Kimi K3.1 Pro 與 DeepSeek V4.1 Flash 1214；Nano（950 億參數、啟用 70 億）得 1,064 分、每任務 0.09 美元，與 Nvidia 以 Gated DeltaProduct 聯合預訓練，基礎權重待釋出。Nano 被批評缺少 transformers 與 config.json 支援，且附帶 10 億美元營收上限的 MaaS 授權；Elie Bakouch 則指出早期 Flash 層因 ReLU^2 有約 540 億個死神經元。上述發布時程皆為馬斯克自述，尚未兌現。",
+ "dive_html": "xAI 的版本號與發布週期顯示它在用高頻迭代對抗領先者，但「尚非領先模型」這句自評也說明 4.8 不會改變排名；4.9 與 3.6T 才是檢驗點。Mistral 5 的性價比數字有吸引力，但工具鏈相容性與授權條款會影響實際採用，開源社群的批評比分數更能預示落地阻力。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Grok 1.7T is in RL",
+   "url": "https://x.com/elonmusk/status/2133743338071212488",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "",
+   "family": "x.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Model Launches: Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5: xAI Grok roadmap and Mistral 5 follow-ups",
+   "url": "https://latent.space/p/ainews-gpt-live-1-2/#item-4",
+   "time": "2026-12-19T14:17:33+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

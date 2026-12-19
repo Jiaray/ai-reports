@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1083",
+ "title": "NSA 要求國安系統「立即加速」轉向後量子密碼，EE Times 警告晶片硬體信任根可能成瓶頸",
+ "line": "前沿 AI 公司稱發現部分現行密碼學數學弱點，軟體端已動、硬體端更新困難",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-19T12:30:48+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "美國國家安全局",
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "Mozilla",
+   "Cloudflare"
+  ],
+  "person": [
+   "Filippo Valsorda"
+  ],
+  "keyword": [
+   "後量子密碼學",
+   "ML-DSA",
+   "ML-KEM",
+   "硬體信任根"
+  ]
+ },
+ "summary_html": "美國國家安全局（NSA）12 月 2 日建議國安系統擁有者、營運者與供應商「立即加速」轉換至後量子密碼學（PQC），理由是前沿 AI 公司揭露了「近期影響部分現行密碼系統安全的發現」；同日 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家公司表態支持。三天後，OpenAI 與 Anthropic 證實兩家公司研究人員各自發現現行部分密碼學背後數學的弱點，已限制存取，並稱 2024 年定案的 NIST 後量子標準不受影響。NSA 未說明受影響的演算法；密碼學家 Filippo Valsorda 解讀為指向 P-256 與 Curve25519 等 256 位元橢圓曲線，但尚未證實。軟體端已有動作：Google 表示 Chrome 將自 2027 年 3 月 15 日起不再信任使用 P-256 金鑰的憑證機構，Firefox 持續優先採用混合式後量子金鑰交換。EE Times 專欄指出硬體端較難：TPM、安全元件與 SoC 的信任根圍繞 RSA 與橢圓曲線設計，P-256 簽章 64 位元組，ML-DSA 簽章約 2.4 至 4.6 KB（約 40 至 70 倍）；只支援橢圓曲線的加速器、只驗單一固定演算法的開機 ROM 都無法靠更新改用 PQC，晶片設計週期一至三年、裝置常服役 10 年以上。意法半導體 ST54M、英飛凌 TEGRION、恩智浦 MCX N T 與開源信任根 Caliptra 2.1 已加入 PQC 支援；美國 2026 年 6 月行政命令要求聯邦承包商 2030 年底前符合後量子 FIPS 標準，歐盟要求會員國 2026 年底前開始轉換。",
+ "dive_html": "NSA 以「AI 公司的發現」為轉換理由是罕見的公開警訊，但弱點內容仍保密，在證實前不宜假設某條曲線已被破。對一般軟體團隊，Chrome 的 2027 年 3 月時點是具體倒數：使用 P-256 的內部 CA 與簽章流程需要檢視。硬體端的問題更慢：已出貨的裝置無法韌體更新者，要等下一代晶片。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 P-256 等橢圓曲線簽章的憑證、金鑰交換與韌體簽章；固定演算法的硬體信任根與安全開機；弱點的具體演算法與可利用性未公開；非漏洞類"
+  },
+  {
+   "name": "處置",
+   "html": "盤點憑證與簽章使用的演算法，規劃密碼敏捷性；Chrome 2027 年 3 月 15 日起不再信任使用 P-256 金鑰的憑證機構；新採購硬體優先選支援 ML-KEM／ML-DSA 者"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
+   "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+   "time": "2026-12-19T12:30:48+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

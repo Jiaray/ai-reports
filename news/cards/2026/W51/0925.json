@@ -5,8 +5,8 @@
  "line": "3 名自 11 月 30 日起肺炎患者於 12 月 17 日確診，79 歲女性死亡，密切接觸者無異常",
  "born_at": "2026-12-18T20:50:11+08:00",
  "first_reported_at": "2026-12-18T20:06:07+08:00",
- "updated_at": "2026-12-18T20:50:11+08:00",
- "version": 1,
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -93,16 +93,49 @@
    "kind": "media",
    "region": "台灣",
    "rank": 1
+  },
+  {
+   "name": "公視新聞網",
+   "title": "新疆通報3例MERS、1死 台灣升級旅遊疫情警示",
+   "url": "https://news.pts.org.tw/article/840727",
+   "time": "2026-12-19T14:48:56+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] 中國新疆爆3例MERS確診「1人死亡」！疾管",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1797665565.A.9E4.html",
+   "time": null,
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "4",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-19T16:48:28+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "台灣疾管署 12 月 19 日考量感染來源與流行病學關聯尚未釐清，即日起把中國新疆的 MERS 國際旅遊疫情建議提升至第一級「注意（Watch）」，提醒前往者遵守一般預防措施、避免接觸駱駝及其分泌物、不吃動物生肉或生飲動物奶；入境時若發燒、咳嗽或呼吸困難應主動告知檢疫人員，返國後 14 天內出現症狀應戴口罩就醫並告知旅遊史與接觸史。疾管署說，台灣 2012 年將 MERS 列為第五類法定傳染病，迄今沒有本土或境外移入確診個案；潛伏期 2 至 14 天，目前無核准上市的疫苗與特異性藥物，治療以支持性療法為主；世界衛生組織統計 2012 年至今全球通報 2,646 例、966 人死亡，死亡率 36.5%。",
+   "update": "疾管署將中國新疆 MERS 旅遊疫情建議升為第一級「注意」，提醒避免接觸駱駝與生飲動物奶",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 3,
+  "outlets": 4,
   "regions": 3,
-  "media_weight": 7,
+  "media_weight": 9,
   "community": {
    "hn": 0,
-   "ptt": 0,
+   "ptt": 4,
    "v2ex": 0
   }
  }

@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1082",
+ "title": "Google 一年推出四款第八代 TPU：新增機密推論的 TPU 8tx 與兩顆 8i 封裝的 8i Max，HBM 容量由 288GB 增至 384GB",
+ "line": "Google 稱 AI 代理改變算力需求，僅調整封裝、記憶體、網路與安全功能便能數月內推新品",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-19T14:00:28+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Google",
+   "AMD"
+  ],
+  "person": [
+   "Amin Vahdat",
+   "Mark Lohmeyer"
+  ],
+  "keyword": [
+   "TPU 8tx",
+   "TPU 8i Max",
+   "AI 代理",
+   "機密運算"
+  ]
+ },
+ "summary_html": "科技新報整理 Google 的第八代 TPU 路線：今年 4 月 Google Cloud Next 首度在同一代推出兩款產品，訓練用 TPU 8t 與推論用 TPU 8i；11 月 9 日再宣布專為機密推論設計的 TPU 8tx，以及主打超長前後文的 TPU 8i Max，一年內共四款。Google Cloud AI 與運算基礎架構副總裁羅邁爾（Mark Lohmeyer）說，TPU 發布節奏從兩年一款、一年一款，到今年四款，主因 AI 代理興起：一個請求可能在背後觸發數百至數千次操作，並需處理大量文件與長時間任務的長文本，使資料傳輸與記憶體效率與晶片數量同樣關鍵。Google 副總裁瓦達特（Amin Vahdat）說 TPU 客戶接近 100 家。TPU 8tx 沿用 8t 晶片，搭配超微（AMD）客製化 CPU 主機，在運算期間以硬體機制保護模型權重、提示詞與企業資料，Google 稱連操作系統的人員也無法存取；採用低延遲 Boardfly 網路，延遲相較 8t 最多可降約一半。TPU 8i Max 把兩顆 8i 晶片整合在同一封裝中，運算能力、SRAM 容量與 HBM 頻寬較 8i 翻倍，HBM 容量從 288GB 增加約 33% 至 384GB。瓦達特說，從頭設計新晶片需數年，但調整封裝、記憶體、網路與安全功能可在數月內推新品。文章標題指此發展牽動台灣供應鏈（細節後文未載入）。",
+ "dive_html": "Google 用既有晶片換封裝與記憶體配置快速分化產品線，讓專用化的邊際成本下降，也意味著先進封裝與 HBM 供應商（含台灣相關鏈）的需求偏向封裝與記憶體規格，而非全新晶圓設計。機密推論與長上下文各鎖定金融等受監管客戶與代理工作負載；效能數字來自 Google 說法，尚無獨立測試。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
+   "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
+   "time": "2026-12-19T14:00:28+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

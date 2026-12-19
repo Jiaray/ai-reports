@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1090",
+ "title": "實務派檢視公開 AI 評測：多項知名基準存在不可能任務與評分錯誤，補上未說明需求後同一模型從 63% 升到 89%",
+ "line": "hamel.dev 長文整理多位研究者的基準審計，質疑以評測榜單選模型",
+ "born_at": "2026-12-19T16:48:28+08:00",
+ "first_reported_at": "2026-12-18T16:44:07+08:00",
+ "updated_at": "2026-12-19T16:48:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": true,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "keyword": [
+   "AI 基準",
+   "Terminal-Bench",
+   "SWE-bench",
+   "Artificial Analysis Index"
+  ]
+ },
+ "summary_html": "hamel.dev 部落格文章〈Lies, damned lies, and AI benchmarks〉（HN 524 分）說，作者團隊數月來檢視公開 AI 基準，認為這些榜單對 AI 支出與外界對誰領先的認知影響過大，例如許多人依 Artificial Analysis Index（9 項基準加任意權重）判定模型優劣。文中引用多項審計：Anthropic 的 Eugene Yan 檢視約 20 個評測，指出存在不可能的任務、評分器錯誤、對重構與驗證等審慎行為不給分等問題；他在 NeurIPS 2026 主題演講中說，在 Terminal-Bench 4 補上未說明的需求後，同一模型從 63% 升到 89%，用同一代理與評審重跑 LiveMCPBench 23 次，分數在 58% 到 77% 間擺盪。Florian Brand 審計 AutomationBench 與 OfficeQA Pro v2，發現基準強迫模型讀工具的文字描述而非 JSON schema、評分器拒絕正確答案，修正後兩者立即飽和。Sankalp Shubham 則指出 SWE-bench Multimodal v2 拿掉圖片後分數幾乎不變（後文未載入）。",
+ "dive_html": "同一模型因評測細節差 26 個百分點、同設定重跑差近 20 個百分點，意味著榜單上幾分的差距多半在雜訊內。對工程團隊的實際含義是：選模型要用自己任務的資料做評測，並重複跑以估變異。這是作者團隊立場鮮明的整理，引用案例屬個別審計，但共同結論與近期評測可信度討論一致。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Lies, damned lies, and AI benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "time": "2026-12-18T16:44:07+08:00",
+   "added_at": "2026-12-19T16:48:28+08:00",
+   "heat_raw": "524 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50948647",
+   "family": "hamel.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 524,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
