@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1238",
+ "title": "日本唐吉訶德營運商 PPIH 通報 majica 電子錢包伺服器遭入侵，逾 74.8 萬名客戶資料外洩",
+ "line": "外洩含電話、姓名、電郵，並有 547 組信用卡號、169 組護照號碼與 582 組銀行帳號",
+ "born_at": "2026-12-20T16:45:49+08:00",
+ "first_reported_at": "2026-12-20T15:55:00+08:00",
+ "updated_at": "2026-12-20T16:45:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費",
+   "金融"
+  ],
+  "org": [
+   "Pan Pacific International Holdings",
+   "唐吉訶德"
+  ],
+  "keyword": [
+   "majica",
+   "個資外洩",
+   "未經授權存取"
+  ]
+ },
+ "summary_html": "據共同社經海峽時報報導，日本唐吉訶德連鎖折扣店營運商 Pan Pacific International Holdings 通報，majica 電子錢包服務的一台伺服器遭未經授權存取，造成逾 74.8 萬名客戶資料外洩。外洩項目包括約 57 萬筆電話號碼、約 26 萬筆姓名與約 12 萬筆電子郵件，另有 547 組信用卡號（未含安全碼與有效期限）、169 組護照號碼（未含護照照片）與 582 組銀行帳號。公司在 12 月 16 日偵測到入侵並關閉伺服器、阻斷可疑通訊，說明將個別聯絡受影響者。報導指，日本企業在生成式 AI 發展後疲於應付一連串網攻，零售與餐飲連鎖都有受害，首相高市早苗的政府已呼籲企業強化資安；唐吉訶德同時深受日本購物者與外國觀光客歡迎，2026 年截至 6 月的免稅銷售額創下 2,286 億日圓紀錄。",
+ "dive_html": "被外洩的護照號碼與銀行帳號數量遠少於聯絡資料，但這類欄位搭配姓名與電話，足以支撐針對訪日旅客的釣魚詐騙；受影響者若有使用 majica 綁定信用卡，應留意盜刷與冒名簡訊。公司尚未交代入侵路徑與是否已確認資料被外傳，也未說明境外客戶的通知方式，這是後續要看的缺口。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "唐吉訶德營運商 Pan Pacific International Holdings 的 majica 電子錢包服務伺服器遭未經授權存取，逾 748,000 名客戶受影響；外洩約 57 萬筆電話、約 26 萬筆姓名、約 12 萬筆電子郵件，另有 547 組信用卡號（無安全碼與有效期限）、169 組護照號碼（無護照照片）與 582 組銀行帳號。利用狀態：已遭利用（資料已外洩）；CVE 與入侵手法：原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "公司於 12 月 16 日偵測到未經授權存取後關閉該伺服器、阻斷可疑連線，並表示將個別聯絡受影響客戶；其他緩解建議：原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Straits Times Asia",
+   "title": "Japan’s Don Quijote operator reports data leak affecting over 748,000 customers",
+   "url": "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+   "time": "2026-12-20T15:55:00+08:00",
+   "added_at": "2026-12-20T16:45:49+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

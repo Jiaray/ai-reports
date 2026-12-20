@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1240",
+ "title": "Blacklight Science 用 AI 掃描逾百萬篇論文，揪出 500 篇把亂數當實驗數據，Nature Communications 最多",
+ "line": "500 篇論文的「量測數據」與預設種子亂數產生器輸出完全吻合，且無任何更正或撤稿紀錄",
+ "born_at": "2026-12-20T16:45:49+08:00",
+ "first_reported_at": "2026-12-20T15:00:50+08:00",
+ "updated_at": "2026-12-20T16:45:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "org": [
+   "Blacklight Science",
+   "Crossref",
+   "Nature Communications",
+   "PLOS One"
+  ],
+  "keyword": [
+   "學術造假",
+   "亂數產生器",
+   "研究誠信"
+  ]
+ },
+ "summary_html": "專注學術研究誠信的新創公司 Blacklight Science 以 AI 掃描逾 100 萬篇論文，發現 500 篇論文中標示為「實驗量測」的數據，與採用常見預設種子值的標準亂數產生器輸出完全相符，並找到數千個把亂數生成數據當真實數據的範例；合法用途（已揭露的模擬、繪圖隨機偏移、蛋白質體學缺失值填補）已先排除。這 500 篇在 Crossref 上都沒有編輯公告或撤稿紀錄，許多已被引用數百次。受影響最多的期刊為《自然-通訊》168 篇、《PLOS One》47 篇、《自然》20 篇、《PeerJ》19 篇、《Communications Biology》14 篇，共涵蓋 124 種期刊。一個例子是 2026 年《PLOS One》論文的 15 名運動員攝氧量數據，與 NumPy 以種子值 42 生成的數值精確吻合到小數點後 14 位，Blacklight 稱巧合機率約為 10 的 200 次方分之一。Blacklight 估計超過 1% 的實證研究論文把亂數當研究數據，比例比去年高一倍，並將趨勢歸因於 AI 工具降低了捏造數據的門檻。",
+ "dive_html": "這是用統計指紋而非人工審稿抓造假，意味著偵測可大規模自動化，期刊與資料庫可能被迫把「已知預設種子比對」納入投稿檢查。但目前只有 Blacklight 自己的方法與估計，期刊方是否認定為造假、作者能否解釋（例如示範資料誤傳）仍待回應；「歸因於 AI」也屬推測，原文沒有提供因果證據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AI 在百萬篇論文發現 500 篇數據造假，將亂數生成資料充當真實數據",
+   "url": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/",
+   "time": "2026-12-20T15:00:50+08:00",
+   "added_at": "2026-12-20T16:45:49+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

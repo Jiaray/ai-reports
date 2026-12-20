@@ -4,13 +4,13 @@
  "title": "國泰世華網銀與智能助理遭外部異常嘗試，存戶收到非本人驗證簡訊、海外 IP 登入失敗",
  "line": "銀行證實偵測到外部異常行為，暫時關閉部分身分驗證功能",
  "born_at": "2026-12-20T12:49:30+08:00",
- "first_reported_at": null,
- "updated_at": "2026-12-20T12:49:30+08:00",
- "version": 1,
+ "first_reported_at": "2026-12-20T12:51:54+08:00",
+ "updated_at": "2026-12-20T16:45:49+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
- "online_only": true,
+ "online_only": false,
  "tags": {
   "topic": [
    "資安",
@@ -81,13 +81,46 @@
    "kind": "community",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "國泰世華證實網銀遭異常登入　部分身分驗證功能暫時關閉",
+   "url": "https://www.cna.com.tw/news/afe/202612200061.aspx",
+   "time": "2026-12-20T12:51:54+08:00",
+   "added_at": "2026-12-20T16:45:49+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
+   "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+   "time": "2026-12-20T14:26:04+08:00",
+   "added_at": "2026-12-20T16:45:49+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-20T16:45:49+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "國泰世華對外說明指出，外部異常嘗試登入「皆以失敗告終」，部分客戶的網銀用戶代號或密碼是因反覆嘗試被系統鎖定。銀行已暫時關閉涉及異常的部分身分驗證功能並阻擋攻擊來源，同步加強資安監控與防護；客戶遇到非本人發起的驗證時，可在 CUBE App 的「其他－帳戶安全健檢狀態－查看登入紀錄」確認帳戶狀況，客服專線 02-2383-1000 已加派服務量，待確認相關功能符合安全運作條件後將儘速恢復服務。",
+   "update": "國泰世華稱外部異常嘗試登入皆失敗，暫關部分身分驗證功能並加派客服，待確認安全後恢復",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 4,
   "community": {
    "hn": 0,
    "ptt": 11,

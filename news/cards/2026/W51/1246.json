@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1246",
+ "title": "全盲工程師自述寫程式的「樣子」：用螢幕閱讀器聽程式碼，特別在意縮排的聲音",
+ "line": "作者以 NVDA 搭配高語速語音合成，只開啟部分標點朗讀，卻特別設定朗讀大括號",
+ "born_at": "2026-12-20T16:45:49+08:00",
+ "first_reported_at": "2026-12-19T22:10:05+08:00",
+ "updated_at": "2026-12-20T16:45:49+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "keyword": [
+   "無障礙",
+   "螢幕閱讀器",
+   "NVDA",
+   "程式碼縮排"
+  ]
+ },
+ "summary_html": "這是一位全盲軟體工程師在個人部落格的長文（HN 上有 339 分），起因是 Lobsters 上有人請他談自己重寫 Paperback 為 Rust 的程式開發環境。他說自己在 Windows 使用 NVDA 搭配 Eloquence 語音合成器，語速約每分鐘 910 字、音高 55；Mac 上用 VoiceOver 搭配 Alex。標點朗讀設為「部分」，唯一例外是要求朗讀大括號，因為他已熟悉 C++ 的 get() 等寫法，不需要聽到「左括號右括號」就能在腦中補上標點；想確認實際輸入時，可逐字元用方向鍵檢查。他特別強調縮排是他幾乎每一行都想聽到的格式資訊。以上內容整理自文章前半段，其餘部分（含他對程式碼視覺呈現的看法細節）原文截斷，這裡未涵蓋。",
+ "dive_html": "這篇的價值在於直接揭露盲人開發者實際的工具鏈與取捨：高語速、少標點、保留結構性符號。對寫工具、規範與程式碼風格的人來說，縮排與括號是否能被可靠地「聽見」會影響可近用性；單一作者的設定偏好不代表所有盲人開發者，作者本人也預期其他盲人程式設計師會覺得他的設定「很怪」。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "time": "2026-12-19T22:10:05+08:00",
+   "added_at": "2026-12-20T16:45:49+08:00",
+   "heat_raw": "339 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50965110",
+   "family": "quin.fyi",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 339,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
