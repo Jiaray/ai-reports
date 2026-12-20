@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1218",
+ "title": "UE-Edit：用 Unreal Engine 渲染 41 萬組影片編輯配對，建構速度比生成模型快 44.8 倍",
+ "line": "只改動指令指定的屬性，確保非目標內容一致",
+ "born_at": "2026-12-20T12:49:30+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-20T12:49:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "影片編輯",
+   "Unreal Engine",
+   "資料集",
+   "UE-Edit-410K"
+  ]
+ },
+ "summary_html": "以指令引導的影片編輯模型需要成對資料訓練，但用生成模型建構配對可能引入非預期的改動，也限制可支援的編輯操作。UE-Edit 是以 Unreal Engine 為基礎的可控資料建構流程：每條指令只修改目標屬性、其他配置不動，產出視覺對應準確、非目標內容一致的編輯配對。自動化流程建出 UE-Edit-410K，含 410,445 組「來源影片、指令、目標影片」三元組，涵蓋 41 個 UE 場景、42 種細緻編輯類型。與代表性的生成式建構模型 VACE-1.3B 相比，UE-Edit 的速度快 44.8 倍，且峰值 GPU 記憶體更少。為了縮小渲染場景與真實影片的外觀落差，作者提出「場景與編輯解耦適配」，把場景外觀建模與共享的編輯能力學習分開。實驗顯示資料集與方法在多種編輯任務有效，並能泛化到真實影片。",
+ "dive_html": "用遊戲引擎產生「保證一致」的配對資料，繞開生成模型的失真，是資料工程上的實用思路，也說明遊戲引擎資產可以回頭服務 AI 訓練。風險在渲染與真實影片的領域差距，作者以解耦適配處理，但摘要沒有量化真實影片上的提升幅度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+   "url": "https://huggingface.co/papers/2612.21694",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-20T12:49:30+08:00",
+   "heat_raw": "+17",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

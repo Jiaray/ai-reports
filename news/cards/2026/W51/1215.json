@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1215",
+ "title": "StereoGraft：免訓練把文字轉影片模型變成立體影片生成器，Wan 2.1 上立體品質居冠、速度快逾一倍",
+ "line": "從左眼取樣軌跡分支出右眼，不改動模型權重",
+ "born_at": "2026-12-20T12:49:30+08:00",
+ "first_reported_at": "2026-12-18T08:00:00+08:00",
+ "updated_at": "2026-12-20T12:49:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "立體影片",
+   "影片生成",
+   "Wan 2.1",
+   "LTX-2.3"
+  ]
+ },
+ "summary_html": "StereoGraft 提出免訓練方法，把現成的文字轉影片模型變成可控的立體影片生成器。作者觀察到，從中間預測估計的深度在取樣早期就會穩定，因此可以在左視角取樣途中，以深度引導的潛在空間扭曲分支出右視角，把多數取樣步驟留給只有單眼看得到的新露出區域。為了讓兩個視角在生成中保持一致，方法加入「donor chain」，定期把共享表面對齊到持續演進的左視角，同時保留右分支在遮蔽區的預測；整個過程不修改生成器的權重或架構，也能經由反演把現有影片轉成立體，並直接控制立體間距。實驗在 Wan 2.1 與 LTX-2.3 上進行：Wan 2.1 在四種視差設定、兩項任務中都取得評比方法裡最好的立體品質與右視角畫質分數；與最接近的免訓練基線相比，真實影片轉換的多視角不一致降低 18% 至 22%，從文字生成立體影片的時間不到一半。",
+ "dive_html": "創新點在於重用取樣前期就穩定的深度訊號，不另訓練立體模型，換來可跨影片骨幹套用的彈性，對 VR 與 3D 內容製作門檻有降低作用。限制是結果仰賴中間深度估計的品質；摘要只報告相對基線的比較，沒有說明在複雜運動或透明物體上的表現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "url": "https://huggingface.co/papers/2612.29130",
+   "time": "2026-12-18T08:00:00+08:00",
+   "added_at": "2026-12-20T12:49:30+08:00",
+   "heat_raw": "+22",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
