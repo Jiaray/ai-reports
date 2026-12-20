@@ -1,0 +1,62 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1290",
+ "title": "Zod 作者撰文：TypeScript 7.1 將內建「Content Mapper」外掛機制，可直接在 .ts 匯入 .sql、.toml 與 .vue 並取得型別",
+ "line": "這是編譯器第一方的外掛系統，文章稱可不靠 LSP 補丁整合外部工具",
+ "born_at": "2026-12-20T20:49:37+08:00",
+ "first_reported_at": "2026-12-20T15:48:49+08:00",
+ "updated_at": "2026-12-20T20:49:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "org": [
+   "微軟",
+   "TypeScript"
+  ]
+ },
+ "summary_html": "開發者 Colin McDonnell（@colinhacks）12 月 11 日發表的文章，在 Hacker News 12 月 20 日獲得 232 分。文章稱 TypeScript 7.1 將「悄悄」加入一項幾乎沒人預期的功能 Content Mappers，這是內建於 TypeScript 編譯器的第一方外掛系統，對製作任何開發工具的人而言，是把外部工具直接整合進 TypeScript 專案的新方式，不必靠 LSP hack 或「魔法」。文章以範例展示，使用原版 TypeScript 即可在 .ts 檔直接匯入 .sql、.toml 等檔案並取得型別資訊（例如 .sql 查詢匯入後帶有參數與回傳型別，.toml 設定被推導為唯讀物件，.vue 元件匯入後有 props 型別）。素材摘錄只涵蓋文章開頭與範例，沒有 API 細節、發布時程與限制，文章為個人說明，非官方公告。",
+ "dive_html": "若 Content Mapper 如文中所述屬編譯器官方擴充點，影響最大的會是 ORM、SQL 型別工具、設定檔與框架單檔元件的型別整合：這些工具目前多靠 language service plugin 或程式碼產生，維護成本高。但 7.1 的發布時程、API 穩定度與對建置工具（tsc、bundler）的支援都尚未驗證，建議關注官方部落格與 7.1 beta 說明後再評估；本篇是第三方解讀，且摘錄不完整。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "time": "2026-12-20T15:48:49+08:00",
+   "added_at": "2026-12-20T20:49:37+08:00",
+   "heat_raw": "232 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50974454",
+   "family": "colinhacks.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 232,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
