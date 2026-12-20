@@ -2522,11 +2522,13 @@
     "2026-W51-1151"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "rejected",
    "note": "美聯社、路透與半島電視台報導加勒比海擊船行動造成 4 人死亡，卡上寫週四加勒比海行動造成 3 人死亡，死亡人數與是否同一起攻擊待確認",
    "proposed": {},
    "found_at": "2026-12-20T16:45:49+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-20T16:47:20+08:00",
+   "resolved_by": "model",
+   "resolution": "4 人與 3 人可能指不同次攻擊，現有素材無法核對，補充段已如實記載媒體說法，不改原卡"
   },
   {
    "id": "E158",
@@ -2536,11 +2538,13 @@
     "2026-W51-0586"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.54；相同的機構人物：國民黨、國民黨立法院黨團、許宇甄）",
    "proposed": {},
    "found_at": "2026-12-20T16:45:49+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-20T16:47:20+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是 12 月 16 日黨團聲明，新卡是 12 月 20 日黨團與黨主席的後續表態，不同日期與發言者，不是重複"
   },
   {
    "id": "E159",
@@ -2549,13 +2553,15 @@
     "2026-W51-1206"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.11）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-20T16:45:49+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-20T16:47:20+08:00",
+   "resolved_by": "model",
+   "resolution": "補充的就業、房市、養老金內容都是韓文秀在同一場中國經濟年會的同一次發言，屬同一件事"
   }
  ]
 }
