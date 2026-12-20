@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1163",
+ "title": "駭客在 OpenAI Codex、Claude Code 的 GitHub Issue 回覆假修復，誘使開發者執行 PowerShell 惡意指令",
+ "line": "研究員統計 36 個帳號在 45 個儲存庫留下 50 則惡意留言，指向同一網域",
+ "born_at": "2026-12-20T08:49:04+08:00",
+ "first_reported_at": "2026-12-19T23:26:32+08:00",
+ "updated_at": "2026-12-20T08:49:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "GitHub Issues",
+   "PowerShell",
+   "供應鏈",
+   "AI 代理工具"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，攻擊者在 GitHub 的錯誤回報底下回覆量身打造的假修復，誘使使用者在 PowerShell 貼上指令而安裝惡意程式。留言出現在 OpenAI Codex 與 Anthropic Claude Code 儲存庫的 issue，以及其他多個專案。一名要求匿名的研究員向該媒體表示，他找到 36 個帳號在 45 個儲存庫留下 50 則惡意留言；記者查證了 Codex、Claude Code、Bambu Studio 與擁有逾 12.3 萬顆星的代理客戶端 v2rayN，四者都指向同一網域，Audacity 上的一則已被維護者在協作者通報後刪除。每則回覆都針對所在 issue 撰寫，聲稱自己遇到同樣的錯誤、編造重用原回報中錯誤字串與版本號的根本原因並說修復有效，有些在數分鐘內出現；v2rayN 的回報是中文，假修復卻是英文並正確引用中文內容與日誌，研究員認為個人化可能是 AI 生成，但未證實。指令把網域 syslog[.]sbs 拆成片段組合，不以明文出現，並在記憶體中取回後執行；片段的拆法每則不同，可能為了躲避過濾。至少有一個案例中，提出錯誤回報的開發者似乎已執行該指令。",
+ "dive_html": "這類攻擊鎖定的是「正在排查問題、急著找解法」的開發者，且留言內容貼著原回報寫，辨識度比一般垃圾訊息低很多。使用 GitHub 與 AI 代理工具的團隊要留意：在 issue 或討論串裡看到的「修復指令」一律視為不可信，尤其是會下載並在記憶體執行腳本的一行指令；團隊內部也可以把 PowerShell 的下載執行行為納入 EDR 偵測。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "至少 45 個 GitHub 儲存庫的 issue（含 Codex、Claude Code、Bambu Studio、v2rayN）；利用狀態：已遭利用（至少一名開發者疑似已執行）；非軟體漏洞，為社交工程"
+  },
+  {
+   "name": "處置",
+   "html": "不複製貼上來路不明留言中的指令；維護者刪除相關留言並封鎖帳號；原文未提供官方修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "time": "2026-12-19T23:26:32+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

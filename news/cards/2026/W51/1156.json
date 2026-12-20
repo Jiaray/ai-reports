@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1156",
+ "title": "GitHub 專案「MIT + NO CLAUDE」授權在 HN 衝上 1,600 分，授權條款排除 Anthropic 使用",
+ "line": "MITNC-1.0 以 MIT 條款授權所有人，唯獨排除 Anthropic 及其爬蟲與訓練管線",
+ "born_at": "2026-12-20T08:49:04+08:00",
+ "first_reported_at": "2026-12-20T00:14:51+08:00",
+ "updated_at": "2026-12-20T08:49:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "MITNC-1.0",
+   "開源授權",
+   "資料探勘"
+  ]
+ },
+ "summary_html": "GitHub 專案 the-shop/mitnc 發布「MIT + NO CLAUDE」授權（MITNC-1.0），在 Hacker News 拿到 1,633 分。條款對一般人給予 MIT 式的複製、修改、散布與販售權利，但明確把 Anthropic, PBC 及其關係企業、代表公司行事的人員、爬蟲、訓練與評測管線、產品與內部研究模型排除在外，不授予任何權利，並保留包括歐盟 DSM 指令第 4 條第 3 項在內的文字與資料探勘權利。專案說明指出，起因是 Anthropic 12 月 18 日宣布從下一代 Opus 起封鎖公開使用者的 LLM 預訓練研究、並限制公開模型的 AI 研發能力，卻讓自家內部研究模型不受限；作者認為公開開發者不應再向這樣的實驗室「捐出」程式碼、研究、基準與文章。套用方式是在 repo 根目錄加入 LICENSE 並更換版權行。",
+ "dive_html": "這是對 Anthropic 新限制的象徵性反制，法律效力取決於授權條款能否排除特定公司且與 OSI 定義相容（以 OSI 慣例，限制特定對象的授權通常不被視為開源授權），也很難阻止爬蟲層面的使用。真正的觀察點是社群是否出現更多針對單一模型廠商的授權條款，以及 Anthropic 是否回應。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "time": "2026-12-20T00:14:51+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "1633 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50966598",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 1633,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

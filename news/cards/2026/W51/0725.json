@@ -5,8 +5,8 @@
  "line": "Barracuda 稱已有 ESG 設備遭入侵、植入持久性惡意檔案，並已釋出修補",
  "born_at": "2026-12-17T20:49:35+08:00",
  "first_reported_at": "2026-12-17T16:36:28+08:00",
- "updated_at": "2026-12-17T20:49:35+08:00",
- "version": 1,
+ "updated_at": "2026-12-20T08:49:04+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -112,13 +112,34 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "郵件閘道遭攻破 連日誌都被刪",
+   "url": "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html",
+   "time": "2026-12-20T06:21:21+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-20T08:49:04+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 日報整理 CSO Online 的報導：這個漏洞編號 CVE-2026-151754，CVSS 9.2，屬指令注入。ESG 網頁管理介面有一個元件不需驗證，處理設備自身日誌資料時沒有適當防護，遠端未經驗證的攻擊者把惡意內容寫進日誌後，該元件讀取並執行，進而取得 root、植入持久性惡意檔案並刪除日誌。Barracuda 證實已有「少數」設備遭實際攻擊，修補程式為 BNSF-40690；受影響版本含 ESG 9.4.x、9.3.x、9.2.x，9.1.x 及更早版本同樣受影響但不再提供修補，需升級到韌體 9.4.0.033。Barracuda 強調此漏洞與 11 月 2 日處理的 CVE-2026-116606、CVE-2026-111560 無關，那些修補無法解決本案；分析師指出這是同一閘道器約六週內第二次修補可導致 root 的漏洞，且修補不會清除已存在的入侵。官方未公布受害數量。",
+   "update": "Barracuda ESG 漏洞編號為 CVE-2026-151754（CVSS 9.2），修補為 BNSF-40690，9.1.x 以前須升級到 9.4.0.033",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 4,
+  "outlets": 5,
   "regions": 3,
-  "media_weight": 4,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,90 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1170",
+ "title": "FBI 揭露北韓 TraderTraitor 以虛構公司 CITA Lab 假徵才，誘使加密業 DevOps 複製惡意儲存庫",
+ "line": "活動至少從 7 月下旬持續到 10 月，相關基礎設施已下線，TRM Labs 稱 2026 年逾 80% 加密貨幣失竊金額歸因於北韓",
+ "born_at": "2026-12-20T08:49:04+08:00",
+ "first_reported_at": "2026-12-20T06:21:21+08:00",
+ "updated_at": "2026-12-20T08:49:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "KP"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "美國聯邦調查局",
+   "TraderTraitor",
+   "CITA Lab",
+   "Binance",
+   "TRM Labs"
+  ],
+  "keyword": [
+   "假徵才",
+   "社交工程",
+   "惡意 Git 儲存庫",
+   "加密貨幣竊案"
+  ]
+ },
+ "summary_html": "ICSDA 資安日報（標示高危、建議排程處理）整理 Infosecurity Magazine 報導：FBI 揭露北韓組織 TraderTraitor（又名 Jade Sleet、UNC4899、Slow Pisces）虛構區塊鏈基礎設施公司 CITA Lab，在其網站與 LinkedIn 等平台刊登工程職缺，並以 LinkedIn 與中國的 Maimai 私訊區塊鏈與加密貨幣公司的 DevOps 員工。回應者進入假招募流程，被要求做技能測試或審查程式碼，從 git.citalab[.]com 或 git.citalab[.]net 複製儲存庫；儲存庫內含惡意程式，在本機執行後攻擊者取得裝置存取權，接著竊取憑證、提升權限並轉走受害公司的加密資產。活動至少從 2026 年 7 月下旬持續到 10 月，相關基礎設施已於 10 月下線，FBI 已通知 DevOps 員工遭入侵的公司。警示沒有說明這些手法是否用於 10 月 Binance 逾 60 億美元的竊案，但 FBI 已將該案歸因於 TraderTraitor，Binance 也說明事件涉及誘使軟體工程師在工作電腦安裝惡意程式碼的假招募面試；該組織也涉及 2024 年日本 DMM 價值 3.08 億美元的竊案。TRM Labs 報告指出，2026 年超過 80%、約 74 億美元的加密貨幣失竊金額已確定歸因於北韓。",
+ "dive_html": "手法把「複製儲存庫、本機執行」這種開發者日常動作變成攻擊入口，不需要漏洞；與近期駭客在 GitHub issue 回覆假修復的做法相同，都是利用工程師對流程的信任。團隊若有人用公司電腦接外部面試作業，應當成需要隔離環境的風險。FBI 警示沒有確認這次活動與 Binance 竊案使用同樣手法，兩者的連結目前不宜直接成立。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "區塊鏈與加密貨幣公司的 DevOps 員工；受害公司數原文未提供；非漏洞類（ICSDA 嚴重度：高危）"
+  },
+  {
+   "name": "處置",
+   "html": "收到招募訊息先獨立查證公司；不在公司裝置複製或執行測試用程式碼，必要時在隔離環境操作；所有連網裝置部署 EDR；明訂外部徵才流程不得下載或執行程式碼"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "假徵才真盜幣，北韓又出招",
+   "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+   "time": "2026-12-20T06:21:21+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

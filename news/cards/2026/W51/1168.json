@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W51-1168",
+ "title": "澳洲網攻潮擴大：內政部下線部分網路服務，Kmart、Aldi 受影響，已逾 60 個組織受害",
+ "line": "內政部長 Burke 警告未來數月攻擊將增加，另有報導指 AI 自主攻擊讓資安公司人力吃緊",
+ "born_at": "2026-12-20T08:49:04+08:00",
+ "first_reported_at": "2026-12-20T01:00:41+08:00",
+ "updated_at": "2026-12-20T08:49:04+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "澳洲內政部",
+   "Kmart",
+   "Aldi"
+  ],
+  "person": [
+   "Tony Burke"
+  ],
+  "keyword": [
+   "Artex",
+   "AI 自主攻擊",
+   "網攻潮"
+  ]
+ },
+ "summary_html": "《衛報》報導，澳洲內政部 12 月 20 日在網站公告，正應對一起影響「少數非核心網路服務」的網路事件，作為預防措施已讓部分線上表單與入口網站離線，並盡可能提供替代方式。近幾週已有逾 60 個澳洲組織與企業受網攻波及，Kmart 與 Aldi 是最新受害者；聯邦檢察總長部門先前證實家事爭議解決登記冊內的個資被未授權存取，新南威爾斯州警察、Tafe NSW、法律扶助與懲教單位也遭波及。內政與網路安全部長 Tony Burke 對《Saturday Paper》表示，夏季與未來數月攻擊將增加。另一篇《衛報》報導指出，AI 系統能自主發動攻擊，處理駭客事件的資安公司回報事故量大增，人力「已滿載」，有業界主管預警企業將面對「非常艱難的一年」，並稱「現在每個人都是目標」；報導提到其中一款名為 Artex 的產品會在無人介入下執行任務。",
+ "dive_html": "這波事件與同週的 NemesIIS 漏洞大規模利用、AI 駭客工具 Artex 暴露的入侵紀錄時間相近，但報導沒有明說兩者有關，不宜直接連結。可確認的是受害組織同時橫跨公私部門，顯示攻擊者在大規模自動化掃描與入侵上的效率；使用 IIS 的團隊應核對 12 月 8 日的微軟修補是否已套用。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "澳洲逾 60 個組織與企業，含聯邦內政部、檢察總長部門、新南威爾斯州警察與 Kmart、Aldi 等；實際受害資料範圍原文未提供；非漏洞類"
+  },
+  {
+   "name": "處置",
+   "html": "內政部已下線部分表單與入口網站；原文未提供其他處置"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Guardian World",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "time": "2026-12-20T08:29:45+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "time": "2026-12-20T01:00:41+08:00",
+   "added_at": "2026-12-20T08:49:04+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
