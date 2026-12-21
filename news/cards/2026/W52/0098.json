@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0098",
+ "title": "TwinEnv-Bench：把 AI 代理放進「非溫室」Linux 環境，九個前沿模型通過率從 99.0% 掉到 48.3%",
+ "line": "新基準用單變數改動的 Linux 沙盒檢驗代理能否適應不同主機環境",
+ "born_at": "2026-12-21T12:45:58+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T12:45:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "TwinEnv-Bench",
+   "軟體代理",
+   "環境適應"
+  ]
+ },
+ "summary_html": "論文指出，現有的軟體與終端機代理多半在統一、預設寬鬆的「溫室」容器裡後訓練與評測，掩蓋了它們能否適應不同主機環境。作者提出 TwinEnv-Bench：93 個腳本、系統與資料工程任務，每題成對放在基準與單一變數被改動的 Linux 沙盒中，分成會直接報錯的「互動暴露」改動，與不報錯但主機上查得到的「部署潛伏」改動。九個前沿模型、5,022 條成對軌跡的結果顯示，基準下 99.0% 的能力在端到端 Pass@1 掉到 48.3%，嚴格三次穩定通過率為 33.6%；失敗的探測中有 57.0% 即使看到主機限制，仍寫不出邊界安全的程式。任務無關的預檢提示詞最多讓潛伏型準確度提高 29.5 個百分點，但增加 62% 至 149% 的 token 開銷，並使強模型在暴露型改動上下降 11.7 點。",
+ "dive_html": "這篇的主張是環境適應不該靠外掛提示詞補救：實驗顯示預檢提示在外部 harness 下會被探測抑制而失效，因此作者建議在後訓練時就做作業系統層級的領域隨機化。對做代理評測與部署的團隊，意義在於在乾淨容器裡的高分不能直接外推到真實主機；限制是任務只有 93 題、限於 Linux 腳本與資料工程類，結論能否推廣到其他環境還需要更多驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "url": "https://huggingface.co/papers/2612.28863",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T12:45:58+08:00",
+   "heat_raw": "+16",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

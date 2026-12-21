@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0077",
+ "title": "OpenAI 公布「動態弱機器程式設計」：讓 GPT-6 Cyber 即時調整，每次在高負載 Rocky Linux 上成功利用 NGINX 堆積溢位漏洞",
+ "line": "OpenAI 研究顯示 AI 可在攻擊當下依記憶體狀態調整利用手法，過去難以穩定利用的漏洞風險上升",
+ "born_at": "2026-12-21T12:45:58+08:00",
+ "first_reported_at": "2026-12-21T12:00:00+08:00",
+ "updated_at": "2026-12-21T12:45:58+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "NGINX",
+   "Ikotas Labs"
+  ],
+  "person": [
+   "Dave Aitel"
+  ],
+  "keyword": [
+   "Dynamic Weird Machine Programming",
+   "CVE-2026-123007",
+   "GPT-6 Cyber",
+   "堆積溢位"
+  ]
+ },
+ "summary_html": "OpenAI 12 月 15 日公布一項資安研究，提出名為 Dynamic Weird Machine Programming 的漏洞利用新手法。OpenAI 技術人員 Dave Aitel 指出，過去從概念驗證（PoC）做出可靠的利用程式，常需專家花數週到數月；尤其堆積記憶體溢位，因伺服器持續處理其他請求、記憶體配置不斷變動，更難穩定利用。OpenAI 以 NGINX 今年 11 月修補的 HTTP/2 重大漏洞 CVE-2026-123007 為案例（日本業者 Ikotas Labs 先前用 Codex 發現此漏洞，並提供可達成遠端程式碼執行的利用程式與修補建議），比較兩種做法：依預先設計的攻擊邏輯執行，與讓 GPT-6 Cyber 直接參與利用過程，依即時取得的記憶體資訊並結合 NGINX 原始碼分析，自行判斷可行路徑。結果在高負載的 Rocky Linux 測試環境中，前者每次都因遇到非預期的記憶體狀態而中止，後者在相同條件下每次都成功達成程式碼執行，且事前並不知道目標採用 Rocky Linux。OpenAI 指出，差異在於過去須事先完成利用程式的開發與測試，AI 方式則能把部分開發工作移到攻擊過程中進行。",
+ "dive_html": "這項結果的警訊在於「可利用性」的判斷門檻下移：過去因記憶體配置不穩而被評為難利用的漏洞，修補優先序可能偏低，AI 輔助後這個假設不一定成立。對維運團隊，意味著記憶體安全類漏洞（尤其面向網際網路的伺服器元件）不宜只因「難利用」而延後修補。限制是這是 OpenAI 在實驗環境、單一案例的結果，實際攻擊的成功率與所需資源原文沒有交代。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "研究案例為 NGINX 11 月修補的 HTTP/2 重大漏洞 CVE-2026-123007（涉及堆積記憶體溢位）；利用狀態：已有 PoC（研究環境）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供針對此研究的具體修補版本；OpenAI 呼籲防禦方重新檢視漏洞可利用性評估與修補優先順序"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
+   "url": "https://www.ithome.com.tw/news/181505",
+   "time": "2026-12-21T12:00:00+08:00",
+   "added_at": "2026-12-21T12:45:58+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
