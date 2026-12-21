@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0206",
+ "title": "X.Org Server 26.1 釋出，五年來首次傳統 X11 伺服器大版本更新",
+ "line": "XQuartz 讓 X11 視窗首度可被 macOS 輔助使用功能操作",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": "2026-12-21T16:45:00+08:00",
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "X.Org"
+  ],
+  "person": [
+   "Alan Coopersmith"
+  ],
+  "keyword": [
+   "X11",
+   "XQuartz",
+   "Xwayland",
+   "Wayland"
+  ]
+ },
+ "summary_html": "Slashdot 引述 Linuxiac 報導，X.Org Server 26.1 由 Alan Coopersmith 宣布釋出，是傳統 X11 顯示伺服器五年多來第一次大版本更新，涵蓋所有非 Xwayland 的 X 伺服器，包括 Xorg、Xephyr、Xnest、Xvfb、Windows 的 Xwin 與 macOS 的 XQuartz；Xwayland 26.1.0 已在稍早另行釋出。自 11 月第四也是最後一個候選版以來，相當比例的開發集中在 XQuartz：X11 視窗現在會開放給 macOS 原生的輔助使用客戶端，可對其執行移動、縮放等操作，另改善顯示器設定變更處理、即時追蹤 Dock 變化、透過 Dock 圖示發出視窗管理員通知，並修正視窗堆疊與繪製問題。報導指在 Linux 桌面過去五年大量轉向 Wayland 的情況下，這次釋出顯示傳統 X 伺服器仍在開發。",
+ "dive_html": "主流發行版已以 Wayland 為預設，X.Org 這次更新的實際受益者主要是仍依賴 Xvfb 做無頭測試的 CI 環境、老舊應用，以及在 Mac 上跑 X11 程式的 XQuartz 用戶。對開發者而言，它代表 X11 不會很快「斷氣」，但新功能的重心仍在 Xwayland。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "X.Org Is Alive and Just Released Its First Major X Server Update in Five Years",
+   "url": "https://tech.slashdot.org/story/26/12/21/0510250/xorg-is-alive-and-just-released-its-first-major-x-server-update-in-five-years",
+   "time": "2026-12-21T16:45:00+08:00",
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "21 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

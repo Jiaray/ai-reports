@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0227",
+ "title": "Igalia 改善 Servo 效能時發現已聚焦元素重複呼叫 focus() 的問題，進而推動修改 HTML 規格",
+ "line": "Speedometer 的 TodoMVC-jQuery 每輪 300 次 focus()，其他瀏覽器早已略過、Servo 因忠於規格而重做排版",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": "2026-12-21T17:47:28+08:00",
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Igalia",
+   "Servo",
+   "WHATWG"
+  ],
+  "person": [
+   "Manuel Rego"
+  ],
+  "keyword": [
+   "Servo",
+   "HTML 規格",
+   "focus()",
+   "Speedometer"
+  ]
+ },
+ "summary_html": "Igalia 的 Manuel Rego 在部落格說明，團隊近幾週研究 Servo 瀏覽器引擎的效能、關注 Speedometer 基準成績時，發現 Servo 在 TodoMVC-jQuery 測項花太多時間：每一輪新增、標記完成、刪除 100 個項目，每次動作後都重建清單並對已經有焦點的文字輸入框呼叫 focus()，等於每輪 300 次。Servo 每次都重做完整排版並把元素捲動到視野內；Radix UI、React Select 等熱門函式庫也經常對已聚焦元素呼叫 focus()。其他瀏覽器早已把這種呼叫當成快速路徑略過，Servo 沒這麼做的原因是它照規格實作，而原本的規格會在這種情況下照樣執行聚焦步驟、可能的焦點顯示與捲動。這次調查最後促成了對 HTML 規格本身的修正。這篇在 Hacker News 獲 157 分。",
+ "dive_html": "這是新瀏覽器引擎推動 Web 標準的典型價值：既有瀏覽器各自做的「未寫進規格的最佳化」，被一個嚴格照規格實作的引擎揭露，最後回寫成規格，讓所有實作行為一致。對前端開發者，實務提醒是避免對已聚焦元素重複呼叫 focus()，它在部分環境下並非零成本。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Working on Servo and improving the web platform for everyone",
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+   "time": "2026-12-21T17:47:28+08:00",
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "157 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50988234",
+   "family": "blogs.igalia.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 157,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

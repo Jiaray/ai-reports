@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0211",
+ "title": "ZhuLinsen/daily_stock_analysis：以 LLM 每日分析自選股並推送「決策儀表板」，支援台股在內 7 個市場",
+ "line": "可用 GitHub Actions 免費排程，推送至企業微信、飛書、Telegram、Discord、Slack 或郵件",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "台灣",
+   "中國大陸"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "股票分析",
+   "LLM",
+   "GitHub Actions",
+   "AkShare"
+  ]
+ },
+ "summary_html": "這是以大模型驅動的自選股分析系統，涵蓋 A 股、港股、美股、日股、韓股、台股與澳股，每日自動分析並把「決策儀表板」推送到企業微信、飛書、Telegram、Discord、Slack 或郵件。功能包括 AI 決策報告（結論、評分、趨勢、買賣點位、風險警報、催化因素、操作檢查清單）、多市場行情與 K 線、技術指標、新聞公告與基本面資料彙整，Web／桌面工作台（手動分析、歷史報告、回測、持倉），以及內建均線、纏論、波浪等 20 種策略的多輪「問股」代理。模型可接 Gemini、OpenAI 相容服務、DeepSeek、通義千問、Claude 與 Ollama 本機模型；行情預設用 AkShare、Baostock、YFinance 等免費來源可零設定執行，README 也說明免費來源受限流影響、穩定性不保證，長期使用建議改接 Tushare 等需 token 的來源。推薦部署方式是 fork 後在 GitHub Actions 設定 Secrets 排程，約 5 分鐘完成、零成本。以 Python 撰寫，今日在 GitHub 日榜新增 110 顆星。",
+ "dive_html": "它的工程價值在於把「抓資料→LLM 彙整→推送」做成可用 GitHub Actions 免費跑的管線，對想做每日自動報告的開發者是現成範本。但 LLM 給出的買賣點位與評分本質上是生成內容，不是投資建議，資料源不穩時更可能出錯；README 首頁也夾帶第三方模型轉售服務的贊助推廣，使用時應自行判斷金鑰交給誰。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "ZhuLinsen/daily_stock_analysis - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "time": null,
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "+110 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

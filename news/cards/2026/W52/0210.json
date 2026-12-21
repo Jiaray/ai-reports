@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0210",
+ "title": "HuskerMinion/techo5：把 Echo Show 5 等 Amazon 裝置刷成 Alpine Linux，變成本機 Home Assistant 語音衛星",
+ "line": "拿掉 Fire OS 與 Alexa，換成一個 Go 常駐程式，支援裝置端喚醒詞、SSH 與 A/B 空中更新",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Amazon",
+   "Home Assistant",
+   "Lenovo"
+  ],
+  "keyword": [
+   "TECHO5",
+   "Echo Show",
+   "Alpine Linux",
+   "Home Assistant"
+  ]
+ },
+ "summary_html": "TECHO5 是開源韌體，把智慧螢幕與喇叭改造成快速、私密的 Home Assistant 裝置，有麥克風的機型可作為語音衛星。它以精簡的 Alpine Linux 映像與一個 Go 常駐程式取代 Fire OS 與 Alexa（或裝置原本的 Android），在 Echo Show、Echo Spot、Lenovo ThinkSmart View 與 Skylight 月曆上提供自己的觸控介面，在 Echo Dot 上使用燈環。支援機型包括 Echo Show 5 與 Show 8 兩代、Echo Spot、Echo Dot 第 2 到第 5 代、Echo 第 2 代與 Echo Input；README 以表格列出各機型的解鎖途徑（amonet、kamakiri、saiyaku-athena、firebreak 等公開漏洞工具）與實測狀態。不需解鎖的 TECHO5 Panel 則是 Android App，可裝在 Meta Portal 與 Android 7.1 以上平板。v1.6.80 新增可在 Echo Show 上使用 Amazon 自己的喚醒引擎（取自裝置的 Fire OS 備份或官方更新檔）並就地替換喚醒詞。以 Go 撰寫，今日在 GitHub 日榜新增 158 顆星。",
+ "dive_html": "這類專案替停止支援或不想連雲的智慧音箱找到第二生命，也呼應 Home Assistant 社群「本機優先」的趨勢。限制在於依賴各機型的公開解鎖漏洞，刷機有變磚與保固風險；README 也誠實列出多款機型僅在一兩台裝置上驗證過。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "HuskerMinion/techo5 - Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "time": null,
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "+158 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

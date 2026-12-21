@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0208",
+ "title": "affaan-m/ECC：為 Claude Code、Codex 等編程代理打包 72 個代理、329 個技能與安全掃描的 harness 最佳化系統",
+ "line": "把「規畫、測試、實作、審查、驗證、記憶」流程安裝進代理，MIT 授權",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "ECC",
+   "Agent Skills",
+   "Claude Code",
+   "AgentShield"
+  ]
+ },
+ "summary_html": "ECC 自稱是編程代理的 harness 效能最佳化系統，讓代理照「規畫→測試→實作→審查→驗證→記憶→改進」的流程工作：先規畫再動手、用測試驗證變更、以新的上下文審查自己的成果、記住重要事項，並把重複成功的做法轉成可重用的技能與工作流程，不必每次在提示中重建。內容包括 72 個代理（規畫、審查、修建置、資安、架構等）、329 個技能（TDD、研究、資安、文件、前端、資料、ML、維運）、99 個舊指令捷徑，以及 hooks、規則、記憶、持續學習與 AgentShield 安全掃描（檢查提示、hooks、MCP 設定、權限、機密與代理檔案）。README 稱目前與 Claude Code 搭配最佳，Codex 與 Qoder 有原生外掛，Cursor、OpenCode、Gemini、Zed、GitHub Copilot 等為功能受限的轉接，並提醒只從官方 GitHub、npm 套件與官網安裝，第三方轉傳可能含惡意程式。開源部分 MIT 授權，私有儲存庫的託管 GitHub App 版本收費。以 JavaScript 撰寫，今日在 GitHub 日榜新增 630 顆星。",
+ "dive_html": "這類「技能大全」反映的趨勢是代理工程從寫提示轉向打包流程：把 TDD、審查、記憶當成可安裝的元件。實務上數百個技能未必都用得上，README 也建議依專案選擇性載入，以免撐爆上下文；與只收錄技能的清單型 repo 相比，它多了 hooks、記憶與安全掃描的執行層。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "affaan-m/ECC - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "url": "https://github.com/affaan-m/ECC",
+   "time": null,
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "+630 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

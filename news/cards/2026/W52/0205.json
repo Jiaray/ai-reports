@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0205",
+ "title": "Linux 7.4 釋出：近 3,500 名貢獻者創紀錄，io_uring 可經 DMA-BUF 讓 GPU 資料直送區塊裝置",
+ "line": "AMD GPU 預設開啟 HDMI 2.1，初步支援 Apple M4 與 A18 Pro，為 2026 年最後一版核心",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": "2026-12-21T16:03:55+08:00",
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "Linux 核心",
+   "AMD",
+   "Apple",
+   "Qualcomm"
+  ],
+  "person": [
+   "Linus Torvalds",
+   "Greg Kroah-Hartman"
+  ],
+  "keyword": [
+   "Linux 7.4",
+   "io_uring",
+   "sched-ext",
+   "HDMI 2.1"
+  ]
+ },
+ "summary_html": "Linus Torvalds 在核心郵件列表宣布釋出 Linux 7.4，這是 2026 年最後一個核心版本。依 Solidot 整理，此版創下多項紀錄：近 3,500 名貢獻者提交近 24,000 個非合併變更集，逾千人是首次貢獻。主要新功能包括：io_uring 支援透過 DMA-BUF 介面與區塊裝置交換資料，可把資料從 GPU 直接送到區塊裝置、不必先複製到主記憶體，對 AI 等領域有用；AMD GPU 預設開啟 HDMI 2.1；close_range() 新選項；sched-ext 排程器支援惰性搶占與代理執行，虛擬機排程支援偷時（steal-time）；改進 BPF 程式的迴圈驗證；新增 TCP ROCCET 壅塞控制演算法。IT 之家引述 Phoronix 補充，7.4 也加入提升 AMD APU 效能的 AMD PerfOpt、Zen 6 銳龍平台驅動，初步支援 Apple M4 與 A18 Pro（目前只能開到主控台、尚不適合一般使用者），並新增 Steam VR 頭戴裝置與更多驍龍 X2 筆電的裝置樹。2026 年的 LTS 尚未正式宣布，Greg Kroah-Hartman 先前表示 7.3 可能是 LTS；Phoronix 測試指自 Linux 5.10 以來各代 LTS 到 7.4，效能幾何平均提升 24%、CPU 功耗降至 83%。",
+ "dive_html": "對伺服器與 AI 工作負載，最實用的是 io_uring 搭配 DMA-BUF 的零複製路徑，讓 GPU 資料寫入儲存可繞過系統記憶體，降低大模型檢查點與資料管線的頻寬瓶頸。生產環境多半等 LTS，若 7.3 成為 LTS，7.4 的新功能要到下一個 LTS 才會進入主流發行版。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Solidot",
+   "title": "Linux 7.4 释出",
+   "url": "https://www.solidot.org/story?sid=86217",
+   "time": "2026-12-21T16:03:55+08:00",
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "Linux 7.4 稳定版发布，AMD 显卡默认开启 HDMI 2.1",
+   "url": "https://www.ithome.com/1/045/293.htm",
+   "time": "2026-12-21T18:48:51+08:00",
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

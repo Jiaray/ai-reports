@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0207",
+ "title": "GitHub Apps 開放 Actions 工作流程以 OIDC 權杖當聯合憑證，免再存放 App 私鑰（公開預覽）",
+ "line": "工作流程執行時以 OIDC 換取短效安裝存取權杖，每個 App 最多 10 條信任政策",
+ "born_at": "2026-12-21T20:58:28+08:00",
+ "first_reported_at": "2026-12-21T20:23:37+08:00",
+ "updated_at": "2026-12-21T20:58:28+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "GitHub Actions",
+   "OIDC",
+   "workload federation",
+   "GitHub App"
+  ]
+ },
+ "summary_html": "GitHub 12 月 18 日在更新日誌宣布，GitHub Apps 支援 GitHub Actions 工作流程的工作負載聯合（workload federation），目前為公開預覽。受信任的工作流程可用自己的 OpenID Connect（OIDC）權杖作為聯合憑證，以 App 身分驗證，減少在 Actions secrets 中存放、輪替靜態憑證的需求。過去工作流程若透過 GitHub App 存取組織資源或其他儲存庫，必須保存並輪替 App 私鑰；改用聯合憑證後，執行時以 OIDC 權杖換取短效的安裝存取權杖。使用方式是請組織擁有者或 App 管理者在 App 上建立工作負載聯合政策，指定可信任的儲存庫、工作流程檔、分支與事件類型；工作流程改用 actions/create-github-app-token v3.5.0 以上，提供 App 的 client-id、省略 private-key，並授予 id-token: write。權杖權限僅限 App 安裝時授予的範圍；每個 App 最多 10 條政策，每條只信任一個儲存庫中一個分支上的一個工作流程檔。全部工作流程遷移後，即可刪除 Actions secrets 中的私鑰。預覽目前支援私有 GitHub Apps。",
+ "dive_html": "長效私鑰放在 Actions secrets 一直是供應鏈攻擊的高價值目標（近期多起事件都從 CI 機密外洩開始），改成以工作流程身分換短效權杖，等於把「偷到一次就能一直用」的風險大幅縮小。政策粒度細到單一檔案與分支，安全但設定量大，大型組織遷移時要規畫政策數量上限。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "GitHub Apps now trust Actions workflows as credentials",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "time": "2026-12-21T20:23:37+08:00",
+   "added_at": "2026-12-21T20:58:28+08:00",
+   "heat_raw": "2 points",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
