@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0046",
+ "title": "Anthropic 旗下 JavaScript 執行環境 Bun 推出 1.5，附預先編譯（AOT）編譯器，稱使 Claude Code 記憶體與 CPU 用量各降 40%",
+ "line": "先前只用於 Claude Code 的編譯器開放給所有人使用",
+ "born_at": "2026-12-21T08:52:02+08:00",
+ "first_reported_at": "2026-12-21T02:55:01+08:00",
+ "updated_at": "2026-12-21T08:52:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Bun",
+   "The New Stack"
+  ],
+  "keyword": [
+   "Bun 1.5",
+   "AOT 編譯器",
+   "Claude Code",
+   "JavaScript 執行環境"
+  ]
+ },
+ "summary_html": "據 The New Stack 與 Techmeme 摘要，去年被 Anthropic 收購的開源 JavaScript 執行環境 Bun 發布 1.5 版，內含預先編譯（ahead-of-time，AOT）編譯器，Bun 稱這項技術讓 Claude Code 的記憶體與 CPU 使用量各降低 40%。Hacker News 上的標題為「Bun 1.5：Claude Code 記憶體降 40% 背後的編譯器對所有人開放」。目前可得素材只有摘要與標題，沒有編譯器的使用方式、支援範圍或基準測試細節。",
+ "dive_html": "對用 Bun 的團隊，值得關注 AOT 編譯是否能降低常駐服務與命令列工具的啟動與記憶體成本；40% 是 Bun 對自家產品 Claude Code 的內部數字，在其他專案能否重現，要等實測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+   "time": "2026-12-21T03:22:00+08:00",
+   "added_at": "2026-12-21T08:52:02+08:00",
+   "heat_raw": "24 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50980549",
+   "family": "thenewstack.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+   "url": "https://www.techmeme.com/261220/p16#a261220p16",
+   "time": "2026-12-21T02:55:01+08:00",
+   "added_at": "2026-12-21T08:52:02+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 24,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
