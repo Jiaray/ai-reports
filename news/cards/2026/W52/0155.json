@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0155",
+ "title": "Google 把 Antigravity 遠端代理開放給免費用戶，關機後雲端仍繼續寫程式",
+ "line": "免費方案可用 Gemini Helium 與 Hydrogen、額度每週重置；手機版 App 也被證實即將推出",
+ "born_at": "2026-12-21T20:50:56+08:00",
+ "first_reported_at": "2026-12-21T17:40:23+08:00",
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "person": [
+   "Varun Mohan"
+  ],
+  "keyword": [
+   "Antigravity",
+   "遠端代理",
+   "Jules",
+   "Gemini Helium"
+  ]
+ },
+ "summary_html": "Google 把 AI 開發平台 Antigravity 的遠端代理（Remote Agents）開放給免費用戶、Google AI Plus 訂閱者與 Pro 試用者，先前只限 Pro 與 Ultra 付費用戶。使用者不必安裝軟體，到 antigravity.google.com 以 GitHub 儲存庫或 Google Drive 資料夾建專案、描述需求，工作就在 Google 伺服器上執行，關掉瀏覽器或電腦也不中斷，可用手機查看進度；遠端環境內建終端機與瀏覽器。平台另有 /swarm 指令把任務拆給多個代理並行，並有 Google Docs、Gmail 外掛。免費方案可用 Gemini Helium 與 Hydrogen、額度每週重置，Pro 每五小時重置；定期排程的自動化任務仍限付費方案。遠端代理預設不經確認直接執行指令，可改成敏感操作前確認。Google 的獨立非同步程式代理 Jules 將於 12 月 31 日停止服務。另據 IT 之家，Antigravity 負責人 Varun Mohan 在 X 上回覆用戶說手機版「很快就會推出」，官網的 AASA 檔已列出四個 iOS App 版本。",
+ "dive_html": "把雲端代理放進免費方案，是用額度換開發者習慣：Jules 收攤、Antigravity 接手，Google 的程式代理產品線收斂成一個入口，直接和 Claude Code、Codex 的雲端執行競爭。值得注意的是預設「不經確認直接執行指令」，對接上真實 GitHub 儲存庫的團隊而言，權限設定要自己收緊。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "Google 開放免費用戶使用 Antigravity 遠端代理，關機後雲端仍可持續寫程式",
+   "url": "https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/",
+   "time": "2026-12-21T17:40:23+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "谷歌确认：AI 编程平台 Antigravity 将推出手机版",
+   "url": "https://www.ithome.com/1/045/302.htm",
+   "time": "2026-12-21T19:26:46+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

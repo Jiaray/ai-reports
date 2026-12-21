@@ -5,8 +5,8 @@
  "line": "古特雷斯任期 12 月 31 日屆滿，臨時領導人初期任期兩個月，之後可延長",
  "born_at": "2026-12-20T08:49:04+08:00",
  "first_reported_at": "2026-12-20T07:11:19+08:00",
- "updated_at": "2026-12-20T08:49:04+08:00",
- "version": 1,
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -25,6 +25,12 @@
   "urgency": "中"
  },
  "extra": {
+  "country": [
+   "GB",
+   "AE",
+   "US",
+   "RU"
+  ],
   "event": [
    "人事異動"
   ],
@@ -35,7 +41,8 @@
   "person": [
    "António Guterres",
    "Lana Nusseibeh",
-   "Rebeca Grynspan"
+   "Rebeca Grynspan",
+   "Catherine Pollard"
   ],
   "keyword": [
    "聯合國秘書長",
@@ -58,13 +65,34 @@
    "kind": "media",
    "region": "中東",
    "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+   "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+   "time": "2026-12-21T18:34:37+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-21T20:50:56+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "衛報報導，預料聯合國負責預算、合規與管理的副秘書長 Catherine Pollard 將被任命為臨時秘書長，初期任期兩個月。66 歲的 Pollard 來自蓋亞那、在聯合國任職 37 年，任命條件是不轉為正式人選，也不做重大人事任命。僵局的原因是英國反對阿聯候選人 Lana Nusseibeh，美國與俄羅斯則反對哥斯大黎加的 Rebeca Grynspan；當選需至少九個安理會成員支持且五個常任理事國無一反對。英國擋下 Nusseibeh 的決定已開始讓阿布達比與倫敦關係緊張。明年安理會 15 席中有 5 席輪替，但英國的反對仍在。",
+   "update": "衛報：聯合國將由副秘書長 Catherine Pollard 暫代秘書長兩個月，英國擋阿聯人選引發兩國摩擦",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
   "community": {
    "hn": 0,
    "ptt": 0,

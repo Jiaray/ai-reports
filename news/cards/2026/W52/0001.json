@@ -5,8 +5,8 @@
  "line": "輝達風波後，參議院把三項晶片管制法案打包快速通過，送眾院",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-21T01:25:01+08:00",
- "updated_at": "2026-12-21T16:49:57+08:00",
- "version": 2,
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -32,7 +32,8 @@
  "extra": {
   "country": [
    "US",
-   "CN"
+   "CN",
+   "JP"
   ],
   "event": [
    "政策法規"
@@ -43,19 +44,24 @@
   "org": [
    "美國參議院",
    "Nvidia",
-   "ASML"
+   "ASML",
+   "阿里巴巴",
+   "騰訊",
+   "東京威力科創"
   ],
   "person": [
    "黃仁勳",
    "Pete Ricketts",
-   "Andy Kim"
+   "Andy Kim",
+   "王毅"
   ],
   "keyword": [
    "AI OVERWATCH Act",
    "Chip Security Act",
    "MATCH Act",
    "晶片走私",
-   "出口管制"
+   "出口管制",
+   "雲端算力"
   ]
  },
  "summary_html": "美國參議院 12 月 20 日深夜至 21 日凌晨以快速程序通過一組晶片出口管制法案，CNBC 稱為一致通過，內容納入 AI OVERWATCH Act、Chip Security Act 與 MATCH Act 三項草案。法案給予國會對先進晶片出口更大的監督權，要求業者建立晶片追蹤機制以防走私，並要求盟友限制更多晶片製造設備銷往中國，包括 ASML 的 DUV 浸潤式曝光機。參議員是在年度國防授權法案闖關失敗後，改以單獨一包法案通過。背景是 Nvidia 與執行長黃仁勳捲入的風波：報導指黃仁勳與一名正被調查涉嫌晶片轉運的 Megaspeed 前高層有關係。眾議院預計最快 21 日審議。共和黨參議員 Pete Ricketts 稱共產黨中國領先 AI 對全世界都不利；他與民主黨參議員 Andy Kim 共同提案。媒體指出法案可能招致北京反制，部分限制也讓華府盟友擔心影響自身。",
@@ -313,6 +319,102 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "公視新聞網",
+   "title": "美參院通過新管制措施法案 限制高階晶片出售、建追蹤機制",
+   "url": "https://news.pts.org.tw/article/840990",
+   "time": "2026-12-21T19:55:10+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "RFI 中文",
+   "title": "美参院推进AI芯片出口管制 中方称将采取坚决措施",
+   "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-%E7%BE%8E%E5%8F%82%E9%99%A2%E6%8E%A8%E8%BF%9Bai%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E4%B8%AD%E6%96%B9%E7%A7%B0%E5%B0%86%E9%87%87%E5%8F%96%E5%9D%9A%E5%86%B3%E6%8E%AA%E6%96%BD",
+   "time": "2026-12-21T16:55:53+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "BBC Top News",
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "time": "2026-12-21T19:21:05+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)",
+   "url": "https://www.techmeme.com/261221/p17#a261221p17",
+   "time": "2026-12-21T19:10:00+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "阿里、騰訊海外租算力也恐受限！美參院通過晶片管制法案 涵蓋輝達B200、B300",
+   "url": "https://news.cnyes.com/news/id/6700728",
+   "time": "2026-12-21T20:30:05+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "France 24",
+   "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+   "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+   "time": "2026-12-21T17:50:19+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian World",
+   "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+   "time": "2026-12-21T20:24:26+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Japan Times",
+   "title": "Japan chip-gear stocks fall on worries over U.S. export curbs",
+   "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+   "time": "2026-12-21T19:51:00+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
   }
  ],
  "log": [
@@ -323,12 +425,20 @@
    "html": "德國之聲指這批法案合併成《2026 年出口管制現代化法案》：性能較低的受管制晶片若要出口給總部設在「受關注國家」的企業，商務部須事先向國會提交許可申請與擬核發的許可副本，出口到中國與澳門的總量不得高於供應美國境內客戶的五成；較高階晶片不得出口或轉移到中國等受關注國家，與中國軍方有直接或間接關聯者也在禁止之列。法案另涵蓋遠端存取與轉運：商務部須在生效後 60 天內訂出針對經網路或雲端遠端取得受管制晶片的最終規則，並提交可追蹤走私的晶片安全機制評估。眾議院外交委員會主席馬斯特（Brian Mast）預期週一表決會過；舒默稱法案是「對黃仁勳與輝達的停止標誌」；若沒能在耶誕前通過，須等明年 1 月新國會就職後從參院重來。中國外交部發言人郭嘉昆 12 月 21 日說，中方堅決反對美方泛化國家安全、濫用出口管制，將採取堅決措施保護中國企業。台灣方面，緯謙科技董事長黃柏漙稱，每顆 GPU 流向都可溯源，緯謙會完全遵循輝達管理方式，「相信算力還是可以拿得到」，但是否改採租賃模式仍在評估；公視指當天台股強彈、晶圓代工與下游組裝廠走勢分歧，衛報則稱市場對法案反應平淡。",
    "update": "中國外交部 12 月 21 日稱將採取堅決措施回應美國參院晶片管制法案，台灣業者稱算力仍拿得到",
    "refocus": false
+  },
+  {
+   "at": "2026-12-21T20:50:56+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "據路透與鉅亨網整理，參院版本除了寫入現行限制，還把中國企業透過雲端遠端租用算力納入管制，即使晶片留在美國境內資料中心也可能受限，實際範圍由美國商務部訂門檻。法案未點名型號，但依技術門檻 Nvidia B200、B300 及 AMD 同級產品都在範圍內；買方是在中國營運的企業時，出口許可原則駁回。母公司被美國國防部列為涉中國軍方企業者（阿里巴巴、騰訊、百度、華為在列），其海外子公司實際上也買不到這類晶片。H200 仍可有條件銷中，但限制出貨量並須事先通知國會。BBC 報導中國外交部指美方「泛化國家安全概念」、濫用出口管制；彭博報導中國外長王毅警告美國勿在 AI 上築起「矽幕」。日本對中曝險高的設備股 21 日下跌，東京威力科創盤中最多跌 2.1%、國際電氣跌 6.6%。",
+   "update": "美參院晶片管制法案擬把中企遠端租用算力納管，王毅警告美方勿築「矽幕」",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 14,
+  "outlets": 16,
   "regions": 6,
-  "media_weight": 29,
+  "media_weight": 32,
   "community": {
    "hn": 0,
    "ptt": 63,

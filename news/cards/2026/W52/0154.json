@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0154",
+ "title": "行銷平台 Yotpo 遭入侵波及歐洲電商，IKEA、Ledger、asgoodasnew 與 eBook.de 客戶資料外洩",
+ "line": "外洩含姓名、電郵與訂單明細，Yotpo 建議所有商家客戶更換 API 金鑰",
+ "born_at": "2026-12-21T20:50:56+08:00",
+ "first_reported_at": "2026-12-21T15:50:00+08:00",
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Yotpo",
+   "IKEA",
+   "Ledger",
+   "asgoodasnew",
+   "eBook.de",
+   "Code Blue"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "資料外洩",
+   "API 金鑰"
+  ]
+ },
+ "summary_html": "ComputerBase 報導，德國翻新電子產品電商 asgoodasnew 正以電郵通知客戶，攻擊者入侵電商行銷與評價服務商 Yotpo 的內部系統並下載客戶資料，外洩內容包括姓名、電郵、每筆訂單的編號、日期與購買品項，付款資料、密碼、地址與電話不在其中；asgoodasnew 稱自家系統未受影響，但網店目前無法連線。這是 asgoodasnew 今年第二度外洩，3 月那次是網店本身被入侵。IKEA 與硬體錢包業者 Ledger 也因 Yotpo 受波及，電子書店 eBook.de 同樣再度遭駭。Yotpo 在聲明中說明，12 月 10 日已通知商家客戶可能遭未授權存取，兩天後提供各商家受影響客戶的完整名單，並委請資安事件應變公司 Code Blue 等外部專家調查，14 日確認未授權存取已被阻斷；Yotpo 建議所有商家客戶預防性更換 API 金鑰。",
+ "dive_html": "同一家 SaaS 被入侵、一路波及多國零售品牌，和先前 Barnes &amp; Noble、澳洲 Kmart 經 Yotpo 外洩是同一條線，說明這起事件的影響名單還在擴大。外洩資料雖不含付款資訊，但「買了什麼、何時買」正好是撰寫可信釣魚信的素材，Ledger 用戶尤其可能被假冒錢包客服鎖定。對串接 Yotpo 的電商，更換 API 金鑰是最低限度的處置。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "透過 Yotpo 收集商品評價的電商客戶；已知含 asgoodasnew、IKEA、Ledger 與 eBook.de，受影響人數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "Yotpo 建議所有商家客戶預防性更換 API 金鑰；受影響用戶應留意利用訂單資訊的釣魚信"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Cyberangriffe: asgoodasnew, Ikea und eBook.de (erneut) Opfer von Hacks",
+   "url": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-asgoodasnew-ikea-und-ebook-de-erneut-opfer-von-hacks.100928/",
+   "time": "2026-12-21T15:50:00+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

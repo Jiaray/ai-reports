@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0181",
+ "title": "Mixture-of-Loops Transformer：讓迴圈式 Transformer 跨層重用 KV，700M 模型 token 效率 1.7 倍",
+ "line": "400B token 預訓練下 U-MoLT 勝過 OLMo3，推論延遲與非迴圈模型相當",
+ "born_at": "2026-12-21T20:50:56+08:00",
+ "first_reported_at": "2026-12-21T06:37:03+08:00",
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Hacker News"
+  ],
+  "keyword": [
+   "Looped Transformer",
+   "MoLT",
+   "KV 快取",
+   "OLMo3"
+  ]
+ },
+ "summary_html": "arXiv 論文〈Mixture-of-Loops Transformer〉（作者包括朱亮輝、王興剛、白金澤等）處理迴圈式 Transformer 重用共享層以提升表達力、卻犧牲效率的問題。作者提出 MoLT，其 Mixture-of-Loops Attention 把鍵值（KV）當成記憶，在不同深度與迴圈間選擇性重用：MoLT-R 保留殘差流以求表達力，MoLT-KV 從嵌入重新開始、讀取當前迴圈與前一迴圈的 KV 以求效率，搭配平行訓練可在超出訓練迴圈數的情況下單次解碼；U 形的 U-MoLT 再把記憶建構與預測讀出分開，跳過不需要的解碼走訪。在 400B token 預訓練中，U-MoLT 在 700M、1.5B 稠密與 3B MoE 模型上都勝過 OLMo3，700M 時驗證交叉熵的 token 效率達 1.7 倍，3B MoE 的 10 領域困惑度改善 0.75、10 項任務準確率高 2.1 個百分點；對 Qwen3.5-0.8B-Base 做 100B token 續訓，11 個領域全面降低交叉熵、平均 token 效率 1.4 倍。推論時小模型延遲 996.6 毫秒，與非迴圈 OLMo3 的 1,000.6 毫秒相當。程式碼已公開。這篇在 Hacker News 獲 134 分。",
+ "dive_html": "迴圈式架構的賣點是「同樣參數做更多計算」，一直卡在推論變慢；這篇宣稱在延遲持平下拿到 1.4 到 1.7 倍的 token 效率，若能擴展到更大規模，等於用架構換訓練資料與算力。限制是實驗最大只到 3B MoE，且延遲比較只在約 1.13 億參數的小模型上，大模型能否維持仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Mixture-of-Loops Transformer",
+   "url": "https://arxiv.org/abs/2611.34923",
+   "time": "2026-12-21T06:37:03+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "134 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50982646",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 134,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

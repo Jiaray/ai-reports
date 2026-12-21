@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0183",
+ "title": "PITA：直接在原始像素上做圖文統一流模型，推論不需視覺編解碼器，生成快 1.6 倍",
+ "line": "訓練時用雙教師對齊吸收幾何與語意先驗，從零訓練即在文生圖與視覺理解上追平或超越基線",
+ "born_at": "2026-12-21T20:50:56+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "PITA",
+   "flow matching",
+   "多模態",
+   "像素空間"
+  ]
+ },
+ "summary_html": "〈PITA: Unified Multimodal Flow Modeling in Raw Pixel Space〉指出，現有統一的連續多模態流模型雖把圖與文放進同一個 flow-matching Transformer，仍依賴外部視覺編解碼器、在凍結的潛空間運作，導致空間結構與語意難兩全、部署負擔大，且受限於有損的固定解析度表徵。PITA 推論時直接在原始像素上運作、不用外部視覺編碼器或解碼器；訓練時以雙向雙教師對齊，把互補的幾何與語意先驗內化到 Transformer 中間層，搭配穩定的單次像素—文字流建模與信心門控的平行文字解碼。對照實驗顯示，雙教師監督以不到一半的部署參數打破單一編碼器的取捨，且隨模型規模穩定提升。不用預訓練語言模型、從零訓練的 PITA，在文生圖上以一半的取樣次數追平或超越純生成、LLM 初始化與潛空間流等強基線，在多數視覺理解基準領先非 LLM 的統一模型；單張 GPU 上生成比 JUICE-2B 快 1.6 倍、視覺問答快 6.5 倍。像素空間也讓它能做編輯區外位元完全不變的局部修圖，以及零樣本的解析度與長寬比外推。",
+ "dive_html": "拿掉 VAE 這類視覺編解碼器，是統一多模態模型簡化部署的一條路，PITA 的賣點是把編碼器的知識在訓練時「吸收」進模型而非推論時掛著。局部編輯位元完全不變對修圖工具很實用。限制是比較對象多為同量級的非 LLM 統一模型，和大型商用模型的差距論文摘要沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+   "url": "https://huggingface.co/papers/2612.30448",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "+17",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

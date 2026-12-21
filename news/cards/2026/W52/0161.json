@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0161",
+ "title": "Filippo Valsorda 釋出 yubikey-agent v0.2.0，支援 YubiKey 4/5/6 上的後量子 SSH 金鑰",
+ "line": "依硬體一次產生多把金鑰，讓使用者依伺服器支援度挑最安全的一把",
+ "born_at": "2026-12-21T20:50:56+08:00",
+ "first_reported_at": "2026-12-21T09:59:29+08:00",
+ "updated_at": "2026-12-21T20:50:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Yubico",
+   "OpenSSH"
+  ],
+  "person": [
+   "Filippo Valsorda"
+  ],
+  "keyword": [
+   "yubikey-agent",
+   "後量子密碼",
+   "ML-DSA",
+   "SSH"
+  ]
+ },
+ "summary_html": "密碼學工程師 Filippo Valsorda 12 月 21 日發布 yubikey-agent v0.2.0，支援在現有 YubiKey 4/5 與即將推出的 YubiKey 6 上使用後量子 SSH 金鑰。他指出在必須盡快離開 256 位元橢圓曲線的情況下，SSH 金鑰管理又變得複雜，得在硬體安全與演算法安全之間取捨：舊版只產生一把 NIST P-256 金鑰，如今已沒有「一體適用」的選擇。目前既有 OpenSSH 版本唯一支援的後量子金鑰類型是 2026 年 10 月 OpenSSH 10.6 引入的 ssh-mldsa44-ed25519，但硬體對 Ed25519 支援不佳，PIV 介面要 2024 年 5 月的 YubiKey 5.7 以後才有；OpenSSH 主線剛加入的 ssh-mldsa87-p384 金鑰大而慢，要一段時間才會進到更新慢的發行版。因此新版會依硬體產生一小組金鑰：以 YubiKey 5.7 為例，產生 P-384 部分在硬體裡的 ssh-mldsa87-p384、Ed25519 部分在硬體裡的 ssh-mldsa44-ed25519，以及硬體內的 ecdsa-sha2-nistp384，新伺服器用第二把、日後換第一把，舊伺服器用第三把。使用者只要安裝新版、重跑 setup 照指示做即可。這篇在 Hacker News 獲 106 分。",
+ "dive_html": "後量子遷移落到工程師日常，最先碰到的就是 SSH：伺服器版本參差、硬體金鑰支援不一，這篇給的是務實的過渡做法，而不是等標準塵埃落定。對有用 YubiKey 管理伺服器存取的團隊，現在就能開始讓新伺服器改用混合式後量子金鑰；限制是混合金鑰中只有傳統曲線那半在硬體裡（YubiKey 6 例外），安全性仍取決於伺服器端的 OpenSSH 版本。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非漏洞；使用 YubiKey 管理 SSH 金鑰的開發者與維運人員"
+  },
+  {
+   "name": "處置",
+   "html": "安裝 yubikey-agent v0.2.0 後重新執行 yubikey-agent -setup，依伺服器支援度選用金鑰"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "time": "2026-12-21T09:59:29+08:00",
+   "added_at": "2026-12-21T20:50:56+08:00",
+   "heat_raw": "106 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50984249",
+   "family": "words.filippo.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 106,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
