@@ -5,8 +5,8 @@
  "line": "預訓練研究禁令引發輝達、馬斯克等人批評，開發者以授權條款反制",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-20T20:37:23+08:00",
- "updated_at": "2026-12-21T08:48:30+08:00",
- "version": 1,
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -129,16 +129,99 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "黃仁勳批Anthropic限制AI研究　馬斯克留言力挺",
+   "url": "https://www.cna.com.tw/news/aopl/202612210089.aspx",
+   "time": "2026-12-21T12:40:18+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "鈦媒體",
+   "title": "程序员集体掀桌，“拒绝Claude”一天破万星",
+   "url": "https://www.tmtpost.com/8247824.html",
+   "time": "2026-12-21T14:55:50+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "“糟糕”、“反人类”，又有一批人与Anthropic决裂",
+   "url": "https://www.36kr.com/p/4121597104034056",
+   "time": "2026-12-21T15:20:39+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "time": "2026-12-21T07:50:36+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "1250 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50983207",
+   "family": "verne.sh",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "time": "2026-12-21T08:50:08+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "481 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50983734",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "PTT Stock",
+   "title": "Re: [新聞] 楊立昆帶頭喊出「DeClaude」，Anthropic封鎖AI研發，把",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1797841248.A.772.html",
+   "time": null,
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "8",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-21T16:49:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "輝達在 12 月 20 日於 X 發文稱 Anthropic「試圖限制研究的做法令人費解」，貼文 8 小時內瀏覽逾 130 萬次，並附上黃仁勳今年 3 月在 Lex Fridman Podcast 談開源模型價值的影片；馬斯克在貼文下留言「說得好」。Hugging Face 執行長戴蘭格（Clement Delangue）稱這是「非常糟糕的決定」，會把極端權力集中在少數人手中；Every 執行長希柏（Dan Shipper）形容在道德上站不住腳。據中央社引述 Axios，McCandlish 回應這是因應資安環境的必要措施，坦言一些正當研究會受影響，並稱正在提高限制精準度以減少誤判；36氪另報，觸發限制的請求會自動降級到舊版模型。Anthropic 截至 12 月 21 日上午未回應輝達貼文。Hacker News 上「Goodbye, Anthropic」與「開發者反彈打破 GitHub 紀錄」等貼文持續上榜，社群上「DeClaude」呼聲增強；鈦媒體稱「MIT + NO CLAUDE」授權在 GitHub 發布一天就破萬星。",
+   "update": "輝達官方帳號與馬斯克公開批評 Anthropic 的預訓練研究禁令，Hugging Face 執行長也稱其「非常糟糕」",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 3,
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 7,
   "community": {
    "hn": 1373,
-   "ptt": 0,
+   "ptt": 8,
    "v2ex": 0
   }
  }

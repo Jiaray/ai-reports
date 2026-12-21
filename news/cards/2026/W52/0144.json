@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0144",
+ "title": "〈Demystifying Thinking With Images〉：多模態「圖像思考」多半只是在補解析度差距",
+ "line": "跨三種框架、13 個基準的拆解顯示，圖像思考在一般基準上平均不比不用時更準",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "Thinking With Images",
+   "多模態推理",
+   "Thyme",
+   "DeepEyes",
+   "Chain-of-Focus"
+  ]
+ },
+ "summary_html": "「圖像思考」（Thinking With Images，TWI）指模型先定位一個區域、用裁切視圖聚焦，再在後續推理中引用該視圖，已是多模態模型的常見元件，用監督微調（SFT）與強化學習（RL）訓練都能在多項基準提升表現，但運作機制並不清楚。論文在 Thyme SFT、DeepEyes 與 Chain-of-Focus 三種代表性框架上，對測試時、SFT 與 RL 階段逐一拆除各元件，涵蓋 13 個基準與一組受控解析度的影像，並檢視 HART 的減量輸入 RL 配方。四項發現：一、在一般基準上，訓練後的模型平均不用 TWI 也至少一樣準，高解析度影像上光靠定位就保留大部分增益，與聚焦內容無關；二、在能定位的最低輸入解析度之上，TWI 的增益隨輸入影像與聚焦步驟能提供的最大像素之間的解析度差距增大；三、訓練時定位後要有恰當的裁切回饋，才能提升定位能力並在高解析度基準維持優勢；四、現有模型不論需不需要都在用定位，且多數定位發生在本來就答對的題目上。進一步的受控實驗顯示，只在輸入缺細節處才訓練模型使用定位，可減少定位次數，準確度幾乎不損失。",
+ "dive_html": "結論把 TWI 從「通用推理腳手架」降級為「學到的解析度補洞策略」，意味著用更高解析度輸入或更好的視覺編碼器，可能比堆疊聚焦步驟更划算；對推論成本敏感的多模態應用，只在缺細節時才觸發聚焦是可直接落地的優化。限制是結論限於所測的三種框架與 13 個基準，對更複雜的需要多步視覺推理任務是否同樣成立，論文摘要沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Demystifying Thinking With Images",
+   "url": "https://huggingface.co/papers/2612.12272",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "+21",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

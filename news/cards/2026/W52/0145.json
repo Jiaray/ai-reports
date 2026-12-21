@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0145",
+ "title": "Native-RUA：90 億參數開放權重 VLM 寫可執行 Python 子目標操控機器人，RoboDojo 成功率 51.3%",
+ "line": "Native-RUA-9B 以校準相機幾何把 2D 定位抬到 3D，在 LIBERO 系列平均成功率 84.4%",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "Native-RUA",
+   "機器人代理",
+   "VLA",
+   "RoboDojo",
+   "LIBERO"
+  ]
+ },
+ "summary_html": "機器人操作需要精準動作，也要在場景改變或動作失敗時修改計畫。視覺語言動作模型（VLA）與世界動作模型（WAM）擅長短視距動作，而「機器人使用代理」把預訓練視覺語言模型（VLM）延伸成多輪控制，但常把感知與抓取外包給其他模組，或只輸出缺乏校準 3D 幾何的步級動作。論文提出 Native-RUA，一個以 RGB 視角與機器人狀態為輸入、後訓練成可寫出可執行 Python 子目標的開放權重 VLM：VLM 在 2D 影像定位目標，再由校準過的相機幾何把這些點抬升為 3D 錨點，供相對物件的動作使用；有防護的執行會在子目標完成或動作異常時回傳新觀察與結構化回執，帶版本的狀態記憶則延續可用的 3D 錨點，並在場景改變後標記舊觀察需更新。作者整理機器人軌跡，經持續預訓練、監督微調與搭配整合 SFT 的迭代線上強化學習，訓練模型使用通用機器人原語。Native-RUA-9B 在 RoboDojo 取得 51.3% 成功率，僅用乾淨資料訓練後在隨機化 RoboTwin 2.0 場景為 55.6%，在 LIBERO、LIBERO-PRO 與 LIBERO-Plus 平均成功率 84.4%，並在校準的雙臂硬體上做了實機展示。",
+ "dive_html": "這條路線讓模型輸出「程式」而非逐步動作，並把 3D 幾何與回執機制放進執行迴圈，讓代理能在動作失敗後修正，與只輸出短視距動作的 VLA 形成互補。51.3% 與 55.6% 顯示在較難的基準上仍有一半任務失敗，實機展示只是示範、沒有給出統計；是否能在非校準、混亂的真實環境維持表現，是落地的關鍵缺口。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "url": "https://huggingface.co/papers/2612.28879",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "+20",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0124",
+ "title": "任天堂專利申請公開：以每個檔案各訓練一個小型神經網路做無損壓縮，模型約 1 至 40KB",
+ "line": "專利預測下一個位元組並只保存預測誤差與模型權重，申請未載明壓縮比或速度",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T12:50:38+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "任天堂"
+  ],
+  "keyword": [
+   "專利",
+   "無損壓縮",
+   "神經網路",
+   "Switch 2"
+  ]
+ },
+ "summary_html": "任天堂（Nintendo）在 2026 年 12 月 17 日公開一項仍在審查中的專利申請，名為〈Lossless Neural Compression With Hardware-Efficient Separable Tensor Transform Networks〉，申請日為 2025 年 6 月 9 日。內容是用小型人工智慧模型做無損資料壓縮：把檔案切成較小的區段，或把多個小檔案分組，再為每一段分別訓練一個輕量神經網路；模型只根據前一個位元組預測下一個位元組，壓縮時只保留預測誤差與模型權重，接收端用相同模型還原原始資料。專利文件顯示，模型壓縮後的體積約 1KB 到 40KB，任天堂傾向使用小於 20KB 的版本，模型參數量化為 2 的整數次方，以便在低功耗硬體上運算。訓練可能需要數小時到數週，但可在任天堂自家系統上完成，玩家端只需執行輕量的解碼流程。技術未來可能用於遊戲檔案、卡匣、主機與下載內容。申請並未提及特定主機型號，也沒有提供實際壓縮比、解壓縮速度或載入時間的數據，與現行壓縮工具相比的成效因此無法判斷。",
+ "dive_html": "這是專利申請而非產品，公開不代表會落地；它的設計取向很明確：把昂貴的訓練留在廠商端、玩家裝置只做極輕的解碼，對卡匣容量與儲存空間有限的掌機是合理的方向。對遊戲開發者而言，若類似技術進入工具鏈，資產打包與讀取時間的權衡會改變，但素材沒有任何實測，現階段只能當作觀察訊號。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小",
+   "url": "https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/",
+   "time": "2026-12-21T12:50:38+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

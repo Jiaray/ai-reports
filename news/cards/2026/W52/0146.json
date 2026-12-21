@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0146",
+ "title": "Web2LongTraj：從 3.17 億筆網頁紀錄挖出長視距代理訓練資料，Olmo-3-7B 八項基準平均升 4.7 至 9.9 分",
+ "line": "先找真實多步解題紀錄再擴張成 106 億 token 軌跡，不必再為每個任務搭環境",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "Web2LongTraj",
+   "長視距代理",
+   "中期訓練",
+   "Olmo-3",
+   "AnchorStretch"
+  ]
+ },
+ "summary_html": "長視距代理軌跡昂貴，因為多數流程要在手工設計的可執行環境裡合成。論文提出「語料優先」的 Web2LongTraj：從自然網頁語料中挖掘真實的多步解題紀錄，編譯成有來源依據的代理軌跡，動作與結果受來源約束、觀察經稽核符合機器輸出形式。篩過 3.17 億筆網頁紀錄後，先得到 115 萬筆稽核過的軌跡。作者再提出兩個把短軌跡擴張為長視距監督的算子：AnchorStretch 找出早期前提與依賴它的後期步驟，在其間插入主題相近的稽核片段，拉長任務內依賴距離；ArtifactStitch 沿著以共享產物與相容工作情境連結軌跡的圖，組合出多任務工作階段。從 19 億 token 的稽核資料池出發，這兩個算子產出 106 億 token 的長視距軌跡，擴增超過五倍，且不必建立新任務環境。用它對 Olmo-3-7B 與 Olmo-3-32B 做中期訓練，在工具呼叫、多步互動、長程記憶與程式基準上，相同預算下都優於基線，並保有通用能力；在 Olmo-3-7B 上，完整配方在 Instruct SFT 下八項基準平均提升 4.7 分，Think SFT 下提升 9.9 分，五項通用能力平均分別增加 0.4 與 3.3 分。",
+ "dive_html": "它的價值在把長視距代理資料的瓶頸從「寫環境」換成「找網頁裡已存在的真實解題過程」，對缺乏環境工程資源的團隊更可行。需留意：增益是在 Olmo-3 的 7B 與 32B 上量得，且軌跡是合成擴張而來，與真實長任務分布的差距、網頁來源的授權與品質稽核成本，摘要沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "url": "https://huggingface.co/papers/2612.29491",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "+20",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

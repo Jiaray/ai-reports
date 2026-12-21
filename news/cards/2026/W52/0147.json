@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0147",
+ "title": "WorldMirror 3：幾何感知稀疏注意力讓前饋 3D 重建擴到 2,000 張以上影像，600 幀比 VGGT 快 4.5 倍",
+ "line": "WorldMirror 3 在 SpatialBench 上大規模軌跡誤差比 VGGT 降 41.6%",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T08:00:00+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "WorldMirror 3",
+   "VGGT",
+   "3D 重建",
+   "稀疏注意力",
+   "SpatialBench"
+  ]
+ },
+ "summary_html": "VGGT 這類前饋重建模型在中小場景表現好，但場景變大時，全域注意力的成本隨視圖數量平方成長，精度與效率都下降。論文提出 WorldMirror 3，主張依幾何在網路各層如何浮現來分配注意力：前幾層只需交換粗略脈絡，用輕量的暫存器注意力；中間層保留全域注意力以建立跨視圖對應；較深的層則採幾何感知稀疏注意力，依中間層預測的相機與深度，把影像塊 token 抬進共享 3D 空間，只與跨視圖的局部 3D 鄰居互動，使塊對塊注意力的成本隨視圖數線性成長。這讓同樣預算下能用更高解析度影像、每個場景用更多視圖訓練，並用無標註網路影片做非對稱脈絡的自我蒸餾以增強泛化。在 SpatialBench 上，相較 VGGT，大規模軌跡誤差降低 41.6%、中規模深度 AbsRel 降低 50.4%、位姿 AUC@30° 提高 17.9%；在 600 幀下速度快 4.5 倍，並能在單張 GPU 處理 2,000 幀以上，VGGT 同條件下記憶體不足。",
+ "dive_html": "關鍵新意是「依幾何成形的階段分配注意力」，把二次方成本降成線性，讓大場景重建不再需要切塊拼接，對測繪、數位孿生與機器人建圖有直接價值。數字多來自作者的基準與對 VGGT 的比較，與其他近期大場景方法的橫向比較、在動態與極端光照情況下的穩健性，摘要沒有提供。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+   "url": "https://huggingface.co/papers/2612.30758",
+   "time": "2026-12-21T08:00:00+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "+15",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0119",
+ "title": "比利時聯邦財政部遭網攻，約 60 萬人個資被竊、其中 2.7 萬人含地址與銀行帳號",
+ "line": "比利時稅務機關稱被竊資料單獨不足以動用銀行帳戶，但可能被用來讓詐騙更可信",
+ "born_at": "2026-12-21T16:49:57+08:00",
+ "first_reported_at": "2026-12-21T16:25:17+08:00",
+ "updated_at": "2026-12-21T16:49:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "BE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "比利時聯邦財政部",
+   "比利時網路安全中心",
+   "比利時資料保護局"
+  ],
+  "keyword": [
+   "資料外洩",
+   "稅務機關",
+   "比利時"
+  ]
+ },
+ "summary_html": "比利時聯邦財政部（SPF Finance）12 月 19 日（週五）表示，近日遭遇網路攻擊，納稅人個資被竊；比利時通訊社 Belga 引述該機關說法，約 60 萬人受影響。被竊資料含姓名與郵遞區號，另有約 2.7 萬人的地址與銀行帳號一併外洩。該機關強調，被竊資料本身不能用來進入銀行帳戶，也不足以冒用身分證，但可能與其他來源的資訊結合，讓針對性詐騙更可信。財政部已通報比利時網路安全中心（CCB）、資料保護局（APD）與聯邦警察。歐洲新聞台指出，這是歐洲近期一連串網路攻擊的最新一起：10 月比利時的線上入口 MyMinfin 等多項服務曾為調查入侵而暫時下線；12 月法國財政、衛生與勞動部門也通報遭到攻擊。",
+ "dive_html": "外洩規模達 60 萬人，且包含少數帳號資料，主要風險在後續的釣魚與社交工程：攻擊者可用姓名加郵遞區號仿冒稅務機關通知。這是政府機關連續被攻擊的一環，機關稱已通報但沒有公布入侵途徑，值得觀察後續是否與先前 MyMinfin 事件相關。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "比利時聯邦財政部約 60 萬名納稅人個資，其中約 2.7 萬人另有地址與銀行帳號外洩；無 CVE，非漏洞類事件。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供技術處置；機關已通報 CCB、APD 與聯邦警察，並提醒外洩資料可能被用於針對性詐騙。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Euronews",
+   "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+   "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
+   "time": "2026-12-21T16:25:17+08:00",
+   "added_at": "2026-12-21T16:49:57+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
