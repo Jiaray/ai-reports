@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0017",
+ "title": "駭客 Revenskii 因協助俄羅斯支持的 Sector16 攻擊美國油氣設施，被判 100 個月徒刑",
+ "line": "他出資並協助商業化攻擊工控系統，同時涉及飯店訂房詐騙",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-20T23:26:44+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "犯罪與司法"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "RU",
+   "UA"
+  ],
+  "event": [
+   "訴訟判決",
+   "犯罪執法"
+  ],
+  "sector": [
+   "能源與公用事業"
+  ],
+  "org": [
+   "美國司法部",
+   "Sector16",
+   "22C"
+  ],
+  "person": [
+   "Artem Vladimirovich Revenskii"
+  ],
+  "keyword": [
+   "SCADA",
+   "ICS",
+   "國家級駭客",
+   "飯店訂房詐騙"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，網名 Digit 的 Artem Vladimirovich Revenskii 因與俄羅斯政府支持的駭客組織 Sector16 合作，入侵並破壞美國油氣設施系統，被判處 100 個月徒刑。美國司法部指出，2025 年 2 至 10 月間他與 Sector16 密切合作，該組織主要攻擊工控（ICS）與 SCADA 系統；他曾於 2025 年初結識組織首領，同意出資並協助商業化，並提出強調能造成火災、爆炸甚至人命損失的推銷話術。另在 2024 年 10 月至 2025 年 10 月間，他與 22C 駭客組織成員用竊得的憑證與付款資料做虛假飯店訂房，並散布含數萬筆訂房平台憑證的試算表。",
+ "dive_html": "案件把國家級攻擊的「出資與商業化」鏈條攤開：這類組織不只直接攻擊，也向客戶行銷破壞能力。對台灣的啟示是工控環境應與外網隔離與監控；判決本身不增加新的技術細節。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "美國與歐洲多國油氣基礎設施；Sector16 入侵 4 至 7 個 SCADA 系統，含北達科他州一處油氣設施；2025 年 10 月曾操縱烏克蘭一處天然氣設施的 SCADA 設定，目標造成至少 60 萬美元損失（實際達成程度不明）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "time": "2026-12-20T23:26:44+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

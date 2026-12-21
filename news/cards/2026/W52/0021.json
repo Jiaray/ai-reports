@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0021",
+ "title": "「Dirty Wrap」：Linux 核心 kTLS 潛伏八年的漏洞（CVE-2026-145930）有公開利用程式，可提權 root 並逃出 Docker 容器",
+ "line": "研究者在 Ubuntu 22.04 與 24.04 上不到一秒完成提權，上游修補已合併",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-20T23:34:00+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心",
+   "Docker"
+  ],
+  "person": [
+   "Juan Agustin Niccolini"
+  ],
+  "keyword": [
+   "Dirty Wrap",
+   "CVE-2026-145930",
+   "kTLS",
+   "page cache",
+   "容器逃逸"
+  ]
+ },
+ "summary_html": "PCWorld 與 Slashdot 轉述：研究者 Juan Agustin Niccolini 12 月 16 日公開名為「Dirty Wrap」的 Linux 核心漏洞並附上可用的利用程式，編號 CVE-2026-145930，Kyle Zeng 與 Eddy Tsalolikhin 也列為發現者。弱點在 Kernel TLS（kTLS）處理資料的過程：因寫入位置管理錯誤，資料寫到錯誤位置，可覆蓋 page cache 中本應唯讀的檔案內容；公開利用程式以 /bin/su 為目標，使下次執行時啟動 root shell。他稱測試中不到一秒完成提權，漏洞自 2018 年 12 月起就存在於核心；也能從標準 Docker 容器逃逸取得主機 root。修補已併入核心，提交 ID 為 80a141905909。",
+ "dive_html": "本機提權加容器逃逸，攻擊面落在共享主機、CI Runner 與多租戶容器環境；是否可被遠端直接利用，素材沒有說明（需先有本機執行權限）。已有公開利用程式與八年影響範圍，意味著要盡快確認核心更新；以 Docker 為生產環境的團隊要優先檢查宿主核心版本。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心自 2018 年 12 月起的 Kernel TLS（kTLS）元件；CVE-2026-145930；原文未提供 CVSS；已有公開可用的利用程式（已有 PoC）；一般使用者可提權 root，且可從標準 Docker 容器逃逸取得主機 root（已在 Ubuntu 22.04 與 24.04 驗證）"
+  },
+  {
+   "name": "處置",
+   "html": "上游已合併修補（提交 ID 80a141905909）；各發行版與雲端映像須確認已納入含該修補的核心版本，修補前評估限制本機使用者與容器權限"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit",
+   "url": "https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit",
+   "time": "2026-12-20T23:34:00+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "27 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "發射窗口美東時間 20 日下午 4 時開啟，另預計 2027 年 1 月首度自佛州發射",
  "born_at": "2026-12-20T16:45:49+08:00",
  "first_reported_at": "2026-12-20T12:33:48+08:00",
- "updated_at": "2026-12-20T16:45:49+08:00",
- "version": 1,
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -78,13 +78,58 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "Euronews",
+   "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+   "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+   "time": "2026-12-21T06:06:26+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "time": "2026-12-21T06:39:30+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "SpaceX postpones Starship test flight over launchpad glitch",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+   "time": "2026-12-21T05:36:57+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-21T08:48:30+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "SpaceX 12 月 20 日（美國時間）中止星艦第 16 次試飛的發射嘗試：倒數在預定升空前約 20 分鐘停止，原因是地面端推進劑系統發現洩漏（歐洲新聞台稱原定中歐時間 22 時 10 分發射）。SpaceX 在 X 上說「因地面端問題，今日不發射」；馬斯克則提到天氣存疑、船隻過於接近飛行路徑與發射台小故障等其他原因。公司網站顯示後續可能於 12 月 21 日、22 日再試；若兩天都不使用，將暫停到 1 月 4 日。此次原本要試圖在同一次飛行中接住星艦上節與 Super Heavy 助推器，成功的話將是首度同次回收兩節；上一次（第 15 次）試飛於 11 月 14 日，首度接住上節。",
+   "update": "SpaceX 因地面推進劑系統洩漏中止星艦第 16 次試飛，改在 21 日、22 日備援",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 4,
+  "outlets": 5,
+  "regions": 4,
+  "media_weight": 11,
   "community": {
    "hn": 0,
    "ptt": 0,

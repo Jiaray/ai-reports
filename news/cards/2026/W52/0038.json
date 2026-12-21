@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0038",
+ "title": "開發者分享 Cocos Creator 編輯器動畫預覽外掛 preview-anim，支援 2.4.13–2.4.15 與 3.8.0–3.8.8",
+ "line": "安裝後可在編輯器內直接預覽 AnimationClip、Spine、DragonBones 等動畫，不必反覆執行專案",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-15T18:40:06+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "person": [
+   "ougato"
+  ],
+  "keyword": [
+   "Cocos Creator",
+   "動畫預覽",
+   "Spine",
+   "DragonBones",
+   "MIT"
+  ]
+ },
+ "summary_html": "在 Cocos 中文社區，開發者 ougato 分享自己寫的編輯器外掛 cocos-plugin-preview-anim，起因是為了檢視動畫效果需要反覆執行專案。安裝後可直接在編輯器預覽動畫，不需運行專案或額外掛載腳本；支援 AnimationClip、Spine、DragonBones、序列幀動畫、ParticleSystem2D 與 Shader。相容版本為 Cocos Creator 2.4.13 至 2.4.15 與 3.8.0 至 3.8.8；安裝方式是以 git submodule 加入 2.4 的 packages/preview-anim 或 3.8 的 extensions/preview-anim，重啟編輯器生效。外掛採 MIT 授權、作者稱會長期維護但近期忙碌，問題請到 GitHub Issues 回報。討論中使用者 ZHL 先用 AI 改出支援 2.x 的版本，作者隨後把 2.4.13–2.4.15 一併支援；有人建議加入 GIF 轉序列幀預覽，作者反問專案中是否真的以 GIF 當資源，並表示序列幀圖集已能自動辨識。官方帳號沒有回覆（回覆共 12 則）。",
+ "dive_html": "對仍在維護 2.4 專案的團隊，這類外掛能縮短動畫除錯迴圈；但它是個人專案，更新頻率沒有保證，導入前先在副本專案測試版本相容性。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "分享一个 Cocos Creator 编辑器动画预览插件",
+   "url": "https://forum.cocos.org/t/topic/178427",
+   "time": "2026-12-15T18:40:06+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "1024 瀏覽 / 12 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

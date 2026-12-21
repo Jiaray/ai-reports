@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0014",
+ "title": "CSO Online 預測 2027：AI 讓挖漏洞更便宜，修補程式公布數小時內就可能被拿來攻擊",
+ "line": "預測文點出逆向修補、供應鏈、影子 IT 與分歧的 AI 法規四條風險",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-21T07:51:21+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CSO Online"
+  ],
+  "keyword": [
+   "2027 預測",
+   "修補逆向",
+   "開源供應鏈",
+   "影子 IT",
+   "vibe coding"
+  ]
+ },
+ "summary_html": "CSO Online 一篇針對 2027 年的資安預測指出，AI 讓挖掘軟體漏洞變得又便宜又容易，但多數企業對自家軟體的弱點所知甚少。作者預測四件事：攻擊者用 AI 逆向修補程式，在公布後數小時甚至之前就開始利用，原文以 10 月 PHP2Shell 弱點在修補後數小時內就出現利用程式為例；供應鏈攻擊持續，8 月有單一攻擊行動入侵 npm 上超過 400 個套件，這些套件每週合計下載約 5 億次，許多熱門套件只由一兩位無薪志工維護；員工以 vibe coding 自行開發並不慎公開的應用成為影子 IT；重大 AI 外洩促使各國 AI 法規趨於分歧甚至矛盾。作者預期到 2027 年底，多數組織得知漏洞的時間點會與攻擊者同時。這些都是預測，並非已發生的事件。",
+ "dive_html": "對開發團隊最直接的訊息是修補時窗縮短：若上線流程仍需一週測試，等於把攻擊窗口留給對方。可操作的是先把相依元件的維護狀態與影子應用盤點起來，並縮短緊急修補的上線路徑；文章屬作者判斷，時間點與幅度尚無數據佐證。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非單一事件，為作者對 2027 年的預測（嚴重度：中危，ICSDA 標為知識補充）"
+  },
+  {
+   "name": "處置",
+   "html": "用攻擊者同款 AI 工具檢測自家基礎設施、盤點開源相依元件與維護者、提供內建安全掃描的核准平台並清查員工自建應用、盤點組織內的 AI 系統與接觸資料（原文建議）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "2027 駭客比你更懂你的軟體",
+   "url": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
+   "time": "2026-12-21T07:51:21+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

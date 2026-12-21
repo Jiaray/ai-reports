@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0030",
+ "title": "研究者發現 Gemini 網頁版通知服務可不登入就收到他人聊天標題即時串流，HN 衝上 379 分",
+ "line": "Google 訂閱服務未限制擁有者範圍，出現 IDOR 式資料外洩",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-21T03:52:05+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露",
+   "調查揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Gemini",
+   "IDOR",
+   "Punctual",
+   "聊天標題",
+   "WebChannel"
+  ]
+ },
+ "summary_html": "研究者 Paul Köck 在 gemini.google.com 做常規 IDOR 檢查時發現，Gemini 長任務完成後透過 Google 內部名為 Punctual 的服務把更新推回瀏覽器，瀏覽器要求的訂閱（watch）以物件路徑前綴比對，路徑中帶有自己的使用者 ID。他把使用者 ID 過濾條件拿掉後，訂閱照樣成功，並開始收到別人的聊天更新；即使登出、沒有 cookie 或 OAuth 權杖也一樣。概念驗證只用四個 HTTP 請求：建立 Punctual 工作階段、開 WebChannel、註冊 watch、讀取串流。他確認能即時看到他人聊天的標題。文章摘要沒有交代 Google 是否已修補。",
+ "dive_html": "問題類型是授權檢查缺位而不是 AI 模型本身：以「訂閱範圍不指定」換來全域串流，任何把 AI 對話建在通用推播層的產品都有類似風險。聊天標題常含工作內容與個人資訊，企業使用者要關注 Google 的修補與通報。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "time": "2026-12-21T03:52:05+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "379 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50980867",
+   "family": "paul.koeck.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 379,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

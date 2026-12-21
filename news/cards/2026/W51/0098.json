@@ -5,8 +5,8 @@
  "line": "廠商評估漏洞整體嚴重度為重大，建議對外暴露的系統立即套用緩解措施",
  "born_at": "2026-12-14T16:46:39+08:00",
  "first_reported_at": "2026-12-14T15:48:35+08:00",
- "updated_at": "2026-12-19T08:50:32+08:00",
- "version": 2,
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -78,6 +78,18 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "CISA 點名 Mitel 十大已遭利用漏洞",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "time": "2026-12-21T07:51:21+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "cisa.gov",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -87,6 +99,14 @@
    "version": 2,
    "html": "Mitel 12 月 18 日（週四）確認有攻擊者正在利用 MiCollab 與 MiVB SVI 的八個漏洞。公開的其中五項包括：CVE-2026-146888（CVSS 9.0），音訊、網頁與視訊會議（AWV）元件的命令注入，免驗證的遠端攻擊者只要知道進行中的會議識別碼即可執行命令；CVE-2026-146868（9.9），MiCollab Client Service 的任意檔案上傳，已驗證攻擊者可上傳特製檔案並在網頁伺服器環境執行程式碼；CVE-2026-146879（6.5），AWV 內嵌服務帳號的寫死憑證，可讓免驗證攻擊者建立並排程會議；CVE-2026-146859（7.2）為需管理權限的命令注入，CVE-2026-146857（7.2）為需管理權限的 SQL 注入。其餘三項本文未能完整取得。",
    "update": "Mitel 確認 MiCollab 與 MiVB SVI 共八個漏洞已被利用，含 CVSS 9.0 的免驗證命令注入與 9.9 的任意檔案上傳",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-21T08:48:30+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "美國 CISA 12 月 18 日依已遭實際利用的證據，將 10 個漏洞列入已知遭利用漏洞（KEV）目錄。ICSDA 整理的摘要可見其中五項與 Mitel 有關：CVE-2026-146857 為 MiCollab 的 SQL 注入，CVE-2026-146859 與 CVE-2026-146888 為 MiCollab 的作業系統命令注入，CVE-2026-146868 為 MiCollab 與 MiVoice 的不受限制上傳危險類型檔案，CVE-2026-146879 為 MiCollab 使用寫死憑證；摘要在第六項之後被截斷，其餘項目是否也屬 Mitel 無法確認。原文未提供受影響版本、受害規模與攻擊者資訊（ICSDA 觀點：這類漏洞出現在對外服務上特別危險，應先確認有沒有使用 MiCollab 或 MiVoice 並對照原廠公告）。",
+   "update": "CISA 把 10 個已遭利用漏洞列入 KEV，其中至少五項是 Mitel MiCollab 或 MiVoice 的漏洞",
    "refocus": false
   }
  ],

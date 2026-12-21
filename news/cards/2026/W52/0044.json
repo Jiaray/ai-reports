@@ -1,0 +1,71 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0044",
+ "title": "ag-ui-protocol/ag-ui：連結代理與前端應用的開放事件協定，1.0 規格已凍結",
+ "line": "以雙向事件串流標準化代理與使用者介面的互動",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "org": [
+   "GitHub",
+   "CopilotKit"
+  ],
+  "keyword": [
+   "AG-UI",
+   "代理協定",
+   "事件串流",
+   "TypeScript"
+  ]
+ },
+ "summary_html": "AG-UI 是輕量、以事件為基礎的開放協定，目標是標準化 AI 代理與面向使用者的應用之間的連接。README 指出代理不適合單純請求／回應模式：它們會串流 token、在回應中途呼叫工具、更新共用狀態、等待人類介入並產生子代理，各框架做法不同。AG-UI 以一條雙向事件串流取代客製接線：代理送出型別化事件，任何用戶端都能渲染，同一個代理可驅動網頁、行動 App、終端機或 Slack。README 宣告 AG-UI 1.0 已發布，規格凍結並有 JSON Schema，TypeScript、Python 與 .NET SDK 都由它產生，0.x 與 1.0 雙向相容。快速上手有 `npx create-ag-ui-app@latest` 腳手架（前端為 CopilotKit on Next.js 或終端機），也可用約 30 行 Python 伺服器直接說協定。語言為 TypeScript，當日新增約 57 星。",
+ "dive_html": "價值在於把代理互動的「事件語彙」標準化，讓前端不必綁定特定代理框架；規格凍結加上雙向相容，降低了採用風險。實際影響取決於主流代理框架是否採用，現階段僅能從 README 看到支援方向。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "ag-ui-protocol/ag-ui - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "time": null,
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "+57 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

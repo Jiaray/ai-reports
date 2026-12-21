@@ -1,0 +1,71 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0039",
+ "title": "debpalash/VoiceStudio：完全本機執行的 ElevenLabs 開源替代品，支援 646 種語言",
+ "line": "本機語音複製、設計、配音與聽寫工具，內建 MCP 與本機 API",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "VoiceStudio",
+   "語音複製",
+   "影片配音",
+   "OmniVoice",
+   "MCP"
+  ]
+ },
+ "summary_html": "VoiceStudio 是主打「在你自己的裝置上」運行的 AI 語音工作室，功能包括語音複製（用乾淨錄音複製聲音）、語音設計（用文字描述生成聲音）、影片配音（翻譯並對齊原片時間）、浮動聽寫小工具與本機轉錄、故事與有聲書批次旁白；涵蓋 646 種語言。預設引擎為 k2-fsa/OmniVoice，也可在模型管理員挑選數十種其他引擎，並提供本機 API、MCP、可重用流程與資料夾監看。程式碼採 AGPL-3.0，個人與商業使用在條款內免費；另有付費 Pro（多機商業授權，閉源版需帳號）與尚未上線的雲端 API；README 也提醒預設 OmniVoice 權重為 CC-BY-NC（非商用），商用前要查各模型授權。語言為 Python，當日新增約 659 星。",
+ "dive_html": "創新在於把語音複製、配音、轉錄整合成可離線的工作流並提供 MCP 介面，使代理可直接呼叫；工程上以引擎抽象層和模型包降低安裝門檻，並處理 AMD ROCm 等硬體路徑。限制在授權：程式碼 AGPL 與模型權重 CC-BY-NC 分開，商業使用要逐模型確認；語音複製也涉及同意與濫用風險。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "debpalash/VoiceStudio - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "time": null,
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "+659 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

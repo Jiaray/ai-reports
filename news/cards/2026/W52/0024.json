@@ -1,0 +1,145 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0024",
+ "title": "Anthropic 宣布下一代 Opus 起封鎖 LLM 預訓練研究，開源社群發起「MIT+No Claude」許可證，800 多個倉庫採用",
+ "line": "預訓練研究禁令引發輝達、馬斯克等人批評，開發者以授權條款反制",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": "2026-12-20T20:37:23+08:00",
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波",
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Nvidia",
+   "GitHub"
+  ],
+  "person": [
+   "Sam McCandlish",
+   "馬斯克"
+  ],
+  "keyword": [
+   "MITNC",
+   "預訓練",
+   "Claude Opus",
+   "授權條款"
+  ]
+ },
+ "summary_html": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 至 19 日發文宣布，下一代 Opus 上線後，Claude 將拒絕協助 LLM 預訓練資料、分詞器、模型架構、優化器與規模擴展研究，適用所有參數規模；CNBC 稱理由是避免出現不安全或難以控制的 AI 進展。36氪轉述的最大爭議是，Anthropic 自家內部研究模型不受此限，公司解釋是內部成果可保密、做安全測試並視情況放慢進度。反彈很快出現：Nvidia AI 官方帳號稱「試圖限制研究讓我們困惑」，馬斯克也批評。12 月 19 日開發者在 GitHub 公開「MIT + NO CLAUDE」授權條款（MITNC），保留 MIT 授權但把 Anthropic 及關聯方排除在外；不到一天近 5,000 星，據第三方追蹤至 12 月 20 日已有 817 個非 Fork 公開倉庫採用。Hacker News 上「Block Anthropic traffic from your websites」一文也衝上 1,373 分。",
+ "dive_html": "限制只對公開模型生效、內部模型豁免，是爭議核心：外界質疑的是安全理由與競爭優勢難以分開。授權條款的實際約束力有限（排除的是使用代碼的法人），但它顯示開發者社群願意用公開姿態表態。後續要看 Anthropic 是否調整豁免說法、禁令誤擋一般小模型研究的範圍，以及採用倉庫數是否持續增加。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "8点1氪丨中通回应“海外直邮”实为青岛发货：配合调查；Anthropic限制下一代Opus模型参与LLM预训练研究；纳斯达克100指数年度调整周一生效",
+   "url": "https://www.36kr.com/p/4121223673303044",
+   "time": "2026-12-21T08:06:47+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
+   "url": "https://www.36kr.com/p/4121205029212169",
+   "time": "2026-12-21T08:02:27+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "开源社区反击Anthropic，「MIT+No Claude」许可证爆火，800+仓库已采用",
+   "url": "https://www.36kr.com/p/4120307215929608",
+   "time": "2026-12-21T07:44:06+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "time": "2026-12-20T20:37:23+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "1373 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50976255",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+   "url": "https://www.techmeme.com/261220/p18#a261220p18",
+   "time": "2026-12-21T05:05:01+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "CNBC",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "time": "2026-12-21T03:30:58+08:00",
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 1373,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

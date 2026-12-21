@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0042",
+ "title": "SnailSploit/Claude-Red：給 Claude Skills 系統用的攻擊性資安技能庫",
+ "line": "以 SKILL.md 形式提供從 SQL 注入到 EDR 規避的紅隊方法論",
+ "born_at": "2026-12-21T08:48:30+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-21T08:48:30+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "org": [
+   "GitHub",
+   "Anthropic"
+  ],
+  "keyword": [
+   "claude-red",
+   "SKILL.md",
+   "紅隊",
+   "漏洞研究"
+  ]
+ },
+ "summary_html": "claude-red 是為 Claude Skills 系統整理的攻擊性資安技能庫，每項技能是一份結構化的 SKILL.md，依對話觸發條件按需載入（不用的技能不占上下文）。分類包含網頁應用 16 項、無線 14 項、基礎設施與紅隊 7 項、漏洞利用開發 6 項、模糊測試 4 項，另有身分認證、Active Directory、雲端、行動、物聯網、容器與 Kubernetes、CI/CD、密碼學、提權與後滲透等。README 列出用途為授權紅隊、賞金分流、安全研究、CTF 與操作員訓練，並提供互動式安裝腳本與可選類別。語言為 Python，當日新增約 188 星。",
+ "dive_html": "值得注意的是它把攻擊方法論包成可被代理按需載入的技能，降低 AI 輔助滲透的門檻；同時也提高被濫用的風險，團隊應把它視為雙面工具。實際效果沒有基準數據。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "開源技能庫，非漏洞事件；用途限授權紅隊演練、賞金分流、CTF、研究與訓練"
+  },
+  {
+   "name": "處置",
+   "html": "安裝方式為 clone 到 ~/.claude/skills/claude-red，可只裝特定類別"
+  }
+ ],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "SnailSploit/Claude-Red - claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "time": null,
+   "added_at": "2026-12-21T08:48:30+08:00",
+   "heat_raw": "+188 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
