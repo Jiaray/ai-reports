@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0405",
+ "title": "PixiJS v8.24.0 改變事件與銷毀行為，舊寫法可能報錯",
+ "line": "父層 on<event> 屬性改為每次只觸發一次，共用 GraphicsContext 要自行管理",
+ "born_at": "2026-12-22T14:55:41+08:00",
+ "first_reported_at": "2026-12-19T04:26:09+08:00",
+ "updated_at": "2026-12-22T14:55:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "PixiJS"
+  ],
+  "keyword": [
+   "PixiJS 8.24.0",
+   "GraphicsContext",
+   "onpointertap",
+   "stopPropagation"
+  ]
+ },
+ "summary_html": "PixiJS 釋出 v8.24.0，發行說明列出兩項行為變更。第一，父層的 `onpointerdown`、`onclick`、`onpointertap` 等屬性處理器，現在每次事件只執行一次，並在子物件之後執行；過去會在前後各跑一次，造成開關被切回或計數加倍。子物件的 `stopPropagation()` 現在也能阻止父層處理器。若父層需要先執行，應改用 `pointerdowncapture` 等擷取階段監聽，並移除忽略第二次呼叫的舊補丁。第二，`destroy()` 的選項若沒有指定 `context`，包括父層使用 `destroy({ children: true })`，現在會一併銷毀 Graphics 自己建立的 GraphicsContext，修正拆除場景時每個 Graphics 漏掉一份 context 的問題；其他仍引用它的 Graphics 會在下次渲染時丟出錯誤。要共用就自行建立 GraphicsContext，或傳 `context: false` 保留舊行為；同時指定 `texture: true` 還會銷毀填色與描邊貼圖。",
+ "dive_html": "建議升級，但先搜尋 `new Graphics(x.context)` 與父層的 `on...` 屬性。最容易出事的是切換場景後才報錯，因為共用者要到下次渲染才發現 context 已銷毀。頻繁換場的 H5 遊戲能直接受惠於記憶體洩漏修正，測試重點放在按鈕穿透、彈窗與物件池重用。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "PixiJS Releases",
+   "title": "v8.24.0",
+   "url": "https://github.com/pixijs/pixijs/releases/tag/v8.24.0",
+   "time": "2026-12-19T04:26:09+08:00",
+   "added_at": "2026-12-22T14:55:41+08:00",
+   "heat_raw": "",
+   "family": "PixiJS",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0406",
+ "title": "three.js r188 棄用 LightProbe，跟進 HTML-in-Canvas 新 API",
+ "line": "新增 LOD 交叉淡化並調整實體材質反射，升級後畫面可能改變",
+ "born_at": "2026-12-22T14:55:41+08:00",
+ "first_reported_at": "2026-12-21T12:44:54+08:00",
+ "updated_at": "2026-12-22T14:55:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "three.js"
+  ],
+  "keyword": [
+   "three.js r188",
+   "LightProbe",
+   "HTMLTexture",
+   "LOD",
+   "TSL"
+  ]
+ },
+ "summary_html": "three.js 釋出 r188。需要留意的變更包括：移除渲染器與著色器對 LightProbe 的支援，並棄用相關類別；實體材質會反射環境光，HemisphereLight 的反射改用 GGX 預過濾，清漆層改採鏡面遮蔽，因此既有場景的光影可能不同；`Line` 與 `Points` 的射線檢測門檻改用世界縮放。新功能方面，`HTMLTexture` 支援 Chromium 155 以後的 HTML-in-Canvas API 變更；LOD 新增過渡，並可用 TSL 的 `lodTransition` 與 `lodDither` 做層級交叉淡化；`Info` 可追蹤資源與建立它們的呼叫，並修正壓縮、mipmap 與立方體貼圖的記憶體估算。其他修正涵蓋 BatchedMesh 複製與射線檢測、BufferGeometryLoader 還原實例資料、CapsuleGeometry 極點 UV 等。升級步驟見<a href=\"https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188\" target=\"_blank\" rel=\"noopener\">官方遷移指南</a>。",
+ "dive_html": "有使用 LightProbe 或大量實體材質的專案，不宜直接升版，先以截圖比對主要場景。改用世界縮放的射線門檻，會影響縮放過的線條與點雲點選範圍。LOD 淡化對大型 3D 網頁遊戲最有感，可減少模型切換的跳動；HTMLTexture 則仍受瀏覽器支援限制，不適合當唯一介面方案。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "three.js Releases",
+   "title": "r188",
+   "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
+   "time": "2026-12-21T12:44:54+08:00",
+   "added_at": "2026-12-22T14:55:41+08:00",
+   "heat_raw": "",
+   "family": "three.js",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
