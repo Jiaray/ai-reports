@@ -1,0 +1,110 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0508",
+ "title": "Cocos 論壇：Cocos 4 在無圖形介面的雲端環境打包網頁版失敗",
+ "line": "另有 3.8.8 動畫時間軸異常、動畫事件無法輸入中文等回報",
+ "born_at": "2026-12-22T20:52:07+08:00",
+ "first_reported_at": "2026-12-16T14:17:36+08:00",
+ "updated_at": "2026-12-22T20:52:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos 4",
+   "Cocos Creator 3.8.8",
+   "CLI",
+   "OpenGL",
+   "動畫編輯器"
+  ]
+ },
+ "summary_html": "Cocos 論壇近日有幾則工具問題回報，已看到的回覆裡沒有官方回應：- Cocos 4：用戶 347926431 在 Codex 雲端電腦打包網頁版失敗，轉貼的說明稱，CLI 初始化圖形環境時遇到 OpenGL 錯誤，建置流程可能仍依賴圖形環境。他希望支援 Linux 無圖形介面建置；其他人建議讓 GPT 修，或改用 PixiJS、Godot，沒有人提出可行解法。- Cocos Creator 3.8.8：gklovewq2017 從 2.4.7 升級後，發現拖動動畫游標會多出關鍵影格、同時移動多個關鍵影格時部分沒跟上，也找不到在場景視窗直接調整移動軌跡的功能。wang_jia_fa 補充，相鄰關鍵影格會因計算誤差被合併。- 另有兩則未寫明版本的標題，分別指動畫事件無法輸入中文、儲存預製體時出現大量小數位。",
+ "dive_html": "想把 Cocos 4 放進 CI 或雲端代理自動打包的團隊，應先在目標環境實測，暫時保留有圖形環境的建置機較穩。從 2.4 升到 3.8 的專案，動畫是需要優先驗收的部分，移動大量關鍵影格前先備份 .anim 檔，存檔後用版本差異檢查是否多出或合併影格。這些是個別用戶的回報，OpenGL 的原因也只是推測，還不能當成確認的引擎錯誤。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "3.8.8的Animaion疑問",
+   "url": "https://forum.cocos.org/t/topic/178439",
+   "time": "2026-12-16T14:17:36+08:00",
+   "added_at": "2026-12-22T20:52:07+08:00",
+   "heat_raw": "355 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Cocos 中文社區",
+   "title": "cocos保存预制体时老是有一堆小数位",
+   "url": "https://forum.cocos.org/t/topic/178479",
+   "time": "2026-12-22T10:00:08+08:00",
+   "added_at": "2026-12-22T20:52:07+08:00",
+   "heat_raw": "299 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Cocos 中文社區",
+   "title": "动画事件无法输入中文",
+   "url": "https://forum.cocos.org/t/topic/178470",
+   "time": "2026-12-19T13:03:25+08:00",
+   "added_at": "2026-12-22T20:52:07+08:00",
+   "heat_raw": "279 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Cocos 中文社區",
+   "title": "cocos 4 在codex 云电脑打包web 失败 该怎么解 还是坐等更新了",
+   "url": "https://forum.cocos.org/t/topic/178485",
+   "time": "2026-12-22T12:58:17+08:00",
+   "added_at": "2026-12-22T20:52:07+08:00",
+   "heat_raw": "243 瀏覽 / 4 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
