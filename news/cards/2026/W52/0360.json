@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0360",
+ "title": "開發者撰文：DeepSeek 低價恐是 Anthropic 推動管制的動機",
+ "line": "作者估 DeepSeek V4.1 Flash 每次請求比 Sonnet 5.5 便宜 33 至 56 倍，HN 獲 403 分",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T10:18:16+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "DeepSeek"
+  ],
+  "keyword": [
+   "推論成本",
+   "開放權重"
+  ]
+ },
+ "summary_html": "（評論）一名追蹤 AI 推論成本的開發者 12 月 20 日在部落格撰文，主張 DeepSeek 開放模型的低價可能傷及 Anthropic 的競爭力，促使後者遊說讓「前沿」業者控制市場。作者認為 DeepSeek V4.1 Flash 1214 的能力約與 Claude Sonnet 5.5 相當，足以應付一般編碼。以 API 牌價估算，Sonnet 5.5 每次請求約 0.0331 美元，七家供應商提供的 DeepSeek 模型約 0.0006 至 0.001 美元，便宜 33.7 至 56.5 倍；若用訂閱方案比較，差距縮小到約 3.5 倍。作者並指 OpenRouter 用量前五名中有三款是 DeepSeek 模型。文章在 Hacker News 獲 403 分。",
+ "dive_html": "價差的估算有參考價值，但「能力相當」是作者自己的判斷，也沒有計入完成同一任務所需的 token 與重試次數。從低價推到遊說動機則是推測，文中沒有內部文件或證人支持。這篇能引起共鳴，反映的是開發者對限制研究用途的不滿，已經從安全爭論延伸到商業動機。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "time": "2026-12-22T10:18:16+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "403 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51000839",
+   "family": "mutable.cc",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 403,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

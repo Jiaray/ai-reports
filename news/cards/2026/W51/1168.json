@@ -5,8 +5,8 @@
  "line": "內政部長 Burke 警告未來數月攻擊將增加，另有報導指 AI 自主攻擊讓資安公司人力吃緊",
  "born_at": "2026-12-20T08:49:04+08:00",
  "first_reported_at": "2026-12-20T01:00:41+08:00",
- "updated_at": "2026-12-22T08:52:44+08:00",
- "version": 2,
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -31,10 +31,15 @@
   "event": [
    "資安事件"
   ],
+  "sector": [
+   "零售與消費"
+  ],
   "org": [
    "澳洲內政部",
    "Kmart",
-   "Aldi"
+   "Aldi",
+   "澳洲通訊局",
+   "澳洲國民銀行"
   ],
   "person": [
    "Tony Burke"
@@ -237,6 +242,90 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "澳洲連遭駭客攻擊　情報官員稱境外犯罪分子所為",
+   "url": "https://www.cna.com.tw/news/aopl/202612220108.aspx",
+   "time": "2026-12-22T13:22:30+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Australia says hacks carried out by ‘opportunistic’ criminals",
+   "url": "https://www.straitstimes.com/asia/australianz/australia-says-hacks-carried-out-by-opportunistic-criminals",
+   "time": "2026-12-22T09:37:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
+   "time": "2026-12-22T12:15:33+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "France 24",
+   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+   "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+   "time": "2026-12-22T11:29:42+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
+   "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-12-22T12:51:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "url": "https://www.straitstimes.com/asia/australias-albanese-vows-to-protect-supply-chains-amid-wave-of-cyberattacks",
+   "time": "2026-12-22T09:57:30+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Bloomberg Markets",
+   "title": "Albanese Faces Mounting Cybersecurity Concerns in Australia",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-22/australia-ahead-12-22-2026-video",
+   "time": "2026-12-22T13:19:21+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "Bloomberg",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
   }
  ],
  "log": [
@@ -247,12 +336,21 @@
    "html": "彭博報導，兼任內政部長的網路安全部長 Tony Burke 12 月 22 日接受澳洲廣播公司訪問時警告，犯罪集團正大量竊取資料，未來幾個月會用這些資料發動詐騙潮，個人與企業都會成為目標；民眾接到的電話可能是犯罪者或 AI 機器人，冒充他人誘騙受害者上傳具破壞性的檔案，「這波網攻正在為下一波攻擊鋪路」。總理 Albanese 同日上午召集各州與領地領袖召開國家內閣會議，討論近期網攻與全國因應。《海峽時報》報導，12 月已有逾 90 個澳洲組織遭網路事件波及，政府警告可能出現第二波攻擊。",
    "update": "澳洲 12 月逾 90 個組織遭網攻，部長 Burke 警告恐迎 AI 詐騙潮，總理召開國家內閣會議",
    "refocus": false
+  },
+  {
+   "at": "2026-12-22T14:49:29+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "澳洲通訊局（ASD）局長布萊德夏（Abigail Bradshaw）12 月 22 日在向政府高層簡報後表示，這波攻擊的幕後是散布海外、資源充裕的網路犯罪分子，目的是竊取可牟利的敏感資訊，有資訊顯示與犯罪集團有關，而非國家級行為者；她認為對方是見機行事，不是針對澳洲的蓄意戰略。連鎖超市 Woolworths 受創最重，自動化配送系統嚴重受阻，連帶影響農民與供應商，部分貨架缺貨，線上購物要到 2027 年某個時間才會恢復；總理 Albanese 說門市照常營業，供貨正趨於穩定。布萊德夏強調銀行沒有被駭，先前讓澳洲國民銀行網路服務中斷數小時的是阻斷服務攻擊，沒有資料外洩。她並說，澳洲正與美方及頂尖 AI 公司合作，協助數千家機構使用先進 AI 模型保護網路。",
+   "update": "澳洲情報首長稱網攻潮出自境外犯罪集團、非國家級駭客，Woolworths 網購停到 2027 年",
+   "refocus": false,
+   "dive_html": "官方定調為牟利犯罪，代表多數機構面對的是「誰的門沒關好就打誰」，降低對外暴露面與外洩憑證，比猜測地緣動機更有效。Woolworths 的例子則顯示，物流自動化一旦停擺，復原時間可能以月計，營運備援要把倉儲與配送系統算進去。"
   }
  ],
  "heat": {
-  "outlets": 11,
+  "outlets": 13,
   "regions": 7,
-  "media_weight": 21,
+  "media_weight": 26,
   "community": {
    "hn": 0,
    "ptt": 0,

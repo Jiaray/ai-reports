@@ -5,15 +5,17 @@
  "line": "輝達 9 月宣布以約 129.3 億美元收購，歐洲 10 個組織聯名要求深入調查",
  "born_at": "2026-12-18T08:53:08+08:00",
  "first_reported_at": "2026-12-18T07:51:33+08:00",
- "updated_at": "2026-12-18T08:53:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
  "online_only": false,
  "tags": {
   "topic": [
-   "企業經營"
+   "企業經營",
+   "AI",
+   "政治"
   ],
   "taiwan": "間接",
   "region": [
@@ -42,7 +44,9 @@
    "美國司法部"
   ],
   "person": [
-   "Justin Boitano"
+   "Justin Boitano",
+   "舒默",
+   "華倫"
   ],
   "keyword": [
    "Hugging Face",
@@ -90,13 +94,59 @@
    "kind": "media",
    "region": "北美",
    "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "輝達 130 億美元併購 Hugging Face 添變數，美重量級參議員籲司法部出手阻擋",
+   "url": "https://technews.tw/2026/12/22/nvidia-hugging-face-acquisition-blocked-us-senators/",
+   "time": "2026-12-22T13:30:25+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "輝達收購Hugging Face案　華倫籲嚴審以利公平競爭",
+   "url": "https://www.cna.com.tw/news/afe/202612220080.aspx",
+   "time": "2026-12-22T11:54:29+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "AI Policy, Antitrust & Industry Governance: NVIDIA’s $13B Hugging Face acquisition",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/#item-42",
+   "time": "2026-12-22T11:18:21+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T14:49:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "美國四名民主黨參議員 12 月 21 日致函司法部反壟斷部門，要求嚴審輝達收購 Hugging Face，若認定違反反壟斷法就應阻擋。聯署者是即將出任參院多數黨領袖的舒默、將接任銀行委員會主席的華倫、將接掌商務委員會的坎特威爾，以及司法委員會成員謝安達。信中警告，輝達除了底層晶片優勢，還可能進一步控制「模型分發層」，偏袒自家軟硬體，並提高改用其他方案的成本；審查不能只看市場上是否仍有替代品。Hugging Face 執行長 Clement Delangue 在 X 反駁，稱輝達已在提交美國證管會的文件中承諾維持平台中立開放，交易也已歷經近四個月嚴格審查。交易預計 2027 年上半年完成。",
+   "update": "舒默、華倫等四名參議員促司法部嚴審輝達併 Hugging Face，違法就應阻擋",
+   "refocus": false,
+   "dive_html": "四人下個月起將掌握參院議程與關鍵委員會，這封信的分量不只是表態，之後可能轉為聽證與調閱資料。爭點也從「平台會不會關門」移到「預設路徑會不會偏袒」，中立承諾若沒有可查核的條件，較難消除疑慮。"
+  }
+ ],
  "heat": {
-  "outlets": 3,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 5,
+  "regions": 3,
+  "media_weight": 9,
   "community": {
    "hn": 0,
    "ptt": 0,

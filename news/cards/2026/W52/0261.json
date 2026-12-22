@@ -5,8 +5,8 @@
  "line": "合作夥伴 Nomios UK 也觀察到被竊憑證遭使用",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-22T02:53:31+08:00",
- "updated_at": "2026-12-22T08:52:44+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -40,7 +40,9 @@
    "Ivanti ITSM",
    "供應鏈攻擊",
    "憑證外洩",
-   "Microsoft 365"
+   "Microsoft 365",
+   "Storm-3429",
+   "ARTEX"
   ]
  },
  "summary_html": "The Hacker News 報導，Ivanti 在客戶公告中表示，攻擊者存取了一個存放客戶與平台共享憑證的資料庫，公司因此暫停雲端代管的 IT 服務管理（ITSM）服務。被竊憑證已被用於有限數量的客戶環境，合作夥伴、資安公司 Nomios UK 也觀察到相關憑證遭使用，報導標題指出攻擊者藉此存取 Microsoft 365。報導沒有說明攻擊者如何進入資料庫、是否涉及特定漏洞或 CVE，也沒有交代受害客戶數量、產業與損失規模。",
@@ -67,9 +69,31 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "time": "2026-12-22T10:28:11+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T14:49:29+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Microsoft 12 月 21 日表示，自 12 月 19 日起有一波疑似 AI 輔助的攻擊，鎖定 Ivanti 在客戶 Entra ID 租用戶中建立的服務主體與應用程式整合，編號 Storm-3429；攻擊者利用應用程式憑證存取 Microsoft Graph，進行偵察、搜尋信箱並建立持續存取。Ivanti 說，事件涉及來自香港、中國與新加坡的可疑登入，已另外停用 VPN、BIDS 與匿名使用者服務；公司認同攻擊由包括 ARTEX 在內的 AI 工具自動化執行，目前沒有零時差漏洞的證據，已知資料可能受影響的客戶為少數，並已聯繫。Ivanti 建議客戶立即輪替存放在平台的憑證，範圍包括 Exchange、Gmail、Microsoft Graph、Teams、SMTP、ADFS／SAML、LDAP／Active Directory、Entra ID、Azure DevOps／Jira、GitHub、SAP 與 Salesforce 等整合。",
+   "update": "Microsoft 指 Ivanti 憑證遭 AI 輔助攻擊濫用，用戶須立即輪替 Entra ID、GitHub 等憑證",
+   "refocus": false,
+   "dive_html": "用過 Ivanti 雲端 ITSM 的團隊，應先撤銷 Entra ID 應用程式密鑰，再查 Microsoft Graph 登入與信箱搜尋紀錄，最後處理 Jira、GitHub 等整合權杖。服務主體登入不經過使用者的多因素驗證，只重設員工密碼擋不住這條路。"
+  }
+ ],
  "heat": {
   "outlets": 1,
   "regions": 1,

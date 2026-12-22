@@ -1,0 +1,64 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0376",
+ "title": "Waifu2D：一張插畫自動做成可互動的 2D 角色",
+ "line": "代理系統負責拆圖層、補遮蔽部位與綁骨，支援即時臉部捕捉",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Waifu2D",
+   "2D 角色動畫",
+   "VTuber",
+   "綁骨"
+  ]
+ },
+ "summary_html": "VTuber、視覺小說與 2D 遊戲的角色動畫，通常要由美術把圖拆成圖層，再逐一設定變形。圖生影片模型雖能省下這些工，卻只能輸出固定片段，無法回應輸入。Waifu2D 以代理系統把單張插畫轉成可執行、可互動的 2D 角色，生成影片只當作動作參考。素材準備階段由視覺語言模型與影像模型代理製作並修補分層貼圖、骨架與物理參數，直到檢查通過，或重複失敗達到上限；之後即時算圖與模擬。角色除了跟隨影片動作，也能回應影片以外的互動，包括臉部捕捉。作者稱，與先前的拆解方法及沒有這套流程的代理相比，它更能保留細線、補全被遮住的表面並自然移動。",
+ "dive_html": "關鍵是輸出「可編輯的綁定角色」而非影片，這才符合遊戲引擎與直播需要。對小型 2D 遊戲團隊，它可能先用在原型或次要角色。摘要沒有提供處理時間、失敗率與量化分數，也沒說能否匯出到 Spine 或 Live2D 等常用格式，導入前要先確認。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Waifu2D: We Animate Illustrations For You",
+   "url": "https://huggingface.co/papers/2612.20310",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

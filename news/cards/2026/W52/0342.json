@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0342",
+ "title": "行銷平台 ClickDimensions 下線，應用程式密鑰遭濫用波及 18 個租用戶",
+ "line": "業者要求客戶移除 Entra ID 用戶端密鑰，Huntress 見攻擊者取得 Graph 權杖",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T10:26:28+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ClickDimensions",
+   "Huntress",
+   "Microsoft"
+  ],
+  "keyword": [
+   "Entra ID",
+   "服務主體",
+   "Microsoft Graph"
+  ]
+ },
+ "summary_html": "行銷自動化平台 Click（前身 ClickDimensions）因客戶的應用程式密鑰遭「未經授權濫用」，已預防性將平台下線並調查。資安公司 Huntress 說，在其監控的 18 個 Microsoft 365 或 Google Workspace 租用戶都發現這種行為：攻擊者拿到密鑰後，能以應用程式的服務主體身分向 Microsoft Entra ID 驗證，取得該應用程式獲授的所有權限。受影響環境中，密鑰被用來取得 Dataverse、Azure Resource Manager 與 Microsoft Graph 的權杖；其中一個租用戶，攻擊者還接管只靠密碼保護的應用程式擁有者帳號，在三個應用程式新增六組密鑰。Huntress 已替偵測到活動的客戶撤銷密鑰。報導沒有說明密鑰如何外洩。",
+ "dive_html": "這與近期的 Ivanti 事件是同一種弱點：第三方平台集中保管客戶密鑰，一處失守就波及所有租用戶。即使沒有用 Click，也該盤點 Entra ID 裡有哪些外部應用程式持有長效密鑰與過大權限。先撤銷密鑰，再查擁有者帳號是否被加了新密鑰，順序不能反。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 ClickDimensions（現名 Click）行銷自動化平台的企業；Huntress 在監控的 18 個 Microsoft 365 或 Google Workspace 租用戶發現濫用，總受害數未公布。"
+  },
+  {
+   "name": "處置",
+   "html": "線上版客戶移除 Microsoft Entra ID 中 Click 應用程式的用戶端密鑰，在另行通知前不要建立或輸入新密鑰；地端版客戶更換相關服務帳號密碼。並檢查應用程式登入活動、權限與新增密鑰，保護應用程式擁有者帳號。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "time": "2026-12-22T10:26:28+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

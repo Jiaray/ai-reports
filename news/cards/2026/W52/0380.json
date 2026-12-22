@@ -1,0 +1,64 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0380",
+ "title": "RHE：先寫「行為規準」再改代理框架，經驗可跨環境轉移",
+ "line": "在 SWE-bench Verified 找到的規準，搬到 AppWorld 仍然有效",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "RHE",
+   "代理框架",
+   "自我演化",
+   "SWE-bench Verified"
+  ]
+ },
+ "summary_html": "AI 代理越來越依賴模型之外的執行框架，來管理上下文、工具與策略。這篇論文指出，現有自動改良框架的方法直接從執行紀錄改程式，缺少一層說明「代理應該怎麼做」的規格。作者提出規準引導的框架演化（RHE），把執行證據先轉成行為規準，寫明期望行為、適用情境與界線，再用提示詞、記憶、工具或中介層等不同方式落實；分層經驗記憶則保存證據、規準與過往做法的來源關係。研究在 SWE-bench Verified 與 AppWorld、三個基礎模型上測試，表現都優於現有的框架演化與經驗式自我改進方法；在前者找到的規準，也能有效轉移到後者。",
+ "dive_html": "把「要做到什麼」和「怎麼實作」分開，是軟體工程熟悉的規格概念，好處是換模型或框架時規準仍可保留。這對維護代理規則檔的團隊很實用：記錄行為與適用條件，比堆疊針對個案的指令更耐用。摘要沒有列出改善幅度與演化成本，效益要看全文。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.33053",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

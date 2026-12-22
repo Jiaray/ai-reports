@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0379",
+ "title": "論文整理擴散模型強化學習訣竅，附 MiniMax-H3 訓練配方",
+ "line": "DiffusionART-Flash 減少訓練時間步，在不犧牲品質下提高效率",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "MiniMax"
+  ],
+  "keyword": [
+   "擴散模型",
+   "強化學習",
+   "DiffusionART-Flash",
+   "Flow-GRPO-Fast"
+  ]
+ },
+ "summary_html": "用強化學習提升圖像與影片生成，常遇到訓練效率低、對超參數敏感與突然失穩的問題。這篇論文先回顧現有做法，再以連續時間與空間中的策略最佳化，統一解釋反向過程、正向過程與混合式三大路線，從一系列反直覺的實驗觀察，歸納各路線的機制、限制與取捨。據此，作者把 Flow-GRPO-Fast 形式化，並提出 DiffusionART-Flash，說明只在少得多的時間步上訓練，也能提高效率且不犧牲生成品質。論文另整理演算法設計、超參數調整與大規模後訓練的實務建議，包括 MiniMax-H3 的訓練配方。",
+ "dive_html": "對多數團隊，統一框架與失敗原因的整理，可能比單一新演算法更有用，因為能少走試錯的路。公開商用等級模型的配方也不常見。限制是摘要沒有給出加速倍數或品質分數，配方在較小算力下是否同樣穩定仍不清楚。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.26994",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

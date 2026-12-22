@@ -1,0 +1,62 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0377",
+ "title": "Embodied Studio 用 AI 自動出題，最強機器人代理成功率 55%",
+ "line": "產出的 RoboCha-40 含多機協作任務，協作成功率只有 30%",
+ "born_at": "2026-12-22T14:49:29+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T14:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Embodied Studio",
+   "RoboCha-40",
+   "機器人代理"
+  ]
+ },
+ "summary_html": "前沿多模態模型操控機器人的能力進步很快，固定考題容易被做滿。Embodied Studio 是由代理驅動的平台，能把文字、圖片與評分規則寫成的任務描述，轉成可執行的模擬任務：代理實作場景、物理與計分程式，再依獨立評論者的意見修正，之後還能改成更難的版本。團隊用它建立 RoboCha-40，共 40 項任務、三種難度，除推理與精準度外，也測動態操作與異質多機器人協作。評測五個模型家族的 10 種設定，最強者整體成功率只有 55.0%，協作任務為 30.0%。",
+ "dive_html": "重點不在這 40 題，而是出題流程可以跟著模型一起變難，延緩基準飽和。協作任務明顯落後，顯示模型在分工與時序上仍弱。限制是全部在模擬環境進行，出題與受測的又都是同類模型，可能共享盲點。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+   "url": "https://huggingface.co/papers/2612.33569",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T14:49:29+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
