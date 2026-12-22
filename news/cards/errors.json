@@ -2737,11 +2737,13 @@
     "2026-W51-0353"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.40；同事件串：AI 晶片出口管制；相同的機構人物：盧特尼克、美國商務部）",
    "proposed": {},
    "found_at": "2026-12-22T14:49:29+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-22T14:57:01+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是眾議員致函要求限制，後開的卡是商務部已把規則草案送白宮審查，屬新發展，不是同一件事"
   },
   {
    "id": "E171",
@@ -2750,13 +2752,15 @@
     "2026-W51-1087"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.06）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-22T14:55:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-22T14:57:01+08:00",
+   "resolved_by": "model",
+   "resolution": "兩則都在報導 PJM 警告 2027 年夏季可能輪流停電，補充的是缺口與容量成本數字，屬同一件事"
   },
   {
    "id": "E172",
@@ -2765,13 +2769,15 @@
     "2026-W52-0139"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-22T14:55:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-22T14:57:01+08:00",
+   "resolved_by": "model",
+   "resolution": "兩則都是貝魯特港爆炸案同一波逮捕令，中英文標題不同造成相似度低，屬同一件事"
   }
  ]
 }
