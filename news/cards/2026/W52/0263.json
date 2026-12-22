@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0263",
+ "title": "研究員串接 RCS 附件漏洞，在 Google Messages 達成零點擊程式碼執行",
+ "line": "收到 RCS 訊息不必點開即可觸發，Google 已在新版本打斷攻擊鏈",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T02:09:44+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "電信"
+  ],
+  "org": [
+   "Google"
+  ],
+  "person": [
+   "Gabriele Digregorio"
+  ],
+  "keyword": [
+   "Google Messages",
+   "RCS",
+   "零點擊",
+   "Android"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，資安研究員 Gabriele Digregorio 展示，Android 手機上的 Google Messages 可能被人透過 RCS 訊息，在機主完全不需點擊或開啟任何內容的情況下，在 App 內執行程式碼。攻擊鏈的起點是 App 儲存收到的 RCS 附件的方式有錯誤，再串接其他多個弱點。Google 已在較新版本調整 Google Messages，使這條攻擊鏈無法完整成立。報導沒有提供 CVE 編號、受影響版本範圍、各弱點細節，也沒有說明是否已遭實際利用。",
+ "dive_html": "零點擊讓「不亂點連結」的防護習慣失效，訊息類 App 天生要處理陌生人送來的資料，向來是高風險入口。目前只確認能在 App 內執行程式碼，沒提到能接管整支手機，也無實際攻擊報告；團隊若有管理員工 Android 裝置，可用 MDM 確認 Google Messages 版本已更新。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Android 上以 Google Messages 收發 RCS 訊息的使用者；可在 App 內執行程式碼；CVE 原文未提供；嚴重度原文未提供；利用狀態：已有 PoC（研究員展示）；受影響版本原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "Google 已在較新版本調整 Google Messages 打斷攻擊鏈，請從 Google Play 更新至最新版並開啟自動更新；確切修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "time": "2026-12-22T02:09:44+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

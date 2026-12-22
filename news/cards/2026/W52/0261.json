@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0261",
+ "title": "Ivanti 雲端 ITSM 存放客戶憑證的資料庫遭存取，服務暫停、被竊憑證已用於入侵 Microsoft 365",
+ "line": "合作夥伴 Nomios UK 也觀察到被竊憑證遭使用",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T02:53:31+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ivanti",
+   "Nomios UK",
+   "Microsoft"
+  ],
+  "keyword": [
+   "Ivanti ITSM",
+   "供應鏈攻擊",
+   "憑證外洩",
+   "Microsoft 365"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，Ivanti 在客戶公告中表示，攻擊者存取了一個存放客戶與平台共享憑證的資料庫，公司因此暫停雲端代管的 IT 服務管理（ITSM）服務。被竊憑證已被用於有限數量的客戶環境，合作夥伴、資安公司 Nomios UK 也觀察到相關憑證遭使用，報導標題指出攻擊者藉此存取 Microsoft 365。報導沒有說明攻擊者如何進入資料庫、是否涉及特定漏洞或 CVE，也沒有交代受害客戶數量、產業與損失規模。",
+ "dive_html": "ITSM 為了串接各種系統，往往保存大量通往客戶環境的憑證，是「打一家、拿全部鑰匙」的高價值目標。用過 Ivanti 雲端 ITSM 的團隊，除了改密碼，最容易漏掉的是服務帳號、API 金鑰與 OAuth 權杖；也應藉機檢視其他第三方整合交出了多少權限、能否快速撤銷。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Ivanti 雲端代管 IT 服務管理（ITSM）的客戶；攻擊者存取客戶與平台共享憑證的資料庫，被竊憑證已用於少數客戶環境並存取 Microsoft 365；受害客戶數未公布"
+  },
+  {
+   "name": "處置",
+   "html": "Ivanti 已暫停雲端 ITSM；原文未提供官方復原時程。使用者應把曾提供給該平台的帳號、密碼、權杖與 API 金鑰都視為外洩並立即輪替，檢查 Microsoft 365 登入與稽核紀錄"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "time": "2026-12-22T02:53:31+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

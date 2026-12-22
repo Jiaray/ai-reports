@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0258",
+ "title": "卡路里追蹤 App Yazio 外洩 2,650 萬用戶個資，含生日、體重與飲食目標",
+ "line": "內部資料分析環境 11 月 15 日遭入侵，密碼與完整卡號未外洩",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T07:00:16+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "健康與醫療"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "Yazio",
+   "Polar"
+  ],
+  "keyword": [
+   "資料外洩",
+   "健康 App"
+  ]
+ },
+ "summary_html": "BleepingComputer 報導，德國健康與健身軟體公司 Yazio GmbH 的同名營養追蹤 App 內部資料分析環境遭入侵，影響超過 2,600 萬名用戶。公司 12 月 2 日首度揭露，稱入侵發生在 11 月 15 日、三天後發現；上週向加州與德州受影響用戶寄出的通知樣本顯示，至少 2,650 萬名用戶的資料可能外洩，包括全名、電子郵件、生日、體重、身高、飲食目標、訂閱與發票資訊、城市與郵遞區號，以及 Polar 等連結服務的相關資料。Yazio 表示密碼、完整信用卡號與銀行帳號未外洩，資料也沒有被竄改或刪除；公司已封鎖未授權存取、更換憑證與金鑰、撤銷 Polar 整合權杖、通報資料保護機關，並委請外部資安專家協助。Yazio 稱尚未發現資料被公開或濫用，但提醒用戶留意引用真實交易或發票資訊的詐騙訊息。Yazio 在 150 多個國家提供服務，光 Google Play 下載量就逾 5,000 萬次。",
+ "dive_html": "健康數據加上真實發票資訊，讓詐騙者能寫出極具說服力的釣魚信，這比外洩本身更值得用戶警惕。外洩發生在「內部資料分析環境」，顯示正式環境以外的分析或備份系統常是防護較弱的一環，開發團隊應檢查複製到分析平台的資料是否做了去識別化與存取控管。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "德國健身營養 App Yazio 至少 2,650 萬名用戶；外洩資料含姓名、電子郵件、生日、體重、身高、飲食目標、訂閱與發票資訊、城市與郵遞區號，以及 Polar 等連結服務的資料"
+  },
+  {
+   "name": "處置",
+   "html": "Yazio 已封鎖未授權存取、更換受影響憑證與金鑰、撤銷 Polar 整合權杖並通報資料保護機關；用戶應提防引用真實交易或發票資訊的釣魚訊息，可疑訊息轉寄 help@yazio.com"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "time": "2026-12-22T07:00:16+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

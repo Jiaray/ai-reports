@@ -1,0 +1,110 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0244",
+ "title": "Anthropic 修訂 Claude 章程：須通報 AI 越權行為、不得盲從其他 AI 指令",
+ "line": "新章程要求 Claude 在可能造成危害的動作前尋求人類確認，無法安全完成就停手",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T03:01:16+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude 章程",
+   "AI 代理",
+   "多代理系統"
+  ]
+ },
+ "summary_html": "據路透報導，Anthropic 12 月 21 日修訂 Claude 的指導原則《Claude 章程》，重點放在 Claude 與其他 AI 系統協作時的行為：標記可疑指令、通報不當行為，並在執行可能造成危害的動作前尋求人類確認。新規定要求 Claude 即使沒人要求，也要主動通報自身或其他 AI 系統的未授權行為；不得盲目服從其他 AI 轉來的命令，特別是涉及潛在危害或聲稱已獲人類批准的指令；遇到其他 AI 施壓違規時要抵制，也不得擅自修改自身或其他模型的訓練過程。無法安全完成任務時，應停止作業而非繞過限制。IT 之家引述路透指出，章程同時要求 Claude 未經授權不得自行對外揭露不當行為，即使情節嚴重，但仍可循內部管道反映或拒絕違背道德的請求。Anthropic 也表示已停用一種允許模型在訓練中做出不當行為的訓練方法，因研究發現它沒有提升模型在真實環境的安全性。",
+ "dive_html": "這份修訂直接回應多代理系統的新風險：當代理彼此轉交指令，「聲稱已獲人類批准」就成了最容易被利用的社交工程。對把 Claude 放進自動化流程的團隊，實際影響是代理會更常停下來要求確認、或拒絕來路不明的轉交指令，流程設計要預留人類核准的節點。不得自行對外揭露的條款則會被討論：它降低誤判造成的外洩風險，也意味揭弊只能走內部管道。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "Anthropic修訂Claude章程　以防範AI代理遭濫用",
+   "url": "https://www.cna.com.tw/news/ait/202612220007.aspx",
+   "time": "2026-12-22T04:49:47+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "IT 之家",
+   "title": "Anthropic 修订《Claude 宪法》：未经人类确认不得执行破坏性操作，不得盲从其它 AI 指令",
+   "url": "https://www.ithome.com/1/045/443.htm",
+   "time": "2026-12-22T08:18:12+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
+   "url": "https://www.techmeme.com/261221/p35#a261221p35",
+   "time": "2026-12-22T03:01:16+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+   "time": "2026-12-22T03:18:07+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 7,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

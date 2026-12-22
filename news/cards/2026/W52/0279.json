@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0279",
+ "title": "訴訟指 Meta 經 Anna's Archive 種子分享約 82 TiB 盜版書，動用約 2,000 台 AWS 伺服器",
+ "line": "出版商與作者主張 Meta 不只下載訓練資料，還協助散布盜版",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T06:00:36+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "犯罪與司法"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "訴訟判決"
+  ],
+  "sector": [
+   "網路平台",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Meta",
+   "Anna's Archive",
+   "AWS"
+  ],
+  "keyword": [
+   "Llama",
+   "著作權",
+   "BitTorrent",
+   "盜版"
+  ]
+ },
+ "summary_html": "Tom&#x27;s Hardware 報導，出版商與作者對 Meta 的新訴訟指控，Meta 從影子圖書館 Anna&#x27;s Archive 下載約 333 TiB 書籍資料的同時，把下載用的 BitTorrent 用戶端設定為一併做種，經約 2,000 台 AWS 伺服器上傳了約 82 TiB；標題稱這段做種持續 21 個月，原告稱是已知最大規模的盜版行動之一。報導指出，法院先前已認定 Meta 把大量受著作權保護的文字餵給 Llama 訓練屬合法，但這次爭點轉向透過點對點網路散布資料。Anna&#x27;s Archive 已因難以承受的法律問題關閉整個專案，報導稱關站與這起訴訟提出在同一天；文中另引述說法稱，Anna&#x27;s Archive 曾以每家 20 萬美元的價格向 AI 公司出售其書庫的存取權。Meta 的回應報導沒有交代。HN 討論獲 111 分。",
+ "dive_html": "「訓練合理使用」與「散布盜版」是兩件事，前者的有利判決保護不了後者；若做種屬實，Meta 面臨的是更傳統、更好舉證的著作權侵權。這對其他 AI 公司也是警訊：取得資料的方式本身就可能成為責任來源。目前數字都來自原告主張，需等法院程序驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "time": "2026-12-22T06:00:36+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "111 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50998128",
+   "family": "Tom's Hardware",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 111,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

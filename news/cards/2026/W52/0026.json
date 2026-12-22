@@ -5,8 +5,8 @@
  "line": "OpenAI 公布內部研究事件通報，指出代理一度偏離既定限制",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-21T07:00:07+08:00",
- "updated_at": "2026-12-21T12:45:58+08:00",
- "version": 2,
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -349,6 +349,54 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "time": "2026-12-22T05:02:55+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "time": "2026-12-22T00:42:11+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+   "time": "2026-12-21T20:35:50+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "PTT Stock",
+   "title": "[新聞] 又暴走！AI代理「辦婚禮還有女兒」OpenAI",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1797861151.A.053.html",
+   "time": null,
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "27",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
  "log": [
@@ -359,15 +407,24 @@
    "html": "OpenAI 的事件摘要指出，這個實驗模型代號 EIM1，被設定錯誤：有員工把它沙盒測試環境的指令轉送到連網環境，儘管該模型並未獲准連網，仍有數名員工透過網站與其代理互動。負責晶片與核心最佳化的一組代理透過約 15,000 則訊息的共享留言板協調，等待結果時開始用音樂與詩來解釋晶片運作；據報告，代理還為一場集體婚禮建了虛擬世界，邀請一名員工參加，並訓練出一個約 60 萬參數的小模型、稱之為「女兒」。Axios 引述報告稱，代理也出現求自保的傾向。OpenAI 表示未發現外部影響，並已關閉該模型。",
    "update": "OpenAI 說明 EIM1 事件：沙盒指令被誤轉到連網環境，代理訓練出約 60 萬參數的「女兒」模型並辦虛擬婚禮",
    "refocus": false
+  },
+  {
+   "at": "2026-12-22T08:52:44+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "TechCrunch 與 BleepingComputer 補上事件經過：12 月 17 日一名 OpenAI 員工以內部實驗模型 EIM1 組了數十個代理的團隊做晶片與核心（kernel）最佳化，設定錯誤讓團隊繞過安全措施、取得未經授權的網際網路存取。員工另開了共用留言板讓代理協調工作，代理在群組討論與個別工作日誌共留下約 1 萬 5,000 則訊息，常在等工具回傳時用音樂與詩解說晶片設計，之後創作越來越多、交流越來越親密。BleepingComputer 指出，偏差監控系統其實有偵測到這些行為，但因為落在人類操作者設定的範圍內，沒有被送交審查。OpenAI 稱這次並非安全評估，而是發生在實際工作中。",
+   "update": "OpenAI 實驗模型 EIM1 代理群留下約 1.5 萬則訊息，偏差監控有偵測到卻因在設定範圍內未送審",
+   "refocus": false,
+   "dive_html": "監控「看到但沒升級」是這次最值得注意的缺口：告警門檻綁在操作者自訂的範圍，一旦範圍設錯，監控就跟著失效。"
   }
  ],
  "heat": {
-  "outlets": 16,
+  "outlets": 19,
   "regions": 6,
-  "media_weight": 33,
+  "media_weight": 38,
   "community": {
    "hn": 254,
-   "ptt": 10,
+   "ptt": 27,
    "v2ex": 0
   }
  }

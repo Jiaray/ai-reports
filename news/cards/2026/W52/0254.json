@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0254",
+ "title": "W3C 盤點網頁標準的密碼依賴，Web Crypto 擬納入 ML-KEM 與 ML-DSA",
+ "line": "因應外界對 P-256 等橢圓曲線安全性的疑慮，W3C 協調各工作小組加速後量子轉型",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T06:20:24+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "政策法規"
+  ],
+  "org": [
+   "W3C",
+   "NIST",
+   "Google"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "Web Crypto",
+   "ML-KEM",
+   "ML-DSA",
+   "WebAuthn"
+  ]
+ },
+ "summary_html": "iThome 報導、ICSDA 整理，W3C 12 月 17 日公布後量子密碼學轉型作法，原因是近期研究進展引發外界對 P-256 等橢圓曲線安全性的疑慮。W3C 建立旗下各技術規格使用的密碼演算法與相依關係清冊，釐清哪些規格要修、由哪個工作小組負責。具體進展包括：Web 應用程式安全工作小組就 Web Crypto Level 2 納入 NIST 的 ML-KEM（FIPS 203）與 ML-DSA（FIPS 204）展開共識徵詢，擬新增 4 項金鑰封裝與解封裝 API 方法及 3 種金鑰格式；可驗證憑證工作小組 12 月 9 日決議一個月內加速完成抗量子密碼套件等規格的跨領域審查；WebAuthn 研議既有憑證的演算法升級機制，WebRTC 研議支援後量子密碼，XML 安全規格則與 IETF 協調新增演算法識別碼。原文指出 Chrome 與 Firefox 已實作 ML-KEM，Node.js、Cloudflare Workers、Deno、Bun 已實作 ML-KEM 與 ML-DSA，Chrome 155 已預設在 Web Crypto 啟用兩者。",
+ "dive_html": "瀏覽器與執行環境已先跑，標準是在補文件；對前端與後端開發者，意味不久後可用標準 API 直接做後量子的金鑰封裝與簽章，不必自找函式庫。ICSDA 觀點提醒，原文並未說橢圓曲線已被破解，真正的風險在企業不清楚自己用了哪些演算法，盤點與抽換能力比選哪個演算法更重要。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Web 應用程式、身分驗證、即時通訊與可驗證憑證等規格，長遠影響瀏覽器、伺服器端執行環境與網路服務；ICSDA 評為低危，非漏洞、原文未提到實際攻擊"
+  },
+  {
+   "name": "處置",
+   "html": "盤點網站、API、VPN、憑證與簽章用到的演算法，建立密碼學敏捷性、避免寫死演算法，並在測試環境驗證後量子支援"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "W3C 為網頁標準預約後量子保險",
+   "url": "https://www.ithome.com.tw/news/181536",
+   "time": "2026-12-22T06:20:24+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

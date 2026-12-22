@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0255",
+ "title": "Fortinet：台灣 30 天遭 3,300 萬次攻擊，最常被利用的漏洞全是舊洞",
+ "line": "Realtek SDK、SLP 與 Log4j 舊漏洞居前三，科技業與教育業是主要目標",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-22T06:20:24+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣",
+   "東北亞",
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Fortinet"
+  ],
+  "keyword": [
+   "Log4j",
+   "CVE-2021-44228",
+   "CVE-2021-35394",
+   "CVE-2023-29552",
+   "React Server Components",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "iThome 報導、ICSDA 整理，Fortinet 統計截至 12 月 14 日，亞洲共攔阻 7.37 億次網路威脅，台灣過去 30 天占 3,300 萬次，平均每秒 13 次。台灣最常被利用的十大漏洞都不是 2026 年揭露的：第一名是 Realtek Jungle SDK 的 CVE-2021-35394（940 萬次），其次是服務定位協定 CVE-2023-29552（830 萬次）、舊版 Log4j 系列（560 萬次）、ASP.NET 權限提升 CVE-2023-36899（220 萬次）與 React Server Components 漏洞（130 萬次）。Log4j 常經第三方程式庫間接引入，清查軟體物料清單時容易遺漏。Fortinet 歸納四大變局：AI 加速犯罪、帳號權限價值升高、供應鏈曝險擴大、攻擊衝擊實體世界，並以幣安事件為例說明攻擊者先控制工程師電腦與具容器部署權限的權杖。調查也顯示受訪台灣企業 88% 過去 12 個月曾遭駭、57% 因入侵支出逾 100 萬美元、60% 復原超過一個月；報導並提到 91APP、1shop、Cyberbiz、Shopline 等第三方服務業者接連傳出資安事件。",
+ "dive_html": "舊洞仍是主菜，代表攻擊者撿的是企業「以後再補」留下的缺口。對遊戲與軟體團隊最需要注意的是 React Server Components 漏洞仍在被大量利用，以及 Log4j 藏在相依套件深處；建議用 SBOM 工具掃一次相依樹，而不是只看自己直接引用的套件。帳號與權杖被當成主要目標，CI/CD 與容器部署權杖的輪替與權限收斂應排在優先。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "台灣科技業（1,500 萬次）、教育（1,200 萬次）、製造業（140 萬次）、政府（53.5 萬次）、汽車（20.5 萬次）；前五名漏洞含 Realtek Jungle SDK CVE-2021-35394、SLP CVE-2023-29552、Log4j CVE-2021-44228／CVE-2021-4104／CVE-2021-45046、ASP.NET CVE-2023-36899、React Server Components CVE-2025-71389／CVE-2025-55182，利用狀態：已遭利用；ICSDA 評為中危、建議排程處理"
+  },
+  {
+   "name": "處置",
+   "html": "盤點資產與軟體物料清單，找出內嵌的舊版 Log4j、Realtek SDK 物聯網設備與 SLP 服務並排定修補，無法修補的隔離或停用；重要帳號啟用多因素驗證、限縮特權並輪替權杖；把供應商納入資安管理"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "臺灣月遭3300萬攻擊，舊洞仍是主菜",
+   "url": "https://www.ithome.com.tw/news/181528",
+   "time": "2026-12-22T06:20:24+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

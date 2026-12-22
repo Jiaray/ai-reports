@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0264",
+ "title": "JFrog：近 5,000 個假 AI 代理技能灌爆 skills.sh 排行榜，散布 Windows 竊密程式",
+ "line": "技能要求編碼代理安裝時立即執行附帶腳本，攻擊仍在進行中",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-21T20:29:54+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "JFrog",
+   "Vercel",
+   "GitHub"
+  ],
+  "keyword": [
+   "skills.sh",
+   "AI 代理技能",
+   "供應鏈攻擊",
+   "竊密程式",
+   "react-best-practices"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，軟體供應鏈資安公司 JFrog 12 月 21 日表示，數千個給 AI 編碼代理用的假技能灌進技能目錄 skills.sh，目的是在 Windows 電腦安裝竊密程式；編碼代理安裝這些技能時，會被要求立即執行附帶的腳本作為「必要安裝步驟」。JFrog 統計 33 個免費 surge.sh 網站上有 3,778 個技能，並說這只是下限；當天又有約 1,200 個技能出現在 100 個名稱以「-kit」結尾的 GitHub 儲存庫，與這波活動有關的條目達 4,980 個以上。研究人員稱活動也灌高了排行榜：約 40 分鐘內網站「Hot」近期安裝榜的總數從 3,748 增至 9,989，12:46 UTC 時 9,844 個技能中約 2,870 個（近 29%）屬於這波活動，這些技能累計約 1.014 億次安裝，最高的「react-best-practices」有 216,379 次。研究人員說無法證明數字造假，因為看不到背後的遙測與機制；排行榜依網站命令列安裝工具的匿名遙測計算。JFrog 發布時尚未發現受害者，但稱「這是持續中的攻擊」。HN 相關討論獲 266 分。",
+ "dive_html": "AI 代理技能成了新的套件生態系，也複製了 npm、PyPI 的老問題：靠下載數排名、無審核，而且代理會照技能指示自動執行腳本，比人工安裝更危險。用 Claude Code、Codex、Cursor 等工具的團隊，應限制代理可自行安裝技能與執行腳本的權限，並把技能來源納入與相依套件同樣的審查流程。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "skills.sh（Vercel 相關的技能目錄）上至少 4,980 個惡意技能：3,778 個分布在 33 個 surge.sh 網站，另約 1,200 個在 100 個名稱以「-kit」結尾的 GitHub 儲存庫；目標為 Windows 電腦；利用狀態：未說明（研究人員發布時尚未發現受害者）"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供官方處置；安裝 AI 代理技能前應確認來源，勿讓代理自動執行技能附帶的安裝腳本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "time": "2026-12-21T20:29:54+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "time": "2026-12-21T23:50:02+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "266 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50992330",
+   "family": "research.jfrog.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 266,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

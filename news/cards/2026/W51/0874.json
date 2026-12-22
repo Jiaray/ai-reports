@@ -5,8 +5,8 @@
  "line": "攻擊者從 LinkedIn 假招募官入手，最終把未經審核的程式推上生產環境匯出客戶紀錄",
  "born_at": "2026-12-18T16:47:32+08:00",
  "first_reported_at": "2026-12-18T01:40:40+08:00",
- "updated_at": "2026-12-18T16:47:32+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -156,13 +156,47 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "Solidot",
+   "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
+   "url": "https://www.solidot.org/story?sid=86221",
+   "time": "2026-12-21T20:40:15+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "Dark Reading",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "time": "2026-12-22T05:48:37+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T08:52:44+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "1Password 宣布將移除公司內部使用的所有 Linux 設備，作為這次外洩的因應。Solidot 引述 The Register 補上時間軸：攻擊者 11 月 17 日下載私有儲存庫程式碼，兩天後把惡意程式部署到生產環境，程式在生產環境執行 24 分鐘後 1Password 回滾受影響的後端服務；這段期間被竊的是客戶姓名、電子郵件、帳戶中繼資料，以及部分帳戶復原與邀請信用的權杖。1Password 表示沒有發現密碼庫被存取或下載的證據，被竊資料無法單獨用來登入客戶帳戶。",
+   "update": "1Password 外洩後宣布移除內部所有 Linux 設備，惡意程式在生產環境執行 24 分鐘",
+   "refocus": false,
+   "dive_html": "直接撤掉 Linux 設備是「防護工具覆蓋不到就不准用」的決定，對開發團隊的啟示是：端點防護要涵蓋工程師實際使用的所有平台，而非只顧 Windows 與 macOS。"
+  }
+ ],
  "heat": {
-  "outlets": 6,
+  "outlets": 7,
   "regions": 5,
-  "media_weight": 6,
+  "media_weight": 7,
   "community": {
    "hn": 172,
    "ptt": 0,

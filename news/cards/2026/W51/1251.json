@@ -5,8 +5,8 @@
  "line": "數千個 Claude 代理從基因組資料找出反常規律，其中含遺傳密碼可能非三字母一組等猜想",
  "born_at": "2026-12-20T20:49:37+08:00",
  "first_reported_at": "2026-12-20T17:20:02+08:00",
- "updated_at": "2026-12-20T20:49:37+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -34,6 +34,14 @@
   ],
   "org": [
    "Anthropic"
+  ],
+  "person": [
+   "Lisa Messeri",
+   "Eric Kauderer-Abrams"
+  ],
+  "keyword": [
+   "專利",
+   "tRNA"
   ]
  },
  "summary_html": "鉅亨網 12 月 20 日報導，Anthropic 近日公布旗下 Claude 提出的 270 項生物學猜想，涵蓋病毒、細菌、古菌、動植物與人類，並宣布提供最高 1 億美元資助，邀請全球科學家以實驗驗證。猜想包括：部分生物可能以 4、8 甚至 16 個字母為一組讀取遺傳資訊，某些細菌可能合成新型胺基酸；一段在人類大腦活躍、被歸為非編碼的 RNA，其序列與斑馬魚對應序列 42 個密碼子中 29 個排列不同、轉譯後胺基酸卻相同，另比對 706 種非靈長類動物，其中 595 種預測出的短肽與人類一致，推測可能編碼演化上高度保留的古老短肽；另有 60 多項與天然基因編輯器有關，例如小鼠腸道某種細菌可能用 137 個模板改寫自身基因片段。報導稱研究由數千個分工不同的 Claude 代理執行，Claude 一次可讀取長達 6.4 萬個字母的 DNA，並搭配蛋白質形狀比對演算法 VIA-align；部分搜尋仍在進行。",
@@ -51,9 +59,31 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "Nature",
+   "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+   "url": "https://www.nature.com/articles/d41586-026-04177-7",
+   "time": "2026-12-21T00:00:00+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Nature",
+   "kind": "official",
+   "region": "歐洲",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T08:52:44+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "《Nature》12 月 21 日報導，科學界開始檢視 Anthropic「Claude Conjectures」合作計畫的智慧財產權條款。270 項猜想中有 8 項註明已提出相關專利申請，其中 6 項與轉運 RNA 以非常規方式讀取遺傳指令有關，Anthropic 發言人 Lauren Cottrell 稱這 6 項屬於同一件專利申請、來自公司自己的 tRNA 實驗計畫，目前沒有公布實驗證實。資助條件為每案 12 萬美元現金加 10 萬美元 Claude 平台額度，申請者須承認公司日後可能進行「相似或相同」的研究，並放棄因此產生的智財主張。耶魯大學人類學家 Lisa Messeri 認為條款讓合作者難以處理公司的商業利益；Anthropic 生物與生命科學主管 Eric Kauderer-Abrams 則表示，智財屬於把猜想做成成果的人，但公司自己也在做部分猜想。",
+   "update": "Anthropic 生物學猜想計畫 8 項已申請專利，資助條款要求申請者放棄重疊研究的智財主張",
+   "refocus": false,
+   "dive_html": "把猜想當公共財邀外界驗證、又對其中一部分先申請專利，讓「開放科學」的定位打了折扣；學界是否願意簽下放棄重疊智財的條款，將決定這個 1 億美元計畫能吸引到多少一線實驗室。"
+  }
+ ],
  "heat": {
   "outlets": 1,
   "regions": 1,

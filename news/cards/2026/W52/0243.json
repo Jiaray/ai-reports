@@ -1,0 +1,350 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0243",
+ "title": "Anthropic 推 Claude Opus 5.6、Sonnet 5.6，價格不變但擴大研究用途限制",
+ "line": "新模型主打編碼與專業工作，並把生物、資安、密碼學與預訓練相關請求導向舊模型",
+ "born_at": "2026-12-22T08:52:44+08:00",
+ "first_reported_at": "2026-12-21T20:00:00+08:00",
+ "updated_at": "2026-12-22T08:52:44+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI",
+   "AWS",
+   "OpenRouter",
+   "Artificial Analysis"
+  ],
+  "person": [
+   "Sam McCandlish"
+  ],
+  "keyword": [
+   "Claude Opus 5.6",
+   "Claude Sonnet 5.6",
+   "3D Builds",
+   "FrontierCode"
+  ]
+ },
+ "summary_html": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，距 9 月的 5.5 版約三個月，定價維持不變。公司稱新模型在編碼、法律等專業工作的基準大幅進步：OpenRouter 轉引 Anthropic 數據，FrontierCode 2.0（medium effort）上 Sonnet 由 15% 升至 47%、Opus 由 31% 升至 56%；鉅亨網報導 Sonnet 5.6 成本約為 Opus 一半，編碼表現勝過 GPT-6.3 Astra，並成為免費方案預設模型。Artificial Analysis 評測 Opus 5.6 登上智慧指數第一，xhigh 設定可在約十分之一成本達到 Fable 5.2（max）水準，但知識工作結果好壞參半。兩款模型新增「3D Builds」artifact，可產生、編輯並匯出 3D 模型到 CAD 軟體。安全面，Anthropic 加強資安、生物、密碼學研究與 LLM 預訓練相關防護；ZDNET 報導公司為強化生物防護延後了 Opus 5.6，並會把部分這類請求改由舊模型處理。The Verge 指出，共同創辦人 McCandlish 先前稱限制是為避免 AI 加速自我改進，但外界批評這等於刻意削弱對手，且限制不適用於公司內部模型。Anthropic 另宣布 1 月 3 日前付費方案用量加倍並重置額度；新模型已上架 AWS Bedrock 與 OpenRouter。",
+ "dive_html": "這次發布的重點不只是分數，而是「能力更強、可用範圍更窄」的新常態：研究型使用者（尤其做模型訓練、資安研究、生物資訊的團隊）會發現部分請求被降級到舊模型，選型時要先測自己的工作流程是否踩到過濾器。對一般開發者而言，價格不變、Sonnet 編碼大幅進步是實質好處。內部模型不受限制的安排會持續被拿來質疑動機，接下來看 OpenAI 等對手是否跟進類似分級，或反過來拿開放程度當賣點。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "time": "2026-12-22T03:30:00+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Verge",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "time": "2026-12-22T04:35:21+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "科技新報",
+   "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
+   "url": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
+   "time": "2026-12-22T08:29:00+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research",
+   "url": "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research",
+   "time": "2026-12-22T05:00:00+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "19 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "MacRumors",
+   "title": "Anthropic's New Claude Models Can Design 3D Objects",
+   "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+   "time": "2026-12-22T04:34:49+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "MacRumors",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6：一段话就能生成可供 3D 打印的模型",
+   "url": "https://www.ithome.com/1/045/428.htm",
+   "time": "2026-12-22T07:06:08+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "AIHOT",
+   "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
+   "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
+   "time": "2026-12-22T07:47:39+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩",
+   "url": "https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x",
+   "time": "2026-12-22T05:39:59+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
+   "url": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+   "time": "2026-12-22T04:47:40+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
+   "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
+   "time": "2026-12-22T04:14:08+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6",
+   "url": "https://aihot.news/items/attvrsannfot4r7ugul0182qb",
+   "time": "2026-12-22T03:58:28+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+   "url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
+   "time": "2026-12-21T20:00:00+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "time": "2026-12-22T03:20:53+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "175 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50995436",
+   "family": "assets.claude.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "Anthropic推Claude 5.6！價格不變 Sonnet免費版編碼勝GPT-6.3",
+   "url": "https://news.cnyes.com/news/id/6701066",
+   "time": "2026-12-22T06:10:04+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "time": "2026-12-22T03:36:02+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "921 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50995718",
+   "family": "anthropic.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "time": "2026-12-22T07:34:20+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "337 points",
+   "hn_url": "https://news.ycombinator.com/item?id=50999227",
+   "family": "claude.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis)",
+   "url": "https://www.techmeme.com/261221/p45#a261221p45",
+   "time": "2026-12-22T07:01:38+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+   "url": "https://www.techmeme.com/261221/p40#a261221p40",
+   "time": "2026-12-22T05:15:01+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+   "url": "https://www.techmeme.com/261221/p38#a261221p38",
+   "time": "2026-12-22T04:10:02+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Anthropic)",
+   "url": "https://www.techmeme.com/261221/p37#a261221p37",
+   "time": "2026-12-22T04:01:36+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
+   "url": "https://www.techmeme.com/261221/p36#a261221p36",
+   "time": "2026-12-22T03:47:26+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+   "time": "2026-12-22T03:39:43+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "36氪",
+   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+   "url": "https://www.36kr.com/p/4122560022728963",
+   "time": "2026-12-22T07:54:22+08:00",
+   "added_at": "2026-12-22T08:52:44+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 8,
+  "regions": 4,
+  "media_weight": 12,
+  "community": {
+   "hn": 921,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
