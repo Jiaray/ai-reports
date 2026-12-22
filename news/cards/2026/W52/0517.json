@@ -1,0 +1,68 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0517",
+ "title": "kalil0321/reverse-api-engineer：把網站操作轉成有型別的 API 用戶端",
+ "line": "擷取瀏覽器流量後由模型寫程式，支援 Python、TypeScript 等十種語言",
+ "born_at": "2026-12-22T20:55:56+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-22T20:55:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Reverse API Engineer",
+   "HAR",
+   "Playwright",
+   "MCP",
+   "API 用戶端"
+  ]
+ },
+ "summary_html": "Reverse API Engineer 可把網站變成可呼叫的 API。使用者給出網址與目標後，自己操作瀏覽器或交給 AI 代理瀏覽，工具把網路流量存成 HAR 檔，再由設定好的模型分析並寫出可用的用戶端，支援 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 與 PowerShell。代理模式可透過 Playwright、Chrome DevTools 的 MCP 伺服器或 Vercel 的瀏覽器工具執行；新設定預設操作使用者真正的 Chrome，因此能沿用登入狀態。它也提供技能檔，讓 Claude Code、Codex、Cursor 等代理直接使用。安裝不支援 Intel 版 macOS 與 32 位元 Windows。",
+ "dive_html": "它把開發者工具、複製 cURL 與整理程式碼的瑣事自動化，適合替沒有 API 的內部系統做串接。風險有兩個：HAR 檔與真實 Chrome 都帶有 Cookie 和權杖，外送給雲端模型前必須清除；非公開端點隨時可能改變，也可能違反網站條款。用在正式環境前，應先確認授權，並加上失效偵測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "kalil0321/reverse-api-engineer - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "time": null,
+   "added_at": "2026-12-22T20:55:56+08:00",
+   "heat_raw": "+341 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

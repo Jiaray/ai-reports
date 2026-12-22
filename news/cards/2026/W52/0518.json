@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0518",
+ "title": "Jakubantalik/transitions.dev：可直接複製的 CSS 轉場動畫集",
+ "line": "涵蓋彈窗、選單、數字跳動等互動，也提供代理技能與命令列工具",
+ "born_at": "2026-12-22T20:55:56+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-22T20:55:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Transitions.dev",
+   "CSS 動畫",
+   "Agent Skills",
+   "prefers-reduced-motion"
+  ]
+ },
+ "summary_html": "Transitions.dev 收集可重複使用的 CSS 轉場效果，專案說明稱超過 43 種，包括卡片縮放、數字跳入、通知徽章、下拉選單、彈窗開關、頁面切換與輸入錯誤抖動。每個範例都能複製獨立的 CSS 片段，使用自訂屬性與 `t-*` 類別命名，並內建減少動態效果的設定，不會帶入展示頁的標記。也能用 `npx transitions-dev add` 加進專案；付費效果要先在瀏覽器登入。專案另外包成技能，讓 Cursor、Claude Code、Codex 直接套用，還附一套模擬代理逐步畫出介面的動畫。",
+ "dive_html": "它好用在範圍很小：純 CSS、沒有執行階段相依，適合快速補上一致的互動回饋，網頁遊戲的 HTML 介面層也能借用。內建減少動態設定值得保留，不要在改寫時刪掉。要留意免費與付費項目混在同一個命令列工具裡，團隊採用前應先列出實際可用的效果，並避免每個元件都加動畫。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Jakubantalik/transitions.dev - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "time": null,
+   "added_at": "2026-12-22T20:55:56+08:00",
+   "heat_raw": "+110 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

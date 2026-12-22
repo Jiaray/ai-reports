@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0520",
+ "title": "vitejs/vite：主流前端建置工具，正式版打包採用 Rolldown",
+ "line": "開發時用原生 ES 模組快速啟動，並提供即時熱更新與外掛介面",
+ "born_at": "2026-12-22T20:55:56+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-22T20:55:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Vite",
+   "Rolldown",
+   "HMR",
+   "前端建置"
+  ]
+ },
+ "summary_html": "Vite 是以 TypeScript 寫成的前端建置工具，目標是讓現代網頁專案的開發更快、更精簡。它由兩部分組成：開發伺服器建立在原生 ES 模組上，提供快速的模組熱替換；建置指令則用 Rolldown 打包程式，預設輸出高度最佳化的正式環境靜態檔案。Vite 可透過外掛 API 與 JavaScript API 擴充，並有完整型別支援。儲存庫也包含舊瀏覽器支援外掛 `@vitejs/plugin-legacy` 與專案建立工具 `create-vite`，採 MIT 授權。",
+ "dive_html": "Vite 把開發與正式打包分開處理，這是啟動快的主因，也代表兩個階段的行為可能不同，測試不能只看開發伺服器。採用 Rolldown 後，依賴舊打包器特定行為的外掛要特別驗證。用 PixiJS、Phaser 或 three.js 的網頁遊戲專案適合採用，但大型素材與小遊戲平台的特殊封裝仍要另外處理。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "vitejs/vite - Next generation frontend tooling. It's fast!",
+   "url": "https://github.com/vitejs/vite",
+   "time": null,
+   "added_at": "2026-12-22T20:55:56+08:00",
+   "heat_raw": "+32 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

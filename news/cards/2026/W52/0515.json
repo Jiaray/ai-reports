@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0515",
+ "title": "3ds Max 外掛 tyFlow 2.5 加入 GPU 剛體引擎，稱最高快 100 倍",
+ "line": "新引擎 IMPACT 可取代多數 PhysX 設定，並支援 V-Ray 7.5",
+ "born_at": "2026-12-22T20:55:56+08:00",
+ "first_reported_at": "2026-12-22T19:34:00+08:00",
+ "updated_at": "2026-12-22T20:55:56+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Tyson Ibele"
+  ],
+  "keyword": [
+   "tyFlow",
+   "3ds Max",
+   "CUDA",
+   "剛體模擬",
+   "破碎特效"
+  ]
+ },
+ "summary_html": "Tyson Ibele 開發的 3ds Max 粒子與多重物理外掛 tyFlow 推出 2.5 版，加入以 CUDA 加速的剛體物理引擎 IMPACT，可處理大量物件的破壞場景。開發者稱，它比原本的 PhysX 引擎最多快 100 倍，新操作器幾乎涵蓋 PhysX 的所有參數，許多既有設定可以直接替換。顯示操作器的幾何模式也大幅加速，複雜破壞場景可即時播放；磚塊破碎、Voronoi 破碎與網格切割依模型不同，快 2 到 100 倍。新版支援 V-Ray 7.5，相容 3ds Max 2020 以上。免費版不含 GPU 加速與多執行緒。",
+ "dive_html": "對遊戲過場與特效團隊來說，最大的好處是縮短反覆調整的時間，再把模擬結果烘焙成動畫匯入引擎。限制是 CUDA 只支援 NVIDIA 顯示卡，不同引擎的碰撞結果也不會完全相同，進行中的專案不宜直接替換。100 倍是開發者給的上限，應先用自己的場景比較速度與穩定度。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "80 Level",
+   "title": "tyFlow 2.5 Adds New Rigid Body Physics Engine For Destruction Simulations",
+   "url": "https://80.lv/articles/tyflow-2-5-adds-new-rigid-body-physics-engine-for-destruction-simulations/",
+   "time": "2026-12-22T19:34:00+08:00",
+   "added_at": "2026-12-22T20:55:56+08:00",
+   "heat_raw": "",
+   "family": "80 Level",
+   "kind": "media",
+   "region": null,
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
