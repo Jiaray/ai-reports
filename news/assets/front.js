@@ -3,7 +3,8 @@
    焦點（focus.json 順序的前 limit〔10〕張）一定列進它第一個所屬的分類（那個分類可多於 3 張），不另列一條頂部清單（使用者 2026-12-15 定案）。
    條目是 A.rows 的列表列（頁內展開）。不標「新」（依每台裝置的瀏覽紀錄算，碰到用詞規則）。其他網址參數不認，一律顯示本日焦點。
    報頭下有今天的日期與農民曆（A.almanac，almanac.js；lunar.js 開頁就另載，最多等 3 秒，晚到的到了再補上那一塊）。
-   頁尾右邊是來源狀態入口（連 sources.html）：focus.json 的 today＋sources-status.json（畫完清單再抓，不擋新聞；抓不到就不放來源那段）。
+   頁尾右邊是來源狀態入口（連 sources.html）：focus.json 的 today＋sources-status.json（畫完清單再抓，不擋新聞；抓不到就不放來源那段）；
+   同一份的 read_by_day（每天的素材量）給農民曆的月曆上底色。
    依賴 A.bar（bar.js 報頭元件）、A.rows（rows.js 列表列）；A.look、A.almanac 選用（載入失敗就少該功能）。 */
 (() => {
   'use strict';
@@ -74,7 +75,7 @@
     const pool = inWindow.length ? inWindow : all;
     return { n: pool.length, recent: inWindow.length > 0, plan: plan(pool, new Set(pool.slice(0, limit()).map((c) => c.id))) };
   }
-  // 各分類挑的卡（與那個分類有沒有卡）換了才整頁重畫；只有「看全部 N 張」的 N 變了就地改（tickFocus），
+  // 各分類挑的卡（與那個分類有沒有卡）換了才整頁重畫；只有「看今天全部 N 張」的 N 變了就地改（tickFocus），
   // 窗內每滑出一張卡就整頁重畫會讓畫面跳動
   const keyOf = (picked) => [
     picked.recent, picked.n > 0,
@@ -146,6 +147,7 @@
     if (d && typeof d === 'object' && Array.isArray(d.units)) srcDoc = d;
     else if (srcDoc === undefined) srcDoc = null;
     syncSrcEntry();
+    syncAlmanac(); // 月曆底色
   }
 
   // 多久前：不到 1 分鐘「剛剛」，其餘分鐘、小時、天（RelativeTimeFormat 給「3 小時前」；不支援自己拼）
@@ -181,7 +183,7 @@
   const has = (c, id) => Boolean(c.categories && typeof c.categories === 'object' && !Array.isArray(c.categories)
     && Object.prototype.hasOwnProperty.call(c.categories, id));
   // pool：卡池；top：焦點的編號 → [{ r: 排, secs: [{ cat, n: 卡池裡這個分類的張數, pick: 要列的卡 }] }]；
-  // 沒有分類設定或卡池是空的 → null
+  // 沒有分類設定或卡池是空的 → null。n 只用來判斷這段有沒有卡
   function plan(pool, top) {
     const rows = B.rowsOf(index);
     if (!pool.length || !rows.length) return null;
@@ -200,7 +202,13 @@
       }),
     }));
   }
-  const seeAll = (n) => `看全部 ${n} 張`;
+  // 「看今天全部 N 張」：N＝focus.json today.categories＝點過去的分類頁「今天」那組幾張（使用者 2026-12-22 定案；和卡池的近 24 小時不同）；
+  // 今天還沒有卡（午夜到第一輪之間）只寫「看全部」
+  function seeAll(id) {
+    const t = focus.today || {};
+    const n = t.date === today() && t.categories ? count(t.categories[id]) : 0;
+    return n ? `看今天全部 ${n} 張` : '看全部';
+  }
   const nameOf = (cat) => cat.title || cat.id;
   function overview(ps, now, recent) {
     if (!ps) return null;
@@ -209,14 +217,14 @@
     const block = ({ r, secs }) => {
       const empty = secs.filter((p) => !p.n);
       return h('section', { class: 'fp-row', 'data-row': B.rowKey(r.id), 'aria-label': r.title || r.id }, [
-        ...secs.filter((p) => p.n).map(({ cat, n, pick }) => {
+        ...secs.filter((p) => p.n).map(({ cat, pick }) => {
           // 同分類頁：上方小字不列這段的分類
           const rows = pick.map((c) => R.row(c, { page: cat.id, time: agoTime(c, now), tag: 'li' })).filter(Boolean);
           const sid = `fp-s-${cat.id}`;
           return h('section', { class: 'fp-sec', 'aria-labelledby': sid, 'data-c': cat.id }, [
-            // 段標題黏在工具列下方；整條連到分類頁（N＝時間窗內這個分類的張數）
+            // 段標題黏在工具列下方；整條連到分類頁
             h('h2', { class: 'fp-sec-h', id: sid }, [h('a', { class: 'fp-sec-a', href: `./?c=${encodeURIComponent(cat.id)}` }, [
-              h('span', { class: 'fp-sec-t' }, [nameOf(cat)]), h('span', { class: 'fp-sec-n' }, [seeAll(n)]),
+              h('span', { class: 'fp-sec-t' }, [nameOf(cat)]), h('span', { class: 'fp-sec-n' }, [seeAll(cat.id)]),
             ])]),
             rows.length ? h('ol', { class: 'fp-list', role: 'list' }, rows) : h('p', { class: 'fp-sec-none' }, [`這個分類${span}的卡都列在前面的分類裡。`]),
           ]);
@@ -226,11 +234,12 @@
     };
     return h('section', { class: 'fp-map', 'aria-label': '各分類' }, ps.map(block));
   }
-  // 列的卡沒變、只有張數變了：就地改「看全部 N 張」（N 變 0 的會換鍵、整頁重畫）
+  // 列的卡沒變、只有張數變了（含過午夜）：就地改「看今天全部 N 張」
   function syncCounts(ps) {
     (ps || []).flatMap((r) => r.secs).forEach((p) => {
       const el = app.querySelector(`.fp-sec[data-c="${CSS.escape(p.cat.id)}"] .fp-sec-n`);
-      if (el && el.textContent !== seeAll(p.n)) el.textContent = seeAll(p.n);
+      const text = seeAll(p.cat.id);
+      if (el && el.textContent !== text) el.textContent = text;
     });
   }
 
@@ -260,7 +269,7 @@
       note,
       toolbar(),
       h('header', { class: 'masthead fp-head' }, [h('h1', { class: 'mast-title' }, [TITLE])]),
-      AL ? AL.render(today(), { open: almOpen }) : null,
+      AL ? AL.render(today(), { open: almOpen, reads: reads() }) : null,
       main,
       // 記號說明（rows.js）
       map ? R.legend() : null,
@@ -293,12 +302,13 @@
     syncAlmanac();
     syncSrcEntry();
   }
-  // 農民曆那一塊：過了午夜、或 lunar.js 晚到（畫的時候只有國曆）→ 就地換掉，不整頁重畫（手機的展開狀態、開關上的焦點照留）
+  const reads = () => (srcDoc && typeof srcDoc.read_by_day === 'object' ? srcDoc.read_by_day : null); // 每天的素材量
+  // 農民曆那一塊：過了午夜、lunar.js 晚到（畫的時候只有國曆）、素材量到了或變了 → 就地換掉，不整頁重畫（手機的展開狀態、開關上的焦點照留）
   function syncAlmanac() {
     const el = AL ? app.querySelector(':scope > .fp-alm') : null;
     if (!el) return;
-    const next = AL.render(today(), { open: el.classList.contains('is-open') });
-    if (el.dataset.day === next.dataset.day && el.hasAttribute('data-lunar') === next.hasAttribute('data-lunar')) return;
+    const next = AL.render(today(), { open: el.classList.contains('is-open'), reads: reads() });
+    if (el.outerHTML === next.outerHTML) return;
     const had = el.contains(document.activeElement);
     el.replaceWith(next);
     const tg = had && next.querySelector('.fp-alm-tg');

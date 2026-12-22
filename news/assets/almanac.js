@@ -1,12 +1,14 @@
 /* 本日焦點的今天日期與農民曆，掛 AIR.almanac（front.js 選用；只有 news/index.html 載入，排在 front.js 前）。
-   - 國曆日期、星期自己算，一定有；農曆月日、干支生肖年、農曆節日、宜忌、沖煞、行政日曆的農曆假日與清明由 lunar.js 算（節氣不顯示）。
+   - 國曆日期、星期自己算，一定有；農曆月日、干支生肖年、節氣（交節氣那天才有）、農曆節日、宜忌、沖煞、行政日曆的農曆假日與清明由 lunar.js 算。
    - lunar.js＝6tail/lunar-javascript v1.7.8（MIT，原檔未改，授權在檔頭的 npm 套件裡）：約 430KB，其他頁用不到，
-     第一次 load() 才另外載入（同 almanac.js 的 ?v=）；載不到只畫國曆日期那一格，下次 load() 再試。
+     第一次 load() 才另外載入（同 almanac.js 的 ?v=）；載不到只寫國曆日期一行，下次 load() 再試。
      它是 UMD：沒有模組系統時在 window 掛 Solar、Lunar 等十幾個名稱，只在這支用。
    - lunar.js 只輸出簡體：TW 表逐詞換成台灣農民曆用字（上梁→上樑、启钻→啟攢、龙头节→龍抬頭…），表上沒有的原樣顯示。
-   - 右邊一格當月的台灣行政日曆（放假紅字、今天畫圈），放假日照人事行政總處辦公日曆表的規則算（見 holidays）。
-   - render(iso, { open })：iso＝台北日期 YYYY-MM-DD → <section class="fp-alm">（樣式在 front.css；data-day 給 front.js 判斷過午夜）；
-     手機收成一行、點開才顯示宜忌與月曆（open＝展開，.is-open）；
+   - 版面（橫條月曆，使用者 2026-12-22 定案）：左邊日期格，右上一段文字（農曆、生肖年、節氣與農曆節日、沖煞、宜、忌連著寫），
+     右下當月的台灣行政日曆，整個月排成一列（放假紅字、今天畫圈），放假日照人事行政總處辦公日曆表的規則算（見 holidays）；
+     底色＝那天收集到的素材量，越深越多（見 level）。
+   - render(iso, { open, reads })：iso＝台北日期 YYYY-MM-DD → <section class="fp-alm">（樣式在 front.css；data-day 給 front.js 判斷過午夜）；
+     手機收成一行、點開才顯示文字與月曆（open＝展開，.is-open）；reads＝{日期: 讀取則數}（sources-status.json 的 read_by_day，沒有就不上底色）；
      dayOff(iso) 給核對用。 */
 (() => {
   'use strict';
@@ -66,10 +68,10 @@
   const tw = (s) => TW[s] || s;
   const MONTH = ['正', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
 
-  // → { iso, md, wd, lu: null | {...} }；lunar.js 還沒好或算錯 → lu＝null（只畫國曆）
+  // → { iso, m, d, md, wd, lu: null | {...} }；lunar.js 還沒好或算錯 → lu＝null（只畫國曆）
   function day(iso) {
     const [y, m, d] = iso.split('-').map(Number);
-    const out = { iso, md: `${m} 月 ${d} 日`, wd: `星期${WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}`, lu: null };
+    const out = { iso, m, d, md: `${m} 月 ${d} 日`, wd: `星期${WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}`, lu: null };
     if (!ready()) return out;
     try {
       const lu = window.Solar.fromYmd(y, m, d).getLunar();
@@ -77,7 +79,8 @@
       out.lu = {
         date: `農曆${mo < 0 ? '閏' : ''}${MONTH[Math.abs(mo) - 1]}月${lu.getDayInChinese()}`,
         year: `${lu.getYearInGanZhi()}${tw(lu.getYearShengXiao())}年`,
-        fest: lu.getFestivals().map(tw),
+        // 節氣（不是交節氣那天是空字串）排在農曆節日前，同一種外框
+        fest: [lu.getJieQi(), ...lu.getFestivals()].filter(Boolean).map(tw),
         yi: lu.getDayYi().map(tw),
         ji: lu.getDayJi().map(tw),
         chong: `沖${tw(lu.getDayChongShengXiao())}（${lu.getDayChongGan()}${lu.getDayChong()}）煞${tw(lu.getDaySha())}`,
@@ -151,70 +154,67 @@
     return { off: Boolean(name) || wd === 0 || wd === 6, name };
   }
 
-  // 當月小日曆：紅字（加粗）＝放假，今天畫圈（aria-current=date）；節日名稱放 title 與報讀文字
+  // 素材量 → 底色 1–5 級（data-lv，front.css）：以資料裡（近 31 天）最多的那天為滿格，每 20% 一級；沒有資料的天 → null
+  const LEVELS = 5;
+  const level = (n, max) => (n > 0 && max > 0 ? Math.ceil((n / max) * LEVELS) : null);
+
+  // 當月行政日曆，整個月一列（手機兩列，front.css）：每天上面星期、下面日期；紅字（加粗）＝放假，今天畫圈（aria-current=date）；
+  // 節日名稱、素材量放 title 與報讀文字
   const pad = (n) => String(n).padStart(2, '0');
-  function calendar(iso) {
+  function calendar(iso, reads) {
+    const amount = (k) => (reads && Number.isInteger(reads[k]) && reads[k] > 0 ? reads[k] : 0);
+    const max = Math.max(0, ...Object.keys(reads || {}).map(amount));
     const [y, m, today] = iso.split('-').map(Number);
     const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
     const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
     const cells = [];
-    for (let i = 0; i < first; i++) cells.push(h('td'));
     for (let d = 1; d <= days; d++) {
-      const { off, name } = dayOff(`${y}-${pad(m)}-${pad(d)}`);
+      const k = `${y}-${pad(m)}-${pad(d)}`;
+      const { off, name } = dayOff(k);
+      const n = amount(k);
+      const note = [name, n ? `收集 ${n.toLocaleString('zh-TW')} 則素材` : ''].filter(Boolean).join('・');
       const cls = [off ? 'is-off' : '', d === today ? 'is-today' : ''].filter(Boolean).join(' ');
-      cells.push(h('td', { class: cls || null, title: name || null, 'aria-current': d === today ? 'date' : null }, [
+      cells.push(h('li', { class: cls || null, title: note || null, 'data-lv': level(n, max), 'aria-current': d === today ? 'date' : null }, [
+        h('span', { class: 'fp-alm-w' }, [WEEK[(first + d - 1) % 7]]),
         h('span', { class: 'fp-alm-n' }, [h('span', { class: 'fp-alm-d' }, [String(d)])]),
-        name ? h('span', { class: 'visually-hidden' }, [`，${name}`]) : null,
+        note ? h('span', { class: 'visually-hidden' }, [`，${note}`]) : null,
       ]));
     }
-    while (cells.length % 7) cells.push(h('td'));
-    const rows = [];
-    for (let i = 0; i < cells.length; i += 7) rows.push(h('tr', null, cells.slice(i, i + 7)));
-    return h('table', { class: 'fp-alm-cal' }, [
-      h('caption', { class: 'visually-hidden' }, [`${y} 年 ${m} 月行政日曆，紅字是放假日`]),
-      h('thead', null, [h('tr', null, [...WEEK].map((w, i) => h('th', { scope: 'col', class: i === 0 || i === 6 ? 'is-off' : null }, [w])))]),
-      h('tbody', null, rows),
-    ]);
+    // role=list：list-style:none 的清單 Safari 不當清單報讀
+    return h('ol', { class: 'fp-alm-cal', role: 'list', 'aria-label': `${y} 年 ${m} 月行政日曆，紅字是放假日，底色越深那天收集到的素材越多` }, cells);
   }
 
-  // 宜忌各詞不拆行：一詞一個 span（nowrap），詞間留一般空白讓報讀器分得開
-  const words = (list) => (list.length ? list.flatMap((t, i) => [i ? ' ' : null, h('span', null, [t])]) : ['—']);
+  // 文字那一段：一項、一詞一個 span（nowrap，不拆行），中間留一般空白讓它換行、讓報讀器分得開；「宜」「忌」跟第一個詞同一個 span，不會落單在行尾
+  const item = (cls, kids) => [h('span', { class: `fp-alm-i${cls ? ` ${cls}` : ''}` }, kids), ' '];
+  const words = (cls, k, list) => (list.length ? list : ['—']).flatMap((t, i) => [
+    h('span', { class: `fp-alm-t${i ? '' : ` ${cls}`}` }, [i ? null : h('span', { class: 'fp-alm-k' }, [k]), t]), ' ',
+  ]);
 
-  // o.open：手機（≤ 40em）收成一行時是否展開（front.js 重畫時沿用原本的狀態）
+  // o.open：手機（≤ 40em）收成一行時是否展開（front.js 重畫時沿用原本的狀態）；o.reads：每天的素材量（月曆底色）
   function render(iso, o = {}) {
     const x = day(iso);
     const L = x.lu;
-    const kids = [h('div', { class: 'fp-alm-day' }, [
-      h('p', { class: 'fp-alm-date' }, [
-        h('time', { class: 'fp-alm-md', datetime: x.iso }, [x.md]), h('span', { class: 'fp-alm-wd' }, [x.wd]),
-      ]),
-      L ? h('p', { class: 'fp-alm-lu' }, [
-        h('span', { class: 'fp-alm-ld' }, [L.date]), h('span', null, [L.year]),
-        ...L.fest.map((f) => h('span', { class: 'fp-alm-fest' }, [f])),
-      ]) : null,
-      // 沖煞放日期格（補滿日曆撐出的高度，宜忌格只留宜忌）；節氣不顯示（使用者定案）
-      L ? h('p', { class: 'fp-alm-more' }, [h('span', { class: 'fp-alm-lab' }, ['沖煞']), L.chong]) : null,
-    ])];
-    if (L) {
-      kids.push(h('div', { class: 'fp-alm-body' }, [
-        h('dl', { class: 'fp-alm-yj' }, [
-          h('div', { class: 'fp-alm-row is-yi' }, [h('dt', { class: 'fp-alm-k' }, ['宜']), h('dd', { class: 'fp-alm-v' }, words(L.yi))]),
-          h('div', { class: 'fp-alm-row is-ji' }, [h('dt', { class: 'fp-alm-k' }, ['忌']), h('dd', { class: 'fp-alm-v' }, words(L.ji))]),
-        ]),
-      ]));
-      try {
-        kids.push(h('div', { class: 'fp-alm-mon' }, [calendar(x.iso)]));
-      } catch (e) {
-        console.error('行政日曆計算失敗', e);
-      }
-    }
     const box = h('section', { class: `fp-alm${L ? '' : ' is-plain'}${o.open ? ' is-open' : ''}`, 'aria-label': '今天的日期與農民曆', 'data-day': x.iso, 'data-lunar': L ? '' : null });
     if (!L) {
-      box.append(...kids);
+      box.append(h('p', { class: 'fp-alm-one' }, [h('time', { datetime: x.iso }, [x.md]), ` ${x.wd}`]));
       return box;
     }
-    // 手機（≤ 40em，決策 2026-11-26）：收成一行「11 月 26 日 星期四・農曆十月十八 ›」，點開才顯示宜忌與月曆；
-    // 桌機不顯示這顆鈕（front.css），三格照舊。三格包在 .fp-alm-in（display:contents，格線照排）
+    const kids = [
+      h('p', { class: 'fp-alm-day' }, [
+        h('time', { datetime: x.iso }, [`${x.m} 月 `, h('b', null, [String(x.d)]), h('span', { class: 'visually-hidden' }, [' 日'])]), ' ', h('span', null, [x.wd]),
+      ]),
+      h('p', { class: 'fp-alm-txt' }, [
+        ...item('fp-alm-ld', [L.date]), ...item('', [L.year]), ...L.fest.flatMap((f) => item('fp-alm-fest', [f])), ...item('', [L.chong]),
+        ...words('is-yi', '宜', L.yi), ...words('is-ji', '忌', L.ji),
+      ]),
+    ];
+    try {
+      kids.push(calendar(x.iso, o.reads));
+    } catch (e) {
+      console.error('行政日曆計算失敗', e);
+    }
+    // 手機（≤ 40em，決策 2026-11-26）：收成一行「11 月 26 日 星期四・農曆十月十八 ›」，點開才顯示文字與月曆；
+    // 桌機不顯示這顆鈕（front.css）。內容包在 .fp-alm-in（display:contents，格線照排）
     const id = 'fp-alm-in';
     const tg = h('button', { type: 'button', class: 'fp-alm-tg', 'aria-expanded': String(Boolean(o.open)), 'aria-controls': id }, [
       h('span', { class: 'fp-alm-tg-t' }, [h('b', null, [x.md]), ` ${x.wd}・${L.date}`]),

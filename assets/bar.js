@@ -221,7 +221,7 @@
   // current＝目前的分類代號，或 'map'（地圖頁；目前位置 aria-current=page）。
   // 每個分類名後接近 24 小時張數（灰字等寬數字靠右，0 張的變灰但照樣能點）：面板打開時才抓 cards/recent.json
   // （超過 COUNT_TTL 再開才重抓；抓不到就不放數字、欄名不加說明，下次打開再試）。
-  // 算法同本日焦點的時間窗（「看全部 N 張」）：讀輕量條目 categories 的鍵；不收標重複、舊新聞（late）、封存；新增或 refocus 補充在 24 小時內
+  // 算法同本日焦點的時間窗：讀輕量條目 categories 的鍵；不收標重複、舊新聞（late）、封存；新增或 refocus 補充在 24 小時內
   // categoryCounts(recent.json, 現在的毫秒) → Map(分類代號 → 張數)；頁面地圖每段標題列的「近 24 小時 M 張」也用它（A.bar.categoryCounts）
   const COUNT_TTL = 5 * 60000;
   function categoryCounts(doc, now) {
