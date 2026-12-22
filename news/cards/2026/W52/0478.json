@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0478",
+ "title": "ProgramBench Pro：AI 重建 37 款真實圖形介面應用，最高 69.1 分",
+ "line": "11 款前沿模型中有 7 款最佳成績不到 35 分，桌面程式尤其吃力",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ProgramBench Pro",
+   "編碼代理",
+   "GUI 應用",
+   "軟體評測"
+  ]
+ },
+ "summary_html": "ProgramBench Pro 收錄 37 款成熟應用，分成全端網頁、瀏覽器前端、桌面文件、桌面媒體與終端介面五類。代理只能透過黑箱介面操作參考軟體，要在八小時內做出獨立實作，看不到原始碼、功能清單或隱藏測試。評分以完整使用情境為單位，由代理式驗證器判斷前端行為、固定腳本檢查後端狀態，所有檢查點都通過才得分。11 款前沿模型、21 組模型與推理強度設定中，最高 69.1 分，有 7 款模型的最佳成績不到 35 分。分析發現，模型常漏掉複雜的行為變化，不擅長依賴視覺互動的桌面程式，也常誤判剩餘時間與完成度；結合平行探索、分工實作與差異驗證的多代理做法，能提高行為涵蓋率。",
+ "dive_html": "「全部檢查點通過才算分」比逐項給分更接近使用者感受，因為一個流程中途壞掉就不能用。對用 AI 寫產品的團隊來說，最有用的發現是模型會誤判自己已經完成，因此驗收清單與自動化測試不能交給同一個代理自說自話。拿參考軟體做差異比對的方法，也適合用在舊系統重寫。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+   "url": "https://huggingface.co/papers/2612.33947",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "+12",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

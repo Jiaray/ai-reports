@@ -5,8 +5,8 @@
  "line": "攻擊者利用 Oracle WebLogic 的 CVE-2017-10271，HMRC 稱接受調查結論「全部」",
  "born_at": "2026-12-19T08:50:32+08:00",
  "first_reported_at": "2026-12-18T23:22:00+08:00",
- "updated_at": "2026-12-19T08:50:32+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -75,13 +75,58 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+   "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+   "time": "2026-12-22T20:32:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "BBC Top News",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+   "time": "2026-12-22T18:12:07+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+   "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "time": "2026-12-22T16:35:26+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "英國稅務海關總署（HMRC）否認「掩蓋」事件，英國改革黨議員 Robert Jenrick 要求它公開說明為何沒有告知民眾。The Register 補充，這個漏洞的 CVSS 為 7.5 分，修補程式 2017 年 10 月 19 日就已推出；HMRC 是在 2023 年 3 月經第三方提醒才得知，因預計同年 12 月遷出資料中心而決定不修補，理由是老舊系統更新需要大量規劃，可能干擾面向客戶的重要應用。",
+   "update": "英國稅務機關 HMRC 否認掩蓋 850 萬人資料遭竊，議員要求公開說明",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 6,
   "community": {
    "hn": 339,
    "ptt": 0,

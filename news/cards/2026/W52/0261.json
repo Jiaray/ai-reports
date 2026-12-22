@@ -5,8 +5,8 @@
  "line": "合作夥伴 Nomios UK 也觀察到被竊憑證遭使用",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-22T02:53:31+08:00",
- "updated_at": "2026-12-22T14:49:29+08:00",
- "version": 2,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -81,6 +81,30 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "time": "2026-12-22T19:11:31+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "time": "2026-12-22T19:26:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
   }
  ],
  "log": [
@@ -92,12 +116,20 @@
    "update": "Microsoft 指 Ivanti 憑證遭 AI 輔助攻擊濫用，用戶須立即輪替 Entra ID、GitHub 等憑證",
    "refocus": false,
    "dive_html": "用過 Ivanti 雲端 ITSM 的團隊，應先撤銷 Entra ID 應用程式密鑰，再查 Microsoft Graph 登入與信箱搜尋紀錄，最後處理 Jira、GitHub 等整合權杖。服務主體登入不經過使用者的多因素驗證，只重設員工密碼擋不住這條路。"
+  },
+  {
+   "at": "2026-12-22T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "BleepingComputer 報導，Ivanti 12 月 17 日首先在華盛頓資料中心區域偵測到攻擊，雖以封鎖 VPN 與限制存取圍堵，12 月 20 日前後仍擴散到其他環境，公司 21 日把所有 ITSM 雲端環境下線。可疑登入起初來自香港、中國與新加坡。Ivanti 說，攻擊者用 ARTEX 等 AI 工具濫用 ITSM 的正常功能，目前只知道少數客戶的資料可能受影響；事件限於 ITSM，其他產品的程式碼與建置環境彼此隔離。Ivanti 建議客戶停用匿名使用者功能，並已提供入侵指標供比對。",
+   "update": "Ivanti 證實 AI 工具助攻擊擴散，ITSM 雲端全面下線，籲客戶停用匿名使用者功能",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

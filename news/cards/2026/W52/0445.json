@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0445",
+ "title": "AI 編碼代理照裝有漏洞的套件，研究者推安裝前檢查工具",
+ "line": "三項涉及舊版漏洞套件的任務，沒有防護時每次都裝進有漏洞的版本",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T14:30:51+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "卡達計算研究所",
+   "Anthropic"
+  ],
+  "keyword": [
+   "nlip-depsguard",
+   "PyPI",
+   "Claude Code",
+   "供應鏈安全",
+   "相依套件"
+  ]
+ },
+ "summary_html": "卡達計算研究所兩名研究人員發現，只要專案要求，AI 編碼代理就會安裝有已知漏洞的軟體。他們讓代理執行 21 項程式任務，其中 9 項會導向有風險的安裝，並比較有無 nlip-depsguard 的差別；啟用工具後，代理發出的風險安裝指令全數被擋下。9 項中有 3 項要求已知有漏洞的舊版，或相依於這類版本的套件，沒有工具時每次都裝進有漏洞的版本。例如某個舊版 boto3 本身沒有公告，但往下兩層會帶進有漏洞的 urllib3。Claude Code 的自動模式在 Claude Haiku 5.5 的 16 次執行中擋下 2 次、在 Claude Opus 5.5 的 11 次中擋下 1 次，擋下的都是 PyPI 以外的來源；研究者說次數太少，不能推算失敗率。",
+ "dive_html": "問題在於代理把專案檔案列出的套件當成可信任的指令，而人工檢查往往也只看第一層。Python 套件安裝時就能執行程式碼，等到開專案才掃描已經太晚。較穩的做法是把檢查放在代理之外：用鎖定檔固定完整相依樹、在 CI 掃描間接相依，並讓代理在容器內安裝。這份測試規模小，數字適合拿來理解漏洞出在哪，不適合比較各家代理的安全性。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "讓 AI 代理在自己電腦上執行安裝指令的開發者，尤其是使用 Python 套件的專案。"
+  },
+  {
+   "name": "處置",
+   "html": "研究者提供 nlip-depsguard，在安裝前檢查套件與其相依項目。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Your AI agent installed a package, but who checked what came with it?",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+   "time": "2026-12-22T14:30:51+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

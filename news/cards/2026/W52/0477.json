@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0477",
+ "title": "Datum：腳本示範訓練的 40 億參數機器人代理，追平 270 億模型",
+ "line": "不需真人示範或更強的教師模型，估計訓練算力約為 PEAR 的 1/880",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Datum",
+   "機器人代理",
+   "Qwen3.5-4B",
+   "監督式微調",
+   "LIBERO"
+  ]
+ },
+ "summary_html": "論文研究如何把開放權重的視覺語言模型訓練成機器人代理。作者把 PEAR 的線上強化學習方法套到 Qwen3.5-4B，在 LIBERO 的 1,952 次嘗試只成功 4 次，連一次策略更新都不夠。他們改用 Datum：利用模擬器狀態自動產生腳本示範，同時監督推理與動作，並擴增資料讓代理適應不同動作表示、能從執行錯誤中恢復。只靠監督式微調，40 億參數的 Datum 在 LIBERO 成功率達 74.3%，與 270 億參數 PEAR 的 74.4% 相當，估計訓練算力約為後者的 1/880；它也能零樣本轉移到實體機器人。再加線上強化學習後，成功率升到 80.6%。",
+ "dive_html": "結論很務實：強化學習適合把已經會的技能磨得更穩，不適合讓小模型從零摸索。先用便宜的腳本示範解決冷啟動，小團隊就有機會用有限算力做出可用的機器人代理。前提是模擬器能提供完整狀態、任務也寫得出腳本；柔性物體或難以模擬的接觸，可能就拿不到這種免費示範。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.35146",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "+13",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

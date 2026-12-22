@@ -5,8 +5,8 @@
  "line": "首批夥伴含 AMD、Shopify、Epic Games，OpenAI 稱 GPT-Ada 能從零設計 RISC-V CPU 核",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-21T21:45:22+08:00",
- "updated_at": "2026-12-22T08:52:44+08:00",
- "version": 1,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -299,9 +299,42 @@
    "kind": "community",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "鈦媒體",
+   "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
+   "url": "https://www.tmtpost.com/8248846.html",
+   "time": "2026-12-22T18:40:16+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "鈦媒體",
+   "title": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+   "url": "https://www.tmtpost.com/8248911.html",
+   "time": "2026-12-22T18:40:07+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-22T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "鈦媒體整理 OpenAI 的公告與安全評估：在 OpenAI 的準備框架下，GPT-Ada 與 GPT-6.3 Astra 一樣，網路安全能力達「嚴重」門檻，生物化學與 AI 自我改進能力達「高」門檻。晶片設計測試中，最高推理強度下 90% 的生成設計通過全部硬性標準；合格設計的平均估算吞吐量為參考核的 5 倍，GPT-6.3 Astra 為 2.1 倍。在 SemiAnalysis 的 GDPx 基準上，GPT-Ada 持續模式得 37.1 分，Claude Fable 5.2 為 15.6 分。OpenAI 還稱，用 GPT-Ada 改寫後，Codex 中 GPT-6.3 Astra 的推理吞吐量提高逾 30%。首批夥伴名單另有 Diode Computers 與馬自達。",
+   "update": "OpenAI 將 GPT-Ada 網路安全能力列為「嚴重」等級，晶片設計基準得分逾 Claude Fable 5.2 兩倍",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 10,
   "regions": 5,

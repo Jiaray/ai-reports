@@ -5,8 +5,8 @@
  "line": "歐洲運輸業近期接連出現第三方外洩，歐洲之星已通知受影響客戶",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-21T05:54:16+08:00",
- "updated_at": "2026-12-21T20:50:56+08:00",
- "version": 2,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -147,6 +147,30 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ITPro",
+   "title": "Everything we know so far about the Eurostar data breach",
+   "url": "https://www.itpro.com/cyber-resilience/data-breaches/eurostar-data-breach-everything-we-know-so-far-as-rail-operator-confirms-customer-data-exposed-in-cyber-attack",
+   "time": "2026-12-22T19:43:30+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "ITPro",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "跨英吉利海峡高铁欧洲之星报告网安事件，乘客支付、护照、密码信息未泄露",
+   "url": "https://www.ithome.com/1/045/914.htm",
+   "time": "2026-12-22T19:33:36+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
  "log": [
@@ -157,12 +181,20 @@
    "html": "歐洲之星 12 月 20 日發布新聞稿、21 日多家媒體跟進，確認這起供應商 App 事件是資料外洩：攻擊者 17 日入侵一個未具名供應商的 App 後取得客戶資料。BleepingComputer 引述發言人說法，因調查仍在進行，無法透露受影響人數與被竊資料類型；The Register 與衛報報導，乘客的個人資料與即將出發的行程細節可能遭取得。歐洲之星提醒受影響客戶留意提及行程、要求確認付款或密碼的可疑電郵、簡訊與電話，不要點連結或開附件，查詢訂位應直接到官方網站或 App。衛報指西班牙國鐵 Renfe 也通報了資安事件。歐洲之星去年載客 2,000 萬人次，營運 51 列高速列車、往返德、比、法、荷、英 20 個目的地。",
    "update": "歐洲之星確認供應商 App 遭駭導致客戶資料外洩，乘客個資與行程細節恐遭竊",
    "refocus": false
+  },
+  {
+   "at": "2026-12-22T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "ITPro 引述法國外洩追蹤網站 FrenchBreaches 指出，可能外流的資料包括旅客姓名、電郵、電話與生日，以及 12 月行程的日期、訂位代號、路線、座位與特殊協助需求。歐洲之星尚未公布受影響人數，提醒客戶提防提到其行程，或要求確認付款、密碼與個資的電郵、簡訊和電話，訂位資訊應從官網或官方 App 查詢。",
+   "update": "歐洲之星供應商 App 遭駭，旅客生日、座位與訂位代號疑外流，官方籲防釣魚",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 7,
-  "regions": 3,
-  "media_weight": 11,
+  "outlets": 9,
+  "regions": 4,
+  "media_weight": 12,
   "community": {
    "hn": 0,
    "ptt": 0,

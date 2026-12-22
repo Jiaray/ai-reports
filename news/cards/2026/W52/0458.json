@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0458",
+ "title": "hacksider/Deep-Live-Cam：只要一張照片的即時換臉工具",
+ "line": "可用於視訊鏡頭與影片，內建不當內容檢查，另售預先建置版本",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Deep-Live-Cam",
+   "深偽",
+   "換臉"
+  ]
+ },
+ "summary_html": "Deep-Live-Cam 是 Python 寫成的開源換臉工具，只需一張照片就能在視訊鏡頭即時換臉，或製作深偽影片。README 列出的功能包括保留原本嘴形的 Mouth Mask、對多人同時套用不同臉孔的 Face Mapping，以及調整額頭與髮際線的遮罩。專案內建檢查，阻擋裸露、血腥與戰爭畫面等素材，並要求使用真人臉孔時須取得同意、公開分享時標示為深偽；作者說必要時可能加浮水印或關閉專案。除了開源版本，專案另提供 Windows、Mac 與各家 GPU 的預先建置版，稱含 30 多項獨家功能。",
+ "dive_html": "它的門檻低在「一張照片加即時輸出」，不需替特定人物訓練模型，這也正是視訊詐騙與假冒身分最需要的能力。內建檢查針對的是畫面內容，擋不了冒充他人；同意與標示只靠使用者自律。對企業來說，這類工具上榜的意義在於視訊畫面不能再單獨當成身分驗證，重要指示應改用另一個管道確認。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "hacksider/Deep-Live-Cam - real time face swap and one-click video deepfake with only a single image",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "time": null,
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "+412 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

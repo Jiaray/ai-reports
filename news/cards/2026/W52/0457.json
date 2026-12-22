@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0457",
+ "title": "開發者把 KokoroTTS 壓到 930 KB，瀏覽器內語音合成近千倍速",
+ "line": "作者自評自然度 4.45 分，接近原版的 4.52 分",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T08:48:53+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "KokoroTTS",
+   "語音合成",
+   "模型蒸餾"
+  ]
+ },
+ "summary_html": "開發者在 Hacker News 的 Show HN 展示從 KokoroTTS 蒸餾出的小型英文語音合成模型，貼文獲得 192 分。頁面列出的 Heart 語音源自 Kokoro-82M 的 af_heart，大小為 930 KB，速度為即時的 990 倍，自然度 4.45 分，原版為 4.52 分。作者說聲音直接在使用者的瀏覽器裡產生，新的 v3 引擎冷啟動的應用程式不到 1 MB。",
+ "dive_html": "不到 1 MB 的語音合成可以跟著網頁一起載入，對網頁遊戲、教學工具與離線應用的吸引力在於不必付雲端費用、也不必上傳文字。每個檔案看來只對應一種聲音，換取體積的代價是彈性。速度與自然度都是作者自己的測量，頁面沒有交代測試硬體，導入前應在低階手機上實測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "time": "2026-12-22T08:48:53+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "192 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51000025",
+   "family": "mesmer.tools",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 192,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

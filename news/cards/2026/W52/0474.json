@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0474",
+ "title": "Ichnia：350 億參數深度研究代理，另訓練醫學證據版本",
+ "line": "以結構化研究狀態記錄正反證據，BrowseComp 得分 88.1%",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Ichnia",
+   "深度研究代理",
+   "BrowseComp",
+   "醫療指引"
+  ]
+ },
+ "summary_html": "Ichnia 是一組 35B-A3B 的深度研究代理，分成通用版 Ichnia-base 與醫學版 Ichnia-med。為了避免壓縮上下文時遺失重點，代理會維護一份結構化的研究狀態，記下候選答案、支持與矛盾的證據及未解問題，每次更新都和工具輸出比對，以便追溯來源。訓練結合監督式微調與強化學習，醫學版再加入依相關性與時效挑選的醫學文獻。通用版在六項基準上領先 400 億參數以下的代理，BrowseComp 得分 88.1%；醫學版在指引生成的 MedProbeBench 得 52.4 分、指引修訂的 GuideEvo-Bench 得 20.8 分（滿分都是 100）。作者將開源通用版，並釋出部分訓練資料。",
+ "dive_html": "把矛盾證據也留在狀態裡，是醫學用途最有價值的設計，因為指引需要衡量證據強弱，而不只是找到一個答案。分數也說明了落差：找資料已接近成熟，修訂指引只有 20.8 分，還遠遠不能取代專家小組。較務實的用途是幫編寫者追蹤新文獻、標出哪些建議可能需要重看，最後判斷仍由人負責。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://huggingface.co/papers/2612.34550",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "+28",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

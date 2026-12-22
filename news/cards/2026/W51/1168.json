@@ -5,8 +5,8 @@
  "line": "內政部長 Burke 警告未來數月攻擊將增加，另有報導指 AI 自主攻擊讓資安公司人力吃緊",
  "born_at": "2026-12-20T08:49:04+08:00",
  "first_reported_at": "2026-12-20T01:00:41+08:00",
- "updated_at": "2026-12-22T14:49:29+08:00",
- "version": 3,
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -326,6 +326,54 @@
    "kind": "media",
    "region": "北美",
    "rank": 1
+  },
+  {
+   "name": "AP (Google News fallback)",
+   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5",
+   "time": "2026-12-22T14:15:00+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "ITPro",
+   "title": "Australian retailers scramble as sector hit by more cyber attacks",
+   "url": "https://www.itpro.com/cyber-resilience/cyber-attacks/australian-retailers-scramble-as-sector-hit-by-more-cyber-attacks",
+   "time": "2026-12-22T17:06:18+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "ITPro",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+   "time": "2026-12-22T15:12:12+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Euronews",
+   "title": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
+   "url": "https://www.euronews.com/video/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
+   "time": "2026-12-22T17:01:20+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
  "log": [
@@ -345,12 +393,20 @@
    "update": "澳洲情報首長稱網攻潮出自境外犯罪集團、非國家級駭客，Woolworths 網購停到 2027 年",
    "refocus": false,
    "dive_html": "官方定調為牟利犯罪，代表多數機構面對的是「誰的門沒關好就打誰」，降低對外暴露面與外洩憑證，比猜測地緣動機更有效。Woolworths 的例子則顯示，物流自動化一旦停擺，復原時間可能以月計，營運備援要把倉儲與配送系統算進去。"
+  },
+  {
+   "at": "2026-12-22T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "《衛報》報導，昆士蘭衛生部的第三方執照與法遵平台 Maple 在 12 月 7 至 10 日遭入侵，近 3 萬人與 6,900 家企業的資料被存取；State Trustees Victoria 與零售商 JB Hi-Fi 也是最新通報受影響的組織。澳洲資安機關表示，網攻數量比 2025 年增加逾 70%。內政部說，出事的是一個對外系統，由內部監控發現並已控制，沒有說明是否涉及 AI。總理 Albanese 警告，攻擊的速度、複雜度與持續性都在上升，籲民眾加強自我保護。",
+   "update": "澳洲網攻年增逾 70%，昆士蘭衛生部外部平台遭駭，近 3 萬人資料被存取",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 13,
+  "outlets": 15,
   "regions": 7,
-  "media_weight": 26,
+  "media_weight": 29,
   "community": {
    "hn": 0,
    "ptt": 0,

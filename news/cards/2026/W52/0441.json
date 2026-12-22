@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0441",
+ "title": "OpenWrt 修補 13 年舊漏洞，未登入即可取得路由器 root 權限",
+ "line": "CVSS 9.8 分，影響所有內含 uhttpd-mod-ubus 的版本，請更新到 25.12.7",
+ "born_at": "2026-12-22T20:48:02+08:00",
+ "first_reported_at": "2026-12-22T14:24:28+08:00",
+ "updated_at": "2026-12-22T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "OpenWrt LuCI 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenWrt"
+  ],
+  "keyword": [
+   "GHSA-788h-w5m4-j5xv",
+   "uhttpd",
+   "LuCI",
+   "路由器"
+  ]
+ },
+ "summary_html": "OpenWrt 本週釋出 25.12.7，修補管理介面所用網頁伺服器 uhttpd 的重大漏洞。任何能連到路由器管理介面的人，不必登入就能以 root 身分執行指令。uhttpd 與管理介面 LuCI 預設一起啟用；預設防火牆會擋下來自網際網路的連線，所以在標準設定下，攻擊者須位於區域網路，或其他獲准連到介面的網路。專案方表示，有問題的程式碼可追溯到 2013 年。回報者 jro-calif 在 armsr/armv8 版 25.12.6 示範取得 root；公告說攻擊方式取決於該版本的記憶體配置，但其他版本與架構也應視為可被利用，最輕微的後果是網頁伺服器當掉。",
+ "dive_html": "預設擋住外網降低了大規模掃描攻擊的機會，但不代表內網安全：訪客 Wi-Fi、被入侵的電腦或 IoT 裝置都可能連到管理介面。曾把管理頁開放到外網，或用 VPN 讓多人連入的據點應優先更新。暫時無法更新時，合理的做法是限制只有管理網段能連管理介面。許多市售路由器採用 OpenWrt 衍生韌體，修補時程可能落後官方，辦公室與測試環境的設備也應查一次韌體來源。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "2013 年以來所有內含 uhttpd-mod-ubus 的 OpenWrt 版本；編號 GHSA-788h-w5m4-j5xv，CVE 編號原文未提供；CVSS 9.8；利用狀態：已有 PoC（研究者在單一建置版本示範取得 root）。"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 OpenWrt 25.12.7 以上，或 11 月 6 日後的快照版；自行建置或單獨更新套件者，uhttpd 需為 2026.11.05~93b05e0b 以上。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "time": "2026-12-22T16:51:20+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Solidot",
+   "title": "OpenWrt 25.12.7 释出修复高危漏洞",
+   "url": "https://www.solidot.org/story?sid=86228",
+   "time": "2026-12-22T14:24:28+08:00",
+   "added_at": "2026-12-22T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
