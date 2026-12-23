@@ -30,7 +30,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | aihot | AIHOT | rss | https://aihot.virxact.com/rss |  | 15 | 是 | ai_curated | 新聞 | zh-CN | ai |  | 2026-11-25 | 2026-12-23 |  |
 | tldr_ai | TLDR AI | tldr_ai | https://tldr.tech/api/rss/ai |  | 15 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-25 | 2026-12-23 | 一期拆成每則（抓那期頁面） |
-| latentspace_ainews | Latent Space AINews | latentspace_ainews | https://www.latent.space/feed |  | 15 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-25 | 2026-12-22 | 只收 [AINews] 每日彙整，拆成每則 |
+| latentspace_ainews | Latent Space AINews | latentspace_ainews | https://www.latent.space/feed |  | 15 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-25 | 2026-12-23 | 只收 [AINews] 每日彙整，拆成每則 |
 | hn_ai | Hacker News | hackernews | https://news.ycombinator.com | AI,LLM,GPT,Claude,OpenAI,DeepSeek,Gemini,Agent | 15 | 是 | hn_ai | 新聞 | en | ai |  | 2026-11-25 | 2026-12-23 | 近 24 小時關鍵字搜尋（10 分以上） |
 | icsda | ICSDA 資安日報 | icsda | https://icsda.org.tw |  | 20 | 是 | icsda_digest | 新聞 | zh-TW | security |  | 2026-11-25 | 2026-12-23 | 主來源：最新一篇的今日新聞速覽 |
 | bleepingcomputer | BleepingComputer | rss | https://www.bleepingcomputer.com/feed/ |  | 30 | 是 | security_news | 新聞 | en | security |  | 2026-11-25 | 2026-12-23 |  |
@@ -47,13 +47,13 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | cocos_forum | Cocos 中文社區 | cocos_forum | https://forum.cocos.org |  | 60 | 是 | cocos_forum | 新聞 | zh-CN | dev |  | 2026-11-25 | 2026-12-23 | 近 7 天新帖，加上近 7 天有新回覆的技術版舊帖 |
 | cocos4 | Cocos 4 Releases | rss | https://github.com/cocos/cocos4/releases.atom |  | 40 | 是 | engines_media | 新聞 | en | dev | 是 | 2026-12-23 |  | 約兩週一版，釘選免得進板凳 |
 | cocos_cli | Cocos CLI Releases | rss | https://github.com/cocos/cocos-cli/releases.atom |  | 40 | 是 | engines_media | 新聞 | en | dev | 是 | 2026-12-23 |  | 跟 Cocos 4 同步發版，釘選免得進板凳 |
-| cocos4_prs | Cocos 4 合併紀錄 | cocos4_prs | https://github.com/cocos/cocos4/pulls |  | 30 | 是 | engines_media | 新聞 | en | dev |  | 2026-12-23 |  | 近 7 天合併的 PR，不含 CI、文件、測試與 Backport |
+| cocos4_prs | Cocos 4 合併紀錄 | cocos4_prs | https://github.com/cocos/cocos4/pulls |  | 30 | 是 | engines_media | 新聞 | en | dev |  | 2026-12-23 | 2026-12-23 | 近 7 天合併的 PR，不含 CI、文件、測試與 Backport |
 | yogonet | Yogonet International | rss | https://www.yogonet.com/international/rss.xml |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-23 |  |
 | igb | iGaming Business | rss | https://igamingbusiness.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-23 |  |
 | agbrief | Asia Gaming Brief | rss | https://agbrief.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-23 |  |
 | casinoorg | Casino.org News | rss | https://www.casino.org/news/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-23 |  |
 | github_trending | GitHub Trending | github | https://github.com/trending |  | 25 | 是 | github_trending | 開源專案 | en | dev |  | 2026-11-25 | 2026-12-22 | 日榜全收 |
-| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-22 |  |
+| intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-23 |  |
 | nl_chinai | ChinAI | newsletter | https://chinai.substack.com/feed |  | 3 | 是 | newsletter_picks | 新聞 | en | ai |  | 2026-11-25 | 2026-12-21 | AI 電子報，每期拆成每則 |
 | mobilegamer | Mobilegamer.biz | rss | https://mobilegamer.biz/feed/ |  | 30 | 是 | gamedev_news | 新聞 | en | dev |  | 2026-11-25 | 2026-12-22 |  |
 | nl_interconnects | Interconnects | newsletter | https://www.interconnects.ai/feed |  | 3 | 是 | newsletter_picks | 新聞 | en | ai |  | 2026-11-25 | 2026-12-22 | AI 電子報，每期拆成每則 |
@@ -138,12 +138,11 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pool_bbc_arts | BBC Entertainment & Arts | pool | https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-23 |  |
 | new_itpro_com | ITPro | rss | https://www.itpro.com/feeds.xml |  | 10 | 是 | discovered | 新聞 | en | scitech |  | 2026-11-26 | 2026-12-23 | 2026-11-26 自動進主線；網站 https://www.itpro.com |
 | statnews | STAT News | rss | https://www.statnews.com/feed/ |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-23 |  |
-| pew_research | Pew Research Center | rss | https://www.pewresearch.org/feed/ |  | 10 | 是 | society_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-19 | 民調與社會數據 |
 | whitehouse | White House | rss | https://www.whitehouse.gov/news/feed/ |  | 10 | 是 | policy_official | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-22 | 行政命令與聲明 |
 | npr_health | NPR Health | rss | https://feeds.npr.org/1128/rss.xml |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-23 |  |
 | guardian_china | The Guardian China | rss | https://www.theguardian.com/world/china/rss |  | 20 | 是 | cross_strait_news | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-23 |  |
 | pool_bbc_science | BBC Science & Environment | pool | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-23 |  |
-| guardian_culture | The Guardian Culture | rss | https://www.theguardian.com/culture/rss |  | 10 | 是 | culture_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-22 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
+| guardian_culture | The Guardian Culture | rss | https://www.theguardian.com/culture/rss |  | 10 | 是 | culture_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-23 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
 | cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2026-12-23 | 中央社影劇分類 |
 | pool_hrw | Human Rights Watch | pool | https://www.hrw.org/rss/news |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-22 |  |
 | pool_guardian_environment | The Guardian Environment | pool | https://www.theguardian.com/uk/environment/rss |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2026-12-23 |  |
@@ -164,6 +163,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 
 | 代號 | 名稱 | 抓法 | 網址 | 查詢 | 則數 | 正文 | 區塊 | 形式 | 語言 | 分類 | 釘選 | 加入日期 | 最近收錄 | 備註 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| pew_research | Pew Research Center | rss | https://www.pewresearch.org/feed/ |  | 10 | 是 | society_news | 新聞 | en | polsoc |  | 2026-11-26 | 2026-12-19 | 民調與社會數據 |
 | google_ai_blog | Google AI Blog | rss | https://blog.google/innovation-and-ai/technology/ai/rss/ |  | 5 | 是 | ai_official | 新聞 | en | ai |  | 2026-11-26 | 2026-12-18 | The Keyword 的 AI 專區 |
 | ggrasia | GGRAsia | rss | https://www.ggrasia.com/feed |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-18 |  |
 | gamedeveloper | Game Developer | rss | https://www.gamedeveloper.com/rss.xml |  | 40 | 是 | engines_media | 新聞 | en | dev |  | 2026-11-25 | 2026-12-18 |  |
