@@ -2,7 +2,7 @@
    全站共用的報頭、面板、功能鈕、地圖代幣在 assets/ui.css，一般外觀在 assets/look-standard.css。
    分段：排色、黃色提示條、外觀：地圖（新聞內文）、內文（摘要、AI 解讀）、列表列的展開箭頭與標題、標籤、找不到這個分類。 */
 /* ── 排色（兩色）：關注 --row-watch、其他 --row-other；data-row 由各頁 JS 寫（watch／other／lens），轉成 --row-c。
-   列表列左緣（rows.css）照主要主題所在的排；分類面板、各分類速覽的短線照分類所在的排（視角畫灰線）；沒有 data-row＝退回各處的中性色 ── */
+   只用在畫面上看得到排名或分類名的地方（分類面板、頁面地圖、來源狀態頁…），視角畫灰線；列表列、各分類速覽不用；沒有 data-row＝退回各處的中性色 ── */
 :root{--row-watch:#0b7a75;--row-other:#3b6d9a}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--row-watch:#58b8b1;--row-other:#7da0c2}}
 :root[data-theme=dark]{--row-watch:#58b8b1;--row-other:#7da0c2}

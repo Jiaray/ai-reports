@@ -221,8 +221,8 @@
           got.length > 1 ? jump() : null,
         ]),
         h('main', { id: 'main', class: 'th-main' }, main),
-        // 記號說明（rows.js；時間軸不用色線、上方小字不列分類）
-        got.length ? R.legend({ line: false, after: '時間、報導家數' }) : null,
+        // 記號說明（rows.js；上方小字不列分類）
+        got.length ? R.legend({ after: '時間、報導家數' }) : null,
       ],
     };
   }

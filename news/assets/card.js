@@ -363,8 +363,8 @@
       ...ctx.picks.map((p, i) => threadBox(p, ctx.lines[i])),
       src,
       tagsBox(card, ctx, cats, shown),
-      // 記號說明：只列記號（更新、更正、網路討論在這頁另有寫法）；沒有左緣色線，記號後面接分類與事件時間
-      R.legend({ cards: false, line: false, after: '分類與事件時間' }),
+      // 記號說明：只列記號（更新、更正、網路討論在這頁另有寫法）；記號後面接分類與事件時間
+      R.legend({ cards: false, after: '分類與事件時間' }),
       h('footer', { class: 'cd-foot' }, ['編號 ', h('span', { class: 'cd-id' }, [card.id])]),
     ].filter(Boolean));
     return [toolbar(), head, main];

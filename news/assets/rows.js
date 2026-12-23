@@ -1,10 +1,9 @@
 /* 新聞卡列表列（本日焦點、分類頁、事件串頁共用；暫時頁用不展開的 link()），掛 AIR.rows（介面見檔尾）。依賴 AIR.h、AIR.getJSON；A.tags 選用。
-   一列＝<details class="peek">：summary 是左緣色線、上方小字（分類・時間・家數）、標題、（補充或更正）更新句（每列一樣，沒有頭條樣式），
+   一列＝<details class="peek">：summary 是上方小字（分類・時間・家數）、標題、（補充或更正）更新句（每列一樣，沒有頭條樣式），
    右邊箭頭來自 report.css 的 .peek；點開在頁內展開，標題不是連結（summary 裡不放連結、不放標題元素）。
    收合時只用輕量條目；第一次展開才抓那張卡的檔，畫摘要、AI 解讀、領域欄位，
    最後一列「開新聞卡｜分類 X、Y｜標籤 ▾」，展開區最底下一顆「收起」。抓不到只在展開區顯示一行錯誤，收起再點開重抓。
-   分類名與色線讀 index.json：各頁拿到後呼叫一次 setIndex(index)（沒呼叫＝分類寫代號、沒有色線）。
-   左緣色線兩色：主要主題（topic 第一個）所在的分類屬「關注」排＝關注色，其他＝其他色（data-row，report.css 給 --row-c）。
+   分類名讀 index.json：各頁拿到後呼叫一次 setIndex(index)（沒呼叫＝分類寫代號）。左緣一條灰線，每列一樣，不帶意思。
    上方小字最前面是列記號（marks：緊急／遭利用、重要、熱門、切身、形式），頁尾前的記號說明用 legend()。
    樣式在 rows.css（.rw／.rw-*）。 */
 (() => {
@@ -268,32 +267,23 @@
     return out;
   }
 
-  // ── 分類與色線（index.json；setIndex 由各頁拿到 index.json 後呼叫一次）──
-  // cats：分類代號 → { title, row }（index 順序）；topicRow：主題 → 排代號（categories[].topics，視角三頁沒有主題）
+  // ── 分類（index.json；setIndex 由各頁拿到 index.json 後呼叫一次）──
+  // cats：分類代號 → 分類名（index 順序）
   let cats = new Map();
-  let topicRow = new Map();
   function setIndex(index) {
     cats = new Map();
-    topicRow = new Map();
     list(index && index.categories).forEach((x) => {
       if (!x || !str(x.id)) return;
-      cats.set(x.id, { title: str(x.title) || x.id, row: str(x.row) });
-      list(x.topics).forEach((t) => { if (str(t) && !topicRow.has(t)) topicRow.set(t, str(x.row)); });
+      cats.set(x.id, str(x.title) || x.id);
     });
   }
-  const catName = (id) => (cats.has(id) ? cats.get(id).title : id);
+  const catName = (id) => (cats.has(id) ? cats.get(id) : id);
   // 這張卡在哪些分類頁（輕量條目的 categories 的鍵，照 index 的順序；不在 index 的排最後）
   function catIds(c) {
     const own = c && c.categories && typeof c.categories === 'object' && !Array.isArray(c.categories) ? Object.keys(c.categories) : [];
     const order = [...cats.keys()];
     const rank = (id) => (order.includes(id) ? order.indexOf(id) : order.length);
     return own.filter((id) => str(id)).sort((a, b) => rank(a) - rank(b));
-  }
-  // 色線：主要主題在「關注」排 → watch，其他排 → other；沒有主題或不認得 → null（色線用分隔線色）
-  function lineOf(c) {
-    const main = c && Array.isArray(c.topic) ? c.topic[0] : '';
-    if (!topicRow.has(main)) return null;
-    return topicRow.get(main) === 'watch' ? 'watch' : 'other';
   }
 
   // ── 一列 ──
@@ -303,7 +293,7 @@
   //   extra：上方小字接在家數後的字串（社群頁的平台熱度「85 推」）
   //   known：頁面上已寫的字（事件串頁的事件串路徑「上層 › 子事件串」），展開後的標籤不重列
   //   tag：外層元素（預設 article；放進 <ol> 時給 li）；id
-  // 回傳外層元素（data-id＝編號、data-fq＝分類代號空白分隔，給頁面過濾；data-row＝色線）；編號不對或沒有標題回 null
+  // 回傳外層元素（data-id＝編號、data-fq＝分類代號空白分隔，給頁面過濾）；編號不對或沒有標題回 null
   // 上方小字：記號・這頁以外的分類（灰字）・時間・家數・頁面加的字・網路討論（row、link 共用）。
   // 「・」「、」由 rows.css 接在前一項後面（換行時不會落在行首）
   function topLine(c, o, others, tag) {
@@ -329,7 +319,7 @@
     ]) : null;
   }
   const outer = (c, o, all, cls, kids) => h(o.tag || 'article', {
-    class: cls, id: o.id || null, 'data-id': c.id, 'data-row': lineOf(c), 'data-fq': all.join(' '),
+    class: cls, id: o.id || null, 'data-id': c.id, 'data-fq': all.join(' '),
   }, kids);
 
   function row(c, o = {}) {
@@ -419,7 +409,6 @@
   // ── 記號說明（每頁最下方、頁尾前；本日焦點、分類頁、事件串頁、暫時頁、新聞卡頁；來源狀態頁不放）──
   // 樣本用同一個元件，每個一句定義。o：
   //   cards：false＝只列六個記號（新聞卡頁：更新、更正、網路討論在頁上另有寫法）
-  //   line：false＝不寫左緣色線那句（事件串頁、新聞卡頁沒有色線；一般外觀由 look-standard.css 藏）
   //   after：記號後面接什麼（預設「分類、時間、報導家數」）
   function legend(o = {}) {
     const upd = (fix) => h('span', { class: `rw-up${fix ? ' is-fix' : ''}` }, [h('span', { class: 'rw-up-k' }, [fix ? '更正 HH:MM' : '更新 HH:MM'])]);
@@ -435,8 +424,7 @@
       h('h2', { class: 'rw-lg-h', id: 'rw-lg-h' }, ['記號說明']),
       h('dl', { class: 'rw-lg-list' }, items.flatMap(([k, v]) => [h('dt', null, [k]), h('dd', null, [v])])),
       h('p', { class: 'rw-lg-note' }, [
-        o.line === false ? null : h('span', { class: 'rw-lg-line' }, ['左邊的色線：綠色是「關注」的題材，藍色是其他題材。']),
-        `${o.line === false ? '' : '上方小字裡的'}記號順序固定：緊急或遭利用、重要、熱門、切身、形式，之後才是${o.after || '分類、時間、報導家數'}。`,
+        `記號順序固定：緊急或遭利用、重要、熱門、切身、形式，之後才是${o.after || '分類、時間、報導家數'}。`,
       ]),
     ]);
   }
@@ -444,9 +432,9 @@
   // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。cardPath(id)：編號 → 卡檔路徑。
   // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（分類頁 category.js、暫時頁 adhoc.js 同一套）
   // marks(c)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
-  // setIndex(index)：讀 index.json 的分類（名稱、色線）；catName(id)、catIds(c)、lineOf(c)：分類名、卡的分類代號、色線（watch／other／null）
+  // setIndex(index)：讀 index.json 的分類名；catName(id)、catIds(c)：分類名、卡的分類代號
   A.rows = {
     row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,
-    setIndex, catName, catIds, lineOf,
+    setIndex, catName, catIds,
   };
 })();

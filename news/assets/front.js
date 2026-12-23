@@ -216,7 +216,7 @@
     // 不放「各分類」標題、說明與排名（使用者 2026-12-17 定案）：排只剩塊與塊之間的細線，排名留給輔助技術（aria-label）
     const block = ({ r, secs }) => {
       const empty = secs.filter((p) => !p.n);
-      return h('section', { class: 'fp-row', 'data-row': B.rowKey(r.id), 'aria-label': r.title || r.id }, [
+      return h('section', { class: 'fp-row', 'aria-label': r.title || r.id }, [
         ...secs.filter((p) => p.n).map(({ cat, pick }) => {
           // 同分類頁：上方小字不列這段的分類
           const rows = pick.map((c) => R.row(c, { page: cat.id, time: agoTime(c, now), tag: 'li' })).filter(Boolean);

@@ -1,9 +1,9 @@
 /* 新聞卡列表列（rows.js；本日焦點、分類頁、事件串頁；暫時頁的不展開列 .is-link）。規則對象只限 .rw／.rw-*（可加 :root[data-theme]、[data-look] 前綴）。
    收合的 summary 與箭頭用 report.css 的 .peek、.row-title；展開後的 .row-sum、.row-dive、.dive-label 用 site.css／report.css；
-   色線 --row-c 由 report.css 依 data-row 給（rows.js 照主要主題所在的排寫）；一般外觀在 look-standard.css。 */
+   一般外觀在 look-standard.css。 */
 
-/* ── 一列：左緣色線（關注一色、其他一色）；每列一樣，沒有頭條樣式（使用者定案） ── */
-.rw{margin:var(--space-2) 0;padding:6px 0 6px 12px;border-left:3px solid var(--row-c,var(--color-divider))}
+/* ── 一列：左緣一條灰線（只用來框出一列，不分顏色）；每列一樣，沒有頭條樣式（使用者定案） ── */
+.rw{margin:var(--space-2) 0;padding:6px 0 6px 12px;border-left:3px solid var(--color-divider)}
 .rw[hidden]{display:none}
 .rw .peek>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--space-3);row-gap:2px;align-items:start}
 .rw .peek>summary>*{grid-column:1}
@@ -88,7 +88,7 @@
 .rw-lg-list .rw-up{display:inline-block;margin:0;padding:2px 6px}
 .rw-lg-note{margin:var(--space-3) 0 0;font:400 13px/1.6 var(--font-body);color:var(--color-neutral-600)}
 
-/* ── 地圖：色線 4px 直線；記號、更新句圓角 ── */
+/* ── 地圖：左緣線 4px 直線；記號、更新句圓角 ── */
 [data-look=atlas] .rw{border-left-width:4px}
 [data-look=atlas] :is(.rw-act,.rw-mk,.rw-up,.rw-up-k,.rw-online){border-radius:var(--r-sm,6px)}
 
