@@ -25,7 +25,6 @@
   const list = (v) => (Array.isArray(v) ? v : []);
   const valid = (iso) => typeof iso === 'string' && !Number.isNaN(Date.parse(iso));
 
-  root.setAttribute('data-read', 'scan');
   app.classList.add('th');
 
   // 壞掉的百分比編碼 → 照原樣
@@ -140,12 +139,11 @@
       const gap = prev ? dayDiff(prev, day) : 0;
       if (gap >= GAP_DAYS) kids.push(h('li', { class: 'th-gap' }, [`⋯ ${gap} 天沒有新卡`]));
       prev = day;
-      const el = R.row(e, { cats: false, time: R.time(ev, R.mdw(ev)), tag: 'li', known });
+      const names = list(labels.get(e.id));
+      const lead = names.map((n) => h('span', { class: 'th-kid' }, [h('span', { class: 'visually-hidden' }, ['子事件串 ']), n]));
+      const el = R.row(e, { cats: false, time: R.time(ev, R.mdw(ev)), tag: 'li', known, lead });
       if (!el) return;
       el.classList.add('th-row');
-      const names = labels.get(e.id);
-      const t = names && el.querySelector('.rw-tm');
-      if (t) t.after(...names.map((n) => h('span', { class: 'th-kid' }, [h('span', { class: 'visually-hidden' }, ['子事件串 ']), n])));
       kids.push(el);
     });
     const rows = kids.filter((k) => k.classList.contains('th-row'));

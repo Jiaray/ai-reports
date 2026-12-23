@@ -66,6 +66,31 @@
     else swap();
     document.dispatchEvent(new CustomEvent('air-look'));
   }
+  // ── 閱讀字級（全站共用，存 air-size）：寫 <html data-size>，CSS 的 --tx 倍率（site.css）；標準不寫 ──
+  var SIZE_KEY = 'air-size';
+  var SIZES = [['s', '小'], ['m', '標準'], ['l', '大'], ['xl', '特大']];
+  function getSize() {
+    try {
+      var v = localStorage.getItem(SIZE_KEY);
+      return v === 's' || v === 'l' || v === 'xl' ? v : 'm';
+    } catch (e) {
+      return 'm';
+    }
+  }
+  function applySize(v) {
+    if (v === 'm') root.removeAttribute('data-size');
+    else root.setAttribute('data-size', v);
+  }
+  function setSize(v) {
+    applySize(v);
+    try {
+      if (v === 'm') localStorage.removeItem(SIZE_KEY);
+      else localStorage.setItem(SIZE_KEY, v);
+    } catch (e) { /* 無法儲存就只套用本頁 */ }
+    document.dispatchEvent(new CustomEvent('air-size'));
+  }
+  applySize(getSize());
+
   function getLook() { return readLook(looks()); }
   applyLook(readLook());
   // look-standard.js 在後面載入：全部腳本跑完再核一次（沒有 A.look 就退回藍圖）
@@ -76,6 +101,10 @@
     if (e.key === KEY || e.key === null) {
       applyTheme(readTheme());
       changed();
+    }
+    if (e.key === SIZE_KEY || e.key === null) {
+      applySize(getSize());
+      document.dispatchEvent(new CustomEvent('air-size'));
     }
     if (e.key === LOOK_KEY || e.key === null) {
       applyLook(getLook());
@@ -146,6 +175,7 @@
   window.AIR = {
     h: h, getJSON: getJSON,
     THEMES: THEMES, getTheme: readTheme, setTheme: setTheme, themeLabel: themeLabel,
+    SIZES: SIZES, getSize: getSize, setSize: setSize,
     looks: looks, getLook: getLook, setLook: setLook,
   };
 })();

@@ -3,63 +3,52 @@
    分段：排色、黃色提示條、外觀：地圖（新聞內文）、內文（摘要、AI 解讀）、列表列的展開箭頭與標題、標籤、找不到這個分類。 */
 /* ── 排色（兩色）：關注 --row-watch、其他 --row-other；data-row 由各頁 JS 寫（watch／other／lens），轉成 --row-c。
    只用在畫面上看得到排名或分類名的地方（分類面板、頁面地圖、來源狀態頁…），視角畫灰線；列表列、各分類速覽不用；沒有 data-row＝退回各處的中性色 ── */
-:root{--row-watch:#0b7a75;--row-other:#3b6d9a}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--row-watch:#58b8b1;--row-other:#7da0c2}}
-:root[data-theme=dark]{--row-watch:#58b8b1;--row-other:#7da0c2}
+:root{--row-watch:light-dark(#2f6f6a,#7dbab3);--row-other:light-dark(#3b6d9a,#7da0c2)}
 [data-row=watch]{--row-c:var(--row-watch)}
 [data-row=other]{--row-c:var(--row-other)}
 [data-row=lens]{--row-c:var(--color-neutral-300)}
 
 /* 黃色提示條 .stale（本日焦點時間窗內沒有卡時的「最近一批」，front.js）：不凍結（不疊兩條黏頂的列）。負上邊距抵掉 .wrap 上內距；border-image 鋪滿視窗寬
    （100vw 會多出捲軸寬、橫向捲動）。字色對合成底色淺 7.5:1、深 8.8:1；另有警告圖示，不只靠顏色 */
-:root{--stale-tint:rgb(242 183 5 / .22);--stale-fg:#5a4300}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--stale-tint:rgb(242 183 5 / .16);--stale-fg:#f3d36b}}
-:root[data-theme=dark]{--stale-tint:rgb(242 183 5 / .16);--stale-fg:#f3d36b}
-.stale{display:flex;align-items:center;justify-content:center;gap:8px;margin:calc(-1 * var(--space-8)) 0 var(--space-3);padding:7px 0;border-image:conic-gradient(var(--stale-tint) 0 0) fill 0 // 0 100vw;color:var(--stale-fg);font:600 14px/1.4 var(--font-body);letter-spacing:.02em;text-align:center}
+:root{--stale-tint:light-dark(rgb(222 176 58 / .2),rgb(222 176 58 / .13));--stale-fg:light-dark(#5a4511,#e6cc85)}
+.stale{display:flex;align-items:center;justify-content:center;gap:8px;margin:calc(-1 * var(--space-2)) 0 var(--space-2);padding:8px 0;border-image:conic-gradient(var(--stale-tint) 0 0) fill 0 // 0 100vw;color:var(--stale-fg);font:500 14px/1.5 var(--font-body);text-align:center}
 .stale-ico,.stale-ico svg{display:block;flex:none}
-@media(max-width:40em){.stale{margin-top:calc(-1 * var(--space-6))}}
 /* 強制色彩可能拿掉 border-image 底色 → 改底線 */
 @media(forced-colors:active){.stale{border-image:none;border-bottom:1px solid}}
 
-/* ── 外觀：地圖（新聞內文；報頭、圓角等在 assets/ui.css）── */
-[data-look=atlas] .row-title{font:700 20px/1.45 var(--font-heading)}
-[data-look=atlas] .row-sum{font:400 16.5px/1.7 var(--font-body)}
-[data-look=atlas] .row-dive{border-left:0;padding:var(--space-3) var(--space-4);background:var(--color-neutral-200);color:var(--color-neutral-800);font:400 16px/1.7 var(--font-body)}
-/* 藍圖「AI 解讀」標籤：亮藍實心、反白粗字，比鋼藍主色搶眼。定案：淺 #1765c9＋白字 5.6:1、深 #5aa2ff＋深藍字 7.0:1。
-   :not() 排除地圖、一般（藍圖可能沒有 data-look） */
-:root{--ai-bg:#1765c9;--ai-fg:#fff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ai-bg:#5aa2ff;--ai-fg:#0b1622}}
-:root[data-theme=dark]{--ai-bg:#5aa2ff;--ai-fg:#0b1622}
-:root:not([data-look=atlas]):not([data-look=standard]) .dive-label{display:inline-block;padding:3px 7px;margin-right:var(--space-2);background:var(--ai-bg);color:var(--ai-fg);font:700 12.5px/1.25 var(--font-body);letter-spacing:.05em;vertical-align:1px}
-@media(forced-colors:active){.dive-label{border:1px solid}}
-[data-look=atlas] .dive-label{color:var(--color-text);font:700 13px/1 var(--font-body);letter-spacing:.06em}
-[data-look=atlas] .dive-label::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;background:var(--sec-c);vertical-align:1px}
-
-/* ── 內文（列表列展開、新聞卡頁）── rows.js 在句末分段成 <p>；區塊間距大於段距。
+/* ── 內文（列表列展開、新聞卡頁；字級行距在 site.css）── rows.js 在句末分段成 <p>；區塊間距大於段距。
    text-spacing-trim 不支援照舊；hanging-punctuation 只 Safari */
 .row-sum p,.row-dive p{margin:0}
-.row-sum p+p,.row-dive p+p{margin-top:.75em}
+.row-sum p+p,.row-dive p+p{margin-top:.95em}
 :is(.row-sum,.row-dive){text-spacing-trim:trim-start;hanging-punctuation:allow-end}
 /* 列表列展開區（rows.js 的 .more-body）：直排、區塊間距 */
-.more-body>.row-dive{margin-top:var(--space-2)}
-.more-body{display:flex;flex-direction:column;gap:var(--space-2)}
+.more-body{display:flex;flex-direction:column;gap:var(--space-4)}
+/* AI 解讀：標籤自成一行當小標，跟上面的摘要（原文事實）分得開。藍圖左側細線、地圖淡底圓角、一般上方細線 */
+.dive-label{display:block;margin-bottom:4px;font:600 13.5px/1.6 var(--font-body);letter-spacing:.02em;color:var(--color-accent-700)}
+.row-dive{padding:2px 0 2px var(--space-4);border-left:2px solid var(--color-accent-300)}
+[data-look=atlas] .row-dive{padding:14px 18px 16px;border-left:0;border-radius:var(--r-md);background:var(--color-neutral-100)}
+[data-look=standard] .row-dive{padding:var(--space-4) 0 0;border-left:0;border-top:1px solid var(--color-divider)}
+[data-look=standard] .dive-label{color:var(--color-text);font-size:14px}
 
-/* ── 列表列的收合＋展開箭頭 .peek（<details>；rows.js）與標題字級：有列表列的頁（本日焦點、分類頁、事件串頁）設 data-read=scan ── */
+/* ── 列表列的收合＋展開箭頭 .peek（<details>；rows.js） ── */
 .peek>summary{display:flex;align-items:flex-start;gap:var(--space-3);list-style:none;cursor:pointer}
 .peek>summary::-webkit-details-marker{display:none}
 .peek>summary>.row-title{flex:1;min-width:0}
-.peek>summary::after{content:"";flex:none;width:7px;height:7px;margin:9px 4px 0 0;border-right:1.5px solid var(--color-neutral-600);border-bottom:1.5px solid var(--color-neutral-600);transform:rotate(45deg)}
-.peek[open]>summary::after{margin-top:13px;transform:rotate(-135deg)}
-.peek[open]>summary{margin-bottom:var(--space-2)}
-.peek>summary:hover .row-title{color:var(--color-accent-700)}
-.peek>summary:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
-
-[data-read=scan] .row-title{font:600 16.5px/1.6 var(--font-body)}
+.peek>summary::after{content:"";flex:none;width:7px;height:7px;margin:9px 4px 0 0;border-right:1.5px solid var(--color-neutral-600);border-bottom:1.5px solid var(--color-neutral-600);transform:rotate(45deg);transition:transform .25s var(--ease),translate .25s var(--ease)}
+.peek[open]>summary::after{transform:rotate(225deg);translate:0 4px}
+.peek>summary:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:-2px;border-radius:var(--r-sm)}
+/* 展開、收合：高度推開、內容淡入（::details-content，不支援就直接開） */
+@supports selector(::details-content){
+:root{interpolate-size:allow-keywords}
+.peek::details-content{block-size:0;opacity:0;overflow:clip;transition:block-size .28s var(--ease),opacity .2s,content-visibility .28s allow-discrete}
+.peek[open]::details-content{block-size:auto;opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.peek::details-content,.peek>summary::after{transition:none}}
 
 /* ── 標籤（tags.js）── 定案：開關收合的清單淡化。開關 .tg-tg 接在最後一列尾：列表列 .rw-acts（rows.js 的「標籤」），
    新聞卡頁沒有可併入的列時自成 .tg-bar（card.js 的「其他標籤」）。淡化靠 --color-neutral-600／700（皆 ≥ 4.5:1），不用 opacity（對比不足）。
    列表列的清單分基本、加值兩段（.tg-sec，各一行小標）。觸控：透明 ::before 補到 44px、外觀不變 */
-.tg-tg{position:relative;display:inline-flex;align-items:center;gap:3px;margin:0;padding:0;border:0;background:none;cursor:pointer;font:400 12px/1.5 var(--font-body);letter-spacing:.04em;color:var(--color-neutral-600);white-space:nowrap;vertical-align:baseline;-webkit-tap-highlight-color:transparent}
+.tg-tg{position:relative;display:inline-flex;align-items:center;gap:3px;margin:0;padding:0;border:0;background:none;cursor:pointer;font:400 14px/1.5 var(--font-body);color:var(--color-neutral-600);white-space:nowrap;vertical-align:baseline;-webkit-tap-highlight-color:transparent}
 .tg-tg::before{content:"";position:absolute;inset:-6px -8px}
 .tg-tg::after{content:"";width:.38em;height:.38em;margin-left:2px;border:solid currentColor;border-width:0 1.2px 1.2px 0;transform:translateY(-.12em) rotate(45deg);transition:transform .15s}
 .tg-tg[aria-expanded=true]::after{transform:translateY(.08em) rotate(-135deg)}
@@ -68,8 +57,8 @@
 .tg-bar{margin-top:var(--space-2)}
 .tg-panel{margin-top:var(--space-1)}
 .tg-sec+.tg-sec{margin-top:var(--space-2)}
-.tg-sec-h{margin:0 0 2px;font:600 12px/1.5 var(--font-body);letter-spacing:.04em;color:var(--color-neutral-700)}
-.tg-list{margin:0;font:400 12.5px/1.6 var(--font-body)}
+.tg-sec-h{margin:0 0 4px;font:600 13.5px/1.6 var(--font-body);color:var(--color-text)}
+.tg-list{margin:0;font:400 13.5px/1.75 var(--font-body)}
 .tg-row{display:flex;gap:.9em}
 .tg-row dt{flex:0 0 4.2em;color:var(--color-neutral-600)}
 .tg-row dd{margin:0;min-width:0;color:var(--color-neutral-700)}
@@ -87,7 +76,7 @@
 [data-look=atlas] .tg-tg:focus-visible{border-radius:var(--r-sm)}
 
 /* ── 找不到這個分類（report.js：不認得的 ?c=）：先求看得懂、回得去 ── */
-.wip-kicker{margin:var(--space-3) 0 0;font:600 13px/1.4 var(--font-heading);letter-spacing:.06em;color:var(--color-neutral-600)}
+.wip-kicker{margin:var(--space-3) 0 0;font:400 14px/1.5 var(--font-body);color:var(--color-neutral-600)}
 .wip-kicker+.mast-title{margin-top:var(--space-1)}
 .wip-head .mast-title:focus{outline:0}
 .wip-head .mast-title:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:4px}
@@ -96,6 +85,5 @@
 .wip-back{margin:var(--space-2) 0 0;font:600 15px/1.6 var(--font-body)}
 .wip-back a:hover{color:var(--color-accent-800);text-decoration:underline;text-underline-offset:3px}
 .wip-back a:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
-[data-look=atlas] .wip-kicker{font-family:var(--font-num);letter-spacing:.04em}
 @media(pointer:coarse){.wip-back a{display:inline-flex;align-items:center;min-height:44px}}
 

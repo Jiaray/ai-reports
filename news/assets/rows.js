@@ -294,18 +294,20 @@
   //   known：頁面上已寫的字（事件串頁的事件串路徑「上層 › 子事件串」），展開後的標籤不重列
   //   tag：外層元素（預設 article；放進 <ol> 時給 li）；id
   // 回傳外層元素（data-id＝編號、data-fq＝分類代號空白分隔，給頁面過濾）；編號不對或沒有標題回 null
-  // 上方小字：記號・這頁以外的分類（灰字）・時間・家數・頁面加的字・網路討論（row、link 共用）。
-  // 「・」「、」由 rows.css 接在前一項後面（換行時不會落在行首）
+  //   lead：小字裡記號後面先放的節點（事件串頁的子事件串名）
+  // 小字（row、link 共用）：.rw-in（記號、lead、這頁以外的分類、家數、頁面加的字、網路討論）＋時間。
+  // 時間自成一個節點：藍圖寬版把它放到左欄，其他外觀接在後面（rows.css）
   function topLine(c, o, others, tag) {
     const outlets = c.heat && Number.isInteger(c.heat.outlets) && c.heat.outlets > 0 ? c.heat.outlets : 0;
-    return h(tag, { class: 'rw-mt' }, [
+    const kids = [
       ...marks(c),
+      ...list(o.lead),
       ...(o.cats === false ? [] : others.map((s) => h('span', { class: 'rw-ty' }, [catName(s)]))),
-      o.time || null,
       outlets ? h('span', { class: 'rw-n' }, [`${outlets} 家`]) : null,
       ...list(o.extra).filter((x) => str(x)).map((x) => h('span', { class: 'rw-n' }, [x])),
       c.online_only === true ? h('span', { class: 'rw-online' }, ['網路討論，未經媒體證實']) : null,
-    ]);
+    ].filter(Boolean);
+    return h(tag, { class: 'rw-mt' }, [kids.length ? h('span', { class: 'rw-in' }, kids) : null, o.time || null]);
   }
   // 最後一段 log：補充「更新 HH:MM」、更正紅色「更正 HH:MM」＋該段的更新句（更正句開頭的「更正：」不重寫）
   function updLine(c) {
@@ -368,7 +370,9 @@
     let state = 'idle'; // idle → loading → done；失敗回 idle
     async function fill() {
       state = 'loading';
-      body.replaceChildren(h('p', { class: 'rw-wait' }, ['載入中…']));
+      body.replaceChildren(h('div', { class: 'rw-wait', role: 'status' }, [
+        h('span', { class: 'visually-hidden' }, ['載入中…']), h('i'), h('i'), h('i'),
+      ]));
       try {
         const [card, table] = await Promise.all([fetchCard(c), aliases(), A.tags ? A.tags.load() : null]);
         // 標籤：這張卡的分類名、頁面上已寫的字（known）→ 不重列；事件串連到事件串頁
@@ -387,6 +391,14 @@
     }
     // toggle 不冒泡：掛在每個 details 上；頁面重畫時設 open 也會觸發（卡檔已在快取）
     det.addEventListener('toggle', () => { if (det.open && state === 'idle') fill(); });
+    // 手指碰到、滑鼠停住、鍵盤走到就先抓卡檔（快取在 fetchCard），點開時多半已經到了；抓不到不管，展開時再報錯
+    const sum = det.firstChild;
+    const warm = () => { if (state === 'idle') fetchCard(c).catch(() => {}); };
+    let rest = 0;
+    sum.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') rest = setTimeout(warm, 80); });
+    sum.addEventListener('pointerleave', () => clearTimeout(rest));
+    sum.addEventListener('pointerdown', warm);
+    sum.addEventListener('focus', warm);
     const el = outer(c, o, all, 'rw', [det]);
     return el;
   }
@@ -420,21 +432,80 @@
         [h('span', { class: 'rw-online' }, ['網路討論']), '只有社群討論，還沒有媒體證實。'],
       );
     }
-    return h('section', { class: 'rw-lg', 'aria-labelledby': 'rw-lg-h' }, [
-      h('h2', { class: 'rw-lg-h', id: 'rw-lg-h' }, ['記號說明']),
+    return h('section', { class: 'rw-lg', 'aria-labelledby': 'rw-lg-h' }, [h('details', { class: 'rw-lg-d' }, [
+      h('summary', { class: 'rw-lg-s' }, [h('h2', { class: 'rw-lg-h', id: 'rw-lg-h' }, ['記號說明'])]),
       h('dl', { class: 'rw-lg-list' }, items.flatMap(([k, v]) => [h('dt', null, [k]), h('dd', null, [v])])),
       h('p', { class: 'rw-lg-note' }, [
-        `記號順序固定：緊急或遭利用、重要、熱門、切身、形式，之後才是${o.after || '分類、時間、報導家數'}。`,
+        `記號順序固定：緊急或遭利用、重要、熱門、切身、形式，之後才是${o.after || '分類、報導家數'}。`,
       ]),
-    ]);
+      o.cards !== false ? h('p', { class: 'rw-lg-note rw-lg-key' }, ['鍵盤：J 下一則、K 上一則、Enter 展開或收起、O 開新聞卡。']) : null,
+    ])]);
   }
+
+  // ── 鍵盤：J／K 在列表列之間移動（略過收合的天）、O 開焦點所在的卡；打字中、按著 Ctrl／⌘／Alt、面板開著時不攔 ──
+  const heads = () => [...document.querySelectorAll('#main .rw .peek > summary, #main .rw-go')].filter((el) => el.checkVisibility ? el.checkVisibility() : el.offsetParent);
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+    const k = e.key.toLowerCase();
+    if (k !== 'j' && k !== 'k' && k !== 'o') return;
+    const on = document.activeElement;
+    if (on && (/^(input|textarea|select)$/i.test(on.tagName) || on.isContentEditable || on.closest('.dd-panel, .fp-alm-in'))) return;
+    const all = heads();
+    if (!all.length) return;
+    const here = on && on.closest ? on.closest('.rw') : null;
+    if (k === 'o') {
+      const id = here && here.dataset.id;
+      if (id) { keepTrail(); location.assign(`card.html#${id}`); }
+      return;
+    }
+    e.preventDefault();
+    let i = here ? all.findIndex((el) => here.contains(el)) : -1;
+    if (i < 0) { // 焦點不在列上：從畫面裡第一則開始
+      const top = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bar-h')) || 0;
+      i = all.findIndex((el) => el.getBoundingClientRect().top >= top) - (k === 'j' ? 1 : 0);
+    }
+    const next = all[Math.min(all.length - 1, Math.max(0, i + (k === 'j' ? 1 : -1)))];
+    next.focus({ preventScroll: true });
+    next.scrollIntoView({ block: 'nearest' });
+  });
+
+  // ── 清單的順序帶給新聞卡頁（上一則／下一則；sessionStorage，只在這個分頁有效）：從清單點「開新聞卡」時記下 ──
+  const TRAIL_KEY = 'air-trail';
+  function keepTrail() {
+    const h1 = document.querySelector('#app h1');
+    const seen = new Set();
+    const items = [...document.querySelectorAll('#main .rw[data-id]')].map((el) => {
+      const t = el.querySelector('.rw-title');
+      const text = t ? t.firstChild.textContent : '';
+      if (!text || seen.has(el.dataset.id)) return null;
+      seen.add(el.dataset.id);
+      return [el.dataset.id, text];
+    }).filter(Boolean);
+    try {
+      sessionStorage.setItem(TRAIL_KEY, JSON.stringify({ from: h1 ? h1.textContent : '', items }));
+    } catch (e) { /* 存不了：新聞卡頁就沒有上一則／下一則 */ }
+  }
+  // → { from, prev, next }（prev、next＝[編號, 標題] 或 null）；這張不在清單裡回 null
+  function trail(id) {
+    try {
+      const t = JSON.parse(sessionStorage.getItem(TRAIL_KEY) || 'null');
+      const items = list(t && t.items).filter((x) => Array.isArray(x) && cardPath(x[0]) && str(x[1]));
+      const i = items.findIndex((x) => x[0] === id);
+      return i < 0 || items.length < 2 ? null : { from: str(t.from), prev: items[i - 1] || null, next: items[i + 1] || null };
+    } catch (e) { return null; }
+  }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('#main .rw a[href^="card.html#"]');
+    if (a) keepTrail();
+  }, true);
 
   // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。cardPath(id)：編號 → 卡檔路徑。
   // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（分類頁 category.js、暫時頁 adhoc.js 同一套）
   // marks(c)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
+  // trail(id)：點進這張卡的那份清單裡的上一則、下一則（新聞卡頁）
   // setIndex(index)：讀 index.json 的分類名；catName(id)、catIds(c)：分類名、卡的分類代號
   A.rows = {
     row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,
-    setIndex, catName, catIds,
+    setIndex, catName, catIds, trail,
   };
 })();

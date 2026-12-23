@@ -17,7 +17,6 @@
   const root = document.documentElement;
   const WEEK = '日一二三四五六';
   const TAIPEI_MS = 8 * 3600 * 1000;
-  root.setAttribute('data-read', 'scan');
   app.classList.add('fp');
 
   let index = null; // 抓不到＝null：分類名稱退回代號、沒有各分類速覽
@@ -234,6 +233,41 @@
     };
     return h('section', { class: 'fp-map', 'aria-label': '各分類' }, ps.map(block));
   }
+  // 分類目錄（寬螢幕固定在左邊，front.css 決定放不放）：點了捲到那一段；捲動時標目前那一段（aria-current）
+  function toc(ps) {
+    if (!ps) return null;
+    return h('nav', { class: 'fp-toc', 'aria-label': '這一頁的分類' }, [h('ul', null, ps.flatMap(({ secs }, ri) => secs.filter((p) => p.n).map(({ cat }, i) => {
+      const a = h('a', { href: `#fp-s-${cat.id}`, 'data-c': cat.id }, [nameOf(cat)]);
+      a.addEventListener('click', (e) => {
+        const el = app.querySelector(`.fp-sec[data-c="${CSS.escape(cat.id)}"]`);
+        if (!el || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        el.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
+        el.querySelector('.fp-sec-a').focus({ preventScroll: true });
+      });
+      return h('li', { class: ri && !i ? 'is-row' : null }, [a]);
+    })))]);
+  }
+  let spyWait = false;
+  function spy() {
+    if (spyWait) return;
+    spyWait = true;
+    requestAnimationFrame(() => {
+      spyWait = false;
+      const links = [...app.querySelectorAll('.fp-toc a')];
+      if (!links.length || !links[0].offsetParent) return;
+      const secs = [...app.querySelectorAll('.fp-sec')];
+      const end = window.scrollY + window.innerHeight >= root.scrollHeight - 4;
+      const on = end ? secs[secs.length - 1] : secs.filter((el) => el.getBoundingClientRect().top < window.innerHeight * 0.3).pop() || secs[0];
+      links.forEach((a) => {
+        if (on && a.dataset.c === on.dataset.c) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    });
+  }
+  window.addEventListener('scroll', spy, { passive: true });
+  window.addEventListener('resize', spy);
   // 列的卡沒變、只有張數變了（含過午夜）：就地改「看今天全部 N 張」
   function syncCounts(ps) {
     (ps || []).flatMap((r) => r.secs).forEach((p) => {
@@ -272,6 +306,7 @@
         h('h1', { class: 'mast-title' }, [TITLE]),
         AL ? AL.render(today(), { open: almOpen, reads: reads() }) : null, // 日期在標題右邊，點開才浮出月曆
       ]),
+      map ? toc(picked.plan) : null,
       main,
       // 記號說明（rows.js）
       map ? R.legend() : null,
@@ -281,6 +316,7 @@
       ]), srcEntry(now)]),
     ]);
     document.title = `${TITLE}｜AI Reports`;
+    spy();
     const find = (id) => [...app.querySelectorAll('#main [data-id]')].find((el) => el.dataset.id === id);
     opened.forEach((id) => {
       const d = find(id) && find(id).querySelector('details');

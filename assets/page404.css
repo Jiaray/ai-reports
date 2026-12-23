@@ -1,4 +1,3 @@
-/* 404（404.html、page404.js）。規則對象只限 .nf／.nf-*（可加 [data-look] 前綴）。說明一段＋三個連結，三種外觀共用，一般外觀只換連結色。 */
+/* 404（404.html、page404.js）。規則對象只限 .nf／.nf-*（可加 [data-look] 前綴）。說明一段＋三個連結，三種外觀共用。 */
 .nf-msg{margin:var(--space-6) 0 0;font:400 16px/1.8 var(--font-body)}
 .nf-msg a{margin-right:var(--space-4);font-weight:600}
-[data-look=standard] .nf-msg a{color:var(--link)}

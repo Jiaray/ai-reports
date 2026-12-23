@@ -15,8 +15,6 @@
   let vwBox = null; // 版面按鈕＋面板：建一次，重畫工具列時放回最右邊
   let cmBox = null; // 「分類」下拉：index 到了建一次
 
-  // 分類頁只用標題列：data-read 固定 scan（列表列借 .peek、.row-title 樣式），不存；外觀由 site.js 套（air-look）
-  root.setAttribute('data-read', 'scan');
 
   // 工具列（bar.js）：新聞首頁（連本日焦點）　右邊一組：分類｜事件串｜版面
   const editions = () => B.toolbar([

@@ -4,24 +4,26 @@
    還沒產生、外觀：地圖、外觀：一般、觸控與強制色彩 */
 
 /* ── 報頭：大標題下一行「最後一輪 M/D HH:MM・近 24 小時 N 輪・N 個抓取單位」 ── */
-.sx-sub{margin:0 0 var(--space-3);font:500 15px/1.5 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
+/* 這一頁是表格，頁寬放到 920px（其他頁 780px） */
+.wrap:has(>.sx){--page:920px}
+.sx-sub{margin:0 0 var(--space-3);font:400 14.5px/1.6 var(--font-num);color:var(--color-neutral-600)}
 .sx{margin-top:var(--space-4)}
 .sx-ico,.sx-ico svg{display:inline-block;flex:none;vertical-align:-2px}
 
 /* ── 狀態標記：圖示＋文字（不只靠顏色） ── */
-.sx-st{display:inline-flex;align-items:center;gap:4px;font:600 12.5px/1.35 var(--font-body);white-space:nowrap}
+.sx-st{display:inline-flex;align-items:center;gap:4px;font:400 13px/1.35 var(--font-body);white-space:nowrap}
 .sx-st-ok{color:var(--color-good)}
 .sx-st-err{color:var(--color-hot)}
 .sx-st-near{color:var(--stale-fg)}
 .sx-st-empty,.sx-st-bench,.sx-st-pending,.sx-st-off{color:var(--color-neutral-600)}
 
-/* ── 篩選列：全部｜連不上｜快進板凳｜沒有新稿（選中實心；0 個的停用） ── */
+/* ── 篩選列：全部｜連不上｜快進板凳｜沒有新稿（選中填底；0 個的停用） ── */
 .sx-filter{display:flex;flex-wrap:wrap;gap:var(--space-2)}
-.sx-fb{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:4px 10px;border:1px solid var(--color-divider);background:transparent;color:var(--color-neutral-700);font:600 13.5px/1.2 var(--font-body);cursor:pointer}
-.sx-fb-n{font:600 13px/1 var(--font-heading);color:var(--color-neutral-600)}
+.sx-fb{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:4px 12px;border:1px solid var(--color-neutral-300);border-radius:var(--r-sm);background:transparent;color:var(--color-neutral-700);font:500 14px/1.2 var(--font-body);cursor:pointer}
+.sx-fb-n{font:400 13.5px/1 var(--font-num);color:var(--color-neutral-600)}
 .sx-fb-err{color:var(--color-hot)}
 .sx-fb-near{color:var(--stale-fg)}
-.sx-fb[aria-pressed=true]{background:var(--color-text);border-color:var(--color-text);color:var(--color-bg)}
+.sx-fb[aria-pressed=true]{background:var(--color-neutral-200);border-color:var(--color-neutral-600);color:var(--color-text)}
 .sx-fb[aria-pressed=true] .sx-fb-n{color:inherit}
 .sx-fb[aria-disabled=true]{opacity:.45;cursor:default}
 .sx-fb:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
@@ -34,29 +36,29 @@
 .sx-key-used{background:var(--color-accent-700)}
 
 /* ── 區標題：關注、世界、視角前一條排色短線（同分類面板；共用、板凳、待檢、停用沒有 data-row，不畫），右邊「N 個・讀 N・收 N」；下面接表頭粗線，不另畫線 ── */
-.sx-sec{margin-top:var(--space-4)}
-.sx-sh{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);margin:0;padding:4px 0 3px;font:600 15px/1.3 var(--font-heading);letter-spacing:.04em;color:var(--color-text)}
+.sx-sec{margin-top:var(--space-8)}
+.sx-sh{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);margin:0;padding:4px 0;font:700 17px/1.4 var(--font-heading);color:var(--color-text)}
 .sx-sh-t{display:inline-flex;align-items:center;gap:8px}
 .sx-sec[data-row] .sx-sh-t::before{content:"";flex:none;width:4px;height:1em;background:var(--row-c)}
-.sx-sh-n{flex:none;font:500 13px/1.3 var(--font-heading);letter-spacing:.02em;color:var(--color-neutral-600)}
+.sx-sh-n{flex:none;font:400 13.5px/1.4 var(--font-num);color:var(--color-neutral-600)}
 
 /* ── 表格（緊湊，使用者定案）：一個來源一行約 22px；固定欄寬，放不下的截掉（完整原因在 title） ── */
 .sx-table{width:100%;table-layout:fixed;border-collapse:collapse;font:400 14px/1.35 var(--font-body)}
-.sx-table thead th{padding:2px 6px 3px;border-bottom:1px solid var(--color-text);font:600 11.5px/1.3 var(--font-heading);letter-spacing:.06em;color:var(--color-neutral-600);text-align:left;white-space:nowrap}
+.sx-table thead th{padding:2px 6px 3px;border-bottom:1px solid var(--color-text);font:400 12.5px/1.5 var(--font-body);color:var(--color-neutral-600);text-align:left;white-space:nowrap}
 .sx-table td,.sx-table tbody th{padding:5px 6px;border-bottom:1px solid var(--color-divider);vertical-align:middle;text-align:left;font-weight:400;white-space:nowrap;overflow:hidden}
-.sx-table .sx-num{text-align:right;font:600 14px/1.35 var(--font-heading);font-variant-numeric:tabular-nums}
+.sx-table .sx-num{text-align:right;font:500 14px/1.35 var(--font-num);font-variant-numeric:tabular-nums}
 .sx-table thead .sx-num{text-align:right}
 .sx-table thead .sx-td-bar{width:7.5em}
 .sx-table thead .sx-num{width:3.4em}
 .sx-table thead .sx-td-day{width:4.6em}
 .sx-table thead .sx-td-st{width:19em}
 .sx-nm{display:flex;align-items:baseline;gap:8px;min-width:0}
-.sx-tn{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;font:600 14.5px/1.35 var(--font-body);color:var(--color-text)}
+.sx-tn{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;font:500 14.5px/1.35 var(--font-body);color:var(--color-text)}
 .sx-note{margin-left:4px;font:400 12px/1.3 var(--font-body);color:var(--color-neutral-600)}
 .sx-url{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;font:400 11px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--color-neutral-600)}
 a.sx-url:hover{color:var(--color-accent-700)}
 a.sx-url:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:1px}
-.sx-td-day{font:500 13px/1.35 var(--font-heading);color:var(--color-neutral-600)}
+.sx-td-day{font:400 13.5px/1.35 var(--font-num);font-variant-numeric:tabular-nums;color:var(--color-neutral-600)}
 .sx-td-st{text-overflow:ellipsis}
 .sx-why{margin-left:6px;font:400 12px/1.35 var(--font-body);color:var(--color-neutral-600)}
 .sx-tr-err{background:rgb(176 43 39 / .07);background:color-mix(in srgb,var(--color-hot) 7%,transparent)}
@@ -64,10 +66,11 @@ a.sx-url:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:
 .sx-tr-empty .sx-num,.sx-tr-bench .sx-num,.sx-tr-pending .sx-num,.sx-tr-off .sx-num{color:var(--color-neutral-600)}
 
 /* ── 長條：長度＝讀取（全部來源最大值為滿格），深色段＝收錄；連不上畫紅斜紋 ── */
-.sx-bar-track{display:block;height:8px;background:var(--color-neutral-200)}
+.sx-bar-track{display:block;height:6px;background:var(--color-neutral-200)}
+:is(.sx-bar-track,.sx-bar-read,.sx-bar-used,.sx-key){border-radius:min(3px,var(--r-sm))}
 .sx-bar-read{display:block;height:100%;min-width:2px;background:var(--color-accent-300)}
 .sx-bar-used{display:block;height:100%;background:var(--color-accent-700)}
-.sx-bar-err .sx-bar-track{background:repeating-linear-gradient(-45deg,transparent 0 4px,rgb(176 43 39 / .3) 4px 6px)}
+.sx-bar-err .sx-bar-track{background:repeating-linear-gradient(-45deg,transparent 0 4px,color-mix(in srgb,var(--color-hot) 45%,transparent) 4px 6px)}
 
 /* ── 頁尾說明、沒有來源的區、還沒產生 ── */
 .sx-none{margin:var(--space-6) 0 0;font:400 14px/1.6 var(--font-body);color:var(--color-neutral-600)}
@@ -92,22 +95,6 @@ a.sx-url:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:
   .sx-table td.sx-num::before{content:attr(data-k) " ";font:500 11.5px/1 var(--font-body);color:var(--color-neutral-600)}
 }
 
-/* ── 外觀：地圖（圓角、內文字型的報頭小字） ── */
-[data-look=atlas] .sx-sub{margin-top:var(--space-2);font-family:var(--font-body)}
-[data-look=atlas] .sx-fb{border-radius:var(--r-sm)}
-[data-look=atlas] :is(.sx-bar-track,.sx-bar-read,.sx-bar-used,.sx-key){border-radius:3px}
-
-/* ── 外觀：一般（系統字、不用排色短線、選中用 --text 實心） ── */
-[data-look=standard] .sx-sub{font:400 var(--fs-meta)/1.5 var(--font-sans);letter-spacing:0;color:var(--text-3)}
-[data-look=standard] .sx-sec[data-row] .sx-sh-t::before{display:none}
-[data-look=standard] .sx-sh{font-family:var(--font-sans);letter-spacing:0}
-[data-look=standard] .sx-fb{border-radius:var(--radius-sm);font-family:var(--font-sans)}
-[data-look=standard] .sx-fb[aria-pressed=true]{background:var(--text);border-color:var(--text);color:var(--surface)}
-[data-look=standard] :is(.sx-table,.sx-tn,.sx-why,.sx-st,.sx-legend,.sx-miss,.sx-none){font-family:var(--font-sans)}
-[data-look=standard] .sx-back{color:var(--link)}
-/* 一般外觀的 accent-300 對到邊框色，讀取段會跟底軌糊在一起：改用連結色調淡 */
-[data-look=standard] :is(.sx-bar-read,.sx-key-read){background:var(--text-3);background:color-mix(in srgb,var(--link) 38%,var(--surface))}
-[data-look=standard] :is(.sx-bar-used,.sx-key-used){background:var(--link)}
 
 /* ── 觸控 44px；強制色彩：底色被換掉 → 列加左框、長條保留自己的顏色 ── */
 @media(pointer:coarse){

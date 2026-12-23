@@ -353,11 +353,21 @@
     const narrow = window.matchMedia('(max-width: 40em)');
     if (narrow.addEventListener) narrow.addEventListener('change', measure);
   }
+  // 功能鈕、回到頂端：往下讀超過 24px 就退開（html.fab-away，ui.css），往上捲 8px、回到頁首或到頁尾就回來
   let ticking = false;
+  let lastY = window.scrollY;
+  function away() {
+    const y = window.scrollY;
+    const edge = y < 80 || y + window.innerHeight > root.scrollHeight - 80;
+    if (edge || y < lastY - 8) root.classList.remove('fab-away');
+    else if (y > lastY + 24) root.classList.add('fab-away');
+    else return; // 還沒過門檻：起點不動，慢慢捲也算得到
+    lastY = y;
+  }
   window.addEventListener('scroll', () => {
     if (ticking) return;
     ticking = true;
-    requestAnimationFrame(() => { ticking = false; stuck(); });
+    requestAnimationFrame(() => { ticking = false; stuck(); away(); });
   }, { passive: true });
 
   // ── 5. 手機右下角功能鈕 ──
@@ -715,13 +725,14 @@
 
   // categories(index)：分類設定（index 順序）；rowsOf(index)：三排與排內的分類；rowKey(row)：排 → data-row 值；
   // categoryMenu(index, current)：「分類」下拉；threadLink(current)：「事件串」連結
-  // ── 7. 「版面」下拉（全站每一頁的工具列最右邊）：外觀＋配色，狀態在 site.js（air-look、air-theme）。
+  // ── 7. 「版面」下拉（全站每一頁的工具列最右邊）：外觀＋配色＋字級，狀態在 site.js（air-look、air-theme、air-size）。
   // id 固定 vw-panel：手機功能鈕認得它；打開時焦點移到目前選中的外觀 ──
   function layoutPanel() {
     const groups = [
       ['外觀', A.looks(), A.getLook, A.setLook],
       // 鈕字用 site.js themeLabel（「自動」註明目前深淺）
       ['配色', A.THEMES, A.getTheme, A.setTheme, A.themeLabel],
+      ['字級', A.SIZES, A.getSize, A.setSize],
     ].map(([label, list, get, set, labelOf], gi) => {
       const buttons = list.map(([value, text]) => {
         const b = h('button', { type: 'button' }, [text]);
@@ -746,6 +757,7 @@
     // site.js 發 air-theme、air-look（別分頁改了、系統深淺變了）時重新同步
     document.addEventListener('air-theme', sync);
     document.addEventListener('air-look', sync);
+    document.addEventListener('air-size', sync);
     sync();
     return dropdown({
       cls: 'vw', id: 'vw-panel', title: '版面設定', closeLabel: '關閉版面設定',

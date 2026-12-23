@@ -203,7 +203,6 @@
       h('a', { class: 'cd-ty', href: `./?c=${encodeURIComponent(c.id)}`, 'data-row': c.row }, [c.title]),
     ]).filter(Boolean);
     const t = stamp(ev, mdw, 'cd-tm');
-    if (t && kids.length) kids.push(h('span', { class: 'cd-sep', 'aria-hidden': 'true' }, ['・']));
     if (t) kids.push(t);
     if (mk.length) kids.unshift(h('span', { class: 'cd-mks' }, mk));
     return kids.length ? h('p', { class: 'cd-mt' }, kids) : null;
@@ -334,6 +333,17 @@
     ]);
   }
 
+  // 上一則／下一則：照點進來的那份清單的順序（rows.js trail）；直接開網址、不在清單裡的卡沒有這一塊
+  function trailBox(id) {
+    const t = R.trail(id);
+    if (!t) return null;
+    const link = (x, text, cls) => (x ? h('a', { class: `cd-trail-a ${cls}`, href: `card.html#${x[0]}` }, [h('span', { class: 'cd-trail-k' }, [text]), x[1]]) : null);
+    return h('nav', { class: 'cd-trail', 'aria-label': '上一則與下一則' }, [
+      t.from ? h('p', { class: 'cd-trail-h' }, [`照「${t.from}」的順序`]) : null,
+      link(t.prev, '上一則', 'is-prev'), link(t.next, '下一則', 'is-next'),
+    ]);
+  }
+
   // ── 一張卡 ──
   // ctx：entry（輕量條目或 null）、index（index.json）、dup、dupTitle、aliases、paths（事件串路徑）、picks＋lines（事件串區塊）
   function cardPage(card, ctx) {
@@ -363,6 +373,7 @@
       ...ctx.picks.map((p, i) => threadBox(p, ctx.lines[i])),
       src,
       tagsBox(card, ctx, cats, shown),
+      trailBox(card.id),
       // 記號說明：只列記號（更新、更正、網路討論在這頁另有寫法）；記號後面接分類與事件時間
       R.legend({ cards: false, after: '分類與事件時間' }),
       h('footer', { class: 'cd-foot' }, ['編號 ', h('span', { class: 'cd-id' }, [card.id])]),
