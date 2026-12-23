@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0952",
+ "title": "微軟全球建物輪廓資料庫更新，用 AI 找出 14 億棟建築",
+ "line": "免費公開、含高度估計，補足 OpenStreetMap 仍缺的大半建物",
+ "born_at": "2026-12-23T20:57:37+08:00",
+ "first_reported_at": "2026-12-23T15:44:01+08:00",
+ "updated_at": "2026-12-23T20:57:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微軟",
+   "OpenStreetMap",
+   "Overture Maps"
+  ],
+  "keyword": [
+   "建物輪廓",
+   "衛星影像",
+   "GIS",
+   "開放資料"
+  ]
+ },
+ "summary_html": "技術部落客 Mark Litwintschik 檢視微軟兩週前更新的 GlobalMLBuildingFootprints。這套資料用機器學習辨識衛星與航拍影像，收錄 14 億棟建物的輪廓與高度，影像來自 Vantor（原 Maxar）、空中巴士、Vexcel 與法國國家地理院。全球建物估計有 27.5 億棟，志工維護的 OpenStreetMap 約有 6.6 億棟；Overture Maps 混合多種來源後約 25 億棟，仍短少約 2.5 億。作者指出，許多國家的官方資料分散在各地方政府，商用資料也有缺漏。",
+ "dive_html": "這類資料對防災評估、物流與地圖遊戲很實用，但它是模型推測，密集老街區容易把多棟連成一塊。使用前應抽樣比對當地影像；要用在工程或稅務，仍得回到官方測繪資料。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Microsoft's 1.4B Buildings",
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "time": "2026-12-23T15:44:01+08:00",
+   "added_at": "2026-12-23T20:57:37+08:00",
+   "heat_raw": "97 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51019777",
+   "family": "tech.marksblogg.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 97,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

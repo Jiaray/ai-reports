@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0953",
+ "title": "GitHub 仍不支援 IPv6，純 IPv6 主機的替代連法整理",
+ "line": "公共代理因遭攻擊停止 HTTPS，可改用 NAT64、Tor 或 WARP",
+ "born_at": "2026-12-23T20:57:37+08:00",
+ "first_reported_at": "2026-12-23T15:02:00+08:00",
+ "updated_at": "2026-12-23T20:57:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "Cloudflare"
+  ],
+  "keyword": [
+   "IPv6",
+   "GitHub",
+   "NAT64",
+   "git clone"
+  ]
+ },
+ "summary_html": "一名德國工程師更新部落格文章，整理只有 IPv6 的主機如何使用 GitHub。到 2026 年，在這種主機上執行 `git clone` 仍會毫無錯誤訊息地卡住，因為 GitHub 沒有 IPv6 連線。原本的做法是在 `/etc/hosts` 把 GitHub 網域指到 Daniel Winzen 的公共代理，但 12 月 20 日的更新指出，代理因遭到阻斷服務攻擊，已停止提供 HTTPS。作者新增幾種替代方案：githubv6.com、更多公共 NAT64 服務、Tor，以及 Cloudflare WARP。文章在 Hacker News 獲 89 分。",
+ "dive_html": "為省錢租純 IPv6 雲主機的人很容易踩到這個坑，部署腳本會直接卡死。正式環境不建議依賴陌生人的公共代理，程式碼與權杖都會經過對方；最穩的是自架 NAT64 或保留一個 IPv4 出口。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Using GitHub from IPv6-only hosts",
+   "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+   "time": "2026-12-23T15:02:00+08:00",
+   "added_at": "2026-12-23T20:57:37+08:00",
+   "heat_raw": "89 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51019417",
+   "family": "bitblueten.de",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 89,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

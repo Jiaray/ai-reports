@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0951",
+ "title": "Tiny Hat Linux：開機只用 100MB 記憶體，讓老電腦玩復古遊戲",
+ "line": "以 Arch 為基礎，支援 486 到樹莓派 5，內建遊戲開發範例",
+ "born_at": "2026-12-23T20:57:37+08:00",
+ "first_reported_at": "2026-12-23T09:16:36+08:00",
+ "updated_at": "2026-12-23T20:57:37+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Tiny Hat",
+   "Linux 發行版",
+   "SDL3",
+   "Wayland",
+   "復古遊戲"
+  ]
+ },
+ "summary_html": "開發者 xyproto 推出以 Arch Linux 為基礎的發行版 Tiny Hat，開機後只用約 100MB 記憶體，1GB 隨身碟就能啟動。它支援 i486、i686、x86_64、ARM64 與樹莓派 3 至 5，採用 dwl／Wayland、SDL3 與 GTK4 等新函式庫，並非沿用舊軟體。系統附小型遊戲，可跑 ScummVM、DOSBox-X 與 ZSNES，也能直接玩硬碟上的 DOS 遊戲；另有像素繪圖、音樂編輯工具與用 C 搭配 SDL3 的程式範例。作者說，適合買台便宜舊電腦給家中孩子認識圖形程式設計。專案在 Hacker News 獲 104 分。",
+ "dive_html": "它把復古遊戲和寫遊戲放在同一個環境，對教孩子程式很有吸引力。i486 支援多半是情懷，實用價值在十幾年前的 32 位元筆電。這是個人維護的小型專案，安全更新不宜期待過高，別拿來處理重要帳號。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Tiny Hat Linux – the new distro for old computers",
+   "url": "https://github.com/xyproto/tinyhat",
+   "time": "2026-12-23T09:16:36+08:00",
+   "added_at": "2026-12-23T20:57:37+08:00",
+   "heat_raw": "104 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51016887",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 104,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
