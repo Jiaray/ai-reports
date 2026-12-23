@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0791",
+ "title": "NVIDIA App 傳重大錯誤：截圖恐觸發重建索引與大量寫入",
+ "line": "一名使用者七週累計約 7TB 寫入，官方尚未回應",
+ "born_at": "2026-12-23T14:55:42+08:00",
+ "first_reported_at": "2026-12-23T12:51:06+08:00",
+ "updated_at": "2026-12-23T14:55:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "person": [
+   "JohnB1911"
+  ],
+  "keyword": [
+   "NVIDIA App",
+   "Overlay",
+   "SSD",
+   "CPU",
+   "UGCTracker.json"
+  ]
+ },
+ "summary_html": "使用者 JohnB1911 在 Nvidia 論壇指出，NVIDIA App 的遊戲內覆疊功能在截圖後，可能存下過時的圖庫校驗值，下次啟動時因此從頭重建索引。他使用 621.47 版驅動與約 2.7 萬個檔案，重建約需 40 分鐘，期間 CPU 持續高負載；若中途關閉，下次又會重來。41 次 HDR 截圖中有 37 次校驗值不一致。他還說，七週內程式累計約 7TB 邏輯寫入，估計約 20% 至 40% 真正寫進 SSD。暫時做法是最後一次截圖後錄製 1 秒影片再關閉，或停用覆疊功能、移除 App。截至 IT 之家發稿，Nvidia 尚未正式回應。",
+ "dive_html": "圖庫很大、常截圖的遊戲美術與測試人員較可能遇到，開機後 CPU 持續偏高時，可先查覆疊程式的磁碟寫入。目前證據主要來自一台電腦，影響範圍還沒有確認，不必急著更換 SSD。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "英伟达 NVIDIA App 被曝存严重 Bug：截一张图就可能导致 CPU 高负载和 SSD 大量写入",
+   "url": "https://www.ithome.com/1/046/181.htm",
+   "time": "2026-12-23T12:51:06+08:00",
+   "added_at": "2026-12-23T14:55:42+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

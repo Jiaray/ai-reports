@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0797",
+ "title": "Cloudflare 刪除「不訓練 LLM」聲明，用戶要求說清資料用途",
+ "line": "公司 10 月已推出自家模型，刪文不代表證實使用客戶資料",
+ "born_at": "2026-12-23T14:55:42+08:00",
+ "first_reported_at": "2026-12-23T08:28:03+08:00",
+ "updated_at": "2026-12-23T14:55:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "科技",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cloudflare"
+  ],
+  "keyword": [
+   "Clef",
+   "AI Gateway",
+   "客戶資料",
+   "模型訓練"
+  ]
+ },
+ "summary_html": "Hacker News 使用者 brushfoot 比對網頁存檔，發現 Cloudflare 的「Responsible AI」頁面 12 月 8 日仍寫著，公司不自行訓練大型語言模型，客戶不用擔心資料被拿去訓練；15 日的版本已刪除這句。留言者指出，Cloudflare 10 月推出以 Qwen 微調的 Clef 與 Clef-flash，因此原句已不符合事實。大家更想知道，它同時推出的 AI Gateway 強化學習微調，是否只使用客戶自己的流量。討論串沒有提供 Cloudflare 的正式說明。",
+ "dive_html": "刪除聲明可以有合理原因，但它同時拿掉了客戶最容易理解的承諾。使用 AI Gateway 或 Workers AI 的團隊，應以資料處理協議與產品條款為準，並書面確認日誌、提示詞與微調權重是否跨客戶共用。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "time": "2026-12-23T08:28:03+08:00",
+   "added_at": "2026-12-23T14:55:42+08:00",
+   "heat_raw": "368 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51016411",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 368,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
