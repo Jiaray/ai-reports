@@ -5,8 +5,8 @@
  "line": "Codeberg 在 Mastodon 公告此事，細節尚未能取得",
  "born_at": "2026-12-23T14:48:36+08:00",
  "first_reported_at": "2026-12-23T06:36:08+08:00",
- "updated_at": "2026-12-23T14:48:36+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T14:57:53+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -63,7 +63,16 @@
    "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T14:57:53+08:00",
+   "kind": "correction",
+   "version": 2,
+   "html": "Codeberg 官方公告（12 月 22 日）說明：一名 Forgejo 貢獻者找到並利用安全漏洞，對象是 Codeberg 上的 Forgejo 組織，Codeberg 上其他組織與使用者沒有受影響。Codeberg 已暫時停用 Forgejo Actions，直到部署修補，並建議自行架設公開 Forgejo 站台的人比照停用。公告沒有提供 CVE 編號或受影響版本。",
+   "update": "Codeberg：Forgejo 組織遭漏洞利用，建議公開自架站台先停用 Forgejo Actions",
+   "by": "E182"
+  }
+ ],
  "heat": {
   "outlets": 0,
   "regions": 0,

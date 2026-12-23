@@ -2937,11 +2937,16 @@
     "2026-W52-0730"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "卡上寫處置與影響範圍未提供；Codeberg 官方公告其實說明了影響範圍，並建議停用 Forgejo Actions",
-   "proposed": {},
+   "proposed": {
+    "html": "Codeberg 官方公告（12 月 22 日）說明：一名 Forgejo 貢獻者找到並利用安全漏洞，對象是 Codeberg 上的 Forgejo 組織，Codeberg 上其他組織與使用者沒有受影響。Codeberg 已暫時停用 Forgejo Actions，直到部署修補，並建議自行架設公開 Forgejo 站台的人比照停用。公告沒有提供 CVE 編號或受影響版本。",
+    "update": "Codeberg：Forgejo 組織遭漏洞利用，建議公開自架站台先停用 Forgejo Actions"
+   },
    "found_at": "2026-12-23T14:57:40+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T14:57:53+08:00",
+   "resolved_by": "model",
+   "resolution": "依 Codeberg 官方 Mastodon 公告補正影響範圍與緩解措施"
   }
  ]
 }
