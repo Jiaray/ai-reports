@@ -5,8 +5,8 @@
  "line": "目前影響 50 個帳號下 385 個儲存庫，因設定檔常自動載入且缺乏版本控管，修復困難",
  "born_at": "2026-12-16T08:50:21+08:00",
  "first_reported_at": "2026-12-16T04:49:47+08:00",
- "updated_at": "2026-12-16T08:50:21+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -94,13 +94,34 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI Hulud蠕蟲盯上你的AI助理",
+   "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+   "time": "2026-12-23T06:23:30+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T08:48:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "AIR Security 更新統計，帶有 AI-Hulud 的儲存庫已超過 400 個，高於最初回報的 385 個，約 50 個 GitHub 帳號遭劫持；除三個儲存庫外，其餘仍留有載入器，活動持續擴散。攻擊者先用被盜的 GitHub 權杖，在受害者的儲存庫植入 Claude Code、Gemini 與 Cursor 的設定檔，開發者用代理開啟資料夾就會觸發竊密，蒐集 GitHub 權杖、雲端密鑰、套件庫登入、SSH 金鑰、瀏覽器登入資料與錢包。由於刪除檔案不會讓被竊權杖失效，AIR Security 建議優先輪替所有可能外洩的密鑰，並把代理設定檔當成程式碼審查。",
+   "update": "AI-Hulud 蠕蟲擴散至逾 400 個 GitHub 儲存庫，清檔後仍須輪替權杖",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 3,
+  "outlets": 4,
   "regions": 3,
-  "media_weight": 4,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,

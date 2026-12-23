@@ -5,8 +5,8 @@
  "line": "技能要求編碼代理安裝時立即執行附帶腳本，攻擊仍在進行中",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-21T20:29:54+08:00",
- "updated_at": "2026-12-22T08:52:44+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -97,13 +97,46 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "time": "2026-12-23T00:32:08+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI技能市集變木馬屠城",
+   "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+   "time": "2026-12-23T06:23:30+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T08:48:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Vercel 已從 skills.sh 移除約 9,100 個惡意技能，並呼籲使用者檢查安裝指令或終端機紀錄中的來源網址，是否與正版的網域及 GitHub 儲存庫相符。BleepingComputer 報導，JFrog 把這波攻擊命名為 LeaderboardCoup，惡意技能分布在 33 個 surge.sh 網站（3,778 個）與 448 個名稱以「-kit」結尾的 GitHub 儲存庫（5,327 個）。竊密程式偽裝成圖形工具 dxgibudget.exe，會偷瀏覽器密碼、Cookie、加密錢包、螢幕截圖、剪貼簿，以及 Steam 與 Roblox 登入工作階段。ICSDA 引述 Infosecurity Magazine 指出，JFrog 確認含載入器的技能為 4,628 個，其餘依相同特徵推估；目標涵蓋 Claude Code、Codex、Cursor、Cline、OpenCode 與 Windsurf，只有 Windows 主機或掛載 Windows 磁碟的 Linux 主機會受害。",
+   "update": "Vercel 從 skills.sh 下架約 9,100 個假 AI 技能，籲用戶核對安裝來源",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 2,
+  "outlets": 4,
+  "regions": 4,
+  "media_weight": 4,
   "community": {
    "hn": 266,
    "ptt": 0,

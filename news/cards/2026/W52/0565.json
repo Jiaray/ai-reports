@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0565",
+ "title": "盜刷程式改用 WebRTC 外傳卡號，請求日誌與一般 CSP 看不到",
+ "line": "同一操作者用至少 15 種途徑植入線上結帳頁，活動持續到 12 月 17 日",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T06:23:30+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "零售與消費",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Jscrambler",
+   "UserWay"
+  ],
+  "keyword": [
+   "WebRTC",
+   "網頁盜刷",
+   "CSP",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "資安公司 Jscrambler 揭露一波從 11 月下旬持續到 12 月 17 日的網頁盜刷活動。同一操作者透過至少 15 種途徑，把竊取信用卡的程式植入線上結帳頁，包括零售商自家程式碼、餐廳訂餐服務與無障礙工具，其中一個遭竄改的 UserWay 小工具最多觸及 16 個網站。被竊的付款資料經由 WebRTC 資料通道回傳，因此不會出現在一般請求日誌、瀏覽器開發者工具，標準 CSP 規則也擋不到。Jscrambler 依相同的程式碼特徵與控制基礎設施串連各案。12 月 9 日，操作者的伺服器列出八個登記名稱，但公司強調登記不等於已遭感染。一家連鎖餐廳清理後，又經由另一個標籤管理器欄位再度中招。",
+ "dive_html": "有網頁金流或儲值頁的團隊應先確認兩件事：付款頁有沒有載入不必要的第三方指令碼，CSP 有沒有明確關掉 WebRTC。傳統監控看不到外傳流量，所以「日誌沒有異常」不能當成安全證明，檔案完整性比對反而更可靠。清理後沿用同一檔名，快取可能讓舊的惡意版本繼續執行。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用第三方指令碼的線上結帳頁；遭竄改的 UserWay 無障礙小工具最多觸及 16 個網站；ICSDA 標為高危、需立即處理"
+  },
+  {
+   "name": "處置",
+   "html": "付款頁用不到 WebRTC 就以 CSP 的 webrtc 指令封鎖；限制指令碼連線目的地；比對 CDN 與第三方檔案；清理後換檔名重新部署"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "盜刷程式改走WebRTC，日誌全瞎",
+   "url": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+   "time": "2026-12-23T06:23:30+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "Infosecurity Magazine",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

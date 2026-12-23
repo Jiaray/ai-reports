@@ -1,0 +1,97 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0568",
+ "title": "W3C 遭駭：HTML 驗證器漏洞讓攻擊者竊走全體帳號密碼雜湊",
+ "line": "攻擊者在內部活動 32 小時，W3C 已重設所有帳號密碼",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T00:23:26+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "W3C"
+  ],
+  "person": [
+   "Vivien Lacourba"
+  ],
+  "keyword": [
+   "Nu HTML Checker",
+   "GHSA-h42g-x9f9-rgvr",
+   "密碼雜湊"
+  ]
+ },
+ "summary_html": "全球資訊網協會（W3C）公布，攻擊者 12 月 19 日利用公開服務 Nu HTML Checker 的漏洞，在 HTML 驗證器的伺服器上執行指令，隨後 32 小時內靠沿途找到的 SSH 金鑰與系統密碼，移動到其他內部系統，取得多台伺服器、組態管理系統與原始碼儲存庫的讀取權限。12 月 20 日，一則異常存取權杖的警報讓 W3C 發現入侵，隨即關閉受影響服務、撤銷金鑰並封鎖攻擊者；16:40（UTC）後沒有再看到活動。W3C 把攻擊者能讀到的內容都視為外洩，包括帳號密碼雜湊、會員與參與者紀錄、部分員工與董事會信箱，以及內部文件。The Hacker News 報導，W3C 已重設全部帳號密碼。",
+ "dive_html": "攻擊者靠的是組態與備份系統共用的憑證，一個邊緣服務失守就能走到核心。自架 Nu HTML Checker 的開發團隊應優先更新或限制對外存取。W3C 儲存庫是否遭竄改是接下來的重點，目前公告只提到讀取權限；網頁標準文件本身受影響的說法沒有依據。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Nu HTML Checker（公告 GHSA-h42g-x9f9-rgvr，已遭利用，受影響版本與 CVE 原文未提供）；W3C 帳號密碼雜湊、內部資料庫、部分員工與董事會信箱、內部文件與支援單"
+  },
+  {
+   "name": "處置",
+   "html": "W3C 已重設所有帳號密碼；曾在別處重複使用同一密碼者應一併更換；自架 Nu HTML Checker 者查看 GitHub 公告"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "time": "2026-12-23T01:42:41+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "W3C Security incident of 19–20 December 2026",
+   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+   "time": "2026-12-23T00:23:26+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "74 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51009012",
+   "family": "w3.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 74,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

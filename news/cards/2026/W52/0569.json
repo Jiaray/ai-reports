@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0569",
+ "title": "釣魚套件 Demon Cookies 繞過多因素驗證，盜取 Microsoft 365 帳號",
+ "line": "12 月 11 日一波攻擊以假 Adobe Sign 簽署請求誘使收件者點擊",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T01:31:20+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ZeroBEC",
+   "Microsoft",
+   "Adobe"
+  ],
+  "keyword": [
+   "Demon Cookies",
+   "AitM",
+   "Microsoft 365",
+   "Adobe Sign",
+   "MFA"
+  ]
+ },
+ "summary_html": "The Hacker News 報導，研究人員揭露一款先前未公開的中間人（AitM）釣魚套件 Demon Cookies，即使受害者已啟用多因素驗證，仍可奪走 Microsoft 365 帳號的存取權。資安公司 ZeroBEC 在 2026 年 12 月 11 日觀察到一波活動，信件偽裝成 Adobe Sign 的簽署請求，引誘收件者點擊。報導整理沒有說明受害者數量、受害產業或實際損失，也沒有交代套件完整的攻擊流程。這類中間人攻擊一般會居中轉送登入流程，再取得登入後的工作階段憑證，因此驗證雖然通過，帳號仍可能被接管。",
+ "dive_html": "簡訊碼與推播核准都擋不住這種手法，能擋的是綁定網域的 FIDO2 或通行金鑰。年底是簽約旺季，財務、法務與業務最容易對簽署信失去警覺，可以優先替這些人換驗證方式。偵測上，留意同一工作階段突然換地點或裝置，比等使用者回報快。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Microsoft 365 帳號，已啟用多因素驗證者也可能遭接管；受害人數原文未提供；標示為中危"
+  },
+  {
+   "name": "處置",
+   "html": "高風險帳號改用 FIDO2 金鑰或通行金鑰；收到簽署通知改從官方入口登入；發現異常立即撤銷工作階段"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "time": "2026-12-23T01:31:20+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

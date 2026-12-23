@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0571",
+ "title": "美國樂器商 Guitar Center 遭駭，逾 437 萬人支付卡資料外洩",
+ "line": "舊系統內嵌的 API 金鑰與加密金鑰都被取得，訂單資料回溯到 2015 年",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T02:51:00+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Guitar Center"
+  ],
+  "keyword": [
+   "支付卡",
+   "API 金鑰",
+   "舊系統"
+  ]
+ },
+ "summary_html": "美國樂器零售商 Guitar Center 向多州通報，電子商務系統在 11 月 27 日黑色星期五當天遭入侵，奧勒岡州官員公布的受影響總人數為 4,372,397 人。公司 12 月 5 日查明，攻擊者先利用一個舊雲端應用內嵌的 API 金鑰，連到內部搜尋元件，再利用對外舊伺服器的漏洞進入電子商務交易資料庫。被竊檔案涵蓋 2015 年至 2026 年 11 月 27 日的每一筆線上訂單，攻擊者還取得可解開卡號的加密金鑰。外洩內容包括姓名、地址、電郵、電話、卡號與到期日，但不含安全碼。公司稱許多卡片已過期，在愛荷華州受影響居民中，約 87% 只有過期卡片在檔案內。",
+ "dive_html": "三個常見的舊帳同時爆開：寫死在程式裡的金鑰、沒人管的對外伺服器、與資料放得太近的解密金鑰。保留 11 年的完整卡號更放大了損害。做電商或儲值的團隊可以對照檢查：舊應用的金鑰有沒有輪替、歷史訂單是否還需要卡號，若不需要就刪除或改存權杖。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "4,372,397 人；姓名、地址、電郵、電話、卡號與到期日，不含安全碼"
+  },
+  {
+   "name": "處置",
+   "html": "公司已下線有漏洞的伺服器、輪替憑證，並移除日誌中的敏感紀錄"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "time": "2026-12-23T02:51:00+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0573",
+ "title": "數位看板商 Yodeck 雲端遭駭，客戶螢幕被派送挖礦程式",
+ "line": "帳號姓名、電話、地址與裝置位置也遭存取，付款資料未外洩",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-22T21:48:11+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Yodeck"
+  ],
+  "keyword": [
+   "數位看板",
+   "挖礦程式",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "雲端數位看板平台 Yodeck 表示，12 月 19 日有未授權人士進入其雲端基礎設施，並把額外程式碼送到客戶端的播放裝置 Yodeck Player，導致部分螢幕黑屏或行為異常。初步調查確認，帳號的姓名、電郵、電話、帳單與寄送地址，以及裝置位置遭存取，但不含付款資料。一名自稱市政府系統管理員的 Reddit 使用者貼出疑似客服的回覆，稱惡意程式在播放器的瀏覽器內執行，用裝置運算能力挖掘加密貨幣，並連向外部伺服器；客服稱目前沒看到它連線本地裝置或掃描網路。多數螢幕已恢復。",
+ "dive_html": "攻擊者拿到的是「可向所有客戶螢幕推送內容」的能力，這次只用來挖礦，換成假公告或入侵內網的跳板，後果會大得多。看板、門禁這類裝置常與辦公網路放在一起卻沒人監控，最實際的改善是把它們隔離到獨立網段，只允許連往必要服務。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Yodeck Player 的客戶螢幕；帳號聯絡資料與裝置位置遭存取；受影響客戶數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "客服建議查看防火牆或路由器紀錄的對外連線；公司請客戶暫緩上傳機密內容"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "time": "2026-12-22T21:48:11+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0574",
+ "title": "CISA 將 ServiceNow 與 iOS 漏洞列入已遭利用清單",
+ "line": "兩者都有遭利用證據，聯邦機關須優先修補",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "CISA",
+   "ServiceNow",
+   "Apple"
+  ],
+  "keyword": [
+   "CVE-2026-138442",
+   "CVE-2026-145459",
+   "KEV",
+   "iOS"
+  ]
+ },
+ "summary_html": "美國網路安全暨基礎設施安全局（CISA）12 月 22 日根據遭利用的證據，把兩個漏洞加入「已知遭利用漏洞」（KEV）清單：ServiceNow AI Platform 的不安全反射漏洞 CVE-2026-138442，以及 Apple iOS 與 iPadOS 的 SQL 注入漏洞 CVE-2026-145459。CISA 表示，這類漏洞是攻擊者常用的入口，對聯邦機構構成重大風險。依 BOD 26-04 指令，聯邦文職機關須優先處理清單上高風險的漏洞，並檢查系統在修補前是否已遭入侵。CISA 也鼓勵其他組織採用相同做法。",
+ "dive_html": "對多數團隊來說，先處理的是公司配發與測試用的 iPhone、iPad：這類裝置常因相容性測試而停在舊版。ServiceNow 則要看是否自管執行個體。CISA 要求回頭檢查修補前有無遭入侵，這一步比單純更新更容易被略過。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "ServiceNow AI Platform（CVE-2026-138442，不安全反射）、Apple iOS 與 iPadOS（CVE-2026-145459，SQL 注入）；利用狀態為已遭利用；受影響版本與 CVSS 原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "依廠商更新修補；修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CISA",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "time": null,
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0559",
+ "title": "法國團隊把 ReRAM 寫入雜訊變成晶片內 AI 學習的助力",
+ "line": "新方法不需反向傳播，寫入次數比團隊先前做法少約三成",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T08:10:50+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "CEA-Leti",
+   "巴黎薩克雷大學",
+   "艾克斯－馬賽大學"
+  ],
+  "person": [
+   "Adrien Renaudineau",
+   "Matilde Piccoli"
+  ],
+  "keyword": [
+   "ReRAM",
+   "梯度擾動",
+   "邊緣 AI",
+   "IEDM"
+  ]
+ },
+ "summary_html": "法國 CEA-Leti、巴黎薩克雷大學與艾克斯－馬賽大學的團隊提出新方法，把電阻式記憶體（ReRAM）寫入資料時產生的雜訊，轉成晶片內 AI 學習的資源，成果將在 2026 年國際電子元件會議（IEDM）發表。記憶體單元彼此有差異，每次寫入權重都會有微小偏差；晶片用這些帶擾動的權重重複運算數次，比對各層活動與整體誤差的變化，判斷權重該怎麼調整，不必反向傳遞或計算導數。擾動學習的更新次數約為反向傳播的十倍，容易耗損記憶體，因此團隊先在晶片外用元學習完成最吃重的訓練，晶片上只需少量範例就能適應新任務，並只重寫偏離目標過多的單元。在手寫字元基準 Omniglot 上，面對沒見過的字元，每層更新六次即達 95% 準確度；與團隊先前的反向傳播系統相比，準確度相當，資料量不到一半，每個單元寫入次數少約 30%。",
+ "dive_html": "這個做法的價值在於把類比記憶體的先天缺陷納入演算法，而不是花成本壓制它，對電力受限、又要在現場重新校準的感測器與穿戴裝置最有吸引力。不過吃重的訓練仍在晶片外完成，晶片只負責微調；驗證用的 Omniglot 也是小型基準，能否撐起較大的網路與長期寫入耐久度，報導沒有數據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "法國團隊把 ReRAM 寫入雜訊，化為晶片內 AI 學習的動力",
+   "url": "https://technews.tw/2026/12/23/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-19/",
+   "time": "2026-12-23T08:10:50+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "駭客釋出 7.7 MB 樣本要求付款，郵政稱沒有大規模攻擊跡象",
  "born_at": "2026-12-22T20:48:02+08:00",
  "first_reported_at": "2026-12-22T18:13:21+08:00",
- "updated_at": "2026-12-22T20:48:02+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -67,13 +67,58 @@
    "kind": "media",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "time": "2026-12-22T23:36:47+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "time": "2026-12-22T23:30:00+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "time": "2026-12-23T01:49:30+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T08:48:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "美國郵政署 12 月 22 日證實發生資安事件，表示發現可疑活動後已調查、控制並採取補救措施，系統在年節旺季仍正常運作，目前沒有跡象顯示郵政企業系統遭大規模攻擊；但沒有證實資料是否遭竊，也未回答入侵時間。BleepingComputer 報導，The Cabal 聲稱握有客戶紀錄、地址、員工通訊錄、郵資交易、支票付款紀錄與數千組使用者憑證，其中約 5,700 組為明文密碼；這些說法尚未獲獨立查證。該團體也宣稱犯下 DoorDash 與雀巢外洩案。",
+   "update": "美國郵政署證實遭網攻並稱已控制，未證實「The Cabal」竊得資料",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 4,
+  "regions": 1,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

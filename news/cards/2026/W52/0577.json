@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0577",
+ "title": "Anthropic 公開 Claude 寫的 222 篇密碼學與數學筆記，尚未經同行檢驗",
+ "line": "內容涵蓋後量子簽章、量子計算與電路複雜度，公司稱只是粗略想法",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T03:56:29+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "crypto-notes",
+   "後量子密碼",
+   "ML-DSA",
+   "Lean",
+   "Claude"
+  ]
+ },
+ "summary_html": "Anthropic 在 GitHub 公開名為 crypto-notes 的儲存庫。據 36 氪轉載新智元的整理，裡面有 222 個編號的研究項目，作者只列 Claude，範圍從密碼學、量子計算、計算複雜度延伸到組合數學與拓撲。儲存庫首頁說明，這些是與密碼學研究有關的粗略筆記與想法，按「現狀」提供、不附任何保證，希望藉此推動討論；內容採 MIT 或 CC0 授權，不接受 Pull Request 與 Issue。報導點名的項目包括 35 種門檻式 ML-DSA 後量子簽章方案的設計與實作、隱私幣 Zcash 的後量子方案，以及一篇宣稱推翻柯爾莫哥洛夫線性電路猜想的筆記，後者附有 Lean 證明。多篇筆記直接使用「我們證明」的說法，但報導指出這些研究都還沒經過同行檢驗。",
+ "dive_html": "Anthropic 一邊把結果攤開，一邊用「粗略筆記」與關閉回饋管道切割責任，等於把驗證交給外界。附 Lean 證明的項目比較容易查核，但形式化證明只保證推導無誤，命題是否真的等同原猜想仍要人看。對工程團隊來說，後量子簽章實作值得研究，不宜直接用於正式環境。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "突发，Anthropic一夜甩出222篇论文，密码学又大爆炸了",
+   "url": "https://www.36kr.com/p/4124026159157257",
+   "time": "2026-12-23T08:14:53+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic's Crypto-Notes",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "time": "2026-12-23T03:56:29+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "141 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51012335",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 141,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

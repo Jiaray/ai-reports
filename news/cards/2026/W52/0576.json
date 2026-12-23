@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0576",
+ "title": "AI 公司限制密碼分析引爆新「密碼戰爭」，近 300 名學者連署反對",
+ "line": "美國國安局示警後，OpenAI 與 Anthropic 限縮模型用途",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-22T23:00:00+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國國家安全局",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "密碼戰爭",
+   "橢圓曲線加密",
+   "後量子密碼",
+   "密碼分析"
+  ]
+ },
+ "summary_html": "TechCrunch 梳理 AI 公司限制密碼分析引發的爭議，稱許多人視為「密碼戰爭」的最新一章。美國國家安全局（NSA）12 月 2 日警告，AI 演算法已能解開部分過去無解的數學問題，對數位安全有實際影響，並敦促各界轉向後量子加密。12 月 5 日，OpenAI 與 Anthropic 聯合聲明指出，前沿模型協助發現一種廣泛使用的加密存在未知弱點，後來得知是比特幣與眾多網站使用的橢圓曲線加密。據報 NSA 私下推動實驗室限制模型用於密碼研究；AIHOT 整理稱，兩家公司 12 月 8 日實施限制，近 300 名密碼學家連署要求撤回，批評這會削弱公開研究。",
+ "dive_html": "兩邊都有道理：弱點細節過早擴散會讓尚未遷移的系統曝險，但公開研究者被擋在門外，外界也無法驗證弱點有多嚴重。開發團隊不必等爭論結束，現在能做的是盤點哪裡用到橢圓曲線，並確認函式庫有沒有混合後量子選項，替換成本才不會集中在最後一刻。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用橢圓曲線加密的網站、比特幣與各類服務，以及仰賴 AI 模型的密碼學研究者；利用狀態未說明"
+  },
+  {
+   "name": "處置",
+   "html": "美國國安局籲各組織轉向後量子加密"
+  }
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "time": "2026-12-22T23:00:00+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+   "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
+   "time": "2026-12-22T23:00:00+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

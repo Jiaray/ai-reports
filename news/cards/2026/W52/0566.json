@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0566",
+ "title": "日本損保 Sompo 恐外洩 2,757 萬筆客戶資料，委外問卷系統遭駭",
+ "line": "部分資料含保單號碼與可能涉及健康的自由填答內容",
+ "born_at": "2026-12-23T08:48:57+08:00",
+ "first_reported_at": "2026-12-23T06:32:06+08:00",
+ "updated_at": "2026-12-23T08:48:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "Sompo Japan",
+   "Scala Communications"
+  ],
+  "keyword": [
+   "i-entry",
+   "委外供應商",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "日本財產保險大廠 Sompo Japan 表示，本月稍早公布的資安事件，可能外洩最多 2,757 萬筆客戶資料。攻擊者未經授權存取委外廠商 Scala Communications 營運的「i-entry」問卷系統伺服器，入侵發生在 12 月 4 日，Sompo 於 7 日首度公布。可能受影響的資料包括 1,162 萬筆含姓名、聯絡方式、生日與保單號碼的紀錄，239 萬筆與 228 萬筆分別涉及要保人與被保險人的姓名、聯絡方式與保單號碼，以及 96 萬筆可能含健康資訊的自由填答。公司稱銀行帳戶、信用卡與日本個人編號沒有外洩。這起事件與 10 月 7 日公布的另一起不同，但同樣涉及 Scala，當時遭入侵的是客戶詢問系統「i-ask」。",
+ "dive_html": "同一家供應商兩個月內兩套系統先後出事，問題已不只是單一漏洞，而是委外後資料留存與存取控管都沒收緊。2,757 萬是紀錄筆數，不等於人數；真正敏感的是保單號碼搭配健康填答，適合拿來假冒保險公司詐騙。把問卷或客服外包的企業，應檢查供應商是否保存了用不到的歷史資料。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "最多 2,757 萬筆客戶資料紀錄；其中 970 萬筆須比對 Sompo 資料庫才能辨識個人"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "time": "2026-12-23T06:32:06+08:00",
+   "added_at": "2026-12-23T08:48:57+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
