@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0865",
+ "title": "Nested-MoE：一個模型拆出多種尺寸，記憶體減半仍保留 97% 準確率",
+ "line": "測試七款多模態 MoE 模型，程式碼與權重已公開",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Nested-MoE",
+   "混合專家",
+   "模型壓縮",
+   "Qwen",
+   "DeepSeek"
+  ]
+ },
+ "summary_html": "混合專家（MoE）模型每次只啟用少數專家，卻得把全部專家放進記憶體。Nested-MoE 把一個預訓練模型改成層層包含的系列，小模型是大模型的子集，不同記憶體大小共用一份權重。第一步依專家之間的交互影響排序並移除，同時保護收尾位置，避免推理無法結束；第二步用同一批教師回答成對蒸餾，小模型已答對的題目，就不讓大模型改動共用的專家。在 Qwen、GLM、DeepSeek 等七款骨幹、九項基準上，準確率高於靜態剪枝。容量減半時，Qwen3.5-35B-A3B 保留教師 97.1% 的準確率、權重記憶體少 45.9%；DeepSeek-V4.1-Flash 保留 98.4%，少 134.5 GiB。<a href=\"https://github.com/Transl9/Nested-MoE\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "對自架模型的團隊，價值在只維護一份權重就能對應不同顯示卡。要留意百分比是相對教師模型，且省的是權重記憶體，長上下文的快取不在內；換到自家任務仍需重測。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "+31",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

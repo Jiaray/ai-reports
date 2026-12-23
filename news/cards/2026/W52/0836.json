@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0836",
+ "title": "Axios：資安高層私下準備，半年內可能得棄用現行加密",
+ "line": "AI 輔助的密碼研究加速，部分企業原定的遷移時程恐來不及",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T18:20:06+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "清華大學"
+  ],
+  "person": [
+   "張凱羿",
+   "Matthew Green"
+  ],
+  "keyword": [
+   "後量子密碼",
+   "橢圓曲線",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "Axios 引述消息人士，主要資安領袖正私下準備一種可能：不到六個月就得離開現行加密，遠短於許多人原先的預期。推力是一波 AI 輔助的密碼研究。北京清華大學博士後張凱羿用 OpenAI 的 GPT-6.3 Astra，找出攻擊橢圓曲線加密的新思路；這類加密保護加密貨幣交易、私人訊息與軟體更新。他的方法仍比現有攻擊慢，但約翰霍普金斯大學教授 Matthew Green 說它開了一條新路。張凱羿因擔心引發恐慌已撤下部落格文章。OpenAI 隨後限制這類研究，Anthropic 的 Opus 5.6 則擋下多數密碼學與大量高等數學工作。",
+ "dive_html": "「六個月」是匿名消息人士講的最壞情境，不是已知的破解期限，報導也寫明新方法還沒有比較快。務實的做法是先列出自家用到公鑰加密的地方，尤其軟體更新簽章與長期保密資料，確認哪些能快速換掉。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用橢圓曲線等現行公鑰加密的組織；研究方法目前仍比既有攻擊慢；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供具體措施"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Axios",
+   "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+   "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+   "time": "2026-12-23T18:20:06+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+   "url": "https://www.techmeme.com/261223/p16#a261223p16",
+   "time": "2026-12-23T20:10:01+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

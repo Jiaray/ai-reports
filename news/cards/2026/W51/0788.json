@@ -5,8 +5,8 @@
  "line": "Nano 為 95B 參數、Flash 為 422B，官方稱 Flash 與 DeepSeek 最新模型相當",
  "born_at": "2026-12-18T08:53:08+08:00",
  "first_reported_at": "2026-12-17T20:00:06+08:00",
- "updated_at": "2026-12-18T08:53:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -175,9 +175,30 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Benchmarks: Frontier Models, Cyber and Local LLMs: Mistral 5 math SOTA and local-model Pareto frontier",
+   "url": "https://latent.space/p/ainews-openhands-micro1/#item-12",
+   "time": "2026-12-23T15:44:11+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T20:48:18+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 AINews 整理，Mistral 5 Flash 在國際數學奧林匹亞（IMO）題目拿下 42 分滿分，花費不到 1 美元，Claude Fable 5 則要 51 美元；它也登上 MathArena 開放模型第一，筆電可跑的 Nano 得 38 分。",
+   "update": "Mistral 5 Flash 以不到 1 美元拿下 IMO 試題滿分",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 2,
   "regions": 2,

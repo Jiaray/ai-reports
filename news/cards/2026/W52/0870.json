@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0870",
+ "title": "研究：AI 代理群多半各做各的，組織方式比溝通更重要",
+ "line": "八個代理同時工作，不到 9% 的任務會互相驗證，最高 77% 產生衝突版本",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "代理群",
+   "多代理協作",
+   "NL2RepoBench"
+  ]
+ },
+ "summary_html": "研究者拆解代理群的溝通、工作區與整合機制，以最多八個編碼代理、四款模型、五項基準測試。結果顯示平行開工不等於累積進度：代理在不到 9% 的任務中驗證同伴成果，最高 77% 的任務出現互相衝突的檔案版本，真正接續較佳版本的至多 21%。增益也取決於單一代理的餘裕，八個代理讓 Qwen3.8-27B 在 NL2RepoBench 進步 32%，GLM-5.3-Flash 只有 19%。組織比溝通重要：前沿模型只留合併請求作為溝通，平均分數降不到 3%；共用工作區則最多讓分數變兩倍。明訂負責人與停止規則，可在維持表現下省逾 33% token。",
+ "dive_html": "對正在試多代理開發的團隊，建議很具體：先給共用工作區、檔案負責人和停止條件，再談讓代理聊天。模型越強，加人頭的效益越低，單一強代理可能更划算。測試上限是八個代理，更大規模未必適用。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "url": "https://huggingface.co/papers/2612.31265",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

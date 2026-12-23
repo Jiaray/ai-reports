@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0834",
+ "title": "PewDiePie 開源 AI 助理 Odysseus 有兩漏洞，新聞標題就能下指令",
+ "line": "惡意 RSS 或行事曆邀請可能讓助理在電腦上執行命令",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T19:41:05+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Endor Labs"
+  ],
+  "person": [
+   "PewDiePie"
+  ],
+  "keyword": [
+   "Odysseus",
+   "提示注入",
+   "AI 代理",
+   "XSS"
+  ]
+ },
+ "summary_html": "資安公司 Endor Labs 在 YouTuber PewDiePie 今年 5 月推出的開源 AI 助理 Odysseus 中找到兩個漏洞。Odysseus 可在自己的電腦上讀信、管行事曆、處理檔案，還能定時自動「簽到」整理新聞。問題在於使用者的指令和外部內容放在同一段提示裡，若訂閱的 RSS 或收到的行事曆邀請夾帶惡意指示，助理可能在使用者睡覺時執行命令，不需要點連結或開瀏覽器。第二個漏洞可讓攻擊者透過分享文件，在他人瀏覽器執行惡意腳本。維護者已在臨時安全版 1.0.4-dev.s1 修好兩者並發布公告，但截至 12 月 16 日，穩定分支與 1.0.3 映像檔仍未納入修補。",
+ "dive_html": "這是自架代理的通病，不只 Odysseus：只要同時能讀外部內容又能執行命令，就有同樣風險。團隊內若有人自架這類助理，應把讀取和執行拆成不同權限，命令執行預設要人工核准，並放在隔離環境跑。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Odysseus 1.0.3 映像檔與穩定分支（截至 12 月 16 日）；一為提示注入導致命令執行，一為分享文件的跨站腳本；CVE 與 CVSS 原文未提供；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "改用臨時安全版 1.0.4-dev.s1；未更新前停用讀取外部來源的自動簽到"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+   "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+   "time": "2026-12-23T19:41:05+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "15 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51021662",
+   "family": "endorlabs.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 15,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0831",
+ "title": "九個新聞網站遭植入惡意碼，竊取舊版 iPhone 密碼與錢包",
+ "line": "只針對 iOS 18.7.2 以前的版本，《海灣時報》網站被藏碼近兩週",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T19:41:17+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中東",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "AE",
+   "TR",
+   "AR",
+   "VE",
+   "NG"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "org": [
+   "iVerify",
+   "Khaleej Times",
+   "Apple"
+  ],
+  "person": [
+   "Austin Larsen"
+  ],
+  "keyword": [
+   "DarkSword",
+   "Coruna",
+   "iOS 18.7.2",
+   "Optimizely"
+  ]
+ },
+ "summary_html": "行動資安公司 iVerify 發現，六國共九個新聞網站被植入 Coruna 與 DarkSword 攻擊程式，讀者瀏覽時會被導向 iOS 攻擊套件，目的是竊取訊息、鑰匙圈密碼與加密貨幣錢包。阿聯《海灣時報》（Khaleej Times）受害最久，從 11 月 28 日到 12 月 10 日，由內容傳遞網路載入的 37 個 JavaScript 檔全被竄改。其餘八站 12 月初被發現，截至 12 月 11 日只剩一站仍在散布。手法與 11 月的 Optimizely 供應鏈攻擊相同，加上當時的 CNN、BBC 等，受波及的新聞媒體至少 19 家。目前觀察到的攻擊都針對 iOS 18.7.2 以前的版本。",
+ "dive_html": "使用者不必點可疑連結，看正常新聞就可能中招，公司裡停在舊版的 iPhone 應列為第一優先更新，測試機也別漏。網站營運方則要檢查自己引用的第三方與 CDN 腳本，可用子資源完整性驗證與內容安全政策降低被竄改的影響。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "阿聯、土耳其、阿根廷、委內瑞拉、奈及利亞、喬治亞共 9 個新聞網站的讀者；受攻擊版本為 iOS 18.7.2 以前；CVE 與 CVSS 原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "更新 iOS；觀察到的攻擊不會對 iOS 26 以上版本派送惡意內容"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "time": "2026-12-23T19:41:17+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

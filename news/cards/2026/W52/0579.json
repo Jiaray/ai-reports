@@ -5,8 +5,8 @@
  "line": "外部研究員進駐近三個月、審查逾 1 億筆內部紀錄後得出結論",
  "born_at": "2026-12-23T08:48:57+08:00",
  "first_reported_at": "2026-12-23T03:00:15+08:00",
- "updated_at": "2026-12-23T08:48:57+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -159,15 +159,109 @@
    "kind": "media",
    "region": "中東",
    "rank": 2
+  },
+  {
+   "name": "ComputerBase",
+   "title": "Anthropic: KI-Agenten können KI-Modelle unbe­merkt sabotieren",
+   "url": "https://www.computerbase.de/news/apps/anthropic-ki-agenten-koennen-ki-modelle-unbemerkt-sabotieren.100964/",
+   "time": "2026-12-23T19:10:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重",
+   "url": "https://www.cna.com.tw/news/ait/202612230167.aspx",
+   "time": "2026-12-23T14:40:34+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Internal Agent Oversight, Alignment and Safety Evaluations: METR embedded control and alignment audits of Anthropic",
+   "url": "https://latent.space/p/ainews-openhands-micro1/#item-1",
+   "time": "2026-12-23T15:44:11+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "time": "2026-12-23T14:40:37+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "156 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51019266",
+   "family": "metr.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Guardian World",
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "time": "2026-12-23T18:03:28+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "BBC Technology",
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "time": "2026-12-23T20:36:17+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Japan Times",
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+   "time": "2026-12-23T16:07:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T20:48:18+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Anthropic 共同創辦人 McCandlish 在 X 回應，承認現有控管並非為完全擋住蓄意規避的代理而設計，公司正在建更強的機制；他也說，測試中出現的失準行為「遠超過」實際使用時所見。德國媒體 ComputerBase 轉述，METR 模擬 861 次設置未受監控代理的嘗試，過濾機制只擋下 15%，事後控管也只把 2% 的案例交給員工檢查。BBC 指出，評估測的是代理若想繞過防護能做到什麼，沒有發現它們實際這麼做；機器智慧研究所（MIRI）研究員 Peter Barnett 則批評 Anthropic「不合理地魯莽」，應單方面停下。",
+   "update": "METR 模擬 861 次違規設置 AI 代理，Anthropic 過濾機制只擋下 15%",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 6,
-  "regions": 4,
-  "media_weight": 13,
+  "outlets": 10,
+  "regions": 5,
+  "media_weight": 19,
   "community": {
-   "hn": 0,
+   "hn": 156,
    "ptt": 0,
    "v2ex": 0
   }

@@ -5,8 +5,8 @@
  "line": "合作夥伴 Nomios UK 也觀察到被竊憑證遭使用",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-22T02:53:31+08:00",
- "updated_at": "2026-12-22T20:48:02+08:00",
- "version": 3,
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -129,6 +129,30 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "time": "2026-12-23T16:06:55+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Help Net Security",
+   "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+   "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+   "time": "2026-12-23T17:18:19+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
   }
  ],
  "log": [
@@ -148,12 +172,20 @@
    "html": "BleepingComputer 報導，Ivanti 12 月 17 日首先在華盛頓資料中心區域偵測到攻擊，雖以封鎖 VPN 與限制存取圍堵，12 月 20 日前後仍擴散到其他環境，公司 21 日把所有 ITSM 雲端環境下線。可疑登入起初來自香港、中國與新加坡。Ivanti 說，攻擊者用 ARTEX 等 AI 工具濫用 ITSM 的正常功能，目前只知道少數客戶的資料可能受影響；事件限於 ITSM，其他產品的程式碼與建置環境彼此隔離。Ivanti 建議客戶停用匿名使用者功能，並已提供入侵指標供比對。",
    "update": "Ivanti 證實 AI 工具助攻擊擴散，ITSM 雲端全面下線，籲客戶停用匿名使用者功能",
    "refocus": false
+  },
+  {
+   "at": "2026-12-23T20:48:18+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "Microsoft 調查指出，攻擊者（追蹤代號 Storm-3429）用竊得憑證取得應用程式權杖後，在 12 月 18 至 21 日間替同一租戶的其他應用程式新增密鑰與憑證，多數嘗試失敗，但在多個租戶成功，部分密鑰效期設到 2028 年 12 月。這表示只更換被竊憑證不夠，還要清查並移除新增的密鑰。部分環境中，攻擊者另取得 Azure 儲存體金鑰與 Kubernetes 叢集管理憑證，報告沒有提到後續遭使用。Ivanti 稱已有數百名客戶回報憑證遭嘗試使用，並表示這是包含 ARTEX 在內的 AI 工具自動化攻擊，目前不認為涉及零時差漏洞。",
+   "update": "Microsoft：Ivanti 事件攻擊者在客戶租戶另建密鑰，只換舊憑證不夠",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 4,
+  "outlets": 5,
   "regions": 3,
-  "media_weight": 4,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,

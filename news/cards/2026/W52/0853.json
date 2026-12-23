@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0853",
+ "title": "BitTorrent 之父新論文：小塊雙曲空間讓層級嵌入更準更省",
+ "line": "每個名詞只用 10 個數字，真正上位詞的平均排名由 1.46 降到 1.05",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T05:20:14+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "person": [
+   "Bram Cohen"
+  ],
+  "keyword": [
+   "雙曲嵌入",
+   "WordNet",
+   "Brier 分數"
+  ]
+ },
+ "summary_html": "Bram Cohen 12 月 19 日在 arXiv 發表 23 頁論文，改良用雙曲空間表示分類樹、詞彙資料庫等層級關係的方法。他不增加模型複雜度，只改三件事：把每個項目的向量切成許多四到五維的小型雙曲空間；把每個小空間的方向與大小分開訓練；改用 Brier 分數取代常見的對數損失，光這項就讓小尺寸模型的剩餘誤差約減半。在 WordNet 標準測試中，每個名詞只用 10 個數字時，真正上位詞的平均排名由 1.46 進步到 1.05。論文附上主要結果的完整程式碼。",
+ "dive_html": "改進來自訓練方式而不是更大的模型，其中 Brier 分數的做法與幾何無關，可能搬到其他機率預測任務試用。測試集中在 WordNet 這類乾淨的層級資料，換到雜亂的真實知識庫是否仍有同樣幅度，論文摘要沒有交代。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Making AI represent knowledge more accurately using less space",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "time": "2026-12-23T05:20:14+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "65 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51013783",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 65,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

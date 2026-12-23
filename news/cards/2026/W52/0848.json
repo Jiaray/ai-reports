@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0848",
+ "title": "（評論）研究者：擴展定律常缺統計驗證，恐導出錯誤結論",
+ "line": "作者用公開訓練紀錄示範，92% 的安慰劑變數也能算出「顯著」",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "person": [
+   "Clara Meister",
+   "Ayush Tarun",
+   "Sean McLeish"
+  ],
+  "keyword": [
+   "scaling law",
+   "統計檢定"
+  ]
+ },
+ "summary_html": "Clara Meister、Ayush Tarun 與 Sean McLeish 12 月 21 日撰文，質疑生成式模型「擴展定律」的可靠度。常見做法是訓練一串小模型、套一個簡單冪函數，再推論大得多的實驗；這類結論影響過 GPT-3 與 Meta 4,050 億參數模型的算力配置。文章指出，Kaplan 等人 2020 年的研究沒有報告標準誤，Hoffmann 等人 2022 年給的區間窄到後人估算需要逾 60 萬次實驗才可能成立，另一份文獻調查也發現多數論文沒有認真驗證。作者用公開的訓練紀錄示範，在看似合理的常用程序下，一組不可能影響損失的安慰劑變數有 92% 被判為統計顯著。",
+ "dive_html": "擴展定律是動輒上億美元訓練預算的依據，若誤差區間被低估，「換架構比較划算」這類結論可能只是雜訊。讀這類論文時，可先看有沒有附信賴區間與留出驗證；文章批評的是統計做法，不等於擴展本身無效。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "In Scaling We Trust?",
+   "url": "https://cimeister.github.io/blog/in-scaling-we-trust/",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "cimeister.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

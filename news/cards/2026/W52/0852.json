@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0852",
+ "title": "HN 熱帖：開發者抱怨 Claude 擋下測試自家協定的工作",
+ "line": "發文者稱連對自己寫的協定做模糊測試都被拒，貼文獲 539 分",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T16:07:08+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude",
+   "Hacker News",
+   "模型拒答"
+  ]
+ },
+ "summary_html": "Hacker News 用戶 cik 12 月 23 日發文說，Claude 不再允許他對自己開發的通訊協定和電路板做模糊測試（fuzzing），各款模型都一樣，因此打算退訂並改試開放權重模型。貼文累積 539 分、近 200 則留言。有人認為這正是依賴他人服務的代價，主張自行架設；也有人反駁目前沒有開放模型能取代 Opus 5.6。一名用戶說 Opus 5.6 拒絕協助他為特殊架構寫張量核心程式，他改用 Kimi K3.1 自行訓練；另有人質疑，多數人並沒有驗證過 300 億參數等級的模型究竟差在哪裡。",
+ "dive_html": "這些都是個人說法，但方向一致：防護誤傷了在測自家產品的開發者。對團隊的提醒是，資安測試、底層最佳化這類容易被擋的工作，最好先備妥第二家模型，不要讓流程綁在單一供應商的使用政策上。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "time": "2026-12-23T16:07:08+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "539 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51019938",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 539,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

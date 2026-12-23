@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0869",
+ "title": "S2S3D：改幾張圖就能替整個 3D 場景換風格",
+ "line": "影片模型只需用未編輯的影片微調，不必蒐集成對的改圖資料",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "S2S3D",
+   "3D 場景編輯",
+   "高斯潑濺"
+  ]
+ },
+ "summary_html": "替 3D 場景換外觀時，各視角必須一致，但成對的多視角編輯資料很難大量取得。S2S3D 先用影像編輯器改少數幾個視角，再用影片生成模型把改動擴散到其他視角。關鍵做法是把改好的圖貼到去色的高斯場景上，任務就變成依幾何補完影片，因此只需用未編輯的影片微調。生成過程中，高斯場景當作空間記憶，逐段累積外觀並為下一段提供參考，最後合成可即時渲染的場景。不必為個別任務重新訓練，就能處理藝術風格、室內改裝、環境變化與打光，表現與專用方法相當。",
+ "dive_html": "對遊戲與室內設計，這可能讓同一場景快速產出季節、時段或美術風格的變體。限制是幾何固定不變，只能換皮、不能改結構；論文摘要也沒有提到處理時間，能否進製作流程還不確定。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+   "url": "https://huggingface.co/papers/2612.36757",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "+17",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

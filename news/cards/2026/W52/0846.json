@@ -1,0 +1,83 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0846",
+ "title": "Steam 桌布軟體 Wallpaper Engine 遭大量投毒，盜 Steam 帳號",
+ "line": "惡意項目偽裝成 4K 動態桌布，官方已移除並推出更新",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T20:07:55+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Valve",
+   "Wallpaper Engine"
+  ],
+  "keyword": [
+   "Steam 創意工坊",
+   "惡意程式",
+   "帳號竊取"
+  ]
+ },
+ "summary_html": "桌布軟體 Wallpaper Engine 承認遭大規模攻擊，Steam 創意工坊出現大量偽裝成動態桌布的惡意項目，相關內容已隨更新移除。中國創作者警告，推薦或熱門區標示「4K 60FPS」的桌布不要點擊或訂閱，看似場景桌布，下載後其實含有執行檔。官方說明，攻擊者挑在團隊當地凌晨 1 點動手，並用 AI 找出軟體辨識桌布類型的漏洞，再操縱投票和假好評拉高曝光。中招後，攻擊者可繞過 Steam 令牌驗證登入帳號，轉走餘額與飾品。報導指出，第三方遊戲的工作坊多為發布即公開，《殺戮尖塔》、《環世界》也發生過類似事件，Valve 不久前已推出審核佇列。",
+ "dive_html": "遊戲公司的工作機常裝 Steam，被盜的可能不只個人帳號，也包括瀏覽器裡的公司登入狀態，建議工作機禁裝這類會執行工作坊內容的軟體。做支援模組的遊戲時，也該預設不執行腳本以外的內容，並先審後上架。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Wallpaper Engine 工作坊的訂閱者；項目偽裝成場景桌布、實際含執行檔；版本與 CVE 原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "立即從 Steam 更新軟體；不要訂閱標示「4K 60FPS」的可疑桌布，也不要允許桌布執行程式"
+  }
+ ],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "“小红车”被投毒，Steam的“赛博花柳”又开始流行",
+   "url": "https://www.36kr.com/p/4124712670384649",
+   "time": "2026-12-23T20:07:55+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

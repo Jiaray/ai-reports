@@ -1,0 +1,82 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0832",
+ "title": "Scylla Cloud 遭駭後，攻擊者用已刪除的憑證再度闖入",
+ "line": "憑證只從 Jenkins 刪除、發行端沒撤銷，11 家客戶叢集資料曾被讀取",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T18:00:46+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ScyllaDB",
+   "NebuSec",
+   "AWS"
+  ],
+  "keyword": [
+   "Scylla Cloud",
+   "Jenkins",
+   "憑證撤銷"
+  ]
+ },
+ "summary_html": "資料庫公司 ScyllaDB 委託的事件應變公司 NebuSec 指出，上週入侵 Scylla Cloud 的攻擊者，12 月 19 日又用竊得的憑證回來；這些憑證已從 Jenkins 建置伺服器刪除，但發行憑證的服務仍然接受。攻擊者最初經由一個對外的內部小工具漏洞進入，讀取了 11 家客戶的叢集資料。公司 12 月 18 日宣布事件，更換憑證、封鎖來源位址並下線控制平面。應變公司 19 日清晨一度研判已擋住後續存取，但紀錄顯示，最後一次確認的存取發生在該次更新的 15 個多小時之後。兩家公司都沒有通報再次闖入期間有客戶資料被存取。",
+ "dive_html": "教訓很直接：從 CI 刪掉機密不等於失效，必須到發行端撤銷，並終止已建立的工作階段。用 Jenkins、GitHub Actions 或 GitLab 的團隊，可拿這案例檢查應變手冊有沒有「撤銷、確認舊憑證被拒、再宣布控制」這三步。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "雲端資料庫服務 Scylla Cloud；11 家客戶的叢集資料遭讀取；再次闖入期間未通報客戶資料遭存取"
+  },
+  {
+   "name": "處置",
+   "html": "公司已限制受影響 AWS 角色可使用的身分，並輪替控制平面保存的全部機密；使用者的處置原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "time": "2026-12-23T18:00:46+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0867",
+ "title": "AuroRUA：教開源模型操控機器人，從自己的失誤學習",
+ "line": "只在模擬中用單臂訓練，就能轉到沒看過的實體雙臂設備",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "AuroRUA",
+   "機器人代理",
+   "視覺語言模型",
+   "LIBERO-PRO"
+  ]
+ },
+ "summary_html": "閉源視覺語言模型操控機器人已有不錯表現，但如何訓練開源版本仍不清楚。AuroRUA 提出一套訓練方法：先設計互補的工具組，讓代理在困難任務有替代的感知與執行方式；再用「反思微調」自我訓練，由稽核代理找出失敗的根源，從出錯的那一步重新探索，並依反思嘗試更可能成功的做法。模型只在純模擬環境以單支 Franka 機械臂訓練，卻能用在沒看過的 AgileX Piper 單臂與雙臂實機。在 LIBERO-PRO 四組測試的成功率為 80.9%，執行速度比需要大量推理的先前方法快 5 至 50 倍。",
+ "dive_html": "從錯誤的起點重來，比整段任務盲目重試更省資料，這個想法也適用寫程式等其他代理。論文摘要沒有給實機測試的成功率，80.9% 是模擬成績，離穩定部署還有距離。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "url": "https://huggingface.co/papers/2612.31345",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "+20",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

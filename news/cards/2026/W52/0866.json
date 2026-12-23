@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0866",
+ "title": "RwR：直接監督聚合核，讓視覺模型特徵放大更準",
+ "line": "研究發現不經訓練的「理想核」已勝過近期最佳方法",
+ "born_at": "2026-12-23T20:48:18+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "RwR",
+   "特徵上採樣",
+   "視覺基礎模型"
+  ]
+ },
+ "summary_html": "視覺基礎模型輸出的特徵解析度偏低，通用上採樣器會用預測出的「核」把低解析特徵聚合成高解析版本。既有方法只從最後的重建結果間接監督這個核，模型可能走捷徑，改靠顏色或距離相近來判斷。這篇論文發現，直接用高低解析特徵的相似度就能算出依語意聚合的理想核，不需訓練便已勝過近期最佳的學習式方法。研究者據此提出 RwR，用理想核直接監督預測核，不再使用重建損失；學到的核能跨不同視覺模型使用，明顯優於先前的通用上採樣器，也較少依賴低階捷徑。",
+ "dive_html": "新意在換掉監督訊號，而不是加大網路。可能受惠的是分割、深度估計這類需要細緻特徵的下游任務。論文摘要沒有列出具體分數與運算成本，實際增益仍要看全文。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "url": "https://huggingface.co/papers/2612.36271",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "+25",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

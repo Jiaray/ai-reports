@@ -5,8 +5,8 @@
  "line": "新模型主打編碼與專業工作，並把生物、資安、密碼學與預訓練相關請求導向舊模型",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-21T20:00:00+08:00",
- "updated_at": "2026-12-23T08:48:57+08:00",
- "version": 4,
+ "updated_at": "2026-12-23T20:48:18+08:00",
+ "version": 5,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -862,6 +862,18 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Benchmarks: Frontier Models, Cyber and Local LLMs: Claude Opus 5.6 and Sonnet 5.6 independent measurements",
+   "url": "https://latent.space/p/ainews-openhands-micro1/#item-10",
+   "time": "2026-12-23T15:44:11+08:00",
+   "added_at": "2026-12-23T20:48:18+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -888,6 +900,14 @@
    "version": 4,
    "html": "Anthropic 12 月 22 日更新說明，釐清 Opus 5.6 的資料保留規則：自助式 Claude Platform 客戶使用 Opus 5.6 時，資料預設由 Anthropic 或雲端供應商保存 30 天後刪除，僅少數情況例外；企業客戶仍可採零資料保留（ZDR），沒有專屬客戶團隊的公司須透過驗證入口申請。Claude Free、Pro、Max、Ultra 方案（含 Claude Code）的保留規則不變。Anthropic 說，保留資料是為了辨識分散在多個工作階段的攻擊，並重申未經明確許可不會拿商業客戶資料訓練。公司另推出「企業前沿防護」（EFS），由客戶自行加密與保存資料、系統自動監測濫用，建議但不強制企業導入。這則說明在 Hacker News 獲 617 分。",
    "update": "Claude Opus 5.6 對自助 API 客戶預設保留資料 30 天，企業可申請零保留",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-23T20:48:18+08:00",
+   "kind": "supplement",
+   "version": 5,
+   "html": "據 AINews 整理的獨立評測，Opus 5.6 在 GPU 核心程式最佳化測試 KernelBench-Mega 約 20.5 小時內做到 64.22 倍加速，約為 GPT-6.3 Astra（35.33 倍）的 1.8 倍；但在 Artificial Analysis 的 AA-InboxBench 以 53.3% 落後 GPT-6.3 Astra 的 60.0%。拒答也變多：Artificial Analysis 測得 Opus 5.6 拒答率由 3.0% 升到 3.9%，Sonnet 5.6 由 0.3% 升到 2.9%，集中在化學、生物、電腦科學與數學；有開發者回報它拒絕解釋 Anthropic 自己剛公開的密碼學筆記。",
+   "update": "獨立評測：Claude Opus 5.6 核心程式加速達 64 倍，但拒答率也升高",
    "refocus": false
   }
  ],
