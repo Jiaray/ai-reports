@@ -2821,11 +2821,13 @@
     "2026-W52-0242"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.42；同事件串：AI 晶片出口管制；相同的機構人物：Nvidia、川普）",
    "proposed": {},
    "found_at": "2026-12-23T08:48:57+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T09:02:14+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是眾院通過法案，後開的是川普 12 月 22 日未承諾簽署，屬同一事件串的新發展"
   },
   {
    "id": "E176",
@@ -2835,11 +2837,13 @@
     "2026-W52-0291"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.49；同事件串：以色列組閣；相同的機構人物：尼坦雅胡、川普、艾森科特）",
    "proposed": {},
    "found_at": "2026-12-23T08:53:03+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T09:02:14+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是會晤前的行程與議程預告，後開的是 12 月 22 日會晤實際登場與川普表態，屬新發展"
   },
   {
    "id": "E177",
@@ -2848,14 +2852,16 @@
     "2026-W52-0422"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "卡上寫 Metop-SGB1 已於 12 月 22 日發射；Arianespace 12 月 22 日公告 VA272 任務因地面設備問題中止，衛星尚未升空。",
    "proposed": {
     "html": "Metop-SGB1 尚未升空。Arianespace 12 月 22 日公告，亞利安 6 號 VA272 任務因地面支援設備出現技術問題而中止，火箭與衛星狀態安全；據 IT 之家引述歐洲太空總署任務頁面，發射改到 2027 年 1 月初，確切日期待公布。原先「已於 12 月 22 日清晨發射」的說法有誤。",
     "update": "更正：歐洲氣象衛星 Metop-SGB1 尚未發射，任務延至 2027 年 1 月初"
    },
    "found_at": "2026-12-23T09:01:52+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T09:02:14+08:00",
+   "resolved_by": "model",
+   "resolution": "Arianespace 公告任務中止延期，衛星尚未發射，卡上說法有誤"
   }
  ]
 }
