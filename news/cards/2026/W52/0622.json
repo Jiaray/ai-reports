@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0622",
+ "title": "Xbox 全球大當機約 6.5 小時，微軟稱雲端伺服器不同步",
+ "line": "玩家無法登入帳號與連線遊玩，12 月 22 日中午恢復",
+ "born_at": "2026-12-23T08:53:03+08:00",
+ "first_reported_at": "2026-12-22T22:38:00+08:00",
+ "updated_at": "2026-12-23T08:53:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Xbox"
+  ],
+  "person": [
+   "Scott Van Vliet"
+  ],
+  "keyword": [
+   "Xbox Live",
+   "服務中斷"
+  ]
+ },
+ "summary_html": "Xbox Live 12 月 22 日發生重大服務中斷，玩家無法登入帳號，許多遊戲也無法遊玩。Xbox 支援頁面顯示，問題約從美國東部時間上午 5 時 30 分開始，Downdetector 上的回報來自全球。微軟約在中午表示已解決。Xbox 技術長 Scott Van Vliet 說，部分執行 Xbox 服務的雲端伺服器彼此失去同步，影響許多玩家登入與連線；團隊很快找到問題並做出修正，但必須逐一套用到各個受影響的服務，因此是分批恢復。",
+ "dive_html": "登入是整個平台的單點：帳號服務一倒，連單機授權檢查也可能失效。這對把帳號、存檔與付費綁在平台上的開發者是提醒，遊戲應能在驗證失敗時暫時離線運作，並把錯誤訊息寫清楚，否則玩家會先把負評留在遊戲頁面。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Xbox-Ausfall: Anmeldung und Zugriff auf viele Spiele gestört (Update)",
+   "url": "https://www.computerbase.de/news/gaming/xbox-ausfall-anmeldung-und-zugriff-auf-viele-spiele-gestoert.100956/",
+   "time": "2026-12-22T22:38:00+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Verge",
+   "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+   "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+   "time": "2026-12-23T03:33:58+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "BBC Technology",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+   "time": "2026-12-23T01:21:29+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "BBC",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

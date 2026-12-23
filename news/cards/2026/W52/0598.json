@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0598",
+ "title": "美情報單位在襲擊美軍的伊朗無人機內發現 Nvidia 晶片",
+ "line": "晶片經東南亞與中國的中間商流入，8 月從未爆無人機中尋獲",
+ "born_at": "2026-12-23T08:53:03+08:00",
+ "first_reported_at": "2026-12-23T05:40:01+08:00",
+ "updated_at": "2026-12-23T08:53:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "國防與軍事",
+   "AI",
+   "國際關係"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中東",
+   "北美",
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 晶片出口管制",
+   "美伊戰爭"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "IR",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "半導體",
+   "航太與國防"
+  ],
+  "org": [
+   "Nvidia",
+   "美國商務部"
+  ],
+  "person": [
+   "盧特尼克"
+  ],
+  "keyword": [
+   "Jetson Orin",
+   "Jetson Thor",
+   "無人機",
+   "晶片走私"
+  ]
+ },
+ "summary_html": "《紐約時報》引述美國國防官員報導，情報單位在伊朗用來攻擊美軍的無人機裡發現 Nvidia 晶片。零件為 Jetson Orin 與 Jetson Thor，這類小型運算模組原本供機器人與自主機器使用，最便宜的 Orin 模組售價 199 美元。晶片今年由中間商經中國與東南亞轉運，繞過美國自 1995 年起對伊朗的貿易禁令。部分無人機 8 月未爆炸，殘骸保存完整才得以查出；報導沒有說明遇襲基地，也沒有說明是否造成美軍傷亡。前以色列軍情官員 Or Horvitz 說，裝上這類晶片的無人機可辨識目標，並在沒有操作員批准下攻擊。Nvidia 表示反對任何敵對軍隊使用其產品，並支持打擊轉運。",
+ "dive_html": "這和資料中心 GPU 走私是不同的問題：Jetson 便宜、體積小、通路多，靠位置追蹤或出口許可很難攔下。國會剛通過的法案聚焦高階晶片，這起發現可能推動管制往邊緣運算模組延伸。台灣有不少廠商採用 Jetson 做工控與機器人產品，經銷與最終用途查核的要求很可能跟著變嚴。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "New York Post",
+   "title": "Nvidia chips found in Iranian drones that attacked US forces despite decades-old export ban: report",
+   "url": "https://nypost.com/2026/12/22/us-news/nvidia-chips-found-in-iranian-drones-that-attacked-us-forces-despite-decades-old-export-ban/",
+   "time": "2026-12-23T08:28:43+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "0 comments",
+   "family": "New York Post",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)",
+   "url": "https://www.techmeme.com/261222/p41#a261222p41",
+   "time": "2026-12-23T05:40:01+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "太空人安全、另一回路正常，非必要設備已關閉",
  "born_at": "2026-12-22T14:55:41+08:00",
  "first_reported_at": "2026-12-22T14:20:37+08:00",
- "updated_at": "2026-12-22T14:55:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T08:53:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -58,13 +58,58 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
+   "url": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
+   "time": "2026-12-22T21:21:56+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Ars Technica",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "time": "2026-12-23T07:14:44+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "4 comments",
+   "family": "Ars Technica",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Scientific American",
+   "title": "NASA’s International Space Station reports serious malfunction in a critical component",
+   "url": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component/",
+   "time": "2026-12-22T22:30:00+08:00",
+   "added_at": "2026-12-23T08:53:03+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T08:53:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "NASA 12 月 22 日更新說明，太空人將在未來一週進行兩次、可能三次緊急太空漫步，修復停機的 B 冷卻回路。NASA 強調太空人安全，A 回路運作正常；Ars Technica 指出，理論上太空站能在這種狀態下運作數週甚至數月，但無法散熱會讓配電設備過熱，引發連鎖斷電。類似的泵浦模組更換過去發生過兩次，分別在 2010 年與 2013 年，都在 16 天內完成。模組約有大型冰箱大小，重 354 公斤。",
+   "update": "NASA 排定一週內進行兩至三次緊急太空漫步，搶修太空站冷卻回路",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,
