@@ -5,8 +5,8 @@
  "line": "Claude 智能體分析公開基因資料兩個月，產出數萬個候選發現，首批 270 條公開",
  "born_at": "2026-12-18T08:53:08+08:00",
  "first_reported_at": "2026-12-17T00:00:00+08:00",
- "updated_at": "2026-12-18T08:53:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -306,13 +306,35 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+   "url": "https://www.ithome.com/1/046/146.htm",
+   "time": "2026-12-23T11:46:53+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-23T14:48:36+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "哈佛大學的 Haoxuan Tang、Zixiao Jolene Wang 與史丹佛大學的 Abe Bohan Hou 發表技術審查報告，反駁目錄中的第 163 號猜想。該猜想認為，大腸桿菌的酵素 YgiC 會在蛋白 YgiB 尾端接上一條類似尼龍的多胺鏈，用來解釋質譜資料中約 1,099.78 道爾頓的額外質量。三人提出三點異議：YgiC 在細胞質內，YgiB 是外膜脂蛋白，兩者位置不合，長鏈帶來的正電荷也會讓蛋白難以通過轉位通道；YgiC 只有 386 個胺基酸與一個活性位點，難以完成這種多步組裝；Claude 的初步筆記已列出兩種蛋白位於不同區室的限制，最終結論卻沒有處理。",
+   "update": "哈佛、史丹佛研究者反駁 Claude 第 163 號生物學猜想，指蛋白位置不合",
+   "refocus": false,
+   "dive_html": "這項反駁只針對 270 條中的一條，不能推論整份目錄不可靠。較值得警惕的是第三點：模型自己寫下的反證沒有進到結論，顯示篩選流程可能缺少一道核對自身筆記的關卡。"
+  }
+ ],
  "heat": {
-  "outlets": 11,
+  "outlets": 12,
   "regions": 4,
-  "media_weight": 18,
+  "media_weight": 19,
   "community": {
    "hn": 457,
    "ptt": 7,

@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0738",
+ "title": "RSI-Kernel：讓 AI 代理累積晶片核心程式的最佳化經驗",
+ "line": "把搜尋規則傳給下一輪，跳出停滯的成本降為六分之一",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "RSI-Kernel",
+   "核心程式最佳化",
+   "自我改進"
+  ]
+ },
+ "summary_html": "編碼代理替 AI 加速器最佳化核心程式時，常繞著同一個硬體瓶頸微調而停滯。RSI-Kernel 採兩層迴圈：內層依執行證據改進程式，外層把可重用的規則提煉成搜尋策略，再傳給後續的最佳化器。預先花約 1,600 萬 token 學習策略後，它在 QuantMatmul 上比持續執行的 Codex CLI 高 3.01 分。把 4 位元權重矩陣乘法的搜尋擴大到 500 個版本，第 64 版之後仍出現 15 次改進，幾何平均加速 2.42 至 2.60 倍；明確規則讓跳出停滯的成本降為六分之一。在真實服務負載下，Kimi Delta Attention 整體模型核心加速 1.41 至 1.51 倍。",
+ "dive_html": "論文把「自我改進」拆成可檢驗的一件事：上一輪學到的規則能否讓下一輪更省。繼承策略相對從頭改寫只多 0.60 分、少用 10% token，優勢不算大；真正的回報較可能出現在需要長時間搜尋的核心上。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+   "url": "https://huggingface.co/papers/2612.33075",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0728",
+ "title": "OpenRouter 推「Verified ZDR」，127 款模型可限用經稽核的供應商",
+ "line": "零資料保留不再只靠合約承諾，供應商須過季度稽核或嚴格資安評估",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-22T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenRouter",
+   "Modal",
+   "Stripe"
+  ],
+  "keyword": [
+   "零資料保留",
+   "Verified ZDR",
+   "機密運算"
+  ]
+ },
+ "summary_html": "AI 模型轉接平台 OpenRouter 推出 Verified ZDR，在一般零資料保留（ZDR）合約之上增加查核。開啟後，請求只會送往符合條件的供應商，首日涵蓋 127 款模型。OpenRouter 說，提示詞會經過負載平衡器、閘道、推論引擎與監控系統，任何一處的日誌、除錯模式或快取都可能留下副本，供應商即使出於善意也可能意外保留資料。取得資格有兩種方式：接受每季一次的獨立稽核，Modal 是第一家；或通過 Stripe 的供應商資安評估，例如 Google Vertex、Amazon Bedrock 與 OpenAI。所有供應商還要接受持續的測試。TLDR AI 另報導，OpenRouter 也提供加密推論，在模型名稱加上「:tee」，就只使用在隔離硬體上執行的供應商。",
+ "dive_html": "對要把內部程式碼送進模型的團隊，這項功能讓「不保留」有第三方查核，比單看隱私條款可靠。但兩條資格路徑的強度不同：大型雲端業者走的是廠商資安評估，不等於有人檢查過推論程式。選用時應看每個端點實際符合哪些項目。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "time": "2026-12-23T04:33:31+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "434 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51012951",
+   "family": "openrouter.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Encrypted Inference on OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+   "time": "2026-12-22T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "",
+   "family": "openrouter.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 434,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0741",
+ "title": "多教師蒸餾大評測：單輪表現接近，多輪代理任務明顯退化",
+ "line": "比較 10 種方法、450 個檢查點，基本做法已接近各領域教師",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "知識蒸餾",
+   "多教師 OPD",
+   "後訓練"
+  ]
+ },
+ "summary_html": "業界常用多教師同策略蒸餾，把多個領域專家模型的能力併入一個學生模型，但學術研究多停留在單一教師，實驗設定也不一致。這篇論文在六個領域、三種模型規模下比較 10 種代表性方法，使用 14 項基準與 450 次檢查點評測，共耗用 12,915.4 TPU 小時。結果有三點：採標準目標的基本做法已接近教師綜合水準，最終準確率的改善空間有限；分數相近的方法，在收斂速度、訓練穩定度與教師運算成本上差異很大；單輪成績幾乎相同的模型，到了多輪代理任務會明顯分歧並嚴重退化。作者表示將釋出程式碼、教師模型與評測流程。",
+ "dive_html": "最實用的提醒是別只用單輪基準驗收蒸餾模型，若產品要跑代理流程，就得直接測多輪任務。選方法時也可先看訓練成本與穩定度，因為最終準確率差距有限。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+   "url": "https://huggingface.co/papers/2612.36522",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

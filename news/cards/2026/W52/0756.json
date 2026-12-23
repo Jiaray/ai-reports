@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0756",
+ "title": "Cocos 4 新增 Node.visible：隱藏 UI，計時器照跑",
+ "line": "隱藏後不再攔截點擊，適合過場時藏起戰鬥介面",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T11:45:21+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos 4",
+   "Node.visible",
+   "visibleInHierarchy",
+   "UIOpacity"
+  ]
+ },
+ "summary_html": "Cocos 論壇的 ctzcry 分享 Cocos 4 新增的 `Node.visible`，已由 PR #543 合入 v4.0.0 分支，支援 Web 與 Native。它預設為 `true`；設成 `false` 會隱藏節點與子節點的 2D UI，但元件的 `update` 與計時器照常執行，也不會觸發 `onDisable`。- 與 `opacity = 0` 不同：隱藏的按鈕不會再接收新的點擊或觸控；按住時隱藏會收到 `TOUCH_CANCEL`。- 與 `active = false` 不同：後者會暫停更新與計時器。- 子節點自己的 `visible` 設定不變，可用 `visibleInHierarchy` 查實際狀態。- 目前只控制 Batcher2D 繪製的 2D 內容與節點輸入，不影響 `MeshRenderer`、`SpriteRenderer`、`VideoPlayer` 與 `WebView`。其他版本可嘗試 `git cherry-pick 393ff5425d8794659cd568177f693def5c1dfcf4`，3.x 可能需要手動解決衝突；用 Native 的專案還要重新編譯引擎。",
+ "dive_html": "做淡出介面時，可先漸變透明度，結束後再設 `visible = false`，避免透明面板攔截下方按鈕。3.x 專案不值得只為這個功能移植引擎，可先用停用輸入加上調整透明度替代；若已在評估升級 Cocos 4，再納入元件規範。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos 4 新功能分享｜用 Node.visible 隐藏 UI",
+   "url": "https://forum.cocos.org/t/topic/178492",
+   "time": "2026-12-23T11:45:21+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "215 瀏覽 / 9 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

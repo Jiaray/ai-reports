@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0726",
+ "title": "Meta 示警：惡意網站攻擊舊版 iOS，瀏覽就可能被接管",
+ "line": "偵測到入侵跡象的 IG、臉書帳號會被登出，更新 iOS 後才能登入",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T12:17:15+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "網路平台",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Meta",
+   "Apple"
+  ],
+  "keyword": [
+   "iOS",
+   "iPhone",
+   "惡意程式",
+   "Instagram",
+   "Facebook"
+  ]
+ },
+ "summary_html": "Meta 安全團隊 12 月 23 日表示，偵測到有人用惡意程式攻擊執行舊版 iOS 的 iPhone。使用者只要瀏覽受感染的網站，即使沒有下載或點選內容，裝置也可能遭入侵，攻擊者並可能接管裝置上的任何 App。Meta 強調，這不是 Instagram 或 Facebook 的漏洞。公司會向可能仍使用舊版系統的人發送警示；若發現入侵跡象，會先將帳號登出，要求更新 iOS 後再重新登入，系統可能另要求完成帳號安全步驟。無法登入且懷疑帳號遭盜用的人，可到 Facebook 或 Instagram 的 hacked 頁面求助。",
+ "dive_html": "對團隊來說，測試機最容易被忽略：為了相容性留在舊版 iOS 的手機，若登入了公司帳號，就應先登出或限制只連測試環境。Meta 沒有公布受影響版本與受害規模，暫時只能以「不是最新版就更新」處理。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用有漏洞舊版 iOS 的 iPhone；具體版本、CVE 編號與嚴重度原文未提供。利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "在「設定 &gt; 一般 &gt; 軟體更新」安裝最新版 iOS；只更新 Facebook、Instagram、Threads App 無法解決"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "Meta 示警惡意程式來襲，跳出通知快更新 iOS",
+   "url": "https://infosecu.technews.tw/2026/12/23/meta-security-teams-aware-of-malware-used-to-infect-vulnerable-iphones-and-ipads-running-older-software-versions/",
+   "time": "2026-12-23T12:29:53+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "Meta：有惡意程式鎖定舊版iOS　籲iPhone用戶速更新",
+   "url": "https://www.cna.com.tw/news/ait/202612230103.aspx",
+   "time": "2026-12-23T12:17:15+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "經濟日報",
+   "title": "Meta：有惡意程式鎖定舊版iOS　籲iPhone用戶速更新",
+   "url": "https://money.udn.com/money/story/5612/9957556",
+   "time": "2026-12-23T12:31:09+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 1,
+  "media_weight": 6,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

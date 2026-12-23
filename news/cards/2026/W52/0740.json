@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0740",
+ "title": "Video-CER：不用時間標註，教模型指出答案在影片哪一段",
+ "line": "以「單看這段夠不夠」和「拿掉這段差多少」當獎勵",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Video-CER",
+   "影片問答",
+   "時間定位",
+   "GRPO"
+  ]
+ },
+ "summary_html": "影片問答模型常答對卻說不出依據在哪一段，而訓練時間定位通常需要昂貴又雜訊多的標註。Video-CER 只用問答標籤做強化學習：模型在作答時同時引用時間片段，再由凍結的評分器給兩種反事實獎勵。「充分性」獎勵單靠該片段就能支持答案的引用，「必要性」獎勵拿掉後會削弱答案的引用。相較於基礎模型，有依據的答題準確率在 NExT-GQA 提高 7.6 個百分點，在 ReXTime 提高 7.2 個百分點，全程沒有使用時間標註。",
+ "dive_html": "兩種獎勵互補：只看充分性，模型可能引用整段影片；加入必要性才會縮到關鍵片段。這個做法可延伸到文件引用等任務，但成效受限於評分器本身的判斷，評分器看錯時，模型也會學到錯的依據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+   "url": "https://huggingface.co/papers/2612.16076",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

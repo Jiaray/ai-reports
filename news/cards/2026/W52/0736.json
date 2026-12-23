@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0736",
+ "title": "CVGR²：用多組商品編碼做生成式推薦，Recall@10 平均高 23.06%",
+ "line": "先讓各訊號學會獨立預測，再融合容易利用的資訊",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "CVGR²",
+   "生成式推薦",
+   "語意 ID",
+   "重排序"
+  ]
+ },
+ "summary_html": "生成式推薦常把商品壓縮成一串離散的「語意 ID」，但單一編碼難以同時表達多種商品關係，量化也會丟失細節。CVGR² 建立多組各自獨立的編碼，再用稠密向量補回細節，讓模型交錯讀取不同視角與時間的資訊，並保留各自的預測空間；後段的重排序器則結合多視角的生成證據與直接學到的相關性。作者發現，一起訓練時模型容易偏向最好利用的訊號，因此提出「先學再融合」（LBF），先讓互補路徑具備預測能力，再加入強訊號。在十個公開資料集上，平均 Recall@10 比最強基線高 23.06%。",
+ "dive_html": "對推薦團隊，較容易借用的是 LBF 的訓練順序，它處理的是多訊號模型常見的「強訊號吃掉弱訊號」。但多組編碼會增加推論與儲存成本，摘要沒有交代延遲，線上是否划算仍要自行測試。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Exploiting Complementary Item Information for Generative Recommendation",
+   "url": "https://huggingface.co/papers/2612.35385",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

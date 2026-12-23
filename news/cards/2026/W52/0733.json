@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0733",
+ "title": "MiniSkydive：免訓練的開源全雙工電腦操作代理",
+ "line": "步數比深思型代理少 18.4%，但與閉源 Skydive 仍有明顯差距",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "MiniSkydive",
+   "電腦操作代理",
+   "全雙工",
+   "OSWorld-Verified"
+  ]
+ },
+ "summary_html": "現有開源電腦操作代理多採一問一答，回應太慢；新興的全雙工多模態模型又以語音對話為主，不擅長桌面任務。MiniSkydive 不需另外訓練，靠三項設計補上缺口：把連續的影音感知與動作執行分開，讓代理能邊聽邊做、隨時被打斷；讓快速執行與慢速推理共用同一份上下文；再以精簡的滾動上下文搭配按需調閱的原始紀錄，控制長度。實驗中，它在 OSWorld-Verified 上追平深思型代理，步數少 18.4%，並比即時代理 Freefall 高 28.1%。在自建的 Skydive-Arena 上，它比 Open-Skydive 高 22.6%，但開源代理與閉源的 Skydive 仍有明顯差距。",
+ "dive_html": "關鍵在於把「反應快」做成架構問題，而不是重新訓練模型，開源社群因此能直接換用更好的底層模型。限制是即時測試場由作者自建，摘要也沒有列出硬體需求與延遲，實際是否順手仍待他人重現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+55",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

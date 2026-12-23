@@ -1,0 +1,67 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0737",
+ "title": "AlienLab：讓 AI 在虛構定律的實驗室做研究，GPT-6.3 Astra 完成八成",
+ "line": "最佳開放權重模型只完成 14.7%，常看錯影像或宣稱不存在的變化",
+ "born_at": "2026-12-23T14:48:36+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-23T14:48:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "AlienLab",
+   "AI 科學家",
+   "GPT-6.3 Astra",
+   "DeepSeek-V4.1-Flash"
+  ]
+ },
+ "summary_html": "AlienLab 是評測 AI 代理能否靠自己做實驗發現新定律的基準，包含 116 間以光線追蹤繪製的 3D 實驗室，取材自大學程度的物理、化學、生物與地球科學，共 348 個實例。每個實例把一至三條真實定律換成代理沒見過的「外星定律」，代理要操作儀器並從影像觀察結果。只有當假說能預測保留測試，而且代理自己的實驗也支持它，才算真正發現。20 個模型中，GPT-6.3 Astra 完成 80.2%，最佳開放權重模型 DeepSeek-V4.1-Flash-1214 只有 14.7%。錯誤分析顯示，開放權重模型常誤讀影像，並宣稱實驗室不存在的變化；提高推理強度對所有受測模型都有幫助。",
+ "dive_html": "改寫定律能排除「背過答案」的可能，要求自備證據也能區分猜中與真正驗證。八成的完成率仍發生在定律數量有限、儀器齊備的環境，不能等同於真實研究；開放模型的弱點看來在看圖，未必在推理。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "url": "https://huggingface.co/papers/2612.37602",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-23T14:48:36+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

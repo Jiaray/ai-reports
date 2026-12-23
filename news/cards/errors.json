@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 178,
+ "next_id": 180,
  "items": [
   {
    "id": "E1",
@@ -2862,6 +2862,35 @@
    "resolved_at": "2026-12-23T09:02:14+08:00",
    "resolved_by": "model",
    "resolution": "Arianespace 公告任務中止延期，衛星尚未發射，卡上說法有誤"
+  },
+  {
+   "id": "E178",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W51-1251",
+    "2026-W51-0787"
+   ],
+   "found_by": "model",
+   "status": "suspected",
+   "note": "兩張卡都講 Anthropic 公布 Claude 提出的生物學猜想、提供最高 1 億美元資助外部實驗驗證",
+   "proposed": {},
+   "found_at": "2026-12-23T14:48:36+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E179",
+   "kind": "merged",
+   "cards": [
+    "2026-W52-0453"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.04）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-23T14:48:36+08:00",
+   "resolved_at": null
   }
  ]
 }
