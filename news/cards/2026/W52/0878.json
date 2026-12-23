@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0878",
+ "title": "Cocos Creator 3.8.8 用 Xcode 26.6 打包 iOS 會失敗",
+ "line": "可退回 Xcode 26.3，或修改 enoki 程式庫的條件編譯",
+ "born_at": "2026-12-23T20:52:03+08:00",
+ "first_reported_at": "2026-12-17T15:17:08+08:00",
+ "updated_at": "2026-12-23T20:52:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Apple"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "Xcode 26.6",
+   "iOS 打包",
+   "enoki"
+  ]
+ },
+ "summary_html": "Cocos 論壇一則 7 月的舊帖近日有新回覆，討論 Creator 3.8.8 在 Xcode 26.6 打包 iOS 必定失敗。目前的做法有三種：- 退回舊工具：發文者 597785841 表示，只能用 macOS 26.6.2 以下搭配 Xcode 26.3 以下；另一名開發者說 26.5 正常。- 修改原始碼：1111694 建議替 `std` 命名空間裡 `enoki::half` 的型別特徵特化加上條件，新版 libc++（`_LIBCPP_VERSION` 180000 以上）就略過這段；發文者回覆仍未解決。- 移植修正：1162485779 稱 Cocos 4 已支援，可把改動搬回 3.8.8，或改用 PinK。<br>若錯誤是程式庫未對齊，有人建議執行 `ranlib -D libwebp.a`。看到的回覆裡沒有官方修正版。",
+ "dive_html": "打包機應該鎖定 Xcode 版本並關閉自動更新，同時保留一份可用的 26.3。蘋果日後會提高上架所需的工具版本，3.8.x 專案不能永遠靠退版，最好現在就把 Cocos 4 的相關修正移植並驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "打包iOS，最新版Xcode26.6不能正常打包.",
+   "url": "https://forum.cocos.org/t/topic/176552",
+   "time": "2026-12-17T15:17:08+08:00",
+   "added_at": "2026-12-23T20:52:03+08:00",
+   "heat_raw": "2333 瀏覽 / 18 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
