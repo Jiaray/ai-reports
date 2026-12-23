@@ -2871,11 +2871,13 @@
     "2026-W51-0787"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "兩張卡都講 Anthropic 公布 Claude 提出的生物學猜想、提供最高 1 億美元資助外部實驗驗證",
    "proposed": {},
    "found_at": "2026-12-23T14:48:36+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T14:57:06+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡都講 Anthropic 12 月 17 日公布的 270 條 Claude 生物學猜想與最高 1 億美元資助，是同一件事"
   },
   {
    "id": "E179",
@@ -2884,13 +2886,15 @@
     "2026-W52-0453"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.04）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-23T14:48:36+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T14:57:06+08:00",
+   "resolved_by": "model",
+   "resolution": "補充與原卡講的是同一份白宮 AI 工作小組備忘錄，只是下標不同"
   },
   {
    "id": "E180",
@@ -2899,13 +2903,15 @@
     "2026-W51-0744"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.10）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-23T14:55:42+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T14:57:06+08:00",
+   "resolved_by": "model",
+   "resolution": "同為取消外籍看護 30 天空窗期與相關配套的後續說明"
   },
   {
    "id": "E181",
@@ -2914,13 +2920,15 @@
     "2026-W52-0485"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.13）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-23T14:55:42+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-23T14:57:06+08:00",
+   "resolved_by": "model",
+   "resolution": "同一份國防部教召新制書面報告的優待措施內容"
   }
  ]
 }
