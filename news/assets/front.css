@@ -70,76 +70,106 @@
 @media(pointer:coarse){.fp-sec-a{min-height:44px;align-items:center}}
 @media(forced-colors:active){.fp-sec-t::before{background:CanvasText}}
 
-/* ── 本日焦點：今天日期與農民曆（almanac.js 的 .fp-alm）── 定案：不搶新聞——小字、無底色、細框、留白壓到最少。
-   橫條月曆（使用者 2026-12-22 定案）：左日期格（月、大字日、星期），右上一段文字（農曆、生肖年、節氣與農曆節日〔外框〕、沖煞、宜、忌連著寫，
-   照整寬換行；宜忌長短每天差很多，連著寫才不會留一塊空的），右下整個月排成一列；桌機高約 72px（文字一行）到 110px（三行）。
-   宜＝綠框、忌＝紅框（字本身不同，不只靠顏色）；一詞一個 span 不拆行。
-   月曆：上星期、下日期；放假紅字＋加粗（不只靠顏色），今天畫圈（使用者指定圓圈，藍圖也用圓），底色＝那天的素材量（使用者 2026-12-22 定案）。
-   .is-plain＝lunar.js 沒載到，只剩國曆一行 */
-.fp-alm{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"day txt" "day cal";margin-top:var(--space-2);border:1px solid var(--color-divider);font:400 12.5px/20px var(--font-body);color:var(--color-neutral-700)}
-.fp-alm p{margin:0}
-.fp-alm.is-plain{display:block}
-.fp-alm-one{padding:var(--space-1) var(--space-3);font:500 15px/1.5 var(--font-heading);color:var(--color-neutral-800)}
-.fp-alm-day{grid-area:day;display:grid;align-content:center;justify-items:center;padding:2px 13px;border-right:1px solid var(--color-divider);font:500 13px/1.25 var(--font-heading);white-space:nowrap}
-.fp-alm-day time{display:grid;justify-items:center;position:relative}
-.fp-alm-day b{font:600 34px/.98 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--color-text)}
-.fp-alm-txt{grid-area:txt;min-width:0;padding:4px 10px 3px}
-.fp-alm :is(.fp-alm-i,.fp-alm-t){white-space:nowrap}
-.fp-alm-i{margin-right:.75em}
-.fp-alm-t{margin-right:.45em;color:var(--color-neutral-800)}
-/* 「宜」「忌」前多留一點：加在前一項的尾巴，換到行首時才會對齊左邊 */
-.fp-alm-txt :has(+:is(.is-yi,.is-ji)){margin-right:1.1em}
-.fp-alm-fest{padding:0 5px;border:1px solid var(--color-accent-600);color:var(--color-accent-700);font-weight:600;font-size:12px;line-height:16px}
-/* 「宜」「忌」小方框：字跟內文同一條基線，框高 16px 不撐高行（行高 20px） */
-.fp-alm-k{display:inline-grid;place-items:center;width:16px;height:16px;margin-right:.45em;box-sizing:border-box;border:1px solid;font:600 10.5px/1 var(--font-body);vertical-align:.5px}
+/* ── 本日焦點：月曆與農民曆（almanac.js 的 .fp-alm）── 使用者 2026-12-23 定案：完整月曆、可切月份，但重點是新聞、不能佔版面。
+   平常只有大標題右邊的日期鈕（.fp-alm-tg，不增加報頭高度），點了 .fp-alm-in 才浮在新聞上面、不推擠清單。
+   左月曆（.fp-cal，固定 6 週）、右邊選到的那天與這個月的假期（.fp-alm-side）。
+   放假＝紅字＋加粗（不只靠顏色）；今天＝實心圓；選到的那天＝圓框，同一個月裡會滑過去；底色＝那天的素材量（data-lv）。
+   宜＝綠框、忌＝紅框。.is-plain＝lunar.js 沒載到，只剩國曆一行 */
+.fp-alm{--cal-today:var(--color-accent-600);--cal-today-fg:var(--color-bg);--cal-round:50%;--fp-heat:var(--color-accent-300);margin-left:auto;font:400 14px/1.6 var(--font-body);color:var(--color-neutral-700)}
+.fp-alm :is(p,ul,dl,dd){margin:0;padding:0}
+.fp-alm button{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;cursor:pointer}
+.fp-alm [hidden]{display:none}
+.fp-alm-one{font:500 15px/1.5 var(--font-heading);color:var(--color-neutral-800)}
+.fp-head{position:relative}
+.fp-alm-in{display:none;position:absolute;top:calc(100% + 6px);right:0;z-index:15;grid-template-columns:294px minmax(0,1fr);column-gap:28px;width:min(700px,100%);box-sizing:border-box;padding:10px 20px 14px 10px;background:var(--color-bg);border:1px solid var(--color-divider);box-shadow:0 18px 40px -18px rgb(0 0 0 / .55)}
+.fp-alm.is-open .fp-alm-in{display:grid;animation:fp-alm-in .18s ease-out}
+@keyframes fp-alm-in{from{opacity:0;translate:0 -6px}}
+.fp-alm .fp-alm-tg{display:flex;align-items:center;gap:10px;padding:4px 6px;margin-right:-6px;text-align:right;line-height:1.45}
+.fp-alm-tg b{font-weight:700;color:var(--color-text)}
+.fp-alm-tg b.is-off{color:var(--color-hot)}
+.fp-alm-tg-l{display:block;font-size:12.5px;color:var(--color-neutral-600)}
+.fp-alm-chev{flex:none;width:7px;height:7px;margin-top:-4px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+.fp-alm.is-open .fp-alm-chev{margin-top:4px;transform:rotate(225deg)}
+@media(hover:hover){.fp-alm .fp-alm-tg:hover{color:var(--color-text)}}
+/* 月曆 */
+.fp-cal-h{display:flex;align-items:center;height:36px;padding-left:13px}
+.fp-cal-t{flex:1;font:600 17px/1 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--color-text)}
+.fp-alm .fp-cal-nav{display:grid;place-items:center;width:36px;height:36px;color:var(--color-neutral-700)}
+.fp-cal-nav svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;transition:translate .2s}
+.fp-cal-nav[aria-disabled]{opacity:.35;cursor:default}
+.fp-alm .fp-cal-back{height:26px;margin-right:4px;padding:0 10px;border:1px solid var(--color-divider);color:var(--color-accent-700);font:600 12.5px/1 var(--font-body)}
+.fp-cal-w{display:grid;grid-template-columns:repeat(7,1fr);font:500 12px/24px var(--font-body);text-align:center;color:var(--color-neutral-600)}
+.fp-cal-w .is-off{color:var(--color-hot)}
+.fp-cal-stage{position:relative;overflow:hidden;touch-action:pan-y}
+.fp-cal-page{position:relative}
+.fp-cal-page:not(:last-child){position:absolute;inset:0}
+.fp-cal-page table{display:block;border-collapse:collapse}
+.fp-cal-page tbody{display:grid}
+.fp-cal-page tr{display:grid;grid-template-columns:repeat(7,1fr)}
+.fp-cal-page td{padding:0}
+.fp-alm .fp-cal-d{position:relative;display:grid;place-items:center;width:100%;height:36px;font:500 14.5px/1 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--color-text);-webkit-tap-highlight-color:transparent}
+.fp-cal-d span{display:grid;place-items:center;width:30px;height:30px;border-radius:var(--cal-round);transition:background .15s}
+.fp-alm .fp-cal-d.is-off{color:var(--color-hot);font-weight:700}
+.fp-alm .fp-cal-d.is-out{color:var(--color-neutral-600);font-weight:400}
+.fp-alm .fp-cal-d.is-out.is-off{color:color-mix(in oklab,var(--color-hot) 92%,var(--color-bg))}
+.fp-cal-d[aria-disabled]{cursor:default}
+/* 素材量底色（data-lv 1–5）：有底色的放假日把紅混一點內文色，淺色、深色都看得清楚 */
+.fp-cal-d[data-lv] span{background:color-mix(in oklab,var(--fp-heat) var(--fp-lv),transparent)}
+.fp-alm .fp-cal-d.is-off[data-lv]{color:color-mix(in oklab,var(--color-hot) 60%,var(--color-text))}
+.fp-cal-d[data-lv="1"]{--fp-lv:10%}
+.fp-cal-d[data-lv="2"]{--fp-lv:22%}
+.fp-cal-d[data-lv="3"]{--fp-lv:38%}
+.fp-cal-d[data-lv="4"]{--fp-lv:58%}
+.fp-cal-d[data-lv="5"]{--fp-lv:80%}
+@media(hover:hover){.fp-cal-d:not([aria-disabled]):hover span{background:var(--color-neutral-200)}
+.fp-cal-nav[data-k=prev]:not([aria-disabled]):hover svg{translate:-2px}
+.fp-cal-nav[data-k=next]:not([aria-disabled]):hover svg{translate:2px}
+.fp-cal-nav:not([aria-disabled]):hover{color:var(--color-text)}
+.fp-alm .fp-cal-back:hover{border-color:currentColor}}
+.fp-alm .fp-cal-d.is-today{color:var(--cal-today-fg);font-weight:700}
+.fp-cal-d.is-today span,.fp-cal-d.is-today:hover span{background:var(--cal-today)}
+/* 選取框：一格大小，靠 --c、--r 移到那一格；linear() 是帶一點回彈的曲線 */
+.fp-cal-ring{position:absolute;top:0;left:0;z-index:1;display:grid;place-items:center;width:calc(100% / 7);height:calc(100% / 6);pointer-events:none;translate:calc(var(--c) * 100%) calc(var(--r) * 100%);transition:translate .4s linear(0,.28 8%,.72 20%,.95 31%,1.03 42%,1.03 55%,1.005 75%,1)}
+.fp-cal-ring::after{content:"";width:34px;height:34px;box-sizing:border-box;border:1.5px solid var(--cal-today);border-radius:var(--cal-round)}
+.fp-alm :is(.fp-cal-nav,.fp-cal-back,.fp-alm-tg):focus-visible{outline:2px solid var(--color-accent-600);outline-offset:-2px}
+.fp-cal-d:focus-visible{outline:none}
+.fp-cal-d:focus-visible span{outline:2px solid var(--color-text);outline-offset:3px}
+/* 選到的那天 */
+.fp-alm-side{display:flex;flex-direction:column;min-width:0;padding-top:2px}
+.fp-alm-hd{display:flex;align-items:center;gap:14px}
+.fp-alm-day b{display:block;min-width:1.1em;font:600 60px/1 var(--font-heading);font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--color-text)}
+.fp-alm-day.is-off b{color:var(--color-hot)}
+.fp-alm-wd{font:600 16px/1.5 var(--font-body);color:var(--color-text)}
+.fp-alm-lu{font-size:13.5px}
+.fp-alm-lu{word-spacing:.6em}
+.fp-alm-lu span{white-space:nowrap}
+.fp-alm-fest{display:inline-block;margin-left:4px;padding:0 6px;border:1px solid var(--color-accent-600);color:var(--color-accent-700);font:600 12px/18px var(--font-body);vertical-align:1.5px}
+.fp-alm-fest.is-off{border-color:var(--color-hot);color:var(--color-hot)}
+.fp-alm-yj{display:grid;row-gap:6px;padding-top:12px!important}
+.fp-alm-row{display:grid;grid-template-columns:20px minmax(0,1fr);column-gap:10px;line-height:22px;color:var(--color-neutral-800)}
+.fp-alm-row dd span{margin-right:.4em;white-space:nowrap}
+.fp-alm-k{display:grid;place-items:center;width:20px;height:20px;margin-top:1px;box-sizing:border-box;border:1px solid;font:600 12px/1 var(--font-body)}
 .is-yi .fp-alm-k{color:var(--color-good)}
 .is-ji .fp-alm-k{color:var(--color-hot)}
-/* 當月行政日曆：幾天就幾欄，平分整寬 */
-.fp-alm-cal{grid-area:cal;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);margin:0;padding:2px 3px 3px;list-style:none;border-top:1px solid var(--color-divider);font:500 12px/1 var(--font-heading);font-variant-numeric:tabular-nums;text-align:center}
-.fp-alm-cal li{position:relative}
-.fp-alm-w{display:block;font:500 10px/14px var(--font-body);color:var(--color-neutral-600)}
-/* 圈（::after）與數字都對準格子正中：數字只留大寫字高（text-box）再置中——字型上下留白不對稱，照行高置中會偏；
-   不支援 text-box 的瀏覽器照行高置中 */
-.fp-alm-n{position:relative;display:flex;align-items:center;justify-content:center;height:20px;margin:0 .5px}
-.fp-alm-d{display:block;text-box:trim-both cap alphabetic}
-.fp-alm-cal .is-off{font-weight:700}
-.fp-alm-cal .is-off :is(.fp-alm-w,.fp-alm-n){color:var(--color-hot)}
-.fp-alm-cal .is-today .fp-alm-n::after{content:"";position:absolute;inset:0;margin:auto;width:18px;height:18px;box-sizing:border-box;border:1px solid;border-radius:50%}
-/* 素材量底色（almanac.js 的 data-lv 1–5）：每級加深，格與格間留 1px；有底色的字加深、放假的紅混一點內文色，
-   五級在淺色、深色都有 4.5:1 以上。數字在 title 與報讀文字，不只靠顏色 */
-.fp-alm-cal{--fp-heat:var(--color-accent-300)}
-.fp-alm-cal [data-lv] .fp-alm-n{background:color-mix(in oklab,var(--fp-heat) var(--fp-lv),transparent);color:var(--color-text)}
-.fp-alm-cal .is-off[data-lv] .fp-alm-n{color:color-mix(in oklab,var(--color-hot) 60%,var(--color-text))}
-.fp-alm-cal .is-off[data-lv="5"] .fp-alm-n{color:color-mix(in oklab,var(--color-hot) 40%,var(--color-text))}
-.fp-alm-cal [data-lv="1"]{--fp-lv:12%}
-.fp-alm-cal [data-lv="2"]{--fp-lv:24%}
-.fp-alm-cal [data-lv="3"]{--fp-lv:42%}
-.fp-alm-cal [data-lv="4"]{--fp-lv:68%}
-.fp-alm-cal [data-lv="5"]{--fp-lv:100%}
-[data-look=atlas] .fp-alm{border-radius:var(--r-md,10px);overflow:hidden}
-[data-look=atlas] :is(.fp-alm-k,.fp-alm-fest){border-radius:5px}
-[data-look=atlas] :is(.fp-alm-day,.fp-alm-day b,.fp-alm-cal){font-family:var(--font-num)}
-[data-look=atlas] .fp-alm-cal [data-lv] .fp-alm-n{border-radius:3px}
-/* 手機收成一行的開關（almanac.js）：桌機不顯示，內容包在 .fp-alm-in（display:contents，格線照排） */
-.fp-alm-in{display:contents}
-.fp-alm-tg{display:none}
-/* 45em 以下一列放不下 31 天（地圖、一般外觀的數字較寬，會黏在一起）→ 每列 16 天、分兩列 */
-@media(max-width:45em){.fp-alm-cal{grid-auto-flow:row;grid-template-columns:repeat(16,minmax(0,1fr));row-gap:2px}}
-/* 窄版：平常收成一行「11 月 26 日 星期四・農曆十月十八 ›」，點開才顯示文字與月曆（這一行已有國曆與農曆月日，展開時不重寫） */
+/* 翻到的那個月的假期 */
+.fp-alm-br{margin-top:auto;padding-top:14px;font-size:13.5px}
+.fp-alm-br-t{font-weight:600;color:var(--color-text)}
+.fp-alm-br ul{display:flex;flex-wrap:wrap;column-gap:20px;list-style:none}
+.fp-alm-br-d{font-weight:700;font-variant-numeric:tabular-nums;color:var(--color-hot)}
+.fp-alm-br-n{color:var(--color-neutral-600)}
+.fp-alm-br-x{color:var(--color-neutral-600)}
+[data-look=atlas] .fp-alm :is(.fp-alm-k,.fp-alm-fest,.fp-cal-back){border-radius:var(--r-sm,6px)}
+[data-look=atlas] .fp-alm-in{border-radius:var(--r-md,10px)}
+[data-look=atlas] .fp-alm :is(.fp-cal-t,.fp-cal-d,.fp-alm-day b){font-family:var(--font-num)}
+/* 窄版：浮出的月曆滿寬、上下排（月曆在上、選到的那天在下） */
 @media(max-width:40em){
-.fp-alm{grid-template-columns:minmax(0,1fr);grid-template-areas:"tg" "txt" "cal"}
-.fp-alm-one{padding:var(--space-1) var(--space-2)}
-.fp-alm-txt{padding:5px 8px 4px}
-.fp-alm-tg{grid-area:tg;display:flex;align-items:center;gap:8px;width:100%;padding:var(--space-1) var(--space-2);background:transparent;border:0;border-radius:0;color:var(--color-neutral-700);font:500 13.5px/1.5 var(--font-body);text-align:left;cursor:pointer}
-.fp-alm-tg b{font-weight:700;color:var(--color-neutral-800)}
-.fp-alm-chev{flex:none;width:6px;height:6px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
-.fp-alm.is-open .fp-alm-chev{transform:rotate(135deg);margin-top:-3px}
-.fp-alm:not(.is-open) .fp-alm-in{display:none}
-.fp-alm.is-open .fp-alm-tg{border-bottom:1px solid var(--color-divider)}
-.fp-alm :is(.fp-alm-day,.fp-alm-ld){display:none}
-.fp-alm-tg:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:-2px}
+.fp-alm-in{grid-template-columns:minmax(0,1fr);row-gap:10px;width:100%;padding:4px 6px 12px}
+.fp-alm-side{padding:0 6px}
+.fp-alm-day b{font-size:48px}
 }
-@media(max-width:40em) and (pointer:coarse){.fp-alm-tg{min-height:44px}}
+@media(pointer:coarse){.fp-alm .fp-alm-tg{min-height:44px}.fp-alm .fp-cal-h{height:44px}.fp-alm .fp-cal-nav{width:44px;height:44px}.fp-alm .fp-cal-back{position:relative;height:30px;padding:0 12px}.fp-cal-back::after{content:"";position:absolute;inset:-7px 0}.fp-alm .fp-cal-d{height:44px}}
+@media(prefers-reduced-motion:reduce){.fp-cal-ring,.fp-cal-nav svg,.fp-alm-chev{transition:none}.fp-alm.is-open .fp-alm-in{animation:none}}
+@media(forced-colors:active){.fp-cal-d.is-today span{outline:2px solid Highlight}.fp-cal-ring::after{border-color:CanvasText}}
 
 /* ── 本日焦點還沒有新聞卡 ── */
 .fp-empty-note{margin:0 0 var(--space-3);font:400 16px/1.8 var(--font-body);color:var(--color-neutral-800)}

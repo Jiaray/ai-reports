@@ -254,7 +254,7 @@
     const active = rowOf(document.activeElement);
     const activeId = active ? active.dataset.id : null;
     const secFocus = document.activeElement && document.activeElement.closest ? document.activeElement.closest('.fp-sec-a') : null;
-    const almOpen = Boolean(app.querySelector(':scope > .fp-alm.is-open'));
+    const almOpen = Boolean(app.querySelector('.fp-alm.is-open'));
     const built = Date.parse(focus && focus.built_at);
     // 時間窗內沒有卡：同非當期提示的黃條，標最後更新
     const note = picked.n && !recent ? h('p', { class: 'stale' }, [
@@ -268,8 +268,10 @@
     show([
       note,
       toolbar(),
-      h('header', { class: 'masthead fp-head' }, [h('h1', { class: 'mast-title' }, [TITLE])]),
-      AL ? AL.render(today(), { open: almOpen, reads: reads() }) : null,
+      h('header', { class: 'masthead fp-head' }, [
+        h('h1', { class: 'mast-title' }, [TITLE]),
+        AL ? AL.render(today(), { open: almOpen, reads: reads() }) : null, // 日期在標題右邊，點開才浮出月曆
+      ]),
       main,
       // 記號說明（rows.js）
       map ? R.legend() : null,
@@ -303,16 +305,16 @@
     syncSrcEntry();
   }
   const reads = () => (srcDoc && typeof srcDoc.read_by_day === 'object' ? srcDoc.read_by_day : null); // 每天的素材量
-  // 農民曆那一塊：過了午夜、lunar.js 晚到（畫的時候只有國曆）、素材量到了或變了 → 就地換掉，不整頁重畫（手機的展開狀態、開關上的焦點照留）
+  // 農民曆那一塊：過了午夜、lunar.js 晚到（畫的時候只有國曆）、素材量到了或變了 → 就地換掉，不整頁重畫（月曆開關、翻到的月份、選的日子、焦點照留）
   function syncAlmanac() {
-    const el = AL ? app.querySelector(':scope > .fp-alm') : null;
+    const el = AL ? app.querySelector('.fp-alm') : null;
     if (!el) return;
+    if (el.dataset.sig === AL.sig(today(), reads())) return;
     const next = AL.render(today(), { open: el.classList.contains('is-open'), reads: reads() });
-    if (el.outerHTML === next.outerHTML) return;
-    const had = el.contains(document.activeElement);
+    const had = el.contains(document.activeElement) ? document.activeElement.dataset.k : null;
     el.replaceWith(next);
-    const tg = had && next.querySelector('.fp-alm-tg');
-    if (tg) tg.focus({ preventScroll: true });
+    const to = had && next.querySelector(`[data-k="${had}"]`);
+    if (to) to.focus({ preventScroll: true });
   }
 
   async function focusMain() {

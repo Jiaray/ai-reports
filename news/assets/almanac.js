@@ -4,12 +4,13 @@
      第一次 load() 才另外載入（同 almanac.js 的 ?v=）；載不到只寫國曆日期一行，下次 load() 再試。
      它是 UMD：沒有模組系統時在 window 掛 Solar、Lunar 等十幾個名稱，只在這支用。
    - lunar.js 只輸出簡體：TW 表逐詞換成台灣農民曆用字（上梁→上樑、启钻→啟攢、龙头节→龍抬頭…），表上沒有的原樣顯示。
-   - 版面（橫條月曆，使用者 2026-12-22 定案）：左邊日期格，右上一段文字（農曆、生肖年、節氣與農曆節日、沖煞、宜、忌連著寫），
-     右下當月的台灣行政日曆，整個月排成一列（放假紅字、今天畫圈），放假日照人事行政總處辦公日曆表的規則算（見 holidays）；
-     底色＝那天收集到的素材量，越深越多（見 level）。
-   - render(iso, { open, reads })：iso＝台北日期 YYYY-MM-DD → <section class="fp-alm">（樣式在 front.css；data-day 給 front.js 判斷過午夜）；
-     手機收成一行、點開才顯示文字與月曆（open＝展開，.is-open）；reads＝{日期: 讀取則數}（sources-status.json 的 read_by_day，沒有就不上底色）；
-     dayOff(iso) 給核對用。 */
+   - 版面（使用者 2026-12-23 定案：要完整月曆、可切月份，但重點是新聞、不能佔版面）：平常只有大標題右邊的日期，點了月曆才浮在新聞上面。
+     月曆左邊一整個月的月曆（週一起算、固定 6 週；放假紅字、今天實心圓、底色＝那天收集到的素材量），
+     月曆右邊是選到的那天（預設今天）的農曆、宜忌，與翻到的那個月有哪些假期。放假日照人事行政總處辦公日曆表的規則算（見 holidays、PUBLISHED）。
+   - 操作：箭頭、手指左右滑、PageUp／PageDown 換月；點日期或方向鍵選日子；「今天」回到今天。不靠套件：換月用 Web Animations，選取框用 CSS transition。
+   - render(iso, { open, reads })：iso＝台北日期 YYYY-MM-DD → <section class="fp-alm">（樣式在 front.css）；放在報頭 .fp-head 裡（open＝月曆打開，.is-open）；
+     reads＝{日期: 讀取則數}（sources-status.json 的 read_by_day，沒有就不上底色）；翻到的月份、選的日子記在模組裡，重畫不會跳掉。
+     sig(iso, reads)：同 data-sig 就不必重畫；dayOff(iso) 給核對用。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -154,80 +155,296 @@
     return { off: Boolean(name) || wd === 0 || wd === 6, name };
   }
 
+  // 官方日曆表已公布到哪一年；之後的年份照現行規則推算，月曆下方會註明。人事總處每年公布隔年的表：核對過就改這裡（有出入寫 ADJUST）
+  const PUBLISHED = 2027;
+  const FIRST = '2026-01'; // 放假規則 2026 年起適用，月曆不往更早翻
+
   // 素材量 → 底色 1–5 級（data-lv，front.css）：以資料裡（近 31 天）最多的那天為滿格，每 20% 一級；沒有資料的天 → null
   const LEVELS = 5;
   const level = (n, max) => (n > 0 && max > 0 ? Math.ceil((n / max) * LEVELS) : null);
 
-  // 當月行政日曆，整個月一列（手機兩列，front.css）：每天上面星期、下面日期；紅字（加粗）＝放假，今天畫圈（aria-current=date）；
-  // 節日名稱、素材量放 title 與報讀文字
-  const pad = (n) => String(n).padStart(2, '0');
-  function calendar(iso, reads) {
-    const amount = (k) => (reads && Number.isInteger(reads[k]) && reads[k] > 0 ? reads[k] : 0);
-    const max = Math.max(0, ...Object.keys(reads || {}).map(amount));
-    const [y, m, today] = iso.split('-').map(Number);
-    const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
-    const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
-    const cells = [];
-    for (let d = 1; d <= days; d++) {
-      const k = `${y}-${pad(m)}-${pad(d)}`;
-      const { off, name } = dayOff(k);
-      const n = amount(k);
-      const note = [name, n ? `收集 ${n.toLocaleString('zh-TW')} 則素材` : ''].filter(Boolean).join('・');
-      const cls = [off ? 'is-off' : '', d === today ? 'is-today' : ''].filter(Boolean).join(' ');
-      cells.push(h('li', { class: cls || null, title: note || null, 'data-lv': level(n, max), 'aria-current': d === today ? 'date' : null }, [
-        h('span', { class: 'fp-alm-w' }, [WEEK[(first + d - 1) % 7]]),
-        h('span', { class: 'fp-alm-n' }, [h('span', { class: 'fp-alm-d' }, [String(d)])]),
-        note ? h('span', { class: 'visually-hidden' }, [`，${note}`]) : null,
-      ]));
+  // ── 日期計算（字串 YYYY-MM-DD、YYYY-MM，一律 UTC）──
+  const DAY = 864e5;
+  const isoAdd = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * DAY).toISOString().slice(0, 10);
+  const monthAdd = (ym, n) => {
+    const [y, m] = ym.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1 + n, 1)).toISOString().slice(0, 7);
+  };
+  const col = (iso) => (new Date(`${iso}T00:00:00Z`).getUTCDay() + 6) % 7; // 週一起算
+  const gridStart = (ym) => isoAdd(`${ym}-01`, -col(`${ym}-01`));
+  const daysIn = (ym) => +isoAdd(`${monthAdd(ym, 1)}-01`, -1).slice(8);
+  const md = (iso) => `${+iso.slice(5, 7)}/${+iso.slice(8)}`;
+
+  // 這個月碰到的連假：連續放假的日子裡有節日或補假的 → [{ from, to, n, name }]（可跨月；春節前後併成「春節」）
+  function breaks(ym) {
+    const out = [];
+    const last = `${ym}-${String(daysIn(ym)).padStart(2, '0')}`;
+    for (let d = `${ym}-01`; d <= last; d = isoAdd(d, 1)) {
+      if (!dayOff(d).off) continue;
+      let from = d;
+      while (dayOff(isoAdd(from, -1)).off) from = isoAdd(from, -1);
+      let to = d;
+      while (dayOff(isoAdd(to, 1)).off) to = isoAdd(to, 1);
+      const names = new Set();
+      let n = 0;
+      for (let k = from; k <= to; k = isoAdd(k, 1)) {
+        n += 1;
+        dayOff(k).name.split('、').filter(Boolean).forEach((t) => names.add(t.replace(/補假$/, '').replace(/^(小年夜|除夕)$/, '春節')));
+      }
+      if (names.size) out.push({ from, to, n, name: [...names].join('、') });
+      d = to;
     }
-    // role=list：list-style:none 的清單 Safari 不當清單報讀
-    return h('ol', { class: 'fp-alm-cal', role: 'list', 'aria-label': `${y} 年 ${m} 月行政日曆，紅字是放假日，底色越深那天收集到的素材越多` }, cells);
+    return out;
   }
 
-  // 文字那一段：一項、一詞一個 span（nowrap，不拆行），中間留一般空白讓它換行、讓報讀器分得開；「宜」「忌」跟第一個詞同一個 span，不會落單在行尾
-  const item = (cls, kids) => [h('span', { class: `fp-alm-i${cls ? ` ${cls}` : ''}` }, kids), ' '];
-  const words = (cls, k, list) => (list.length ? list : ['—']).flatMap((t, i) => [
-    h('span', { class: `fp-alm-t${i ? '' : ` ${cls}`}` }, [i ? null : h('span', { class: 'fp-alm-k' }, [k]), t]), ' ',
-  ]);
+  // ── 月曆＋選到的那天 ──
+  // 翻到哪個月、選了哪天放在模組裡：front.js 整塊重畫時沿用；選的是今天、過了午夜就跟著換到新的今天
+  const state = { today: null, view: null, sel: null };
+  const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // o.open：手機（≤ 40em）收成一行時是否展開（front.js 重畫時沿用原本的狀態）；o.reads：每天的素材量（月曆底色）
-  function render(iso, o = {}) {
+  // 一頁月份：6 週 × 7 天（固定 6 列，翻月時高度不變），前後月的日子淡色補滿
+  function page(ym, ctx) {
+    const start = gridStart(ym);
+    const cells = [];
+    for (let i = 0; i < 42; i++) {
+      const k = isoAdd(start, i);
+      const out = k.slice(0, 7) !== ym;
+      const { off, name } = dayOff(k);
+      const n = ctx.amount(k);
+      const note = [name || (off ? '放假' : ''), !out && n ? `收集 ${n.toLocaleString('zh-TW')} 則素材` : ''].filter(Boolean).join('・');
+      const cls = ['fp-cal-d', off ? 'is-off' : '', out ? 'is-out' : '', k === ctx.today ? 'is-today' : ''].filter(Boolean).join(' ');
+      cells.push(h('td', { role: 'gridcell' }, [h('button', {
+        type: 'button', class: cls, 'data-k': k, 'data-lv': out ? null : level(n, ctx.max), title: note || null, tabindex: '-1',
+        'aria-label': `${+k.slice(5, 7)} 月 ${+k.slice(8)} 日 星期${WEEK[(col(k) + 1) % 7]}${note ? `，${note}` : ''}`,
+        'aria-current': k === ctx.today ? 'date' : null, 'aria-disabled': inRange(k.slice(0, 7)) ? null : 'true',
+      }, [h('span', null, [String(+k.slice(8))])])]));
+    }
+    const rows = [];
+    for (let i = 0; i < 6; i++) rows.push(h('tr', null, cells.slice(i * 7, i * 7 + 7)));
+    return h('div', { class: 'fp-cal-page', 'data-ym': ym }, [
+      h('span', { class: 'fp-cal-ring', 'aria-hidden': 'true' }),
+      h('table', { role: 'grid', 'aria-label': `${+ym.slice(0, 4)} 年 ${+ym.slice(5)} 月，紅字是放假日，底色越深那天收集到的素材越多` }, [
+        h('thead', { class: 'visually-hidden' }, [h('tr', null, [...'一二三四五六日'].map((w) => h('th', { scope: 'col' }, [`星期${w}`])))]),
+        h('tbody', null, rows),
+      ]),
+    ]);
+  }
+  const lastMonth = () => `${+state.today.slice(0, 4) + 2}-12`;
+  const inRange = (ym) => ym >= FIRST && ym <= lastMonth();
+
+  // 標出選到的那天：框移過去（同一頁裡滑過去，樣式在 front.css）；Tab 只停在一格（選到的那天，不在這頁就停 1 日）
+  function mark(pg) {
+    const ym = pg.dataset.ym;
+    const i = Math.round((Date.parse(state.sel) - Date.parse(gridStart(ym))) / DAY);
+    const on = i >= 0 && i < 42;
+    const ring = pg.querySelector('.fp-cal-ring');
+    ring.hidden = !on;
+    if (on) {
+      ring.style.setProperty('--c', String(i % 7));
+      ring.style.setProperty('--r', String(Math.floor(i / 7)));
+    }
+    const stop = on ? state.sel : `${ym}-01`;
+    pg.querySelectorAll('.fp-cal-d').forEach((b) => {
+      b.tabIndex = b.dataset.k === stop ? 0 : -1;
+      b.parentNode.setAttribute('aria-selected', String(b.dataset.k === state.sel));
+    });
+  }
+
+  // 宜、忌：一詞一個 span（nowrap，不拆行），中間留一般空白讓它換行
+  const words = (cls, k, list) => h('div', { class: `fp-alm-row ${cls}` }, [
+    h('dt', null, [h('span', { class: 'fp-alm-k' }, [k])]),
+    h('dd', null, (list.length ? list : ['—']).flatMap((t) => [h('span', null, [t]), ' '])),
+  ]);
+  function detail(iso) {
     const x = day(iso);
     const L = x.lu;
-    const box = h('section', { class: `fp-alm${L ? '' : ' is-plain'}${o.open ? ' is-open' : ''}`, 'aria-label': '今天的日期與農民曆', 'data-day': x.iso, 'data-lunar': L ? '' : null });
-    if (!L) {
-      box.append(h('p', { class: 'fp-alm-one' }, [h('time', { datetime: x.iso }, [x.md]), ` ${x.wd}`]));
+    const { name } = dayOff(iso);
+    const tags = [...new Set([name, ...(L ? L.fest : [])].filter(Boolean))];
+    return h('div', { class: 'fp-alm-sel' }, [
+      h('div', { class: 'fp-alm-hd' }, [
+        h('p', { class: `fp-alm-day${dayOff(iso).off ? ' is-off' : ''}` }, [
+          h('time', { datetime: iso }, [h('span', { class: 'visually-hidden' }, [`${x.m} 月 `]), h('b', null, [String(x.d)]), h('span', { class: 'visually-hidden' }, [' 日'])]),
+        ]),
+        h('div', null, [
+          h('p', { class: 'fp-alm-wd' }, [
+            h('span', { 'aria-hidden': 'true' }, [`${x.m} 月 `]), x.wd, ...tags.flatMap((t, i) => [' ', h('span', { class: `fp-alm-fest${i === 0 && name ? ' is-off' : ''}` }, [t])]),
+          ]),
+          L ? h('p', { class: 'fp-alm-lu' }, [L.date, ' ', h('span', null, [L.year]), ' ', h('span', null, [L.chong])]) : null,
+        ]),
+      ]),
+      L ? h('dl', { class: 'fp-alm-yj' }, [words('is-yi', '宜', L.yi), words('is-ji', '忌', L.ji)]) : null,
+    ]);
+  }
+  // 翻到的那個月放哪些假
+  function monthNote(ym) {
+    const list = breaks(ym);
+    const y = +ym.slice(0, 4);
+    return h('div', { class: 'fp-alm-br' }, [
+      h('p', { class: 'fp-alm-br-t' }, [`${+ym.slice(5)} 月的假期`]),
+      list.length ? h('ul', { role: 'list' }, list.map((b) => h('li', null, [
+        h('span', { class: 'fp-alm-br-d' }, [b.n > 1 ? `${md(b.from)}–${md(b.to)}` : md(b.from)]), ' ', h('span', null, [b.name]), ' ', h('span', { class: 'fp-alm-br-n' }, [`${b.n} 天`]),
+      ]))) : h('p', null, ['只有週末，沒有國定假日。']),
+      y > PUBLISHED ? h('p', { class: 'fp-alm-br-x' }, [`${y} 年的行政院辦公日曆表還沒公布，紅字照現行規則推算。`]) : null,
+    ]);
+  }
+
+  const arrow = (d) => {
+    const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('viewBox', '0 0 16 16');
+    s.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', d);
+    s.append(p);
+    return s;
+  };
+
+  // 換了才要重畫的東西：今天、lunar.js 好了沒、素材量（front.js 每分鐘比一次）
+  const sig = (iso, reads) => `${iso}|${ready() ? 1 : 0}|${Object.values(reads || {}).reduce((a, n) => a + (Number.isInteger(n) ? n : 0), 0)}`;
+
+  function toggle(box, open) {
+    box.classList.toggle('is-open', open);
+    box.querySelector('.fp-alm-tg').setAttribute('aria-expanded', String(open));
+  }
+  // 點外面、Esc 收起（Esc 收起後焦點回日期鈕）；整塊會重畫，所以掛在 document、每次找目前那一塊
+  const opened = () => document.querySelector('.fp-alm.is-open');
+  document.addEventListener('click', (e) => {
+    const box = opened();
+    if (box && !e.composedPath().includes(box)) toggle(box, false);
+  });
+  document.addEventListener('keydown', (e) => {
+    const box = e.key === 'Escape' && opened();
+    if (!box) return;
+    toggle(box, false);
+    if (box.contains(document.activeElement)) box.querySelector('.fp-alm-tg').focus({ preventScroll: true });
+  });
+
+  // o.open：月曆是否打開（front.js 重畫時沿用原本的狀態）；o.reads：每天的素材量（月曆底色）
+  function render(iso, o = {}) {
+    if (state.today !== iso) {
+      if (!state.sel || state.sel === state.today) {
+        state.sel = iso;
+        state.view = iso.slice(0, 7);
+      }
+      state.today = iso;
+    }
+    const x = day(iso);
+    const box = h('section', { class: `fp-alm${x.lu ? '' : ' is-plain'}${o.open ? ' is-open' : ''}`, 'aria-label': '月曆與農民曆', 'data-sig': sig(iso, o.reads) });
+    if (!x.lu) { // 放假日的農曆節日、清明也靠 lunar.js：沒有它不畫月曆
+      box.append(h('p', { class: 'fp-alm-one' }, [h('time', { datetime: iso }, [x.md]), ` ${x.wd}`]));
       return box;
     }
-    const kids = [
-      h('p', { class: 'fp-alm-day' }, [
-        h('time', { datetime: x.iso }, [`${x.m} 月 `, h('b', null, [String(x.d)]), h('span', { class: 'visually-hidden' }, [' 日'])]), ' ', h('span', null, [x.wd]),
-      ]),
-      h('p', { class: 'fp-alm-txt' }, [
-        ...item('fp-alm-ld', [L.date]), ...item('', [L.year]), ...L.fest.flatMap((f) => item('fp-alm-fest', [f])), ...item('', [L.chong]),
-        ...words('is-yi', '宜', L.yi), ...words('is-ji', '忌', L.ji),
-      ]),
-    ];
-    try {
-      kids.push(calendar(x.iso, o.reads));
-    } catch (e) {
-      console.error('行政日曆計算失敗', e);
+    const reads = o.reads || {};
+    const amount = (k) => (Number.isInteger(reads[k]) && reads[k] > 0 ? reads[k] : 0);
+    const ctx = { today: iso, amount, max: Math.max(0, ...Object.keys(reads).map(amount)) };
+
+    const title = h('p', { class: 'fp-cal-t', 'aria-live': 'polite' });
+    const back = h('button', { type: 'button', class: 'fp-cal-back', 'data-k': 'today' }, ['今天']);
+    const prev = h('button', { type: 'button', class: 'fp-cal-nav', 'data-k': 'prev', 'aria-label': '上個月' }, [arrow('M10 3 5 8l5 5')]);
+    const next = h('button', { type: 'button', class: 'fp-cal-nav', 'data-k': 'next', 'aria-label': '下個月' }, [arrow('m6 3 5 5-5 5')]);
+    const stage = h('div', { class: 'fp-cal-stage' }, [page(state.view, ctx)]);
+    const side = h('div', { class: 'fp-alm-side' });
+    const cur = () => stage.lastElementChild;
+
+    function sync() {
+      const ym = state.view;
+      const t = `${+ym.slice(0, 4)} 年 ${+ym.slice(5)} 月`;
+      if (title.textContent !== t) title.textContent = t;
+      back.hidden = state.sel === iso && ym === iso.slice(0, 7);
+      [[prev, -1], [next, 1]].forEach(([b, n]) => (inRange(monthAdd(ym, n)) ? b.removeAttribute('aria-disabled') : b.setAttribute('aria-disabled', 'true')));
+      mark(cur());
+      side.replaceChildren(detail(state.sel), monthNote(ym));
     }
-    // 手機（≤ 40em，決策 2026-11-26）：收成一行「11 月 26 日 星期四・農曆十月十八 ›」，點開才顯示文字與月曆；
-    // 桌機不顯示這顆鈕（front.css）。內容包在 .fp-alm-in（display:contents，格線照排）
+    // 翻月：新的一頁照方向推進來，舊的推出去；連按時先收掉上一次的動畫
+    function turn(ym) {
+      const dir = ym > state.view ? 1 : -1;
+      state.view = ym;
+      const old = cur();
+      stage.replaceChildren(old, page(ym, ctx));
+      const fresh = cur();
+      if (calm() || !fresh.animate) {
+        old.remove();
+        return;
+      }
+      old.inert = true;
+      const opt = { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'both' };
+      old.getAnimations().forEach((a) => a.cancel());
+      const gone = old.animate([{ transform: 'none', opacity: 1 }, { transform: `translateX(${-dir * 100}%)`, opacity: 0 }], opt);
+      gone.onfinish = () => old.remove();
+      fresh.animate([{ transform: `translateX(${dir * 100}%)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { ...opt, fill: 'none' });
+    }
+    function go(ym) {
+      if (!inRange(ym) || ym === state.view) return;
+      turn(ym);
+      sync();
+    }
+    function pick(k, focus) {
+      if (!inRange(k.slice(0, 7))) return;
+      state.sel = k;
+      if (k.slice(0, 7) !== state.view) turn(k.slice(0, 7));
+      sync();
+      if (focus) cur().querySelector(`[data-k="${k}"]`).focus({ preventScroll: true });
+    }
+
+    prev.addEventListener('click', () => go(monthAdd(state.view, -1)));
+    next.addEventListener('click', () => go(monthAdd(state.view, 1)));
+    back.addEventListener('click', () => pick(iso, true)); // 按完這顆會藏起來，焦點交給今天那格
+    let swiped = false;
+    stage.addEventListener('click', (e) => {
+      const b = e.target.closest('.fp-cal-d');
+      if (b && !swiped) pick(b.dataset.k, true);
+    });
+    // 方向鍵走日期，Home／End 到週一／週日，PageUp／PageDown 換月（日期超過月底就停在月底）
+    stage.addEventListener('keydown', (e) => {
+      const b = e.target.closest('.fp-cal-d');
+      if (!b || e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = b.dataset.k;
+      const jump = (n) => {
+        const ym = monthAdd(k.slice(0, 7), n);
+        return `${ym}-${String(Math.min(+k.slice(8), daysIn(ym))).padStart(2, '0')}`;
+      };
+      const to = {
+        ArrowLeft: () => isoAdd(k, -1), ArrowRight: () => isoAdd(k, 1), ArrowUp: () => isoAdd(k, -7), ArrowDown: () => isoAdd(k, 7),
+        Home: () => isoAdd(k, -col(k)), End: () => isoAdd(k, 6 - col(k)), PageUp: () => jump(-1), PageDown: () => jump(1),
+      }[e.key];
+      if (!to) return;
+      e.preventDefault();
+      pick(to(), true);
+    });
+    // 手指左右滑換月（直向捲動交給瀏覽器：front.css touch-action:pan-y）
+    let from = null;
+    stage.addEventListener('pointerdown', (e) => {
+      swiped = false;
+      from = e.pointerType === 'mouse' ? null : { x: e.clientX, y: e.clientY };
+    });
+    stage.addEventListener('pointercancel', () => { from = null; });
+    stage.addEventListener('pointerup', (e) => {
+      if (!from) return;
+      const dx = e.clientX - from.x;
+      const dy = e.clientY - from.y;
+      from = null;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      swiped = true; // 接著來的 click 不當成點日期
+      go(monthAdd(state.view, dx < 0 ? 1 : -1));
+    });
+
+    // 平常只有大標題右邊的兩行小字（國曆、農曆），不佔高度；點了月曆才浮在新聞上面，不推擠清單
     const id = 'fp-alm-in';
-    const tg = h('button', { type: 'button', class: 'fp-alm-tg', 'aria-expanded': String(Boolean(o.open)), 'aria-controls': id }, [
-      h('span', { class: 'fp-alm-tg-t' }, [h('b', null, [x.md]), ` ${x.wd}・${L.date}`]),
+    const tg = h('button', { type: 'button', class: 'fp-alm-tg', 'data-k': 'tg', 'aria-expanded': String(Boolean(o.open)), 'aria-controls': id }, [
+      h('span', { class: 'fp-alm-tg-t' }, [h('b', { class: dayOff(iso).off ? 'is-off' : null }, [x.md]), ` ${x.wd}`, h('span', { class: 'fp-alm-tg-l' }, [x.lu.date])]),
       h('span', { class: 'fp-alm-chev', 'aria-hidden': 'true' }),
     ]);
-    tg.addEventListener('click', () => {
-      const open = !box.classList.contains('is-open');
-      box.classList.toggle('is-open', open);
-      tg.setAttribute('aria-expanded', String(open));
-    });
-    box.append(tg, h('div', { class: 'fp-alm-in', id }, kids));
+    tg.addEventListener('click', () => toggle(box, !box.classList.contains('is-open')));
+    box.append(tg, h('div', { class: 'fp-alm-in', id }, [
+      h('div', { class: 'fp-cal' }, [
+        h('div', { class: 'fp-cal-h' }, [title, back, prev, next]),
+        h('div', { class: 'fp-cal-w', 'aria-hidden': 'true' }, [...'一二三四五六日'].map((w, i) => h('span', { class: i > 4 ? 'is-off' : null }, [w]))),
+        stage,
+      ]),
+      side,
+    ]));
+    sync();
     return box;
   }
 
-  A.almanac = { load, render, dayOff };
+  A.almanac = { load, render, sig, dayOff };
 })();
