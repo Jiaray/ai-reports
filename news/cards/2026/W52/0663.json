@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0663",
+ "title": "新系統程式語言 Blood 公開，免垃圾回收、可編譯為 WebAssembly",
+ "line": "仍為 pre-alpha，官方警告所有權檢查有漏洞、勿用於正式環境",
+ "born_at": "2026-12-23T09:00:12+08:00",
+ "first_reported_at": "2026-12-23T04:37:35+08:00",
+ "updated_at": "2026-12-23T09:00:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "anomalyco"
+  ],
+  "keyword": [
+   "Blood",
+   "WebAssembly",
+   "記憶體安全",
+   "結構化並行"
+  ]
+ },
+ "summary_html": "anomalyco 在 GitHub 公開系統程式語言 Blood，可編譯為原生程式與 WebAssembly，在 Hacker News 獲 282 分。它在編譯期檢查所有權，不使用垃圾回收，也不需要標註生命週期參數。增量檢查會沿用先前結果，官方稱在自身 360 萬行程式碼中，修改一行編譯器函式後約 0.2 秒完成檢查。函式會列出使用的檔案系統、時鐘等服務，方便測試時替換；另內建性質測試、模型檢查、結構化並行，以及 UI、SQL、HTTP 函式庫。官方基準中，WebAssembly 模組經 gzip 壓縮後比 Rust 版小 25% 至 27%。專案註明仍在早期 pre-alpha，1.0 前不保證相容，密碼學與 TLS 也未經稽核。",
+ "dive_html": "最吸引網頁遊戲與前端團隊的是較小的 Wasm 體積，但數據來自官方單一基準。它把「容易被 AI 代理測試與驗證」當成設計重點，這可能比效能更能代表新語言的走向。現階段適合試玩與觀察，拿它寫產品就得承擔語法變動與安全檢查漏洞。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
+   "time": "2026-12-23T04:37:35+08:00",
+   "added_at": "2026-12-23T09:00:12+08:00",
+   "heat_raw": "282 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51013015",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 282,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

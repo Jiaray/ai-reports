@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0657",
+ "title": "Aurora 測試版讓 M1 到 M6 Mac 原生執行 Linux，支援 MacBook Neo",
+ "line": "以 Asahi Linux 為基礎，可選六種發行版並與 macOS 並存",
+ "born_at": "2026-12-23T09:00:12+08:00",
+ "first_reported_at": "2026-12-22T21:38:26+08:00",
+ "updated_at": "2026-12-23T09:00:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Aurora Silicon",
+   "Apple"
+  ],
+  "keyword": [
+   "Linux",
+   "Apple Silicon",
+   "Asahi Linux",
+   "Omarchy",
+   "Vulkan"
+  ]
+ },
+ "summary_html": "Aurora Silicon 12 月 22 日推出公開測試版，讓使用者在 M1 至 M6 晶片的多數 Mac，以及搭載 A18 Pro 的 MacBook Neo 上原生執行 Linux。專案以 Asahi Linux 為基礎，安裝後與 macOS 並存，不需虛擬機，開機時長按電源鍵即可選擇系統。支援 Omarchy、Fedora、Arch Linux ARM、Debian、NixOS 與 Ubuntu 衍生版。官網列出 MacBook Neo 的顯示、GPU、Vulkan 1.4、Touch ID、音訊、鏡頭與無線網路可用，另有部分功能尚未完整；MacRumors 指出支援程度因機型與發行版而異，14 吋 M6 MacBook Pro 能開機但安裝程式尚未測試。團隊也在開發讓 Windows 直接在 Mac 上開機的驅動程式。專案在 Hacker News 獲 724 分。",
+ "dive_html": "涵蓋到最新的 M6，解決了過去 Linux 支援總落後新機一兩代的問題，對想在 Mac 上做原生 Linux 開發或測試 GPU 的人很有吸引力。但這仍是測試版，電池續航與睡眠等細節官網只標示部分支援；工作機安裝前應先備份，並確認所選發行版在自己機型上的狀態。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "MacRumors",
+   "title": "New Linux Beta Supports MacBook Neo and M6 Macs",
+   "url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/",
+   "time": "2026-12-22T23:15:35+08:00",
+   "added_at": "2026-12-23T09:00:12+08:00",
+   "heat_raw": "",
+   "family": "MacRumors",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "time": "2026-12-22T21:38:26+08:00",
+   "added_at": "2026-12-23T09:00:12+08:00",
+   "heat_raw": "724 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51006486",
+   "family": "aurorasilicon.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 724,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

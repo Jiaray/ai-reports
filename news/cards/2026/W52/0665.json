@@ -1,0 +1,77 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0665",
+ "title": "Bosch 開放熱泵官方 API，可讀寫溫度、模式與排程",
+ "line": "限非商業用途，每日 1,000 次呼叫，HN 獲 462 分",
+ "born_at": "2026-12-23T09:00:12+08:00",
+ "first_reported_at": "2026-12-22T19:36:06+08:00",
+ "updated_at": "2026-12-23T09:00:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源",
+   "能源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Bosch"
+  ],
+  "keyword": [
+   "熱泵",
+   "REST API",
+   "智慧家庭"
+  ]
+ },
+ "summary_html": "Bosch 居家舒適部門推出開發者網站，提供熱泵的官方 REST API，讓使用者遠端監控與控制暖氣系統，包括調整溫度、運作模式與排程。網站列明 API 可讀寫，供非商業用途使用，每日上限 1,000 次呼叫，支援透過 GitHub 社群提供。Hacker News 的貼文標題稱同時支援本地與遠端存取，獲 462 分。網站可見內容沒有說明適用機型與地區。",
+ "dive_html": "過去智慧家庭玩家多靠逆向工程串接暖氣設備，官方 API 能降低更新後失效的風險。1,000 次大約每 86 秒一次，足夠做排程與電價連動，不適合高頻控制；真正影響長期可用性的是本地存取是否不依賴雲端帳號。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "time": "2026-12-22T19:36:06+08:00",
+   "added_at": "2026-12-23T09:00:12+08:00",
+   "heat_raw": "462 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51005157",
+   "family": "developer.bosch-homecomfortgroup.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 462,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

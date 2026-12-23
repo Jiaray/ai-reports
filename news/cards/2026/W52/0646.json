@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0646",
+ "title": "hyper 維護者：今年收到 86 份資安通報，只有一份成立公告",
+ "line": "10 月起暴增，11 月平均每天超過一份，耗掉整季時間",
+ "born_at": "2026-12-23T09:00:12+08:00",
+ "first_reported_at": "2026-12-23T02:05:54+08:00",
+ "updated_at": "2026-12-23T09:00:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Sean McArthur"
+  ],
+  "keyword": [
+   "hyper",
+   "Rust",
+   "資安通報",
+   "開源維護"
+  ]
+ },
+ "summary_html": "Rust 熱門 HTTP 函式庫 hyper 的維護者在部落格撰文，描述資安通報暴增的代價。過去 hyper 一整年收到的通報不到 10 份，今年 3 月就超過往年；10 月起數量突然上升，他在亞洲休假期間就收到 8 份，11 月平均每天超過一份，單日最多 12 份。今年至發文時共 86 份，其中 1 份成為正式公告、29 份是錯誤修正，其餘因不正確而關閉。作者說，單份通報的品質下降，判讀成本卻上升，整季時間幾乎都耗在處理通報上。文章在 Lobsters 獲 54 分。",
+ "dive_html": "約三分之二的通報無效，代表維護者花最多時間證明「這不是漏洞」。通報者用 AI 掃描幾乎零成本，成本全部轉嫁給少數志工。使用 hyper 或類似基礎套件的公司，與其再多送一份掃描結果，不如附上可重現的測試與修補，或直接贊助維護時間。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "The Rising Cost of Securing hyper",
+   "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+   "time": "2026-12-23T02:05:54+08:00",
+   "added_at": "2026-12-23T09:00:12+08:00",
+   "heat_raw": "54 points",
+   "family": "seanmonstar.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
