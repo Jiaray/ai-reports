@@ -63,7 +63,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
 | `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`。搜尋「地區＋時間＋類型」（「新宿 晚餐」）或貼座標（定位鈕代填），座標換成最近的地區；不放地圖、不算距離，卡片只連 Google 地圖 |
 | `travel/assets/search.js` | 搜尋與營時判斷（產生檔：trip-materials `--data` 把技能的 `src/site/atlas/query.ts`、`status.ts` 抹型別接成一段，掛 `AIR.trip`）；改了要換 `?v=` |
-| `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、各國地區中心、8 天的逐日營時） |
+| `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、各國地區中心、180 天的逐日營時） |
 | `travel/focus.json` | 最近查證 `{"schema": 1, "built_at", "cards": [{"id", "title", "focus_at"}]}`：查證日新到舊、最多 10 筆，`focus_at`＝查證日當地 0 點；首頁旅遊門在各地都休息或 `data.json` 讀不到時改寫第一筆 |
 
 ## 資料（`news/`）
