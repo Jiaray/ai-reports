@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1114",
+ "title": "VectorWare 讓一般 Rust 程式碼在 GPU 上勝過最佳化 CUDA",
+ "line": "把標準函式庫、執行緒與 SIMD 搬上 GPU，不必另寫核心程式",
+ "born_at": "2026-12-24T09:03:03+08:00",
+ "first_reported_at": "2026-12-24T00:29:20+08:00",
+ "updated_at": "2026-12-24T09:03:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "org": [
+   "VectorWare"
+  ],
+  "keyword": [
+   "Rust",
+   "CUDA",
+   "GPU 程式設計",
+   "SIMD",
+   "Rayon"
+  ]
+ },
+ "summary_html": "新創 VectorWare 在部落格發表成果，標題稱用普通 Rust 程式碼擊敗最佳化的 CUDA。該公司過去一年把 Rust 標準函式庫、async／await、執行緒與 SIMD 移植到 GPU。文章指出，讓 CPU 程式變快的原則大家都熟悉：用滿執行緒、用 SIMD、減少競爭、讓資料靠近。但 GPU 程式過去要用 CUDA 或 Triton 另外撰寫，手動管理晶片內記憶體，還要為每一代硬體調整，CPU 上的最佳化多半無法沿用。他們的做法是把每個 `std::thread` 對應到 GPU 的一組執行緒（warp），每個 SIMD 通道對應其中一條，因此既有的 Rust 效能寫法可以直接搬到 GPU。",
+ "dive_html": "若成立，受益的是大量已用 Rayon 等套件寫好的 Rust 函式庫，不用重寫就能測試 GPU。不過公司正在推銷自己的平台，「勝過 CUDA」的比較對象、硬體與測試項目是關鍵，讀者應先看完整基準再下結論。記憶體配置與不規則存取的工作負載，通常也不會有同樣效果。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "time": "2026-12-24T00:29:20+08:00",
+   "added_at": "2026-12-24T09:03:03+08:00",
+   "heat_raw": "286 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51025260",
+   "family": "vectorware.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 286,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
