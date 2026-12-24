@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1249",
+ "title": "Vultr 用戶稱主機斷線三天、客服無回應，HN 湧現類似抱怨",
+ "line": "發文者疑與新加坡區維護有關，正在搬離",
+ "born_at": "2026-12-24T14:57:38+08:00",
+ "first_reported_at": "2026-12-24T09:38:28+08:00",
+ "updated_at": "2026-12-24T14:57:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東南亞",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "SG"
+  ],
+  "event": [
+   "意外事故",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Vultr",
+   "Hacker News"
+  ],
+  "keyword": [
+   "雲端主機",
+   "DHCP",
+   "客服",
+   "備援"
+  ]
+ },
+ "summary_html": "Hacker News 用戶 nojs 發文說，一台放在 Vultr 的正式環境主機斷線超過三天，開了多張客服單都沒有回覆，費用卻照收。主機可從網頁主控台連入，但拿不到 DHCP 位址；他懷疑與幾天前新加坡區的維護有關，正準備搬走約 5 台主機。留言中有人說裸機供應問題的客服單等了數週，也有人說剛儲值部署就被關閉帳號，三天後才被要求在 24 小時內提供身分證件。貼文獲 105 分。Vultr 沒有在可見的留言中回應；以上都是用戶自述，未經證實。",
+ "dive_html": "單一事故難以判斷是否普遍，但客服失聯正是小型雲端服務商最大的風險。把正式服務放在這類平台時，至少要有另一家供應商的備份與可快速重建的部署腳本，並把 DNS 放在別處，才能在幾分鐘內切換。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "time": "2026-12-24T09:38:28+08:00",
+   "added_at": "2026-12-24T14:57:38+08:00",
+   "heat_raw": "103 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51031812",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 103,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

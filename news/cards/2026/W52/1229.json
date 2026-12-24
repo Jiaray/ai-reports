@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1229",
+ "title": "AMD 與韓商 Panmnesia 合作，讓跨機櫃 CPU 共用記憶體",
+ "line": "以 CXL 3.2 交換器串接 EPYC，仍在探索階段、無上市時程",
+ "born_at": "2026-12-24T14:57:38+08:00",
+ "first_reported_at": "2026-12-24T13:40:37+08:00",
+ "updated_at": "2026-12-24T14:57:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "KR"
+  ],
+  "event": [
+   "會談協議"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "AMD",
+   "Panmnesia"
+  ],
+  "person": [
+   "Myoungsoo Jung",
+   "Raghu Nambiar"
+  ],
+  "keyword": [
+   "CXL 3.2",
+   "記憶體池化",
+   "EPYC Venice",
+   "PCIe 6.4"
+  ]
+ },
+ "summary_html": "AMD 與韓國互連公司 Panmnesia 12 月 23 日宣布合作，探索讓不同機櫃的 EPYC 處理器共用一個記憶體池。核心是 Panmnesia 的 PCIe 6.4 與 CXL 3.2 融合交換器，搭配支援 CXL 3.1 的第六代 EPYC「Venice」。過去 CXL 記憶體擴充多限於單一伺服器，新架構讓處理器直接讀寫共用記憶體，不必透過一般網路搬資料。交換器也支援依連接埠編號路由，可以組成網狀拓撲。Panmnesia 說，交換器正在送樣預量產晶片；雙方尚未公布已交付的系統或上市時間。",
+ "dive_html": "記憶體價格高漲時，把閒置容量集中共用比每台都插滿更划算，這是 CXL 的最大賣點。真正的考驗是跨機櫃延遲與軟體支援；在看到實測數據前，它還是技術宣示。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/24132454/panmnesia-amd-1.jpg",
+  "source_url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
+  "name": "科技新報"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "AMD 聯手 Panmnesia 探索跨機櫃 CXL 3.2 記憶體池化，以開放標準突破 AI 算力瓶頸",
+   "url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
+   "time": "2026-12-24T13:40:37+08:00",
+   "added_at": "2026-12-24T14:57:38+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1250",
+ "title": "Pion 作者長文：WebRTC 常被錯怪，問題在瀏覽器限制與宣傳",
+ "line": "Sean DuBois 批評業界拿瀏覽器版對比自家原生協定",
+ "born_at": "2026-12-24T14:57:38+08:00",
+ "first_reported_at": "2026-12-24T06:12:22+08:00",
+ "updated_at": "2026-12-24T14:57:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pion"
+  ],
+  "person": [
+   "Sean DuBois"
+  ],
+  "keyword": [
+   "WebRTC",
+   "VP8",
+   "H.264",
+   "即時通訊"
+  ]
+ },
+ "summary_html": "開源 WebRTC 函式庫 Pion 的作者 Sean DuBois 發表長文，談多年來的挫折。他認為 WebRTC 是少數能同時支援點對點、即時影音與資料，並橫跨網頁、手機、桌面與嵌入式裝置的技術，卻常被當成單一龐大軟體來批評；很少有人會因為不喜歡某個網頁伺服器就說 HTTP 不好。他也反駁「WebRTC 無法控制編碼器或壅塞演算法」的說法：這是瀏覽器執行不可信程式碼所需的限制，在瀏覽器外就能自由控制，許多業者卻拿它對比自家的原生協定。他並提到，瀏覽器長期只支援 VP8，拖慢了採用 H.264 硬體的攝影機與 OBS 整合。",
+ "dive_html": "選即時通訊方案時，應先分清楚限制來自協定、實作還是瀏覽器，再決定要不要自訂協定。對 H5 遊戲來說，瀏覽器端仍受同樣限制，換協定不一定能解決延遲。作者維護 WebRTC 專案，立場偏向支持，但技術區分很有參考價值。",
+ "image": {
+  "url": "https://pion.ly/social.png",
+  "source_url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+  "name": "pion.ly"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "The Tragedy of WebRTC",
+   "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+   "time": "2026-12-24T06:12:22+08:00",
+   "added_at": "2026-12-24T14:57:38+08:00",
+   "heat_raw": "100 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51029680",
+   "family": "pion.ly",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 100,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

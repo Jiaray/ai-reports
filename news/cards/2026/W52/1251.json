@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1251",
+ "title": "研究者借助 AI 證明：整數分解可化約為尋找奈許均衡",
+ "line": "論文稱質因數分解屬於 PPAD，簡化版證明數週內公布",
+ "born_at": "2026-12-24T14:57:38+08:00",
+ "first_reported_at": "2026-12-24T04:45:35+08:00",
+ "updated_at": "2026-12-24T14:57:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "person": [
+   "Constantinos Daskalakis"
+  ],
+  "keyword": [
+   "整數分解",
+   "奈許均衡",
+   "PPAD",
+   "計算複雜度"
+  ]
+ },
+ "summary_html": "一篇公開論文宣稱找到多項式時間的化約，把整數分解納入 PPAD，也就是和「尋找奈許均衡」同一類的計算問題。主要構造使用隨機化，作者說可用近期 AI 推動的解析數論成果改成確定性版本。論文附上 AI 使用說明：想法兩年前成形，關鍵步驟在 GPT Astra 6.2 發布後取得進展，6.3 發布後於 12 月 17 日完成；作者表示已自行理解、驗證並大幅簡化，數週內會公布較易讀的版本。論文目前沒有說明是否經過同儕審查。",
+ "dive_html": "結論的意思是：若有人能快速求出奈許均衡，就能快速分解整數；它反而是「均衡很難算」的新證據，並沒有讓 RSA 更容易被破解。在其他專家驗證前應視為未定論；但清楚揭露 AI 參與過程的做法，值得其他數學論文參考。",
+ "image": {
+  "url": "https://hexagonmath.org/social-card/2612.06298v1",
+  "source_url": "https://hexagonmath.org/2612.06298v1",
+  "name": "hexagonmath.org"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+   "url": "https://hexagonmath.org/2612.06298v1",
+   "time": "2026-12-24T04:45:35+08:00",
+   "added_at": "2026-12-24T14:57:38+08:00",
+   "heat_raw": "95 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51028661",
+   "family": "hexagonmath.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 95,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
