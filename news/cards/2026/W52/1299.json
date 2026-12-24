@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1299",
+ "title": "pingdotgg/t3code：在電腦或手機上控制各家編碼代理",
+ "line": "一台伺服器同步所有裝置的對話，MIT 授權、不轉售 token",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "T3 Code",
+   "編碼代理",
+   "Claude Code",
+   "Codex",
+   "Tailscale"
+  ]
+ },
+ "summary_html": "T3 Code 是編碼代理的開源控制介面，代理在使用者自己的機器上執行，桌面、網頁與 iOS、Android App 看到的是同一批對話，可以在桌前開工、用手機核准下一步。它支援 Claude Code、Codex、OpenCode、Grok Build、Antigravity 等，以及任何相容 ACP 的代理，並沿用使用者已登入的帳號，不轉售 token。同一段對話可中途換模型，也能讓 Claude 把任務交給 Codex。每段對話可放在獨立的 worktree，看完差異後一鍵提交、推送並開 Pull Request；遠端連線可走區域網路、Tailscale 或 T3 Connect。程式碼採 MIT 授權。",
+ "dive_html": "它把自己定位成控制層而非代理，靠相容多家來避開模型競爭；團隊強調掉一格畫面就算錯誤，等於拿操作流暢度當差異化。中途換模型很方便，但各家代理的工具與上下文格式不同，切換後品質能否維持，README 沒有說明。適合已同時訂閱多家服務、又常離開座位的開發者。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/392d0213507b28be00e1c9fc45ae2815b77637da780e8e2926023c2c72e1a156/pingdotgg/t3code",
+  "source_url": "https://github.com/pingdotgg/t3code",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "pingdotgg/t3code - The best way to control Claude Code, Codex and more from any computer or phone",
+   "url": "https://github.com/pingdotgg/t3code",
+   "time": null,
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+1,050 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

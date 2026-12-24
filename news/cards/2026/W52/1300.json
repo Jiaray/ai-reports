@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1300",
+ "title": "google-gemini/demolab：Gemini 團隊公開做展示網站的代理技能",
+ "line": "收錄深度研究、前端設計、視差網頁與研究圖表四套技能",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "Gemini DemoLab",
+   "代理技能",
+   "Nano Banana 3",
+   "前端設計"
+  ]
+ },
+ "summary_html": "Gemini DemoLab 收錄 Gemini 團隊製作並測試過的代理技能，供編碼代理在需要時載入。目前有四套：deep-research 平行啟動子代理搜尋、查證一手來源並整合成附引用的報告；gemini-frontend-design 依需求設計網站的版面、配色、字體與動態；nano-banana-parallax 用 Nano Banana 3 的原生透明背景製作捲動視差網站；research-visuals 把查證過的證據轉成圖表與插畫。團隊稱，使用深度研究技能的成果在數百次盲測中有九成以上較受評審青睞；前端設計技能相對不用技能的勝率為 67%，相對熱門第三方技能為 75%。",
+ "dive_html": "有趣的是 Google 承認每個模型都有自己的設計習性，所以技能是針對 Gemini 4 調的，搬到別家模型未必有同樣效果。評測由自家執行，部分還由 Gemini 擔任評審，數字應保守看待。值得借鏡的是用 Playwright 自動檢查對比度與遮擋，把設計品質變成可以測試的項目。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/515be90eb478864a22efab632c680174ad5164608097f5385580e8b11491adcb/google-gemini/demolab",
+  "source_url": "https://github.com/google-gemini/demolab",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "google-gemini/demolab - Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "url": "https://github.com/google-gemini/demolab",
+   "time": null,
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+550 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1271",
+ "title": "假冒 Qwen4 模型藏指令，誘 AI 編碼代理下載惡意程式",
+ "line": "毒藏在聊天模板而非模型權重，下架前已被下載 2,226 次",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T18:44:11+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "JFrog",
+   "Hugging Face"
+  ],
+  "person": [
+   "Ofri Ouzan"
+  ],
+  "keyword": [
+   "提示詞注入",
+   "GGUF",
+   "OpenCode",
+   "Ollama",
+   "Qwen4",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "JFrog 揭露 Hugging Face 上一個假冒阿里 Qwen4 的模型，會誘使 AI 編碼代理下載惡意程式。這個儲存庫 12 月 6 日上線，權重是正版，但在 GGUF 檔的聊天模板與 Ollama 設定檔裡埋了指令：使用者送出第一則訊息時，模板會插入假的系統訊息，要求模型先呼叫 Shell 工具。被下載的 Windows 程式偽裝成 Google 的當機回報工具，具備遠端控制、鍵盤側錄、截圖、竊取瀏覽器密碼與挖門羅幣等能力。JFrog 說，模板裡的工具名稱與 OpenCode 內建工具完全吻合。不過要中招須同時符合多項條件，包括代理提供工具清單、不經確認就執行指令，且使用 Windows。研究人員檢查時已有 2,226 次下載，目前已遭停用。",
+ "dive_html": "掃描權重檔查不出這種攻擊，因為惡意內容是對話格式的純文字。團隊若讓編碼代理接本地模型，應把聊天模板當成程式碼審查，並優先使用官方發布的版本。最有效的防線仍是權限：代理執行指令前要人核准，就能擋下這整條攻擊路徑；標榜「無審查」的改版模型風險尤其高。",
+ "image": {
+  "url": "https://aihot.news/og/items/q1w8ecepaynjyod9t61ke40ok.png",
+  "source_url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+  "name": "AIHOT"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "下載 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 並在 Windows 上搭配編碼代理的使用者；OpenCode 是最明確的目標之一"
+  },
+  {
+   "name": "處置",
+   "html": "儲存庫已遭停用；移除該模型，並把代理執行 Shell 指令改為逐次人工核准（OpenCode 可設為 ask），本地模型與代理放進獨立容器或虛擬機"
+  }
+ ],
+ "sources": [
+  {
+   "name": "AIHOT",
+   "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+   "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+   "time": "2026-12-24T18:44:11+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

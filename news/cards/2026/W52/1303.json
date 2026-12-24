@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1303",
+ "title": "BerriAI/litellm：用同一種格式呼叫上百家模型的 AI 閘道",
+ "line": "核心改以 Rust 撰寫，稱每秒千次請求下 P95 延遲 8 毫秒",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "BerriAI"
+  ],
+  "keyword": [
+   "LiteLLM",
+   "AI 閘道",
+   "Rust",
+   "API 相容"
+  ]
+ },
+ "summary_html": "LiteLLM 是開源的 AI 閘道，讓開發者以 OpenAI 格式呼叫 OpenAI、Anthropic、Gemini、Bedrock、Azure 等上百家模型服務。它有兩種用法：當 Python 套件直接嵌入程式，或架成代理伺服器供整個團隊共用。後者提供虛擬金鑰、花費追蹤、防護規則、負載平衡與管理介面。支援的端點包括對話、嵌入、影像、語音、批次與重排序等。專案說明核心為 Rust，在每秒 1,000 次請求下 P95 延遲 8 毫秒；另準備只含 SDK 的 litellm-core 套件，但兩者檔案重疊，同一環境只能裝一個。README 列出 Netflix 為採用者。",
+ "dive_html": "價值在於換模型不必改程式，也能把各部門的用量與預算集中管理。風險同樣來自集中：閘道握有所有供應商的金鑰，一旦有漏洞影響就是全部，部署時應限制對外開放並即時更新。延遲數字出自專案自測，實際表現要看啟用多少防護規則。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/6a6d311191f2202ebf0c4281af4bc652fd38606c56c56d8f0372adbc15152d47/BerriAI/litellm",
+  "source_url": "https://github.com/BerriAI/litellm",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "BerriAI/litellm - The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "url": "https://github.com/BerriAI/litellm",
+   "time": null,
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+80 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

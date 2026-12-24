@@ -1,0 +1,114 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1268",
+ "title": "Windows SMB 未修補漏洞：攔截者可偽造簽章、竄改檔案",
+ "line": "微軟先提供三種緩解方式，用 RDMA 的系統只能選強制加密",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T14:32:03+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "Windows SMB 簽章漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Samba"
+  ],
+  "keyword": [
+   "CVE-2026-126983",
+   "SMB",
+   "AES-GMAC",
+   "Windows Server"
+  ]
+ },
+ "summary_html": "微軟 12 月 23 日示警，Windows 的檔案分享協定 SMB 3.1.1 有一個尚未修補的漏洞。攻擊者若能攔截使用 AES-GMAC 簽章的連線，就能偽造有效簽章，讀取、修改或刪除該使用者有權存取的檔案，而且不需要伺服器帳號。原因是連線綁定到額外通道時，一次性數值會重複使用。通報者是 Samba 團隊，它已在 12 月 10 日釋出 Linux 端的修補，並指出這是協定本身的問題。微軟稱漏洞已公開但沒有遭利用，評估被利用的可能性較低，正在開發更新。在更新推出前，管理員可選擇三種緩解方式，但各有代價：強制加密會讓不支援 SMB 3.0 的舊用戶端連不上，另外兩種會降低效能，也不適用 RDMA 系統，其中改用其他簽章演算法可能讓系統當機。",
+ "dive_html": "利用前提是攻擊者已能攔截內網流量，門檻不低，但一旦有人潛入內網，原本用來防竄改的簽章就靠不住。Windows Server 2025 與 Windows 11 24H2 預設要求簽章，管理員容易誤以為已受保護。優先順序建議：先升級 Linux 檔案伺服器與 NAS 上的 Samba，再替存放原始碼與建置產物的 Windows 分享開啟加密，並先確認有沒有舊用戶端。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Windows 11 23H2 至 26H2、Windows Server 2022 與 2025（含 Server Core）；CVE-2026-126983，CVSS 7.4；利用狀態：僅揭露。Samba 4.15.0 起到修補版之前也受影響"
+  },
+  {
+   "name": "處置",
+   "html": "Windows 尚無修補，可擇一緩解：強制 SMB 加密、從簽章演算法順序移除 AES-GMAC、停用 SMB Multichannel；使用 SMB over RDMA 的系統只能用強制加密。Samba 請升級到 4.25.3、4.24.10 或 4.23.14"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "time": "2026-12-24T18:50:25+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "time": "2026-12-24T14:32:03+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中",
+   "url": "https://www.ithome.com/1/047/175.htm",
+   "time": "2026-12-24T19:21:33+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

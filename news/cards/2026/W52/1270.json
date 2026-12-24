@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1270",
+ "title": "Hugging Face 逾 40 個儲存庫，被用來試探 AI 平台的後端",
+ "line": "JFrog 指攻擊者以惡意模型檔測試載入流程，疑似鎖定 fal.ai",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T17:24:19+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "JFrog",
+   "Hugging Face",
+   "fal.ai"
+  ],
+  "person": [
+   "Ofri Ouzan"
+  ],
+  "keyword": [
+   "惡意模型",
+   "pickle",
+   "SSRF",
+   "LoRA",
+   "雲端中繼資料"
+  ]
+ },
+ "summary_html": "資安公司 JFrog 揭露一場有組織的試探行動：有人在 Hugging Face 建立逾 40 個命名有規律的儲存庫，用來測試 AI 模型基礎設施的弱點。內容包括惡意 pickle 檔、特製模型檔、格式錯誤的 SafeTensors，以及探測伺服器端請求偽造與注入漏洞的檔案。研究員 Ofri Ouzan 說，目標看來是負責下載和處理 LoRA 模型的後端，多項跡象指向 fal.ai。儲存庫分屬兩個帳號：一個 12 月 20 日才註冊，專門架設測試環境；另一個從 2023 年 7 月起就持續發布看似無關的機器學習內容。部分檔案會蒐集環境變數與雲端中繼資料並外傳，也會探測 Redis、Consul、Prometheus 與 ComfyUI 等內部服務。",
+ "dive_html": "這比較像攻擊前的偵察：同時丟出多種檔案，看哪一種能穿過載入流程。任何讓使用者貼上模型網址、由伺服器代為下載的服務都面臨同樣風險。防守重點是載入工作放在隔離環境、禁止連到雲端中繼資料與內網、拒收 pickle 格式。使用多年的老帳號也參與其中，代表看帳號年資判斷可信度並不可靠。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+  "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "自動下載並處理 Hugging Face LoRA 模型的後端服務，跡象指向 fal.ai；相關儲存庫逾 40 個、分屬兩個帳號"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "time": "2026-12-24T17:24:19+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

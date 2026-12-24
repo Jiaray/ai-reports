@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1301",
+ "title": "anthropics/skills：Anthropic 官方的 Claude 代理技能範例庫",
+ "line": "從設計、測試到企業溝通都有範例，也公開 Claude 處理文件的技能",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "Claude Code",
+   "SKILL.md"
+  ]
+ },
+ "summary_html": "這是 Anthropic 公開的 Claude 技能庫。技能是一個資料夾，裡面有說明、腳本與資源，Claude 需要時才載入，用來以固定方式完成特定工作，例如照品牌規範寫文件或照公司流程分析資料。範例涵蓋創意設計、開發技術（測試網頁程式、產生 MCP 伺服器）與企業溝通，每套以 SKILL.md 描述；另附技能規格與範本。儲存庫也公開 Claude 產生 Word、PDF、PowerPoint 與 Excel 檔時實際使用的技能。許多技能採 Apache 2.0 授權，可在 Claude Code 登記成外掛市集後安裝。官方提醒內容僅供示範，實際行為可能不同，用於關鍵任務前要自行測試。",
+ "dive_html": "最值得讀的是四套文件技能：它們是產品裡真正在用的版本，能看出怎麼把複雜流程拆成「短說明加腳本」，避免把所有規則塞進提示詞。想自己寫技能的團隊可從範本起步。限制是範例繞著 Claude 設計，搬到其他代理時腳本多半能用，觸發方式與工具名稱則可能要改。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/eaa0fe514fee54260579735d238b4170a691490cbb45fddff31164314f8f8c1a/anthropics/skills",
+  "source_url": "https://github.com/anthropics/skills",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "anthropics/skills - Public repository for Agent Skills",
+   "url": "https://github.com/anthropics/skills",
+   "time": null,
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+417 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

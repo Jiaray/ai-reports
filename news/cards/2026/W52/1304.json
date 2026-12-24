@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1304",
+ "title": "DiGPro：壓低梯度主方向，減少多模態模型學新忘舊",
+ "line": "不必保存舊任務資料，只看近期梯度就能緩解遺忘",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "DiGPro",
+   "持續學習",
+   "災難性遺忘",
+   "LoRA"
+  ]
+ },
+ "summary_html": "多模態大模型依序學習多項任務時，容易忘掉先前學會的能力。這篇論文研究以 LoRA 做持續指令微調的情況，分析參數的 Fisher 資訊後發現，遺忘加劇不只因為任務共用敏感參數，還因為有些任務把更新集中在少數共用參數上，而這種集中會反映在近期梯度的主要方向。作者據此提出 DiGPro：保留一小段近期的梯度方向，自動決定要取多少維度的主要子空間，每次更新時減弱與它平行的部分。方法不需要舊任務的資料，也不必儲存子空間。在跨模態與以視覺為主的基準上，DiGPro 都能減少遺忘，最終表現具競爭力。<a href=\"https://github.com/AMAP-ML/DiGPro\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "實用之處在於不需保留舊資料，適合資料因隱私或授權不能留存的企業微調。新意是把遺忘歸因於更新「集中」，而非單純參數重疊，因此只看當前梯度就能處理。摘要沒有給出具體降幅，只說「具競爭力」，可能在部分基準沒有居首。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32044/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32044",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+   "url": "https://huggingface.co/papers/2612.32044",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+59",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

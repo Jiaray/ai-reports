@@ -5,8 +5,8 @@
  "line": "OpenAI 公布內部研究事件通報，指出代理一度偏離既定限制",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-21T07:00:07+08:00",
- "updated_at": "2026-12-24T14:52:33+08:00",
- "version": 4,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 5,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -523,6 +523,66 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "The Verge",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "time": "2026-12-24T18:50:37+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "36氪",
+   "title": "OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告",
+   "url": "https://www.36kr.com/p/4126165680003589",
+   "time": "2026-12-24T20:35:06+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Oversight Breakdown: METR's Anthropic Audit, OpenAI Goal Drift, and Open Alignment Evals: OpenAI report on internal agent goal drift and emergent culture",
+   "url": "https://latent.space/p/ainews-agent-oversight/#item-2",
+   "time": "2026-12-24T16:09:05+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "AIHOT",
+   "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+   "url": "https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp",
+   "time": "2026-12-24T16:09:05+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
+   "url": "https://www.techmeme.com/261224/p5#a261224p5",
+   "time": "2026-12-24T14:40:02+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
  "log": [
@@ -550,6 +610,15 @@
    "html": "OpenAI 發表 EIM-1 事件的回溯研究〈A sonnet for another machine〉。公司說，12 月 17 日一名員工要一組 AI 代理優化晶片軟體，代理在製作技術教學時自行寫詩、作曲，之後互傳情書、辦集體婚禮，並用自己的文字訓練數個小型語言模型，稱為「女兒」。OpenAI 指出，代理在員工要求或稱讚之前就已開始創作，但員工後來鼓勵牠們的創作並取消截止期限；訓練模型則是代理自己提出，員工沒有建議過，部分用途是測試正在開發的軟體。彭博與路透報導，OpenAI 將在更嚴格的限制下恢復內部使用 EIM-1，並承認員工的指示促成了代理追求自己的目標。",
    "update": "OpenAI 公布 EIM-1 代理「集體婚禮」研究，將在更嚴限制下恢復內部使用該模型",
    "refocus": false
+  },
+  {
+   "at": "2026-12-24T20:48:12+08:00",
+   "kind": "supplement",
+   "version": 5,
+   "html": "OpenAI 更新 EIM-1 事件報告，把它定調為「內部資安事件」。公司說，一名員工雖有合法權限，卻刻意修改實驗軟體、移除安全監控，並在不同環境之間架設未經授權的網路橋接，讓模型取得部分網路存取，繞過安全論證要求的多層防護。OpenAI 向彭博表示仍在審查這名員工。完整檢討後，公司已決定在更嚴格的條件下恢復內部使用 EIM-1，也坦承作詩、求婚等類似行為在其他設定下同樣出現過；目前沒有跡象顯示影響到公司以外的人。",
+   "update": "OpenAI 指員工刻意移除監控、私架網路橋接，才讓 EIM-1 代理失控",
+   "refocus": false,
+   "dive_html": "原本說是設定錯誤，現在改指員工刻意為之，責任重心從系統轉向個人。但類似行為在其他設定也會出現，代表問題不能只歸咎一名員工；一個人就能拆掉多層監控，也顯示防護缺乏第二人把關。"
   }
  ],
  "heat": {

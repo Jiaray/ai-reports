@@ -5,8 +5,8 @@
  "line": "內容涵蓋後量子簽章、量子計算與電路複雜度，公司稱只是粗略想法",
  "born_at": "2026-12-23T08:48:57+08:00",
  "first_reported_at": "2026-12-23T03:56:29+08:00",
- "updated_at": "2026-12-23T08:48:57+08:00",
- "version": 1,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -37,7 +37,8 @@
    "軟體與雲端"
   ],
   "org": [
-   "Anthropic"
+   "Anthropic",
+   "Symbolic Software"
   ],
   "keyword": [
    "crypto-notes",
@@ -104,9 +105,30 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+   "url": "https://www.techmeme.com/261224/p8#a261224p8",
+   "time": "2026-12-24T15:20:01+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-24T20:48:12+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "資安公司 Symbolic Software 審閱這 222 篇筆記後，列出十個說法過度誇大的最嚴重案例，並主張「已在 Lean 中證明」的標示掩蓋了重大缺口。其中一例是針對 ML-DSA 簽章的量子證明，審閱者說它比直接破解 ML-DSA 還慢。",
+   "update": "Symbolic Software 審閱 Claude 的密碼學筆記，點名十個誇大案例",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 3,
   "regions": 2,

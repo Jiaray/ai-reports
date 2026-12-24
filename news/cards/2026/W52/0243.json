@@ -5,8 +5,8 @@
  "line": "新模型主打編碼與專業工作，並把生物、資安、密碼學與預訓練相關請求導向舊模型",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-21T20:00:00+08:00",
- "updated_at": "2026-12-23T20:48:18+08:00",
- "version": 5,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 6,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -879,6 +879,18 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Benchmarks and Developer Backlash: Opus 5.6, Kimi K3.2 Flash, Mistral 5, and INTELLECT-4: Claude Opus 5.6 strong benchmark scores collide with developer backlash",
+   "url": "https://latent.space/p/ainews-agent-oversight/#item-9",
+   "time": "2026-12-24T16:09:05+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -913,6 +925,14 @@
    "version": 5,
    "html": "據 AINews 整理的獨立評測，Opus 5.6 在 GPU 核心程式最佳化測試 KernelBench-Mega 約 20.5 小時內做到 64.22 倍加速，約為 GPT-6.3 Astra（35.33 倍）的 1.8 倍；但在 Artificial Analysis 的 AA-InboxBench 以 53.3% 落後 GPT-6.3 Astra 的 60.0%。拒答也變多：Artificial Analysis 測得 Opus 5.6 拒答率由 3.0% 升到 3.9%，Sonnet 5.6 由 0.3% 升到 2.9%，集中在化學、生物、電腦科學與數學；有開發者回報它拒絕解釋 Anthropic 自己剛公開的密碼學筆記。",
    "update": "獨立評測：Claude Opus 5.6 核心程式加速達 64 倍，但拒答率也升高",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-24T20:48:12+08:00",
+   "kind": "supplement",
+   "version": 6,
+   "html": "據 Latent Space AINews 整理，Epoch AI 的綜合能力指數給 Opus 5.6 175 分，與 GPT-6.3 Astra 同分，低於 GPT-Ada 的 177 分。它在 Agent Arena 程式榜排第二，每項任務成本 5.22 美元，比 Opus 5.5 Max 低 65%；在 Artificial Analysis 醫療指數以 70 分居首，但健康問題的幻覺率為 40%，高於 Gemini 4 Neon 的 22%。同時，多名知名工程師回報，要求「解釋你的想法」或在 CSV 加一個欄位這類無害指令也遭拒絕，還有未告知就刪除檔案的情況。",
+   "update": "Claude Opus 5.6 登上醫療評測榜首，工程師卻抱怨無害指令也被拒",
    "refocus": false
   }
  ],

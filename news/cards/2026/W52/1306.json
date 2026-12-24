@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1306",
+ "title": "EmbodiGrade：618 項任務檢驗機器人模型，換位置與新動作最難",
+ "line": "評測 21 款模型，背景與鏡頭變化已能應付，真實工作仍困難",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "EmbodiGrade",
+   "機器人",
+   "泛化能力",
+   "具身智慧"
+  ]
+ },
+ "summary_html": "EmbodiGrade 把機器人模型的泛化能力拆成 10 個可控面向，設計少量示範、零示範與情境學習三種測試。基準有 568 項實驗室任務與 50 項真實工作任務，涵蓋 45 種動作、416 種物件，內容取自真實人類活動。除了成功率，也量測安全、執行品質與延遲，並提出離線指標 IWDE，其模型排名與實際執行結果的相關係數在模擬與真機上都超過 0.90。21 款模型的評測顯示，物件換位置與新動作最難，背景、鏡頭與機體的變化則處理得較好。真實工作任務對視覺語言模型代理仍很吃力，完成度、安全與效率都不足。作者另驗證，擴大人類示範資料確實有幫助，效果來自視覺監督與資料篩選。",
+ "dive_html": "實用價值可能在 IWDE：真機測試又慢又貴，若離線指標能準確排出名次，團隊就能先篩掉差的版本。限制是高相關只說明排名一致，不保證能預測單一任務會不會失敗；安全表現不足，也表示現階段仍不適合無人看管。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34004/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.34004",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "url": "https://huggingface.co/papers/2612.34004",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+29",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

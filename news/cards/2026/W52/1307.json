@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1307",
+ "title": "論文：把影片編輯變成寫程式，先改 3D 場景再生成畫面",
+ "line": "由通用編碼代理操作兩層迴圈，不需額外訓練就在四項基準排名第一",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "影片編輯",
+   "3D 場景",
+   "編碼代理"
+  ]
+ },
+ "summary_html": "現有的影片編輯模型直接修改像素或潛在表示，把幾何、物理與規劃都藏在神經網路裡，遇到視角變化、物理效果或多重指令就容易失準，錯了也難以檢查。這篇論文改把影片還原成可執行的 3D 場景程式，再由編碼代理修改。流程分兩層：內層由代理快速測試、修正場景程式，必要時編輯第一格畫面，不必花錢生成影片；外層生成影片後，對照指令評估，再用視覺回饋指引下一輪修改。方法不需要針對影片編輯訓練。作者稱在四項公開基準上，都在通用影片編輯工具中排名第一，測試涵蓋指令遵循、組合編輯、推理與物理一致性。",
+ "dive_html": "關鍵優點是可檢查：物件位置寫在程式裡，出錯時能指出哪一行有問題，這是純生成模型做不到的。瓶頸也在同一處，結果取決於能不能把原始影片準確還原成 3D 場景，人物表情、流體這類難以用幾何描述的內容可能受限。摘要沒有交代耗時與成本。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39604/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39604",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+   "url": "https://huggingface.co/papers/2612.39604",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+7",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

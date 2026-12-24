@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1298",
+ "title": "stablyai/orca：用自己的訂閱帳號指揮一群編碼代理",
+ "line": "桌面、手機與遠端主機共用同一套介面，可從 Slack 派工並收到測過的 PR",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Orca",
+   "編碼代理",
+   "Claude Code",
+   "Codex",
+   "git worktree"
+  ]
+ },
+ "summary_html": "Orca 是以 TypeScript 寫成的開源代理開發環境，使用者自備 Claude Code、Codex、Grok 等訂閱，由它統一管理。功能包括在 Slack、Linear 或 GitHub 指派機器人修錯，完成後交回測試過的 Pull Request；由一個代理拆解大任務，再啟動多個代理各自在獨立工作區執行；用平行的 git worktree 隔離任務。它可連接遠端伺服器、SSH 主機或雲端虛擬機，筆電休眠後代理仍繼續跑，手機 App 則會在需要人決定時通知。另有設計模式，點選內建瀏覽器的元素就能把 HTML 與樣式貼給代理；機器人的記憶存成可編輯的 Markdown 檔。",
+ "dive_html": "它不賣模型額度，賣點在於把不同家的代理收進同一個工作台，降低被單一廠商綁住的風險。值得借鏡的是用 worktree 隔離平行任務，以及把記憶存成純文字，方便審查與版本控管。代價是機器人能同時接觸 Slack、程式庫與遠端主機，權限面很廣，團隊導入前應先看它的安全文件。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/343245b97df5b7374030f74c7e16a1722473c986a0b804cd3421cddb702be5ce/stablyai/orca",
+  "source_url": "https://github.com/stablyai/orca",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "stablyai/orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "url": "https://github.com/stablyai/orca",
+   "time": null,
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "+3,007 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

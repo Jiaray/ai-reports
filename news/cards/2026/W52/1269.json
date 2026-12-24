@@ -1,0 +1,95 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1269",
+ "title": "Trellix HX 三個重大漏洞遭利用，最嚴重的達 CVSS 10",
+ "line": "免登入即可在端點防護主控台執行指令，原廠要求先把 DMZ 設備斷網再修補",
+ "born_at": "2026-12-24T20:48:12+08:00",
+ "first_reported_at": "2026-12-24T17:24:16+08:00",
+ "updated_at": "2026-12-24T20:48:12+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "Trellix HX 漏洞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "NL"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Trellix",
+   "荷蘭國家網路安全中心"
+  ],
+  "keyword": [
+   "CVE-2026-13403",
+   "CVE-2026-107101",
+   "CVE-2026-107105",
+   "端點防護",
+   "零時差漏洞"
+  ]
+ },
+ "summary_html": "歐洲資安機關示警，端點防護產品 Trellix HX 的三個重大漏洞已遭利用。CVE-2026-13403 是伺服器端請求偽造，未經驗證的攻擊者可在 HX 主控台執行任意指令，CVSS 滿分 10；另外兩個可繞過驗證，分別能取得受保護資訊，或把任意檔案上傳到安全內容更新目錄，CVSS 都是 9.2。荷蘭國家網路安全中心說，三者都不需要登入就能利用，並有可靠消息證實已遭利用。漏洞已在 12 月 16 日列入歐盟的已遭利用清單。Trellix 表示，少數 HX 客戶回報零時差攻擊，公司 12 月 5 日確認屬實，並已釋出更新。原廠要求立即修補，將 HX-DMZ 設備先斷網，並檢查是否有入侵跡象。",
+ "dive_html": "端點防護主控台能向所有受管電腦派送內容，一旦失守，影響不是一台設備而是整批端點，因此只打修補不夠，還要查先前是否已被入侵。從原廠 12 月 5 日確認攻擊到歐洲機關公開示警隔了近三週，把主控台直接放在網際網路上的單位應假設已被探測過。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+  "source_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Trellix HX 設備與主控台（受影響版本原文未提供）；CVE-2026-13403（CVSS 10.0）、CVE-2026-107101（9.2）、CVE-2026-107105（9.2）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "立即套用原廠更新；先將 HX-DMZ 設備離線並安裝 HX-DMZ HF1，向 Trellix 索取入侵指標並清查；若有入侵跡象須輪換 PKI 金鑰、重新部署代理程式；管理介面、SSH 與 3000 埠只開放可信任來源"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "time": "2026-12-24T17:24:16+08:00",
+   "added_at": "2026-12-24T20:48:12+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
