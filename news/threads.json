@@ -17,12 +17,65 @@
    "approved_at": "2026-12-10"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "id": 3,
+   "type": "parent",
+   "from": "斗六市長選舉驗票",
+   "to": "2026 九合一選舉",
+   "reason": "斗六市長選舉驗票是九合一選舉結果爭議的單一事件，與雲林、花蓮縣長驗票同層",
+   "proposed_at": "2026-12-24"
+  },
+  {
+   "id": 4,
+   "type": "parent",
+   "from": "俄烏和談",
+   "to": "俄烏戰爭",
+   "reason": "和談是俄烏戰爭的外交支線，當事方與主線相同",
+   "proposed_at": "2026-12-24"
+  },
+  {
+   "id": 5,
+   "type": "parent",
+   "from": "荷莫茲海峽油輪遇襲",
+   "to": "美伊戰爭",
+   "reason": "油輪在荷莫茲海峽與鄰近海域接連遇襲、觸雷，是美伊戰爭裡持續發展的一段",
+   "basis": "split",
+   "proposed_at": "2026-12-24"
+  },
+  {
+   "id": 6,
+   "type": "parent",
+   "from": "美國晶片出口管制法案",
+   "to": "AI 晶片出口管制",
+   "reason": "國會通過管制法案、送川普簽署與業者遊說，是出口管制裡獨立推進的立法支線",
+   "basis": "split",
+   "proposed_at": "2026-12-24"
+  },
+  {
+   "id": 7,
+   "type": "parent",
+   "from": "縣市議會正副議長選舉",
+   "to": "2026 九合一選舉",
+   "reason": "各縣市議會正副議長 12 月 25 日改選，是九合一選舉後的單一事件",
+   "basis": "split",
+   "proposed_at": "2026-12-24"
+  },
+  {
+   "id": 8,
+   "type": "parent",
+   "from": "2027 立委補選",
+   "to": "2026 九合一選舉",
+   "reason": "8 席立委因當選縣市長出缺，2027 年 3 月 13 日補選，是九合一選舉的後續事件",
+   "basis": "split",
+   "proposed_at": "2026-12-24"
+  }
+ ],
  "rejected": [],
  "dismissed": [],
  "revoked": [],
  "reviewed_at": "2026-12-24",
  "schema": 1,
  "updated_at": "2026-12-24",
- "next_id": 3
+ "next_id": 9
 }
