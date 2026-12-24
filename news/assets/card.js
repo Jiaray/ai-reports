@@ -1,5 +1,5 @@
 /* 新聞卡頁（news/card.html#<編號>）：讀 cards/<Y>/W<ww>/<NNNN>.json 畫一張新聞卡；hashchange 換卡重畫。
-   由上而下：特殊狀態 → 記號　分類・事件時間 → 標題 → 跳轉標籤 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 事件串區塊 → 來源 →
+   由上而下：特殊狀態 → 記號　分類・事件時間 → 標題 → 跳轉標籤 → 附圖 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 事件串區塊 → 來源 →
    基本標籤（直接列）＋「其他標籤」（加值標籤，收合）→ 記號說明 → 編號。
    分類與事件時間取那張卡的輕量條目（週索引，沒有再找 recent.json）；標重複的卡條目的 categories 是空的，不列分類、照常打得開。
    事件串區塊讀卡上的 tags.thread（套 threads.json）與 cards/thread-index.json，同一條事件串其他卡的標題與時間依編號讀週索引（每份只讀一次）。
@@ -366,6 +366,7 @@
     // 頁上已寫的事件串（區塊、封存提示）；標籤裡其餘的事件串連到事件串頁（只有一張卡、沒有區塊的事件串從這裡點進去）
     const shown = ctx.picks.length ? ctx.picks.map((p) => p.path) : (card.archived === true ? ctx.paths : []);
     const main = h('main', { id: 'main', class: 'cd' }, [
+      R.figure(card.image, true),
       prose('row-sum', str(card.summary_html)),
       log.el,
       dive(str(card.dive_html)),

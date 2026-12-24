@@ -63,6 +63,24 @@
 .rw-fold:hover{color:var(--color-accent-700)}
 .rw-fold:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
 
+/* ── 附圖：收合時標題右邊的小縮圖（跨整列靠上；最後一列 1fr 吃掉圖多出的高度，標題與小字不被撐開），展開後換成大圖。
+   大圖的框固定 16:9，圖在框裡完整顯示、不裁切、小圖不放大。
+   .is-in（載好）的圖墊淺底，深淺色都一樣：透明底的黑字標誌在深色模式才看得見；不透明的照片會蓋滿 ── */
+.rw-img{display:block;width:112px;height:75px;object-fit:cover;border-radius:var(--r-sm);background:var(--color-neutral-100)}
+.rw .peek[open] .rw-img{display:none}
+.rw .peek:not([open])>summary:has(>.rw-img){grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto auto auto 1fr}
+.rw .peek:not([open])>summary>.rw-img{grid-column:2;grid-row:1 / span 4;margin-top:4px}
+.rw .peek:not([open])>summary:has(>.rw-img)::after{grid-column:3}
+.rw-fig{margin:0}
+.rw-img.is-in,.rw-fig img.is-in{background:#f4f6f7}
+.rw-fig-in{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:var(--r-sm);background:var(--color-neutral-100)}
+.rw-fig img{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%}
+.rw-fig-by{margin-top:6px;font:400 13px/1.6 var(--font-body);color:var(--color-neutral-600)}
+.rw-fig-by a{color:inherit;text-decoration:underline;text-decoration-color:var(--color-neutral-300);text-underline-offset:3px}
+.rw-fig-by a:hover{color:var(--color-accent-700)}
+.rw-fig-by a:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+@media(max-width:40em){.rw-img{width:84px;height:63px}}
+
 /* ── 不展開的一列（link()，暫時頁）：標題連新聞卡頁、一句話不截斷；觸控時連結撐滿整列 ── */
 .rw.is-link{position:relative;display:flex;flex-direction:column}
 .rw-go{display:block;color:var(--color-text);text-decoration:none}
@@ -80,6 +98,9 @@
 [data-look=blueprint] .rw:not(.is-link) .rw-up{grid-column:2;grid-row:2}
 [data-look=blueprint] .rw:not(.is-link) .rw-in{grid-column:2;grid-row:3;margin-top:4px}
 [data-look=blueprint] .rw:not(.is-link) .peek>summary::after{grid-column:3;grid-row:1}
+[data-look=blueprint] .rw:not(.is-link) .peek:not([open])>summary:has(>.rw-img){grid-template-columns:var(--rw-t,84px) minmax(0,1fr) auto auto}
+[data-look=blueprint] .rw:not(.is-link) .peek:not([open])>summary>.rw-img{grid-column:3}
+[data-look=blueprint] .rw:not(.is-link) .peek:not([open])>summary:has(>.rw-img)::after{grid-column:4}
 [data-look=blueprint] .rw:not(.is-link) .rw-body{margin-left:calc(var(--rw-t,84px) + var(--rw-gap));padding-right:23px}
 }
 @media(max-width:47.99em){[data-look=blueprint] .rw-mt{margin-bottom:3px}}

@@ -1,7 +1,7 @@
 /* 新聞卡列表列（本日焦點、分類頁、事件串頁共用；暫時頁用不展開的 link()），掛 AIR.rows（介面見檔尾）。依賴 AIR.h、AIR.getJSON；A.tags 選用。
    一列＝<details class="peek">：summary 是上方小字（分類・時間・家數）、標題、（補充或更正）更新句（每列一樣，沒有頭條樣式），
    右邊箭頭來自 report.css 的 .peek；點開在頁內展開，標題不是連結（summary 裡不放連結、不放標題元素）。
-   收合時只用輕量條目；第一次展開才抓那張卡的檔，畫摘要、AI 解讀、領域欄位，
+   收合時只用輕量條目，有附圖的在標題右邊放小縮圖；第一次展開才抓那張卡的檔，畫大圖、摘要、AI 解讀、領域欄位，
    最後一列「開新聞卡｜分類 X、Y｜標籤 ▾」，展開區最底下一顆「收起」。抓不到只在展開區顯示一行錯誤，收起再點開重抓。
    分類名讀 index.json：各頁拿到後呼叫一次 setIndex(index)（沒呼叫＝分類寫代號）。左緣一條灰線，每列一樣，不帶意思。
    上方小字最前面是列記號（marks：緊急／遭利用、重要、熱門、切身、形式），頁尾前的記號說明用 legend()。
@@ -191,6 +191,27 @@
     ]))) : null;
   }
 
+  // ── 附圖：直接連原站的圖（只收 https；不送 referrer，多數圖床才肯給）。載不到就把 gone() 指的元素拿掉，不留破圖 ──
+  // alt 留空：圖是原文的代表圖，內容不明，標題與出處已有文字
+  function picture(url, attrs, gone) {
+    if (!/^https:\/\//i.test(str(url))) return null;
+    const img = h('img', { alt: '', decoding: 'async', referrerpolicy: 'no-referrer', ...attrs });
+    img.addEventListener('error', () => gone().remove());
+    img.addEventListener('load', () => img.classList.add('is-in')); // 載好才墊淺底（rows.css），深色模式載入中不閃白
+    img.src = url; // 事件與屬性都掛好才開始載
+    return img;
+  }
+  // 大圖＋出處（連回原文）。lead：開頁就在畫面上的（新聞卡頁）優先載；展開列的等展開才建，不必 lazy
+  function figure(image, lead = false) {
+    const x = image && typeof image === 'object' ? image : {};
+    const img = picture(x.url, lead ? { fetchpriority: 'high' } : {}, () => box);
+    if (!img || !/^https?:\/\//i.test(str(x.source_url)) || !str(x.name)) return null;
+    const box = h('figure', { class: 'rw-fig' }, [h('div', { class: 'rw-fig-in' }, [img]), h('figcaption', { class: 'rw-fig-by' }, [
+      '圖：', h('a', { href: x.source_url, target: '_blank', rel: 'noopener' }, [`${x.name} ↗`]),
+    ])]);
+    return box;
+  }
+
   // ── 卡檔：編號＋版本快取一份（重畫、再展開不重抓）；失敗不留，下次展開重抓 ──
   const cache = new Map();
   function fetchCard(c) {
@@ -331,9 +352,10 @@
     const others = all.filter((s) => !page.has(s));
     const top = topLine(c, o, others, 'span');
     const upd = updLine(c);
+    const thumb = picture(c.image, { class: 'rw-img', width: 112, height: 75, loading: 'lazy' }, () => thumb);
     const body = h('div', { class: 'more-body rw-body' });
     const det = h('details', { class: 'peek' }, [
-      h('summary', { class: 'peek-sum' }, [top, h('span', { class: 'row-title rw-title' }, [c.title]), upd]),
+      h('summary', { class: 'peek-sum' }, [top, h('span', { class: 'row-title rw-title' }, [c.title]), upd, thumb]),
       body,
     ]);
 
@@ -380,7 +402,7 @@
           title: str(card.title), skip: [...all.map(catName), ...list(o.known).filter((x) => str(x))], links: true,
         }) : null;
         body.replaceChildren(...[
-          prose('row-sum', str(card.summary_html)), dive(str(card.dive_html)), fields(card), acts(fx), fx ? fx.panel : null, fold(),
+          figure(card.image), prose('row-sum', str(card.summary_html)), dive(str(card.dive_html)), fields(card), acts(fx), fx ? fx.panel : null, fold(),
         ].filter(Boolean));
         state = 'done';
       } catch (err) {
@@ -499,13 +521,13 @@
     if (a) keepTrail();
   }, true);
 
-  // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。cardPath(id)：編號 → 卡檔路徑。
+  // rich(tag, attrs, html)、prose(cls, html)、dive(html)：*_html 淨化後成元素（新聞卡頁共用）。figure(image, lead)：附圖與出處。cardPath(id)：編號 → 卡檔路徑。
   // eventAt、dayOf、today、shiftDay、dayLabel、level、byImportance：列表頁的分天與排序（分類頁 category.js、暫時頁 adhoc.js 同一套）
   // marks(c)：列記號節點（新聞卡頁也用）；legend(o)：記號說明（頁面放在頁尾前）
   // trail(id)：點進這張卡的那份清單裡的上一則、下一則（新聞卡頁）
   // setIndex(index)：讀 index.json 的分類名；catName(id)、catIds(c)：分類名、卡的分類代號
   A.rows = {
-    row, link, time, hm, mdw, cardPath, rich, prose, dive, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,
+    row, link, time, hm, mdw, cardPath, rich, prose, dive, figure, eventAt, dayOf, today, shiftDay, dayLabel, level, byImportance, marks, legend,
     setIndex, catName, catIds, trail,
   };
 })();
