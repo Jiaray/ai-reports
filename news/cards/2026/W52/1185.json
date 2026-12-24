@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1185",
  "title": "有道開源同步翻譯模型 Confucius4-T3PO，兼顧品質與延遲",
  "line": "英翻中 COMET 86.95 分，低延遲模式平均聽 2.82 個字就開口",
@@ -45,6 +45,11 @@
  },
  "summary_html": "同步翻譯必須每一步決定要繼續聽還是開始譯，而且說出口就不能改。網易有道的 Confucius4-T3PO 分兩階段訓練：先用目標模型自己產生對齊的分段資料，再以強化學習比較同一段開頭「早一點譯」與「晚一點譯」的結果，並用柏拉圖排序優先保住品質，避免模型為了搶快犧牲內容。模型以 Qwen2.5-14B-Instruct 為基礎，在 ACL 60/60 英翻中取得 86.95 的 COMET 分數，平均每 4.50 個字切一段；低延遲設定為 85.65 分、2.82 個字。<a href=\"https://github.com/netease-youdao/Confucius4-T3PO\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
  "dive_html": "把品質與延遲混成單一分數，模型容易學到又快又爛的捷徑，改用排序可以保留多種取捨，使用者再挑合適的設定。它是文字對文字模型，實際口譯還得加上語音辨識與合成，整體延遲會更高。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36232/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.36232",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

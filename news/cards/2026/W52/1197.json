@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1197",
  "title": "ALBUM：從多角度照片找出物件，直接換成素材庫裡的 3D 模型",
  "line": "辨識與定位合在一個模型，換素材庫不必重新訓練",
@@ -37,6 +37,11 @@
  },
  "summary_html": "ALBUM 輸入多角度照片、使用者點選的位置與一套 3D 素材庫，輸出每個物件對應的素材，以及它在場景中的位置、方向與大小。模型先把多視角特徵整合成物件表徵，從素材庫選出相符的模型，再依素材估計擺放方式。推論時不需要針對場景最佳化，也能直接更換素材庫。訓練另外加入 6,961 個有貼圖的素材與 10 萬個組合場景。在 Scan2CAD 上，已知點選位置與候選模型時，類別平均對齊準確率為 42.7%，個體平均為 48.4%。<a href=\"https://gaohchen.github.io/ALBUM\" target=\"_blank\" rel=\"noopener\">專案頁</a>",
  "dive_html": "輸出是乾淨、可編輯的素材，而不是破碎的掃描網格，對遊戲關卡與室內設計更實用。準確率不到五成，適合先自動擺出草稿再由人修正；素材庫沒有相似物件時，結果也會受限。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39740/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39740",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

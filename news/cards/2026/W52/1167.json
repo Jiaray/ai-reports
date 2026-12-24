@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1167",
  "title": "Fireworks 推 Flex、Spot 推論方案，多數模型半價",
  "line": "用較慢的速度或閒置算力換低價，瞄準背景執行的 AI 代理",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Fireworks 正式開放 Flex 與 Spot 兩種推論模式。Flex 以較慢的生成速度換低價，適合需要持續推進的長時間代理；Spot 使用閒置算力，適合可以等待與重試的工作。多數支援的模型價格都比標準方案低 50%，仍用同一套 serverless API。DeepSeek V4.1 Flash 1214 Flex 的快取輸入完全免費，公司稱長上下文代理每輪成本可比 DeepSeek 尖峰價低 84%。11 月 19 日至 12 月 10 日，兩種模式合計處理超過 110 兆個 token，逾 190 個團隊用量突破 1 億。",
  "dive_html": "長時間代理每一輪都會重複送出大量上下文，快取輸入免費比單價打折更有感。適合拿來跑夜間審查、批次分析這類不趕時間的工作；使用者要自己處理 Spot 的中斷與重試。84% 是和對手尖峰價比，離峰的差距會小一些。",
+ "image": {
+  "url": "https://cdn.sanity.io/images/pv37i0yn/horizon/6b54028f3e803808aedcc3b7e5a1a00333554d38-1200x675.png?v=2026-12-22T21%3A14%3A21Z",
+  "source_url": "https://fireworks.ai/blog/flex-spot-generally-available",
+  "name": "fireworks.ai"
+ },
  "fields": [],
  "sources": [
   {

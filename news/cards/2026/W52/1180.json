@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1180",
  "title": "MemoraX W1：替 AI 代理專門訓練「寫記憶」的模型",
  "line": "高效版把記憶 token 減少 52.1%，離線問答分數降 3.13 分",
@@ -37,6 +37,11 @@
  },
  "summary_html": "論文指出，只靠提示詞要通用模型從對話歷史整理長期記憶，很難同時顧及完整、結構一致與成本。作者以 Qwen3.5-9B 為基礎訓練專用的記憶寫入模型 MemoraX W1，用統一的五欄格式產生可追溯的記憶。訓練先做監督式微調，再分兩階段強化學習：先重視下游問答品質，得到 Quality 版；再加重輸出長度的懲罰，得到 Efficient 版。後者在三個內部監測集上把記憶 token 總量減少 52.1%，離線問答平均降 3.13 分。固定作答與評審模型後，在一個私有與八個公開基準上，最高分都由搭配這兩版的系統取得。",
  "dive_html": "新意在於把「該記什麼」當成獨立任務，並用下游答題結果當獎勵，而不是要求摘要看起來好。對長期運作的代理，記憶變短會省下每一輪的讀取成本。私有基準由作者自建，外部能否重現仍要看公開基準的表現。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37536/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37536",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

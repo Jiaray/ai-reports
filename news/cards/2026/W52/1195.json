@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1195",
  "title": "GDL-2：改寫殘差更新方式的新架構，不同變體各有所長",
  "line": "每層一次修正多個預測並加上閘門，LAMBADA 困惑度最低",
@@ -36,6 +36,11 @@
  },
  "summary_html": "Deep Delta Learning 讓每個子層只修正一個鍵值預測，其他方向保持不變。作者提出兩項擴充：GDL 用閘門縮放整個輸入狀態，DDL-2 一次修正最近數個預測，GDL-2 則兩者兼具。在固定的預訓練預算下，若權重一開始偏重目前的鍵，GDL-2 的 LAMBADA 困惑度最低；若一開始平均分配，則在有干擾內容的 BABILong 問答平均準確率最高。單一修正的 GDL 在 MQAR 與 StateBench 領先。分析顯示，修正能量有 95.8% 至 98.7% 集中在一個主方向，但只保留它會讓預測變差。",
  "dive_html": "沒有一個變體全面勝出，初始化就能改變擅長的任務，代表這類架構還在摸索期。較有啟發的是能量很小的方向仍然重要，提醒做模型壓縮的人不能只看能量大小來刪減。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38228/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.38228",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

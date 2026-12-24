@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1193",
  "title": "CDUP：補強代理很少走到的步驟，不必重建環境就能改進",
  "line": "找出多數紀錄卡關的階段再加量訓練，WebShop 成功率最多升 16.4 個百分點",
@@ -37,6 +37,11 @@
  },
  "summary_html": "代理上線後會留下大量操作紀錄，但要重建環境做強化學習往往不可行。常見替代做法是讓老師模型替每一步重新標註再訓練。作者發現這招效果不穩，原因是原本的代理太弱，很少紀錄走到任務後段，例如購物任務中很少進到商品頁，模型就學不到選規格與下單。CDUP 先把紀錄切成階段，找出多數紀錄到不了的第一個瓶頸，再提高瓶頸之後步驟的比例。在 WebShop 上，Llama-3.2-3B 的成功率比原方法高 16.4 個百分點、Qwen2.5-3B 高 3.1；ScienceWorld 上分別高 16.9 與 9.9。",
  "dive_html": "方法簡單又好移植：任何累積了操作紀錄的團隊，都能先檢查各階段的到達率，再決定補哪一段資料。它仍需要少量走完的紀錄；若完全沒有人走到後段，就沒有東西可以放大。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38896/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.38896",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {
