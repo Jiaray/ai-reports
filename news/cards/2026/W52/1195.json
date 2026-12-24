@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1195",
+ "title": "GDL-2：改寫殘差更新方式的新架構，不同變體各有所長",
+ "line": "每層一次修正多個預測並加上閘門，LAMBADA 困惑度最低",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Delta Learning",
+   "殘差連接",
+   "模型架構"
+  ]
+ },
+ "summary_html": "Deep Delta Learning 讓每個子層只修正一個鍵值預測，其他方向保持不變。作者提出兩項擴充：GDL 用閘門縮放整個輸入狀態，DDL-2 一次修正最近數個預測，GDL-2 則兩者兼具。在固定的預訓練預算下，若權重一開始偏重目前的鍵，GDL-2 的 LAMBADA 困惑度最低；若一開始平均分配，則在有干擾內容的 BABILong 問答平均準確率最高。單一修正的 GDL 在 MQAR 與 StateBench 領先。分析顯示，修正能量有 95.8% 至 98.7% 集中在一個主方向，但只保留它會讓預測變差。",
+ "dive_html": "沒有一個變體全面勝出，初始化就能改變擅長的任務，代表這類架構還在摸索期。較有啟發的是能量很小的方向仍然重要，提醒做模型壓縮的人不能只看能量大小來刪減。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Gated and Higher-Rank Delta Learning",
+   "url": "https://huggingface.co/papers/2612.38228",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

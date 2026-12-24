@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1187",
+ "title": "See2Work：AI 代理做專業工作，完全達標的最多 11.7%",
+ "line": "120 項任務橫跨九種職業，評的是最後交出的成品",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "勞動"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "See2Work",
+   "AI 代理",
+   "基準測試"
+  ]
+ },
+ "summary_html": "See2Work 收錄 120 項以圖片與影片為起點的工作任務，涵蓋九個職業領域、24 種情境。代理要整理多份材料、跨階段延續決定，最後交出符合專業要求的成品。作者先從職業需求出發，建立貼近現實的工作資料夾與證據對照表，再據此出題與訂評分標準，並由人工審查。評分看成品是否有效、內容是否正確，再由兩個代理驗證功能，意見不同時交給更強的模型裁決。九種模型與執行框架的組合中，評分項目通過率為 46.3% 至 68.9%，但每項標準都達到的任務只有 2.5% 至 11.7%。",
+ "dive_html": "兩組數字的落差最值得看：代理做對大半，卻很少能直接交件，剩下的缺漏仍要人找出來補。評估導入效益時，應以「可直接使用的比例」為準，而不是平均分數。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+   "url": "https://huggingface.co/papers/2612.39200",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

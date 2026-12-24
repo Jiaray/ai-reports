@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1188",
+ "title": "WorldRUA：機器人代理先在世界模型排演，成功率達 90.6%",
+ "line": "只執行排演確認安全的步驟，每回合時間少 37%",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "WorldRUA",
+   "世界模型",
+   "機器人代理",
+   "RoboTwin"
+  ]
+ },
+ "summary_html": "用現成語言模型寫程式操作機器人時，現實世界不像程式庫，沒有測試也不能復原。WorldRUA 讓代理邊做邊建立自己的世界模型，每段程式先在模型裡排演，只有確認安全的步驟才交給機器人。模型平時很粗略，只在下一次接觸需要的地方精細；無法確認時，代理會主動移動相機查看；模型也會保留給同一場景的後續任務。在 RoboTwin 2.0 上，成功率為 90.6%，使用相同模型的最強對手為 85.0%，每回合時間少 37%。真實雙臂機器人的三項多階段任務中，12 次成功 8 次，先前最佳方法為 5 次。",
+ "dive_html": "把試錯留在模型裡、不放在機器人上，等於替實體操作補上「測試環境」。較弱的開源模型也能受惠，代價是模型呼叫次數加倍。實機只有 12 次試驗，優勢能否延續到更多場景仍待驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "url": "https://huggingface.co/papers/2612.38306",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

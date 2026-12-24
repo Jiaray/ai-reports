@@ -1,0 +1,79 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1159",
+ "title": "微軟 1 月起更換 Windows 本地 AI 模型，也能跑在獨立顯卡",
+ "line": "Aion 1.0 Instruct 取代 Phi Silica，上下文由 3,500 增至 32,000 個 token",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T13:58:42+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Nvidia",
+   "AMD"
+  ],
+  "keyword": [
+   "Aion 1.0 Instruct",
+   "Phi Silica",
+   "Copilot+ PC",
+   "Windows AI API"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "Windows Central 報導，微軟計劃 2027 年 1 月開始，把 Copilot+ PC 內建的本地模型由 Phi Silica 換成 Aion 1.0 Instruct。新模型參數量 23 億，比 Phi Silica 的 38 億少約四成，上下文長度則由 3,500 個 token 增至 32,000 個。系統會在背景自動升級，Windows AI API 維持不變，但使用自訂提示詞或 LoRA 調校的應用需要遷移調整。過去這類功能要求 40 TOPS 以上的 NPU，新模型會分階段擴及獨立顯卡，包括受支援的 Nvidia RTX 與 AMD RDNA 4。微軟 1 月也會正式取消「有限存取功能」的權杖要求，開發者不必再申請就能呼叫。",
+ "dive_html": "對 Windows 開發者，取消申請與支援獨立顯卡比模型本身更重要：可用的裝置不再限於 Copilot+ PC，本地推論才有足夠的使用者。已經用 LoRA 調校 Phi Silica 的團隊則要排時間重測，因為自動升級可能讓輸出行為改變。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+   "url": "https://www.ithome.com/1/046/812.htm",
+   "time": "2026-12-24T13:58:42+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

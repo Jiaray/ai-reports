@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1180",
+ "title": "MemoraX W1：替 AI 代理專門訓練「寫記憶」的模型",
+ "line": "高效版把記憶 token 減少 52.1%，離線問答分數降 3.13 分",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "MemoraX",
+   "長期記憶",
+   "AI 代理",
+   "Qwen3.5"
+  ]
+ },
+ "summary_html": "論文指出，只靠提示詞要通用模型從對話歷史整理長期記憶，很難同時顧及完整、結構一致與成本。作者以 Qwen3.5-9B 為基礎訓練專用的記憶寫入模型 MemoraX W1，用統一的五欄格式產生可追溯的記憶。訓練先做監督式微調，再分兩階段強化學習：先重視下游問答品質，得到 Quality 版；再加重輸出長度的懲罰，得到 Efficient 版。後者在三個內部監測集上把記憶 token 總量減少 52.1%，離線問答平均降 3.13 分。固定作答與評審模型後，在一個私有與八個公開基準上，最高分都由搭配這兩版的系統取得。",
+ "dive_html": "新意在於把「該記什麼」當成獨立任務，並用下游答題結果當獎勵，而不是要求摘要看起來好。對長期運作的代理，記憶變短會省下每一輪的讀取成本。私有基準由作者自建，外部能否重現仍要看公開基準的表現。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "url": "https://huggingface.co/papers/2612.37536",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+60",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

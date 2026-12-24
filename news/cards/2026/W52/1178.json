@@ -1,0 +1,78 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1178",
+ "title": "Devin 把部分任務從 Opus 5.5 改派 Gemini 4 Neon，用戶糾正變少",
+ "line": "Cognition 實測完成率升 4.8%，超出要求的抱怨減 22.1%",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T07:51:07+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cognition",
+   "Google",
+   "Anthropic"
+  ],
+  "keyword": [
+   "Devin",
+   "Gemini 4 Neon",
+   "Claude Opus 5.5"
+  ]
+ },
+ "summary_html": "Cognition 說明，Devin 開始用 Gemini 4 Neon 處理許多原本交給 Opus 5.5 的任務。兩者在編碼評測分數相近，但不少用戶覺得 Neon 較好用，公司因此把部分非企業用戶的工作改派給 Neon 比較。結果顯示，完成率上升 4.8%，有合併 PR 的工作增加 4.4%；用戶明確表達挫折的比例減少 9.4%，需要糾正的減少 7.5%，抱怨做了沒要求的事減少 22.1%，抱怨做得不夠減少 17.3%。這些指標部分取自工作紀錄，其餘由語言模型自動評分。",
+ "dive_html": "最有參考價值的是指標設計：不看題庫分數，改看用戶糾正次數與 PR 是否合併，其他團隊也能照做。限制是一開始隨機分派，後來隨信心提高 Neon 比例，前後期的任務可能不同；比較對象也是 Opus 5.5，不是剛推出的 5.6。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "time": "2026-12-24T07:51:07+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "237 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51030851",
+   "family": "devin.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 237,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

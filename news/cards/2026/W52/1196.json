@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1196",
+ "title": "SegScale：讓語言模型逐點描邊，做通用醫學影像分割",
+ "line": "用 362 萬張影像訓練，結果顯示模型與資料越大、分割越準",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SegScale",
+   "醫學影像分割",
+   "擴展定律"
+  ]
+ },
+ "summary_html": "醫學影像分割通常靠專用網路判斷每個像素是否屬於目標。SegScale 改成讓視覺語言模型讀影像與文字提示，直接以文字輸出邊界座標，一點一點描出輪廓。訓練與評測涵蓋 12 種影像類型、270 個資料集，其中訓練用了 362 萬張影像、1,615 萬筆標註，測試則有 77 萬多組影像與目標。結果顯示，較大的模型與較多的訓練資料都能提高表現，強化學習也讓分割區域更貼近標註。作者認為，這能讓分割成為視覺語言模型的內建能力。",
+ "dive_html": "把分割變成產生文字，好處是能直接沿用語言模型的訓練與推論技術，不必另做解碼器。輪廓座標對細碎或有孔洞的病灶可能較吃力，臨床使用也還需要前瞻性驗證，論文摘要沒有提到。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+   "url": "https://huggingface.co/papers/2612.39464",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

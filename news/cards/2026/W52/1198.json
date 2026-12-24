@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1198",
+ "title": "DMap：3D 重建兼顧穩定與次像素精度，ETH3D 達 88.6%",
+ "line": "用凍結的基礎模型找對應點，再做快速密集最佳化",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "DMap",
+   "光束法平差",
+   "3D 重建"
+  ]
+ },
+ "summary_html": "深度模型做 3D 重建很穩定，但直接輸出結果會丟掉細微的幾何資訊；傳統最佳化精準，卻難以處理大量對應點。DMap 結合兩者：先從凍結的多視角骨幹網路取出密集對應，每張圖只算一次特徵，配對時只需輕量比對與微調；再利用規則的像素格與視角圖做光束法平差，可在數毫秒內平行處理數百萬個深度變數。它在無序影像與連續影片的多項基準上達到最佳精度，ETH3D 相對姿態的 AUC@1° 提高到 88.6%。作者表示程式碼將公開於 <a href=\"https://github.com/cvg/dmap\" target=\"_blank\" rel=\"noopener\">GitHub</a>。",
+ "dive_html": "關鍵在於讓資料排列規則化，GPU 才能把傳統最佳化做得又快又密。需要精確尺寸的測繪、特效與機器人定位最受惠；程式碼尚未釋出，速度與硬體需求還無法自行驗證。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+   "url": "https://huggingface.co/papers/2612.35478",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

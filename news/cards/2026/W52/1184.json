@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1184",
+ "title": "ZPressor++：自動壓縮視角，讓 3D 場景重建處理 120 張輸入",
+ "line": "依影像資訊量決定保留幾個視角，不需要相機位置",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ZPressor++",
+   "3D Gaussian Splatting",
+   "新視角合成"
+  ]
+ },
+ "summary_html": "前饋式新視角合成在輸入影像少時效果好，影像一多就變差：3D Gaussian Splatting 會產生重複的點、浮影並耗盡記憶體，潛在式 Transformer 則越算越慢。ZPressor++ 只看編碼後的視覺特徵，計算視角之間的相似度，再依頻譜熵決定要保留多少個錨點視角，其他視角的資訊則融合進鄰近的錨點。它不需要相機位置，也不必針對每個觀看角度重算。在六種骨幹模型、三個資料集、最多 120 張輸入的測試中，每種骨幹只用一個檢查點就能避免記憶體耗盡，並加快算圖、提高重建品質。<a href=\"https://lhmd.top/zpressorpp/\" target=\"_blank\" rel=\"noopener\">專案頁</a>",
+ "dive_html": "固定預算的壓縮在小場景浪費、在大場景不夠，讓模型自己估算需要多少視角是主要的改進。它可以套在既有方法上，對用手機連拍或影片做 3D 掃描的應用特別實用。摘要沒有列出具體加速倍率。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+   "url": "https://huggingface.co/papers/2612.38455",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+14",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

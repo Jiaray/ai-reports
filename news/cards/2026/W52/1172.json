@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1172",
+ "title": "開源協定懸賞 1 萬美元求破解，公開資料庫 500 多天仍無人成功",
+ "line": "ok Turtles 把整個加密資料庫放上網，要駭客讀出聊天室訊息",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T02:20:05+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ok Turtles"
+  ],
+  "person": [
+   "Greg Slepak"
+  ],
+  "keyword": [
+   "Shelter Protocol",
+   "Chelonia",
+   "端對端加密",
+   "漏洞懸賞"
+  ]
+ },
+ "summary_html": "開源組織 ok Turtles 的 Greg Slepak 撰文說，他們在 DEF CON 33 公布的 1 萬美元懸賞，至今 500 多天沒有人領走。一般懸賞以拿到資料庫為目標，他們則直接把整個資料庫公開在網路上，挑戰者要破解 Shelter Protocol 的實作 Chelonia，讀出唯一聊天室裡的訊息，內容是一筆比特幣的私鑰。攻擊 Node.js、nginx、Linux，或竄改相依套件與開發者電腦都不算數；但若挑選的第三方函式庫本身有錯，他們會負責。",
+ "dive_html": "公開資料庫是對端對端加密的好壓力測試：伺服器被攻破時，使用者資料是否仍安全。但沒人領獎不等於安全，金額不高、參與人數不明，可能只是沒有吸引到足夠的研究者。正式的第三方審查仍是更可靠的證據。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Shelter Protocol 與首個實作 Chelonia、Group Income；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "無需處置；屬公開懸賞"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "No human or AI has collected our security bounty yet",
+   "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+   "time": "2026-12-24T02:20:05+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "63 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51026753",
+   "family": "blog.okturtles.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 63,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

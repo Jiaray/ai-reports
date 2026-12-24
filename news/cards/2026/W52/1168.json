@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1168",
+ "title": "Claude 專案之間可以互傳訊息，首次傳送須經同意",
+ "line": "Pro、Max、Ultra 方案開放測試，可在專案設定關閉",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude 專案",
+   "多代理協作"
+  ]
+ },
+ "summary_html": "Anthropic 更新說明指出，使用多個 Claude 專案的人，現在可以讓一個專案傳訊息給自己的其他專案。第一次傳送時系統會詢問，可選擇只允許一次或永遠允許；也能在專案設定中關閉。功能在 Claude App 的 Pro、Max 與 Ultra 方案以測試版提供，測試期間可能調整。",
+ "dive_html": "專案原本各自隔離上下文，互傳訊息讓分工更方便，也打開了資料跨專案流動的口子。若某個專案會讀外部文件，不宜對它選「永遠允許」，以免不可信的內容影響其他專案。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Claude projects can now message each other",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "",
+   "family": "claude.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

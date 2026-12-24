@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1177",
+ "title": "開發者測「哪個模型最愛說教」，Opus 5.6 超越前代奪冠",
+ "line": "只有 71 場對戰，單獨評分時 700 則回覆無一被判明顯高傲",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T07:53:32+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI",
+   "Google"
+  ],
+  "keyword": [
+   "Claude Opus 5.6",
+   "模型語氣",
+   "Elo"
+  ]
+ },
+ "summary_html": "一名開發者在部落格更新「最高傲模型」Elo 排名，讓評審模型 Jev 1.14 兩兩比較回覆語氣，Claude Opus 5.6 超過原本第一的 Opus 5.5。這次只有 71 場對戰，領先幅度的 95% 信賴區間為 -0.3 到 +66.1 分，勉強接近顯著。依公司彙整，OpenAI 與 Google 的模型多落在「好用且不高傲」，Anthropic 則是「好用但高傲」。作者也自己踩煞車：讓 Jev 逐一替 700 則回覆評分時，沒有一則的輕微高傲分數超過 0.5。文章在 Hacker News 獲 375 分。",
+ "dive_html": "相對排名第一不代表真的高傲，作者的單獨評分就說明了這點。用模型評審語氣也有偏差，他找另一個模型複核，60 次中只有 50 次一致。結果適合當作使用者抱怨語氣的旁證，不適合當選型依據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "time": "2026-12-24T07:53:32+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "375 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51030873",
+   "family": "micjm.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 375,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

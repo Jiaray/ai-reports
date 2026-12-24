@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1190",
+ "title": "MemAP：把代理的經驗寫成程式執行，不只塞進提示詞",
+ "line": "WebArena 成功率用 GPT-4o 達 61.9%、GPT-5 達 68.7%",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "MemAP",
+   "代理記憶",
+   "WebArena"
+  ]
+ },
+ "summary_html": "多數代理把過去的經驗檢索出來放進上下文，要不要採用全看模型怎麼理解。MemAP 改把控制策略寫成可執行的程式：程式會比對目前情境與過往紀錄，計算各動作的預期報酬，並直接排除不該做的動作；紀錄不足時則依新奇程度探索。互動結果只更新程式的狀態，不改程式本身。在 WebArena 上，搭配 GPT-4o 的成功率為 61.9%，高於受測的記憶類方法，換成 GPT-5 則為 68.7%。同樣的經驗，拿來執行比放進上下文重讀更有效；在最大的記憶規模下，檢索命中率是 A-MEM 的兩倍。<a href=\"https://github.com/MemoryAsProgram/MemAP-code\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "經驗若只是建議，模型隨時可能忽略；寫成規則就能真正擋下重複犯的錯，也比較容易稽核。對流程固定的網頁自動化特別適合，但情境變化大時，寫死的程式架構可能成為限制。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "url": "https://huggingface.co/papers/2612.38570",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

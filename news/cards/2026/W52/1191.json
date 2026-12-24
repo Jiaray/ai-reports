@@ -1,0 +1,65 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1191",
+ "title": "Imagining：只用文字訓練，讓模型學會即時影音互動",
+ "line": "3.6 萬段純文字對話微調 Qwen3-Omni，六項基準贏五項",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Imagining",
+   "Qwen3-Omni",
+   "串流互動"
+  ]
+ },
+ "summary_html": "串流互動模型要一段一段接收影音，隨時決定該回答還是保持安靜，但這類標註精確的影音資料很難取得。Imagining 只用文字訓練：把連續的文字描述當成影音片段，要求模型想像自己正在看，每段配上回覆或「沉默」標記。推論時拿掉這個指示，真實影音交給原本的編碼器處理。作者用 3.6 萬段純文字對話微調 Qwen3-Omni 的語言部分，把一問一答的模型變成串流互動模型，在六項基準中有五項勝過四個開源對手。",
+ "dive_html": "「何時開口」本質上是語言層面的判斷，所以可以用便宜的文字資料學，這是關鍵洞見。做法能大幅降低語音助理與直播陪伴這類應用的資料成本；需要精準時間點的場景，例如運動賽事提示，文字描述可能不夠細。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+   "url": "https://huggingface.co/papers/2612.38500",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1152",
+ "title": "Android 惡意程式結合 AI，用 Gemini 判斷怎麼操控手機",
+ "line": "Zscaler 稱攔截總量降 26.1%，金融詐騙類卻暴增 176.5%",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T14:00:09+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "Zscaler",
+   "ESET",
+   "Google"
+  ],
+  "keyword": [
+   "PromptSpy",
+   "BTMOB",
+   "Gangsta RAT",
+   "Android"
+  ]
+ },
+ "summary_html": "Zscaler 的 2026 年行動威脅報告指出，AI 不再只用來寫惡意程式，也開始參與散布與操控。PromptSpy 會濫用 Android 無障礙服務讀取畫面，交給 Gemini 判斷下一步，讓惡意 App 不容易被關閉。以租用方式販售的 BTMOB 樣本會查詢可用的 AI 模型，提到 DeepSeek、Grok、Kimi 與 GLM，研究人員認為還在試驗。在拉丁美洲冒充銀行 App 的 Gangsta RAT，程式碼有 AI 輔助撰寫的痕跡。研究人員也發現數百個用 AI 產生的散布網頁，部分藏有指令，想影響讀取網頁的 AI 工具。2025 年 9 月至 2026 年 8 月，攔截量年減 26.1%，與金融詐騙相關的活動則增加 176.5%。",
+ "dive_html": "讓模型看畫面決定操作，惡意程式就不必替每款手機寫死步驟，傳統特徵比對會更難抓。無障礙權限是這類攻擊的共同入口，企業管理公司手機時，應優先限制它。這是資安廠商的統計，反映的是自家客戶的流量。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Android 使用者；Zscaler 一年攔截近 2,200 萬次惡意程式連線。利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修補方式；避免安裝來路不明的 App，並檢查無障礙服務權限"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "time": "2026-12-24T14:00:09+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

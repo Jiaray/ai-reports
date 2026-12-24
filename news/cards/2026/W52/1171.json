@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1171",
+ "title": "HN 討論 DeepSeek harness：重度用戶稱少拒答、搜尋編輯準",
+ "line": "有人用了三個月後取代 OpenCode、Hermes，也有人質疑不必押注單一工具",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-23T19:29:39+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hacker News",
+   "DeepSeek"
+  ],
+  "keyword": [
+   "DeepSeek harness",
+   "AI 編碼代理"
+  ]
+ },
+ "summary_html": "Hacker News 用戶發問，DeepSeek harness 發布時很受矚目，之後卻少有人談，想知道長期使用者的經驗，貼文獲 206 分、123 則留言。用戶 v3ss0n 說，自己從 0.1 版起每天使用，是目前用過最好的：讀寫、編輯與搜尋檔案的工具準確，不會無謂拒答，也能和背景執行的長時間程序溝通；他大多搭配 GLM 5.3，並用 Incus 容器隔離。另一位用戶 sgwrangler 則問，各家工具遲早會趨同，何必在單一 harness 投入這麼多時間。",
+ "dive_html": "這些是個人經驗，不是受控測試，但提到的優點很具體：搜尋與編輯工具的準確度，往往比換模型更影響編碼代理的結果。開放完整系統權限時搭配容器隔離，是值得照做的部分。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "time": "2026-12-23T19:29:39+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "206 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51021542",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 206,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

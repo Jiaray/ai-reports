@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1192",
+ "title": "JevBot：機器人代理不寫推理文字，每回合只要 0.33 秒",
+ "line": "每次回答八個選擇題決定手臂位置，實機 120 次成功 100 次",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "JevBot",
+   "機器人代理",
+   "強化學習",
+   "RLBench"
+  ]
+ },
+ "summary_html": "目前的機器人代理每動一步常先推理數千個 token，在資料中心級 GPU 上也要好幾秒。JevBot 改用不產生文字的決策模型：每回合一次前向計算，回答八個關於手臂下一個關鍵位置的選擇題，再由動作規劃器執行。訓練先用示範資料做監督式學習，再讓模型在模擬環境裡以成功或失敗的獎勵自我改進。在 RLBench-18 上成功率為 59.1%，單張 A800 每回合 0.331 秒；真實機器人 120 次試驗成功 100 次，訓練時沒有用到任何實機資料。",
+ "dive_html": "把開放式推理換成固定選項，犧牲彈性換取速度，適合動作模式有限的抓取與擺放。RLBench 成績不到六成，顯示複雜任務仍需要推理；較合理的用法是由大模型規劃、這類小模型執行。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.38446",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

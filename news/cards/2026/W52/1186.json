@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1186",
+ "title": "OneFlow：機器人動作生成只算一次，最快提速 30 倍",
+ "line": "把多步去噪攤到連續的重新規劃步驟，GR00T N1.7 延遲降到 9.77 毫秒",
+ "born_at": "2026-12-24T14:47:43+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-24T14:47:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "OneFlow",
+   "流匹配",
+   "機器人",
+   "GR00T"
+  ]
+ },
+ "summary_html": "流匹配類的機器人策略動作品質高，但要反覆去噪，拖慢了反應。OneFlow 不減少計算，而是把去噪攤到連續的重新規劃步驟：它維持一條動作片段的滾動管線，每段處於不同的雜訊程度，每次前向計算就同時推進所有片段，並完成最前面一段供執行；過程中再依最新觀察修正其他片段。它可套用在任何預訓練的流匹配策略。在 RoboTwin、SimplerEnv 與 RoboMimic 測試中，成功率持平或超過多步方法。搭配專用執行引擎後，端到端最快提速 30 倍，GR00T N1.7 延遲降到 9.77 毫秒，Fast-WAM 降到 16.62 毫秒。",
+ "dive_html": "做法像 CPU 管線：單一片段仍走完全部步驟，但每一拍都有成品輸出。好處是不必重新訓練，既有模型可直接受惠。若環境突然改變，管線中較早規劃的片段可能過時，實機上的修正效果是接下來要看的重點。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "url": "https://huggingface.co/papers/2612.37079",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-24T14:47:43+08:00",
+   "heat_raw": "+12",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
