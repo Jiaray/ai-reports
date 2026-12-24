@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1045",
+ "title": "替 AI 代理選沙盒：Firecracker 與 gVisor 怎麼挑",
+ "line": "要在裡面跑 Docker 選前者，要 GPU 或 Kubernetes 選後者",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": "2026-12-24T03:56:25+08:00",
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "E2B"
+  ],
+  "keyword": [
+   "Firecracker",
+   "gVisor",
+   "沙盒",
+   "microVM",
+   "KVM"
+  ]
+ },
+ "summary_html": "沙盒服務商 E2B 撰文比較兩種隔離 AI 代理程式碼的技術。Firecracker 以 Rust 寫成，利用 Linux KVM 讓每個沙盒跑獨立核心；gVisor 則用 Go 寫的使用者空間核心，代替主機回應系統呼叫。文章建議，代理若要在沙盒裡執行 Docker、Docker Compose 或系統服務，工具又會隨任務改變，或需要 ext4 等 gVisor 沒有實作的核心功能，選 Firecracker。若平台是 Kubernetes、主機是沒有 KVM 的雲端虛擬機，或正式環境需要 Nvidia GPU，則選 gVisor；Firecracker 的 GPU 直通仍是開發預覽，也不能搭配快照。E2B 自己採用 Firecracker，每個沙盒一台 microVM，可暫停後保留記憶體再恢復。",
+ "dive_html": "判斷順序很實用：先看代理會不會改動環境，再看基礎設施有沒有 KVM，最後看 GPU。作者自家賣的就是 Firecracker 服務，結論難免偏向，文中的 gVisor 限制最好自己跑一遍常用工具驗證。真正常被忽略的是網路出口與金鑰權限，換哪種核心隔離都解決不了。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "time": "2026-12-24T03:56:25+08:00",
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "105 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51028083",
+   "family": "e2b.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 105,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

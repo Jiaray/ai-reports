@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1080",
+ "title": "apache/kafka：分散式事件串流平台",
+ "line": "用於資料管線、即時分析與系統整合，數千家公司採用",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache 軟體基金會"
+  ],
+  "keyword": [
+   "Kafka",
+   "事件串流",
+   "Java",
+   "資料管線"
+  ]
+ },
+ "summary_html": "Apache Kafka 是開源的分散式事件串流平台，README 稱有數千家公司用它建立高效能資料管線、串流分析、資料整合與關鍵應用。開發環境以 Java 17 與 25 建置及測試；用戶端與串流模組維持 Java 11 相容，其餘模組最低 Java 17，Scala 只支援 2.13。README 主要是給貢獻者的指引，詳細列出如何建置、執行單元與整合測試、重複測試單一案例，以及處理不穩定的測試。",
+ "dive_html": "README 有整段在處理「不穩定測試」，包括重試與重複執行，反映分散式系統最難的是重現問題，做法值得借鏡。是否採用則看規模：只需要簡單佇列的服務，維運 Kafka 叢集往往過重；要保留並重播大量事件時才顯出優勢。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "apache/kafka - Apache Kafka - A distributed event streaming platform",
+   "url": "https://github.com/apache/kafka",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+17 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

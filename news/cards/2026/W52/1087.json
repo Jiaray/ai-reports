@@ -1,0 +1,66 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1087",
+ "title": "solidjs/solid：不用虛擬 DOM 的細粒度 UI 函式庫",
+ "line": "元件只執行一次，狀態改變時只更新對應的 DOM",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "SolidJS",
+   "Signals",
+   "前端框架",
+   "JSX"
+  ]
+ },
+ "summary_html": "Solid 是宣告式的 JavaScript UI 函式庫，不使用虛擬 DOM，而是在編譯時把 JSX 轉成真實 DOM 操作。元件函式只在掛載時執行一次，之後只有用到變動狀態的那一段會更新。README 列出的功能包括 `createSignal`、`createMemo` 等反應式元件、自動追蹤相依、以微任務批次更新，任何運算都可回傳 Promise 並以 `&lt;Loading&gt;` 處理等待，也有樂觀更新、串流式伺服器渲染與自訂渲染器。範本名稱與套件已轉到 `@solidjs/web`，屬於 v2 的寫法。",
+ "dive_html": "寫法像 React，心智模型卻不同：元件不會重跑，直接解構屬性就可能失去反應性，這是轉換者最常踩到的坑。適合更新頻繁的編輯器、儀表板或遊戲介面。v2 改成微任務批次更新，依賴同步讀值的舊程式升級時要特別檢查。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "solidjs/solid - A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "url": "https://github.com/solidjs/solid",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+1 star today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1079",
+ "title": "keycloak/keycloak：開源的身分與存取管理伺服器",
+ "line": "幫應用加上登入、授權與使用者整合，不必自己存帳密",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "雲原生運算基金會"
+  ],
+  "keyword": [
+   "Keycloak",
+   "單一登入",
+   "身分管理",
+   "IAM"
+  ]
+ },
+ "summary_html": "Keycloak 是用 Java 開發的身分與存取管理系統，讓應用程式不用自行儲存或驗證使用者，就能加入登入功能。README 列出的能力包括使用者聯合、強式驗證、使用者管理與細緻授權。它可直接下載執行，也有 Docker 映像檔，採 Apache 2.0 授權，專案遵循雲原生運算基金會（CNCF）的行為準則。相關專案另提供用戶端函式庫、快速入門範例與 Node.js 介接。",
+ "dive_html": "自架身分系統能省下按人頭計費的訂閱，但也把最關鍵的入口攬在自己身上。Keycloak 本月才傳出 CVE-2026-127227 重大驗證繞過漏洞，已在使用的團隊應先確認版本，管理介面不要對公網開放。README 的 `start-dev` 只適合測試，不能拿來上正式環境。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "keycloak/keycloak - Open Source Identity and Access Management For Modern Applications and Services",
+   "url": "https://github.com/keycloak/keycloak",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+23 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

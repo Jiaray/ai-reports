@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1076",
+ "title": "pydantic/pydantic：用 Python 型別提示做資料驗證",
+ "line": "V2 全面重寫、效能提升，仍內附 V1 方便逐步升級",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pydantic"
+  ],
+  "keyword": [
+   "Pydantic",
+   "Python",
+   "資料驗證",
+   "Logfire"
+  ]
+ },
+ "summary_html": "Pydantic 讓開發者用標準的 Python 型別提示描述資料格式，再自動驗證與轉換。README 的例子中，字串 `&#x27;123&#x27;` 會轉成整數，時間字串轉成日期物件，混合型別的清單也會統一為整數。V2 是從頭重寫的版本，新增許多功能並改善效能，但有部分不相容變更。它同時內附最新的 V1，可用 `from pydantic import v1` 逐步遷移。團隊也推出 Logfire，用來觀測與評估 AI 應用和代理。",
+ "dive_html": "它的實用性在邊界：API 輸入、設定檔與語言模型回傳的 JSON 都是不可信資料，用同一套型別就能驗證並產生清楚的錯誤。要留意預設會自動轉型，金額、編號這類欄位若不希望字串被默默轉成數字，應開啟嚴格模式。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "pydantic/pydantic - Data validation using Python type hints",
+   "url": "https://github.com/pydantic/pydantic",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+34 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

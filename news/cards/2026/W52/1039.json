@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1039",
+ "title": "Lobsters 站長抱怨：AI 弱點通報公司先給一則、其餘入會才給",
+ "line": "自動掃描稱找到 55 項問題，他呼籲直接寄信講清楚",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": "2026-12-23T22:38:59+08:00",
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Lobsters"
+  ],
+  "person": [
+   "pushcx"
+  ],
+  "keyword": [
+   "漏洞通報",
+   "AI 掃描",
+   "SECURITY.txt",
+   "開源維護"
+  ]
+ },
+ "summary_html": "技術社群網站 Lobsters 的維護者 pushcx 12 月 23 日發文，請大家直接用電子郵件通報資安問題。他說，和其他開源維護者一樣，今年收到的通報大增；他認真看待通報，也願意依對方偏好致謝，但不希望收到這種信。他公開了一封自動產生的信件：名為 KVC 的漏洞協調服務宣稱，自動程式碼稽核工具在 Lobsters 找到 55 項已驗證問題，包括 2 項高風險、38 項中風險、14 項低風險，信中只完整公開一項，其餘要加入該服務才能看。信件稱協調免費，並附有公開時程。pushcx 說，因為 Lobsters 是非商業的興趣專案，他才能公開談這件事，並承擔被列入黑名單或漏洞遭公開的風險。貼文獲 127 分。",
+ "dive_html": "掃描成本趨近零之後，稀缺的是維護者的時間，把漏洞細節當成入會誘因等於把負擔轉嫁給他們。維護開源專案的團隊可在 SECURITY.txt 寫清楚接受的格式與必要證據，不符合的直接退回。這只是單方公開的信件，那 55 項是否成立還不清楚，被要求入會不等於可以忽略其中的高風險項目。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Please just email me security reports",
+   "url": "https://lobste.rs/s/u6lrzv",
+   "time": "2026-12-23T22:38:59+08:00",
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "127 points",
+   "family": "Lobsters",
+   "kind": "community",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

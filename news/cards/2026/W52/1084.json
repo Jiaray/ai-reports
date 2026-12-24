@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1084",
+ "title": "dmlc/xgboost：可擴充的梯度提升決策樹函式庫",
+ "line": "同一套程式碼可在單機與 Spark、Dask 等分散環境執行",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "華盛頓大學"
+  ],
+  "person": [
+   "陳天奇",
+   "Carlos Guestrin"
+  ],
+  "keyword": [
+   "XGBoost",
+   "梯度提升",
+   "機器學習"
+  ]
+ },
+ "summary_html": "XGBoost 是最佳化的分散式梯度提升函式庫，主打效率、彈性與可攜性，以平行建樹解決各種資料科學問題，支援 Python、R、Java、Scala 與 C++ 等語言。README 稱同一套程式碼可在 Kubernetes、Hadoop、Dask、Spark 等環境執行，能處理超過數十億筆資料。專案源自華盛頓大學的研究，原始論文由陳天奇與 Carlos Guestrin 在 2016 年 KDD 會議發表，採 Apache 2.0 授權，由社群與贊助者維持測試環境。",
+ "dive_html": "在表格資料上，樹模型仍常是又快又穩的基準，流失預測、異常偵測這類問題未必需要語言模型。它推論成本低，特徵重要性也較容易說明。資料有明顯時間順序時，切分訓練與測試要小心，否則成效會被高估。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "dmlc/xgboost - Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "url": "https://github.com/dmlc/xgboost",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+5 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

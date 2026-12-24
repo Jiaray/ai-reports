@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1085",
+ "title": "eslint/eslint：可插拔的 JavaScript 程式碼檢查工具",
+ "line": "每條規則都是外掛，需 Node.js 20.19 以上",
+ "born_at": "2026-12-24T08:59:19+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenJS 基金會"
+  ],
+  "keyword": [
+   "ESLint",
+   "JavaScript",
+   "靜態分析",
+   "Node.js"
+  ]
+ },
+ "summary_html": "ESLint 用來找出並回報 JavaScript 程式碼中的問題。它以 Espree 解析程式碼，透過抽象語法樹判斷模式，每條規則都是外掛，可在執行時加入。規則可設為關閉、警告或錯誤，只有錯誤會影響結束代碼。使用須有 Node.js 20.19、22.13 或 24 以上版本；若使用型別定義，TypeScript 要 5.3 以上。團隊持續支援目前版本，並對前一版提供六個月有限支援，只修重大錯誤、安全與相容問題；更舊的版本由合作夥伴提供商業支援。",
+ "dive_html": "前一版只有六個月有限支援，團隊若把升級排在年度大改版，很容易落到無人修補的版本。實務上把新規則先設成警告、清完再升為錯誤，比一次全開更能推動。格式排版交給專門工具，ESLint 專注抓錯，建置時間也會較短。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "eslint/eslint - Find and fix problems in your JavaScript code.",
+   "url": "https://github.com/eslint/eslint",
+   "time": null,
+   "added_at": "2026-12-24T08:59:19+08:00",
+   "heat_raw": "+4 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
