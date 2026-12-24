@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1203",
+ "title": "微信小遊戲移植抖音自查：沒接側邊欄復訪會被預檢擋下",
+ "line": "開發者整理 API 替換、營運審核與包體限制，並附付費工具",
+ "born_at": "2026-12-24T14:52:33+08:00",
+ "first_reported_at": "2026-12-24T12:10:25+08:00",
+ "updated_at": "2026-12-24T14:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲",
+   "網路平台"
+  ],
+  "org": [
+   "抖音",
+   "微信",
+   "Cocos"
+  ],
+  "keyword": [
+   "tt.navigateToScene",
+   "側邊欄復訪",
+   "上傳預檢",
+   "小遊戲移植"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 kongdeqianpian 整理微信小遊戲移植到抖音最常被退件的原因。首先是必須接入側邊欄復訪，沒有呼叫 `tt.navigateToScene` 會直接被上傳預檢擋下，入口還要用 `checkScene` 判斷，不支援時隱藏。其次要清掉殘留的 `wx.*` 呼叫，已廢棄的 `getUserInfo` 改用 `tt.getUserProfile`。營運審核常退的項目包括分享給獎勵、關注後才能繼續、激勵影片沒處理 `onError` 與 `isEnded`、內購沒接客服、使用者輸入沒過濾敏感詞。包體為主包 4MB、總包 20MB，以後台為準。作者說明他把清單做成付費檢查工具，售價 5.99 美元。",
+ "dive_html": "清單多半是平台政策而非技術問題，移植前先對照，能省下反覆送審的時間。規則隨時會改，應以抖音後台與官方文件為準；發文者有商業利益，但列出的項目可以自行查核。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "微信小游戏移植抖音，先过上传预检：侧边栏复访必接 + 一份自查清单",
+   "url": "https://forum.cocos.org/t/topic/178506",
+   "time": "2026-12-24T12:10:25+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "70 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

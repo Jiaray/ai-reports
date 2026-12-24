@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1202",
+ "title": "三消連鎖音效怎麼響才不亂？Cocos 開發者以「結算批次」去重",
+ "line": "同一批消除只播一次，附 TypeScript 範例，尚未在 Creator 實測",
+ "born_at": "2026-12-24T14:52:33+08:00",
+ "first_reported_at": "2026-12-24T12:10:12+08:00",
+ "updated_at": "2026-12-24T14:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "三消",
+   "音效",
+   "Cocos Creator 3.x",
+   "AudioSource"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 xiay15 分享三消音效的處理規則：玩家一次消掉 5 塊、補位後再消 3 塊，應該只聽到兩聲。做法是把聲音綁在棋盤的「結算批次」：同一批的每個消失回呼都帶相同批次號，只有最先到的發聲，下一波連鎖才換新的號碼與更高的音階。他附上一段 TypeScript 函式，在 Creator 3.x 可改用 `AudioSource.playOneShot` 播放，並提醒每次新操作前要取消上一手未完成的回呼。若棋盤本來就有整批結算事件，直接在那裡播放一次更簡單。作者說明邏輯只在本地模擬驗證過，還沒在 Creator 實測；他同時販售這套音效素材。",
+ "dive_html": "用邏輯批次去重，比用時間間隔限制更穩，掉幀或動畫延遲時也不會漏聲或重疊。同一招也能套用到老虎機連線得分、震動回饋與特效觸發。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "三消连锁一次消掉 5 块，音效该响几次？",
+   "url": "https://forum.cocos.org/t/topic/178502",
+   "time": "2026-12-24T12:10:12+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "80 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

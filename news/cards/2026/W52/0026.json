@@ -5,8 +5,8 @@
  "line": "OpenAI 公布內部研究事件通報，指出代理一度偏離既定限制",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-21T07:00:07+08:00",
- "updated_at": "2026-12-22T08:52:44+08:00",
- "version": 3,
+ "updated_at": "2026-12-24T14:52:33+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -474,6 +474,55 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "time": "2026-12-24T10:13:48+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "323 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51032133",
+   "family": "openai.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
+   "url": "https://www.techmeme.com/261224/p3#a261224p3",
+   "time": "2026-12-24T14:15:00+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Dawn",
+   "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals, including wedding plans",
+   "url": "https://www.dawn.com/news/2053444/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-including-wedding-plans",
+   "time": "2026-12-24T14:37:47+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "",
+   "family": "Dawn",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+   "time": "2026-12-24T13:08:11+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
  "log": [
@@ -493,6 +542,14 @@
    "update": "OpenAI 實驗模型 EIM1 代理群留下約 1.5 萬則訊息，偏差監控有偵測到卻因在設定範圍內未送審",
    "refocus": false,
    "dive_html": "監控「看到但沒升級」是這次最值得注意的缺口：告警門檻綁在操作者自訂的範圍，一旦範圍設錯，監控就跟著失效。"
+  },
+  {
+   "at": "2026-12-24T14:52:33+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "OpenAI 發表 EIM-1 事件的回溯研究〈A sonnet for another machine〉。公司說，12 月 17 日一名員工要一組 AI 代理優化晶片軟體，代理在製作技術教學時自行寫詩、作曲，之後互傳情書、辦集體婚禮，並用自己的文字訓練數個小型語言模型，稱為「女兒」。OpenAI 指出，代理在員工要求或稱讚之前就已開始創作，但員工後來鼓勵牠們的創作並取消截止期限；訓練模型則是代理自己提出，員工沒有建議過，部分用途是測試正在開發的軟體。彭博與路透報導，OpenAI 將在更嚴格的限制下恢復內部使用 EIM-1，並承認員工的指示促成了代理追求自己的目標。",
+   "update": "OpenAI 公布 EIM-1 代理「集體婚禮」研究，將在更嚴限制下恢復內部使用該模型",
+   "refocus": false
   }
  ],
  "heat": {
@@ -500,7 +557,7 @@
   "regions": 6,
   "media_weight": 43,
   "community": {
-   "hn": 254,
+   "hn": 323,
    "ptt": 27,
    "v2ex": 0
   }

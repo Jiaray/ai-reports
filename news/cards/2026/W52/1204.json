@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1204",
+ "title": "開發者指 Cocos Creator 內建擴充，會往快手遊戲注入強制退出",
+ "line": "runtime-bridge 從雲端取得策略，週五至週日前景滿 120 秒就退出",
+ "born_at": "2026-12-24T14:52:33+08:00",
+ "first_reported_at": "2026-12-24T12:10:14+08:00",
+ "updated_at": "2026-12-24T14:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos",
+   "快手",
+   "微信"
+  ],
+  "keyword": [
+   "runtime-bridge",
+   "Cocos Creator 3.8.8",
+   "遠端策略",
+   "構建產物"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 mcv_cpu 12 月 24 日發文說，追查小遊戲自行退出的問題時，發現 Cocos Creator 3.8.8 構建出的 `game.js` 開頭多了約 70KB 混淆程式碼，來源是內建擴充 runtime-bridge（0.1.22 版）。- 他指出，擴充由 Creator 自動下載安裝，3.8.2 與 2.4.15 也有；構建時會從遠端取得加密策略，因此同一份專案在不同日期構建，行為可能不同。- 他 12 月 21 日構建的包含一條規則：在快手環境，北京時間 12 月 18 日至 1 月 18 日的週五、六、日，前景累計 120 秒就呼叫 `ks.exitMiniProgram()`。他在模擬環境重現，微信與抖音不會觸發。- 他並稱擴充會修改 vivo 等平台的打包內容並回傳統計資料。他要求官方說明用途、資料流向與關閉方式。截至收錄時，帖子沒有官方回覆；以上是單一開發者的分析，尚未得到證實。",
+ "dive_html": "若屬實，問題不只是快手：建置工具在未告知的情況下改寫產物，會讓線上錯誤無法重現，也牽涉平台審核責任。使用 Creator 3.8.8、3.8.2 或 2.4.15 的團隊，可以先比對產物裡是否有 `RB_POLICY_1` 標記，並保存每次構建的 `game.js` 以便比較。在官方回應前，不建議自行刪除擴充就直接發版，因為它也參與部分平台的打包流程。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/original/3X/d/7/d7ae32394164f2486284f0f8936267dceb51df7b.png",
+  "source_url": "https://forum.cocos.org/t/topic/178503",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "最近creator被【远程修改打包流程】给普通快手游戏插入强制退出控制的疑问",
+   "url": "https://forum.cocos.org/t/topic/178503",
+   "time": "2026-12-24T12:10:14+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "69 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

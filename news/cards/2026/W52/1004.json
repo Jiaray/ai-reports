@@ -4,9 +4,9 @@
  "title": "CISA 將 Movable Type 與 CatDV 四個漏洞列入已遭利用清單",
  "line": "涉及系統指令注入、未驗證存取與 SQL 注入，聯邦機關須優先修補",
  "born_at": "2026-12-24T08:49:01+08:00",
- "first_reported_at": null,
- "updated_at": "2026-12-24T08:49:01+08:00",
- "version": 1,
+ "first_reported_at": "2026-12-24T13:48:28+08:00",
+ "updated_at": "2026-12-24T14:52:33+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -50,7 +50,11 @@
  },
  "summary_html": "美國網路安全暨基礎設施安全局（CISA）12 月 23 日依據實際利用證據，把四個漏洞加入已遭利用清單。兩個在網站內容管理系統 Movable Type：CVE-2026-125615 是作業系統指令注入，CVE-2026-144980 是可觀察差異造成的資訊洩漏。另兩個在影音資產管理系統 Quantum CatDV Server：CVE-2026-156441 是關鍵功能缺少身分驗證，CVE-2026-156442 是 SQL 注入。依約束性指令 BOD 26-04，聯邦民事機關須優先修補放在公網、被利用後可完全控制資產的漏洞，並檢查修補前是否已遭入侵。CISA 也建議其他組織比照辦理。",
  "dive_html": "Movable Type 在日本企業官網仍有不少使用者，與日方合作或接手舊官網的團隊值得盤點。CatDV 的兩個漏洞同時列入，缺驗證加上注入，可能被串在一起使用。重點不只是更新：既然已有實際利用，對外開放的伺服器要一併查異常檔案與帳號。",
- "image": null,
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -73,13 +77,34 @@
    "kind": "official",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "time": "2026-12-24T13:48:28+08:00",
+   "added_at": "2026-12-24T14:52:33+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-24T14:52:33+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Quantum 公告說，CatDV Server 的兩個漏洞是以零時差方式遭利用：一名使用 10.8.0 版的客戶遭入侵，攻擊者建立未授權的管理員帳號，登入後再利用報表功能把檔案寫入伺服器；目前沒有證據顯示資料遭刪除或損毀。CVE-2026-156441 的 CVSS 為 9.1，免驗證就能建立帳號；CVE-2026-156442 為 7.7，需要高權限帳號。Quantum 已在 10.8.1 版修補，並要求客戶在更新前先將伺服器離線。Movable Type 的 CVE-2026-125615（9.3）與 CVE-2026-144980（8.7）也由日本 JVN 證實有攻擊，細節不明。",
+   "update": "Quantum 證實 CatDV Server 兩漏洞遭零時差利用，未更新 10.8.1 前應先離線",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 0,
    "ptt": 0,
