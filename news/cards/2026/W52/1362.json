@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1362",
+ "title": "NTT Docomo 一個月三度 5G 大斷訊，遭日本總務省嚴正警告",
+ "line": "影響 495 萬人次，起因是交換設備軟體錯誤加上施工判斷失誤",
+ "born_at": "2026-12-24T20:58:09+08:00",
+ "first_reported_at": "2026-12-24T20:10:03+08:00",
+ "updated_at": "2026-12-24T20:58:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "意外事故",
+   "政策法規"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "NTT Docomo",
+   "日本總務省",
+   "NEC",
+   "AWS",
+   "KDDI"
+  ],
+  "keyword": [
+   "5G SA",
+   "斷訊",
+   "備援切換",
+   "混合雲"
+  ]
+ },
+ "summary_html": "日本總務省 12 月 24 日對電信業者 NTT Docomo 發出「嚴正警告」的行政指導，因為它在 11 月 5 日、11 日與 16 日連續三次發生 5G 獨立組網斷訊，每次 6 到 14 小時，累計影響 495 萬人次，尖峰時約 170 萬人同時受影響，被認定為違反《電信事業法》的重大事故。Docomo 17 日說明，原因是 NEC 製造的交換設備有兩個軟體錯誤，加上施工時判斷失誤，讓流量過度集中；雖然設有 AWS 混合雲備援，當時卻沒有發揮作用。公司須在 2027 年 1 月底前提交改善情形，之後每三個月回報，並與 KDDI 等同業分享事故原因。它 11 月才因洩漏約 34 萬筆用戶個資受過行政指導。",
+ "dive_html": "最值得工程團隊記取的是備援沒有切換成功：混合雲的架構圖再完整，沒有在尖峰流量下實際演練，就等於沒有備援。第一次事故後兩週內又發生兩次，也顯示根因未查清前就恢復施工的代價。台灣電信業剛推出 5G 獨立組網，這份報告可直接當檢查清單。",
+ "image": {
+  "url": "https://cimg.cnyes.cool/prod/news/6704153/o/a89db3bacc8bd1509f5f31696ed9a663.jpg",
+  "source_url": "https://news.cnyes.com/news/id/6704153",
+  "name": "Anue 鉅亨網"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Anue 鉅亨網",
+   "title": "11月三次大規模5G斷訊 NTT Docomo遭日本總務省「嚴正警告」",
+   "url": "https://news.cnyes.com/news/id/6704153",
+   "time": "2026-12-24T20:10:03+08:00",
+   "added_at": "2026-12-24T20:58:09+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

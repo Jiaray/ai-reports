@@ -5,8 +5,8 @@
  "line": "一級警戒、紅色燈號，放水至石井溪，影響寶山、峨眉與新竹市東區、北區、香山區",
  "born_at": "2026-12-21T12:45:58+08:00",
  "first_reported_at": "2026-12-21T12:08:40+08:00",
- "updated_at": "2026-12-21T12:45:58+08:00",
- "version": 1,
+ "updated_at": "2026-12-24T20:58:09+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -177,9 +177,30 @@
    "kind": "official",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "NCDR / 水利署",
+   "title": "水庫放流",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/WRA/2026/ReservoirDis/WRA_ReservoirWarn_20261224201840_0000.cap",
+   "time": "2026-12-24T20:18:40+08:00",
+   "added_at": "2026-12-24T20:58:09+08:00",
+   "heat_raw": "官方生效中示警",
+   "family": "NCDR",
+   "kind": "official",
+   "region": "台灣",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-24T20:58:09+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "水利署 12 月 24 日晚間 8 時 18 分更新警戒，寶山第二水庫仍在自由溢流，放水至石井溪，維持一級警戒、紅色燈號，有效到當晚 11 時 18 分。影響範圍同樣是新竹縣寶山鄉、峨眉鄉，以及新竹市東區、北區、香山區，沿岸民眾應遠離河床。",
+   "update": "寶山第二水庫 24 日晚間持續溢流，新竹縣市沿岸應遠離河床",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 0,
   "regions": 0,

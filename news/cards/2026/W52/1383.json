@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1383",
+ "title": "anthropics/sandbox-runtime：不靠容器，直接限制程式讀寫與連網",
+ "line": "用作業系統內建機制把 AI 代理與 MCP 伺服器關進沙盒",
+ "born_at": "2026-12-24T20:58:09+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:58:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "srt",
+   "沙盒",
+   "MCP",
+   "bubblewrap",
+   "Claude Code"
+  ]
+ },
+ "summary_html": "Sandbox Runtime（指令名稱 srt）是 Anthropic 開源的輕量沙盒工具，不需要容器就能限制任意程式的檔案與網路存取。它在 macOS 使用 sandbox-exec，在 Linux 使用 bubblewrap，網路則透過代理伺服器過濾。預設只給最低權限，再由使用者逐項開放網域、可讀寫的目錄與 Unix socket；macOS 上還能監看違規紀錄。以 npm 安裝後，在原本的指令前加上 srt 即可執行，README 示範用它包住 MCP 檔案伺服器，擋下寫入敏感資料夾。它可當命令列工具或函式庫使用，原本是為 Claude Code 開發，目前屬研究預覽，API 與設定格式可能改變。",
+ "dive_html": "最實用的場景是第三方 MCP 伺服器：很多人直接用 npx 執行，等於把整個家目錄交出去，加一層 srt 成本很低。相較容器，它啟動快、不必做映像檔，但隔離仍依賴同一個核心，擋不住核心漏洞；README 沒提到原生 Windows 支援，使用 Windows 的團隊要另找方案。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/8a146216bd1b45cfce7d8d5d88847dda52c599bb1ead6a937b631456679ad82f/anthropics/sandbox-runtime",
+  "source_url": "https://github.com/anthropics/sandbox-runtime",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "anthropics/sandbox-runtime - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "time": null,
+   "added_at": "2026-12-24T20:58:09+08:00",
+   "heat_raw": "+429 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

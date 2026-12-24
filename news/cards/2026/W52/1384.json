@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1384",
+ "title": "pydantic/monty：以 Rust 寫成、專跑 AI 產生程式碼的 Python 沙盒",
+ "line": "啟動不到 1 毫秒，預設碰不到檔案、環境變數與網路",
+ "born_at": "2026-12-24T20:58:09+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T20:58:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pydantic"
+  ],
+  "keyword": [
+   "Monty",
+   "Python 沙盒",
+   "Rust",
+   "AI 代理",
+   "Logfire"
+  ]
+ },
+ "summary_html": "Monty 是 Pydantic 團隊用 Rust 寫的 Python 沙盒，用來執行語言模型產生的程式碼，省去容器的延遲與成本。開源版採 MIT 授權，可從 Python、JavaScript 或 Rust 安裝使用；另有託管在 Pydantic Logfire 的 Agent Sandboxes。官方稱，從執行中的程序池取得新沙盒不到 1 毫秒，託管版約 20 毫秒，一般沙盒服務則約 1,500 毫秒。沙盒裡沒有檔案系統、環境變數與網路，只能使用主程式明確傳入的函式與掛載點。例如讓模型寫的程式呼叫查詢函式，實際查詢在主程式執行，沙盒只看得到回傳值。它也支援資源限制與快照，並是 Pydantic AI 程式碼模式的執行引擎。",
+ "dive_html": "做法是重寫一個受限的直譯器，而不是把完整 Python 關起來，所以快又安全，代價是只支援部分語法與功能，依賴 NumPy 等套件的程式未必能跑。適合「讓模型用幾行程式串接工具」的情境；要跑完整專案仍需要容器。延遲數字為官方自測。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/b744a94e5fb9da6328d439ff269fb2d8d4962686a3a0ee05a4d5b9f66ff9af27/pydantic/monty",
+  "source_url": "https://github.com/pydantic/monty",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "pydantic/monty - A secure Python sandbox, written in Rust, for code written by AI.",
+   "url": "https://github.com/pydantic/monty",
+   "time": null,
+   "added_at": "2026-12-24T20:58:09+08:00",
+   "heat_raw": "+124 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
