@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1015",
+ "title": "ruvnet/RuView：用 WiFi 訊號偵測人員、呼吸與心率",
+ "line": "以低價 ESP32 感測器讀取無線訊號變化，不必裝鏡頭或穿戴裝置",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "keyword": [
+   "RuView",
+   "WiFi 感測",
+   "CSI",
+   "ESP32",
+   "Home Assistant",
+   "Matter"
+  ]
+ },
+ "summary_html": "RuView 是以 Rust 撰寫的 WiFi 感測平台。人走動、呼吸或靜坐都會擾動無線電波，它用低價 ESP32 感測器擷取通道狀態資訊（CSI），推算室內有沒有人、在做什麼。README 列出的功能包括隔牆偵測與計數、呼吸與心率、步行與跌倒等動作、睡眠分期，以及估計 17 個身體關鍵點的姿勢，全程不用攝影機。它可接 Home Assistant、Apple Home、Google Home 與 Alexa，每個節點提供 21 個實體，其中 10 個是推論出的狀態，例如有人睡著、疑似求助、離床。README 也註明，結合雷達、UWB 的統一模型，其準確度目前仍來自合成資料，尚待真實資料驗證。",
+ "dive_html": "吸引人的是把長照、居家自動化需要的「有沒有人、有沒有跌倒」做到不必裝鏡頭，硬體成本也低。但隔牆感測同樣能在對方不知情時使用，隱私問題只是換了形式。醫療用途更要保守：README 沒有給出心率或跌倒偵測的實測誤差，適合拿來實驗，不適合當警報依據。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "ruvnet/RuView - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "url": "https://github.com/ruvnet/RuView",
+   "time": null,
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "+649 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

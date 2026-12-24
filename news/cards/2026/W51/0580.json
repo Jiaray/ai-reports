@@ -5,8 +5,8 @@
  "line": "惡意工作流程觸及 Linux 套件簽署金鑰，Redis 稱尚未發現套件或映像檔遭竄改並已更換簽署金鑰",
  "born_at": "2026-12-17T08:49:36+08:00",
  "first_reported_at": "2026-12-16T20:54:08+08:00",
- "updated_at": "2026-12-17T08:49:36+08:00",
- "version": 1,
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -132,9 +132,30 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "time": "2026-12-23T20:09:21+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-24T08:49:01+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Redis 12 月 22 日說，上週外洩的憑證已被用來取得未授權存取；該公司已限制查到的存取，仍持續看到有人嘗試使用這些憑證，沒有發現新的受影響客戶。被打開的是哪些系統、何時開始、誰做的都沒有公布。12 月 21 日，Redis 也偵測並擋下針對 Redis Cloud 登入的自動猜密碼行為，目前沒有證據顯示客戶帳戶因此遭存取，也未把它與原入侵者連在一起。遭取走的 8.4 MB 備份來自 26 個透過第三方服務購買的入門級資料庫，所有者都已接獲聯繫；正式環境資料庫未受影響，也沒有發現已發布的軟體遭竄改。",
+   "update": "Redis 證實外洩憑證已遭用於未授權存取，仍有人持續嘗試登入",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 4,
   "regions": 3,

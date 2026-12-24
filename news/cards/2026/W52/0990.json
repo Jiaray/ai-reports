@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0990",
+ "title": "駭客用 AI 代理入侵五個遊戲與軟體下載站，安裝檔遭掉包",
+ "line": "Vimm's Lair、Ziperto 等站的下載連結被換成遠端控制惡意程式",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T23:29:06+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件",
+   "調查揭露"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Censys"
+  ],
+  "keyword": [
+   "PentestCode",
+   "AI 代理攻擊",
+   "下載站投毒",
+   "Windows 惡意程式"
+  ]
+ },
+ "summary_html": "資安公司 Censys 揭露，一名以俄文下指令的操作者，用 AI 滲透測試工具 PentestCode 入侵五個遊戲與軟體下載網站，把正常下載換成可遠端控制電腦的 Windows 惡意程式。行動曝光是因為攻擊者自己的伺服器沒設防，超過 3,060 個檔案可公開存取，包括 AI 代理的活動紀錄、任務紀錄、攻擊腳本與惡意程式。紀錄顯示 Ziperto 有 18,792 篇文章被改、Windows10Download 有 13,442 筆軟體頁更新，Vimm&#x27;s Lair 全部 129,444 個遊戲頁都被加入腳本。整體行動鎖定 36 個網域，操作者還從 Android 模擬器 MemuPlay 與 SoftDeluxe 的員工應用程式複製帳號資料。PentestCode 是多代理框架，可追蹤滲透進度，並支援 20 多種語言模型。",
+ "dive_html": "一個人靠代理就能同時改動十幾萬個頁面，這是規模上的轉折：小型下載站過去不值得花力氣，現在變成散布惡意程式的便宜管道。遊戲團隊的測試機常裝模擬器、舊版工具與第三方安裝檔，正好落在目標族群，應集中由內部提供核對過的安裝檔。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Vimm&#x27;s Lair、MyRealGames、Ziperto、Windows10Download、ETS2World；整體行動鎖定 36 個網域，另有 MemuPlay 帳號資料遭複製"
+  },
+  {
+   "name": "處置",
+   "html": "近期從上述網站下載並執行過安裝檔的電腦應隔離檢查；改從官方來源下載並核對簽章"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "time": "2026-12-23T23:29:06+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1016",
+ "title": "vllm-project/vllm：高吞吐量的語言模型推論與服務引擎",
+ "line": "支援兩百多種模型架構與多家晶片，貢獻者超過兩千人",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "加州大學柏克萊分校"
+  ],
+  "keyword": [
+   "vLLM",
+   "PagedAttention",
+   "推論引擎",
+   "連續批次處理"
+  ]
+ },
+ "summary_html": "vLLM 是語言模型的推論與服務函式庫，源自加州大學柏克萊分校 Sky Computing Lab，目前有超過 2,000 名貢獻者。它以 PagedAttention 管理注意力的鍵值記憶體，並採連續批次處理、前綴快取、推測解碼，以及把預填、解碼分開部署等做法提高吞吐量。README 指出它支援兩百多種 Hugging Face 模型架構，涵蓋一般語言模型、混合專家、多模態與嵌入模型；硬體支援 Nvidia、AMD、Intel GPU 與多種 CPU，並可透過外掛使用 Google TPU、華為昇騰、Apple Silicon 等。伺服器相容 OpenAI 與 Anthropic 的 API 格式，也能輸出結構化內容與工具呼叫。",
+ "dive_html": "它的影響力在於成了新模型的共同落點：開放權重模型發布時，能不能當天在 vLLM 跑，往往決定企業採用速度。對自架服務的團隊，相容兩種主流 API 也降低了換供應商的成本。它為多人併發的伺服器設計，單人筆電使用通常有更輕量的選擇。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "vllm-project/vllm - A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "url": "https://github.com/vllm-project/vllm",
+   "time": null,
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "+55 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

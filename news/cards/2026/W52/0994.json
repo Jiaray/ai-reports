@@ -1,0 +1,89 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0994",
+ "title": "MoneyGram 就 2024 年網攻與紐約州和解，支付 500 萬美元",
+ "line": "駭客冒充員工騙過客服重設憑證，監管機關指其多重驗證形同虛設",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-24T05:25:00+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "企業經營"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "犯罪執法",
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "MoneyGram",
+   "紐約州金融服務署"
+  ],
+  "person": [
+   "Kaitlin Asrow"
+  ],
+  "keyword": [
+   "社交工程",
+   "多重驗證",
+   "IT 客服"
+  ]
+ },
+ "summary_html": "匯款業者 MoneyGram 同意支付 500 萬美元，與紐約州就 2024 年的網路攻擊和解。州金融服務署認定，該公司在遭攻擊前已違反多項網路安全規定，包括缺少多重驗證重設程序、風險評估政策不足，也沒有落實自訂的第三方供應商政策，而管理 IT 客服的正是外部廠商。15 頁的和解令指出，駭客冒充員工，說服 IT 客服替多個員工帳號重設憑證；客服忽略了重設時應核對的多項條件，使多重驗證失去作用。MoneyGram 每年在兩百多個國家與地區處理超過 2,000 億美元交易，當時的中斷讓全球客戶無法匯款。公司表示樂見案件解決，並已完成補救。",
+ "dive_html": "裁罰重點不在技術漏洞，而是「誰可以打一通電話就重設驗證」。委外客服尤其危險，因為他們不認識員工，又被要求快速結案。這套理由可直接當內部稽核題目：重設多重驗證時是否要回撥登記號碼、是否需要主管確認、有沒有留下紀錄。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "全球逾 5,000 萬客戶當時受匯款中斷影響"
+  },
+  {
+   "name": "處置",
+   "html": "公司稱已完成補救；企業應檢視客服重設多重驗證的身分查核程序"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "time": "2026-12-24T05:25:00+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

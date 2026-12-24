@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0989",
+ "title": "Grafana 修補重大漏洞，只有檢視權限也可能執行程式碼",
+ "line": "CVSS 9.2，13.1.0 預設啟用的 SQL Expressions 功能受影響",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T23:43:25+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "Grafana SQL Expressions 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Grafana Labs",
+   "OpenAI",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "CVE-2026-142621",
+   "Grafana",
+   "SQL Expressions"
+  ]
+ },
+ "summary_html": "Grafana Labs 12 月 22 日公告修補監控儀表板 Grafana 的重大漏洞 CVE-2026-142621。這是 SQL Expressions 功能的競爭條件問題，該功能會在 Grafana 伺服器上，對資料來源的查詢結果再跑一次 SQL；特製的運算式可能破壞伺服器記憶體，造成當機，原廠並稱「可能」以 Grafana 程序的身分執行任意程式碼。任何具「檢視者」角色的使用者都能觸及；若站台允許匿名者以檢視者身分瀏覽，沒有帳號的人也可以。單純分享出去的外部儀表板連結則不在此列。13.1.0 預設開啟這項功能，較早版本只有手動開啟才受影響。六條版本線已有修補，漏洞由 OpenAI 通報。公告沒有附上可執行程式碼的實證，美國 CISA 22 日的紀錄是尚無已知利用，且判定不易自動化。",
+ "dive_html": "監控平台通常連著多個資料庫的憑證，因此伺服器被拿下的後果遠大於儀表板本身。先檢查兩件事：版本是不是 13.1.0，有沒有開匿名瀏覽；兩者都符合又放在公網的最該先處理。關閉功能開關幾乎沒有代價，可在排定升級前先做。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Grafana 13.1.0（預設啟用）及曾開啟 `sqlExpressions` 的較舊版本；CVE-2026-142621，CVSS 9.2；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "更新到六條版本線各自的修補版；12.1 至 12.3 已停止支援、不會有修補，須升級；無法更新時關閉 `sqlExpressions`"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "time": "2026-12-23T23:43:25+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

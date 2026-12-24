@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0987",
+ "title": "假文件鎖定東南亞中小企業，WA Sync 木馬接管 WhatsApp",
+ "line": "竊取網頁版登入狀態後冒名發假帳單，不需密碼或掃描 QR 碼",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-24T00:50:51+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "Acronis",
+   "WhatsApp"
+  ],
+  "person": [
+   "Oleg Ishanov"
+  ],
+  "keyword": [
+   "WA Sync",
+   "WA Extractor",
+   "竊密程式",
+   "遠端管理軟體"
+  ]
+ },
+ "summary_html": "資安公司 Acronis 揭露一波大規模盜取 WhatsApp 帳號的行動，對象是亞太、特別是東南亞的中小企業。受害者在 WhatsApp 收到假的商務文件，透過網頁版或桌面版開啟後，電腦會被裝上合法的遠端管理軟體 ManageEngine Endpoint Central 代理程式，攻擊者再連進來手動操作。攻擊者使用兩款先前未被公開的工具：WA Extractor 只竊取瀏覽器中的 WhatsApp Web 登入狀態，上傳後自我刪除；WA Sync 則連瀏覽器所有 cookie 與儲存的密碼一起拿走，新版已把竊取與接管合成一支程式。拿到登入狀態後，不必密碼、驗證碼或掃描 QR 碼就能控制帳號，用來向客戶寄假帳單，並進一步竊取電子郵件、雲端與銀行帳戶資訊。研究人員 Oleg Ishanov 認為背後是單一或少數人，後台介面為中文。",
+ "dive_html": "用合法遠端管理軟體當落腳點，防毒不一定會擋，因此與其等偵測，不如限制哪些遠端工具可以安裝。瀏覽器 cookie 被拿走後，受影響的不只通訊軟體，任何保持登入的後台都一樣。台灣企業較常用 LINE，但同一套手法換目標並不難；和東南亞客戶往來的團隊，應用第二管道確認改帳號的付款要求。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "亞太（尤其東南亞）中小企業中，在 Windows 上使用 WhatsApp Web 或桌面版的使用者；受害數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "不開啟對話中來路不明的商務文件，檢查是否被裝入 ManageEngine Endpoint Central 代理程式，並登出所有已連結裝置"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "time": "2026-12-24T00:50:51+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

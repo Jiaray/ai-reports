@@ -1,0 +1,87 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1012",
+ "title": "HN 熱帖：OpenAI 模型也開始拒絕資安練習與除錯",
+ "line": "發文者稱已取得資安權限，模型仍拒絕解簡單的 CTF 題目",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-24T00:17:24+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Daybreak",
+   "CTF",
+   "模型拒答",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "Hacker News 用戶 stackghost 12 月 23 日發文，稱 OpenAI 的模型也開始過度拒答。他說自己有資安專用的 Daybreak Blue 權限，但 6.1-Sol 仍拒絕破解聖誕主題 CTF 練習中的 XOR「加密」，處理另一題的 Go 執行檔時，也因看到疑似密碼學的符號名稱就停手。這篇貼文獲 375 分、163 則留言。另一名用戶說，他請 6.3-Astra 協助以記憶體檢查工具重現客戶回報的當機，也立刻被標為可能有資安風險。發文者建議趁早下載已移除限制的開放模型。這些都是用戶自述。",
+ "dive_html": "對做逆向、模糊測試或底層除錯的工程師，連取得專用權限都不保證可用，代表單押一家供應商有工作中斷的風險。留言呈現的模式像是關鍵詞觸發，而非判斷實際危害；不過都是個別案例，看不出整體誤擋率。務實做法是替這類工作備一個本機開放權重模型。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "time": "2026-12-24T03:26:21+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "375 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51027707",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI also becomes unusable – what next?",
+   "url": "https://news.ycombinator.com/item?id=51025085",
+   "time": "2026-12-24T00:17:24+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "91 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51025085",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 375,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

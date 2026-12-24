@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1004",
+ "title": "CISA 將 Movable Type 與 CatDV 四個漏洞列入已遭利用清單",
+ "line": "涉及系統指令注入、未驗證存取與 SQL 注入，聯邦機關須優先修補",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "Six Apart",
+   "Quantum"
+  ],
+  "keyword": [
+   "CVE-2026-125615",
+   "CVE-2026-144980",
+   "CVE-2026-156441",
+   "CVE-2026-156442",
+   "KEV"
+  ]
+ },
+ "summary_html": "美國網路安全暨基礎設施安全局（CISA）12 月 23 日依據實際利用證據，把四個漏洞加入已遭利用清單。兩個在網站內容管理系統 Movable Type：CVE-2026-125615 是作業系統指令注入，CVE-2026-144980 是可觀察差異造成的資訊洩漏。另兩個在影音資產管理系統 Quantum CatDV Server：CVE-2026-156441 是關鍵功能缺少身分驗證，CVE-2026-156442 是 SQL 注入。依約束性指令 BOD 26-04，聯邦民事機關須優先修補放在公網、被利用後可完全控制資產的漏洞，並檢查修補前是否已遭入侵。CISA 也建議其他組織比照辦理。",
+ "dive_html": "Movable Type 在日本企業官網仍有不少使用者，與日方合作或接手舊官網的團隊值得盤點。CatDV 的兩個漏洞同時列入，缺驗證加上注入，可能被串在一起使用。重點不只是更新：既然已有實際利用，對外開放的伺服器要一併查異常檔案與帳號。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Six Apart Movable Type（CVE-2026-125615、CVE-2026-144980）；Quantum CatDV Server（CVE-2026-156441、CVE-2026-156442）；CVSS 與受影響版本原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "依原廠公告更新並檢查是否已遭入侵；修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CISA",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "time": null,
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "CISA",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

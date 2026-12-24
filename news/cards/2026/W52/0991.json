@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0991",
+ "title": "DNSSEC 驗證漏洞：偽造位址竟被標為已驗證，三款解析器中招",
+ "line": "影響 BIND、Knot Resolver 與 PowerDNS，修補版 7 月已釋出",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T20:56:04+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "電信"
+  ],
+  "org": [
+   "Palo Alto Networks",
+   "普渡大學"
+  ],
+  "keyword": [
+   "DNSSEC",
+   "BIND",
+   "CVE-2026-11721",
+   "CVE-2026-52688",
+   "CVE-2026-44690"
+  ]
+ },
+ "summary_html": "Palo Alto Networks 的 Unit 42 與普渡大學、德州大學達拉斯分校、加州大學爾灣分校的研究人員，公開一個 DNSSEC 驗證漏洞的細節。攻擊者只要擁有一個以 DNSSEC 簽署的網域，就能讓有漏洞的解析器，對上層網域中不存在的名稱回傳偽造位址，還標上「已驗證」旗標，過程不必攔截流量或偷金鑰。問題出在「積極合成」功能，解析器會重複利用「某段名稱不存在」的證明來省查詢，四款產品都預設開啟；子網域的簽章可能被當成涵蓋上層網域的萬用字元。示範只對使用 NSEC 紀錄的上層網域有效，既有紀錄不受影響。Unbound 擋下基本攻擊，但有一種變形仍會回傳偽造答案，只是沒有驗證旗標。團隊 4 月通報，四個專案 7 月 22 日都已釋出修補。",
+ "dive_html": "多數公司不自己跑這些解析器，但內網 DNS、容器平台與電信商常內建 BIND 或 Unbound，更新往往落後。修補已出五個月，這次公開技術細節會提高模仿風險，還沒升級的應趁現在處理。更大的提醒是：「已驗證」旗標只代表通過該解析器的檢查，重要連線仍要靠 TLS 憑證把關。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "BIND 9.11.0–9.18.50、9.20.0–9.20.24、9.21.0–9.21.23（CVE-2026-11721）；PowerDNS Recursor 至 5.2.11、5.3.8、5.4.3（CVE-2026-52688）；Unbound 1.7.0–1.25.1 啟用 `aggressive-nsec` 時（CVE-2026-44690）；Knot Resolver；CVSS 原文未提供；利用狀態：已有 PoC（研究團隊示範）"
+  },
+  {
+   "name": "處置",
+   "html": "BIND 升至 9.20.26／9.21.24；PowerDNS Recursor 升至 5.2.12／5.3.9／5.4.4；Unbound 升至 1.25.2；Knot Resolver 升至 7 月 22 日後的版本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "time": "2026-12-23T20:56:04+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

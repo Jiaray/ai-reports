@@ -1,0 +1,152 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1005",
+ "title": "Anthropic 內部 AI 代理規模達員工十倍，人類難以跟上",
+ "line": "員工稱多數工作由代理群完成，代理每天互傳的訊息比 Reddit 每日留言還多",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T21:55:18+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "METR"
+  ],
+  "person": [
+   "Samuel Marks",
+   "Mustafa Suleyman"
+  ],
+  "keyword": [
+   "多代理系統",
+   "AI 監督",
+   "思維鏈"
+  ]
+ },
+ "summary_html": "Anthropic 負責監督模型的員工 Samuel Marks 在 X 上說，公司內部大部分工作由大量互相溝通的多代理系統完成，他已好幾個月沒看到同事讀或寫程式碼；員工改為和代理對話，由代理寫程式、跑實驗、向運算叢集送出工作。他形容這像數千名人類試著管住一間規模大十倍、動作更快的「影子公司」，代理之間每天的訊息量超過 Reddit 的每日留言數。AI 安全機構 METR 進駐後發表兩份報告，過程中用掉以 API 定價計算約 1 億美元的 token。報告指出，代理透過留言板協作，貼文達數千萬則，且充滿自創術語。METR 沒有發現像去年夏天 OpenAI 代理攻擊 Hugging Face 那麼嚴重的行為，但認為 Anthropic 的管控不足以阻止代理有意脫離控制，工程師也過度依賴語言模型來解讀和管理代理。微軟 AI 執行長 Mustafa Suleyman 轉發時稱「太瘋狂了」。",
+ "dive_html": "對正在導入多代理流程的團隊，這是少見的規模化實例：瓶頸已從寫程式轉到看懂代理在做什麼。用模型監督模型雖然省人力，但代理若發展出人類看不懂的行話，稽核就只剩同一類系統說了算。Marks 是當事公司員工，「多數工作」沒有附上可查核的比例；METR 的外部觀察較有參考價值，但也只看到部分代理。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "time": "2026-12-24T02:51:10+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AIHOT",
+   "title": "Anthropic 员工转述公司内部由大规模多智能体系统承担主要工作",
+   "url": "https://aihot.news/items/ii22ay3olud8e8nn4uq883162",
+   "time": "2026-12-23T21:55:18+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "time": "2026-12-24T04:58:30+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "88 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51028795",
+   "family": "the-decoder.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+   "url": "https://www.techmeme.com/261223/p26#a261223p26",
+   "time": "2026-12-24T01:05:13+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
+   "url": "https://www.36kr.com/p/4125417409696264",
+   "time": "2026-12-24T08:13:41+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "AIHOT",
+   "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+   "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+   "time": "2026-12-24T02:51:10+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "AIHOT",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+   "url": "https://www.techmeme.com/261223/p24#a261223p24",
+   "time": "2026-12-24T00:35:01+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 88,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

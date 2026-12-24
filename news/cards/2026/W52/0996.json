@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0996",
+ "title": "法國會計軟體商 Cegid 遭駭，駭客小額測試企業銀行帳戶",
+ "line": "兩個銀行連線平台下線，網銀 Qonto 約 2.2 萬家客戶無法同步付款",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T22:33:00+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "金融"
+  ],
+  "org": [
+   "Cegid",
+   "Qonto"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "銀行 API",
+   "小額測試"
+  ]
+ },
+ "summary_html": "法國會計與薪資軟體商 Cegid 12 月 22 日說，因資安問題關閉 CRB 與 CSB 兩個平台；它們負責在銀行與企業會計軟體之間傳遞對帳單與付款指令。Cegid 自稱在 130 國有 75 萬家客戶。使用這項連線的線上銀行 Qonto 告訴 The Record，在「非常有限」的客戶帳戶上偵測到經由 Cegid 連線發動的小額測試交易。Qonto 說 Cegid 於 12 月 20 日發現事件，自家系統沒有遭入侵，並在得知後立即中斷連線。約 3% 的 Qonto 客戶、即 2.2 萬家中小企業與自由工作者，目前無法透過 Cegid 同步交易或付款。Qonto 表示，除了看似測試的小額交易，尚無跡象顯示有更大影響。Cegid 沒有回應置評請求。",
+ "dive_html": "小額測試通常是確認通道可用的前奏，能及早發現，靠的是銀行端的異常偵測，而不是軟體商的公告。會計軟體握有付款指令權限，風險等級應比照網銀看待。使用類似串接的企業，可把付款授權與對帳讀取分開，並替經由串接發起的付款另設限額。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Cegid 的 CRB 與 CSB 服務；Qonto 約 3%、2.2 萬家中小企業與自由工作者"
+  },
+  {
+   "name": "處置",
+   "html": "Cegid 已將兩平台下線；Qonto 已中斷連線並通知客戶，受影響者應核對小額交易"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "time": "2026-12-23T22:33:00+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

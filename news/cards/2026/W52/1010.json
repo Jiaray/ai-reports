@@ -1,0 +1,76 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1010",
+ "title": "不用訓練：AI 代理團隊 73 小時手工寫出 1 億參數語言模型",
+ "line": "權重全由代理推導，預測維基百科文字的效率勝過 7-Zip 的壓縮法",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T08:00:00+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Vals AI",
+   "OpenAI"
+  ],
+  "keyword": [
+   "GPT-Ada",
+   "可解釋性",
+   "Transformer",
+   "多代理"
+  ]
+ },
+ "summary_html": "Vals AI 發表一項實驗：讓一隊執行 OpenAI GPT-Ada 的 AI 代理，在不訓練的前提下手工打造 Transformer 語言模型。規則禁止梯度下降、最小平方法與對資料搜尋權重，不得使用語料的詞頻統計，也不能抄襲既有模型；所有權重都要能推導與解釋，連 PyTorch 都沒有安裝。歷時約三天（73 小時），代理做出 1,024 層、上限 1 億參數的網路，預測維基百科文字所需的位元數低於 7-Zip 的 PPMd 壓縮法。模型能正確計算最長 120 位數的加法，並解出作者在實驗結束後才出的 40 題文字題中的 32 題。作者指出，Google DeepMind 的 Tracr 論文曾認為「大概永遠不會」編譯出完整的語言模型。",
+ "dive_html": "價值不在模型好不好用，而在每個權重都有來由，可當成檢驗可解釋性工具的標準答案。比較基準是壓縮程式，不是同尺寸的訓練模型，所以還不能說手工方法有競爭力。另一個疑問是「知識從哪來」：GPT-Ada 本身就是大量資料訓練出來的，等於把它學到的英語知識換一種形式寫出來。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "A Language Model Built by Hand",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "time": "2026-12-23T08:00:00+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "vals.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

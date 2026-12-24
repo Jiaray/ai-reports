@@ -1,0 +1,106 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0999",
+ "title": "Cloudflare：12 月資安求援量暴增 3,000%，AI 攻擊框架是主因",
+ "line": "攻擊者先挑測試與開發環境下手，國家級駭客也用來入侵政府",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-24T00:43:29+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "數據發布",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cloudflare"
+  ],
+  "keyword": [
+   "代理式攻擊框架",
+   "REACT",
+   "測試環境"
+  ]
+ },
+ "summary_html": "Cloudflare 12 月 22 日發表報告，指自 12 月 1 日以來，旗下事件應變團隊 REACT 接到的求援增加 3,000%，原因是駭客愈來愈常用自主 AI 工具發動攻擊。該公司說，代理式攻擊框架（AOF）讓攻擊者大幅加快行動，使用者包括入侵政府目標的國家級團體。另一個轉變是，AI 攻擊往往先找防禦最弱的地方，因此預備、開發、測試與品保網站愈來愈常成為目標；這些環境的監控、修補與存取控制通常不如正式系統。Cloudflare 主張非正式環境也需要正式等級的防護，或放在以身分驗證把關的閘道後面。路透先前報導，資安公司因案件太多，已開始婉拒受害者。",
+ "dive_html": "百分比沒有附基數，REACT 又是去年 10 月才成立的服務，實際案件量無從判斷，且這也是 Cloudflare 的銷售論點。不過「先打測試站」對開發團隊很具體：測試站常用正式資料副本與長效金鑰，又對外開放。今天就能做的是列出所有公開可達的測試網址，沒有理由公開的先加登入。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "向 Cloudflare REACT 應變團隊求助的組織；確切案件數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "測試、開發、預備環境比照正式環境做修補、監控與存取控制，或以身分驗證閘道隔離"
+  }
+ ],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "time": "2026-12-24T00:43:29+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
+   "url": "https://www.ithome.com/1/046/628.htm",
+   "time": "2026-12-24T07:58:56+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
+   "url": "https://www.techmeme.com/261223/p30#a261223p30",
+   "time": "2026-12-24T05:05:03+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

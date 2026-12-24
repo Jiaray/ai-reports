@@ -1,0 +1,73 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1013",
+ "title": "Inferrax：Rust 寫的 Mac 推論引擎，23GB 記憶體跑 950 億參數模型",
+ "line": "只把常用專家留在記憶體，讓 32GB 級 Mac 也能跑大型 MoE 模型",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T21:43:24+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Inferrax",
+   "Rust",
+   "Metal 4.1",
+   "MoE",
+   "Apple Silicon",
+   "本機推論"
+  ]
+ },
+ "summary_html": "開發者在 Hacker News 發表 Inferrax，這是用 Rust 與 Metal 4.1 從頭寫成的語言模型推論引擎，只支援 Apple Silicon Mac。它直接讀取 MLX 的 SafeTensors 檔，不需要 Python、MLX 執行環境或 llama.cpp，並提供相容 OpenAI 與 Anthropic 的伺服器介面，可接 Claude Code。重點是選擇性載入混合專家（MoE）模型：以 Mistral Large 5 的 95B-A7B 為例，檔案占 46.55 GiB，Apple MLX 完整載入要 42.6 GiB，Inferrax 約用 23 GiB。作者說明，每個 token 只會用到每層 512 個專家中的 10 個，一半以上的檔案可以留在 SSD。搭配推測解碼時，Qwen4-35B-A3B 可達每秒 275 個 token。數字是作者在 M5 Max 上自測，目前只支援文字。",
+ "dive_html": "這把 MoE 的稀疏性直接換成記憶體節省，正好補上 32 至 36GB Mac 跑不動大模型的缺口。代價是工作主題一變，常用專家就要重新從 SSD 讀取，長時間或多人並用時速度可能掉下來。作者有附重現腳本，值得先用自己的提示詞測最差情況，而不是只看峰值。",
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "time": "2026-12-23T21:43:24+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "294 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51022963",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 294,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

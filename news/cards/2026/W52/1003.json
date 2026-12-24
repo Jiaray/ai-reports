@@ -1,0 +1,106 @@
+{
+ "schema": 3,
+ "id": "2026-W52-1003",
+ "title": "AI 加速攻擊，資安業者主張監控中心改用自主代理",
+ "line": "Unit 42 記錄 14 小時外洩 2.5TB 的案例，稱人力判讀已追不上",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-24T06:21:01+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks",
+   "Village Roadshow"
+  ],
+  "keyword": [
+   "SOC",
+   "深偽語音",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "CSO Online 刊出的文章主張，現行資安監控中心是為人類對手的速度設計，面對 AI 攻擊已落後。Palo Alto Networks 的 Unit 42 記錄到攻擊者在 14 小時內竊走 2.5TB 資料，也示範只花 1 美元、約 30 分鐘，就能做出足以要求重設憑證的主管深偽語音；語言模型產生的惡意 JavaScript，躲避防毒的效果與專用混淆工具相當。作者認為，防守方需要在人類設定的護欄內自主判斷與行動的 AI 代理。另一則案例是主題樂園業者 Village Roadshow 導入 Palo Alto 平台，整併 17 套工具，案件量由 1,400 件降到 20 件。",
+ "dive_html": "論點與案例都指向同一家廠商的產品，1,400 降到 20 也沒說明是合併還是漏掉，不能直接當成效。值得採納的是成本變化：語音偽造便宜到不值一提，客服與財務流程若還用聲音認人，現在就該改成回撥或雙人確認。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "仰賴人工判讀與特徵碼偵測的資安監控中心（SOC）；ICSDA 評為中危"
+  },
+  {
+   "name": "處置",
+   "html": "重設憑證等敏感流程不可只靠語音確認；整合身分、端點與雲端日誌，加入行為偵測"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI 攻擊太快，SOC 追不上",
+   "url": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+   "time": "2026-12-24T06:21:01+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "SOC 別再騎馬打飛彈戰",
+   "url": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+   "time": "2026-12-24T06:21:01+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "主題樂園靠AI資安，1400件警報剩20件",
+   "url": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
+   "time": "2026-12-24T06:21:01+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0992",
+ "title": "Linux 核心單日公布 548 個 CVE，含潛伏 14 年的記憶體讀取漏洞",
+ "line": "TUN 驅動漏洞可讓本機一般使用者讀取核心記憶體，穩定版已修",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T20:16:48+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心專案",
+   "Debian"
+  ],
+  "person": [
+   "Juan Agustin Niccolini"
+  ],
+  "keyword": [
+   "CVE-2026-146388",
+   "CVE-2026-146391",
+   "TUN",
+   "Linux 核心"
+  ]
+ },
+ "summary_html": "Linux 核心專案 12 月 22 日一天公布 548 個 CVE，比前兩週合計（320 個）多 71%。不過這反映的是編號制度：專案會在修補進入穩定版後才給號，凡是可能有安全影響的修正都給，日期不代表發現時間；12 月 3 日也曾一次發出 624 則。其中最受注意的是 TUN 虛擬網路驅動的 CVE-2026-146388：裝置檔關閉後仍留下指向已釋放記憶體的指標，能建立使用者與網路命名空間的本機一般使用者，可藉此讀取任意核心記憶體。漏洞源自 2012 年 9 月的 Linux 3.6。回報者 Juan Agustin Niccolini 11 月 28 日提交修補，12 月 7 日獲採納，上週後段已進入穩定版，但 Debian 的安全核心尚未納入。公告沒有提到實際攻擊。",
+ "dive_html": "只能讀不能寫，單獨用無法直接取得最高權限，但洩漏核心位址常是提權鏈的第一步。容器主機與共用的建置伺服器風險較高，因為這些環境多半允許建立命名空間。不必被 548 這個數字嚇到；照發行版的節奏更新核心，並優先處理有多人登入或會跑外來程式碼的機器。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 3.6（2012 年）以後及部分 3.4.9、3.5.2 版的 TUN 驅動，CVE-2026-146388；相關 TAP 漏洞 CVE-2026-146391 可追溯至 2.6.34；CVSS 原文未提供；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "更新到上週後段釋出的穩定版核心；Debian 安全更新核心尚未納入。暫時無法更新者，限制一般使用者建立命名空間"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "time": "2026-12-23T20:16:48+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 3,
+ "id": "2026-W52-0985",
+ "title": "獨立遊戲平台 itch.io 遭駭，2015 年 4 月前註冊的帳號外洩",
+ "line": "外流含密碼雜湊、購買紀錄與舊版網站原始碼，官方籲改密碼",
+ "born_at": "2026-12-24T08:49:01+08:00",
+ "first_reported_at": "2026-12-23T21:54:39+08:00",
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "itch.io"
+  ],
+  "person": [
+   "Leaf Corcoran"
+  ],
+  "keyword": [
+   "個資外洩",
+   "bcrypt",
+   "獨立遊戲"
+  ]
+ },
+ "summary_html": "獨立遊戲平台 itch.io 揭露，駭客從一台舊伺服器竊走 2015 年的資料庫副本與網站原始碼，受影響的是 2015 年 4 月以前註冊的帳號。創辦人兼執行長 Leaf Corcoran 說，之後的帳號與購買資料沒有外流，也沒有證據顯示目前的系統或資料庫遭存取。外洩內容包括使用者名稱、電子郵件、密碼雜湊，以及未登入購買者的消費紀錄，部分還有 IP 位址、姓名、地址與部分付款資訊。攻擊者另用舊的存取資料，讀取少數帳號的個人檔案、遊戲清單與收益，經舊驗證連結進入 10 個帳號，並冒領 575 筆舊購買，取得少量外部序號，官方已撤銷並通知開發者。密碼以 bcrypt 處理，但 2015 年採用的強度低於現行建議，短密碼或常見密碼可能被破解。",
+ "dive_html": "對在上面賣遊戲或釋出素材的開發者，最實際的風險是舊密碼重複用在其他後台，以及收益資料被拿去做假冒官方的釣魚。事件根源是一台沒退役的舊伺服器和十年前的資料副本，這也是多數小團隊會有的盲點：把測試機、備份與舊存取金鑰列成清單，用不到就刪。",
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "2015 年 4 月以前註冊的帳號與部分無帳號購買者；另有少量帳號的收益資料、575 筆舊購買被冒領"
+  },
+  {
+   "name": "處置",
+   "html": "仍在使用當年密碼的人立即更換；itch.io 已撤銷冒領並通知受影響的開發者"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "time": "2026-12-23T21:54:39+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

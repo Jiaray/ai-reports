@@ -5,12 +5,12 @@
  "line": "發文者稱連對自己寫的協定做模糊測試都被拒，貼文獲 539 分",
  "born_at": "2026-12-23T20:48:18+08:00",
  "first_reported_at": "2026-12-23T16:07:08+08:00",
- "updated_at": "2026-12-23T20:48:18+08:00",
- "version": 1,
+ "updated_at": "2026-12-24T08:49:01+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
- "online_only": true,
+ "online_only": false,
  "tags": {
   "topic": [
    "AI"
@@ -56,13 +56,46 @@
    "kind": "community",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "The Verge",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "time": "2026-12-23T23:30:08+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Scientific American",
+   "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+   "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/",
+   "time": "2026-12-24T00:30:00+08:00",
+   "added_at": "2026-12-24T08:49:01+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-24T08:49:01+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "The Verge 12 月 23 日報導，數學家也反映 Opus 5.6、Sonnet 5.6 的新防護讓他們無法做部分研究，有人說這讓 Opus 5.6「對多數數學家毫無用處」。Anthropic 除了禁止 Claude 協助預訓練新的 AI 模型，也在生物與數學等可能有風險的領域採用該公司所稱「保守」的防護；數學是現代密碼學的基礎，該公司擔心模型被用來破解保護網路安全的加密。",
+   "update": "數學家批 Claude 新防護擋下正常研究，稱 Opus 5.6「對多數數學家無用」",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 3,
   "community": {
    "hn": 539,
    "ptt": 0,
