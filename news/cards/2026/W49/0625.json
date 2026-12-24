@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0625",
  "title": "AWS 與 Anthropic 宣布 Claude 首度可在客戶自有資料中心執行，用 Nitro v7 隔離提示詞與輸出",
  "line": "透過 AWS AI Factories 與 Bedrock 地端部署，並推出 Claude Managed Agents for Amazon Bedrock",
@@ -50,6 +50,7 @@
  },
  "summary_html": "AWS 與 Anthropic 在 12 月 2 日的 re:Invent 宣布，企業可首度在自家資料中心執行 Claude，管道是 AWS 的 AI Factories（原本的私有雲，由 AWS 全託管，內含 Trainium 晶片或 Nvidia GPU 與網路、儲存、資料庫，客戶提供電力與機房空間）與 Bedrock。雙方同時推出 Claude Managed Agents for Amazon Bedrock，讓企業在自己的 AWS 基礎設施上跑 Claude 代理。TechCrunch 引述報導指出，新版 Nitro v7 會隔離工作負載，使提示詞、輸出與上傳檔案都無法被模型供應商或 AWS 存取，也就不會被用來訓練新模型；AWS 說這是 Anthropic 同意地端部署的原因之一。鉅亨網報導，Google 在 2025 年 8 月就讓 Gemini 進駐客戶機房、微軟今年稍早跟進，AWS 取得 Claude 地端部署的首發。",
  "dive_html": "銀行與政府等資料不能上公有雲的客戶，過去只能改用開放權重模型，這項服務是 Anthropic 回應該需求的做法。賣點在「模型商看不到資料」的隔離保證，實際可信度取決於 Nitro v7 的稽核與合規認證，目前只有廠商說法。對 Anthropic 而言是擴大企業通路、對 AWS 則是把硬體（Trainium、Nitro）與地端服務綁在一起；三大雲端的地端 AI 競爭會轉向價格與維運責任歸屬。",
+ "image": null,
  "fields": [],
  "sources": [
   {

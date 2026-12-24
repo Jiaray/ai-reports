@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0407",
  "title": "anomalyco/rune：可由 AI 代理無頭操作的 Rust 原生 UI 框架",
  "line": "支援桌面、iOS、Android 與網頁，自帶 GPU 渲染、排版與彈簧動畫",
@@ -44,6 +44,11 @@
  },
  "summary_html": "Rune 是以 Rust 撰寫的原生 UI 框架，支援 macOS、Windows、Linux、iOS、Android 與網頁，內建自己的 GPU 渲染器、文字、排版與彈簧動畫。介面以函式回傳元素樹的方式描述，可設定角色、標籤、焦點與按下事件。每個應用都能無頭執行，AI 代理可將畫面輸出成 PNG、匯出元素樹，並以腳本輸入操作，README 也提供請編碼代理從 `examples/hello` 開始的用法。專案仍是預發布版本，建議固定 `dev` 分支的特定 revision；crates.io 上的 `rune-ui` 目前是開發快照。Windows 使用 MSVC 工具鏈只需 Visual Studio C++ 建置工具，GNU 工具鏈另需 MinGW-w64 的 binutils。",
  "dive_html": "最值得借鏡的是把「可被代理檢查」做成框架能力：不必靠桌面截圖與滑鼠座標，測試也能直接比對元素樹。相較以網頁技術包桌面程式，原生渲染可望較省資源，但 README 沒有基準數據。API 尚未穩定且要自行釘版本，較適合新工具或原型，不宜立即遷移正式產品。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/4c7d164c67793cf2c52e30520b445f0bae3b1c02832b20bb03c47399ab5a0000/anomalyco/rune",
+  "source_url": "https://github.com/anomalyco/rune",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

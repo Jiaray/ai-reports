@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0830",
  "title": "Google DeepMind 以 AlphaProof Code 對 Signal 編譯後的加密程式碼完成機器碼層級形式化驗證",
  "line": "DeepMind 稱以約 400 萬行 Lean 證明，證明 libsignal 的訊息只有收發雙方讀得到",
@@ -51,6 +51,11 @@
  },
  "summary_html": "Google DeepMind 研究團隊在 12 月 16 日提交 arXiv 論文，提出 AlphaProof Code 框架：由人類與 AI 代理在 Lean 證明助手中共同撰寫數學規格，再由自主代理撰寫證明。團隊把它用在未經修改、已編譯的 libsignal（Signal 協議的參考程式碼）上，逐條指令證明 Signal 的加密成立：即使攻擊者控制網路與 Signal 自己的伺服器，也只有發送者和接收者能讀取訊息。據 AIHOT 轉述的 Rohan Paul 貼文，這些證明包含約 400 萬行 Lean 程式碼，建立在約 1.5 萬行經人工審核、針對 Signal 的規格，以及一套可重複使用的 1.5 萬行 Arm 機器碼語意形式化之上，由 Gemini 4 代理撰寫證明。團隊也以過往漏洞與人工注入的錯誤測試規格：4 個被重新引入的過往漏洞全數被規格抓到，23 個真實注入的錯誤中抓到 21 個。論文作者包含 Swarat Chaudhuri、Jonathan Katz、Charles Sutton、Pushmeet Kohli 等。",
  "dive_html": "這是把形式化驗證推進到「編譯後機器碼」而非原始碼的實例，意義在於連編譯器引入的偏差也納入保證；若數字屬實，也說明 AI 寫證明能處理 400 萬行等級的規模，過去這是形式化驗證難以普及的主因。不過規格仍有 1.5 萬行需人工審核，注入錯誤 21/23 的偵測率也顯示規格的完整度並非 100%，證明只涵蓋規格寫到的性質。後續值得看的是論文是否公開成本、驗證時間，以及能否推廣到 Signal 以外的密碼學程式庫。",
+ "image": {
+  "url": "https://aihot.news/og/items/yk9ob5p720fc50xh3rk4yl4sp.png",
+  "source_url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+  "name": "AIHOT"
+ },
  "fields": [],
  "sources": [
   {

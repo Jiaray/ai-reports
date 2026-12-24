@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0834",
  "title": "PewDiePie 開源 AI 助理 Odysseus 有兩漏洞，新聞標題就能下指令",
  "line": "惡意 RSS 或行事曆邀請可能讓助理在電腦上執行命令",
@@ -47,6 +47,11 @@
  },
  "summary_html": "資安公司 Endor Labs 在 YouTuber PewDiePie 今年 5 月推出的開源 AI 助理 Odysseus 中找到兩個漏洞。Odysseus 可在自己的電腦上讀信、管行事曆、處理檔案，還能定時自動「簽到」整理新聞。問題在於使用者的指令和外部內容放在同一段提示裡，若訂閱的 RSS 或收到的行事曆邀請夾帶惡意指示，助理可能在使用者睡覺時執行命令，不需要點連結或開瀏覽器。第二個漏洞可讓攻擊者透過分享文件，在他人瀏覽器執行惡意腳本。維護者已在臨時安全版 1.0.4-dev.s1 修好兩者並發布公告，但截至 12 月 16 日，穩定分支與 1.0.3 映像檔仍未納入修補。",
  "dive_html": "這是自架代理的通病，不只 Odysseus：只要同時能讀外部內容又能執行命令，就有同樣風險。團隊內若有人自架這類助理，應把讀取和執行拆成不同權限，命令執行預設要人工核准，並放在隔離環境跑。",
+ "image": {
+  "url": "https://cdn.prod.website-files.com/6aed54e3218b52d7afe06c7a/6b2379ed5e06690268949954_security-vulnerabilities-in-PewDiePies-Odysseus-AI-workspace.webp",
+  "source_url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+  "name": "endorlabs.com"
+ },
  "fields": [
   {
    "name": "影響範圍",

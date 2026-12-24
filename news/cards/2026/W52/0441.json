@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0441",
  "title": "OpenWrt 修補 13 年舊漏洞，未登入即可取得路由器 root 權限",
  "line": "CVSS 9.8 分，影響所有內含 uhttpd-mod-ubus 的版本，請更新到 25.12.7",
@@ -47,6 +47,11 @@
  },
  "summary_html": "OpenWrt 本週釋出 25.12.7，修補管理介面所用網頁伺服器 uhttpd 的重大漏洞。任何能連到路由器管理介面的人，不必登入就能以 root 身分執行指令。uhttpd 與管理介面 LuCI 預設一起啟用；預設防火牆會擋下來自網際網路的連線，所以在標準設定下，攻擊者須位於區域網路，或其他獲准連到介面的網路。專案方表示，有問題的程式碼可追溯到 2013 年。回報者 jro-calif 在 armsr/armv8 版 25.12.6 示範取得 root；公告說攻擊方式取決於該版本的記憶體配置，但其他版本與架構也應視為可被利用，最輕微的後果是網頁伺服器當掉。",
  "dive_html": "預設擋住外網降低了大規模掃描攻擊的機會，但不代表內網安全：訪客 Wi-Fi、被入侵的電腦或 IoT 裝置都可能連到管理介面。曾把管理頁開放到外網，或用 VPN 讓多人連入的據點應優先更新。暫時無法更新時，合理的做法是限制只有管理網段能連管理介面。許多市售路由器採用 OpenWrt 衍生韌體，修補時程可能落後官方，辦公室與測試環境的設備也應查一次韌體來源。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+  "source_url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

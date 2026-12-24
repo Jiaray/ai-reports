@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0799",
  "title": "UTM 5 加入快照，Windows 虛擬機首度支援 DirectX 加速",
  "line": "支援 macOS 27 的 Apple 虛擬化功能，但升級前應關閉虛擬機",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Mac 與 iOS 虛擬機工具 UTM 推出 5.0.8，新增快照，可保存並回復虛擬機狀態，支援 macOS 與 iOS 26 上的 QEMU，以及 macOS 27 上的 Apple Virtualization。Windows 11 首次有實驗性的 DirectX 加速，Linux 支援 Vulkan 1.3 與 OpenGL 4.1。macOS 27 的 Apple Virtualization 還能傳入 USB 裝置、啟用 Linux 安全開機、以不保留變更的方式執行，並讓虛擬機互相連線。最低需求提高到 macOS 12 與 iOS 15。開發者提醒，暫停中的虛擬機更新後可能無法恢復，應先完全關機；使用新顯示驅動建議重新安裝 Windows。",
  "dive_html": "快照與不保留變更的模式很適合測試安裝程式、惡意檔案或 CI 環境，做完可直接回到乾淨狀態。圖形驅動仍屬實驗，依賴穩定 GPU 的工作暫時不該遷移；正式虛擬機升級前也要另做檔案備份。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+  "source_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "name": "GitHub"
+ },
  "fields": [],
  "sources": [
   {

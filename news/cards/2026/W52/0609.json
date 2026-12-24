@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0609",
  "title": "首款開源 AV2 編碼器開放測試，同畫質位元率可省約三成",
  "line": "英特爾支援的 SVT-AV2 仍是早期版本，缺 HDR 等功能",
@@ -46,6 +46,11 @@
  },
  "summary_html": "開放媒體聯盟（AOMedia）與英特爾等貢獻者釋出首款針對實際應用設計的開源 AV2 編碼器 SVT-AV2，目前為 0.1-rc2 候選版，可在 GitHub 取得，採 BSD-3-Clause-Clear 授權。AV2 標準於今年 6 月發布，是免權利金格式 AV1 的後繼者；聯盟稱在相同畫質下，位元率約可比 AV1 降低 30%。SVT-AV2 鎖定隨選串流與即時通訊等用途，但仍缺少影片顆粒合成、HDR 中繼資料、訊框縮放、無失真壓縮等功能。軟體解碼能否流暢播放、是否需要硬體加速，還待驗證。",
  "dive_html": "現在適合做的是測畫質與編碼成本，不是上線。影片格式的普及取決於解碼端：AV1 從標準到手機普遍支援花了多年，AV2 多半也會重走一次。用網頁播放影片或過場動畫的團隊，近期仍以 AV1 搭配 H.264 備援較務實。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/5/8-e2382d9b070e6322/article-1280x720.aceeb1fa.jpg",
+  "source_url": "https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955/",
+  "name": "ComputerBase"
+ },
  "fields": [],
  "sources": [
   {

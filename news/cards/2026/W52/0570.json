@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0570",
  "title": "Python 套件 PyMilvus 3.0.6 遭植入竊密程式，上架約 30 分鐘",
  "line": "程式有錯未送出資料，研究人員認為已發布版本應未造成外洩",
@@ -49,6 +49,11 @@
  },
  "summary_html": "多家資安公司揭露，開源向量資料庫 Milvus 的官方 Python SDK「PyMilvus」遭供應鏈攻擊。惡意版本 3.0.6 於 12 月 22 日在 PyPI 上架約 30 分鐘後移除，最新的安全版本為 3.0.5。攻擊者透過專案的自動化帳號 sre-ci-robot 提交一筆 commit，在 `pymilvus/__init__.py` 加入逾 160 行程式碼，再利用既有發布流程與 PyPI 的 Trusted Publishing 發布。只要程式匯入 pymilvus 就會啟動竊密，目標包括雲端憑證、版本控制權杖、環境變數，以及 Claude Code、Gemini CLI、OpenCode 等 AI 開發工具的驗證資料。SafeDep 研究員 Kunal Singh 說，程式在蒐集檔案時就會當掉，執行不到傳送資料的步驟，已發布的版本應不會洩漏資料。",
  "dive_html": "這次靠攻擊者的失誤躲過，下一次未必。Trusted Publishing 能避免長效權杖外流，卻擋不住有權提交的自動化帳號被濫用；維護者應替發布流程加上人工核准。使用端則應鎖定版本與雜湊，並讓新版延遲幾小時再進建置環境，30 分鐘的惡意版本多半就碰不到。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0221",
  "title": "AI 自動化的「React2Keys」攻擊利用 React2Shell 漏洞，從 400 個組織竊取逾 5 萬筆憑證",
  "line": "CloudSEK 取得攻擊者基礎設施，還原 19,000 台主機的竊取紀錄",
@@ -44,6 +44,7 @@
  },
  "summary_html": "CloudSEK 研究人員揭露代號「React2Keys」的攻擊活動：攻擊者以 AI 工具自動化，利用重大漏洞 React2Shell（CVE-2025-55182，遠端程式碼執行）攻擊未修補的 Node.js 伺服器，從至少 19,000 台主機、400 個組織竊取超過 5 萬筆憑證。研究人員取得攻擊者的基礎設施後，還原了完整活動，並取得一份 190 萬行的外洩紀錄、每位受害者的資料，以及超過 90 萬個檔案的工具組。Dark Reading 報導憑證來自雲端、AI 與 CI/CD 系統；Dark Reading 另報導一個名為「TrojanPony」的攻擊，針對 AI 程式碼工具的外掛與技能（skill）下毒，涉及 400 多個程式庫（該篇無正文，細節不詳）。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

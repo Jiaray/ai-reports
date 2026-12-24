@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0021",
  "title": "「Dirty Wrap」：Linux 核心 kTLS 潛伏八年的漏洞（CVE-2026-145930）有公開利用程式，可提權 root 並逃出 Docker 容器",
  "line": "研究者在 Ubuntu 22.04 與 24.04 上不到一秒完成提權，上游修補已合併",
@@ -48,6 +48,7 @@
  },
  "summary_html": "PCWorld 與 Slashdot 轉述：研究者 Juan Agustin Niccolini 12 月 16 日公開名為「Dirty Wrap」的 Linux 核心漏洞並附上可用的利用程式，編號 CVE-2026-145930，Kyle Zeng 與 Eddy Tsalolikhin 也列為發現者。弱點在 Kernel TLS（kTLS）處理資料的過程：因寫入位置管理錯誤，資料寫到錯誤位置，可覆蓋 page cache 中本應唯讀的檔案內容；公開利用程式以 /bin/su 為目標，使下次執行時啟動 root shell。他稱測試中不到一秒完成提權，漏洞自 2018 年 12 月起就存在於核心；也能從標準 Docker 容器逃逸取得主機 root。修補已併入核心，提交 ID 為 80a141905909。",
  "dive_html": "本機提權加容器逃逸，攻擊面落在共享主機、CI Runner 與多租戶容器環境；是否可被遠端直接利用，素材沒有說明（需先有本機執行權限）。已有公開利用程式與八年影響範圍，意味著要盡快確認核心更新；以 Docker 為生產環境的團隊要優先檢查宿主核心版本。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

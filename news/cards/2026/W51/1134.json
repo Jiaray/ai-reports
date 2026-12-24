@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1134",
  "title": "Pelican-Sim 2.0：統一世界模型模擬器涵蓋導航、自駕與機械臂，多項基準排名第一",
  "line": "以三流擴散 Transformer 與關鍵影格記憶生成動作後果，WorldOracle 各設定領先最強基線 5.53 至 10.53 分",
@@ -37,6 +37,11 @@
  },
  "summary_html": "蒐集機器人經驗並反覆在真實環境測試候選行為成本高昂，生成式世界模型是替代路線，但要從局部操作推到開放世界，需要可組合的控制、異質監督與持續的場景脈絡。Pelican-Sim 2.0 是統一的世界模型模擬器，能預測導航、自動駕駛、機械臂操作與移動操作中指定動作或指令的視覺結果。它把全域移動與局部操作表示成可組合的視覺動作影片，用三流擴散 Transformer 建模兩者的耦合結果，並以三階段訓練逐步適應一般與具身影片、學習分解控制、再用聯合標註的移動操作軌跡學習耦合效應；Agentic Keyframe Memory 模組會檢索先前相關場景與物件的視圖，引導超出近期觀察窗的生成。結果在 WorldOracle、WorldSimProbe、HTEWorld 排名第一，TriWorldBench 三視角一致性 87.68、任務對齊 87.65，WorldOracle 的 SV 分數比最佳基線高 5.53 至 10.53 分，EWMScore 64.50 比 WEM（Wan2.2）高 3.02 分；作者表示將釋出訓練程式碼與模型權重。",
  "dive_html": "重點在「單一模型橫跨自駕、導航與操作」，並用記憶模組處理長時間場景一致性，這正是世界模型走向可用模擬器的障礙之一。目前的領先是在列出的比較模型與指定基準上，實際拿來替代真機測試的可信度仍要看釋出後的獨立驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28983/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.28983",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

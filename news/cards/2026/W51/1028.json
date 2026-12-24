@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1028",
  "title": "fastrepl/anarlog：本地優先的開源 AI 會議筆記，不派機器人入會，Rust/GPUI 原生實作",
  "line": "作為 Granola 的開源替代品，以本機 SQLite 保存筆記，使用者自帶 AI 金鑰，MIT 授權",
@@ -45,6 +45,11 @@
  },
  "summary_html": "fastrepl/anarlog 是以 Rust 寫成的開源、本地優先 AI 會議筆記工具，定位為 Granola 的開源替代品，GitHub 日榜上新增約 24 顆星。它不派機器人加入會議，而是直接擷取裝置音訊，參與者名單不會出現它；內建轉錄模型可在裝置上執行：在支援的 Apple Silicon Mac 可即時轉錄，Apple Silicon、Windows 與 Linux 也能以 Whisper 分批轉錄（x86-64 需支援 AVX2、FMA、F16C 與 BMI2 的 CPU）。搭配 Ollama 或 LM Studio 等本地模型伺服器時，摘要與對話也能完全在本機運行；筆記與逐字稿存在本機 SQLite，錄音是本機檔案，並可隨時匯出 Markdown；使用者可自帶支援供應商的 API 金鑰或任何 OpenAI 相容的本地伺服器。本機錄音與筆記不需帳號，託管 AI、加密 CloudSync 與分享屬 Anarlog Pro 功能，雲端位於美國。安裝方式包括 macOS 15 以上的 brew install --cask anarlog 或 DMG，Debian、Ubuntu 的簽章 APT 儲存庫，Windows 與 Linux 為 Beta；專案以 MIT 授權。",
  "dive_html": "創新：訴求是「無機器人入會」加「資料留在本機」，直接擊中會議錄音工具的隱私痛點。工程：以 Rust 與原生 GPUI 取代 Electron，並用本機 SQLite 與可匯出的 Markdown 避免鎖定，值得做桌面 AI 工具的團隊借鏡。影響：適合重視資料主權、想用本地模型的個人與小團隊；限制是即時轉錄僅支援 Apple Silicon，Windows 與 Linux 仍為 Beta、批次轉錄，且啟用雲端功能後資料會到 Anarlog 託管服務。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2",
+  "source_url": "https://github.com/fastrepl/anarlog",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

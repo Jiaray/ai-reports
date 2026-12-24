@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0480",
  "title": "IntentLoc：把介面定位改成「依意圖偵測物件」，平均高 10.6 分",
  "line": "不再要求模型直接猜座標，改由偵測器依語意查詢找出目標元件",
@@ -37,6 +37,11 @@
  },
  "summary_html": "操作圖形介面的 AI 代理多半直接預測點擊座標，模型必須在沒有明確空間監督的情況下，學會把位置換成數字。作者發現，現有物件偵測器其實框得出介面元件，只是不懂使用者想點哪一個。他們提出 IntentLoc，用高階語意查詢讓偵測器理解意圖，再以十字準線注意力逐步鎖定小型目標。在相同骨幹與訓練資料下，它在四項基準、兩種模型大小的平均成績比純座標預測高 10.6 分；搭配視覺語言模型規劃器後，端到端任務成功率也有提升。團隊另推出 Atypical-GUI-Bench，測試非典型畫面下的穩定度，並公開程式、資料與模型。<a href=\"https://intentloc.vercel.app/\" target=\"_blank\" rel=\"noopener\">專案頁</a>",
  "dive_html": "它把「理解要做什麼」與「找出在哪裡」分開，讓各自適合的模型處理，這對按鈕小又密集的介面特別合理，也容易輸出候選框供人檢查。對做網頁或遊戲自動化測試的人來說，偵測器路線可能比直接輸出座標更容易除錯。代價是系統多了一個元件，整體延遲與跨平台維護成本，摘要沒有說明。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32063/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32063",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

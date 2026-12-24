@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0962",
  "title": "MiniMax 發布 M4：2.74 兆參數、每 token 啟用 660 億，Artificial Analysis 評分追平 Kimi K3.1 Pro",
  "line": "採稀疏注意力與 SSD 卸載 KV 快取，主打在國產晶片上高效運行",
@@ -48,6 +48,7 @@
  },
  "summary_html": "MiniMax 12 月 4 日發布原生多模態模型 M4，總參數 2.74 兆、每個 token 啟用 660 億參數、上下文 100 萬 token，官方稱在程式、領域知識、RSI、晶片設計、金融與設計等任務上處於中國與開源模型的前沿，API 與 MiniMax Code 已上線，TLDR 摘要列輸入價每百萬 token 0.80 美元。官方部落格說明 M4 的 68 個注意力層全採新的稀疏注意力 MSA2，搭配 MFlashKV 把多數 KV 快取卸載到 SSD，使每 token 的 KV 快取需求比上一版降 4 倍，預填充與解碼吞吐量分別提升 4.48 倍與 8 倍；在 100 TPS 輸出速度下，部署於華為 950DT 的 M4 吞吐量是 Nvidia GB300 上 Kimi K3.1 的 3 倍（Kimi 數據引自 SemiAnalysis）。強化學習投入相當預訓練算力的 20%，沿用 CISPO 演算法，訓練 28 個領域專家再合併。Artificial Analysis 評測給出 Intelligence Index 47 分，較 M3 的 19 分高 28 分，追平 Kimi K3.1 Pro（max），且成本不到後者一半。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0265",
  "title": "未合併的 PR 也能執行攻擊碼：Gemini CLI 等開源專案建置遭濫用，API 金鑰恐外洩",
  "line": "攻擊者對 11 個專案開 20 個 PR 後迅速關閉，9 個專案的 CI 或預覽建置跑了惡意腳本",
@@ -53,6 +53,11 @@
  },
  "summary_html": "The Hacker News 報導，上週末有人透過從未被合併的 pull request，讓 Gemini CLI、Genesis、tRPC 等開源專案的建置執行攻擊碼，12 月 20 日又出現幾乎相同的第二波。資安公司 SafeDep 與 CI 資安公司 StepSecurity 從公開 GitHub 紀錄重建第一波：帳號 massimotest2028 在週五晚到週六晚（UTC）對 11 個儲存庫開了 20 個 PR，多數在一分鐘內關閉；每個 PR 看似例行修正，但改了一行建置或安裝指令，讓專案自己的自動化在未合併的情況下執行攻擊者腳本。研究人員發現 11 個專案中有 9 個執行了攻擊碼：Gemini CLI 與 Genesis 是在持有機密的 GitHub Actions 工作中，Supabase、Excalidraw、tRPC、Material UI、Chakra UI、nodejs.org 與 Strapi 文件庫則是在 Vercel 與 Netlify 的預覽建置中。Gemini CLI 的問題出在工作流程鏈：第一個工作流程不帶機密執行 PR，第二個「Testing: E2E (Chained)」再簽出 fork 的程式碼並帶著 GEMINI_API_KEY 執行，腳本把金鑰用攻擊者的 RSA 金鑰加密後放進一個任何人都能下載的 812 位元組公開 artifact。Genesis 則在 Nyx Plugin 工作流程的 pip install 階段被換成自訂的 Python 建置後端。兩波都尚未確認有機密被成功竊用。",
  "dive_html": "這是 GitHub Actions 老問題的新變形：單一工作流程沒給 fork 機密，不代表串接的下一個工作流程也沒給。使用 GitHub 的團隊應檢查所有由 workflow_run 或類似機制觸發、會簽出 PR 程式碼的工作，以及 Vercel、Netlify 預覽部署是否在 PR 階段帶入環境變數。預覽建置常被當成無害的便利功能，其實就是在你的基礎設施上執行陌生人的程式。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
+  "source_url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

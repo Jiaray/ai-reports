@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0726",
  "title": "Meta 示警：惡意網站攻擊舊版 iOS，瀏覽就可能被接管",
  "line": "偵測到入侵跡象的 IG、臉書帳號會被登出，更新 iOS 後才能登入",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Meta 安全團隊 12 月 23 日表示，偵測到有人用惡意程式攻擊執行舊版 iOS 的 iPhone。使用者只要瀏覽受感染的網站，即使沒有下載或點選內容，裝置也可能遭入侵，攻擊者並可能接管裝置上的任何 App。Meta 強調，這不是 Instagram 或 Facebook 的漏洞。公司會向可能仍使用舊版系統的人發送警示；若發現入侵跡象，會先將帳號登出，要求更新 iOS 後再重新登入，系統可能另要求完成帳號安全步驟。無法登入且懷疑帳號遭盜用的人，可到 Facebook 或 Instagram 的 hacked 頁面求助。",
  "dive_html": "對團隊來說，測試機最容易被忽略：為了相容性留在舊版 iOS 的手機，若登入了公司帳號，就應先登出或限制只連測試環境。Meta 沒有公布受影響版本與受害規模，暫時只能以「不是最新版就更新」處理。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/09/04173201/woman-sitting-and-leaning-forward-using-smartphone.jpg",
+  "source_url": "https://infosecu.technews.tw/2026/12/23/meta-security-teams-aware-of-malware-used-to-infect-vulnerable-iphones-and-ipads-running-older-software-versions/",
+  "name": "科技新報"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0342",
  "title": "行銷平台 ClickDimensions 下線，應用程式密鑰遭濫用波及 18 個租用戶",
  "line": "業者要求客戶移除 Entra ID 用戶端密鑰，Huntress 見攻擊者取得 Graph 權杖",
@@ -44,6 +44,11 @@
  },
  "summary_html": "行銷自動化平台 Click（前身 ClickDimensions）因客戶的應用程式密鑰遭「未經授權濫用」，已預防性將平台下線並調查。資安公司 Huntress 說，在其監控的 18 個 Microsoft 365 或 Google Workspace 租用戶都發現這種行為：攻擊者拿到密鑰後，能以應用程式的服務主體身分向 Microsoft Entra ID 驗證，取得該應用程式獲授的所有權限。受影響環境中，密鑰被用來取得 Dataverse、Azure Resource Manager 與 Microsoft Graph 的權杖；其中一個租用戶，攻擊者還接管只靠密碼保護的應用程式擁有者帳號，在三個應用程式新增六組密鑰。Huntress 已替偵測到活動的客戶撤銷密鑰。報導沒有說明密鑰如何外洩。",
  "dive_html": "這與近期的 Ivanti 事件是同一種弱點：第三方平台集中保管客戶密鑰，一處失守就波及所有租用戶。即使沒有用 Click，也該盤點 Entra ID 裡有哪些外部應用程式持有長效密鑰與過大權限。先撤銷密鑰，再查擁有者帳號是否被加了新密鑰，順序不能反。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+  "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

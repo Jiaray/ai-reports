@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0373",
  "title": "Riemann-8K：從黎曼猜想的 Lean 證明庫提煉訓練資料",
  "line": "8,058 筆經形式驗證的示範，讓 Qwen3.8-27B 在 miniF2F 由 39.34% 升至 70.49%",
@@ -38,6 +38,11 @@
  },
  "summary_html": "論文利用 Levent Alpöge 2026 年 11 月公布、與 Claude 共同完成的黎曼猜想證明，從隨附超過 1,700 萬行的 Lean 程式庫製作訓練資料。研究團隊把證明重播到選定步驟，取回當時的目標與可用事實，將中間定理與未完成證明轉成題目，再由四個教師模型作答，並在 Lean 中對照原命題驗證。成果 Riemann-8K 收錄 4,139 個定理的 8,058 筆示範。三款開放權重模型微調後，在四項公開基準的 12 組比較中，訓練後一次作答的成功率都高於訓練前四次作答。Qwen3.8-27B 的 pass@4 在 miniF2F 由 39.34% 升至 70.49%，在 ProofNet 由 8.60% 升至 22.04%。<a href=\"https://github.com/waltonfuture/Riemann-8K\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
  "dive_html": "新意在於把一份巨大的證明當成題庫：每個中間步驟都有上下文，答案又能由 Lean 自動驗證，省去人工標註。少量資料就帶來明顯進步，顯示形式化數學的瓶頸可能是高品質題目而非模型大小。限制是題目集中在特定數學領域，能否推廣到一般軟體驗證還要另外測。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32252/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32252",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

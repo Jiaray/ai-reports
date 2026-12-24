@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0729",
  "title": "Google 談 Gemini 追趕：從小模型快速迭代，重建程式與代理訓練",
  "line": "後訓練主管坦言一年前代理式編程有明顯落差，Ultra 訂閱數已逾兩倍",
@@ -50,6 +50,11 @@
  },
  "summary_html": "Google 刊出與 Google DeepMind 副總裁 Melvin Johnson 的問答，他負責 Gemini 後訓練。Johnson 坦言，一年前 Gemini 3 表現不錯，但代理式編程興起後，團隊「有明顯落差」。他們從頭重建程式與代理資料、後訓練配方和評測流程；因為小模型迭代快得多，先在 Flash 3.5 到 3.8 上緊密循環改進，同時執行歷來最具野心的預訓練。Google 說，自 10 月起陸續推出 Gemini Argon、Carbon、Hydrogen 與 Neon 後，付費的 Google AI Ultra 訂閱數增加逾一倍，Gemini App 使用量也創新高；新模型會交給 10 萬名 Google 工程師測試並蒐集每日回饋。這篇文章在 Hacker News 獲 358 分。",
  "dive_html": "這是 Google 自己的說法，沒有公布訂閱基數，也沒有附對照評測。較具體的訊號是方法：先在便宜的小模型上驗證配方再放大，並把內部工程師當成大規模測試群，這是只賣 API 的對手較難複製的優勢。",
+ "image": {
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "name": "blog.google"
+ },
  "fields": [],
  "sources": [
   {

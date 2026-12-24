@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1109",
  "title": "Dragos 揭露第 10 種工控惡意程式 Turntag，伊朗關聯駭客用它攻擊美國水務系統",
  "line": "Turntag 不需漏洞或管理憑證，鎖定可從網際網路連入、未啟用安全控制的工業控制器",
@@ -52,6 +52,11 @@
  },
  "summary_html": "工控（ICS）資安公司 Dragos 發現第 10 種已知的專為工業控制系統設計的惡意程式，命名為 Turntag，今年已知這類惡意程式數量達到兩位數。Dragos 的對手獵捕員 Jay Deen 對 The Register 表示，只要控制器沒有啟用安全控制、且能從網際網路連入，Turntag 可以不分地點、不分對象地攻擊所有控制器，而被鎖定的控制器都符合這個條件。Deen 形容它是相對「低複雜度」的惡意程式，只有兩個合計約 400 行的 Python 腳本，推測攻擊者可能借助大型語言模型撰寫。它不需要漏洞，也不需要控制器管理憑證，而是搜尋可從網路連入的工業控制器，濫用合法操作人員使用的原生工業協定功能。2026 年 7 月，Dragos 稱為 Struvite 的新威脅組織利用 Turntag 鎖定多國逾 2,000 台對外暴露的 Rockwell Automation 可程式邏輯控制器（PLC）；Deen 稱當時最多 100 個水務單位受影響，隨後美國以外也有通報，Dragos 並與英國政府及受波及的電力設施聯繫。文中指出，專為工控與營運技術設計的惡意程式極為罕見，歷來僅發現 10 種。",
  "dive_html": "這起事件的風險來自「配置」而不是漏洞：攻擊用的是合法的工業協定功能，修補程式幫不上忙，能否擋住取決於控制器是否暴露在網際網路與是否啟用認證。複雜度低、僅 400 行腳本，也意味著門檻低、可複製。對台灣一般遊戲與軟體開發團隊直接影響有限，但營運工控設備的製造與公用事業單位應檢查是否有控制器直接連外。報導未說明 Struvite 與伊朗的關聯依據，這部分屬研究單位的歸因說法。",
+ "image": {
+  "url": "https://image.theregister.com/5317885.jpg?imageId=5317885&x=0&y=36.45&cropw=100&croph=63.55&panox=0&panoy=36.45&panow=100&panoh=63.55&width=1200&height=683",
+  "source_url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+  "name": "The Register"
+ },
  "fields": [
   {
    "name": "影響範圍",

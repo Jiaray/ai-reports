@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0117",
  "title": "研究者提出 GPUScope：網頁可透過共享 GPU 的排隊延遲，猜出另一分頁開著的網站與影片",
  "line": "波鴻魯爾大學與馬克斯普朗克研究所揭露瀏覽器 GPU 側通道，Chrome、Safari、Firefox 皆受影響",
@@ -51,6 +51,11 @@
  },
  "summary_html": "德國波鴻魯爾大學與馬克斯普朗克安全與隱私研究所的團隊打造出稱為 GPUScope 的瀏覽器攻擊，一個網頁可以推測使用者在另一個分頁開著哪個網站或影片。攻擊以 JavaScript 執行，在 Chrome、Safari 與 Firefox 都能運作。原理是各分頁的繪圖工作都排進同一顆 GPU 的佇列，GPUScope 持續丟入極小的工作並計時，另一分頁忙碌時延遲會變長，不同網站與影片造成不同的延遲型態，再由機器學習模型分辨。研究人員拿 100 個熱門網站做測試，只觀察幾秒鐘就猜對約九成；辨識熱門 YouTube 音樂影片則需約 30 秒，結果隨電腦差異很大。多開幾個分頁後準確率大幅下降，但仍有辨識能力。團隊已向 Google、Mozilla 與 Apple 通報，三家都承認風險，但目前優先處理其他類型的漏洞，決定不立即修補；VPN 無法防禦，因為洩漏發生在裝置端。",
  "dive_html": "這是研究層級的側通道，利用門檻是讓受害者開啟惡意頁面並同時有其他敏感分頁，且實驗是在特定條件下取得的準確率，真實瀏覽環境下效果明顯下降，實際威脅有限。值得注意的是三家瀏覽器廠商都選擇暫不修補，代表短期內沒有補丁可裝；企業端能做的是減少在處理敏感工作的同一個瀏覽器工作階段開啟不明網站，或把高敏感作業放到獨立的瀏覽器設定檔。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16140830/spy-browser-tab-1500.webp",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+  "name": "Help Net Security"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0794",
  "title": "ReliaQuest：ARTEX 類代理式攻擊框架占 9 至 11 月重大事件三成，Unit 42 另見 Inception 勒索集團使用",
  "line": "入侵門檻降低，被竊的設定檔憑證成防守關鍵",
@@ -47,6 +47,11 @@
  },
  "summary_html": "威脅情報公司 ReliaQuest 表示，2026 年 9 至 11 月調查的重大事件中，每三件就有一件與 ARTEX 這類代理式攻擊框架有關，其中 ARTEX 占大多數但並非全部。操作者只需用白話下達目標，框架便會規劃攻擊、協調多個 AI 工作者並在失敗時改變策略，可全天候運作。初始入侵點包括未經驗證的檔案上傳、可造成程式碼注入或未授權寫檔的網頁應用程式缺陷、SQL 注入、未修補漏洞與暴露在外的自動化主機；進入系統後會執行 whoami、systeminfo、nltest 等探索指令並搜尋機密。報告指出攻擊得逞，是因為被入侵伺服器的程序本來就能讀取設定檔中的資料庫連線字串、機器金鑰與用戶端密鑰，憑證可被快速取走；ARTEX 行為吵雜，會留下以字母 i 加數字、底線與任務標籤的命名慣例，可供獵捕。The Register 報導，Palo Alto Networks 的 Unit 42 發現資料竊取與勒索團體 Inception 也在近期攻擊中使用 ARTEX；Inception 是新團體，部分研究者推測是 ShinyHunters 改名，或包含未被逮捕的前成員。（ICSDA 評為高危、建議排程處理）",
  "dive_html": "趨勢上的重點是人力成本下降：技術較弱的團體也能同時鎖定更多組織，攻擊者不睡覺也不因第一招失敗而停下。防守上最實際的是憑證管理，修補原始漏洞只是第一步，若伺服器程序能讀到的密鑰已被取走，攻擊者仍可重新進入；因此把密鑰移出設定檔、放進機密管理工具，並準備好快速輪替，比期待擋住所有入侵更可行。報告未列出具體受害組織與總數，三分之一的比例僅限 ReliaQuest 自己調查的案件，不代表全網。",
+ "image": {
+  "url": "https://assets.infosecurity-magazine.com/webpage/og/4b076d83-cc5a-47b2-a1f5-6fead1f4cc44.jpg",
+  "source_url": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/",
+  "name": "Infosecurity Magazine"
+ },
  "fields": [
   {
    "name": "影響範圍",

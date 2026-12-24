@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0581",
  "title": "Google DeepMind 推代理安全監督機制，動作執行前即時攔查",
  "line": "已在 Google 內部保護數千萬次開發動作，開始對 Antigravity 與 Gemini 推出",
@@ -52,6 +52,11 @@
  },
  "summary_html": "Google DeepMind 公布內建安全監督代理的初步評估與技術白皮書，用來防範提示注入攻擊。自主代理會執行指令、讀取外部內容與檔案，攻擊者可把惡意指示藏在網頁、文件或程式碼庫，誘使代理濫用權限外洩資料或執行未授權程式。DeepMind 採混合做法：以固定規則與資安工具為底，再選擇性加入 AI 推理，在代理行動前檢查實際動作，而不只看提示與輸出。例行工作直接放行，偵測到威脅自動阻擋，傳資料到陌生網站、刪除未存檔內容等高風險動作則暫停等人核准或直接停止。公司稱這套機制已保護 Google 內部數千萬次開發動作，並開始向個人用戶推出，先用於 Google Antigravity 的 Auto 模式（執行指令、開啟網頁連結）與 Gemini App 的程式碼執行。",
  "dive_html": "重點是把防線從「判斷提示有沒有惡意」移到「這個動作該不該做」，就算模型被騙，外送資料與刪除仍有一道關卡。自建代理的團隊可以先照同樣思路，把對外連線、刪除與憑證存取列為必須核准的動作。目前成效數字來自 Google 自己，仍需外部測試驗證。",
+ "image": {
+  "url": "https://aihot.news/og/items/npqocaykhnau5s3rsf42p4qs1.png",
+  "source_url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+  "name": "AIHOT"
+ },
  "fields": [],
  "sources": [
   {

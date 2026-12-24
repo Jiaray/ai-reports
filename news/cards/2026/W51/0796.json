@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0796",
  "title": "Node.js 26.15.1 修補 JSON.parse 嚴重記憶體損毀漏洞，免驗證攻擊者可使程式當機、並已展示可執行程式碼",
  "line": "影響 26.x 所有先前版本，Node.js 24 與 22 不受影響",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Node.js 專案 12 月 17 日公告，Node.js 26.15.1 修補 JSON.parse() 中的一個嚴重記憶體損毀漏洞，影響 26.x 系列所有先前版本。JSON.parse() 由 Node.js 內建的 V8 引擎實作，V8 團隊先前已在上游修復，26.15.1 是把修補帶進 26.x。專案稱，遠端且未經驗證的攻擊者只要能把 JSON 送進 Node.js 26 應用程式，就能讓行程當機；而且依私下通報給專案的內容，已被展示可在伺服器上執行任意程式碼。Node.js 24 與 22 因搭載較舊的 V8、不含受影響程式碼，不受影響、不需處理。The Hacker News 的整理另指出，專案呼籲 26 系列使用者升級並重新啟動。素材沒有提供 CVE 編號與 CVSS 分數，也沒有說明是否已有實際攻擊。",
  "dive_html": "JSON.parse 幾乎出現在每個 API 與 webhook 的第一道處理，加上免驗證，風險面很廣；但受影響範圍限定在 26.x，使用 22、24 等 LTS 的服務不必處理，可先盤點容器映像與建置流程中有沒有隱藏的 26.x。升級後必須重新啟動，否則舊版仍在記憶體中運作。目前沒有已遭利用的說法，但專案方說攻擊碼已在私下通報中可執行，補丁公開後被逆向的時間通常很短，對外服務宜優先處理。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

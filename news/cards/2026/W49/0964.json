@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0964",
  "title": "Claude API 以 tool_search_tool_bm25 搭配 defer_loading，可把多伺服器 MCP 工具定義的 token 開銷砍 85% 以上",
  "line": "兩行設定讓上下文一開始只放搜尋工具",
@@ -47,6 +47,7 @@
  },
  "summary_html": "Anthropic 開發者關係的 Ado Kukic 介紹 Claude 上下文管理的兩行改動：加入 tool_search_tool_bm25_20251119（自然語言查詢）或其正則變體，並對很少使用的工具設 defer_loading: true。這樣 Claude 的上下文一開始只有搜尋工具，會搜尋工具名稱、描述與參數名稱，API 預設就地展開最多 5 個匹配項。依文件所述，典型五個 MCP 伺服器的設定在開始工作前就要花約 55k token 放定義，使用搜尋通常可砍掉 85% 以上；他並指載入的工具超過 30 到 50 個後準確率會下降，搜尋後的選擇仍然精準。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

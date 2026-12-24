@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0733",
  "title": "MiniSkydive：免訓練的開源全雙工電腦操作代理",
  "line": "步數比深思型代理少 18.4%，但與閉源 Skydive 仍有明顯差距",
@@ -37,6 +37,11 @@
  },
  "summary_html": "現有開源電腦操作代理多採一問一答，回應太慢；新興的全雙工多模態模型又以語音對話為主，不擅長桌面任務。MiniSkydive 不需另外訓練，靠三項設計補上缺口：把連續的影音感知與動作執行分開，讓代理能邊聽邊做、隨時被打斷；讓快速執行與慢速推理共用同一份上下文；再以精簡的滾動上下文搭配按需調閱的原始紀錄，控制長度。實驗中，它在 OSWorld-Verified 上追平深思型代理，步數少 18.4%，並比即時代理 Freefall 高 28.1%。在自建的 Skydive-Arena 上，它比 Open-Skydive 高 22.6%，但開源代理與閉源的 Skydive 仍有明顯差距。",
  "dive_html": "關鍵在於把「反應快」做成架構問題，而不是重新訓練模型，開源社群因此能直接換用更好的底層模型。限制是即時測試場由作者自建，摘要也沒有列出硬體需求與延遲，實際是否順手仍待他人重現。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35593/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.35593",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

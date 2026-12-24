@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1082",
  "title": "gohugoio/hugo：以 Go 寫成的高速靜態網站產生器",
  "line": "幾秒內產生整個網站，內建圖片、Sass 與 JavaScript 處理",
@@ -41,6 +41,11 @@
  },
  "summary_html": "Hugo 是 Go 寫成的靜態網站產生器，README 稱通常幾秒內就能產生整個網站。它支援多語言、分類系統與彈性範本，常用於企業與政府網站、文件站、作品集與部落格。內建的資源處理包括 CSS 與 Sass 打包、Tailwind CSS 編譯、JavaScript 與 TypeScript 打包，以及圖片裁切與轉檔。Hugo Modules 可透過 Git 儲存庫，在專案間共享內容、佈景與設定。目前分標準版與部署版，後者可直接發布到 Google Cloud、AWS S3 或 Azure 儲存空間。",
  "dive_html": "單一執行檔、不依賴 Node 套件是它最務實的優點，幾年後重建舊網站也不容易因相依套件失效而卡住。缺點是 Go 範本語法較不直覺，互動元件要另外處理。內容多、更新頻繁而互動少的文件站最適合。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/11180687/9d3d8200-abf2-11e9-803c-4cdfde0d22e5",
+  "source_url": "https://github.com/gohugoio/hugo",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0260",
  "title": "Coinbase 證實身分驗證供應商 AU10TIX 遭駭，部分客戶 KYC 證件資料外洩",
  "line": "德州至少 1.7 萬人受影響，外洩含證件號碼、生日與證件照片連結",
@@ -49,6 +49,11 @@
  },
  "summary_html": "BleepingComputer 報導，全球最大加密貨幣交易所之一 Coinbase 表示，攻擊者入侵身分驗證服務商 AU10TIX 後竊取部分 Coinbase 客戶的 KYC 驗證資料。AU10TIX 在 12 月 5 日說明，攻擊者利用其平台漏洞存取客戶組織的資料；Coinbase 在週五寄出的外洩通知中說，AU10TIX 於 11 月 25 日發現未授權者利用其系統漏洞存取多家客戶的身分驗證紀錄，事件完全發生在 AU10TIX 擁有並營運的系統，與 Coinbase 系統無關。外洩資料包括姓名、政府證件的號碼與生日等細節，以及客戶為驗證身分上傳的證件影像與照片連結；Coinbase 稱沒有證據顯示社會安全號碼、信用卡或銀行帳號資訊被存取。Coinbase 未公布總受影響人數，但向德州檢察長辦公室申報有 17,382 名德州居民資料遭存取。The Verge 指出，Coinbase 警告這些資料可能被用來冒充客戶或發送更逼真的釣魚訊息。",
  "dive_html": "KYC 委外讓證件影像集中在少數驗證商手上，一家被攻破就波及多個客戶平台；證件照片外洩無法像密碼一樣重設，長期冒名風險更高。使用第三方 KYC 的服務應檢視資料保存期限與存取範圍，用過即刪而非長期保留。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

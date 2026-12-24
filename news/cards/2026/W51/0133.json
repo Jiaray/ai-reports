@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0133",
  "title": "OpenAI 推出 Skydive：ChatGPT 以語音操控 Mac，速度為先前電腦操作功能的 17 至 26 倍",
  "line": "Skydive 讓 ChatGPT 即時看著螢幕畫面、邊聽邊執行，先開放 macOS 的 Pro 與 Business Premium 用戶",
@@ -52,6 +52,7 @@
  },
  "summary_html": "OpenAI 12 月 14 日推出 Skydive，內建於 macOS 版 ChatGPT 桌面應用，使用者用語音或文字下指令，ChatGPT 即可即時點擊、輸入、編輯檔案並在瀏覽器中操作，還能在螢幕上疊加圖形、標註來說明自己在做什麼。OpenAI 稱它建立在新的 GPT-6.1 Terra 模型上，不再靠解讀一連串截圖，而是接收螢幕的即時影像並直接處理語音；預設速度是既有電腦操作功能的 17 倍，最快檔位可達 26 倍，常在使用者說完需求前就開始第一步。據《The Verge》，在衡量桌面軟體任務的 OSWorld 2.1 基準上，Skydive 約 2 分鐘完成的任務，舊方式需要 11 分鐘。目前開放給歐洲經濟區、英國與瑞士以外的所有 Pro 用戶，以及全球 Business Premium 用戶，OpenAI 說正努力擴及這些地區的 Pro 用戶與 Windows 版。OpenAI 執行長奧特曼（Sam Altman）受訪時把用聲音以人類速度操控 Mac，比作從滑鼠鍵盤轉向多點觸控的轉變。官方說明頁在 Hacker News 獲 966 分。",
  "dive_html": "Skydive 的關鍵變化是把「看螢幕」從截圖輪詢改成即時影像串流，這是 17 倍速度差的主要來源，也讓語音下指令時能邊講邊做，競品（Anthropic、Google、Microsoft 的電腦操作功能）在延遲上若不跟進會顯得遲鈍。報導只給了 OpenAI 自家的 OSWorld 2.1 數字，沒有第三方獨立測試，實際在複雜多步驟任務的成功率與錯誤成本還待觀察。持續傳送螢幕影像也帶來隱私與企業資安問題，《The Register》提到官方稱串流資料不保留，但企業導入前仍須確認資料處理條款。先限定 macOS 與付費用戶，並排除歐盟、英國、瑞士，顯示法規遵循仍是部署速度的限制。",
+ "image": null,
  "fields": [],
  "sources": [
   {

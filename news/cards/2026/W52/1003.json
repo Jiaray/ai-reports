@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1003",
  "title": "AI 加速攻擊，資安業者主張監控中心改用自主代理",
  "line": "Unit 42 記錄 14 小時外洩 2.5TB 的案例，稱人力判讀已追不上",
@@ -44,6 +44,11 @@
  },
  "summary_html": "CSO Online 刊出的文章主張，現行資安監控中心是為人類對手的速度設計，面對 AI 攻擊已落後。Palo Alto Networks 的 Unit 42 記錄到攻擊者在 14 小時內竊走 2.5TB 資料，也示範只花 1 美元、約 30 分鐘，就能做出足以要求重設憑證的主管深偽語音；語言模型產生的惡意 JavaScript，躲避防毒的效果與專用混淆工具相當。作者認為，防守方需要在人類設定的護欄內自主判斷與行動的 AI 代理。另一則案例是主題樂園業者 Village Roadshow 導入 Palo Alto 平台，整併 17 套工具，案件量由 1,400 件降到 20 件。",
  "dive_html": "論點與案例都指向同一家廠商的產品，1,400 降到 20 也沒說明是合併還是漏掉，不能直接當成效。值得採納的是成本變化：語音偽造便宜到不值一提，客服與財務流程若還用聲音認人，現在就該改成回撥或雙人確認。",
+ "image": {
+  "url": "https://www.csoonline.com/wp-content/uploads/2026/12/4265016-0-08646500-1798050256-shutterstock_2212675527.jpg?quality=50&strip=all&w=1024",
+  "source_url": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+  "name": "CSO Online"
+ },
  "fields": [
   {
    "name": "影響範圍",

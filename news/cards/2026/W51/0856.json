@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0856",
  "title": "OpenCode 桌面版 v2.6.0 宣布捨棄 Electron，改用 Rust 的 Rune，稱最高快 100 倍、安裝檔縮小 40%",
  "line": "同一版本把桌面與網頁版合併為同一個 App，並新增 JavaScript 外掛與子代理兩層預設",
@@ -46,6 +46,11 @@
  },
  "summary_html": "AI 程式代理工具 OpenCode 在 v2.6.0 更新日誌（HN 864 分）宣布「告別 Electron」：改用 Rust 的 Rune 重寫原生桌面與網頁版，同一個 App 可在瀏覽器中執行。官方稱效能最高快 100 倍，Windows 工作管理員中最低約 40 MB CPU／90 MB GPU 記憶體，安裝檔最多縮小 40%，啟動時不載入 Chromium，並自動從 v2.5.1 遷移。同版本其他變更：實驗性 JavaScript GUI 外掛（無需建置的純 .js 外掛與 plugin.toml 清單，以 `opencode plugin add` 安裝並可 `--plugin-hot` 即時重載）；自動化工作台與就地編輯，移除 30 秒程式碼上限；自動壓縮配合官方供應商，1M 上下文的 Claude 模型約在 367k token 壓縮（原 850k），直連 OpenAI API 的 GPT-6.1 以上上限為 500k；預設子代理巢狀層數由 1 提高到 2，本機工作階段可直接建立並傳訊給其他工作階段；新增側邊欄與分頁拖出視窗等介面調整。以上效能數字為官方宣稱，素材沒有獨立測試。",
  "dive_html": "這屬於「AI 程式代理工具從 Web 技術堆疊轉向原生」的趨勢，對常駐背景的開發工具而言，記憶體與啟動時間是實際痛點；但遷移到自家框架 Rune 也帶來外掛與跨平台相容性風險，且 100 倍僅是「最高」數字。預設把 Claude 長上下文壓縮點調到 367k，也顯示代理工具在成本與品質之間改以供應商建議值為準。",
+ "image": {
+  "url": "https://opencode.ai/og/changelog-release-f93d336273.png",
+  "source_url": "https://opencode.ai/changelog/v2.6.0",
+  "name": "opencode.ai"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0983",
  "title": "Meta 釋出 30B 開放權重模型 Muse Glimmer 1.5，主打單張消費級 GPU 跑代理與編碼",
  "line": "採 Apache 2.0 授權，Meta 稱與 Haiku 5.5 相當，並同步釋出本地推論引擎 muse-inference",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Meta 12 月 18 日發布 Muse Glimmer 1.5，是 300 億參數的稠密多模態模型，權重以 Apache 2.0 授權下載，可在支援的 GPU 與相容 Mac 上本地執行。官方訴求包括可靠的工具呼叫、重啟後保留狀態與自管記憶，能連續數小時執行代理工作，也能讀取螢幕與文件、操作應用程式。Meta 公布的基準中，Muse Glimmer 1.5（xhigh）在 AutomationBench-AA 得 65.0（前代 1.0 為 6.8）、DeepSWE v1.1 得 74.1、Terminal-Bench 4.1-AA 得 34.9、OSWorld v2.1 得 32.1，高於同表的 Qwen 3.8-27B 與 Qwen4-35B-A3B。《The New Stack》報導 Meta 稱它與 Haiku 5.5 相當，並同時發布本地推論引擎 muse-inference。HN 討論串獲 253 分。",
  "dive_html": "單張消費級 GPU 就能跑到這種代理與編碼成績，對想把代理放在本地、避開 API 費用與資料外送的團隊很有吸引力。不過比較表是 Meta 自選的對手與基準，前代數字低到近乎失靈，顯示新舊版本的評測口徑可能有調整，採用前宜用自己的任務實測。",
+ "image": {
+  "url": "https://dev.meta.ai/social/og-build-with-muse.png",
+  "source_url": "https://dev.meta.ai/models/muse-glimmer",
+  "name": "dev.meta.ai"
+ },
  "fields": [],
  "sources": [
   {

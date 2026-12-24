@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0705",
  "title": "Cocos Creator 3.8.8：論壇實測整理 EDITOR／PREVIEW／EDITOR_NOT_IN_PREVIEW 在三種執行情境的值",
  "line": "Game 面板播放時 PREVIEW 仍是 false，須用 EDITOR && !EDITOR_NOT_IN_PREVIEW 判斷",
@@ -42,6 +42,7 @@
  },
  "summary_html": "Cocos 中文社區一則技術帖（Creator 3.8.8）回應「元件開了 @executeInEditMode(true)，用 `if (EDITOR) return` 後在編輯器按 Game 面板播放時動畫也被跳過」的問題。作者在公開樣例副本中加日誌，分別在場景編輯、瀏覽器預覽與 Game 面板播放時印出 `cc/env` 的三個值：場景編輯 EDITOR=true、PREVIEW=false、EDITOR_NOT_IN_PREVIEW=true；瀏覽器預覽 false/true/false；Game 面板播放 true/false/false。因此在 Game 面板播放時 PREVIEW 仍為 false，只想在預覽顯示除錯資訊可寫 `PREVIEW || (EDITOR &amp;&amp; !EDITOR_NOT_IN_PREVIEW)`（PREVIEW 也涵蓋模擬器），專查 Game 面板用 `EDITOR &amp;&amp; !EDITOR_NOT_IN_PREVIEW`，動畫要在預覽與構建都播而只跳過場景編輯時用 `!EDITOR_NOT_IN_PREVIEW`。作者並提到自己維護的開源工具 Cocos Creator MCP Kit 在開啟 Game 面板時 preview_info.platform 仍顯示 browser，該值記的是工具列偏好，要確認實際執行端須看 [PreviewInEditor] 日誌與畫面，並徵求 5 位使用 Codex、Claude Code 或 Cursor 的開發者試用。",
  "dive_html": "這是社群成員的實測結果而非官方文件，只在 3.8.8 與作者的樣例中驗證；它說明用 EDITOR 提前返回的腳本會同時影響場景編輯與 Game 面板播放。對維護 3.8 的專案，需確認各個預覽情境的分支是否符合預期。",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0480",
  "title": "微軟宣布 Windows 11 與 Windows Server 後續版本不再支援傳統 BIOS 與 CSM，2027 年 1 月起 Insider 版本不再提供",
  "line": "以 BIOS 模式開機的 PC 與虛擬機（含第一代 Hyper-V）新版本將無法啟動或重新安裝",
@@ -48,6 +48,7 @@
  },
  "summary_html": "微軟在支援文件 KB5142933 宣布，Windows 11 與 Windows Server 的後續版本將移除對傳統 BIOS 與相容性支援模組（CSM）的支援。ComputerBase 說明，自 2027 年 1 月起，以傳統 BIOS 模式運行的 PC 與虛擬機不再獲得新的 Windows 11 與 Windows Server Insider 預覽版，重新安裝也會失敗，安裝程式顯示「PC 必須使用 UEFI 韌體（不支援傳統 BIOS）」；由於移除了 BIOS 開機所需元件，後續版本的安裝媒體只能以 UEFI 啟動，繞過系統需求檢查也不足以解決。影響不只純 BIOS 主機板，也包含 UEFI 韌體但以 CSM 模式開機的機器；既有 Windows 版本不受影響。微軟的理由是開機安全：UEFI 是 Secure Boot、Measured Boot 與目前啟動元件簽署憑證的基礎，傳統 BIOS 不支援這些保護。Solidot 轉述微軟博客，Windows Server 2028 也將不支援 BIOS，第一代 Hyper-V 虛擬機同受影響。",
  "dive_html": "對企業與開發環境最直接的影響是舊虛擬機與老舊工控、測試機，需要把 VM 改為第二代或轉換開機模式；一般使用者只要是以 UEFI 開機就不受影響，但仍可能因 CSM 而中招。",
+ "image": null,
  "fields": [],
  "sources": [
   {

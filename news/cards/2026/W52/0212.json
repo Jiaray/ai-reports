@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0212",
  "title": "scenario-labs/skills：讓 AI 代理經 Scenario MCP 產出影像、影片、音訊與 3D，並附操控 Blender、Unreal 的專家技能",
  "line": "數十個技能負責選模型、先估價再花錢、維持角色與品牌一致，支援 Claude Code、Cursor 等 70 多種代理",
@@ -46,6 +46,11 @@
  },
  "summary_html": "這組 Agent Skills 教 AI 編程代理（Claude Code、Cursor、Codex、Copilot 等 70 多種）透過 Scenario MCP 伺服器產出可上線的內容，包括影像、影片、音訊、貼圖、天空盒、3D 資產與自訓模型，鎖定遊戲、娛樂等創意領域。技能涵蓋靈感發想、多參考圖、商品照、品牌套件、分鏡、漫畫、遊戲資產、精靈動畫、試玩廣告、影片剪輯與調色、音樂與配音、一致性與身分庫、模型訓練、品質把關與比較，並各自對應 GPT Image、Seedream、Gemini、Veo、Kling、Runway、ElevenLabs、Meshy 等模型；README 強調技能會挑合適模型、先估價再花費，並維持角色與品牌一致。清單最後的「專家工具」不經 Scenario MCP，而是由技能團隊操控本機安裝的 ZBrush、Blender、Maya、3ds Max、Unreal Engine、Unity、Godot、Roblox Studio 與 After Effects，內容整理自專家教學、研討會演講與官方文件，各資料夾 README 記錄了建置與驗證程度。可用 npx skills add 一次安裝。以 Python 撰寫，今日在 GitHub 日榜新增 102 顆星。",
  "dive_html": "對遊戲團隊，值得注意的是 DCC 工具那一層：讓代理直接驅動 Blender、Unreal 等本機軟體，把美術流程也納入代理自動化，而不只是呼叫生成 API。Scenario 主體部分則綁定其商用 MCP 服務，屬廠商生態的入口；專家技能的可靠度 README 自承驗證程度不一。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/da668e0fd1e2f132d6780c5d701348d2ea9e7c4780cc09e41d9c4a4e70443561/scenario-labs/skills",
+  "source_url": "https://github.com/scenario-labs/skills",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

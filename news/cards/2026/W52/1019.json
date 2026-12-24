@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1019",
  "title": "Latent Space 專訪 OpenAI：持續模式讓代理獨立工作逾一天",
  "line": "開發者體驗主管談 GPT-6.3 長時間任務、Skydive 與個人代理 Dots",
@@ -50,6 +50,11 @@
  },
  "summary_html": "Latent Space 訪問 OpenAI 歐非中東區開發者體驗與社群主管 Vaibhav Srivastav，談 GPT-6.3 Astra 的「持續模式」、語音操作電腦的產品 Skydive，以及個人代理 Dots。他說一年前的模型不論接到什麼任務，頂多做半小時到 45 分鐘就放棄；後來的「目標模式」靠多輪對話逼近結果，但每輪之間會遺失脈絡。持續模式則把整個任務放進單一超長的一輪，可獨立工作數小時，有時超過一天，目前可在 Codex 與 Responses API 使用。除了社群常見的 3D 示範，他說程式碼遷移、升級與舊系統的資安稽核等枯燥工作也大幅增加。他自己用它從 OpenAI 開發者文件中移除 2 萬到 3 萬行程式碼。",
  "dive_html": "值得聽的是實務分界：長時間代理最適合結果容易驗證、範圍明確的工作，像遷移與刪減程式碼。來賓是 OpenAI 員工，談的多是成功案例，沒有交代失敗率與費用；一輪跑上一天若方向錯了，浪費也同樣可觀，動手前先寫好驗收條件比選模型更重要。",
+ "image": {
+  "url": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png",
+  "source_url": "https://latent.space/p/openai-agentic-modes/",
+  "name": "Latent Space"
+ },
  "fields": [],
  "sources": [
   {

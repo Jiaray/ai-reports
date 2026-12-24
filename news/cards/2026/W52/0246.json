@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0246",
  "title": "OpenAI 推資安模型 GPT-6.2 Cyber，放寬防禦者使用限制",
  "line": "只開放給審核過的 Daybreak Red 團隊，OpenAI 稱它能串六個漏洞取得設備 root",
@@ -54,6 +54,11 @@
  },
  "summary_html": "OpenAI 12 月 21 日向 Daybreak Red（經審核的防禦者方案）中的部分團隊推出資安專用模型 GPT-6.2 Cyber，並放寬部分原本妨礙資安人員使用模型的護欄。OpenAI 自評在 ExploitBench Plus（測試能否把已知漏洞變成攻擊 Chrome 部分元件的可用程式）上，得分高於 GPT-6.3 Astra、Google Gemini Titanium 與 Anthropic Claude Mythos 5.2，但耗用的 token 是 Astra 的兩倍。OpenAI 稱模型幾乎不需人類指揮，前身版本曾在一套主流行動作業系統中找到多個漏洞，GPT-6.2 Cyber 與 GPT-6.3 Astra 也各自在 DeepBinary 找到估計賞金逾 100 萬美元的 Windows 核心漏洞。The Register 報導，它分析一家未具名廠商的網路安全設備韌體，串起核心與使用者空間的六個漏洞，讓遠端攻擊者免驗證取得 root。價格未公布；OpenAI 9 月曾承諾提供 10 億美元補貼給關鍵基礎設施等資源不足的防禦者，但未說明用了多少。TechCrunch 提到，摩根大通執行長戴蒙據報把付錢給 AI 公司買防護比喻為「向縱火犯買滅火器」。",
  "dive_html": "防禦方要用最強的攻擊型模型才能跟上，形成納德拉所說的「永久稅」：模型越強、防守成本越高。對企業資安團隊，這代表韌體與嵌入式設備（防火牆、VPN 設備）的漏洞會被更快找出，修補週期需要再壓縮。OpenAI 只給審核過的對象，但同級能力外流或被對手複製只是時間問題，該假設攻擊方也具備類似能力。",
+ "image": {
+  "url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+  "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "name": "TechCrunch"
+ },
  "fields": [],
  "sources": [
   {

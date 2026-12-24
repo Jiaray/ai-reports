@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0257",
  "title": "假冒 IT 客服 Teams 來電後，員工帳號 88 分鐘內出現 2.2 萬筆 SharePoint 下載",
  "line": "Ontinue 研判登入資料遭誘騙重複利用，但無法證實資料外流細節",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Infosecurity Magazine 報導、ICSDA 整理，資安公司 Ontinue 調查一起 12 月 15 日的 Teams 語音釣魚：外部來電者假冒 IT 支援，先使用 Quick Assist，再要求員工在瀏覽器開啟 Microsoft 365 Copilot 工作階段、打開開發者工具並複製一長串字串，員工稱把字串貼到一次性訊息分享服務。之後同一員工身分在 UTC 14:59 至 16:28 約 88 分鐘內產生 22,820 筆 SharePoint 下載，平均每分鐘約 258 筆、橫跨數十個站台。初步檢查帳號沒有可疑新登入，調查人員後來以共用權杖與工作階段識別碼，把下載對應到第一筆下載前約 4 分鐘的一次成功非互動式登入。Ontinue 強調這只能串起活動，不能證明權杖遭竊或重放，也無法確認被複製的內容與實際被取走多少檔案；它的主要判斷是來電者誘使員工交出既有登入資料並重複利用。ReliaQuest 11 月 12 日曾描述類似流程並歸因 Luna Moth，但 Ontinue 認為手法相似不足以指認幕後者。",
  "dive_html": "這起事件的難點在「看起來很正常」：用戶端本來就能持續用既有權杖，帳號審查自然看不到新登入，只有下載速度露出破綻。Microsoft 365 是常見的協作平台，團隊應把「別照陌生人指示開開發者工具、複製字串」寫進規範，並把大量下載告警設好；ICSDA 觀點也指出，社交工程的目標已從密碼擴大到工作階段資料。",
+ "image": {
+  "url": "https://assets.infosecurity-magazine.com/webpage/og/1de0c89f-9ec5-4983-a4b8-246fa264e90d.jpg",
+  "source_url": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
+  "name": "Infosecurity Magazine"
+ },
  "fields": [
   {
    "name": "影響範圍",

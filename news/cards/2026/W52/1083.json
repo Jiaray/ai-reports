@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1083",
  "title": "mongodb/mongo：MongoDB 資料庫伺服器原始碼",
  "line": "包含資料庫主程式與分片路由，採 SSPL 授權而非傳統開源",
@@ -40,6 +40,11 @@
  },
  "summary_html": "這是 MongoDB 資料庫的原始碼，主要元件是資料庫伺服器 mongod 與分片路由程式 mongos。README 提供以 Homebrew、Docker 安裝，以及啟動單機資料庫、用 mongosh 連線的方式，也附圖形工具 Compass 的安裝指令。授權是重點：2018 年 10 月 16 日前的版本採 AGPL，之後所有版本與舊版修補都採伺服器端公共授權（SSPL）v1。README 的說法是「免費且可取得原始碼」。",
  "dive_html": "自己產品內部使用通常不受 SSPL 影響，但若打算把 MongoDB 包成雲端服務販售，就必須連管理程式一起公開，商業風險要先問法務。另一點是，昨日公布的重大漏洞出在管理工具 Ops Manager，並非這個資料庫本身，兩者不要混淆。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/44d193ce6796a96c6d01695b7d7ac036a9e141ea625c4703289beb7d49ed0fd2/mongodb/mongo",
+  "source_url": "https://github.com/mongodb/mongo",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

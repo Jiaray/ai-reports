@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1124",
  "title": "HKUDS/Vibe-Trading：自然語言驅動的個人交易代理，含回測、因子庫與券商資料連接",
  "line": "v0.1.21 重建研究與交易引擎，Alpha Zoo V2 與 Backtest V2 加入成交、費用與滑價模擬",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Vibe-Trading 是以 Python 實作的個人交易代理專案，標語為「一行指令讓你的代理具備完整交易能力」，今日在 GitHub 日榜新增 62 顆星，README 稱在 2026 年 11 月 4 日的 GitHub 主題星數排名中，回測第 1、演算法交易第 3、量化金融第 4。最新版本 v0.1.21（12 月 19 日，以 pip 安裝）宣布研究與交易引擎重建、外部 PR 重新開放；新增 Paper 模擬帳戶的專案審查比較（可標出先前紀錄是否被更動並保留兩份快照）、IBKR 成交修正（以 --include-executions 查詢，分三筆成交的訂單會顯示三個 ID），且同一個實盤交易提案同時被兩次確認時只會啟用一份授權。12 月 18 日的 Alpha Zoo V2 與 Backtest V2 讓使用者選兩個因子、每週對六檔美股排名並持有前兩名，日線回測以收盤訊號在隔日開盤下單，每筆訂單限制為過去 20 個交易日平均日成交量的 5%，再比較目標部位與模擬成交、手續費和滑價，並可在 Research Lab 先看樣本外報酬再開 Paper 帳戶。12 月 17 日加入投資組合權重警示（例如 AAPL 權重由 10% 升至 13% 就觸發 3 個百分點的警示）與額外 5 個基點滑價的重播測試，以及不授予下單權限的券商資料請求檢查（vibe-trading connector list --evidence）。12 月 16 日起支援關閉瀏覽器後透過 Telegram、Discord 或電子郵件接收結果、匯出回測 CSV 或代理 PDF，並提供引導式設定；12 月 15 日支援回測期間繼續聊天、回撤時觸發研究。",
  "dive_html": "專案把回測、紙上交易與券商資料串在同一個代理工作流程，亮點是對成交量、滑價與費用的保守模擬，以及「資料請求與下單權限分離」的安全設計，這是金融類代理的必要護欄。README 的星數排名與功能皆為專案自述，沒有提供任何策略績效；回測結果不等於實盤表現，且該專案並非投資建議。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/9488733b9a2ba595d77446a1e23b069bc57e597b891e3c481d436829e7a154bd/HKUDS/Vibe-Trading",
+  "source_url": "https://github.com/HKUDS/Vibe-Trading",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

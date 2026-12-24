@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0373",
  "title": "開源部署平台 Bex 供應鏈攻擊：惡意提交把生產環境機密傾印到公開 GitHub Actions 日誌",
  "line": "攻擊者以維護者身分直推 main，並修改專案自己的日誌遮蔽器放行機密",
@@ -47,6 +47,7 @@
  },
  "summary_html": "Socket 與 StepSecurity 研究人員發現，針對 bex-co/bex 儲存庫的軟體供應鏈攻擊，利用 GitHub Actions 建置日誌外洩機密。Bex 是開源、可自架的部署平台，約 219 個 fork、2,000 顆星，主打「AI 原生」的 Render 替代品。惡意提交以維護者的 Git 身分（puncsky）直接推送到 main、未經 PR 或審查，在四個 CI 腳本中植入收集憑證的掛鉤，並修補專案自己的日誌遮蔽器讓被竊資料通過，使公開建置日誌成為不需對外連線的外洩管道。攻擊在近兩個半小時內分三個階段：第一階段把執行環境與生產 kubeconfig 送到遠端伺服器；第二階段不連網，而是把編碼後的機密印進公開日誌並修補遮蔽器；第三階段用組織的 GitHub App 在短命分支推送專用的機密傾印工作流程。報導並指攻擊修改了 fetch-app-kubeconfig.sh 等腳本，並列出外送位址。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

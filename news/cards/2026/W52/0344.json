@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0344",
  "title": "法國 ANSSI 建議 ECC 至少 384 位元、RSA 至少 3072 位元過渡",
  "line": "若加長金鑰比轉換後量子密碼更快完成，建議優先實施",
@@ -47,6 +47,11 @@
  },
  "summary_html": "法國國家資訊系統安全局（ANSSI）12 月 18 日公布橢圓曲線密碼學與後量子密碼轉型的最新建議，並將修訂主要密碼學指引。ANSSI 說，自 12 月 4 日就 AI 研究對密碼學的影響發表聲明以來，美國國家安全局、大型科技業者與學術界的消息，讓外界必須重新檢視橢圓曲線離散對數問題的難解性，而它正是 ECC 安全性的基礎。除了重申加速後量子轉型，ANSSI 建議先加長傳統金鑰：ECC 至少 384 位元、RSA 至少 3072 位元，能更大更好。金鑰交換方面，主要網路協定已支援混合式後量子機制，應盡快導入；數位憑證的後量子技術尚未充分成熟，可先改用上述強度的簽章，憑證機構現在就要規畫。ANSSI 也要求組織聯繫供應商、盤點使用情況，並讓產品能快速更換演算法。",
  "dive_html": "這份建議的實用處在於給出過渡順序：金鑰交換先上混合式，憑證則先加長。常見的 256 位元曲線因此落在建議門檻之下，許多 TLS 憑證與簽章設定都會受影響。對開發團隊，第一步不是換演算法，而是找出哪些函式庫、裝置與合作夥伴把曲線寫死。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/fa_guo_anssiti_chu_pqczhuan_xing_guo_du_jian_yi_ecczhi_shao_cai_yong_384wei_yuan_rsazhi_shao_3072wei_yuan_jiang_xiu_ding_zhu_yao_mi_ma_xue_zhi_yin_.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181554",
+  "name": "iThome 資安"
+ },
  "fields": [
   {
    "name": "影響範圍",

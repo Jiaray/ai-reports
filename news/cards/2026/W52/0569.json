@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0569",
  "title": "釣魚套件 Demon Cookies 繞過多因素驗證，盜取 Microsoft 365 帳號",
  "line": "12 月 11 日一波攻擊以假 Adobe Sign 簽署請求誘使收件者點擊",
@@ -46,6 +46,11 @@
  },
  "summary_html": "The Hacker News 報導，研究人員揭露一款先前未公開的中間人（AitM）釣魚套件 Demon Cookies，即使受害者已啟用多因素驗證，仍可奪走 Microsoft 365 帳號的存取權。資安公司 ZeroBEC 在 2026 年 12 月 11 日觀察到一波活動，信件偽裝成 Adobe Sign 的簽署請求，引誘收件者點擊。報導整理沒有說明受害者數量、受害產業或實際損失，也沒有交代套件完整的攻擊流程。這類中間人攻擊一般會居中轉送登入流程，再取得登入後的工作階段憑證，因此驗證雖然通過，帳號仍可能被接管。",
  "dive_html": "簡訊碼與推播核准都擋不住這種手法，能擋的是綁定網域的 FIDO2 或通行金鑰。年底是簽約旺季，財務、法務與業務最容易對簽署信失去警覺，可以優先替這些人換驗證方式。偵測上，留意同一工作階段突然換地點或裝置，比等使用者回報快。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+  "source_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

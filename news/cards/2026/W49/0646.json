@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0646",
  "title": "Django 發布 6.1.4、6.0.11、5.2.20 修補七個漏洞，含 CVSS 9.0 的 Django4Shell（CVE-2026-124827）",
  "line": "這是 GeoDjango 柵格欄位的第三次修補，攻擊者可控制檔案路徑與內容而達成遠端程式碼執行",
@@ -45,6 +45,7 @@
  },
  "summary_html": "Django 維護者發布 6.1.4、6.0.11 與 5.2.20，修補七個安全漏洞，其中最嚴重的是 CVE-2026-124827（CVSS 9.0），由 Robusta Technology Group 的 Mohamed K. Fathy 命名為 Django4Shell。它是 CVE-2026-87890 的不完整修補，後者又是 8 月已處理的 CVE-2026-15307 的不完整修補；這條線都出在 GeoDjango（django.contrib.gis）的空間查詢柵格解析，前者是任意檔案寫入導致遠端程式碼執行、中間一個是以 GDAL VRT 酬載造成 SSRF。這次問題在於保護沒涵蓋 RasterField 賦值路徑，Fathy 說攻擊者可透過精心構造的 JSON 柵格內容控制目標路徑、檔案內容與檔名。10 月版本說明提醒，以位元組提供的柵格值須先包成 GDALRaster 才能用於空間查詢（此為向後不相容變更），並再次提醒所有不可信輸入都應先驗證。",
  "dive_html": "只有用到 `django.contrib.gis` 且讓使用者上傳或提交柵格資料的網站才實際暴露，多數一般 Django 站台風險有限。重複三次修補都出在同一模組，說明該解析路徑的防護以補洞方式堆疊，升級後仍應從資料邊界驗證輸入，而不只靠框架更新。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

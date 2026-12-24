@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0957",
  "title": "卡巴斯基揭露講中文駭客以 EagerBee 後門與 HiveMind 外掛長期監控俄羅斯與白俄羅斯數十個機構",
  "line": "HiveMind 外掛支援逾 50 項指令，最早可追溯到 2022 年，初始入侵途徑仍不明",
@@ -47,6 +47,7 @@
  },
  "summary_html": "卡巴斯基報告指出，講中文的駭客團體對俄羅斯與白俄羅斯數十個機構發動網路間諜行動，最早可追溯到 2022 年；EagerBee 後門程式的新外掛 HiveMind 支援逾 50 項指令，可竊檔、遠端控制、橫向移動並加裝其他惡意程式。攻擊者使用 EagerBee、ShadowRelay 與 PhantomNet 三套工具，卡巴斯基歸因於名為 CoughingDown 的講中文團體，但不排除多個團體分工。ShadowRelay 讓攻擊者能與沒有直接連外能力的受害電腦通訊，更新版 PhantomNet 負責安裝前兩者，僅在不到 10 個機構被偵測到，皆為俄羅斯的政府、科學或教育機構。受害者包含政府機關、科學與教育機構與大小企業；EagerBee 在俄羅斯最早的使用可追溯到 2022 年 4 月，HiveMind 自 2024 年 7 月起用於攻擊俄羅斯組織。部分活動與先前揭露的 HelloNet 行動有關。ICSDA 評為高危。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

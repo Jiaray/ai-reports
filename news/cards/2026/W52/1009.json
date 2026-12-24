@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1009",
  "title": "Epoch AI：筆電跑得動的開放模型，約 11 個月追上前沿",
  "line": "48GB MacBook Pro 可跑的模型，能力平均落後最強系統 11.2 個月",
@@ -44,6 +44,11 @@
  },
  "summary_html": "研究機構 Epoch AI 分析 2024 年 1 月以來的模型後指出，能放進 48GB MacBook Pro 的最強開放權重模型，平均花 11.2 個月追上前沿模型，衡量標準是該機構的能力指數 ECI。這類模型在程式與科學推理最接近前沿，在記憶事實上落後最多。名單中目前分數最高的是 Meta 12 月 18 日釋出的 300 億參數模型 Muse Glimmer 1.5，得 156.3 分；其次是 Thinking Machines 的 Inkling 2 Mini（151.0 分）與阿里巴巴的 Qwen 3.8 27B（150.7 分）。Epoch AI 也在同款筆電上，用得分最高的三個模型跑程式代理任務，確認實際可用。",
  "dive_html": "對有資料外流顧慮或想省 API 費用的團隊，結論很直接：一年前非得上雲的程式代理工作，現在可以在本機做。弱點也清楚，參數少就記不住事實，因此本機模型要配檢索，不能單靠它回答知識題。11 個月是平均值，綜合指數也會掩蓋個別任務的差距，採用前仍要用自己的工作測。",
+ "image": {
+  "url": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "name": "epoch.ai"
+ },
  "fields": [],
  "sources": [
   {

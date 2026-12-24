@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0042",
  "title": "SnailSploit/Claude-Red：給 Claude Skills 系統用的攻擊性資安技能庫",
  "line": "以 SKILL.md 形式提供從 SQL 注入到 EDR 規避的紅隊方法論",
@@ -42,6 +42,11 @@
  },
  "summary_html": "claude-red 是為 Claude Skills 系統整理的攻擊性資安技能庫，每項技能是一份結構化的 SKILL.md，依對話觸發條件按需載入（不用的技能不占上下文）。分類包含網頁應用 16 項、無線 14 項、基礎設施與紅隊 7 項、漏洞利用開發 6 項、模糊測試 4 項，另有身分認證、Active Directory、雲端、行動、物聯網、容器與 Kubernetes、CI/CD、密碼學、提權與後滲透等。README 列出用途為授權紅隊、賞金分流、安全研究、CTF 與操作員訓練，並提供互動式安裝腳本與可選類別。語言為 Python，當日新增約 188 星。",
  "dive_html": "值得注意的是它把攻擊方法論包成可被代理按需載入的技能，降低 AI 輔助滲透的門檻；同時也提高被濫用的風險，團隊應把它視為雙面工具。實際效果沒有基準數據。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/1f7ecd903dcac7ef4854b920d5f148babd8bf9932dfbe42b7052bc2128d276f3/SnailSploit/Claude-Red",
+  "source_url": "https://github.com/SnailSploit/Claude-Red",
+  "name": "GitHub Trending"
+ },
  "fields": [
   {
    "name": "影響範圍",

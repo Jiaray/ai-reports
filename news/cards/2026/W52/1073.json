@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1073",
  "title": "mrdoob/three.js：輕量、跨瀏覽器的 JavaScript 3D 函式庫",
  "line": "內建 WebGL 與 WebGPU 渲染器，另有 SVG 與 CSS3D 擴充",
@@ -38,6 +38,11 @@
  },
  "summary_html": "three.js 的目標是打造容易使用、輕量、跨瀏覽器的通用 3D 函式庫。目前的建置只包含 WebGL 與 WebGPU 渲染器，SVG 與 CSS3D 渲染器以擴充套件提供。README 以旋轉方塊示範基本流程：建立場景、相機、幾何與材質，再由渲染器把畫面加進網頁並逐幀更新。專案附有範例、文件、手冊與遷移指南。完整複製含歷史的儲存庫約需下載 2 GB，README 建議用淺層複製減少下載量。",
  "dive_html": "對 H5 遊戲團隊，它的定位是繪圖層而非完整引擎，沒有內建物理、動畫編輯或關卡工具，適合需要精細控制或把 3D 嵌入既有網頁的專案。WebGPU 已與 WebGL 並列，新專案可以評估，但仍要準備裝置不支援時的退路。版本更新頻繁，升級前務必看遷移指南。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/576201/6c52fa00-6238-11eb-8763-f36f6e226bba",
+  "source_url": "https://github.com/mrdoob/three.js",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

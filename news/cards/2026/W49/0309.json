@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0309",
  "title": "Netflix 發表 Glownet 模型，可把 8-bit SDR 素材轉成 16-bit 4K HDR",
  "line": "模型輸出 ACES2065-1 格式，目前只在少量製作專案測試且鏡頭須人工逐一檢查",
@@ -46,6 +46,7 @@
  },
  "summary_html": "IT之家報導，Netflix 推出 Glownet 模型，可把壓縮的 SDR 素材處理成適合專業影視製作的 HDR 內容。官方稱模型能把8-bit 色深提升到16-bit，擴大動態範圍與色域，並把解析度拉到4K。與傳統生成式 AI 不同，Glownet 會生成對應具體場景的後設資料，反映現實世界的光線與色彩；輸出採 ACES2065-1 格式，可直接進入視覺特效與調色的 ACES 工作流。模型有三個模組：Structure Engine 負責消除畫面瑕疵並提升解析度與色彩位深，且保留創作者設定的景深；Scene Engine 依整幅畫面估算場景亮度與色彩；Color Engine 負責擴大動態範圍與色域。Netflix 目前在少量影視製作專案測試，任何可能出現在最終成片的鏡頭仍需人工逐一檢查。Hacker News 上相關討論獲177分。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

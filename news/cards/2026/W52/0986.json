@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0986",
  "title": "Anthropic：AI 掃描工具已助開源專案修補 21,337 個漏洞",
  "line": "累計送出逾 8.5 萬份報告，維護者修補約四分之一，中位數 6.6 天",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Anthropic 12 月 22 日更新開源漏洞掃描工具 OSS Scanner，並公布成績：10 月推出以來，維護者已修補它通報的 21,337 個漏洞。截至 12 月 15 日，工具共送出約 85,077 份報告，修補率 25%；被評為高或重大等級的 12,253 份中修補了 4,378 份，占 36%。修補時間中位數為 6.6 天，高等級以上為 4.7 天。目前逾 1,800 個開源專案已加入或申請加入。該公司稱，在同一批測試程式碼上，新版找出 734 項問題，高於 10 月的 369 項與 11 月的 584 項，但同版本重跑的結果約有 11% 差異。另外，它在 4 月至 10 月初人工驗證並通報 1,338 個漏洞，維護者至少已修補 496 個。",
  "dive_html": "數字的另一面是，四分之三的報告還沒修，近八千個高等級以上的問題仍掛著，已被通知但沒修的漏洞同樣可能被別的 AI 找到。瓶頸已從找漏洞移到人工審查。這些統計由 Anthropic 自行公布，未交代誤報率，評估是否導入時應先看這一項。用到大量開源套件的團隊，近期會遇到更密集的更新，自動升級與回歸測試要先備好。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+  "source_url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

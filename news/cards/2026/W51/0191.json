@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0191",
  "title": "horizon-rust/horizon：用 Rust 從零重寫 Minecraft 26.3，可直接開既有存檔與伺服器",
  "line": "需自備 Java 版，宣稱帶來更遠視距、HDR 與高效能伺服器，並有自己的模組系統",
@@ -49,6 +49,7 @@
  },
  "summary_html": "Horizon 是用 Rust 從零重寫的 Minecraft 26.3，主要語言 Rust，今日在 GitHub Trending 新增 85 顆星。README 說明它可直接開啟既有存檔與伺服器，使用者需自備 Minecraft: Java Edition，Horizon 本身不含 Minecraft 檔案，而是用玩家購買的 26.3 版本建置，需先安裝並啟動一次。功能包括原版生存、創造與極限模式（地形、生物、村民與紅石與原版相同）、與原版及 Horizon 伺服器或區網連線並可用邀請碼分享世界、自有的模組系統（有縮放與小地圖等模組）與光影包，另有最遠 1,024 個區塊的視距、HDR、手把支援、畫質預設與動態光源；也提供主打高效能、低記憶體與近乎即時啟動的專用伺服器軟體。README 的基準測試比較對象是搭配 Sodium、Lithium、FerriteCore 與 ImmediatelyFast 的 Java 版，測試機為 Ryzen 7 9800X3D 與 RTX 5080，原文沒有列出具體數字。支援 Windows（x64、ARM64）、macOS 12 以上與 Linux（x86-64）。專案原創部分採 GNU LGPL 3.0 以上授權（先前合併的程式碼仍以 MIT 提供），由 Ludovic Marie 創立，並明確聲明並非官方 Minecraft 產品、未受 Mojang 或微軟認可，且僅應從 playhorizon.dev 或儲存庫 Releases 下載。",
  "dive_html": "它的主張是用 Rust 重寫來換取效能與記憶體效率，並讓既有存檔與伺服器相容，這是與以往效能模組（Sodium 等）路線不同的方向：不是在 Java 版上優化，而是重新實作。工程上最大的難題是與原版行為（紅石、生物行為）逐一對齊，README 沒有說明相容的程度與已知差異。法律面上，它不附 Minecraft 檔案、要求自備正版並聲明非官方，是避開版權問題的做法，但授權與商標爭議能否完全避免，原文沒有討論，採用前須自行評估。",
+ "image": null,
  "fields": [],
  "sources": [
   {

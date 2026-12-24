@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0475",
  "title": "LLScenes：編碼代理把實景重建成 2,000 個可編輯 3D 場景",
  "line": "每個場景都是 Blender 專案，保留相機軌跡並經人工檢查",
@@ -38,6 +38,11 @@
  },
  "summary_html": "LLScenes 是從真實環境影像重建的可編輯 3D 場景資料集，首批收錄 DL3DV 的 1,000 個戶外場景與 ScanNet++ 的 1,000 個室內場景。編碼代理先從多個視角估計佈局，寫 Python 程式建立幾何、材質與燈光，再從原本的相機位置算圖，和來源影像比對後反覆修正；公開前每個場景都經人工檢查。成品是 Blender 專案，保留相機軌跡、幾何、材質與燈光，使用者可以編輯單一物件、加上關節與物理屬性，再從原視角重新算圖。",
  "dive_html": "和點雲或高斯潑濺這類重建結果相比，由程式產生的場景有獨立物件與材質，能直接改、能加物理，對機器人模擬與遊戲場景原型都更實用。代價是代理傾向用簡化幾何逼近實景，細節可能不如掃描資料。摘要沒有提供重建誤差或單一場景的製作成本，要大量採用前需要先看這兩項。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34577/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.34577",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0459",
  "title": "earendil-works/pi：可自行改造的極簡終端 AI 編碼代理",
  "line": "核心刻意不做子代理與計畫模式，改由擴充、技能與套件補上",
@@ -41,6 +41,11 @@
  },
  "summary_html": "Pi 是以 TypeScript 寫成的極簡代理框架，主打讓工具配合使用者的工作流程。使用者可以用擴充、技能、提示範本與主題改造它，再打包成 Pi 套件，透過 npm 或 git 分享。它刻意不內建子代理與計畫模式，需要時請 Pi 自己做，或安裝別人的套件。Pi 能互動使用，也能以 print、JSON 模式自動化、用 RPC 控制，或透過 SDK 開發應用。儲存庫是單一 monorepo，除了命令列工具，還包含統一多家模型供應商的 API、代理執行階段與可持久保存對話的元件。執行需要 Node.js 22.19 以上；新貢獻者的 issue 與 PR 預設自動關閉，再由維護者每天檢視。",
  "dive_html": "Pi 的取捨是把核心縮小，把工作流程的爭議留給擴充層，適合想掌握提示與工具細節的開發者；想開箱即用的團隊則要自己挑套件、維護設定。統一的模型 API 也降低綁定單一供應商的風險。安裝程式固定所有相依版本，而直接用 npm 安裝不會固定間接相依，重視供應鏈安全的團隊應選前者。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/2f475f372b79adedffafbc7f6495e4557c0574fba386ada24213ad3a1e59e171/earendil-works/pi",
+  "source_url": "https://github.com/earendil-works/pi",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

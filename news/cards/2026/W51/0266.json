@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0266",
  "title": "Unity 7 預覽版（Beta）釋出：CoreCLR 首度跑編輯器，距 alpha 僅兩個月",
  "line": "新增 URP 陰影級聯混合邊界、ECS 與 GameObject 互通 API 等，XR 套件升至 7.0.0-pre.1",
@@ -45,6 +45,7 @@
  },
  "summary_html": "GameFromScratch 報導，Unity 釋出 Unity 7 的預覽版（在 Unity Hub 標為 Beta）。這是首次由 CoreCLR 直接執行編輯器的版本，預期可帶來整體效能改善；距 2 個月前的 Unity 7 alpha 只過了兩個月，新內容不多。相較 alpha 的重點：URP 資產新增級聯混合邊界，可在陰影級聯間混合或抖動主光陰影；UI Toolkit 在 Inspector 的樣式欄位新增「複製到剪貼簿」選項，可把屬性複製為 USS 宣告。API 與改善包括：GameObject 與 Component 可直接使用 GetComponentData、SetComponentData、AddBuffer、SetComponentEnabled，讀寫底層 entity 的資料元件；ECS 的 TransformRef 工作依賴改為依查詢而非元件型別追蹤，避免不相關的 transform 階層互相阻塞；動畫視窗工具列更新為 U7 樣式並支援高 DPI 圖示；內建 DirectX 12 Agility SDK 更新到 1.620.2，升級時自動移除已棄用的 com.unity.services.cloud-diagnostics 套件，所有 XR 套件由 6.7.x 升到 7.0.0-pre.1。",
  "dive_html": "Unity 7 的核心價值在 CoreCLR 帶來的編輯器效能與長期 .NET 路線，但這是預覽版，Unity 官方也尚未界定正式版時程；現有專案評估升級時，應先看 Unity 6.7 LTS 作為升級橋樑，避免直接把正式專案放在預覽版。對於用 ECS 的專案，GameObject 直接存取 entity 資料的 API 值得提前測試。",
+ "image": null,
  "fields": [],
  "sources": [
   {

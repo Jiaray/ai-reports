@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0452",
  "title": "Fortinet 證實 FortiManager 驗證繞過漏洞已遭利用，CVSS 9.6",
  "line": "FortiManager 與 FortiAnalyzer 8.0.1 至 8.0.2 及 7.6.8 受影響，須升級或限制管理介面來源",
@@ -47,6 +47,7 @@
  },
  "summary_html": "Fortinet 的 PSIRT 公告 FG-IR-26-290 指出，FortiManager 與 FortiAnalyzer 的管理介面存在不當驗證漏洞，未經驗證的攻擊者可透過特製 HTTP 或 HTTPS 請求執行未授權程式碼或指令。Fortinet 已在 FortiManager 上觀察到實際利用，並公布 4 個入侵指標 IP 與一個新增檔案 /tmp/a_auth_keys.bak。受影響版本為 8.0 的 8.0.1 至 8.0.2 與 7.6 的 7.6.8，7.4 與 7.2 不受影響；修補版本為 8.0.3 以上與 7.6.9 以上。若暫時無法升級，可用 local-in policy 限制可連入管理介面的來源 IP。Hacker News 標題載明 CVSS 為 9.6。",
  "dive_html": "FortiManager 集中管理整批防火牆設定，一旦被控等同取得整個網路邊界的設定權，因此即使受影響版本範圍不大，也應優先清查 8.0.1–8.0.2 與 7.6.8。檢查 /tmp/a_auth_keys.bak 可判斷是否已被入侵，管理介面不應暴露在公網，這比單靠修補更能降低此類風險。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

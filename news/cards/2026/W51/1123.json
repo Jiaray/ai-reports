@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1123",
  "title": "antirez/ds4：給 Apple Silicon、CUDA 與 ROCm 的 DeepSeek V4 等模型本機推論引擎（DwarfStar）",
  "line": "刻意窄化的原生 C 推論引擎，自帶 GGUF 檔，八張 L40S 跑 DeepSeek Flash 聚合約 126 tokens/s",
@@ -49,6 +49,11 @@
  },
  "summary_html": "DwarfStar（antirez/ds4）以 C 實作，目標是成為在消費級硬體上跑少數優秀大型語言模型的最佳方式。引擎首先針對 DeepSeek V4 Flash（含實驗性視覺模型）與 DeepSeek V4.1 Flash（Metal，CUDA 上為文字推論）、Mistral 5 Nano 與 Flash（Metal、CUDA 與 ROCm 的文字與視覺），並支援 GLM 5.2／5.3 與 5.3 Flash、DeepSeek V4 PRO、Qwen3.8 Flash Next，另支援 Qwen4-35B-A3B 的文字與影像。它不是通用 GGUF 執行器，需使用專案自行產出的 GGUF 檔，並把模型載入、提示渲染、工具呼叫、KV 狀態、HTTP 伺服器與編程代理整合測試；儲存庫也含 GGUF、imatrix、品質與速度的工具與資料。硬體方面：Metal 為主要目標，Mac 需 64 GB（Qwen Flash Next）或 96 GB 以上（DeepSeek 與 GLM），小機器可用 SSD 串流；NVIDIA CUDA 以 DGX Spark 為主要目標，並支援其他後端不支援的多 GPU 系統，如在 Ada Lovelace 卡上跑 DeepSeek V4 Flash，作者稱八張 L40S 配置在 16 個工作階段下聚合生成約 126 tokens/s；ROCm 支援 Strix Halo 機器。兩台以 RDMA 連接的 128 GB Mac 可用張量平行跑 4 位元 DeepSeek Flash 或 GLM 5.3 Flash。作者聲明專案建立在 llama.cpp 與 GGML 之上，模型支援刻意「機會主義」，有更好的替代品時可能移除舊模型。",
  "dive_html": "這個專案選擇「少數模型、深度優化」而非通用相容，換來的是對新模型與特定硬體（Mac、DGX Spark、Strix Halo）的早期支援，也代表可用模型清單隨時會變動。性能數字均為作者在特定硬體與配置下的自述，且仍須自備符合硬體記憶體需求的機器；如果要穩定長期運行，通用性更高的 llama.cpp 仍是較保守的選項。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/15dffd6fd88eee8a26f0ea6f8ce70e2bc80c4dd5d25c288d8143e01e6a76a260/antirez/ds4",
+  "source_url": "https://github.com/antirez/ds4",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

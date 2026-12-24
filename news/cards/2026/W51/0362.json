@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0362",
  "title": "疑似 AI 代理利用 Citrix NetScaler SVM 重大漏洞 CVE-2026-141110（CVSS 9.4），六小時內竊取設定檔",
  "line": "Defused Cyber 稱單一 AI 滲透代理輪替三個 IP 執行公開 PoC",
@@ -45,6 +45,7 @@
  },
  "summary_html": "資安公司 Defused Cyber 指出，有「代理式」威脅行為者正在利用剛修補的 Citrix NetScaler Service Virtual Machine（SVM）重大漏洞 CVE-2026-141110（CVSS 9.4），該漏洞讓未經驗證的攻擊者繞過驗證控制並存取受限資源，成功利用需能連到 NetScaler SVM 管理介面。Defused Cyber 在 X 上表示，一個 AI 滲透測試代理輪替三個 IP，執行公開的 PoC，接著花六小時做偵察、竊取設定檔、測試對外連線、建立 bind shell 並進行竄改。Citrix 上週已釋出修補版本，包括 NetScaler ADC 與 Gateway 14.1-73.64 以上、13.1-64.43 以上，FIPS 版 14.1-73.64、13.1-37.296 以上，以及 SVM 14.1-73.64、13.1-64.43 以上。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

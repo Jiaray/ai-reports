@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1120",
  "title": "seemoo-lab/openhaystack：用 Mac 與 Bluetooth 裝置打造自製追蹤標籤，借 Apple「尋找」網路回報位置",
  "line": "達姆施塔特工業大學團隊逆向分析離線尋找機制的成果，README 自述為實驗性軟體",
@@ -46,6 +46,11 @@
  },
  "summary_html": "OpenHaystack 是以 Swift 實作的框架，讓使用者建立自己的配件，由 Apple 的「尋找」（Find My）網路追蹤，可貼在鑰匙圈、背包或整合進筆電等具藍牙功能的裝置；只需一台 Mac 與 BBC micro:bit 或其他藍牙裝置。附近 iPhone 發現配件後，會在連網時把位置上傳到 Apple 伺服器，因此不需行動網路也能全球追蹤。專案由達姆施塔特工業大學 Secure Mobile Networking Lab 發起，源自他們在 2019 年 6 月蘋果宣布離線尋找後的逆向工程與資安分析：該系統結合藍牙廣播、公開金鑰密碼學與加密位置回報的中央資料庫；團隊公開了非公開部分的規格，並發現兩個漏洞，其中最嚴重的、可讓惡意應用存取位置資料的一項已由 Apple 修補（CVE-2020-9986）。專案包含兩個元件：顯示藍牙裝置最後回報位置的 macOS 應用，以及讓裝置廣播可被 iPhone 發現信標的韌體映像；系統需求為 macOS 11（Big Sur），應用需要一個自訂的 Apple Mail 外掛，透過私有 API 下載位置回報。README 聲明這是實驗性、未經測試且不完整的軟體，使用其韌體的配件會廣播固定公開金鑰，因此可能被附近裝置追蹤；與 Apple 無關聯。",
  "dive_html": "這個專案是理解 Find My 加密設計的參考實作，也說明了該網路可被第三方借用的事實。實務上，它依賴私有 API 與舊版 macOS 的 Mail 外掛，穩定性與長期相容性有風險；固定公開金鑰的限制也使隱私與防追蹤保護不足。是否適合做產品，要看你能否接受這些限制與對 Apple 私有介面的依賴。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/969da51533d9687d570130d0eb350f93ed95de27b90395667fa3f8d1448ccaca/seemoo-lab/openhaystack",
+  "source_url": "https://github.com/seemoo-lab/openhaystack",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

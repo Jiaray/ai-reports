@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1080",
  "title": "apache/kafka：分散式事件串流平台",
  "line": "用於資料管線、即時分析與系統整合，數千家公司採用",
@@ -40,6 +40,11 @@
  },
  "summary_html": "Apache Kafka 是開源的分散式事件串流平台，README 稱有數千家公司用它建立高效能資料管線、串流分析、資料整合與關鍵應用。開發環境以 Java 17 與 25 建置及測試；用戶端與串流模組維持 Java 11 相容，其餘模組最低 Java 17，Scala 只支援 2.13。README 主要是給貢獻者的指引，詳細列出如何建置、執行單元與整合測試、重複測試單一案例，以及處理不穩定的測試。",
  "dive_html": "README 有整段在處理「不穩定測試」，包括重試與重複執行，反映分散式系統最難的是重現問題，做法值得借鏡。是否採用則看規模：只需要簡單佇列的服務，維運 Kafka 叢集往往過重；要保留並重播大量事件時才顯出優勢。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/1a0db87017052412f4929f3a4ef82411709a2a2ed9f470f48837d8f0c26c5282/apache/kafka",
+  "source_url": "https://github.com/apache/kafka",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

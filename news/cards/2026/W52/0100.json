@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0100",
  "title": "vHarness：用微核心架構形式化驗證代理 harness，擋下 Pi 與 DeepSeek Harness 歷史 bug 的 52.0%",
  "line": "論文把代理 harness 的非同步控制邏輯抽成小型已驗證核心",
@@ -38,6 +38,11 @@
  },
  "summary_html": "論文指出，代理 harness 決定模型看得到什麼、能在使用者機器上做什麼，其錯誤可能悄悄破壞推理與本機執行，例如工具結果配對錯誤導致重複工作燒 token，或使用者取消後未撤銷的工具呼叫仍修改檔案。作者定義了「非同步安全」這項正確性性質，並觀察到 harness 生態（介面、外掛）龐大而變動快，但掌管非同步安全的狀態核心小而穩定，因此採微核心式切分：把控制邏輯放進每個 session 一個、以 Verus 形式化驗證的小核心，其餘服務非同步處理 I/O。作者把 vHarness 套用到 Pi 與 DeepSeek Harness，做出 veriPi 與 veriDSH：上游 17,719 個測試全過、63 個評估的失效情境全部被擋下，可防止兩者 846 個歷史 bug 中的 440 個（52.0%），每回合只增加約 1 ms 延遲（端到端開銷不到 0.5%）。",
  "dive_html": "這篇示範了把形式化驗證縮到「小核心」的實用路線：以不到 0.5% 的開銷換得一類併發 bug 的保證，對開發 coding agent 的團隊是可借鏡的架構。但仍有近半歷史 bug 超出其涵蓋範圍，且只驗證了核心，外部服務與外掛的錯誤依然存在。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20556/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.20556",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

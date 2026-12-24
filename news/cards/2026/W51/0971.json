@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0971",
  "title": "Govee 智慧家電金鑰被用 App 名稱當密鑰，研究員稱可操控全球 3,700 萬台裝置",
  "line": "Sammy Azdoufal 展示可遠端開關燈與水壺、定位用戶；Govee 稱已修補最嚴重漏洞、無利用跡象",
@@ -46,6 +46,11 @@
  },
  "summary_html": "據 Malwarebytes 引述《The Verge》報導，巴塞隆納的資安研究員 Sammy Azdoufal 發現 Govee 的登入工作階段驗證用的對稱金鑰，竟是寫死的字串「GoveeHome」，即 App 名稱。他向《The Verge》兩名記者示範，從西班牙把某位記者後院的燈拼成「I See You」、關掉戶外燈、打開 Govee 水壺（內建安全裝置避免乾燒）與水管計時器，並從雲端為日出日落排程保存的位置資料推算出住址幾乎精確到公尺；方式是悄悄「分享」裝置給自己的帳號，記者沒有收到通知。他稱可影響 3,700 萬台裝置、取得 1,470 萬個電子郵件，另有不安全的密碼重設流程可接管帳號。Govee 說沒有證據顯示有人利用，三天內修好根本原因、再用九天處理多數嚴重問題，已發布含 CVE-2026-127225 與 CVE-2026-127226 的公告，其餘修補預計 2027 年第一季底完成，並稱這是「開發流程的疏忽」。",
  "dive_html": "以公開可得的名稱當金鑰，代表登入憑證可被任何人偽造，影響不限單一用戶，這是物聯網雲端驗證設計的典型錯誤。受影響數字（3,700 萬台、1,470 萬信箱）為研究員的說法，Govee 的公告沒有證實這些規模；使用者端能做的有限，主要是更新與檢查裝置分享清單。",
+ "image": {
+  "url": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/govee-1.jpg",
+  "source_url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+  "name": "Malwarebytes Labs"
+ },
  "fields": [
   {
    "name": "影響範圍",

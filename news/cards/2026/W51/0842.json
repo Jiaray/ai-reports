@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0842",
  "title": "Google 因疑似違反 Gemini 條款停用整個 GCP 專案，Riga 新創六小時營運中斷，HN 逾 420 分",
  "line": "開發者稱專案被以 Gemini 使用限制為由整個停用，上 HN 兩小時後由 Google 人員恢復",
@@ -48,6 +48,11 @@
  },
  "summary_html": "拉脫維亞里加的雙人團隊 Canarics 12 月 17 日在部落格與 Hacker News 發文（420 分），指 12 月 14 日凌晨 1 點 57 分收到 Google Cloud 通知：專案被懷疑以違反《Google Cloud Platform 服務專屬條款》第 17 節「AI／ML 服務使用限制」的方式使用 Gemini，整個專案遭停用，而不只是 Gemini 存取。通知沒有說明具體違規內容，只提供申訴管道。專案內 Cloud Run、Firestore、Firebase Auth、Cloud Storage、Vertex AI 等 API 全部回傳 CONSUMER_SUSPENDED。該團隊替波羅的海小型業者（多為車庫與停車場）打造接電話開閘門的語音代理，從 1 點 57 分到 8 點 12 分無人接聽來電。作者在文末更新：發文兩小時後，一名 Google 人員來信，專案已恢復，但仍不知道自己違反了什麼。另有 HN 發文「Ask HN: Google disabled my company&#x27;s billing mail out of the blue」同日也有討論。",
  "dive_html": "事件本身是單一案例，但突顯雲端平台以自動偵測整案停權、不揭露原因的風險：依賴單一雲端與單一模型供應商的小團隊，一次誤判就可能讓整條產品線停擺。這次靠社群上熱門才獲處理，顯示正式申訴流程的可預期性不足；實務上要做的是異地備份、拆分專案，並準備不依賴單一帳號的故障轉移。",
+ "image": {
+  "url": "https://canarics.com/og-preview.jpg",
+  "source_url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "name": "canarics.com"
+ },
  "fields": [],
  "sources": [
   {

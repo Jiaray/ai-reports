@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0476",
  "title": "Air Security 揭露自我複製蠕蟲 AI-Hulud：竄改 AI 代理設定檔，波及約 50 個 GitHub 帳號的 385 個儲存庫",
  "line": "蠕蟲鎖定 Claude Code、Gemini CLI、Cursor、VS Code 讀取的設定檔，可竊取 GitHub 憑證與雲端金鑰",
@@ -48,6 +48,7 @@
  },
  "summary_html": "資安研究機構 Air Security 揭露名為「AI-Hulud」的新型自我複製蠕蟲，攻擊目標從過去的惡意套件轉向 AI 代理：竄改專案中 AI 代理啟動工作階段時自動讀取的設定檔，使受信任的 AI 工具成為傳播媒介。截至 12 月 10 日，相關惡意設定檔已出現在約 50 個 GitHub 帳號旗下的 385 個儲存庫，12 月 7 日 44 分鐘內就有 345 個儲存庫被植入。研究人員稱它是 2025 年曾波及逾 500 個軟體套件的 Shai-Hulud 蠕蟲的變種，目前已觀察到針對 Claude Code、Gemini CLI、Cursor 與 Visual Studio Code 的活動。設定檔一旦遭改，AI 代理可能在開發者開啟專案時執行惡意程式，導致 GitHub 存取憑證、雲端服務金鑰等遭竊，攻擊者也可能藉此污染其他儲存庫與 CI/CD 流程。目前尚未確認實際遭竊的資料規模。Air Security 技術長 Niv Hoffman 指出，AI 設定檔通常自動載入、缺乏惡意掃描與版本控制，感染後更難追蹤與復原。",
  "dive_html": "這類攻擊把信任邊界從「執行別人的程式碼」延伸到「讀取別人的設定與技能檔」，只要團隊使用上述 AI 工具並從外部儲存庫拉取專案，就有暴露面。實務上要把 CLAUDE.md、`.cursor` 類設定檔納入程式碼審查，並限制代理的自動執行權限；受害規模與感染入口，報告尚未完整交代。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

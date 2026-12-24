@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0396",
  "title": "EFF 推開源擴充功能，移除 Google、Bing 搜尋的 AI 摘要",
  "line": "Just the Links 在本機修改網址參數，不收集搜尋紀錄",
@@ -46,6 +46,11 @@
  },
  "summary_html": "電子前線基金會（EFF）12 月 14 日發布免費開源瀏覽器擴充功能 Just the Links，可移除 Google 與 Bing 搜尋頁頂端的 AI 摘要，同時保留圖片、地圖與商品資訊卡，也能從工具列暫時恢復。它在使用者裝置上修改搜尋網址：Bing 使用微軟官方提供的 `noAI=1` 參數，Google 則用社群找到的 `tbs=1`。EFF 表示不會收集或分享搜尋紀錄。工具支援 Chrome、Firefox、Safari、Edge、Brave、Vivaldi，以及 Android 版 Firefox 與 iOS 版 Safari。EFF 提醒，Google 的做法依賴非官方參數，日後可能失效，未登入或無痕模式偶爾也會觸發 CAPTCHA；它希望 Google 與微軟直接提供清楚的退出選項。",
  "dive_html": "這項工具的價值除了少看摘要，也在於證明平台技術上能提供不破壞其他功能的關閉選項。對網站經營者，若使用者普遍採用，點擊可能部分回流，但規模還看不出來。企業部署前仍應檢查擴充功能的網站存取權限與更新來源。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/22110400/EFF-Just-the-Links.png",
+  "source_url": "https://technews.tw/2026/12/22/eff-open-source-extension-google-bing-pure-link-search/",
+  "name": "科技新報"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0220",
  "title": "WordPress 快取外掛 WP Rocket 重大漏洞 CVE-2026-125812 遭實際利用，可執行任意 PHP 程式碼",
  "line": "未經驗證的攻擊者可寫入並執行從外部下載的 PHP 程式碼",
@@ -42,6 +42,7 @@
  },
  "summary_html": "BleepingComputer 報導，駭客正在實際利用付費 WordPress 快取外掛 WP Rocket 的重大漏洞 CVE-2026-125812，可在 WordPress 網站上執行任意 PHP 程式碼。開發商 WP Media 表示，WP Rocket 約有 394,000 名客戶、使用於超過 560 萬個網站。漏洞成因是對公開端點收到的資料驗證不足，讓未經驗證的攻擊者能寫入並執行從外部下載的 PHP 程式碼。使用該外掛的網站應盡快更新到修補版本（素材未列出修補版本號）。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

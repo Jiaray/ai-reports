@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0578",
  "title": "Cisco 警告 ASA、FTD 防火牆 VPN 網頁伺服器 CVSS 10.0 漏洞 CVE-2026-131524 已遭利用",
  "line": "遠端未驗證攻擊者可能以 root 執行程式碼，影響啟用 IKEv2 遠端存取 VPN 或 SSL VPN 的設備",
@@ -43,6 +43,7 @@
  },
  "summary_html": "Cisco 警告 Secure Firewall ASA 與 FTD 軟體存在滿分漏洞 CVE-2026-131524（CVSS 10.0），源於 VPN 網頁伺服器對內部緩衝區處理不當，遠端未驗證攻擊者送出特製 HTTP 請求，即可能導致當機（DoS），或以 root 權限執行任意程式碼而完全控制設備。設備只要啟用帶 client services 的 IKEv2 遠端存取 VPN 或 SSL VPN 即受影響，管理員可用「show running-config」尋找 crypto ikev2 enable … client-services 與 webvpn enable 設定；Secure Firewall Management Center（FMC）不受影響。Cisco 說，這是在處理技術支援案件時發現，且確認 2026 年 11 月已遭實際利用；雖然漏洞到今天才公開，但已在 2026 年 9 月的安全強化公告所列的軟體版本中修補。The Hacker News 稱受害規模、攻擊者身分原文未提供。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

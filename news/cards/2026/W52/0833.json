@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0833",
  "title": "WhatsApp 開始導入後量子加密，先從一對一聊天",
  "line": "防止今日被側錄的訊息日後遭破解，其他功能 2027 年上半年跟進",
@@ -43,6 +43,11 @@
  },
  "summary_html": "Meta 12 月 21 日表示，WhatsApp 已開始在手機與網頁版的一對一聊天導入混合式後量子加密，把現有加密與能抵抗量子電腦的新方法並用，其他功能與平台 2027 年上半年跟進。這是為了防範有人現在先側錄、多年後再解密。App 與伺服器之間的連線先前已有抗量子保護，這次延伸到訊息加密本身。公告沒有說明目前涵蓋多少對話，使用者也無從判斷某段聊天是否已升級。Meta 說，加快時程與 AI 進展有關：AI 輔助的密碼分析降低了現行標準的估計安全餘裕，但不代表現在就能破解。",
  "dive_html": "混合式的好處是新舊兩套都要被攻破才會失守，風險低，適合先行部署。自家產品有長期保密需求的團隊可以比照，先處理資料會被長期保存的傳輸通道，再處理簽章；這次更新不需要使用者做任何事。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+  "source_url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

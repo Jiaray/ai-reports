@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1131",
  "title": "SceneCompiler：免訓練的空間問答方法，只建構問題所需的 3D 場景，推論成本降至約三分之一",
  "line": "先挑少數影格、編譯成簡化 3D 場景再渲染給 VLM，在 ReVSI 與 MMSI-Video-Bench 準確度優於直接影片問答",
@@ -37,6 +37,11 @@
  },
  "summary_html": "從單眼影片回答空間問題，需要把分散在不同時間與視角的部分 2D 畫面整合成共同座標。直接處理整段影片會耗掉大量 token，而許多影格幾乎沒有新的空間資訊。SceneCompiler 是免訓練框架，只建構問題需要的那部分場景：依問題選出幾個涵蓋相關物件及周邊的影格，編譯成簡化的可執行 3D 場景，再從能凸顯所問空間關係的視角渲染給視覺語言模型。在 GPT、Gemini 與 Qwen 三類骨幹上，於 ReVSI 與 MMSI-Video-Bench 的準確度高於直接影片問答，端到端推論成本約為其三分之一，並與評測中最強的免訓練方法相當或更好，成本只佔一小部分。",
  "dive_html": "作法把「看影片」改成「依問題建模再看圖」，用中介 3D 表示壓縮證據，適合以 API 計費的影片理解場景。因為不需訓練、能套在不同商用模型上，導入門檻低；風險在於場景重建本身若出錯，後面的推理會一起錯，論文摘要未說明失敗情形。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26210/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.26210",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

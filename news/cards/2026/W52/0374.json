@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0374",
  "title": "SpaghettiCodeBench：AI 寫的程式庫，後續維護成功率最高 74.7%",
  "line": "乾淨參考版本為 93.3%，修改 AI 程式碼還要多耗 1.09 至 1.95 倍 token",
@@ -34,6 +34,11 @@
  },
  "summary_html": "SpaghettiCodeBench 評測編碼代理寫出的程式庫是否好維護，而不只看當下測試有沒有過。基準分兩階段：先由模型依逐步累積的需求從零建構程式庫，再由獨立的維護代理在 20 回合內，分別對它與乾淨的參考版本完成後續修改。30 組任務、10 款建構模型的結果顯示，維護成功率為 50.3% 至 74.7%，低於參考版本的 93.3%；即使修改成功，也要用掉參考版本 1.09 至 1.95 倍的 token。診斷分析指出，多數失敗來自違反既有契約，而程式庫的結構負擔越高，token 成本也越高。<a href=\"https://github.com/COOLPKU/SpaghettiCodeBench\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
  "dive_html": "它把常被當成感覺的「AI 程式碼難維護」變成可量測的成功率與成本。對開發團隊的提示是：驗收除了跑測試，還要檢查介面契約與重複結構，否則省下的時間會在下一輪修改付回去。限制是維護者也是 AI 且只有 20 回合，人類維護時的難度未必相同。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25624/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.25624",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

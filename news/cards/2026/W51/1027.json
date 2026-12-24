@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1027",
  "title": "php/php-src：PHP 直譯器官方原始碼庫，登上 GitHub 日榜",
  "line": "PHP 語言本體的 C 語言原始碼與測試套件，採 Modified BSD 授權",
@@ -42,6 +42,11 @@
  },
  "summary_html": "php/php-src 是 PHP 直譯器的官方原始碼庫，以 C 語言寫成，今日在 GitHub Trending 上新增約 24 顆星。README 說明 PHP 是適合網頁開發的通用腳本語言，以 Modified BSD（BSD-3-Clause）授權發布；內容涵蓋預編譯套件與 Windows 二進位檔的取得、從原始碼建置的步驟（需 autoconf、bison、re2c，預設建置另需 libxml2 與 libsqlite3；執行 ./buildconf、./configure 與 make）、內建測試套件（make test 預設平行執行、最多使用 10 個邏輯處理器，可用 TEST_PHP_ARGS 調整）、擴充套件的安裝（以 PIE 取代已棄用的 PECL）與貢獻方式。",
  "dive_html": "創新：這不是新專案，上榜時間點與本日 PHP 一次修補 15 個漏洞的安全更新同期，較可能反映開發者追蹤修補提交。工程：README 顯示平行測試與以 PIE 取代 PECL 是近期的工程流程調整。影響：對維護自建 PHP 或追蹤上游修補的團隊有參考價值，一般使用者仍應透過發行版或官方套件升級。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/c7bf5d31eab07340e2e728bccb6b7e7b45f7809d4f22b4c34d67abce4796f556/php/php-src",
+  "source_url": "https://github.com/php/php-src",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0598",
  "title": "Roblox 開始公開測試 Chrome 瀏覽器直接玩，免下載 App，桌機與 Android 先行",
  "line": "以 JSPI 技術保留既有 C++ 引擎程式碼，未來幾個月將支援更多瀏覽器",
@@ -44,6 +44,7 @@
  },
  "summary_html": "Roblox 開始公開測試一項技術，讓有帳號的用戶在桌機與 Android 的 Chrome 瀏覽器上直接玩遊戲，不必下載 App；公司計畫未來幾個月增加其他瀏覽器的支援。報導引述技術細節：以 JSPI（JavaScript Promise Integration）為基礎的 fibre 切換速度比以執行緒支撐的 fibre 快 14 倍、記憶體使用約少 70 倍；Roblox 並修正了讓暫停的 JSPI 堆疊殘留記憶體的洩漏問題。這項瀏覽器技術讓 Roblox 能保留現有的 C++ 引擎程式碼，同時支援瀏覽器內遊玩。",
  "dive_html": "這顯示大型 C++ 遊戲引擎可透過 WebAssembly 加 JSPI 搬上瀏覽器，不必重寫，對關注網頁遊戲平台與免安裝發行的開發者是可參考的路線；但目前僅限 Chrome 的桌機與 Android 測試，尚不是全平台方案。",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0550",
  "title": "vllm-project/vllm-ascend：讓 vLLM 在華為昇騰 NPU 上執行的社群硬體外掛",
  "line": "以可插拔硬體介面把昇騰 NPU 接進 vLLM，是 vLLM 社群建議的昇騰後端做法",
@@ -47,6 +47,7 @@
  },
  "summary_html": "vllm-ascend 是由社群維護的硬體外掛，讓 vLLM 能在華為昇騰（Ascend）NPU 上順暢執行，語言為 Python。README 說明它依循「[RFC] Hardware pluggable」提出的硬體可插拔介面，把昇騰 NPU 與 vLLM 的整合解耦，是 vLLM 社群建議的昇騰後端支援方式。透過這個外掛，Transformer 類、混合專家（MoE）、嵌入與多模態大型語言模型都能在昇騰上執行，支援的模型與功能列在 Support Matrix。專案紀錄顯示 vLLM 社群在 2025 年 2 月正式建立此 repo；最新動態為 2026 年 12 月釋出的 v0.30.0.post2，10 月為 v0.30.0。專案另提供文件、使用者案例頁、SIG-Ascend 與每週會議。",
  "dive_html": "這個專案的價值在於把硬體支援放進 vLLM 官方推薦的外掛機制，而不是各家分叉一份推論引擎，對想在昇騰上跑開放權重模型的團隊可降低維運成本。版本節奏從 2025 年的 v0.7.3 一路到 v0.30，更新頻繁，但 README 沒有給出效能對比數字，實際吞吐與延遲要自行評估。它也反映中國模型廠與昇騰深化適配的趨勢，對面臨輝達晶片管制的團隊是可用的替代路徑。",
+ "image": null,
  "fields": [],
  "sources": [
   {

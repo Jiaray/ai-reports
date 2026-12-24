@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0400",
  "title": "HashiCorp 確認 HCP Terraform 雲端環境遭入侵並暫停服務，一週前已有 CI 機器人帳號遭濫用",
  "line": "HashiCorp 暫停 HCP Terraform，說明自行管理與地端部署不受影響",
@@ -44,6 +44,7 @@
  },
  "summary_html": "IBM 旗下 HashiCorp 12 月 9 日更新資安公告，確認攻擊者未經授權存取雲端託管的 HCP Terraform 環境，並已暫停該服務以控制事件。公司尚未說明入侵時間、是否存取客戶資料或影響客戶數，表示若調查確認客戶或資料受影響才會通知；自行管理與地端部署的產品不受影響。兩天前 BleepingComputer 曾報導，兩個 HashiCorp GitHub 機器人帳號遭入侵，在 12 個程式庫發動竊取憑證的攻擊；應用程式資安公司 Aikido 發現至少 6 個程式庫（含 Vault、Packer 與 AWS、Google Cloud、Azure 的 Terraform provider）的憑證被竊，包括正式與預備環境的發行金鑰、簽章服務憑證與 GitHub 權杖。HN 上相關討論逾 380 分。",
  "dive_html": "先前外流的發行簽章金鑰若與雲端入侵有關，下游使用者要擔心的是 provider 與工具的供應鏈信任，但目前原文並未證明兩事件相連。使用 HCP Terraform 的團隊應檢視狀態檔與雲端憑證是否需要輪替。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

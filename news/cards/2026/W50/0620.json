@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0620",
  "title": "Trail of Bits 與 OpenAI：Python 套件 orjson 有未修補的程式碼執行漏洞，建議改用其他 JSON 函式庫",
  "line": "月下載量 2.38 億次，目前沒有已修補版本",
@@ -44,6 +44,7 @@
  },
  "summary_html": "資安公司 Trail of Bits 與 OpenAI 12 月 10 日公布，Python 常用 JSON 函式庫 orjson（月下載量約 2.38 億次）存在未修補的漏洞，攻擊者可執行自己的程式碼，並改變應用程式從 JSON 讀到的內容。攻擊要成立，需要應用程式序列化或解析攻擊者可影響的資料；雙方在測試中都做出展示。目前沒有已修復的 orjson 版本，研究人員建議改用其他 JSON 函式庫。其中一個展示是同一個有效簽章的 JWT，在 Python 標準 json 模組讀成非管理員、在 orjson 讀成管理員；攻擊者需控制 token 內某個欄位名稱並持有該 token 的有效版本。",
  "dive_html": "「解析結果與標準庫不一致」會直接影響以 JWT、簽章或 schema 驗證為基礎的授權流程，後端若用 orjson 解析、驗證層卻用別的函式庫，就有被繞過的空間。由於沒有修補版，短期只能替換或隔離不可信輸入；影響面取決於各專案是否把 orjson 放在信任邊界上。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

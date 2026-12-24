@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0978",
  "title": "微軟把關鍵產品轉向後量子密碼的時程由 2029 年提前到 2027 年底，稱 AI 加速了加密威脅",
  "line": "微軟加入後量子密碼聯盟，並與 Amazon、Google、OpenAI 等聯合聲明支持加速採用",
@@ -55,6 +55,11 @@
  },
  "summary_html": "微軟 12 月 18 日宣布，把旗下關鍵產品與服務全面轉向後量子密碼（PQC）與混合密碼的目標，從 2029 年提前至 2027 年底。Azure 技術長 Mark Russinovich 在部落格稱，提前的原因是「AI 加速的威脅環境」，前沿 AI 公司的發現顯示 AI 能找出現行加密底層數學的新攻擊；原本的驅動力是量子運算，新增的 AI 風險使加速更確定。美國國家安全局本月稍早已建議廠商加快採用 PQC，微軟是支持該指引的公司之一。微軟並加入主要由 Linux 基金會運作的後量子密碼聯盟，目標是建立以設定更新而非改寫應用程式即可更換演算法的標準，也與 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、OpenAI、Oracle 共同聲明支持加速採用。IT 之家補充，Google 與 Mozilla 本月稍早宣布瀏覽器將逐步棄用 P-256 標準。",
  "dive_html": "微軟的時程提前縮短了後量子遷移的緩衝，對依賴微軟平台與 TLS 的企業意味著演算法替換要提早規劃，「可用設定更換演算法」的加密靈活性會變成採購要求。這項決定主要依據 AI 公司的未公開發現與 NSA 的建議，細節外界尚難驗證，應把它視為廠商風險評估而非已證實的破解。",
+ "image": {
+  "url": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg",
+  "source_url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+  "name": "CyberScoop"
+ },
  "fields": [
   {
    "name": "影響範圍",

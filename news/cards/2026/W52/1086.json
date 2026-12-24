@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1086",
  "title": "evanw/esbuild：極快的網頁打包工具",
  "line": "以 Go 寫成，稱現有工具慢了 10 到 100 倍，不需快取",
@@ -40,6 +40,11 @@
  },
  "summary_html": "esbuild 是用 Go 寫成的網頁打包工具。README 認為，目前的建置工具比應有的速度慢 10 到 100 倍，目標是開啟建置效能的新階段，同時維持簡單好用。它不需快取就很快，內建 JavaScript、CSS、TypeScript 與 JSX 處理，可打包 ESM 與 CommonJS 模組，支援 CSS 模組、去除未使用程式碼、壓縮與原始碼對照，也有本機伺服器、監看模式與外掛。使用者可透過命令列、JavaScript 或 Go 呼叫。",
  "dive_html": "它證明了以原生語言重寫工具鏈的效益，許多框架與工具都把它當成底層元件。限制是只轉換 TypeScript、不做型別檢查，正式流程仍要另外跑 `tsc`。需要細緻分割程式碼的大型應用，也要評估外掛是否足夠。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/7dd8d02c70a9db5962a453ec5648610e8d1ae140637b0822a1d14056965159ed/evanw/esbuild",
+  "source_url": "https://github.com/evanw/esbuild",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

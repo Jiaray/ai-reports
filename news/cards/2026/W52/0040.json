@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0040",
  "title": "openhackai/OpenHack：本機 AI 資安掃描器，可做原始碼審查與 Docker 沙盒滲透測試",
  "line": "每個發現都由獨立代理重現並附 PoC，掃描歷史留在本機",
@@ -43,6 +43,11 @@
  },
  "summary_html": "OpenHack 是在本機運行的 AI 資安掃描器，做兩件事：原始碼掃描會映射程式庫、分配聚焦的審查、對候選發現進行質疑並評判證據，確認的發現附可自行執行的 PoC；滲透測試則在 Docker 沙盒中由外向內測試正在運行、且已授權測試的網頁應用，每個發現由另一個代理重現，並撰寫與執行 PoC。掃描歷史、發現、筆記與設定保存在本機工作區，不需帳號；所選 AI 供應商會處理審查所需的原始碼片段或請求。可使用 API 金鑰，或掛載 Codex、Claude Code 訂閱；儀表板在 127.0.0.1:6969。語言為 TypeScript，當日新增約 511 星。",
  "dive_html": "賣點是「候選發現再質疑、獨立代理重現」的多代理驗證，用來壓低 AI 掃描器常見的誤報；README 稱有基準，但摘要中未見具體數字。使用上要注意程式碼片段會送到所選 AI 供應商，且只能對已授權目標做滲透測試。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/5ceb49dfee02aca45093752e168d0e397d8bfe8d256f3d59645a29ed247da435/openhackai/OpenHack",
+  "source_url": "https://github.com/openhackai/OpenHack",
+  "name": "GitHub Trending"
+ },
  "fields": [
   {
    "name": "影響範圍",

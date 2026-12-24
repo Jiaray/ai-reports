@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0967",
  "title": "Elastic 揭露 Rust 後門 SUOMIRAT：以 ClickFix 假驗證頁散布，具蠕蟲式擴散模組",
  "line": "攻擊鏈經遭入侵的 WordPress 站與 KongTuke 流量分發系統，用簽章合法的 Embarcadero 執行檔載入惡意 DLL",
@@ -44,6 +44,11 @@
  },
  "summary_html": "Elastic Security Labs 以 REF1732 追蹤一波使用 ClickFix 社交工程的攻擊：誘餌頁放在遭入侵的 WordPress 網站上，經 KongTuke 流量分發系統（TDS）導流，投放名為 SUOMIRAT 的新 Rust 後門。研究員說，SUOMIRAT 以惡意載入器 DLL 解密、解壓並手動映射內嵌的 Rust 代理程式到記憶體，樣本濫用簽章合法的 Embarcadero 執行檔作為宿主。這是 Palo Alto Networks Unit 42 今年 8 月記載過、當時靠 Firefox 簽章檔側載 mozglue.dll 的 DLL 的演進版：新增蠕蟲模組、持久化管理框架與 Node.js 監控元件，具備瀏覽器設定檔操弄、C2 通訊與看門狗子程序（並偽造父程序）；監控元件會檢查系統是否已有 NodeSnake 與 Interlock RAT 這類與勒索相關的植入物。",
  "dive_html": "ClickFix 靠使用者自己貼上並執行指令，傳統郵件閘道與下載掃描較難擋，加上簽章合法的宿主程式，靠簽章信任的白名單規則容易被繞過；偵測重點會落在異常的 DLL 載入路徑與父程序偽造。蠕蟲模組意味同網段的 Windows 主機有橫向擴散風險，但報告到目前未見大規模受害數字。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+  "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

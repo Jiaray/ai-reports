@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1157",
  "title": "Google 發布開源程式碼圖索引工具 SpannerCG，稱可讓程式代理最多少用 50% token、少 65% 工具呼叫",
  "line": "以 Spanner 建立程式碼圖並透過 MCP 連接 Claude Code、Antigravity 與 Codex",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Google 在 Cloud 部落格介紹 Spanner code graph（SpannerCG），這是一個開源的程式碼圖索引器與 MCP 工具，在 Hacker News 拿到 92 分。Google 說，企業在大型程式碼庫導入 AI 編碼代理時常耗用大量 token，因為代理用 grep、find 與整檔讀取等方式多輪掃描才能找到正確的程式碼；SpannerCG 把儲存庫建成 Spanner 上的程式碼圖，讓代理以決定性的搜尋與圖遍歷做精確的程式碼導覽與影響分析。依 Google 以大型多檔儲存庫做的基準測試，代理最多可少用 50% token、少做 65% 工具呼叫（廠商自測數字）。該工具透過 Model Context Protocol（MCP）連接 Claude Code、Google Antigravity 與 OpenAI Codex 等，原始碼留在使用者環境，只有圖的中繼資料存放在使用者私有的 Spanner 執行個體；索引只建一次，全團隊開發者都能受益。",
  "dive_html": "節省幅度是 Google 自家基準的結果，測試儲存庫與任務類型文中未完整交代，實際效果取決於程式碼庫結構與是否能接受另付 Spanner 成本。對已用 Claude Code 或 Codex 的團隊，值得注意的是它走 MCP 而不綁定特定代理，但需要自管索引更新。",
+ "image": {
+  "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+  "source_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+  "name": "cloud.google.com"
+ },
  "fields": [],
  "sources": [
   {

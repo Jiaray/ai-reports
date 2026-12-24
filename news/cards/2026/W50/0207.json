@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0207",
  "title": "Wireshark 5.0 發布：可記錄每個封包的本地行程，HTTP/3 解析支援重組與解壓",
  "line": "版本號跳升是為了與系統呼叫和日誌分析工具 Stratoshark 1.0 對應，兩者共用程式碼庫",
@@ -46,6 +46,7 @@
  },
  "summary_html": "Solidot 報導，開源網路封包擷取分析工具 Wireshark 釋出 v5.0，主要新功能包括：記錄發送或接收每個封包的本地行程、HTTP/3 解析器支援重組與解壓、統計擷取資料中欄位值的出現頻率、支援更改顏色、字型與外觀模式等。上一版本是 4.6.10；版本號大跳不是因為新功能特別多，而是 Wireshark 主要開發者 Gerald Combs 希望與配套的系統呼叫及日誌分析工具 Stratoshark 對應，後者剛發布 1.0 版，與 Wireshark 共享程式碼庫。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

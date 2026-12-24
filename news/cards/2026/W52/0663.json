@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0663",
  "title": "新系統程式語言 Blood 公開，免垃圾回收、可編譯為 WebAssembly",
  "line": "仍為 pre-alpha，官方警告所有權檢查有漏洞、勿用於正式環境",
@@ -43,6 +43,11 @@
  },
  "summary_html": "anomalyco 在 GitHub 公開系統程式語言 Blood，可編譯為原生程式與 WebAssembly，在 Hacker News 獲 282 分。它在編譯期檢查所有權，不使用垃圾回收，也不需要標註生命週期參數。增量檢查會沿用先前結果，官方稱在自身 360 萬行程式碼中，修改一行編譯器函式後約 0.2 秒完成檢查。函式會列出使用的檔案系統、時鐘等服務，方便測試時替換；另內建性質測試、模型檢查、結構化並行，以及 UI、SQL、HTTP 函式庫。官方基準中，WebAssembly 模組經 gzip 壓縮後比 Rust 版小 25% 至 27%。專案註明仍在早期 pre-alpha，1.0 前不保證相容，密碼學與 TLS 也未經稽核。",
  "dive_html": "最吸引網頁遊戲與前端團隊的是較小的 Wasm 體積，但數據來自官方單一基準。它把「容易被 AI 代理測試與驗證」當成設計重點，這可能比效能更能代表新語言的走向。現階段適合試玩與觀察，拿它寫產品就得承擔語法變動與安全檢查漏洞。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/bf29a7e4dbd917da21271e7003ff07b348cd1717eadd93ffc24ecfbfa6a2e6e6/anomalyco/blood",
+  "source_url": "https://github.com/anomalyco/blood",
+  "name": "GitHub"
+ },
  "fields": [],
  "sources": [
   {

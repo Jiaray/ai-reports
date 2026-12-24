@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0521",
  "title": "twbs/bootstrap：Bootstrap 6 進入 alpha 2，主分支已轉向新版",
  "line": "支援左右向排版，彈出元件改用 Floating UI，5.x 移到獨立分支",
@@ -37,6 +37,11 @@
  },
  "summary_html": "Bootstrap 是用來製作響應式網頁的 HTML、CSS 與 JavaScript 框架。儲存庫的預設分支已用於開發 Bootstrap 6，README 列出的安裝版本為 6.0.0-alpha.2，Bootstrap 5 的文件與原始碼則移到 `v5-dev` 分支。新版提供編譯與壓縮後的 CSS、JavaScript，打包檔內含 Floating UI 與 Vanilla Calendar Pro。所有 CSS 透過邏輯屬性同時支援由左至右與由右至左的語言，只要在 HTML 元素設定 `dir=&quot;rtl&quot;`。文件網站以 Astro 建置，搜尋功能使用 Pagefind。",
  "dive_html": "目前仍是 alpha，正式產品應固定在 5.x，並檢查文件連結與自動化腳本是否誤抓到主分支。新版把日期選擇器與定位函式庫納入打包，能少裝一些外掛，但也要注意檔案大小。現有專案可以先盤點自訂 Sass 與依賴 Popper 的程式，為升級預留時間。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/2126244/e4760ecf-91fe-4225-b714-4672676f8b92",
+  "source_url": "https://github.com/twbs/bootstrap",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

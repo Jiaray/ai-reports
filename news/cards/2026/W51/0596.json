@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0596",
  "title": "jamwithai/production-agentic-rag-course：用七週做出 arXiv 論文研究助理的生產級 RAG 課程",
  "line": "先打好關鍵字搜尋基礎再加向量混合檢索，最後以 LangGraph 做代理式 RAG",
@@ -37,6 +37,7 @@
  },
  "summary_html": "這個 GitHub 專案是以學習者為中心的課程，帶讀者從零做出「arXiv Paper Curator」研究助理：自動抓取並解析 arXiv 論文、理解內容、回答研究問題。課程主張走專業路線：先掌握關鍵字搜尋，再疊加向量做混合檢索，而非一開始就用向量搜尋。七週內容依序為：第 1 週用 Docker、FastAPI、PostgreSQL、OpenSearch 與 Airflow 搭基礎設施；第 2 週做自動抓取與解析論文的資料管線；第 3 週做 BM25 關鍵字搜尋與過濾；第 4 週加入智慧分塊與混合檢索；第 5 週完成含本地 LLM、串流回應與 Gradio 介面的 RAG 流程；第 6 週用 Langfuse 追蹤與 Redis 快取做監控與最佳化；第 7 週以 LangGraph 做代理式 RAG，含文件評分、查詢改寫、超出範圍偵測的護欄，並串接 Telegram 機器人與完整推理步驟追蹤。環境需求為 Docker Desktop、Python 3.12 以上、UV 套件管理、8GB 以上記憶體與 20GB 磁碟。",
  "dive_html": "創新在課程編排而非新演算法：用生產等級的元件（OpenSearch、Airflow、Langfuse）示範 RAG 從搜尋基礎開始疊加，對只會呼叫向量庫的團隊是較完整的入門路徑。限制是 README 沒有給出檢索品質或延遲的實測數字，適合學習架構，不能直接當成效能基準；今日 173 顆星的成長也屬中等。",
+ "image": null,
  "fields": [],
  "sources": [
   {

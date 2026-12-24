@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0874",
  "title": "1Password 公布 11 月外洩根因：開發者受假面試騙下載惡意程式，GitHub 權杖被盜後客戶帳戶資料遭竊",
  "line": "攻擊者從 LinkedIn 假招募官入手，最終把未經審核的程式推上生產環境匯出客戶紀錄",
@@ -49,6 +49,11 @@
  },
  "summary_html": "1Password 17 日公布 11 月資料外洩的根因分析。11 月初有人在 LinkedIn 冒充招募官，向一名開發者提出歐洲大型金融科技公司的後端職缺與「現場寫程式」測驗；開發者 11 月 14 日在個人電腦下載了含攻擊者惡意程式的專案。攻擊者利用既有 SSH 連線轉進該開發者只部署了部分防護工具的 1Password Linux 裝置，竊取其對公司內部 GitHub 組織的 GitHub CLI OAuth 權杖，複製私有儲存庫並取得 CI/CD 機密與 GitHub App 私鑰。攻擊者再推送一個標籤，因標籤保護規則設定不當而繞過核准，流水線把程式部署到生產環境；惡意程式加入資料庫匯出、更改 API 路徑並移除測試等步驟。公司 11 月 25 日已揭露外洩，這次報告補上入侵手法。",
  "dive_html": "這起事件的關鍵弱點是「個人裝置上的開發者憑證」與「標籤保護設定失誤」兩處，而不是密碼管理器本身的加密。對台灣開發團隊的啟示在於：開發者的長效 OAuth 權杖與 CI/CD 機密應縮短效期、限縮範圍，發布標籤必須強制審核，並避免在含公司憑證的機器上執行外來面試題。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

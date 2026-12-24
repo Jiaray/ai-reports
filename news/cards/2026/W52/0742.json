@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0742",
  "title": "ProxyEditor：先用 3D 程式規劃動作，再交給影片模型修片",
  "line": "只重建要改的部分，代理成本比整景重建少 20 倍以上",
@@ -37,6 +37,11 @@
  },
  "summary_html": "影片編輯模型擅長改外觀，遇到多步驟動作、因果推理或依參考圖改結構時仍常失敗。ProxyEditor 把規劃與渲染分開：多模態編碼代理先用 3D 程式碼安排時間、軌跡、接觸與形狀，輸出一段代理影片，再引導影片生成模型做出寫實結果。它只建模要修改的局部，並以「規劃、編譯、驗證、修補」流程處理，成本比整景重建低 20 倍以上。以 ProxyTemp-5K 時間資料訓練後，開放權重的 INT8 版 MiniMax-H3 在 OmniEdit-Bench 整體提高 27.2%，時間類提高 93.2%，超過 Wan 3.0 與 Seedance 2.5 等商用編輯器。",
  "dive_html": "做法像動畫製作的預視流程：先用粗模確認時間與接觸，再求畫質，因此錯誤能在便宜的階段修正。代理寫不出合理 3D 程式的素材，例如流體或複雜布料，可能仍是弱點，摘要沒有交代失敗類型。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10888/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.10888",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0453",
  "title": "danieldaeschle/rusty-teams：用 Rust 寫的 Microsoft Teams 原生桌面用戶端",
  "line": "非官方專案，沿用 Teams 網頁版 API，支援 Windows、Linux、macOS，內建可選的本機 MCP 伺服器",
@@ -44,6 +44,7 @@
  },
  "summary_html": "GitHub 日榜上當日新增約 621 顆星的 rusty-teams 是一個以 Rust 寫的原生 Microsoft Teams 用戶端，支援 Windows、Linux 與 macOS，README 註明為非官方、與 Microsoft 無關，且沿用與 Teams 網頁版相同的網路 API，這些 API 可能隨時變動。使用者用工作帳號登入即可，企業租戶也適用，不必另外註冊；啟動時先讀本機快取，再透過 Teams 即時 socket 同步；專案稱不會接觸密碼，Microsoft 會話留在登入用的瀏覽器設定檔，Google 日曆的 refresh token 存於作業系統金鑰環。功能涵蓋聊天與頻道（置頂排序、聊天資料夾、已讀回條、離線全文搜尋、Ctrl+K 切換）、訊息編輯與反應、Adaptive Cards、排程傳送、1 對 1 與群組通話、會議（視訊、螢幕分享、背景模糊、即時字幕）、Outlook 日曆並可合併 Google 日曆。另有預設關閉的本機 MCP 伺服器：代理可讀取使用者允許的聊天並建議回覆或反應，但由使用者自己送出，並提供 Claude Code、Codex CLI、Copilot CLI、VS Code 與 Cursor 的一鍵設定。Windows 版內建自動更新，每次通話後會把去識別化的通話報告存在本機資料夾，可在設定關閉。",
  "dive_html": "它受歡迎的原因是把原本吃資源的網頁／Electron 式用戶端改成原生，並把「代理只能提議、不能代送」寫成設計原則，是可借鏡的 MCP 權限做法。風險同樣明確：依賴未公開承諾穩定的網頁 API，Microsoft 一改介面就可能壞掉；且企業環境使用非官方用戶端，可能與公司資安政策衝突，導入前應先確認。",
+ "image": null,
  "fields": [],
  "sources": [
   {

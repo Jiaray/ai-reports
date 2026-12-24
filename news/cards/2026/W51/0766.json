@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0766",
  "title": "PixVerse-Omni：單一骨幹原生生成 2K、90 秒影片並支援多模態參考與編輯",
  "line": "PixVerse 稱其 Omni-One 架構是首個原生輸出 90 秒 2K 影片的模型",
@@ -42,6 +42,11 @@
  },
  "summary_html": "論文介紹 PixVerse-Omni，作者稱就其所知是全球首個原生生成 90 秒、2K 解析度影片的模型。單一骨幹同時支援文字、圖像與多模態參考的生成與編輯，不需依任務或模態把請求分流到不同專家模型。其多模態架構 PixVerse Omni-One 運行在 OmniCore 運算引擎上。摘要在此處截斷，評測數字未見於素材。",
  "dive_html": "賣點是把生成與編輯統一在同一骨幹、拉長到 90 秒，這是影片模型從短片段邁向長敘事的方向；但摘要沒給評測基準與成本，「首個」也是作者自述，需以後續獨立評比驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.25958",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

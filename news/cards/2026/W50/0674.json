@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0674",
  "title": "CISA 新增 4 個已遭利用漏洞：PAN-OS、Windows、TeamCity 與 FortiManager",
  "line": "依 BOD 26-04，聯邦民事機關須優先修補列入 KEV 的高風險漏洞",
@@ -51,6 +51,7 @@
  },
  "summary_html": "CISA 12 月 10 日公告，依主動利用證據新增 4 個漏洞至 KEV 目錄，分別是 Palo Alto PAN-OS 的 CVE-2026-0342、Microsoft Windows 的 CVE-2026-105519、JetBrains TeamCity 的 CVE-2026-136858，以及 Fortinet FortiAnalyzer 與 FortiManager 的 CVE-2026-147577。公告提到，約束聯邦民事行政部門機關的 BOD 26-04 要求優先快速修補公開暴露、被利用後可完全控制資產的高風險漏洞，並建立機關在修補前檢查是否已遭入侵的基本期待。CISA 說該指令只適用聯邦民事機關，但鼓勵所有組織採取風險導向的做法。",
  "dive_html": "這 4 項皆為邊界設備、管理平台或伺服器元件，且已有利用證據，對有對外暴露 PAN-OS、FortiManager、TeamCity 與 IIS 的團隊屬優先處理項目。其中 TeamCity 與 CI／CD 供應鏈相關，若伺服器對外開放，攻擊者拿到的可能不只主機權限。公告未提供各漏洞的修補版本與 CVSS，需對照廠商公告；已修補不代表未曾遭入侵，BOD 26-04 要求的「修補前是否已被攻陷」檢查值得照做。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

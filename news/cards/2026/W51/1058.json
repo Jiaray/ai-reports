@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1058",
  "title": "PEAR-Go 以原子任務與思考配額獎勵，把機器人使用代理的訓練成本降逾 80%",
  "line": "在 LIBERO 上推論 token 成本降 78%、成功率由 73.4% 升至 76.5%",
@@ -37,6 +37,11 @@
  },
  "summary_html": "論文針對以通用推理模型控制機器人的「機器人使用代理」（RUA）：只用成功與否的二元獎勵訓練雖有效但成本高，原因是它分不出「差一點成功」與「毫無進展」的失敗，也分不出思考簡短與冗長的成功。PEAR-Go 提出三個做法：Atomic-Task Training 把示範切成短而可驗證的任務；Thinking Allowance Reward 只在思考超出每回合配額時折減成功獎勵；推論時用 Action-aware Context Dropping，移除已完成子任務的推理與影像以縮短上下文。結果：在 LIBERO 上訓練成本降低逾 80%、推論 token 成本降 78%，成功率由 73.4% 升到 76.5%；在零樣本 RoboLab 基準上推論 token 成本降 80%、成功率由 20.4% 升到 26.8%。",
  "dive_html": "值得注意的是它把「省思考」寫進獎勵，而不是事後截斷，讓效率與成功率同時改善；上下文丟棄對長流程任務尤其實用。限制是兩個基準都是模擬環境，RoboLab 零樣本成功率仍只有 26.8%，離真機部署還遠，且摘要未說明對不同底層模型的泛化。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29072/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.29072",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

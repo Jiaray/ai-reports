@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0567",
  "title": "Google 推出前沿資安模型 Gemini Titanium，僅限審核通過的夥伴使用",
  "line": "Google 稱五組研究者用它在 48 小時內找出逾 100 個關鍵系統零時差漏洞",
@@ -51,6 +51,7 @@
  },
  "summary_html": "Google 12 月 16 日發表首個專為資安打造的前沿模型 Titanium（Gemini Titanium），先開放給少數夥伴機構，不是公開上市。Google 說它針對七類資安工作設計：漏洞發掘、漏洞利用、滲透測試、漏洞修補、惡意程式逆向、資安營運輔助與 AI 紅隊演練。公司稱，把模型交給五位資安研究者與團隊後，他們在 48 小時內於「網際網路關鍵系統」中找出超過 100 個零時差漏洞；在 WebExploitBench、SRE Bench 與 SEC-bench Pro 等基準上，Titanium 也勝過 OpenAI 的 GPT Astra 與 Anthropic 的 Claude Fable。Google 同時擴充既有的 Fairwind 受信夥伴計畫，新增面向關鍵基礎設施防禦與專業測試的 Fairwind Beacon 層級，供經審核的政府機關、關鍵基礎設施業者與資安公司使用。Google DeepMind 的 Raluca Ada Popa 在部落格寫道，攻擊者開始用代理自動化攻擊，標準防禦已不夠。Titanium 承接 10 月底發表的 Gemini 4 Carbon，後者並非專用資安模型，但已強化資安能力。",
  "dive_html": "限制存取是和 OpenAI、Anthropic 近期資安模型相同的做法，反映業界把「攻擊能力可能外溢」視為發布門檻。可信度上，100 個零時差與基準領先都是 Google 自己的說法，原文沒有交代漏洞的嚴重度分布、確認方式與其他模型的比較條件。對防守方的意義在於，能拿到 Beacon 層級的組織與拿不到的組織之間，漏洞發掘速度可能出現落差。",
+ "image": null,
  "fields": [],
  "sources": [
   {

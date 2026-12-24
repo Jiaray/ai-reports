@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0141",
  "title": "Microsoft 365 再爆服務中斷：西歐 Azure Front Door 路由層出問題，Teams、SharePoint、OneDrive 受影響",
  "line": "微軟剛解決週末的 Azure 故障，14 日又調查新問題，Outlook 暫未列入受影響名單",
@@ -44,6 +44,7 @@
  },
  "summary_html": "微軟 12 月 14 日表示正在調查一起影響多項 Microsoft 365 服務的新中斷，涵蓋 Teams、SharePoint Online、OneDrive for Business、Office for the web、Microsoft 365 管理中心、Defender for Office 365 與 Microsoft Graph，使用者可能在查看檔案、開啟文件、進入聊天或會議時遇到錯誤或延遲。微軟在 X 上說，已確認問題出在「影響西歐的 Azure Front Door 網路路由層」，仍在調查根本原因與緩解方式；多數通報來自歐洲，完整影響範圍仍在調查。Outlook 目前不在受影響名單，與 11 月那次讓電子郵件與 Teams 全球癱瘓逾一天的故障不同。狀態頁指出微軟正嘗試把請求改導至備用基礎設施，部分服務已有恢復。這發生在微軟剛於週一解決週末的 Azure 中斷之後；微軟稱先前那次故障與軟體元件錯誤有關，不是網路攻擊，並未說明兩起事件是否相關。",
  "dive_html": "兩起事件間隔不到三天，且這次直接點名 Azure Front Door 路由層，顯示 Microsoft 365 對共用網路層的依賴；若兩者同源，影響面會比單一服務故障更大，但微軟尚未證實。對仰賴 Teams、SharePoint 做日常協作的團隊，實務上要確認是否有不依賴單一地區入口的備援溝通管道。",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0984",
  "title": "12 月網路設備漏洞盤點：Fortinet、F5、思科多項已遭利用",
  "line": "Eclypsium 追蹤 141 份公告，92 份涉及免登入即可遠端利用的漏洞",
@@ -49,6 +49,11 @@
  },
  "summary_html": "資安公司 Eclypsium 的 12 月 InfraTrust 報告，整理 11 月 20 日至 12 月 15 日間 18 家基礎設施廠商的 141 份新公告，涵蓋 4,499 個漏洞；其中 49 份屬重大等級，92 份處理的漏洞可在未登入下遠端利用。報告建議本月優先修補 Fortinet、F5、思科、Citrix 與 Palo Alto Networks 的七項設備漏洞，多數已遭利用。報告也指出攻擊者愈來愈常用 AI 代理找漏洞：美國 CISA 在 12 月 16 日列入已遭利用清單的 22 個漏洞中，有 15 個先前已被義大利 CSIRT 認定遭使用 AI 代理的行動鎖定。另有 16 份公告是修補產品內附的第三方元件，最常見的是 Linux 核心與戴爾產品中的 VMware vCenter，企業得等硬體商更新韌體。",
  "dive_html": "這份清單的用處是排順序：對外開放的管理介面與 VPN 先做，內網設備其次。內附元件的延遲最容易漏掉，因為自己掃描得到漏洞、卻沒有可裝的更新，這段空窗只能靠關閉對外介面與限制來源位址。Eclypsium 販售韌體安全產品，整體趨勢的說法帶有商業立場，但漏洞編號可逐一查證。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

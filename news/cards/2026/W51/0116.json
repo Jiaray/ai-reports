@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0116",
  "title": "DeepSeek 發布 V4.1 Flash-1214：強化電腦操作代理與長程任務，API 價格不變",
  "line": "DeepSeek 把網頁、App 與 API 的 Flash 模型換成新版 1214，主打並行工具調用與電腦操作能力",
@@ -45,6 +45,7 @@
  },
  "summary_html": "DeepSeek 於 12 月 14 日宣布 DeepSeek-V4.1-Flash-1214 發布，官方網頁端、App 與 API 已同步換成新模型，API 調用方式與價格不變（輸入快取未命中每百萬 tokens 空閒時段 1 元、高峰時段 2 元，輸出分別為 4 元與 8 元）。官方說該模型由英偉達與昇騰 950DT 聯合訓練。相較 1017 版，新模型在總輸出長度相近下，靠並行工具調用減少等待工具回傳的次數與時間，縮短端到端任務耗時；並著重強化電腦操作代理（CUA）能力，使用者提供權限與指令後，模型可在後台使用電腦、讀取螢幕並完成一連串操作，支援 DeepSeek Harness（需升級至 0.3.0-rc2）、Codex、Claude Code、OpenCode 等框架。官方另提到 3D 建模與從零建構完整專案的能力提升，並新增兩個內部評測集（Internal-RSI-Infra-Bench、Internal-Ascend-Kernel-Bench）評估算子編寫與框架設計等模型自我訓練所需能力。權重已上架 Hugging Face 與 ModelScope。",
  "dive_html": "這次重點不在分數，而在 CUA 與並行工具調用：它讓同價位的 Flash 模型能直接接進 Claude Code、Codex 等現成代理框架，對想用低成本模型跑長流程代理的團隊有實際吸引力。但文中的提升幅度只來自官方說法與內部評測集，缺少第三方基準；訓練同時用到 Nvidia 與昇騰晶片，也值得在後續出口管制討論中留意。",
+ "image": null,
  "fields": [],
  "sources": [
   {

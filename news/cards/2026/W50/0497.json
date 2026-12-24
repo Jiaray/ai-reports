@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0497",
  "title": "ruvnet/ruflo：為 Claude Code 與 Codex 打造的代理 meta-harness，提供 98 個代理、60 多個指令與 MCP 伺服器",
  "line": "以 `npx ruflo@latest init` 為專案加入代理、hooks、記憶與 MCP 伺服器",
@@ -46,6 +46,7 @@
  },
  "summary_html": "ruflo（TypeScript，今日在 GitHub 趨勢榜新增約 465 顆星）自稱「原始的代理 harness」，定位是 Claude Code 與 Codex 的代理 meta-harness，可佈署多代理群協作與自主工作流程，並提供適應性記憶、向量 RAG 整合與聯邦機制。快速開始是在專案資料夾執行 `npx ruflo@latest init`，之後開啟 Claude Code 即可套用；Codex 與其他 MCP 用戶端則指向 `npx -y ruflo@latest mcp start`。README 說明兩種安裝方式：Claude Code 外掛（只帶入少數指令、技能與代理定義，不寫入專案檔案；需 Claude Code 2.1.287 以上）與 CLI 完整安裝（98 個代理、60 多個指令、30 個技能、MCP 伺服器、hooks 與常駐程序，會在專案寫入 .claude/、CLAUDE.md 等檔案）；另有 Mission Control 可檢視執行過程，也可用 `npx ruflo tui` 在純終端機執行。README 提醒外掛「mods」以帳號權限執行，安裝前須審視程式。",
  "dive_html": "它屬於把代理編排層疊在 Claude Code 之上的一類工具：完整安裝會改寫專案設定與 hooks，影響範圍比外掛模式大得多，試用時應先在獨立專案測試並審閱 diff。實際效益 README 未提供基準數字，採用前須自行驗證。",
+ "image": null,
  "fields": [],
  "sources": [
   {

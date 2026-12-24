@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0832",
  "title": "Scylla Cloud 遭駭後，攻擊者用已刪除的憑證再度闖入",
  "line": "憑證只從 Jenkins 刪除、發行端沒撤銷，11 家客戶叢集資料曾被讀取",
@@ -44,6 +44,11 @@
  },
  "summary_html": "資料庫公司 ScyllaDB 委託的事件應變公司 NebuSec 指出，上週入侵 Scylla Cloud 的攻擊者，12 月 19 日又用竊得的憑證回來；這些憑證已從 Jenkins 建置伺服器刪除，但發行憑證的服務仍然接受。攻擊者最初經由一個對外的內部小工具漏洞進入，讀取了 11 家客戶的叢集資料。公司 12 月 18 日宣布事件，更換憑證、封鎖來源位址並下線控制平面。應變公司 19 日清晨一度研判已擋住後續存取，但紀錄顯示，最後一次確認的存取發生在該次更新的 15 個多小時之後。兩家公司都沒有通報再次闖入期間有客戶資料被存取。",
  "dive_html": "教訓很直接：從 CI 刪掉機密不等於失效，必須到發行端撤銷，並終止已建立的工作階段。用 Jenkins、GitHub Actions 或 GitLab 的團隊，可拿這案例檢查應變手冊有沒有「撤銷、確認舊憑證被拒、再宣布控制」這三步。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+  "source_url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

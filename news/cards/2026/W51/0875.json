@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0875",
  "title": "ServiceNow AI 平台嚴重漏洞 CVE-2026-138442（CVSS 9.3）已遭有限度利用，免驗證即可繞過沙箱執行程式碼",
  "line": "廠商已修補託管實例並通知受影響客戶，自架與夥伴須自行升級",
@@ -44,6 +44,11 @@
  },
  "summary_html": "ServiceNow 發布更新，修補 AI 平台的三個漏洞，其中 CVE-2026-138442（CVSS 9.3）是沙箱逃逸，免驗證使用者即可繞過腳本沙箱限制並執行任意程式碼。據 CVE.org 的描述，廠商在修補前偵測到「有限度的利用」，並已直接通知受影響客戶；但未公開攻擊開始時間、受影響組織數，也未說明攻擊是否成功。另兩個漏洞為 CVE-2026-133518（CVSS 6.9，存取控制缺陷，未驗證者在特定情況下可建立、修改或刪除實例資料）與 CVE-2026-129922（CVSS 8.7，XSS）。",
  "dive_html": "",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

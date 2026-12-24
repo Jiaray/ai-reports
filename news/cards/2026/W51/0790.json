@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0790",
  "title": "Citizen Lab：以色列間諜軟體商 Candiru 開發 WeChat Android 零點擊攻擊，疑借 AI 協助撰寫",
  "line": "未被接受的好友邀請加上之後開啟 App 即可執行程式碼，騰訊已在 10 月修補",
@@ -55,6 +55,11 @@
  },
  "summary_html": "多倫多大學 Citizen Lab 12 月 17 日發布報告，指以色列間諜軟體商 Candiru 開發出針對 WeChat Android 版的零點擊攻擊，Citizen Lab 稱之為 BADFRIEND。研究人員 9 月底在一台暴露於網路的伺服器上發現這套攻擊控制台，並以高信心判斷伺服器與 Candiru 有關；攻擊分六步，利用 WeChat 伺服器與 Android 應用程式的多個弱點，對方甚至不必接受好友邀請，只要之後開啟或切回 App，攻擊者就能在 WeChat 內執行程式碼。曝露的日誌顯示這個工具曾對以色列、芬蘭、中國與葉門的少數電話號碼發動，但日誌與報告都無法證實那些手機真的被感染，研究人員認為該伺服器較可能用於開發、測試或產品展示，而非客戶手中。騰訊已在 10 月修補底層漏洞。Citizen Lab 也指出，控制台的設計與冗長的日誌顯示可能有 AI 協助開發，The Register 稱這是間諜軟體公司使用商用模型打造攻擊鏈的「首個公開跡象」。Candiru 自 2021 年起被列入美國貿易黑名單。",
  "dive_html": "對一般台灣團隊而言，直接風險有限：漏洞已修補，日誌只顯示少數號碼，也沒有證據顯示大規模使用。值得注意的是兩點：一是零點擊鏈只靠「收到好友邀請」就可觸發，傳統「不點連結就安全」的防線失效，高風險族群（記者、政治人物）應確保 WeChat 為最新版；二是間諜軟體商開始用商用 AI 模型縮短攻擊鏈開發時間，若屬實，未來漏洞利用的開發週期可能縮短，修補時效更重要。Citizen Lab 對 AI 輔助是根據程式風格做的評估，尚不是確證。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+  "source_url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0783",
  "title": "技師用約 5 歐元的 Raspberry Pi Pico，解鎖 Nvidia A30X 一倍核心",
  "line": "CUDA 核心增到 7,168 個，超過 A100，但功耗限制了效能",
@@ -47,6 +47,11 @@
  },
  "summary_html": "專門處理 Nvidia 顯示卡的技師 Greg Sky 12 月 19 日在 X 展示改裝：把約 5 歐元的 Raspberry Pi Pico 接到伺服器卡 A30X 背面，使啟用的串流多處理器從 56 組增到 112 組，CUDA 核心從 3,584 個增到 7,168 個，超過 A100 的 6,912 個，另多出一組影片解碼器。A30X 使用與 A100 相同的 GA100 晶片，出廠時關閉了一部分單元；24GB 記憶體維持不變。Sky 說，受功耗上限限制，效能沒有提高一倍，但仍比原廠設定好。",
  "dive_html": "這項改裝說明，同一晶片的等級差異部分來自可被繞過的硬體設定，不全是良率造成。它也可能讓低階卡超過出口管制門檻，但目前只有個人測試，穩定度、保固與大規模重現性都不明。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/6/2-4d80fcbb864cb472/article-1280x720.6ab98d32.jpg",
+  "source_url": "https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/",
+  "name": "ComputerBase"
+ },
  "fields": [],
  "sources": [
   {

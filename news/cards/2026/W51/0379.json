@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0379",
  "title": "SemiAnalysis：OpenAI 自研晶片 Jalapeño 在智能體推理基準上每瓦性能最高達 Nvidia Vera Rubin NVL72 的 17 倍",
  "line": "17 倍只出現在約 4.4 秒的低延遲檔位，放寬延遲後優勢縮小",
@@ -55,6 +55,7 @@
  },
  "summary_html": "半導體分析機構 SemiAnalysis 指出，OpenAI 首次把自研晶片 Jalapeño 送入 AgentX 智能體推理基準，結果在同為約 4.4 秒的回應時間下，每兆瓦可產出約 2,210 萬 token／秒，Nvidia Vera Rubin NVL72 為約 129 萬，差距最高 17.1 倍。放寬到約 8 秒，領先降為 3.21 倍；約 13 秒時仍領先 1.41 倍；若不計延遲、只拼最大吞吐，兩者都能達每兆瓦約 5,600 萬，只是 Jalapeño 約 13 秒就到，Vera Rubin 要約 19 秒。報導指出每顆 Jalapeño 在該測試的全口徑用電約 1.125 kW，Vera Rubin 為 3.3 kW。OpenAI 與博通去年 10 月宣布合作造芯，總裁 Brockman 表示公司以自家模型協助設計，從頭到尾 9 個月完成，優化讓芯片面積縮小並提前數週；他也說這些優化沒有哪一項是人類設計師想不出來的，AI 做的是搶時間。",
  "dive_html": "17 倍是最有利的檔位：測試條件偏向低延遲，這正是智能體多步驟呼叫最在意的區間，但並非通用算力優勢，Nvidia 在高吞吐檔位並未落後。數字來自 SemiAnalysis 與報導引用的圖表，尚未見 Nvidia 回應，也不是同一套自選基準之外的獨立重測。若屬實，意義在於 OpenAI 作為 Nvidia 大客戶開始自備供給，並把「AI 輔助晶片設計」當成縮短時程的證據。",
+ "image": null,
  "fields": [],
  "sources": [
   {

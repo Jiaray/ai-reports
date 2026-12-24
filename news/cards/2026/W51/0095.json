@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0095",
  "title": "Plume Castle 駭客以 NetScaler 開機啟動工具長期潛伏，鎖定北美與歐洲電信、航太業",
  "line": "Google GTIG 與 Mandiant 揭露，UNC6851 自 2025 年 7 月起利用 FlashHill 與 ColdStart 取得持續存取",
@@ -53,6 +53,7 @@
  },
  "summary_html": "iThome 報導，Google 威脅情報團隊（GTIG）與 Mandiant 揭露，中國駭客組織 Plume Castle（UNC6851）從 2025 年 7 月至今年 7 月發動網路間諜行動，在北美與歐洲的電信、航太等組織竊取包含智慧財產在內的機敏資料。駭客先透過 Citrix NetScaler 建立持續存取管道，再於 Windows 伺服器間橫向移動並避開 EDR 偵測。主要惡意程式有二：FlashHill 是專為 NetScaler 打造的 Bootkit，會竄改設備的 FreeBSD 開機載入程式，植入 PHP 網頁後門與 root 權限 Shell，並載入木馬化的 SmokeHill 打包工具，後者監控韌體更新並在升級時備份、還原 FlashHill；ColdStart 是完全在 Windows 伺服器記憶體中執行的模組化框架，具 9 個核心元件與 30 個外掛模組，常利用外流的 ASP.NET 加密金鑰偽造 ViewState 載入，並透過 IIS 與 WinRM 處理程序橫向移動、蒐集憑證。研究人員強調，防守方光靠修補與重啟設備，難以在存取管道建立後將駭客清除。",
  "dive_html": "開機載入層持久化代表即使升級韌體，攻擊者仍可能留存，處置重點會從「打補丁」轉為「重建設備或離線驗證完整性」。對台灣團隊而言，若有 NetScaler 對外服務且曾暴露於已公開漏洞，應把它視為可能已被入侵的邊界設備，檢視開機與韌體完整性並輪替相關憑證與 ASP.NET 機碼。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

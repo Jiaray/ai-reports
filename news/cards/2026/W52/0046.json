@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0046",
  "title": "Anthropic 旗下 JavaScript 執行環境 Bun 推出 1.5，附預先編譯（AOT）編譯器，稱使 Claude Code 記憶體與 CPU 用量各降 40%",
  "line": "先前只用於 Claude Code 的編譯器開放給所有人使用",
@@ -49,6 +49,11 @@
  },
  "summary_html": "據 The New Stack 與 Techmeme 摘要，去年被 Anthropic 收購的開源 JavaScript 執行環境 Bun 發布 1.5 版，內含預先編譯（ahead-of-time，AOT）編譯器，Bun 稱這項技術讓 Claude Code 的記憶體與 CPU 使用量各降低 40%。Hacker News 上的標題為「Bun 1.5：Claude Code 記憶體降 40% 背後的編譯器對所有人開放」。目前可得素材只有摘要與標題，沒有編譯器的使用方式、支援範圍或基準測試細節。",
  "dive_html": "對用 Bun 的團隊，值得關注 AOT 編譯是否能降低常駐服務與命令列工具的啟動與記憶體成本；40% 是 Bun 對自家產品 Claude Code 的內部數字，在其他專案能否重現，要等實測。",
+ "image": {
+  "url": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-scaled.png",
+  "source_url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+  "name": "thenewstack.io"
+ },
  "fields": [],
  "sources": [
   {

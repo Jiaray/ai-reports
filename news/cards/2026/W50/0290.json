@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0290",
  "title": "Microsoft 12 月 Patch Tuesday 修補逾 1,300 個漏洞，Exchange 零時差 CVE-2026-145693 仍無修補",
  "line": "12 月更新含兩個已遭利用的漏洞與兩個已公開漏洞，各媒體統計的修補總數不一",
@@ -48,6 +48,7 @@
  },
  "summary_html": "Microsoft 12 月 8 日發布例行更新。CyberScoop 引述 Microsoft Security Response Center 稱修補 1,329 個漏洞，其中 Windows 811 個（37 個更新）、Office 220 個、SQL Server 104 個、開發者工具 78 個；兩個出現遭利用跡象：Azure API Management 的權限提升 CVE-2026-139934 與 Exchange Server 的偽造漏洞 CVE-2026-145693，發行說明未說明利用者、對象與手法。另有兩個修補前已公開的權限提升漏洞：Windows 旁白 CVE-2026-135312，與 Entra Connect 的 CVE-2026-20961，後者據 Action1 研究總監 Jack Bicer 說明，是硬比對（hard matching）流程的缺陷，具高權限的攻擊者可操縱比對、接管雲端特權身分，最終可能取得 Entra ID 完整管理控制。BleepingComputer 標題寫修補 1,541 個漏洞、含四個零時差，Dark Reading 提到一個代號 NemesIIS 的 .NET 重大漏洞；各來源統計與零時差數量不同，原文沒有交代差異。ICSDA 引述 SecurityWeek 指，Azure API Management 漏洞在 11 月中已修補，但修補前曾被用來攻擊包括挪威能源企業在內的多個組織，且 Microsoft 似乎未更新原公告；Exchange 零時差本月仍未修補。",
  "dive_html": "若團隊用 Entra Connect 同步地端與雲端帳號，CVE-2026-20961 雖需高權限，一旦成立等於地端權限橋接到雲端管理員，應優先評估；Exchange 零時差仍無修補，自架 Exchange 的組織只能靠緩解措施，且美國 CISA 已要求聯邦機構限期處置，風險不宜等到下個月。各媒體數字不一致，內部通報建議以 Microsoft 更新指南為準。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

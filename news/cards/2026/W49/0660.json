@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0660",
  "title": "Anthropic 讓 Claude Mythos 5.2 進駐 AWS GovCloud，先導計畫四個月回報至少 12.9 萬個漏洞",
  "line": "僅供通過 Cyber Verification Program 的美國公共部門團隊使用，可處理 ITAR 管制資料",
@@ -50,6 +50,7 @@
  },
  "summary_html": "Anthropic 宣布網路安全模型 Claude Mythos 5.2 首度在 AWS GovCloud（美國）上線，透過 Amazon Bedrock 供已核實的美國公共部門網路安全團隊使用；機構須通過 Anthropic 的網路核實計畫並符合額外資格。AWS GovCloud 也是首個讓獲批客戶用 Mythos 處理《國際武器貿易條例》（ITAR）管制資料的雲端區域。Anthropic 說，2026 年 4 月至 7 月先導計畫部分參與機構合計回報至少 12.9 萬個已核實軟體漏洞，這是機構自行回報的數字，未公布嚴重程度分布或修復比例。Booz Allen 稱旗下一名分析員用 Mythos Preview 在 12 天內覆核 8 套運作中系統、138 個程式碼庫，以往同等工作需要數月與更大團隊。Anthropic 提醒，漏洞核實與修復批准仍須由熟悉系統的人負責，並建議主管預留更多人手。",
  "dive_html": "12.9 萬個漏洞是「已核實」的自報總量，沒有嚴重度與修復率就難以衡量實際風險降低多少。更值得看的是 Anthropic 自己點出的瓶頸：模型找洞變快後，核實與修補的人力會成為限制，這對政府資安團隊的編制與流程是實際挑戰。可處理 ITAR 資料也讓這套工具更可能進入國防供應鏈。",
+ "image": null,
  "fields": [],
  "sources": [
   {

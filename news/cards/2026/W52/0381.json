@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0381",
  "title": "Pixel Perceiver：把潛在影片模型改成直接生成像素",
  "line": "拿掉自編碼器的清晰度上限，VBench 得 84.78 分",
@@ -36,6 +36,11 @@
  },
  "summary_html": "影片擴散模型通常在自編碼器的潛在空間生成，畫面清晰度因此不會超過自編碼器能還原的程度；直接從頭訓練像素模型，成本又極高。Pixel Perceiver 改用現成的潛在影片模型，換掉自編碼器與切塊嵌入層，保留原有的語意與時間知識。它把同一空間位置跨時間的影像區塊，壓縮成一個記錄持續外觀的內容 token，以及少量標定時間、記錄變化的動作 token，token 數不隨影片長度增加。由 MiniMax-H3 微調的模型在 VBench 得到 84.78 分，優於不使用編碼器的 PixelUMM，視覺品質與原本的潛在模型相當，並改善了對提示詞的符合程度。",
  "dive_html": "創新是重用已訓練好的骨幹，讓像素級生成不必從零開始。不過最終視覺品質只是與潛在版本相當，代表「拿掉上限」的好處還沒有明顯反映在分數上，較確定的收穫是提示詞符合度。摘要也沒有交代推論速度與記憶體用量。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32684/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32684",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

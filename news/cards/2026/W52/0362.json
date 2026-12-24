@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0362",
  "title": "Hugging Face 下載量還可信嗎？快取計數改變使數字下滑",
  "line": "vLLM、Transformers 等工具改版後，載入已快取模型不再計為下載",
@@ -43,6 +43,11 @@
  },
  "summary_html": "電子報 Interconnects 分析開放模型最常用的採用指標「Hugging Face 下載量」，指出近月出現兩個新趨勢：整體下載變慢，以及 GGUF 等本機模型格式大增。作者說明，下載其實是對特定查詢檔的 HTTP 請求，連 GET 與 HEAD 都會計入。過去每次以 Transformers 或 vLLM 載入模型都算一次下載；現在這些工具會先檢查本機快取，已有快取就不再計數。許多下載來自 CI/CD 等自動化系統，因此熱門模型的數字明顯下滑。其他常見函式庫尚未跟進，可能是本機模型看起來相對成長的部分原因。作者並提到，小模型下載遠多於大模型的偏差，可用他們的相對採用指標（RAM）校正。",
  "dive_html": "這提醒拿下載量比較模型熱度的人：跨越工具改版時間點的趨勢線不能直接相比，GGUF 的成長也可能混有計數差異。挑選開源模型時，下載量較適合當粗略訊號，再搭配社群維護狀況與實際評測。",
+ "image": {
+  "url": "https://substackcdn.com/image/fetch/$s_!JuP8!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+  "source_url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "name": "Interconnects"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0739",
  "title": "WorldFlow：先生成影片的「世界狀態」，再渲染成畫面",
  "line": "直接在 V-JEPA 表徵空間生成，同一份狀態還能輸出深度與光流",
@@ -37,6 +37,11 @@
  },
  "summary_html": "WorldFlow 把文字轉影片拆成兩步：第一個流模型依文字在原生 V-JEPA 空間生成潛在的世界狀態，第二個流模型再把狀態渲染成 VAE 空間的高品質影片。這樣能保留預訓練影片表徵的語意結構，細節則留給適合重建的空間處理。由於影片表徵維度很高，作者研究其幾何特性後，改在原生表徵的流形上做黎曼流匹配並採用 v 預測，不需另外壓縮。除了 RGB 畫面，同一份世界狀態也能渲染出彼此對齊的深度、光流、分割與人體姿態。",
  "dive_html": "若外觀、幾何與動態真的共用一份狀態，影片生成就更容易接到機器人或模擬用途，不必各訓練一個模型。摘要只說達到高品質，沒有給對照數字，目前較適合看成可行性證明，而非已勝過主流影片模型。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35523/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.35523",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

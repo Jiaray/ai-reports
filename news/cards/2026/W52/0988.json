@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0988",
  "title": "MongoDB Ops Manager 重大漏洞：免登入即可重設管理員密碼",
  "line": "預設開放註冊的環境都受影響，目前沒有公布修補版本",
@@ -46,6 +46,11 @@
  },
  "summary_html": "MongoDB 12 月 22 日揭露 Ops Manager 的重大漏洞 CVE-2026-155101：攻擊者不必登入，就能替其他本機帳號設定密碼，包括權限最高的「全域擁有者」。Ops Manager 是企業自行架設、用來監控與備份 MongoDB 的管理主控台，它的帳號與資料庫使用者帳號分開，這次外洩風險在前者。漏洞出在密碼重設功能處理 Unicode 大小寫不一致，影響允許新使用者自行註冊的環境，而這正是預設值。原廠警告，一旦被接管，攻擊者可讀取並修改主控台內所有組織與專案的資料，並把真正的擁有者鎖在外面。目前可下載的穩定版 8.0.29 與 9.0.3 都在受影響範圍，公告、CVE 紀錄與下載頁都沒有列出修補版本。美國 CISA 22 日評估時尚無已知利用，但判定攻擊可以自動化。",
  "dive_html": "最棘手的是沒有修補版、條件又是預設值，任何人只要連得到登入頁就有機會。處置順序應是先斷外部存取，再關自由註冊，最後查稽核紀錄有沒有異常的密碼變更與新帳號。只用 MongoDB 資料庫或 Atlas 代管服務、沒有架 Ops Manager 的團隊，依公告描述不在這次範圍。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

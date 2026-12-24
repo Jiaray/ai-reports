@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0992",
  "title": "Linux 核心單日公布 548 個 CVE，含潛伏 14 年的記憶體讀取漏洞",
  "line": "TUN 驅動漏洞可讓本機一般使用者讀取核心記憶體，穩定版已修",
@@ -48,6 +48,11 @@
  },
  "summary_html": "Linux 核心專案 12 月 22 日一天公布 548 個 CVE，比前兩週合計（320 個）多 71%。不過這反映的是編號制度：專案會在修補進入穩定版後才給號，凡是可能有安全影響的修正都給，日期不代表發現時間；12 月 3 日也曾一次發出 624 則。其中最受注意的是 TUN 虛擬網路驅動的 CVE-2026-146388：裝置檔關閉後仍留下指向已釋放記憶體的指標，能建立使用者與網路命名空間的本機一般使用者，可藉此讀取任意核心記憶體。漏洞源自 2012 年 9 月的 Linux 3.6。回報者 Juan Agustin Niccolini 11 月 28 日提交修補，12 月 7 日獲採納，上週後段已進入穩定版，但 Debian 的安全核心尚未納入。公告沒有提到實際攻擊。",
  "dive_html": "只能讀不能寫，單獨用無法直接取得最高權限，但洩漏核心位址常是提權鏈的第一步。容器主機與共用的建置伺服器風險較高，因為這些環境多半允許建立命名空間。不必被 548 這個數字嚇到；照發行版的節奏更新核心，並優先處理有多人登入或會跑外來程式碼的機器。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+  "source_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

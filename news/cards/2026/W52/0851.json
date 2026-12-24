@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0851",
  "title": "Claude API 測試可續傳訊息，長任務中斷後能接著跑",
  "line": "Messages API 公開測試，另新增網站登入儲存與 Artifacts 相機、麥克風權限",
@@ -43,6 +43,7 @@
  },
  "summary_html": "據 AINews 整理，Anthropic 在 Messages API 公開測試可續傳的訊息：長任務碰到輸出長度或時間上限時可以暫停，再用串接的請求接著做。用戶端方面，Claude 的 Mac 與 iOS 版可儲存網站登入資訊，預設每次登入都要使用者核准；Artifacts 可以使用相機和麥克風；產生 3D 模型的 3D Builds 也進入測試。",
  "dive_html": "續傳對自己寫代理迴圈的開發者最有感，過去要自行切段、重組上下文。導入前先看官方的計費說明，確認續傳時既有輸入是否重複計價；儲存網站登入則擴大代理能碰到的帳號範圍，核准步驟不宜關掉。",
+ "image": null,
  "fields": [],
  "sources": [
   {

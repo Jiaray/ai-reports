@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0253",
  "title": "GitLab 支援後量子 SSH 金鑰，19.7 版起各方案含免費版可用",
  "line": "採 ML-DSA-44 與 Ed25519 混合簽章，須 OpenSSH 10.6 以上",
@@ -47,6 +47,11 @@
  },
  "summary_html": "iThome 報導、ICSDA 整理，GitLab.com 支援後量子 SSH 金鑰，可用於身分驗證與 Git 提交簽章，新金鑰類型 ssh-mldsa44-ed25519 結合 ML-DSA-44 與 Ed25519，一種演算法出現弱點時另一種仍可保護。GitLab 19.7 已把功能納入所有方案含免費版，涵蓋 GitLab.com、Self-Managed 與 Dedicated，開發者須使用 OpenSSH 10.6 以上。GitLab 指出，任何人都能從 GitLab.com 下載使用者的 SSH 公鑰，未來量子電腦夠強時，攻擊者可能由公鑰推算私鑰、冒用開發者推送程式碼；GitLab.com 先前已用 ML-KEM-768 搭配 X25519 做混合金鑰交換，至此 SSH 連線的金鑰交換、主機與使用者驗證三個環節都可採後量子密碼。限制包括 OpenSSH 預設仍選傳統金鑰、GitLab 不接受 OpenSSH 10.5 產生的實驗性格式，FIPS 模式暫不支援。ICSDA 評為低危、知識補充。",
  "dive_html": "不設定就不會生效是這次的重點：ICSDA 觀點也提醒，OpenSSH 預設仍用傳統金鑰，新功能不動手就只是裝飾。對用 GitLab 的開發團隊，這是低成本的長期防護，可趁年底盤點時順便清查散落在舊筆電的 SSH 金鑰；有 FIPS 合規需求的環境則要等後續支援。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/05-gitlab-ssh-v3-1440x630.png",
+  "source_url": "https://www.ithome.com.tw/news/181534",
+  "name": "iThome"
+ },
  "fields": [
   {
    "name": "影響範圍",

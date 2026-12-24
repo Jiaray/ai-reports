@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0849",
  "title": "Prime Intellect 三人團隊用代理群訓練 870 億參數模型",
  "line": "INTELLECT-5-mini 在 1,000 張 H100 上 5.5 天完成預訓練，權重明年才公開",
@@ -48,6 +48,7 @@
  },
  "summary_html": "據 AINews 整理，Prime Intellect 的三人預訓練團隊訓練出混合專家模型 INTELLECT-5-mini，總參數 870 億、每次啟用 37 億，在 1,000 張 H100 上用 5.5 天處理 5.5 兆 token。團隊讓平行運作的 AI 代理群反覆調整訓練配方、撰寫自訂 GPU 核心程式，並自主執行最後的訓練工作。研究員 Elie Bakouch 宣稱，以 UncheatableEval 的程式碼困惑度估算，運算效率約為 DeepSeek-V4 Pro 的 80 至 83 倍。模型權重與完整技術報告預計明年釋出。",
  "dive_html": "看點是三個人加代理就能跑完一次千卡規模的預訓練。但 80 倍只是單一困惑度指標的自家估算，困惑度好不代表實際任務強；權重與報告沒公開前，外界無從重現。",
+ "image": null,
  "fields": [],
  "sources": [
   {

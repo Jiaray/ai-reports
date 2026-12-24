@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0075",
  "title": "Keycloak 重大驗證繞過漏洞 CVE-2026-127227（CVSS 9.6）傳已遭利用，可不需密碼與 MFA 接管含管理員在內的帳號",
  "line": "透過外部身分提供者登入流程的缺陷，攻擊者可冒充任一使用者，且已有公開 PoC",
@@ -44,6 +44,11 @@
  },
  "summary_html": "BleepingComputer 12 月 20 日報導，Keycloak 的一個重大驗證繞過漏洞據報已遭攻擊者利用，可在不知道密碼、也不需完成多因素驗證（MFA）的情況下接管使用者帳號，包括管理員。漏洞編號 CVE-2026-127227、嚴重度 9.6，11 月 12 日通報 Red Hat，12 月 15 日隨安全更新公開。成因在於 Keycloak 處理外部身分提供者（identity brokering，如 Google、GitHub、Microsoft Entra ID）登入時，只記錄「驗證已完成」，卻沒有追蹤是哪位使用者通過驗證；攻擊者因此能先用自己的帳號登入，再誘使 Keycloak 把他當成另一位使用者（含管理員）。利用不需要被害者互動，但攻擊者需要在 Keycloak 已設定的外部身分提供者擁有有效帳號，在允許公開身分提供者登入或開放自助註冊的環境中不難取得。報導稱已有公開的概念驗證利用程式展示帳號接管，另有利用指南指出不同環境的認證流程會影響成敗。",
  "dive_html": "風險集中在「開了外部身分提供者登入、或允許自助註冊」的 Keycloak：這類部署的攻擊門檻低，且 Keycloak 常作為內部系統的單一登入入口，管理員帳號一旦被接管，影響會擴及所有掛在其下的應用。PoC 已公開、報導稱已有利用，建議優先盤點自架 Keycloak 並套用 12 月 15 日更新，暫時無法更新的環境應先檢視並限制可登入的外部身分提供者。「已遭利用」目前是報導用語（reportedly），原文片段沒有交代受害規模與來源。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

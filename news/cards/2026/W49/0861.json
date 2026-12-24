@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0861",
  "title": "CISA 將 Acronis Backup 授權不當漏洞 CVE-2026-87887 列入已知遭利用漏洞目錄",
  "line": "影響 cPanel & WHM 與 Plesk 的 Acronis 備份外掛，列為遭積極利用",
@@ -49,6 +49,7 @@
  },
  "summary_html": "美國 CISA 12 月 3 日依積極利用證據，把一個新漏洞加入已知遭利用漏洞（KEV）目錄：CVE-2026-87887，屬 Acronis Backup 的授權不正確漏洞，影響 Acronis Backup plugin for cPanel &amp; WHM 與 Acronis Backup extension for Plesk。CISA 說，這類漏洞是惡意行為者常用的攻擊管道，對聯邦企業構成重大風險。聯邦文職行政部門機關須依 BOD 26-04 優先快速修補公開暴露、被利用後可完全控制資產的高風險 KEV 漏洞，並檢查修補前系統是否已遭入侵；BOD 只適用聯邦機關，但 CISA 鼓勵所有組織採取以風險為基礎的漏洞管理。",
  "dive_html": "cPanel 與 Plesk 常見於中小型網站主機，備份外掛一旦授權檢查失效，攻擊面是主機面板而非單一網站，因此使用這類主機的團隊應先確認是否裝了 Acronis 外掛並升級。KEV 列入代表已有實際攻擊，對台灣網站代管與遊戲官網主機商的優先度高於一般 CVSS 排序；修補版本細節素材沒有，需看 Acronis 公告。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

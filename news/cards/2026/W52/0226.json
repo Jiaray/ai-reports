@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0226",
  "title": "開發者揭露潛伏 17 年的 macOS 錯誤：install -C 可能讓 HFS 壓縮檔案看起來是空的",
  "line": "用 chflags 類 API 複製或清除檔案旗標時，透明壓縮的檔案可能顯示為空，uv 團隊在處理 eMudhra 憑證事件時踩到",
@@ -46,6 +46,11 @@
  },
  "summary_html": "在 Astral 開發 Python 套件管理工具 uv 的工程師 yossarian 撰文，記錄同事 Konsti 最近碰到的一個 macOS 錯誤，他判斷這個錯誤自 2009 年（或依算法自 2001 年）就存在：macOS 的 install -C 可能讓已存在、經 HFS 透明壓縮的檔案看起來是空的，雖然實際並非如此；更廣泛地說，用 chflags(2)、fchflags(2) 這類 API 複製或清除檔案旗標時，透明壓縮的檔案可能顯示為空。作者說明背景：近期 eMudhra 中繼憑證機構遭入侵，影響幾乎所有 HTTPS 客戶端，這些中繼憑證經由各大根憑證計畫的根憑證被信任，也被複製進 certifi、cURL 的 cacert 等衍生憑證包；要完全處理就得同時更新作業系統的根憑證與各程式內嵌的 CA 憑證包，uv 團隊正是在這個 CI/CD 與基礎設施的修補工作中遇到此錯誤。文中也提到 macOS 有兩個獨立的信任儲存。這篇在 Hacker News 獲 229 分。",
  "dive_html": "這類錯誤的危險在於「檔案看起來是空的」會被建置或安裝腳本當成成功或靜默覆寫，特別是在更新憑證包這種安全敏感的流程中。對在 macOS 上做打包、CI 的團隊，若流程用到 install -C 或複製檔案旗標，值得檢查輸出檔案大小是否正確；文章可讀部分未交代 Apple 是否已回應或修正。",
+ "image": {
+  "url": "https://blog.yossarian.net/assets/consensual.png",
+  "source_url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "name": "blog.yossarian.net"
+ },
  "fields": [],
  "sources": [
   {

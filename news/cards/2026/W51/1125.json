@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1125",
  "title": "HiveForensics-AI/knolo-core：讓 AI 代理以可驗證知識映像互相分享知識的本機優先框架",
  "line": "一個代理把知識打包成檔案，另一個代理在本機掛載並以摘要值釘選，查詢會回傳收據",
@@ -39,6 +39,11 @@
  },
  "summary_html": "Knolo 是 JavaScript 實作的開源框架，讓 AI 代理彼此分享知識：把知識打包成可攜、可驗證的「知識映像」（Knowledge Image），以摘要值（digest）釘選，在本機掛載並可證明用了什麼。流程是一個代理把知識打進檔案、另一個代理在自己的機器上掛載，釘選就是摘要值；查詢會回傳收據編號與狀態根，收據檔留在執行查詢的機器上，僅是完整性檢查，不代表主張被證明。Knolo 不呼叫模型，也不執行代理，主打本機優先、確定性、不需向量資料庫。README 標示目前樹為 6.2.0：V6 加入 KAR（從 V5 知識映像與承諾證據圖中確定性檢索最小證據集），6.1.0 加入可驗證的組合，6.2.0 加入 Knolo Cortex（有界證據檢索，附可驗證軌跡）；KAR 以「滿足」與「未滿足證據需求」表示，兩者都不等於主張為真或為假。已發布的 @knolo/core 為 6.2.6，CLI 為 6.2.12（含 knolo persona、ask、compose 與 receipt export／verify／cite、outdated 等指令），另有 @knolo/exchange、@knolo/tools、@knolo/mcp 與 LangChain、LlamaIndex、Ollama 整合套件。",
  "dive_html": "它處理的是多代理協作中「這個知識從哪來、用了哪一份」的可稽核問題，以內容摘要釘選知識版本，比單純傳遞向量或提示更容易重現。README 版本說明極為細碎，顯示專案迭代很快、介面仍在變動；今日僅新增 12 顆星，採用度與實際效益尚待觀察，也沒有與一般檢索增強方案的比較資料。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/06807d6a89aa6342b8c2c10bbaeb1333f569d89559e82e0293783c2b56116706/HiveForensics-AI/knolo-core",
+  "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

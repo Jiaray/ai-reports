@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0664",
  "title": "一年冒出 20 個 TLA+ 模型檢查器，作者籲別只拚速度",
  "line": "Hillel Wayne 挑戰開發者支援 TLC 至今無法驗證的功能",
@@ -45,6 +45,11 @@
  },
  "summary_html": "形式化方法作者 Hillel Wayne 12 月 22 日撰文指出，2026 年初 TLA+ 只有官方的 TLC 與 Apalache 兩個模型檢查器，到年底前一週已有 22 個，許多宣稱比 TLC 快 100 倍，有一個更稱快 4,500 倍。他並不意外：TLC 是 1997 年的 Java 程式，而 AI 代理很擅長在有標準答案時反覆優化效能，只要拿結果和 TLC 比對即可。但這也表示新工具只能做 TLC 已經能做的事。他向開發者提出挑戰，請實作 TLC 不支援的功能，首先是時態存在量詞，讓使用者不必完整寫出兩份規格之間的對應關係，就能驗證精化。",
  "dive_html": "這是觀察 AI 寫軟體能力邊界的好例子：有現成答案可比對時進步飛快，沒有標準答案時就停在原地。挑選新檢查器時，應先看它是否與 TLC 做過差異測試，再看速度；真正稀缺的是能擴展可驗證範圍的設計，而不是又一個快版複製品。",
+ "image": {
+  "url": "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&author=Computer%20Things&date=2026-12-22&img=",
+  "source_url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+  "name": "buttondown.com"
+ },
  "fields": [],
  "sources": [
   {

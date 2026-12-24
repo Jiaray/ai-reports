@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0043",
  "title": "1jehuang/jcode：以 Rust 寫成、主打低記憶體的多代理編程 harness",
  "line": "多個代理共用一個背景程序，並附與 OpenCode、Claude Code 等的效能對比",
@@ -42,6 +42,11 @@
  },
  "summary_html": "jcode 是用 Rust 寫的高效能編程代理 harness，設計成讓多個代理共用同一個背景程序並行運作。README 在 2026 年 12 月 20 日的腳本化測試中稱：十個無介面工作階段總共只用 62.02 MiB，每增加一個工作階段的中位記憶體由 1.41 MiB 降到 0.67 MiB；10 月 21 日的快照則比較 jcode、OpenCode、pi、Claude Code 與 Codex CLI，稱 jcode 啟動後輸入出現時間約 19.1 毫秒，其餘工具為 596 至 3,513 毫秒。功能包括影片輸入（搭配 GPT-6.3 Astra 與 OpenAI API 金鑰可讀取影格與音訊）、內嵌圖片與 LaTeX、預發行更新通道與多代理 Swarm。支援 macOS、Linux 與 Windows，當日新增約 180 星。",
  "dive_html": "賣點是多工作階段的資源占用：用 Rust 與共享守護程序，把每個額外代理的成本壓到 MiB 等級，對同時跑多代理的開發者有吸引力。要留意的是對比數字由作者自測，且不同工具的功能範圍不同，不能直接視為體驗差距。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/00cbd390a11d68321230f5fdd279d462bc97241b7d411e2ed66270e4829f4784/1jehuang/jcode",
+  "source_url": "https://github.com/1jehuang/jcode",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

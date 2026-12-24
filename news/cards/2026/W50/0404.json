@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0404",
  "title": "StormStealer 竊密程式把最終階段藏進可正常播放的 MP4，起點是偽 Cloudflare 驗證頁",
  "line": "Point Wild 揭露以隱寫術藏匿載荷、鎖定瀏覽器與錢包資料的竊密程式",
@@ -43,6 +43,7 @@
  },
  "summary_html": "Point Wild 的 Lat61 團隊揭露 StormStealer：攻擊從偽裝成 Cloudflare 驗證的網站開始，誘使受害者自行執行混淆的 PowerShell；受害者如何被引到該網站尚未查明。載入器偵測到沙箱就結束，否則經 Telegram 機器人回傳所在地、ISP、作業系統與權限；系統無 Python 時會自行下載。下一階段下載約 6MB 的 MP4，影片本身僅數 KB、其餘為播放器忽略的自訂區段，內含加密壓縮資料，最終解出竊密程式，並向命令伺服器取得設定、決定蒐集項目。它鎖定 Chrome、Edge 的登入資料、Cookie、自動填入與信用卡，以及 186 個瀏覽器擴充功能（錢包、驗證器、密碼管理器），還竊取桌面錢包、Discord 與 Telegram 工作階段、雲端與 SSH 憑證、截圖與剪貼簿。Point Wild 指被盜 Cookie 可能協助繞過多因素驗證。受害人數與案例原文未提供。（ICSDA 嚴重度：高危，需立即處理）",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

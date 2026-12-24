@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0799",
  "title": "Huntress：裝置碼釣魚活動在 305 個 Entra 租戶登錄 468 次惡意裝置，重設密碼後仍可維持存取",
  "line": "攻擊者目標是竊取 OneDrive、SharePoint 與 Exchange 資料，11 月起持續進行",
@@ -45,6 +45,7 @@
  },
  "summary_html": "資安公司 Huntress 追蹤到一波仍在進行的裝置碼（device code）釣魚活動：11 月內在 305 個組織、326 個身分上觀察到 468 次裝置登錄，攻擊者在 Microsoft Entra ID 環境中註冊了 400 多台惡意 Windows 裝置。攻擊者誘使受害者在微軟合法驗證頁面輸入由攻擊者產生的裝置登入碼並完成登入，藉此取得有效的存取與更新權杖，再註冊惡意裝置並取得 Primary Refresh Token（PRT），透過單一登入維持對組織資源的持續存取，即使重設密碼也不受影響。Huntress 指攻擊目的看似是竊取 OneDrive、SharePoint 與 Exchange 的資料。11 月前兩週工作日內，攻擊者在 168 個組織註冊了 276 台裝置，名稱格式為「MH-」加 16 個大寫十六進位字元。這種攻擊已被 Tycoon2FA、Greatness、Kali365 等釣魚即服務採用。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

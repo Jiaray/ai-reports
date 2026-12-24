@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0365",
  "title": "iOS 27.3 讓已修復的 iCloud Private Relay 漏洞重現，WebTransport 可洩漏真實 IP 位址",
  "line": "Mysk 稱這是變更 WebKit 的 WebTransport 後的「回歸」",
@@ -51,6 +51,7 @@
  },
  "summary_html": "Apple 週一釋出 iOS 27.3，內含多項安全修補、改良的 Siri AI、改版的健康 App 與 Safari 新功能（含自適應深色模式與 Global Privacy Control 選項），但安全研究者 Talal Haj Bakry 與 Tommy Mysk 指出，更新同時讓 8 月修復的 iCloud Private Relay IP 洩漏漏洞重新出現，他們稱之為「回歸」。8 月他們曾通報三種洩漏真實 IP 的途徑：DNS 預取、WebAuthn Related Origin Requests 與 WebTransport；該 WebKit 資訊洩漏被編為 CVE-2026-65352（CVSS 4.3），Apple 在 iOS 26.6.1 以改良狀態管理修復，且直到 iOS 27.2.1 都維持修復。研究者表示，iOS 27.3 對 WebKit 中 WebTransport 的重大變動似乎使漏洞復活，使流量繞過 Private Relay 直接連到目標網站。Private Relay 是 iCloud+ 功能，以兩段中繼設計，讓包括 Apple 在內的任何一方都無法把使用者 IP 與瀏覽的網站連起來。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

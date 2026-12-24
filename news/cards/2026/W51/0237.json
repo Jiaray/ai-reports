@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0237",
  "title": "NexTron：以主機記憶體為中心的訓練引擎，宣稱在 H100 上最高達 54.9% MFU，並可全參數訓練 2.8T 參數模型",
  "line": "Physion Labs 的 GPU 無關訓練引擎把模型狀態放在主機 RAM，讓 HBM 只存工作集",
@@ -47,6 +47,7 @@
  },
  "summary_html": "NexTron 是 Physion Labs 提出的 GPU 無關訓練引擎，採「以 RAM 為中心」的架構：持久的模型狀態放在主機記憶體，GPU 的 HBM 只存運算工作集，同時讓資料搬移與狀態更新與 GPU 運算重疊，藉此擺脫模型規模與訓練效率受 GPU 記憶體容量限制。論文在 8 至 224 張 NVIDIA H100 上測試 14 個 4B 至 2.8T 參數的稠密與 MoE 開放模型，BF16 下最高達 54.9% MFU，MoE 預訓練在 224 張 GPU 上達線性吞吐的 97.5%，並能在百萬 token 上下文下全參數訓練 2.8T 參數的 Kimi-K3.1-Pro。相較 NVIDIA 已公布最快的 Megatron Bridge，每 GPU 吞吐為 1.13 至 6.6 倍，相較 Megatron Core 與 DeepSpeed ZeRO-3 為 3.35 至 21.4 倍；在 8 張 AMD MI325X 上達 45.6% MFU，吞吐最高為 ROCm＋Megatron 的 4.44 倍；線上強化學習的 GRPO 迭代吞吐為 veRL 與 Miles 的 1.3 至 3.3 倍。",
  "dive_html": "這是以記憶體階層重新分配換取模型規模與批次大小的設計，若數字經獨立複現，意味著在 HBM 受限的情況下仍可訓練更大模型，對 AMD 等非 Nvidia 硬體也有利。限制在於比較基準由作者自行跑出，且效果依賴主機記憶體頻寬與容量，實際成本需看整機配置。",
+ "image": null,
  "fields": [],
  "sources": [
   {

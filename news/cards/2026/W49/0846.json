@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0846",
  "title": "阿里千問發布 Qwen4-35B-A3B：35B 總參數、約 3B 激活的開放權重多模態 MoE，Apache 2.0 授權、支援 1M 上下文",
  "line": "Qwen4 系列首個開放模型，vLLM、SGLang、Unsloth 發布當天就提供支援",
@@ -50,6 +50,7 @@
  },
  "summary_html": "阿里千問團隊 12 月 4 日發布 Qwen4 系列首個開放模型 Qwen4-35B-A3B，採 Apache 2.0 授權，Hugging Face 提供 day-0 支持。它是原生多模態 MoE，支援文字、圖像、影片輸入與 1M token 上下文；vLLM 官方文章寫的是總參數 35B、激活參數 3B，另有 20B 的 N-gram 嵌入與 2B 的 MTP 模組。vLLM 稱，把 20B 的 N-gram 表放在主機記憶體後，單張 GPU 就能裝下模型與完整 1M 上下文，每 1M token 上下文僅需 8 GiB NVFP4 快取，單張 B300 上 FP8 檢查點的單請求速度達 514 tokens/s；覆蓋 NVIDIA Blackwell／Hopper、AMD MI350X／MI355X 與阿里平頭哥真武 PPU。SGLang 實測 RTX 5090 解碼 512.1 tok/s，並以 Paged Experts 讓 16 GB NVIDIA GPU 也能執行；Unsloth 稱動態 GGUF 量化版可在 18GB 記憶體上本地執行。Artificial Analysis 評測稱它是 150B 參數以下最聰明的模型：Intelligence Index 得 25，領先同尺寸 Inkling 2 Mini 的 20 分，每任務成本 0.55 美元，約為 Qwen3.8 27B（3.53 美元）的六分之一。",
  "dive_html": "這次最值得看的不是榜單名次，而是部署門檻：3B 激活加上把大型 N-gram 表放進主機記憶體，讓單卡就能跑 1M 上下文，對想在本地或單機部署長上下文代理的團隊是實質誘因。Artificial Analysis 的「150B 以下最強」是特定指數與尺寸區間內的說法，且評測方與廠商的轉述都來自官方管道，仍需自行以實際任務驗證。Apache 2.0 授權與當天就有三大推論框架支援，也讓它很快會進入各家比較對象，下一步看第三方獨立評測與更大尺寸的 Qwen4 何時釋出。",
+ "image": null,
  "fields": [],
  "sources": [
   {

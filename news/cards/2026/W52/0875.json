@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0875",
  "title": "Cocos 4 強化 2D 物理：碰撞體可單獨旋轉、跨節點共用剛體",
  "line": "已併入 v4.0.0 分支、支援 Builtin 與 Box2D v2，舊腳本多數不受影響",
@@ -49,6 +49,11 @@
  },
  "summary_html": "Cocos 4 合併了 2D 物理更新（#531），涵蓋 Builtin 與 Box2D v2，Box2D v3 另案處理。論壇用戶 llsansun 發文介紹用法，並提供 8 個 Creator 場景：- `BoxCollider2D` 新增 `angle`，同節點的多個盒子可各自旋轉，改完呼叫 `apply()`；舊場景預設 0 度。- Builtin 可用 `intersectColliders()` 查詢兩碰撞體的輪廓交點、切線與重疊，不必等碰撞回呼。- 設定 `attachedRigidBody`，不同節點的碰撞體可綁到同一個 Box2D 剛體，固定零件不用再加關節。- 只有繼承 `PhysicsComponent2D` 的腳本會收到固定步回呼，並可調整求解器。<br>示範是以 Creator 3.8.8 搭配自訂引擎錄製。程式已合併，但還沒有隨版本發布，使用前須確認專案載入的引擎包含 #531。",
  "dive_html": "做彈珠台、拼裝載具這類遊戲，可以少掉一堆空節點與關節，除錯也變簡單。因為是選擇性功能，升級風險不大；但要用就得自行換引擎，正式專案建議等版本發布，先用示範場景驗證效能。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/1/b/1b81f9b8a32c32bc236fdbc90833f8d0163bb033_2_1024x682.png",
+  "source_url": "https://forum.cocos.org/t/topic/178497",
+  "name": "Cocos 中文社區"
+ },
  "fields": [],
  "sources": [
   {

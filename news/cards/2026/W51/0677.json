@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0677",
  "title": "Drupal 核心 JSON:API 模組嚴重漏洞 CVE-2026-154269 已遭利用，Drupal 10 破例釋出最後更新",
  "line": "未登入即可讀取受限資料，官方列嚴重等級 17／25 並提供多個修補版本",
@@ -44,6 +44,11 @@
  },
  "summary_html": "Drupal 安全團隊 16 日表示，核心 JSON:API 模組存在嚴重漏洞，攻擊者正在實際利用，可在不登入的情況下讀取受限網站資料；只有安裝該模組的網站受影響。漏洞編號 CVE-2026-154269，成因是模組存取檢查不足，歸類為資訊洩露，官方以專案自訂的 25 分制評為 17 分（嚴重）；公告未記載可修改資料、執行程式碼或接管網站的能力。官方未說明遭攻擊的網站數、攻擊始於何時或哪些資料被取走。修補版本包括 Drupal 12.0.1、11.5.1、11.4.15，且對上週結束支援的 Drupal 10 破例提供一次性更新 10.6.24，並要求 10 版網站更新後盡快升級到受支援版本。11.3 以前、8 與 9 版已停止支援、不會有修補。暫時無法更新的網站，公告建議先移除 JSON:API 模組，但依賴它的去耦合前端等內容會中斷，需先確認相依。",
  "dive_html": "已遭利用加上免驗證，風險取決於站台是否啟用 JSON:API——這在去耦合前端、行動 App 後端的架構很常見，應先清查。Drupal 10 剛結束支援就被迫釋出更新，凸顯停止支援的版本仍可能是攻擊目標，升級規劃不宜拖延。公告只認定資訊洩露，實際外洩內容取決於各站權限設定，須自行檢查存取日誌。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+  "source_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

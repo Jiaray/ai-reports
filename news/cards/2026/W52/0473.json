@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0473",
  "title": "AsyncRUA：讓機器人邊動邊想，減少等待模型回應的停頓",
  "line": "執行當下動作時先預測下一步，新畫面進來再修正",
@@ -37,6 +37,11 @@
  },
  "summary_html": "用視覺語言模型直接控制機器人時，每次推論只產生一個動作指令，機器人做完還要等下一個指令，動作因此斷斷續續。論文提出非同步框架 AsyncRUA，由三個部分組成：模型在機器人執行目前動作時先草擬下一個指令；取得新畫面後修正草稿，並把草稿用於推測解碼來加快修正；控制端再利用同一份預測提早切換目標，讓方向相近的動作平順銜接。作者在 LIBERO、LIBERO-Plus 與 LIBERO-PRO 上的實驗顯示，執行更快也更順，成功率維持相當。<a href=\"https://suhzhang.github.io/AsyncRUA/\" target=\"_blank\" rel=\"noopener\">專案頁</a>",
  "dive_html": "巧妙之處是同一份預測用了三次：填補等待時間、加速解碼、平滑軌跡，因此不必換掉原本的模型。它適合模型夠準但反應慢的系統。風險在環境突然改變時，機器人可能已經開始執行過時的預測；摘要只說成功率相當，沒有給加速倍數，也沒有提到實機測試，接觸人或易碎物的場景還需要另外驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35234/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.35234",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

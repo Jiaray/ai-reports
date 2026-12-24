@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0951",
  "title": "Tiny Hat Linux：開機只用 100MB 記憶體，讓老電腦玩復古遊戲",
  "line": "以 Arch 為基礎，支援 486 到樹莓派 5，內建遊戲開發範例",
@@ -42,6 +42,11 @@
  },
  "summary_html": "開發者 xyproto 推出以 Arch Linux 為基礎的發行版 Tiny Hat，開機後只用約 100MB 記憶體，1GB 隨身碟就能啟動。它支援 i486、i686、x86_64、ARM64 與樹莓派 3 至 5，採用 dwl／Wayland、SDL3 與 GTK4 等新函式庫，並非沿用舊軟體。系統附小型遊戲，可跑 ScummVM、DOSBox-X 與 ZSNES，也能直接玩硬碟上的 DOS 遊戲；另有像素繪圖、音樂編輯工具與用 C 搭配 SDL3 的程式範例。作者說，適合買台便宜舊電腦給家中孩子認識圖形程式設計。專案在 Hacker News 獲 104 分。",
  "dive_html": "它把復古遊戲和寫遊戲放在同一個環境，對教孩子程式很有吸引力。i486 支援多半是情懷，實用價值在十幾年前的 32 位元筆電。這是個人維護的小型專案，安全更新不宜期待過高，別拿來處理重要帳號。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/05c7d43039867faea18baed7bc29229d1454c8e3fad0b521dded75ea8d625c2d/xyproto/tinyhat",
+  "source_url": "https://github.com/xyproto/tinyhat",
+  "name": "GitHub"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0358",
  "title": "Claude Code 推自架代理伺服器，連內部服務不必持有憑證",
  "line": "Agent Proxy 測試版供 Team、Enterprise 組織使用，憑證只加在核准的請求上",
@@ -44,6 +44,11 @@
  },
  "summary_html": "Anthropic 為 Claude Code 推出可自架的 Agent Proxy，這是一支 Linux 程式，部署在企業網路內，位於自架的 Claude Code 工作階段與它們呼叫的服務之間。它會向 Anthropic 伺服器確認每個請求，再把企業憑證加進核准的請求，因此工作階段本身不必持有憑證。官方提醒，代理伺服器雖在企業網路內執行，部分工作階段資料仍會送到 Anthropic，包括可能含有 cookie 或 API 金鑰的請求細節；如果沒有用網路規則限制執行器只能連到代理，工作階段仍可直接連往其他主機。功能目前是測試版，開放給以自架執行器跑 Claude Code 的合格 Team 與 Enterprise 組織，並須先設定 Claude Tag。",
  "dive_html": "把憑證移出代理的執行環境，可以降低提示詞注入後金鑰被偷走的風險，方向正確。但請求細節仍會外送、出口流量要自行封鎖，等於安全性有一半靠企業自己的網路設定；導入前應先確認哪些內部服務的標頭與內容可以離開公司。",
+ "image": {
+  "url": "https://assets.claude.com/5d45123cce94666e695c275efa838fb0af65d429.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+  "source_url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+  "name": "claude.com"
+ },
  "fields": [],
  "sources": [
   {

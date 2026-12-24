@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0267",
  "title": "Apple 釋出 iOS 27.3.1，修補可能已被用於針對性攻擊的 MobileBackup 漏洞",
  "line": "同步修補 Private Relay 洩漏 IP 的舊問題，研究員上週公開的 hotd0g 零日不在修補清單",
@@ -50,6 +50,11 @@
  },
  "summary_html": "MacRumors 報導，Apple 12 月 21 日釋出 iOS 27.3.1 與 iPadOS 27.3.1，修補一個 Apple 稱可能已被用於針對特定人士、在 iOS 27.3 之前版本發動精密攻擊的漏洞。依 Apple 安全文件，漏洞位於 MobileBackup，特製的 SQLite 資料庫可導致任意程式碼執行，修法是限制備份時處理 SQLite 資料庫的資料夾；回報者為 OpenAI 與公民實驗室（Citizen Lab）。更新另修補兩個問題：網路特權位置的攻擊者可攔截流量的錯誤，以及 WebKit 讓網站在開啟 iCloud Private Relay 時仍能看到使用者 IP 的問題，後者 Apple 曾在 iOS 26.6.1 修好、卻在 iOS 27.3 因 WebTransport 更新又重現。上週研究員公開的「hotd0g」零日漏洞不在這次修補清單。Apple 同時釋出 macOS Golden Gate 27.3.1、visionOS、watchOS、tvOS、HomeView、HomePod 的 27.3.1 版，以及多款舊 iPhone、iPad、Mac 與 Apple Watch 的更新；macOS 27.3.1 只說明含安全修補。",
  "dive_html": "已遭針對性利用的漏洞即使目標有限，修補也該當天完成，尤其公司配發或用來測試的 iOS 裝置。值得留意的是 hotd0g 沙盒逃逸零日仍未修，研究者稱影響 iOS 15 至 27.3 RC，這段期間對敏感 App 資料的保護仍有缺口；Private Relay 修好又壞也提醒，依賴這類隱私功能的團隊應在每次大版本更新後重新驗證。",
+ "image": {
+  "url": "https://images.macrumors.com/t/DP79CVusAMIqMynljMiYHm13LK8=/2016x/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+  "source_url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+  "name": "MacRumors"
+ },
  "fields": [
   {
    "name": "影響範圍",

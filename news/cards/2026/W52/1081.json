@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1081",
  "title": "electron/electron：用網頁技術做跨平台桌面應用",
  "line": "以 Chromium 與 Node.js 為基礎，VS Code 等程式採用",
@@ -40,6 +40,11 @@
  },
  "summary_html": "Electron 讓開發者用 JavaScript、HTML 與 CSS 撰寫桌面應用，底層是 Chromium 與 Node.js，Visual Studio Code 等許多程式都採用。每個版本都提供 macOS、Windows 與 Linux 的執行檔。macOS 支援 Ventura 以上，涵蓋 Intel 與 Apple Silicon；Windows 支援 10 以上的 x64 與 arm64；Linux 支援 x64 與 arm64。平台支援原則上跟隨 Chromium。官方另提供 Electron Fiddle，方便建立小型實驗、切換版本測試。",
  "dive_html": "一套網頁程式碼就能出三個平台，仍是它最大的優勢，代價是每個應用都帶一份瀏覽器核心，體積與記憶體偏高。更容易被忽略的是安全更新：Chromium 的漏洞要靠應用自己升級 Electron 才會修補，發布後不能放著不管。近期也有知名專案宣布改用更輕的方案。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/4a952d5204eec35f66048b9781a0fff0db211491310b9643449c3fbc1293be2a/electron/electron",
+  "source_url": "https://github.com/electron/electron",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

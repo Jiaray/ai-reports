@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0441",
  "title": "Cocos 論壇：開發者開源 macOS 原生 Cocos Studio 編輯器 CSD Studio，內建 AI Agent",
  "line": "面向 Cocos Studio 3.10 工程，可在 Mac 直接開 .csd 並匯出 CSB 或 JSON，回覆稱已支援 v2.3.2",
@@ -45,6 +45,7 @@
  },
  "summary_html": "Cocos 中文社區用戶 zouhao7634 在論壇發文，開源 CSD Studio：一個面向 Cocos Studio 3.10 工程的 macOS 原生編輯器，用來維護仍在使用 Cocos2d-x 的老專案。原版 Cocos Studio 的 Mac 版在 macOS 升級後可能裝不上、打不開，作者說使用者因此常須切到 Windows 虛擬機。CSD Studio 可直接開啟既有 .csd，拖動控件、修改屬性、預覽不同解析度下的版面，再匯出 CSB 或 JSON；畫布以 Qt 6 按需重繪，並可在「視圖→窗口布局」切到「經典 Cocos Studio 布局」。內建 Agent 可從「工具→Agent 會話面板」開啟，權限分「只讀」「可編輯」「可匯出」「完全」四檔，修改會進入編輯器的撤銷堆疊，可按節點或整輪還原；預設透過本機 Claude Code CLI 登入，也可用內建 Agent 並設定自己的 Anthropic API Key，附 9 個 Skill；存檔時只替換有改動的位元組，利於用 git diff 核對。論壇上有人詢問是否支援 2.0.6 版，作者回覆目前支援 v2.3.2。貼文只有 2 則回覆，沒有官方回應。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

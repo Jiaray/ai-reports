@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-1205",
  "title": "OpenSSH 開發版加入 ML-DSA-87 與 ECDSA P-384 複合金鑰類型，HN 討論逾 99 分",
  "line": "openssh-portable 新提交加入後量子簽章與傳統橢圓曲線組合的金鑰，改動橫跨 ssh-keygen、ssh-agent 與 sshd",
@@ -44,6 +44,7 @@
  },
  "summary_html": "openssh-portable 儲存庫有一筆提交（程式碼註記日期為 2026 年 12 月 5 日），為 OpenSSH 新增「複合」金鑰類型 ML-DSA-87 搭配 ECDSA P-384（程式碼中的 KEY_MLDSA87_P384 與對應憑證類型），把後量子簽章演算法與傳統橢圓曲線簽章綁在同一組金鑰裡。這筆提交新增 ssh-mldsa-ecdsa.c，並調整 authfd.c、authfile.c、ssh-keygen.c、ssh-keyscan.c、ssh-keysign.c、sshd-auth.c 與 sshd-session.c 等多個檔案，使 ssh-add、ssh-keygen 與伺服器端都認得新類型；先前程式碼已有 ML-DSA-44 搭配 Ed25519 的複合類型。這則連結在 Hacker News 獲得約 99 分。素材為程式碼差異，未附官方公告，穩定版何時納入、預設是否啟用，原文沒有說明。",
  "dive_html": "複合簽章的邏輯是「兩把鎖都要破才算破」：即使 ML-DSA 之後被發現弱點，ECDSA P-384 仍提供傳統強度，反之亦然，這與近期業界把後量子遷移提前的趨勢同向。但目前只是儲存庫提交，不代表發行版已含此功能；實務上團隊要等到穩定版發布與主流發行版跟進後再評估，現階段不需動作。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

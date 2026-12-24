@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0951",
  "title": "記憶體與電競週邊廠 G.SKILL 官網遭入侵，軟體下載連結被改指向惡意網域",
  "line": "惡意 MSI 安裝檔會裝入 JavaScript 後門，用戶回報開機啟動項出現陌生程式",
@@ -46,6 +46,7 @@
  },
  "summary_html": "BleepingComputer 12 月 4 日報導，電腦記憶體與週邊製造商 G.SKILL（芝奇）官網 gskill.com 的軟體下載連結被改指向外部網域 gskill[.]cfd，用來散布會在 Windows 上當後門的惡意程式。一名讀者因 uBlock Origin 擋下該外部網域而發現；該網域 12 月 1 日經 NiceNIC 註冊，主機位於匈牙利（91.219.238[.]66）。11 月 23 日的網頁存檔顯示檔案原本放在官方網域。被改的連結指向含未簽署 MSI 安裝檔的 ZIP，會安裝到名為「TechMaxliteTechSoft」的資料夾並自動執行；有 Reddit 用戶說安裝燈光控制軟體後，開機啟動項出現陌生應用程式，至少一名用戶確認中招。BleepingComputer 獨立確認連結已被修改且外部網域在散布惡意程式。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0517",
  "title": "kalil0321/reverse-api-engineer：把網站操作轉成有型別的 API 用戶端",
  "line": "擷取瀏覽器流量後由模型寫程式，支援 Python、TypeScript 等十種語言",
@@ -39,6 +39,11 @@
  },
  "summary_html": "Reverse API Engineer 可把網站變成可呼叫的 API。使用者給出網址與目標後，自己操作瀏覽器或交給 AI 代理瀏覽，工具把網路流量存成 HAR 檔，再由設定好的模型分析並寫出可用的用戶端，支援 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C 與 PowerShell。代理模式可透過 Playwright、Chrome DevTools 的 MCP 伺服器或 Vercel 的瀏覽器工具執行；新設定預設操作使用者真正的 Chrome，因此能沿用登入狀態。它也提供技能檔，讓 Claude Code、Codex、Cursor 等代理直接使用。安裝不支援 Intel 版 macOS 與 32 位元 Windows。",
  "dive_html": "它把開發者工具、複製 cURL 與整理程式碼的瑣事自動化，適合替沒有 API 的內部系統做串接。風險有兩個：HAR 檔與真實 Chrome 都帶有 Cookie 和權杖，外送給雲端模型前必須清除；非公開端點隨時可能改變，也可能違反網站條款。用在正式環境前，應先確認授權，並加上失效偵測。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+  "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

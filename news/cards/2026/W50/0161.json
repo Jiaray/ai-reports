@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0161",
  "title": "Google Formbox 表單服務存在範本注入漏洞，研究員 Simon Koeck 獲 7.5 萬美元賞金",
  "line": "錯誤頁把使用者答案當成 Django 範本執行，進一步串接可達遠端程式碼執行",
@@ -50,6 +50,7 @@
  },
  "summary_html": "奧地利資安研究員 Simon Koeck 週一公開他如何在 Google 的表單服務發現遠端程式碼執行（RCE）漏洞，Google 付出 7.5 萬美元賞金。調查起點是 YouTube 部落格的內容安全政策（CSP）列出的表單送出網址，指向一個獨立的 App Engine 應用 Formbox，GET 與 POST 都不需驗證。表單錯誤頁雖已正確跳脫 HTML 特殊字元，但仍把使用者提交的答案當成 Django 範本運算式執行；Koeck 說 Formbox 還把儲存的表單定義交給 Python 的 eval 處理，使他得以進一步串接。The Register 稱此漏洞可能讓他取得 Google 內部服務的存取權。",
  "dive_html": "這是典型的「輸入被當成範本」類弱點，即使輸出已跳脫，仍可能在伺服器端被執行。對自家表單、通知信或後台範本引擎，檢查是否把使用者資料直接送進範本編譯或 eval，比事後修補更便宜。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

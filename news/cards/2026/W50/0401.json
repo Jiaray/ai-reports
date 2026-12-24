@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0401",
  "title": "glibc 存在 26 年的 CVE-2026-136270 可讓本機攻擊者經 setuid 程式提權，Ubuntu、Debian 已出修補",
  "line": "glibc 未在安全執行模式清除 OUTPUT_CHARSET 環境變數，CVSS 7.8",
@@ -45,6 +45,7 @@
  },
  "summary_html": "GNU C Library（glibc）維護者 12 月 8 日揭露 CVE-2026-136270（CVSS 7.8），影響 glibc 2.2 至 2.44 版：在安全執行模式（AT_SECURE，setuid 程式的常見情境）下，函式庫未從傳給程式的環境中移除 OUTPUT_CHARSET 環境變數。攻擊者必須已能存取主機、控制程式環境並執行標準 setuid 程式，屬本機提權。以 musl 為 C 函式庫的發行版（如 Alpine）不受影響，除非另裝有漏洞版本。這是該專案同批公告 4 個漏洞中最高嚴重度者，由 Wakefield 的 Ozgun Kultekin 通報；最早受影響版本 2.2 發布於 2000 年 11 月。Ubuntu 為 26.10、26.04 LTS、24.04 LTS、22.04 LTS 提供修正的 libc6 套件，Debian 已為兩個版本發布修補。",
  "dive_html": "需先有本機存取，風險集中在多使用者主機、共用建置機與容器逃逸後的提權。一般系統更新即可套用，優先處理有共用帳號或 CI 跑不受信任程式碼的 Linux 主機。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

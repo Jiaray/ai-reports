@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0868",
  "title": "VOVR：不靠文字訓練的影片修復模型，一步完成",
  "line": "只用視覺資料訓練，以特徵與動作線索約束生成內容",
@@ -36,6 +36,11 @@
  },
  "summary_html": "多數生成式影片修復方法改自文字生圖或文字生影片模型，前者容易前後不連貫，後者細節不足，而且天生傾向創作，難以忠於原片。VOVR 改為只用視覺資料從頭訓練。它先訓練雙向影片自編碼器來掌握前後畫面的脈絡，再用 DINOv2 等視覺編碼器與光流網路，從低畫質影片取出特徵和動作線索，引導擴散模型生成。研究者表示，成品能還原豐富細節並維持時間連貫，推論只需一步。<a href=\"https://github.com/PolyU-VCLab/VOVR\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
  "dive_html": "修復最怕模型自己編造細節，拿掉文字這個創作來源是合理的方向，一步推論也有利於實際應用。論文摘要只說表現強，沒有給分數；要用在監視畫面、舊片這類講求真實的場景，仍需另外驗證忠實度。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37737/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37737",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

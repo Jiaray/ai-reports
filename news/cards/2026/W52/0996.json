@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0996",
  "title": "法國會計軟體商 Cegid 遭駭，駭客小額測試企業銀行帳戶",
  "line": "兩個銀行連線平台下線，網銀 Qonto 約 2.2 萬家客戶無法同步付款",
@@ -47,6 +47,11 @@
  },
  "summary_html": "法國會計與薪資軟體商 Cegid 12 月 22 日說，因資安問題關閉 CRB 與 CSB 兩個平台；它們負責在銀行與企業會計軟體之間傳遞對帳單與付款指令。Cegid 自稱在 130 國有 75 萬家客戶。使用這項連線的線上銀行 Qonto 告訴 The Record，在「非常有限」的客戶帳戶上偵測到經由 Cegid 連線發動的小額測試交易。Qonto 說 Cegid 於 12 月 20 日發現事件，自家系統沒有遭入侵，並在得知後立即中斷連線。約 3% 的 Qonto 客戶、即 2.2 萬家中小企業與自由工作者，目前無法透過 Cegid 同步交易或付款。Qonto 表示，除了看似測試的小額交易，尚無跡象顯示有更大影響。Cegid 沒有回應置評請求。",
  "dive_html": "小額測試通常是確認通道可用的前奏，能及早發現，靠的是銀行端的異常偵測，而不是軟體商的公告。會計軟體握有付款指令權限，風險等級應比照網銀看待。使用類似串接的企業，可把付款授權與對帳讀取分開，並替經由串接發起的付款另設限額。",
+ "image": {
+  "url": "https://cms.therecord.media/uploads/cegid_44f7111692.jpg",
+  "source_url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+  "name": "The Record"
+ },
  "fields": [
   {
    "name": "影響範圍",

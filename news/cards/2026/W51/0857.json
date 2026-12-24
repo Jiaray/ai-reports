@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0857",
  "title": "Geomys 推出免費後量子憑證機構 Magnolia，以 Merkle Tree Certificates 把憑證縮到約 2,300 位元組",
  "line": "歐洲營運的 Magnolia 將透過 ACME 免費發放 MTC，可用 Chrome Canary 測試",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Geomys 12 月 17 日宣布正建置公共後量子憑證機構 Magnolia，由歐洲營運，將透過 ACME 協定在全球提供 Merkle Tree Certificates（MTC），不需另外註冊，憑證永久免費；目標是成為常用 ACME 用戶端的內建選項。ACME 用戶端與 TLS 堆疊的開發者已可使用實驗性服務測試，網站營運者可用 Chrome Canary 試用其憑證，面向網站營運者的服務稍後提供，但團隊不承諾一般可用的時程。文章解釋為何現在要做：密碼分析的進展比預期快，需要比預期更快轉向後量子演算法，但後量子簽章與公鑰遠大於傳統，直接放進現有憑證鏈與憑證透明度系統會帶來頻寬、儲存與營運成本。文中稱各大瀏覽器都認為 MTC 是前進方向；以 ML-DSA-44 的傳統憑證鏈加 CT 約 13.3 kB，同等 MTC 可小到約 2,300 位元組。",
  "dive_html": "MTC 的重點是把後量子簽章的體積問題交給 Merkle 樹壓縮，解決的是 Web PKI 轉換的現實瓶頸，而非演算法本身。由於主要瀏覽器表態支持，ACME 用戶端與 TLS 函式庫是否內建支援，會決定企業網站何時能無痛遷移；目前仍是實驗階段，沒有一般可用日期，不宜據此調整現行憑證策略，但自管 ACME 或 TLS 堆疊的團隊可開始測試。",
+ "image": {
+  "url": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
+  "source_url": "https://blog.magnolia-ca.eu/hello/",
+  "name": "blog.magnolia-ca.eu"
+ },
  "fields": [],
  "sources": [
   {

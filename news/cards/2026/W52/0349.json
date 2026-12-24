@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0349",
  "title": "Palo Alto Networks 將併購 Clutch，補強 AI 代理身分管控",
  "line": "交易金額未公布，預計 2027 會計年度第 3 季完成",
@@ -48,6 +48,11 @@
  },
  "summary_html": "Palo Alto Networks 12 月 17 日宣布已簽約併購 Clutch Security，後者專注 AI 代理與非人類身分的安全。技術將納入 AI 安全平台 Prisma AIRS，並與身分安全平台 Idira 整合；雙方沒有公布金額。Clutch 的技術可分析 AI 代理與使用者、工具、憑證及企業資源的關聯，並與超過 100 項系統整合。Palo Alto Networks 指出，就算代理本身的權限沒變，新增 MCP 伺服器或擴大共用服務帳號的權限，也會讓它碰到更多資源。Clutch 曾在一名開發人員的筆電上，發現 4 個 AI 程式代理透過 29 個工具執行任務，這些工具持有 12 項服務的 88 組憑證，可通往正式環境資料庫、雲端身分設施與原始碼系統。併購後計畫協助企業盤點代理、撤銷外洩憑證，並限制代理可呼叫的工具。",
  "dive_html": "一台筆電 88 組憑證的例子雖出自賣方，卻點出開發團隊的共同盲點：代理的權限等於它能碰到的所有工具權限總和。不必等產品上市，現在就能清點 MCP 伺服器與本機金鑰，把正式環境憑證移出開發機。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/1222-palo_alto_acquire_clutch-960-v2.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181509",
+  "name": "iThome 資安"
+ },
  "fields": [
   {
    "name": "影響範圍",

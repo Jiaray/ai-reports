@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1002",
  "title": "假冒 LastPass 的釣魚攻擊，即時轉送主密碼與驗證碼",
  "line": "LimoLane 行動 12 月 16 日起蔓延，一般雙因素驗證也擋不住",
@@ -44,6 +44,11 @@
  },
  "summary_html": "LastPass 12 月 18 日警告，名為 LimoLane 的釣魚行動約從 12 月 16 日開始。攻擊者假冒官方寄出帳號安全通知，主旨包括驗證器中斷、雙因素驗證遭停用、密碼變更與緊急存取保管庫等，引導使用者進入仿冒登入頁，頁面還會預先填好受害者的電子郵件。使用者輸入主密碼與一次性驗證碼後，網站立即轉送給真正的 LastPass 服務，藉此完成登入，使簡訊或驗證器產生的驗證碼失去作用。釣魚頁會檢查訪客是否為自動化掃描工具，可疑者被導回真正的官網以躲避偵測。LastPass 與 Doppel 合作調查惡意網址，並指程式碼與稍早遭阻斷的 DontCallMeBaby 行動高度相似，但不足以證明是同一夥人。",
  "dive_html": "密碼管理員被騙走等於一次交出所有帳號，因此它應是最先改用通行密鑰的服務。通行密鑰會綁定真正的網域，假網站拿不到可用的憑證，這是它和驗證碼的根本差別。用密碼管理員共享團隊帳號的公司，還要準備好主密碼外流時的整批更換順序。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/limolane-phishing-dec-2026-authenticator-disconnected-png-156.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181622",
+  "name": "iThome"
+ },
  "fields": [
   {
    "name": "影響範圍",

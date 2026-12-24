@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0442",
  "title": "Hunt.io：駭客用 AI 代理鎖定逾 130 家歐美國防航太供應商",
  "line": "四台公開伺服器留下近 3 萬個檔案，部分目標已確認遭入侵",
@@ -50,6 +50,11 @@
  },
  "summary_html": "資安公司 Hunt.io 12 月 21 日發表報告，揭露一起疑似協同行動，利用 AI 代理攻擊美國與歐洲的航太、國防業者。代理負責找出潛在受害者、利用漏洞、評估攻擊是否成功並決定下一步，常常不需人介入。研究人員在 10 月中到 11 月底發現四台可公開存取的伺服器，內有近 3 萬個檔案，包括駭客工具、偵察紀錄、超過 130 家供應商的名單，以及一家美國大型國防承包商內部 AI 助理的登入畫面錄影。攻擊者使用 Hermes 與 ARTEX 兩套框架，底層是 DeepSeek 與 xAI 的模型。檔案含簡體中文文件，看來出自單一操作者或緊密相關的團體，但 Hunt.io 沒有歸因於特定組織或國家，也沒有找到四台伺服器相連的直接證據。",
  "dive_html": "攻擊者把偵察、利用與判斷串成自動流程後，小型供應商也會被納入目標，因為多查一家的成本幾乎是零。對承接大廠專案的軟體與硬體團隊來說，供應鏈位置本身就是風險，對外系統盤點與漏洞修補速度要假設對方不休息。對方也在蒐集目標企業內部 AI 工具的情報，顯示 AI 助理入口應比照 VPN 與郵件，加上多重驗證並監控登入。",
+ "image": {
+  "url": "https://cms.therecord.media/uploads/missile_airplane_military_5aa889b7df.jpg",
+  "source_url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+  "name": "The Record"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0381",
  "title": "Nvidia 推出首款開放權重決策模型 Nemotron 3.5 Decision，對標新創 TypeSafe AI 的 Jev",
  "line": "約 80 億參數、可在 Hugging Face 下載並以自有資料後訓練",
@@ -49,6 +49,7 @@
  },
  "summary_html": "Nvidia 週二推出 Nemotron 3.5 Decision，這是一款約 80 億參數、權重開放、可客製的決策模型（Techmeme 引述 The New Stack 稱約 8.5B、128K token 上下文、含快速與精準兩種模式，並以 Mistral 為基礎）。決策模型針對簡單重複的任務，例如評估決策機率，以高速、低成本取代一般大型語言模型，通常與 AI 智能體搭配。TypeSafe AI 今年 9 月發布 Jev 並定義了這個品類；據報導，截至 11 月，決策模型（絕大多數為 Jev）已占 Vercel AI Gateway 全部模型請求的四分之一。與閉源的 Jev 不同，使用者可在 Hugging Face 免費下載，並用自有資料後訓練；模型針對 Nvidia 硬體調校，可在智能體動作前做安全檢查，並把低機率決策轉給更大的模型或人工。Nvidia 表示 CrowdStrike、Docusign、SAP、ServiceNow 等企業已在使用。亞馬遜也推出小型開放權重決策模型，微軟、Google 在各自雲端提供閉源版本，Cloudflare、Perplexity 同樣有相關產品。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

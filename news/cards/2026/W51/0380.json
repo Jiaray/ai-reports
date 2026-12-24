@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0380",
  "title": "Google 發布 Gemini Decision 2：決策指數並列第一、延遲降至 120–170 毫秒、定價不變",
  "line": "輸入每百萬 token 0.10 美元，輸出免費，已在 AI Studio 提供",
@@ -46,6 +46,7 @@
  },
  "summary_html": "Google DeepMind 12 月 15 日發布決策模型 Gemini Decision 2，已透過 Google AI Studio 的 Gemini Decisions API 提供，並在「Gemini for business」開放公開預覽。在 Artificial Analysis Decision Index 上得 79 分，Google 稱並列第一；端到端 API 延遲降到 120 至 170 毫秒；價格不變，每百萬輸入 token 0.10 美元，輸出不收費。決策模型可接收文字、圖像、音訊、影片或 PDF，配合預設的固定問題，在單次計算中直接回傳各候選選項的機率分數，而非逐字生成文字。Google 說自上月推出 API 以來已處理逾 300 億次決策請求；多步推理、25.6 萬 token 長上下文、評分標準打分、多語言與原生多模態是進步最明顯的項目。YouTube 用它評估推薦系統的內容品質訊號，Google Shopping 檢索團隊用它評估商品報價品質；也相容 OpenRouter、LangChain、Vercel 與 LiteLLM。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

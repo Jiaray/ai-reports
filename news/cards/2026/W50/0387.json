@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0387",
  "title": "Ivanti、SAP、WatchGuard 修補三個 CVSS 10.0 免登入漏洞，含 Ivanti ITSM 遠端執行與 SAP Commerce Cloud、Kyma",
  "line": "三家廠商表示尚未看到攻擊；SAP 12 月更新共修補 24 個漏洞",
@@ -51,6 +51,7 @@
  },
  "summary_html": "Ivanti、SAP 與 WatchGuard 在 12 月 8 日發布修補，涵蓋三個評分 10.0 且免登入即可利用的漏洞。最嚴重的是 Ivanti ITSM 的 CVE-2026-126124：服務台軟體對不可信資料反序列化，無帳號的攻擊者可遠端執行程式碼；雲端託管執行個體自 11 月 8 日起已修補，地端版需升級。另兩個在 SAP：Commerce Cloud（前 SAP Hybris，全球品牌與大型零售商用於管理網路商店）的 CVE-2026-120171 源自設定問題，攻擊者可取得內部元件存取並更動內容；Kyma API Gateway（Kubernetes 模組，用於在 BTP 平台安全暴露微服務）的 CVE-2026-120164 在 API 規則重疊時出現授權弱點，可讀寫後端紀錄。SAP 12 月更新共修補 24 個漏洞，還包含 Web Dispatcher、Commerce Cloud、SAP HANA 等產品的 5 個高嚴重度程式碼注入、記憶體損毀與憑證驗證漏洞。Ivanti 與 WatchGuard 表示尚未看到相關攻擊。",
  "dive_html": "這批漏洞都是免登入的滿分漏洞，但至今沒有利用紀錄；ITSM 與電商平台常暴露在外網或內網核心，建議盤點是否自行託管、版本是否落後。Commerce Cloud 的問題來自設定，不代表所有部署皆受影響，需對照 SAP 公告確認自家設定；Kyma 則取決於 API 規則是否重疊。實際曝險大小取決於是否面向網際網路，原文沒有提供掃描到的暴露數量。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0243",
  "title": "Anthropic 推 Claude Opus 5.6、Sonnet 5.6，價格不變但擴大研究用途限制",
  "line": "新模型主打編碼與專業工作，並把生物、資安、密碼學與預訓練相關請求導向舊模型",
@@ -57,6 +57,11 @@
  },
  "summary_html": "Anthropic 12 月 21 日發布 Claude Opus 5.6 與 Sonnet 5.6，距 9 月的 5.5 版約三個月，定價維持不變。公司稱新模型在編碼、法律等專業工作的基準大幅進步：OpenRouter 轉引 Anthropic 數據，FrontierCode 2.0（medium effort）上 Sonnet 由 15% 升至 47%、Opus 由 31% 升至 56%；鉅亨網報導 Sonnet 5.6 成本約為 Opus 一半，編碼表現勝過 GPT-6.3 Astra，並成為免費方案預設模型。Artificial Analysis 評測 Opus 5.6 登上智慧指數第一，xhigh 設定可在約十分之一成本達到 Fable 5.2（max）水準，但知識工作結果好壞參半。兩款模型新增「3D Builds」artifact，可產生、編輯並匯出 3D 模型到 CAD 軟體。安全面，Anthropic 加強資安、生物、密碼學研究與 LLM 預訓練相關防護；ZDNET 報導公司為強化生物防護延後了 Opus 5.6，並會把部分這類請求改由舊模型處理。The Verge 指出，共同創辦人 McCandlish 先前稱限制是為避免 AI 加速自我改進，但外界批評這等於刻意削弱對手，且限制不適用於公司內部模型。Anthropic 另宣布 1 月 3 日前付費方案用量加倍並重置額度；新模型已上架 AWS Bedrock 與 OpenRouter。",
  "dive_html": "這次發布的重點不只是分數，而是「能力更強、可用範圍更窄」的新常態：研究型使用者（尤其做模型訓練、資安研究、生物資訊的團隊）會發現部分請求被降級到舊模型，選型時要先測自己的工作流程是否踩到過濾器。對一般開發者而言，價格不變、Sonnet 編碼大幅進步是實質好處。內部模型不受限制的安排會持續被拿來質疑動機，接下來看 OpenAI 等對手是否跟進類似分級，或反過來拿開放程度當賣點。",
+ "image": {
+  "url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+  "name": "TechCrunch"
+ },
  "fields": [],
  "sources": [
   {

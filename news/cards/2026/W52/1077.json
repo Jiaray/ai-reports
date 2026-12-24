@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1077",
  "title": "appwrite/appwrite：給開發者與 AI 代理用的開源後端平台",
  "line": "登入、資料庫、檔案、函式與託管整合，內建 MCP",
@@ -41,6 +41,11 @@
  },
  "summary_html": "Appwrite 是開源的後端平台，把登入驗證、資料庫、檔案儲存、伺服器函式、網站託管、訊息推播、即時同步與防火牆集中在一起，可用官方雲端，也能以 Docker 自架。資料庫除自家格式，也支援代管的 PostgreSQL 與 MySQL。專案自稱以 MCP 與代理優先，雲端版內建 MCP 伺服器，Cursor、Claude Code、Codex 等編碼代理可直接操作線上專案。自架時安裝精靈只在本機開放，並印出一次性密鑰；遠端主機建議以 SSH 通道連入，不要直接對外開放連接埠。",
  "dive_html": "對小型 App 或遊戲後台，它省去自己拼湊登入與儲存的時間，自架又能掌握資料。讓代理操作線上專案雖方便，權限要先切開，測試與正式環境分開授權，否則一次誤操作就可能改到正式資料。核心功能都綁在同一平台，日後搬移成本也要先評估。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/a50634a6686a656c7c2f2640f7ca77d83a00942a02658566b571177aa8d5ad58/appwrite/appwrite",
+  "source_url": "https://github.com/appwrite/appwrite",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

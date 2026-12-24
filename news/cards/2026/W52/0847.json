@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0847",
  "title": "（評論）LLM 查知識像有損查表，開推理能多找到答案",
  "line": "工程師整理多篇論文，解釋免費版即時模式為何看起來比較笨",
@@ -38,6 +38,11 @@
  },
  "summary_html": "工程師 Ian Barber 在部落格提出，大型語言模型的權重像一種有損的鍵值儲存，答錯有時不是不知道，而是沒查對地方。他引用 Google 與以色列理工學院的論文〈Thinking to Recall〉：同一個模型（Gemini 2.5 Flash 與 Pro、Qwen3-32B）開啟推理後，能取出原本幾乎拿不到的知識。另一篇論文則發現，模型從頭學習時會先學會把實體名稱對應到權重位置，之後才開始儲存事實。Barber 用小型合成商品目錄重現：先用部分資料暖身，開始能回憶的時間點由 2,000 步提前到 700 步，但他也說明這類結果來自合成資料，大規模網頁資料上看不到明顯的停滯期。",
  "dive_html": "對用模型做產品的人，這提供一個實用的判斷：事實類問題答錯時，先試開推理、換句話說或補上實體名稱，再決定要不要換更大的模型。不過文中重現實驗規模很小，只能當作直覺，不是定論。",
+ "image": {
+  "url": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ",
+  "source_url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+  "name": "ianbarber.blog"
+ },
  "fields": [],
  "sources": [
   {

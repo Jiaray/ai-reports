@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0568",
  "title": "W3C 遭駭：HTML 驗證器漏洞讓攻擊者竊走全體帳號密碼雜湊",
  "line": "攻擊者在內部活動 32 小時，W3C 已重設所有帳號密碼",
@@ -46,6 +46,11 @@
  },
  "summary_html": "全球資訊網協會（W3C）公布，攻擊者 12 月 19 日利用公開服務 Nu HTML Checker 的漏洞，在 HTML 驗證器的伺服器上執行指令，隨後 32 小時內靠沿途找到的 SSH 金鑰與系統密碼，移動到其他內部系統，取得多台伺服器、組態管理系統與原始碼儲存庫的讀取權限。12 月 20 日，一則異常存取權杖的警報讓 W3C 發現入侵，隨即關閉受影響服務、撤銷金鑰並封鎖攻擊者；16:40（UTC）後沒有再看到活動。W3C 把攻擊者能讀到的內容都視為外洩，包括帳號密碼雜湊、會員與參與者紀錄、部分員工與董事會信箱，以及內部文件。The Hacker News 報導，W3C 已重設全部帳號密碼。",
  "dive_html": "攻擊者靠的是組態與備份系統共用的憑證，一個邊緣服務失守就能走到核心。自架 Nu HTML Checker 的開發團隊應優先更新或限制對外存取。W3C 儲存庫是否遭竄改是接下來的重點，目前公告只提到讀取權限；網頁標準文件本身受影響的說法沒有依據。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

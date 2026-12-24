@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0876",
  "title": "Cocos 4 舊管線可只降遊戲畫面解析度，介面文字維持清晰",
  "line": "設定 Camera.screenScale，微信 2D 全功能新管線包體另減 5,441 位元組",
@@ -49,6 +49,11 @@
  },
  "summary_html": "Cocos 4 合併 #526，讓舊渲染管線（Legacy Forward／Deferred）也支援依相機縮放 2D 介面解析度，降低遊戲畫面解析度時，文字與按鈕仍以原解析度繪製。做法是把遊戲相機的 `screenScale` 設為 0.5，再用獨立相機在後面畫 HUD，清除模式設 `DEPTH_ONLY`、兩者使用不同可見層。預設值為 1，沒啟用的專案沿用原路徑；若設定了 `pipeline.shadingScale`，則以它優先。更新也合併 WebGL 1 與 2 的重複程式碼，微信 2D 全功能的新管線實測少 5,441 位元組，但舊管線的空專案增加 3,474 位元組。目前已合併、還沒發版。",
  "dive_html": "對低階 Android 小遊戲，這是降發熱又不讓字變糊的實用手段。要避開的坑是縮放時只寫回顏色，不保留深度與模板；後面的相機若依賴這些內容就會出錯，延遲管線的光照也不會因此變省。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/944148f38c6849e2963f86fe45fe94bf8fa3fb7b1af82e813eaf31ad310d73ce/cocos/cocos4/pull/526",
+  "source_url": "https://github.com/cocos/cocos4/pull/526",
+  "name": "Cocos 4 合併紀錄"
+ },
  "fields": [],
  "sources": [
   {

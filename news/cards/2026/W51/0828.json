@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0828",
  "title": "CISA 將 22 個遭利用漏洞列入 KEV，涵蓋思科、Fortinet、Veeam、SAP、F5、微軟與蘋果，18 個限 12 月 19 日前修補",
  "line": "美國 CISA 12 月 16 日新增 22 個已遭利用漏洞，聯邦機關最晚 12 月 30 日須修補完畢",
@@ -54,6 +54,11 @@
  },
  "summary_html": "美國 CISA 12 月 16 日把 22 個遭駭客利用的漏洞新增至已知遭利用漏洞（KEV）名單，涵蓋網路設備、伺服器、企業應用程式、資料庫與作業系統，弱點類型包括身分驗證繞過、路徑遍歷、XSS、SQL 注入、堆積緩衝區溢位與越界讀寫。iThome 列出其中的具名項目：思科 Secure Firewall ASA 與 FTD 軟體 CVE-2026-131524（堆積緩衝區溢位）、Fortinet FortiWeb CVE-2026-142383（路徑遍歷）、Veeam Service Provider Console CVE-2026-58072（路徑遍歷）與 CVE-2026-58073（身分驗證繞過）、SAP NetWeaver AS ABAP 與 ABAP Platform CVE-2026-120017、F5 BIG-IP CVE-2026-41225、微軟 Windows CVE-2026-145705、Vercel Next.js CVE-2025-29927；Apache HTTP Server、Apache Tomcat、Argo CD、Grafana、Liferay Portal、Adobe Experience Manager 等產品也在名單內。依 CISA 公告，22 個漏洞中 18 個要求美國聯邦民用行政部門於 12 月 19 日前完成修補，其餘 4 個於 12 月 30 日前。",
  "dive_html": "KEV 名單代表漏洞已有實際利用，優先級高於一般 CVSS 排序；本次名單橫跨 Web 伺服器（Apache、Tomcat）、CI/CD 與維運工具（Argo CD、Grafana）與 Next.js 等開發團隊常用的元件，台灣團隊可直接拿它比對自己的資產清單。其中 Cisco ASA/FTD、FortiWeb、SAP、Windows 的漏洞本系統已另有卡片追蹤；名單的 12 月 19 日聯邦期限也可當作內部修補的參考基準。素材只列出部分產品版本，修補版本需回到各廠商公告確認。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/_4qgi0yww8n.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181468",
+  "name": "iThome 資安"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0941",
  "title": "Apache Traffic Server 修補 39 個漏洞，兩項 CVSS 3.1 滿分 10.0，9.2.17 與 10.2.2 已釋出",
  "line": "兩項請求走私與一項 IP 存取規則繞過漏洞居首，目前未見遭利用",
@@ -44,6 +44,11 @@
  },
  "summary_html": "Apache 軟體基金會修補了開源快取代理 Apache Traffic Server 的 39 個資安漏洞，修補版本為 12 月 16 日（週二）釋出的 9.2.17 與 10.2.2。其中兩項以 CVSS 3.1 計為滿分 10.0（在 CVSS 4.0 下降為 7.8，專案評為 Important）：CVE-2026-150577 為請求走私漏洞，代理收到含兩行 Transfer-Encoding: chunked 標頭的請求時會誤判為無本文，並把該本文當成同一連線上的更多請求，影響 9.2.15 與 10.1.4 起至 10.2.1 的版本；CVE-2026-150543 是在部分 10.2.x 設定下略過依 IP 的存取規則。第三項 CVE-2026-150536 為另一個走私漏洞，CVSS 3.1 為 9.3、4.0 為 9.2，影響範圍更廣，涵蓋至 10.2.1 的所有 9.x 與 10.x 版本，成因是以名稱雜湊加長度識別標頭卻不比對名稱本身。39 個漏洞中 5 個為 Important、33 個 Moderate、1 個 Low，另有 8 個在任一版本計分下達 9.0 以上。目前未有任何一項遭利用的報告。",
  "dive_html": "請求走私讓前端檢查看到的是一個請求、後端卻處理多個，可繞過 WAF、驗證與存取控管，因此使用 Traffic Server 作為 CDN 或前置代理的團隊應排入升級。專案自評為 Important 而非 Critical，且需視部署結構才有實際風險；但同次修補量大，建議直接升級而不是逐項評估。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
+  "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

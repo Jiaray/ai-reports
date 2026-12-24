@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0519",
  "title": "alibaba/open-code-review：阿里開源的混合式 AI 程式碼審查工具",
  "line": "用固定流程約束模型，解決漏看檔案、行號漂移與品質不穩",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Open Code Review 是阿里巴巴開源的命令列審查工具，以 Go 寫成，前身是集團內部的 AI 審查助理；README 稱，兩年來服務數萬名開發者、找出數百萬個程式缺陷。工具讀取 Git 差異，把變更檔案交給可設定的模型，代理能閱讀完整檔案、搜尋程式庫並參考其他變更，再產生精確到行的意見；`ocr scan` 則可審查整個檔案或目錄。它把固定程式流程與模型代理結合，針對一般代理容易漏看檔案、位置漂移、結果不穩的問題，並內建空指標、執行緒安全、XSS 與 SQL 注入等規則，相容 OpenAI 與 Anthropic 格式的端點。",
  "dive_html": "設計重點是讓程式決定「哪些檔案一定要看、意見該落在哪一行」，模型只負責判斷，這比單靠提示詞更容易放進 CI。導入前可先用過去已知缺陷的合併請求測誤報率，再決定是否阻擋合併。使用數字來自阿里自己，外部模型端點也會收到程式碼，私有專案要先確認資料政策或改用自架模型。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d",
+  "source_url": "https://github.com/alibaba/open-code-review",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

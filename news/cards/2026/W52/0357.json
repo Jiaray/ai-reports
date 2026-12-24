@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0357",
  "title": "Thinking Machines 推 TinkerBench，評測 AI 代理微調模型能力",
  "line": "GPT-6.3 Astra 以 31.4 分居首，微調後小模型推論成本約為前沿模型 1%",
@@ -48,6 +48,11 @@
  },
  "summary_html": "Thinking Machines 發布 TinkerBench，衡量 AI 代理能否在自家平台 Tinker 上從頭到尾完成模型微調，包括選基礎模型、準備資料、設計評測與執行訓練。基準有 20 項與 Proximal 合作設計的任務，依微調後模型的表現與成本給分。GPT-6.3 Astra 得 31.4 分居首，其後是 Fable 5.2 的 28.7 分、Opus 5.5 的 26.9 分、GPT-6.2 Astra 的 24.6 分與 Gemini 4 Neon 的 24.2 分；Kimi K3.1 Pro 為 12.4 分。公司表示，表現最好的代理平均可讓模型在任務上的表現提升 30%，微調後的模型完成任務只需前沿模型約 1% 的推論成本。程式碼已放上 GitHub。",
  "dive_html": "如果結果經得起重現，企業就能把固定用途的工作交給便宜小模型，而不必養一組微調團隊。不過基準由販售微調平台的公司設計，任務也只有 20 項；1% 是推論成本，訓練與資料準備的花費要另外算。",
+ "image": {
+  "url": "https://thinkingmachines.ai/news/tinkerbench/images/cover-social.png",
+  "source_url": "https://thinkingmachines.ai/news/tinkerbench/",
+  "name": "thinkingmachines.ai"
+ },
  "fields": [],
  "sources": [
   {

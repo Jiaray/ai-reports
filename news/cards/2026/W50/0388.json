@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0388",
  "title": "Firefox 162 修補 114 個漏洞，Thunderbird 162 修補 121 個",
  "line": "Mozilla 12 月 8 日發布 Firefox 大改版與 ESR 更新，61 個漏洞屬高風險",
@@ -46,6 +46,7 @@
  },
  "summary_html": "Mozilla 在 12 月 8 日發布 Firefox 162，修補 114 個漏洞，其中 61 個高風險、33 個中度、20 個低風險，涵蓋圖形處理、JavaScript 引擎、網頁排版、網路通訊與 DOM 等核心元件，部分可能造成權限提升、同源政策繞過，甚至突破瀏覽器沙箱。同日也發布延伸支援版 ESR 153.9 與 ESR 115.47。依 iThome 統計，記憶體釋放後再存取（Use After Free）最多，有 36 個，近三分之一；其次是邊界條件錯誤 25 個。Thunderbird 162 同日修補 121 個漏洞，並修正 IMAP 郵件未警告就遺失的問題。功能上，Firefox 162 可從 Arc 匯入 Spaces 與 Favorites，新增 `--start-maximized` 命令列參數（相關需求最早在 2013 年提出）、複製分頁網址時移除追蹤參數，Firefox Suggest 擴及加拿大；IT 之家指這是 Firefox 2026 年最後一個穩定版。",
  "dive_html": "瀏覽器修補數量大但漏洞類型集中於記憶體安全，屬例行性大更新；對企業重點在更新 ESR 並確認受管環境已自動升級。原文沒有說明有無在野利用，因此以一般高優先級更新處理即可。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

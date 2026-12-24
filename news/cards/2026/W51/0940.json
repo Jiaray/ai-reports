@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0940",
  "title": "LiteLLM Proxy 五項資安公告含 CVSS 9.9 與 9.8，任一有效金鑰可接管閘道並竊取 AI 供應商 API 金鑰",
  "line": "LiteLLM 維護者公布五項公告，1.108.33、1.112.9、1.113.7、1.114.1 已修補",
@@ -47,6 +47,11 @@
  },
  "summary_html": "開源 AI 閘道 LiteLLM 的維護者 12 月 18 日以五項資安公告揭露多個漏洞，其中兩項為嚴重等級（CVSS 9.9 與 9.8）。LiteLLM 位於企業應用與 AI 模型供應商之間，保管各供應商金鑰並對呼叫者發放自己的 virtual key。CVSS 9.9 的漏洞最直接：持有任意 virtual key（即使只限單一模型）的呼叫者，可把供應商請求指向自選位址並取得該模型設定的供應商 API 金鑰，也可把請求導向僅代理可達的內部主機，讀取代理的環境變數，包括 master key、資料庫連線字串與雲端憑證，取得 master key 即具完整管理權限。成因是代理對請求本文讀取兩次，使用混合大小寫的表單 Content-Type 時，驗證階段看到空本文、路由處理階段卻以 JSON 讀取，使拒絕不可設定欄位的檢查等於沒檢查。第二條取得完全控制的路徑經過代理的花費記錄。其中一條嚴重路徑在舊版甚至不需要任何金鑰，維護者已更早於 1.108.21 與 1.111.1 修補。",
  "dive_html": "閘道集中保管多家 AI 供應商金鑰，一旦被接管影響面等同所有上游帳號，因此即使只有「任一有效 virtual key」的門檻也不低。凡在內網或對外提供 LiteLLM 給多個團隊使用者，應優先升級並輪替 master key 與供應商金鑰，也要檢查是否有未授權使用跡象。素材未提及已被利用。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

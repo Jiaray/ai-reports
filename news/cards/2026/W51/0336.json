@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0336",
  "title": "mattpocock/skills：不靠流程框架、可組合的工程師版 Agent Skills",
  "line": "作者以自己每天使用的 skills 對比 GSD、BMAD、Spec-Kit 等「接管流程」的做法",
@@ -47,6 +47,7 @@
  },
  "summary_html": "mattpocock/skills 是 Matt Pocock 公開自己每天用於「真正工程、而非 vibe coding」的 agent skills，GitHub Trending 日榜上一日新增約 904 顆星，語言為 Shell。README 稱 GSD、BMAD、Spec-Kit 等做法試圖接管整個流程，卻讓使用者失去控制、難以排除問題；這些 skills 設計成小型、易於改造、可組合，並可搭配任何模型。安裝方式依 agent 而定：Claude Code 以 `claude plugin install mattpocock-skills@claude-plugins-official`（自動更新）、Codex 與 GitHub Copilot 透過各自的 plugin marketplace 指令，Gemini CLI 為手動安裝，其他 agent（cursor、opencode、devin、windsurf、amp、pi）可用 `npx skills@latest add mattpocock/skills`；可用完整 SHA 固定到特定 commit，`skills-lock.json` 記錄來源版本。首次使用在每個 repo 執行 `/setup-matt-pocock-skills`，會詢問 issue tracker（GitHub、GitLab、本機檔案等）、分流用的標籤與文件存放位置。作者稱約有 6 萬名開發者訂閱其電子報，並以這些 skills 對治他在 Claude Code、Codex 等 agent 看到的常見失敗模式（如 agent 沒做到使用者想要的事）。",
  "dive_html": "它的主張是用小而可替換的單元，取代接管開發流程的重型框架，與近來 agent 工具往「流程框架」發展的趨勢相反；對想保留控制權的團隊有參考價值。限制是 README 以作者的使用經驗為依據，沒有給出與其他框架的量化比較；它與特定 agent 的外掛格式綁定，不同 agent 的更新行為也不一致，需自行確認。",
+ "image": null,
  "fields": [],
  "sources": [
   {

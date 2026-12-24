@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0186",
  "title": "ActionMeshV2：把 3D 資產拆成固定外形與 128 個變形節點，依影片產生長動畫快 11 倍",
  "line": "外形只抽取一次、不重複生成，長序列也不會走樣，同一個模型可驅動網格與 3D 高斯",
@@ -41,6 +41,11 @@
  },
  "summary_html": "〈ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation〉主張「讓 3D 資產動起來應該改變它怎麼動，而不是它是什麼」。現有前饋式影片轉 4D 方法要嘛每一幀重新生成資產的 3D 潛表徵，成本高且外形會劣化，要嘛只生成針對網格頂點或 3D 高斯的專屬運動。ActionMeshV2 建立在預訓練 3D 生成器的通用 VecSet 潛表徵上，關鍵是把潛表徵分解為描述外形的固定「身分」與由表面上少量顯式變形節點表示的精簡「姿態」：學習而來的解耦器從潛表徵抽出身分，耦合器再把身分與任何新姿態的節點組合回動畫後的潛表徵。動畫因此簡化成生成姿態序列，由一個以影片與身分為條件的運動擴散模型完成。運動空間每幀只有 128 個節點、而非數千個潛 token，且與表徵無關，同一個模型可同時驅動網格與 3D 高斯；身分從不重新生成，長序列也不會漂移。在 ActionBench 上，它在兩種表徵都勝過先前方法，端到端比 ActionMesh 快 11 倍，長序列最多改善 23%。",
  "dive_html": "對遊戲與動畫管線，這種「外形固定、只生成姿態」的拆法很實用：角色模型不會在長動畫中變形，也比較好接進既有綁骨流程。限制是論文摘要沒交代節點數對細部變形（手指、布料）的表現，以及動作品質與手工或動捕的比較。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29558/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.29558",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

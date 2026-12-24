@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0460",
  "title": "google/skills：Google Cloud 等產品的官方代理技能集",
  "line": "一行指令即可替編碼代理裝上 BigQuery、GKE、Gemini API 等操作指引",
@@ -40,6 +40,11 @@
  },
  "summary_html": "這是 Google 官方維護的代理技能（Agent Skills）儲存庫，涵蓋 Google Cloud 等產品。使用者執行 `npx skills add google/skills`，就能挑選技能、目標代理與安裝範圍（專案或全域），之後用 `npx skills update` 更新並移除過時項目。技能分成幾大類：入門與權限設定、跨產品的解決方案（企業搜尋 RAG、Pub/Sub 事件解耦、AI 工作負載遷往 GKE）、AI 與機器學習（Gemini API、模型調校、評測、Genkit 各語言版本），以及儲存、運算與網路等基礎設施的操作與故障排除。",
  "dive_html": "雲端廠商自己提供技能檔，解決的是模型知識過時、照舊文件寫錯指令的問題，也讓代理預設採用 Google 的產品組合，兼有導流作用。好處是內容由產品方維護，比社群整理的可靠；限制是技能會引導代理操作真實的雲端資源，仍應搭配最小權限帳號，並先限定在專案範圍安裝，避免一次載入過多無關技能。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/5a6b324906fc85c838a1af78f27432d126c0d155fa63f59c173390354482d102/google/skills",
+  "source_url": "https://github.com/google/skills",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

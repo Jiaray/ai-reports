@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1000",
  "title": "釣魚工具 Hostile Harbor 最快 18 秒接管 M365 帳號，逾 2,800 個受害",
  "line": "自動註冊攻擊者的驗證器，改密碼或登出工作階段也趕不走",
@@ -47,6 +47,11 @@
  },
  "summary_html": "資安公司 Huntress 12 月 14 日發表報告，指出 9 月發現的中間人釣魚工具 Hostile Harbor，能以腳本自動接管 Microsoft 365 帳號，估計 265 家組織、逾 2,800 個帳號受害，另有報告認為活動最早可追溯至 2 月。攻擊從已遭入侵的商務聯絡人帳號寄信開始，連結濫用 Google、OneDrive 與微軟驗證平台等合法服務，把人導向仿冒登入頁。工具會替受害帳號註冊一個由攻擊者控制、名為「NO_DEVICE」的一次性密碼驗證器，全程只要 18 秒，因此即使之後重設密碼或撤銷工作階段，仍可繼續進入。約半數案例在 3.5 分鐘內登入 office.com，八成採全自動流程。入侵後，攻擊者會讀取信箱、建立隱藏郵件的收件匣規則，並存取 SharePoint 與管理服務。",
  "dive_html": "關鍵是持續性：一般的「改密碼、登出全部裝置」流程對它無效，應變手冊要加上檢查驗證方法與收件匣規則。管理員現在就能查全租戶有沒有名為 NO_DEVICE 的驗證器，並限制新增驗證方法須在受信任裝置或地點進行。寄件人是真的往來對象，靠員工辨識的成效有限，抗釣魚的登入方式才是根本。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2022/03/23164827/phishing-gc9f2fbc69_1280.png",
+  "source_url": "https://infosecu.technews.tw/2026/12/24/phishing-kit-hijacks-2800-microsoft-365-accounts-in-automated-attacks/",
+  "name": "科技新報"
+ },
  "fields": [
   {
    "name": "影響範圍",

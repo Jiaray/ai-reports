@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0065",
  "title": "antoniaci/blackbird：以使用者名稱與電子郵件跨 600 多個平台搜尋帳號的 OSINT 工具",
  "line": "基於 WhatsMyName 社群清單降低誤報，並整合免費 AI 行為與技術側寫",
@@ -38,6 +38,7 @@
  },
  "summary_html": "Blackbird 是 Python 命令列 OSINT 工具，可用使用者名稱或電子郵件在 600 多個平台上快速搜尋帳號，並結合免費的 AI 側寫；README 說它借助社群專案 WhatsMyName 以維持低誤報率，功能包括智慧篩選、PDF 與 CSV 匯出與全自動分析。使用方式為 clone 後安裝相依套件，以 `--username` 或 `--email` 搜尋，也可用 `--pdf` 匯出；AI 引擎會分析找到帳號的網站、回傳使用者的行為與技術側寫，README 稱只傳送網站名稱、不分享敏感資料，使用免費但有每日限額，結果也會納入 PDF。GitHub 日榜今日新增 67 顆星。",
  "dive_html": "這類工具屬於雙面用途：對調查與資安人員有助於整理公開足跡，也可能被用於追蹤特定個人；README 沒有說明資料來源的合規邊界與 AI 側寫的準確度，使用時需自行留意法律與隱私風險。",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0979",
  "title": "Google 推出 Gemini Helium 取代僅上線一個月的 Gemini 4 Hydrogen，改用元素命名、定價不變",
  "line": "新輕量模型在 Artificial Analysis 指數得 55 分，比 Hydrogen 高 5 分，編碼回合最快 2 倍",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Google 12 月 18 日發布 Gemini Helium，定位為高吞吐量工作負載、平行子代理與複雜日常任務的輕量模型，將逐步取代 11 月 12 日才上線的 Gemini 4 Hydrogen，也開始放棄版本號、改用元素名稱。Google 稱，預設思考檔的智慧得分與 Hydrogen 最高檔相當，輸出 token 少 40% 以上；內部即時編碼測試中，中等思考檔預估成本降 20% 至 30%，xhigh 檔完成編碼回合最快為兩倍，開發者取消或回退的比例減少 40%。Artificial Analysis Intelligence Index 得 55 分，高於 Hydrogen 五分；Zapier AutomationBench v1.5 為 52%（Hydrogen 44%），HLE-Diamond 在 xhigh 檔為 64.7%。新增 minimal 思考檔，與 low、medium、high、xhigh 並列。定價與 Hydrogen 相同，每百萬輸入 token 1.50 美元、輸出 7.50 美元，上下文 100 萬 token；據 CNBC，比 OpenAI、Anthropic 同級模型低 25%。模型即日起進入 Gemini 應用、搜尋 AI Mode、Workspace 與 API。",
  "dive_html": "兩次輕量模型相隔約五週，加上取消版本號，顯示 Google 想把模型更新變成持續滾動，而不是大版本發表；對開發者來說，競爭點從單價轉到「同樣品質用更少 token」，成本要看實際輸出量而非標價。基準多為廠商自報或內部測試，「同級最強」的說法有待第三方獨立驗證。",
+ "image": {
+  "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+  "source_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "name": "Ars Technica"
+ },
  "fields": [],
  "sources": [
   {

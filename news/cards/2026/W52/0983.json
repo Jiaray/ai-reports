@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0983",
  "title": "駭客竄改第三方腳本，盜取 DigiCert 結帳頁信用卡資料",
  "line": "同一團體也波及 Barnes & Noble 等五站，兩起都從外部服務商下手",
@@ -51,6 +51,11 @@
  },
  "summary_html": "電商資安公司 Sansec 揭露，駭客團體 QuickFetch 入侵企業網站使用的第三方腳本來竊取卡號。12 月 21 日，攻擊者竄改隱私軟體商 Clarip 代管的兩個腳本，影響 Barnes &amp; Noble 等五個網站，當天通報後即清除。22 日，Sansec 又在憑證業者 DigiCert 的購物車頁發現側錄程式，它經由 TransPerfect 的 OneLink 翻譯服務植入，會擷取卡號、效期、安全碼、姓名、地址與電話，加密後以 WebRTC 傳出。Sansec 檢查 OneLink 的 77 家其他客戶，沒有發現惡意程式碼，研判 DigiCert 是特定目標。QuickFetch 至少從 6 月開始活動，先攻破 72 家小型網店，10 月轉向供應鏈，12 月開始鎖定大企業。Sansec 懷疑，攻擊者利用外洩憑證或設定錯誤，竄改放在 Amazon S3、Azure、Google Cloud 上的合法 JavaScript 檔。",
  "dive_html": "翻譯、同意聲明這類小工具常被當成無害外掛，卻和結帳表單跑在同一個頁面，權限等同自家程式。連販售網站憑證的 DigiCert 都中招，說明有沒有 HTTPS 與這種風險無關。做金流頁的團隊優先移除付款頁的非必要外部腳本，再加上完整性檢查；只靠一般的內容安全政策，未必擋得住 WebRTC 傳出。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

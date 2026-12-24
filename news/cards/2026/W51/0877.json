@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0877",
  "title": "Broadcom 一次修補 13 個 VMware 漏洞，含 4 個 CVSS 9.3 重大漏洞，其中一項為 VM 逃逸",
  "line": "ESX、Workstation、Fusion 等產品受影響，CVE-2026-149556 可由 VM 內管理員在主機執行程式碼",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Broadcom 週四發布更新，修補 VMware ESX、vCenter、Workstation、Fusion 與 Remote Console 的 13 個漏洞，其中 4 個為 CVSS 9.3 的重大漏洞，可在系統上執行任意程式碼。CVE-2026-149556 為 SVGA 虛擬顯示卡的堆積越界存取，具本機管理權限、且啟用 3D 加速的 VM 內攻擊者可在主機上執行程式碼，Broadcom 在補充 FAQ 中將其定性為 VM 逃逸。CVE-2026-149557 為 9PFS 共用資料夾堆積溢位（預設關閉），CVE-2026-149558 為 VMXNET3 越界寫入，CVE-2026-149568 則可透過誘使使用者開啟特製連結觸發。The Register 稱前三者可在主機執行程式碼，並把 SVGA 漏洞列為最嚴重者。",
  "dive_html": "利用條件多半要求攻擊者已在客體機取得管理權限，所以首要風險是多租戶或不受信任工作負載的環境；桌面版 Workstation／Fusion 的特製連結漏洞則需要使用者互動。若環境無法立即升級，先停用不必要的 3D 加速與共用資料夾，是 FAQ 指出的低成本緩解。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+  "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

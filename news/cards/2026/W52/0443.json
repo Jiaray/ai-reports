@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0443",
  "title": "卡巴斯基：間諜級 iPhone 攻擊套件遭用來竊取加密錢包",
  "line": "Coruna 與 DarkSword 鎖定 iOS 13 至 18，開啟惡意網頁就可能中招",
@@ -48,6 +48,11 @@
  },
  "summary_html": "卡巴斯基指出，犯罪集團正用過去與網路間諜活動有關的攻擊套件，竊取 iPhone 上的加密貨幣，並入侵 Instagram 與 Telegram 帳號。這波行動在 12 月初發現，使用 Coruna 與 DarkSword 兩個套件；手機若有漏洞，載入惡意網頁就會感染，不需點按。研究人員看到攻擊程式在 Instagram App 內執行，懷疑受害者是經由社群廣告或連結進入，但尚未證實。植入程式會持續收集資料直到裝置重新開機，內容涵蓋錢包機密、錄音、螢幕截圖、照片、剪貼簿、檔案與鑰匙圈紀錄。卡巴斯基 3 月曾把 Coruna 連到 2023 年曝光的 Operation Triangulation，稱它是當時攻擊程式的更新版。",
  "dive_html": "國家級工具流入犯罪市場後，目標從少數高價值人士變成一般 iPhone 使用者，舊系統的風險因此明顯上升。團隊應先清查仍停在 iOS 18 以前的公務機、測試機與存放驗證器的手機，能升級的先升級。植入程式會讀剪貼簿與鑰匙圈，曾在這些裝置上登入的公司服務也可能受牽連；重新開機可中斷收集，但不能證明資料沒有外流，懷疑中招時應更換憑證並轉移錢包資產。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2024/01/17122607/iphone-eye-1400.jpg",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+  "name": "Help Net Security"
+ },
  "fields": [
   {
    "name": "影響範圍",

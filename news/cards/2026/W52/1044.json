@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1044",
  "title": "柏克萊團隊讓神經網路自我修復，抵抗太空輻射",
  "line": "「投影修復」在推論時偵測並還原被打亂的權重，存活力約倍增",
@@ -49,6 +49,11 @@
  },
  "summary_html": "加州大學柏克萊分校研究人員在 BAIR 部落格介紹「Projection Healing」，讓部署在太空船、粒子偵測器或核反應爐的 AI 模型能抵抗輻射。高能粒子打中記憶體會翻轉位元，悄悄改變模型權重與行為，一個粒子就可能造成災難性錯誤。這套方法在推論時偵測損壞，並修復權重與中間運算值，不必另外保存一份網路副本，在一般硬體上約可讓存活力提高兩倍。背景問題在於，現代 GPU 的高頻寬記憶體由多層 DRAM 堆疊，粒子穿過時可能影響多處；標準錯誤更正碼不一定足夠。文章根據論文〈A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals〉。",
  "dive_html": "把資料中心送上太空的計畫越來越多，抗輻射若能靠軟體達成，就不必都用又貴又舊的抗輻射晶片。兩倍的改善對長期任務未必足夠，仍需和硬體防護搭配。地面系統也可借鏡：大型叢集同樣會遇到無聲的記憶體錯誤，只是機率較低。",
+ "image": {
+  "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
+  "source_url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+  "name": "bair.berkeley.edu"
+ },
  "fields": [],
  "sources": [
   {

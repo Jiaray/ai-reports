@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0805",
  "title": "weave-os/router：依每個 API 請求自動選模型的代理，宣稱可降低 40 至 70% 成本",
  "line": "相容 Anthropic、OpenAI、Gemini API，可託管或自行部署",
@@ -41,6 +41,7 @@
  },
  "summary_html": "GitHub 日榜專案 weave-os/router 是一個代理服務，為每個 API 請求選擇合適的模型，支援 Anthropic、OpenAI 與 Gemini API，可搭配程式開發工具或自己的應用；專案稱用 HMM（隱馬可夫）分類器策略從已啟用模型中挑選，支援串流、工具呼叫與視覺輸入。使用方式為執行 npx @weave-os/router 並依提示設定（需 Node 18 以上），可使用官方託管路由，也可自行部署並提供自己的服務商金鑰。專案說明稱只需改端點即可降低 40% 至 70% 的成本、路由延遲低於 50 毫秒，這些數字為專案自述，素材沒有第三方驗證；說明頁也推廣官方每月 10 美元的付費方案。當日新增星數約 33。",
  "dive_html": "",
+ "image": null,
  "fields": [],
  "sources": [
   {

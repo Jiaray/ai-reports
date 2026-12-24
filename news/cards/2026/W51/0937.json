@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0937",
  "title": "unitycatalog/unitycatalog：Linux Foundation 沙盒的開放式資料與 AI 資產目錄，1.0 將加入本體層",
  "line": "統一治理表格、檔案、函式、AI 模型與代理資產，相容 Hive 與 Iceberg REST 目錄 API",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Unity Catalog 自稱是資料、AI 與代理的通用治理與本體平台：以單一介面治理、稽核與保護表格資料、非結構化資產、代理、MCP 與 AI 資產，並提供 OpenAPI 規格與 Apache 2.0 授權的開源實作，同時相容 Apache Hive metastore API 與 Apache Iceberg REST catalog API。目前是 LF AI &amp; Data 基金會（Linux Foundation 旗下）的沙盒專案。格式支援經 UniForm 涵蓋 Delta Lake、Iceberg、Hudi，以及 Parquet、JSON、CSV 等；開放 API 讓多種運算引擎讀取目錄資料。即將在 1.0 推出、目前有原型的 Unity Ontology，是供 AI 代理與人使用的受治理情境層：含策展頁面與型別頁面（類別、屬性、關係，可匯入 RDF/OWL）、從 wiki 與 Markdown 同步的知識片段、標籤式業務領域與互動圖形介面，以及內建 Streamable HTTP MCP 端點（提供 ontology_search 等工具）。回傳給代理的頁面連結與片段會依呼叫者對 Unity Catalog 資料表的讀取權限過濾。生態系支援方包括 AWS、Confluent、dbt Labs、DuckDB、Fivetran、Google Cloud、LangChain、LlamaIndex、Microsoft Azure、NVIDIA、Salesforce 等。主要語言 Java，當日新增 137 顆星。",
  "dive_html": "值得看的是它把資料目錄往「給代理用的情境層」延伸，並以權限過濾來避免代理讀到無權限的資料，這是企業導入代理時的核心風險之一。本體功能仍在原型階段、1.0 時程未明，現階段能實際採用的是既有的目錄與治理能力。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/814708478/79151359-cc10-4864-944c-50cc0fd65543",
+  "source_url": "https://github.com/unitycatalog/unitycatalog",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

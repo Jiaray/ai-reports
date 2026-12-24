@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0759",
  "title": "Discord 開始用 Rust 重寫客戶端「Phoenix」搶先版，主打降低記憶體與 CPU 用量並取代 Electron",
  "line": "先開放 Nitro 訂閱者，早期測試顯示記憶體使用大幅下降",
@@ -47,6 +47,7 @@
  },
  "summary_html": "Discord 12 月 11 日起向 Nitro 訂閱者逐步推出以 Rust 重寫的新客戶端 Discord Phoenix，取代目前以 Electron 為基礎的版本。官方稱 Phoenix 將帶來更快啟動、跨作業系統一致性，以及更低的記憶體與 CPU 用量；目前支援 Windows、macOS、iOS、Android 與 Linux，Nitro Basic 訂閱者暫不納入，測試者可在新舊客戶端間切換而不影響設定與訊息。Discord 稱日後將以免費更新方式取代現有應用，尚未公布全面推出日期。Slashdot 轉述的報導說，Discord 技術長展示的早期版本僅用約 290 MB 記憶體；ComputerBase 指社群的初步使用者回報稱記憶體用量降幅超過 80%，這是使用者的初步說法，不是官方保證。",
  "dive_html": "對開發者的意義在於，大型 Electron 應用改用原生 Rust 的實例，印證了效能與資源占用是改寫的主因。目前數據來自展示與早期使用者，實際差異會隨功能完整度與平台不同而改變。",
+ "image": null,
  "fields": [],
  "sources": [
   {

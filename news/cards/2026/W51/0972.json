@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0972",
  "title": "訂房平台 Hostelworld 旅客資料遭竊，詐騙者以 WhatsApp 假付款頁誘騙重複付款",
  "line": "12 月 10 日有人利用訂房相關漏洞取得姓名、聯絡方式與訂房資料，12 日起出現詐騙訊息",
@@ -46,6 +46,11 @@
  },
  "summary_html": "全球青年旅館訂房平台 Hostelworld 證實，12 月 10 日有未經授權的第三方利用與旅客訂房相關的漏洞，取得姓名、電子郵件、電話、訂房日期與住宿資訊。自 12 月 12 日起，旅客陸續收到 WhatsApp 訊息，內容與真實訂房相符，要求點擊連結確認否則失去訂位，連結導向預先填好姓名、信箱與電話的假付款頁，已有人輸入卡號並損失金錢。平台稱密碼與付款資料未外洩，沒有公布受影響人數與漏洞類型；英國《The Sun》宣稱約 30 萬名客戶受影響，來源不明。研究員 Joshua Rogers 12 月 13 日即通報，據報導 15 日客服仍說調查未指向自家系統。同期執行長 Gary Morrison 宣布卸任，原文指出沒有證據顯示相關。（ICSDA 觀點）GDPR 要求 72 小時內通報，時間交代不清使合規成為焦點。Hostelworld 在 180 多國列出約 1.65 萬間青年旅館。",
  "dive_html": "資料雖不含密碼與卡號，姓名、住宿與入住日期已足夠做出可信度很高的詐騙劇本，風險在於受害者容易被「不確認就取消訂位」的催促說服。對旅宿與訂房業者，教訓是訂房 API 與介面的授權檢查，以及一旦發現異常要儘快公布時間軸；受影響人數目前沒有可靠數字。",
+ "image": {
+  "url": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/hostelworld.jpg",
+  "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam",
+  "name": "bitdefender.com"
+ },
  "fields": [
   {
    "name": "影響範圍",

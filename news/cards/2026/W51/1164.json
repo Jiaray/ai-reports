@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1164",
  "title": "智慧家居廠商 Shelly 雲端帳號資料庫備份遭存取，暫停韌體更新並要求用戶改密碼",
  "line": "攻擊者 12 月 17 日入侵，取得用戶電子郵件與設備 IP，使用 Alexa、Google Home 者須重新綁定",
@@ -42,6 +42,11 @@
  },
  "summary_html": "智慧家居廠商 Shelly 在官方論壇通報，一名身分不明者於 2026 年 12 月 17 日入侵部分營運 Shelly Cloud 的 IT 基礎設施。公司當天發現並阻斷未授權存取，但攻擊者此前已取得 Shelly Cloud 帳號資料庫的備份，內含用戶電子郵件與 Shelly 設備的 IP 位址。Shelly Cloud、Shelly Smart Control 應用與依賴雲端取得韌體更新的設備受影響；重建更新系統期間，Shelly 已暫停推送新韌體，並表示尚未發現更新系統中的韌體遭竄改，也沒有發現設備韌體或雲端本身的安全漏洞。攻擊者使用的帳號與工具已被移除、外洩的存取憑證停用，公司正在更換受影響的安全金鑰。Shelly 要求用戶更改密碼，經 Amazon Alexa、Google Home、SmartThings 連動的用戶需重新綁定；並提醒較短或常重複使用的密碼可能被從資料庫儲存的形式還原，也要提防冒充官方的釣魚郵件。公告沒有說明密碼保護採用的方式與受影響帳號數量。",
  "dive_html": "設備 IP 加上電子郵件，讓攻擊者能對應到特定用戶的家用網路，若設備直接暴露在網際網路上風險更高；用戶最實際的動作是換密碼、檢查設備是否對外開放。暫停韌體更新代表短期內新發現的設備漏洞也無法修補，若團隊在辦公或機房環境使用 Shelly 設備，需要自行評估。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/1/9-671fd0d9e5fd6f32/article-1280x720.5b7302ce.jpg",
+  "source_url": "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/",
+  "name": "ComputerBase"
+ },
  "fields": [
   {
    "name": "影響範圍",

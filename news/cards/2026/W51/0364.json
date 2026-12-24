@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0364",
  "title": "研究者公開 iOS 沙盒逃逸零日 hotd0g，稱 Apple 數月未修；影響 iOS 15.0 至 27.3 RC",
  "line": "作者放棄賞金，指 7 月通報後 Apple 沒有修補或回應",
@@ -50,6 +50,7 @@
  },
  "summary_html": "研究者（GitHub 帳號 lostfnm）公開名為 hotd0g 的 iOS 沙盒逃逸零日漏洞鏈，宣稱影響 iOS 15.0 至 27.3（RC）。依其說明，惡意應用程式可讀寫 /private/var/mobile 下 Containers、Media 與 Library 等路徑及其中屬 mobile 使用者的內容，但不含鑰匙圈、TCC 與即時健康資料。漏洞利用快捷指令背景服務 siriactionsd 的 XPC 介面，再與 PhotosFileProvider 的另一個錯誤串接以擴大影響。他表示，Apple 自夏季（Techmeme 引述為 7 月）收到通報後一直未修補，因此放棄賞金、選擇公開，以免被別人搶先；Slashdot 與 MacRumors 轉述，截至 12 月 14 日尚未確認有修補或 CVE 編號。此漏洞需惡意應用程式已在裝置上執行；HN 討論逾 1,700 分。",
  "dive_html": "這是「已公開、尚無修補」的本機提權類漏洞，對一般使用者的風險主要來自安裝不可信應用；對重視裝置上資料的團隊（含企業 MDM、遊戲 App 的本機儲存），短期能做的是限制側載與不明來源安裝。是否有人已在實際攻擊中利用，原文沒有說明。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

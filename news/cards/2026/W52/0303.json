@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0303",
  "title": "Git 2.98 釋出，跳號預告 Git 3.0：新儲存庫將預設 SHA-256 與 reftable",
  "line": "2.99 後的版本會分成改預設的 3.0.0 與不改預設的 2.99.1，從原始碼建置將需要 Rust",
@@ -48,6 +48,11 @@
  },
  "summary_html": "GitHub 部落格介紹，開源專案 Git 釋出 2.98 版，含 707 個非合併提交、161 名貢獻者，主要改進是加快推送到大型儲存庫的速度，並提升透過 alternates 共享物件的儲存庫效能。版本號從 2.56.1 直接跳到 2.98.0，是刻意宣示 Git 3.0 即將到來。3.0 將帶來可能需要使用者注意或處理的重大變更，至少包括對以 Git 為基礎的第三方工具有破壞性的幾項：新儲存庫預設以 SHA-256 作為物件 ID、預設用 reftable 儲存分支、標籤等參照，以及從原始碼建置 Git 需要 Rust。目前規劃是 2.98.0 與 2.99.0 為一般功能版，之後的修正版分兩種：3.0.0 含 2.99.0 以來所有修正並改變預設值，2.99.1 含相同修正但不改預設；之後一般版本走 3.x，部分維護版仍會發在 2.99.*。時程尚未定案，但已逐漸明確。HN 討論獲 93 分。",
  "dive_html": "對開發團隊，真正要準備的是 3.0 的預設值改變：自寫的 Git hook、CI 腳本或工具若假設 SHA-1、或直接從磁碟讀 refs，現在就可以用 SHA-256 與 reftable 測試；自行編譯 Git 的建置環境要確認有 Rust 工具鏈。既有儲存庫不受新預設影響，但 GitHub、GitLab 等平台對 SHA-256 儲存庫的支援程度，將決定團隊何時能真正切換。",
+ "image": {
+  "url": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+  "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "name": "GitHub"
+ },
  "fields": [],
  "sources": [
   {

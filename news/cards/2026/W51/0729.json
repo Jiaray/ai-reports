@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0729",
  "title": "研究者借助 AI 在公開顯示器韌體中找到 HDCP 2.x 私鑰，涉及 31 個品牌 303 款，並解出 4K Netflix 影片",
  "line": "原本在查 ACR 追蹤功能，卻意外發現韌體內嵌的 HDCP 接收端憑證與私鑰",
@@ -45,6 +45,11 @@
  },
  "summary_html": "安全研究人員 Xusheng Li 原本想確認顯示器是否像部分智慧電視一樣使用自動內容辨識（ACR）回傳觀看資訊，便讓 ChatGPT 檢查公開下載的顯示器韌體。AI 沒有找到追蹤功能，卻意外找到 HDCP 接收端憑證與對應私鑰。他共檢查 814 份韌體檔，找到 12 組不同的接收端身分，涉及 31 個品牌的 303 款顯示器。據其公布的結果，他之後在 Safari 中解密並取得 4K Netflix 影片內容。",
  "dive_html": "這是內容保護機制的供應鏈問題：私鑰隨韌體公開散布，一旦外洩只能靠撤銷清單處理，但舊裝置往往無法更新。對一般用戶風險有限，主要衝擊串流與影視版權方的保護假設；也再次說明用 AI 掃描韌體會找到人工審查忽略的機密。研究結論來自研究者自述，素材未見版權方回應。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/5/6/6-ea6e02d9959abaf3/article-1280x720.5b14287b.jpg",
+  "source_url": "https://www.computerbase.de/news/monitore/netflix-entschluesselt-geheime-hdcp-schluessel-in-303-monitoren-entdeckt.100879/",
+  "name": "ComputerBase"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0991",
  "title": "DNSSEC 驗證漏洞：偽造位址竟被標為已驗證，三款解析器中招",
  "line": "影響 BIND、Knot Resolver 與 PowerDNS，修補版 7 月已釋出",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Palo Alto Networks 的 Unit 42 與普渡大學、德州大學達拉斯分校、加州大學爾灣分校的研究人員，公開一個 DNSSEC 驗證漏洞的細節。攻擊者只要擁有一個以 DNSSEC 簽署的網域，就能讓有漏洞的解析器，對上層網域中不存在的名稱回傳偽造位址，還標上「已驗證」旗標，過程不必攔截流量或偷金鑰。問題出在「積極合成」功能，解析器會重複利用「某段名稱不存在」的證明來省查詢，四款產品都預設開啟；子網域的簽章可能被當成涵蓋上層網域的萬用字元。示範只對使用 NSEC 紀錄的上層網域有效，既有紀錄不受影響。Unbound 擋下基本攻擊，但有一種變形仍會回傳偽造答案，只是沒有驗證旗標。團隊 4 月通報，四個專案 7 月 22 日都已釋出修補。",
  "dive_html": "多數公司不自己跑這些解析器，但內網 DNS、容器平台與電信商常內建 BIND 或 Unbound，更新往往落後。修補已出五個月，這次公開技術細節會提高模仿風險，還沒升級的應趁現在處理。更大的提醒是：「已驗證」旗標只代表通過該解析器的檢查，重要連線仍要靠 TLS 憑證把關。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+  "source_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

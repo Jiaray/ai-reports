@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1119",
  "title": "google/GNM：開放的參數化 3D 人體模型與感知工具集，先釋出頭部模型與單目推論套件",
  "line": "以 Apache 2.0 釋出 GNM Head 與 GNM Prediction，可把 RGB 影像與單目影片轉成 3D 頭部網格",
@@ -45,6 +45,11 @@
  },
  "summary_html": "GNM（Generative aNthropometric Model，讀作 genome）是 Google 在 GitHub 開源的生態系，目標是做出最精確、最完整的 3D 參數化人體模型；3D 形變模型（3DMM）廣用於電腦視覺、圖學與生成式 AI。目前釋出兩個套件：GNM Head，高擬真的 3D 頭部統計模型，可對身分、表情與頭部姿態做細緻、解耦的控制，含眼球、牙齒與舌頭等可控制的內部構造，支援 NumPy、JAX、PyTorch 與 TensorFlow 後端與語意參數取樣；GNM Prediction，感知堆疊的第一個釋出，是推論與擬合工具集，可把不受約束的 RGB 影像與單目影片轉為富表情的 3D GNM Head 網格，於 2026 年 12 月 17 日釋出。GNM Head 的技術報告在 2026 年 7 月 28 日發布。專案採 Apache 2.0 授權，可用於非商業與商業用途，需 Python 3.12 以上，GNM Prediction 以 Mitsuba 做網格與虛擬人渲染，預設在 Dr.Jit 上執行，並需要 LLVM 與 ffmpeg。路線圖預告將釋出更多統計模型與感知分析技術。",
  "dive_html": "值得注意的是授權寬鬆（Apache 2.0）與多框架後端，使它可直接嵌進研究與商用管線，對做虛擬人、表情驅動與臉部追蹤的團隊是可評估的替代選項。README 沒有提供與既有 3DMM（如 FLAME）的精度比較數字，是否真的「最精確」需看技術報告與實測。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/a3be6800a9ab680194dfc859348aadaffb12ab5ecf2977d5a598ee33bbd84e0d/google/GNM",
+  "source_url": "https://github.com/google/GNM",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

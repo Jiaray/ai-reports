@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0990",
  "title": "駭客用 AI 代理入侵五個遊戲與軟體下載站，安裝檔遭掉包",
  "line": "Vimm's Lair、Ziperto 等站的下載連結被換成遠端控制惡意程式",
@@ -46,6 +46,11 @@
  },
  "summary_html": "資安公司 Censys 揭露，一名以俄文下指令的操作者，用 AI 滲透測試工具 PentestCode 入侵五個遊戲與軟體下載網站，把正常下載換成可遠端控制電腦的 Windows 惡意程式。行動曝光是因為攻擊者自己的伺服器沒設防，超過 3,060 個檔案可公開存取，包括 AI 代理的活動紀錄、任務紀錄、攻擊腳本與惡意程式。紀錄顯示 Ziperto 有 18,792 篇文章被改、Windows10Download 有 13,442 筆軟體頁更新，Vimm&#x27;s Lair 全部 129,444 個遊戲頁都被加入腳本。整體行動鎖定 36 個網域，操作者還從 Android 模擬器 MemuPlay 與 SoftDeluxe 的員工應用程式複製帳號資料。PentestCode 是多代理框架，可追蹤滲透進度，並支援 20 多種語言模型。",
  "dive_html": "一個人靠代理就能同時改動十幾萬個頁面，這是規模上的轉折：小型下載站過去不值得花力氣，現在變成散布惡意程式的便宜管道。遊戲團隊的測試機常裝模擬器、舊版工具與第三方安裝檔，正好落在目標族群，應集中由內部提供核對過的安裝檔。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+  "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0976",
  "title": "英國稅務機關 HMRC 因未修補 2017 年漏洞，850 萬人資料被竊卻未被通知，遭資訊委員會申誡",
  "line": "攻擊者利用 Oracle WebLogic 的 CVE-2017-10271，HMRC 稱接受調查結論「全部」",
@@ -52,6 +52,11 @@
  },
  "summary_html": "據 The Record，英國資訊委員會（Information Commission）12 月 18 日申誡英國稅務海關總署（HMRC）：HMRC 在 2023 年 3 月得知一台伺服器存在 Oracle WebLogic 的 CVE-2017-10271（2017 年披露、「易被利用」的漏洞），當時認為風險可接受，因為預計很快遷出該資料中心；遷移期限延後，同年稍晚駭客利用該漏洞入侵並未被偵測，竊取 850 萬人的姓名與住址。英國國家網路安全中心在 2024 年 1 月、攻擊者最後活動紀錄三個月後才通知 HMRC。截至報導，這 850 萬人仍未被告知。HMRC 常務次長 John-Paul Marks 稱接受調查「全部」結論，並說沒有客戶帳戶被存取、也無財務損失證據，已修補問題、強化檢查與監控並汰換舊技術。Hacker News 討論串獲 339 分。",
  "dive_html": "案例顯示「已知漏洞因即將遷移而暫緩修補」的風險決策，一旦遷移延遲就失效；更大的治理問題是發現入侵後長期沒有通知受影響者。對企業來說，延後修補必須設定到期條件與覆核，且被遷移的舊系統要有補償性管控。",
+ "image": {
+  "url": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+  "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "name": "The Record"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0657",
  "title": "Aurora 測試版讓 M1 到 M6 Mac 原生執行 Linux，支援 MacBook Neo",
  "line": "以 Asahi Linux 為基礎，可選六種發行版並與 macOS 並存",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Aurora Silicon 12 月 22 日推出公開測試版，讓使用者在 M1 至 M6 晶片的多數 Mac，以及搭載 A18 Pro 的 MacBook Neo 上原生執行 Linux。專案以 Asahi Linux 為基礎，安裝後與 macOS 並存，不需虛擬機，開機時長按電源鍵即可選擇系統。支援 Omarchy、Fedora、Arch Linux ARM、Debian、NixOS 與 Ubuntu 衍生版。官網列出 MacBook Neo 的顯示、GPU、Vulkan 1.4、Touch ID、音訊、鏡頭與無線網路可用，另有部分功能尚未完整；MacRumors 指出支援程度因機型與發行版而異，14 吋 M6 MacBook Pro 能開機但安裝程式尚未測試。團隊也在開發讓 Windows 直接在 Mac 上開機的驅動程式。專案在 Hacker News 獲 724 分。",
  "dive_html": "涵蓋到最新的 M6，解決了過去 Linux 支援總落後新機一兩代的問題，對想在 Mac 上做原生 Linux 開發或測試 GPU 的人很有吸引力。但這仍是測試版，電池續航與睡眠等細節官網只標示部分支援；工作機安裝前應先備份，並確認所選發行版在自己機型上的狀態。",
+ "image": {
+  "url": "https://images.macrumors.com/t/eUtUULFLe-rs76M241emfNWEyQ4=/2500x/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg",
+  "source_url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/",
+  "name": "MacRumors"
+ },
  "fields": [],
  "sources": [
   {

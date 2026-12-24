@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0450",
  "title": "CISA 將 6 個漏洞列入已遭利用清單，含 IIS 的 NemesIIS、Cisco 郵件閘道與 F5 BIG-IP APM",
  "line": "清單同時涵蓋 WhatsApp、Linux 核心與 F5 AI Guardrails，聯邦機關須在 12 月 12 日或 23 日前修補",
@@ -52,6 +52,7 @@
  },
  "summary_html": "美國 CISA 12 月 9 日表示，已掌握 6 個漏洞遭積極利用的證據，將其列入已知遭利用漏洞（KEV）目錄。清單包括 WhatsApp 的 CVE-2026-23871、Linux 核心的 CVE-2026-52910、Cisco Secure Email Gateway 的 CVE-2026-131530、Microsoft .NET Framework 的 CVE-2026-142748、F5 AI Guardrails 與 Red Team 的 CVE-2026-144435，以及 F5 BIG-IP APM 的 CVE-2026-145717。其中最受關注的是 IIS 與 ASP.NET 環境的 CVE-2026-142748，發現者 Searchlight Cyber 將它命名為 NemesIIS，警告 Windows Server 2012 以上版本都受影響，攻擊者只需單一 HTTP 請求即可利用，難度不高。CISA 依 BOD 26-04 要求聯邦機關優先修補公開暴露、利用後可取得資產完全控制權的 KEV 漏洞，並要求檢查修補前是否已被入侵；該指令只適用聯邦文職機關，但 CISA 鼓勵所有組織比照辦理。",
  "dive_html": "這份清單涵蓋的 Windows IIS、郵件閘道、F5 與 Linux 核心都是常見的對外基礎設施，台灣團隊若有使用，應以清單上的 CVE 逐項比對資產。NemesIIS 的單一請求利用門檻最低，應先處理；Cisco 郵件閘道在無緩解措施下只能升級。KEV 列入代表已有實際攻擊，優先順序應高於一般高風險漏洞。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

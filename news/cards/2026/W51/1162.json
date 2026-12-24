@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1162",
  "title": "Konami 線上商店 Konami Style 遭入侵，最多 224 萬筆會員資料外洩，涵蓋 2003 年起紀錄",
  "line": "另有最多 600 萬筆出貨紀錄，信用卡與密碼未外洩，已通報日本個資委員會",
@@ -46,6 +46,11 @@
  },
  "summary_html": "BleepingComputer 報導，日本遊戲大廠 Konami 公告，駭客入侵了儲存官方線上商店 Konami Style 帳號資料的系統，最多影響 224 萬筆會員註冊紀錄與 600 萬筆出貨交易紀錄。可能外洩的資料涵蓋 2003 年 7 月 24 日至 2026 年 12 月 16 日，包括姓名、出生日期、電話、地址、電子郵件、購買紀錄（商品編號、金額、日期）與登入 ID，不含密碼；600 萬筆出貨紀錄僅含姓名、電話與地址。公司確認沒有信用卡資料外洩，但已售出的部分遊戲與下載內容序號可能被取得。Konami 發現未授權存取後封鎖攻擊者、暫停受影響服務並進行緊急維護，也已向日本個人情報保護委員會通報，並將以電子郵件逐一通知受影響客戶，建議留意冒充公司或其服務的訊息。",
  "dive_html": "以個資型態看，外洩的是姓名、地址與購買紀錄，足以支撐精準的網路釣魚與詐騙，已售出遊戲序號被取得則可能被轉售。Konami Style 只配送日本國內，對台灣使用者直接影響有限；對遊戲業者的參考點是官方商店與會員資料庫保存多年舊紀錄，擴大了單次入侵的外洩範圍。入侵手法與時間點原文沒有交代。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

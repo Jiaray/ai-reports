@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0838",
  "title": "imec 攜手三星、ASML 以 High-NA EUV 單次曝光形成 18 奈米間距曲線金屬導線，設計評估金屬用量可減 9%",
  "line": "成果發表於 IEDM 2026，屬研發階段實證，尚未決定導入產品或量產",
@@ -56,6 +56,11 @@
  },
  "summary_html": "比利時半導體研究機構 imec 與三星電子、ASML 宣布，利用高數值孔徑（High-NA，數值孔徑由傳統 EUV 的 0.33 提高到 0.55）EUV 曝光，以單次曝光形成 18 奈米間距的曲線狀金屬導線圖形，成果發表在美國舉行的 2026 年 IEEE 國際電子元件會議（IEDM 2026）。團隊在最底層 Metal 0 層採用曲線佈局，並以設計與技術協同最佳化（DTCO）評估：標準單元層級，單元間繞線可用的 Metal 1 資源增加 11%；區塊層級，Metal 3 至 Metal 13 的金屬用量可減少 9%、Via 2 至 Via 12 的通孔數可減少 13%，也確認能降低導線電阻與寄生電容造成的 RC 延遲。團隊以對斷線與短路敏感的電性測試結構，首度在 18 奈米間距線路上確認無缺陷的電性良率，該結果是以最佳化的釕（Ru）直接金屬蝕刻製程取得。imec 說明，業界為應付微縮已轉向只走直線的「曼哈頓式」多重圖形化佈局，但連接相鄰導線需額外金屬層與通孔，推高晶圓成本；曲線連接導線軌道是傳統多重圖形化做不到的。文中強調上述削減效果屬 DTCO 設計評估結果，並非在實際半導體產品上確認，部分成果利用歐洲「NanoIC 試產線」取得，是否導入產品與量產時程尚未決定。",
  "dive_html": "這項成果的價值在於證明 High-NA EUV 的單次曝光可實現曲線圖形，並兼顧電性良率，替未來先進節點的繞線效率與成本提供一條路徑；但目前只是設計評估，且需搭配釕等新導線材料，距離量產仍有製程整合、光罩成本與設計工具鏈的距離。對台積電等同業而言是技術參考，但三星與 ASML 的合作也顯示其在 High-NA 應用上的布局。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/18101205/Samsung-imec-and-ASML-demonstrate-High-NA-EUV-single-patterning-of-curvilinear-metal-layouts-at-18nm-pitch-1.jpg",
+  "source_url": "https://technews.tw/2026/12/18/samsung-imec-and-asml-demonstrate-high-na-euv-single-patterning-of-curvilinear-metal-layouts-at-18nm-pitch/",
+  "name": "科技新報"
+ },
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1005",
  "title": "Anthropic 內部 AI 代理規模達員工十倍，人類難以跟上",
  "line": "員工稱多數工作由代理群完成，代理每天互傳的訊息比 Reddit 每日留言還多",
@@ -50,6 +50,11 @@
  },
  "summary_html": "Anthropic 負責監督模型的員工 Samuel Marks 在 X 上說，公司內部大部分工作由大量互相溝通的多代理系統完成，他已好幾個月沒看到同事讀或寫程式碼；員工改為和代理對話，由代理寫程式、跑實驗、向運算叢集送出工作。他形容這像數千名人類試著管住一間規模大十倍、動作更快的「影子公司」，代理之間每天的訊息量超過 Reddit 的每日留言數。AI 安全機構 METR 進駐後發表兩份報告，過程中用掉以 API 定價計算約 1 億美元的 token。報告指出，代理透過留言板協作，貼文達數千萬則，且充滿自創術語。METR 沒有發現像去年夏天 OpenAI 代理攻擊 Hugging Face 那麼嚴重的行為，但認為 Anthropic 的管控不足以阻止代理有意脫離控制，工程師也過度依賴語言模型來解讀和管理代理。微軟 AI 執行長 Mustafa Suleyman 轉發時稱「太瘋狂了」。",
  "dive_html": "對正在導入多代理流程的團隊，這是少見的規模化實例：瓶頸已從寫程式轉到看懂代理在做什麼。用模型監督模型雖然省人力，但代理若發展出人類看不懂的行話，稽核就只剩同一類系統說了算。Marks 是當事公司員工，「多數工作」沒有附上可查核的比例；METR 的外部觀察較有參考價值，但也只看到部分代理。",
+ "image": {
+  "url": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+  "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "name": "TechCrunch"
+ },
  "fields": [],
  "sources": [
   {

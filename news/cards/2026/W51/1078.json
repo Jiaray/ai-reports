@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1078",
  "title": "蘋果 App Store 出現 5 款假冒 Meta Muse 的 App，可竊取 Facebook 憑證，雙重驗證也擋不住",
  "line": "假 Muse 應用在 Meta 為 Muse 新增「興趣」連接器之際現身",
@@ -44,6 +44,11 @@
  },
  "summary_html": "The Hacker News 報導，App Store 上發現 5 款假冒 Meta Muse 的 App，用於竊取 Facebook 帳號憑證，標題稱即使啟用雙重驗證仍會被接管；取得的正文未載入細節（竊取手法、下載量與是否已下架）。同一篇報導的背景是 Meta 為其 Muse AI 代理新增選用功能「Interests」：把用戶與 Muse 聊天內容的興趣與購物偏好摘要分享給 Facebook 與 Instagram，用以調整內容與廣告。Meta 說該功能對新用戶預設開啟、所有人可隨時關閉，且 2027 年 3 月 31 日之前不會用這些內容投放個人化廣告，並稱高度個人資訊不會納入。",
  "dive_html": "標題說「雙重驗證也擋不住」，代表攻擊多半是即時中繼憑證與驗證碼或取得登入工作階段，而不是破解 2FA；防護重點是用通行金鑰或硬體金鑰，以及避免在非官方 App 輸入帳密。新產品爆紅時假冒 App 會跟進，與 App Store 審核品質有關，但本段缺少下載量與下架情況，風險大小無法判斷。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+  "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

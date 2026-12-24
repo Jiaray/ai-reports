@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0258",
  "title": "卡路里追蹤 App Yazio 外洩 2,650 萬用戶個資，含生日、體重與飲食目標",
  "line": "內部資料分析環境 11 月 15 日遭入侵，密碼與完整卡號未外洩",
@@ -47,6 +47,11 @@
  },
  "summary_html": "BleepingComputer 報導，德國健康與健身軟體公司 Yazio GmbH 的同名營養追蹤 App 內部資料分析環境遭入侵，影響超過 2,600 萬名用戶。公司 12 月 2 日首度揭露，稱入侵發生在 11 月 15 日、三天後發現；上週向加州與德州受影響用戶寄出的通知樣本顯示，至少 2,650 萬名用戶的資料可能外洩，包括全名、電子郵件、生日、體重、身高、飲食目標、訂閱與發票資訊、城市與郵遞區號，以及 Polar 等連結服務的相關資料。Yazio 表示密碼、完整信用卡號與銀行帳號未外洩，資料也沒有被竄改或刪除；公司已封鎖未授權存取、更換憑證與金鑰、撤銷 Polar 整合權杖、通報資料保護機關，並委請外部資安專家協助。Yazio 稱尚未發現資料被公開或濫用，但提醒用戶留意引用真實交易或發票資訊的詐騙訊息。Yazio 在 150 多個國家提供服務，光 Google Play 下載量就逾 5,000 萬次。",
  "dive_html": "健康數據加上真實發票資訊，讓詐騙者能寫出極具說服力的釣魚信，這比外洩本身更值得用戶警惕。外洩發生在「內部資料分析環境」，顯示正式環境以外的分析或備份系統常是防護較弱的一環，開發團隊應檢查複製到分析平台的資料是否做了去識別化與存取控管。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/YAZIO.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

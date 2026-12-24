@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0451",
  "title": "Cisco Secure Email Gateway 嚴重漏洞 CVE-2026-131530：未經驗證即可以 root 權限執行指令，已列入 CISA 已遭利用清單",
  "line": "惡意郵件標頭可觸發 Anti-Spam 引擎程式碼注入，Cisco 稱無緩解措施、須升級",
@@ -48,6 +48,7 @@
  },
  "summary_html": "Cisco 12 月 9 日發布安全公告（cisco-sa-esa-code-inj-8zUTerfW），指 Cisco AsyncOS 的 Secure Email Gateway 其 Anti-Spam 引擎存在程式碼注入漏洞，未經驗證的遠端攻擊者可藉由夾帶在特定 SMTP 標頭的惡意程式碼，以 root 權限在底層作業系統執行指令；原因是郵件標頭解析的防護不足。公告指出這個弱點單獨評分偏中度，但由一串各自最多為中度的弱點組合，可讓攻擊者提權至 root，因此 Cisco 把影響評級定為 Critical。同日，CISA 把 CVE-2026-131530 列入 KEV，表示已有遭利用證據；Hacker News 上相關討論標題也稱「正遭利用」。",
  "dive_html": "攻擊面是「經過閘道的一封惡意郵件」，不需要登入或使用者互動，位於郵件入口的設備又常被視為可信，因此一旦被控，風險會擴及內網郵件流量。CVSS 6.5 容易讓以分數排序的修補流程低估它，應依 Cisco 的 Critical 評級與 KEV 狀態處理；不能靠暫時緩解，只能升級。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

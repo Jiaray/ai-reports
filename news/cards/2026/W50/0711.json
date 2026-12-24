@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W50-0711",
  "title": "Google 與 Mandiant：中國關聯組織 Plume Castle 在修補前兩個月就利用 SharePoint 零時差，並植入可撐過韌體升級的 NetScaler 開機程式",
  "line": "Plume Castle 以 SharePoint 零時差與 Citrix NetScaler 邊界設備為跳板，進行數月的間諜活動",
@@ -54,6 +54,7 @@
  },
  "summary_html": "Google 威脅情報小組（GTIG）與 Mandiant 新發現，疑似與中國有關的間諜組織 Plume Castle（前稱 UNC6851）在微軟修補前兩個月，就把 Microsoft SharePoint Server 漏洞當零時差利用，並歸因其多起長達數月的入侵，目標是北美與歐洲的電信、航太等機構；活動與微軟追蹤的 Storm-2562 有重疊。微軟的威脅情報與事故應變團隊指出，這個組織相當「持久」，一旦取得存取，光靠修補或重新開機無法將其驅逐，竊取智慧財產等行為顯示動機是情報蒐集。報導列出其手法：利用外部 SharePoint 伺服器的 CVE-2026-56164（CVSS 5.3），以及入侵連到後端 Citrix StoreFront IIS 伺服器的 NetScaler 邊界閘道，再進入內部 Windows 網域；並使用新型惡意程式 FLASHHILL，這是針對 NetScaler 設備的 C 語言開機程式，會攔截 FreeBSD 核心開機流程，在記憶體中修改設定，部署 root shell 與 PHP webshell，並載入另一個酬載 SMOKEHILL，且能撐過韌體升級。",
  "dive_html": "這個案例的重點在於「修補不等於清除」：CVSS 僅 5.3 的漏洞可被當成進入點，再搭配邊界設備的韌體層持久化，使傳統「打補丁、重開機」的流程不足以保證乾淨。使用對外 SharePoint 或 Citrix NetScaler 的團隊，應把這兩類設備的完整性檢查（韌體映像、設定比對）與歷史日誌回溯，列入本次更新後的工作，而不只看版本。細節以 GTIG 與微軟報告為準，素材未揭露受害組織名單與具體版本。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

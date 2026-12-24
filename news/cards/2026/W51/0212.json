@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0212",
  "title": "openai/openai-cookbook：以 Jupyter Notebook 示範 OpenAI API 常見任務的範例與指南",
  "line": "官方範例庫，多數以 Python 撰寫，MIT 授權，網站為 cookbook.openai.com",
@@ -43,6 +43,7 @@
  },
  "summary_html": "openai-cookbook 是 OpenAI 維護的 GitHub 範例庫，收錄使用 OpenAI API 完成常見任務的範例程式與指南，內容以 Jupyter Notebook 為主，網站版在 cookbook.openai.com。README 說明，執行範例需要 OpenAI 帳號與 API 金鑰，並把金鑰設為環境變數 `OPENAI_API_KEY`，或在多數 IDE（如 Visual Studio Code）的專案根目錄建立 `.env` 檔，由 Notebook 讀取；多數範例以 Python 撰寫，但概念可套用到任何語言。專案以 MIT 授權釋出，並列出其他實用工具、指南與課程的相關資源連結。今日在 GitHub Trending 新增 61 顆星。",
  "dive_html": "這類官方範例庫的價值在於提供可直接修改執行的參考實作，並隨 API 功能更新；但 README 本身只交代使用方式，沒有列出涵蓋的主題清單，實際內容需看 repo 與網站。",
+ "image": null,
  "fields": [],
  "sources": [
   {

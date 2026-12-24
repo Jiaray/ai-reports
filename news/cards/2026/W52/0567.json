@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0567",
  "title": "澳洲經銷商 Dicker Data 遭駭，攻擊者繞過 MFA 進入客戶微軟租戶",
  "line": "駭客用竊得的憑證與臨時存取密碼，鎖定 53 家夥伴管理的 62 個租戶",
@@ -48,6 +48,11 @@
  },
  "summary_html": "澳洲最大科技經銷商之一 Dicker Data 證實，駭客入侵其微軟雲端解決方案供應商（CSP）管理環境，並進入數個客戶租戶。入侵發生在 12 月 19 日至 20 日，目標是 53 家夥伴管理的 62 個租戶。公司說，攻擊者用竊得的憑證登入，並利用微軟的「臨時存取密碼」（TAP）繞過多因素驗證，接著以委派管理權限建立帳號、指派管理員權限並重設使用者密碼。TAP 是由 Entra ID 授權管理員核發、有時限的登入碼。Dicker Data 尚未發現資料遭竊或遺失的證據。",
  "dive_html": "企業自己的防護再完整，經銷商若握有委派管理權限，就等於多一把鑰匙。使用 Microsoft 365 的團隊應查看合作夥伴關係裡還有誰擁有管理權，移除不用的委派，並對新建管理員、密碼重設與 TAP 核發設告警。MFA 在這起事件沒有失靈，而是被合法功能繞開。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1011",
  "title": "Claude 5.6 不再保證輸出合法 JSON，失敗仍照樣計費",
  "line": "晚於 5.5 的模型可能不符指定格式，API 仍回報成功，需自行檢查",
@@ -46,6 +46,11 @@
  },
  "summary_html": "Notebookcheck 報導，Anthropic 悄悄更新「結構化輸出」文件，提醒 Claude 5.5 之後的模型，輸出可能不符合開發者指定的格式。Claude 5.5、Fable 5.2 與 Mythos Preview 不受影響，既有請求也不會自動轉到新模型。Claude 5.6 沒照格式輸出時，直接呼叫的 API 仍回報成功，只在回覆裡放 `schema_enforcement_failed` 標記；應用程式可能收到空白、寫到一半的 JSON，或缺少工具呼叫。官方 SDK 不會自動重試，也不會明確提示。各平台行為也不同：Amazon Bedrock 會直接拒絕，透過 OpenAI 相容介面的則會被誤報為達到長度上限。失敗的回覆照樣收費，批次工作裡標示「成功」的也一樣；Anthropic 建議把 `max_tokens` 加倍，避免輸出被截斷。這則消息在 Hacker News 獲 566 分。",
  "dive_html": "要升級到 5.6 的團隊應先補三件事：檢查失敗標記、用自己的驗證器驗格式、設定重試上限以免費用失控。只看 HTTP 狀態碼的流程最危險，因為錯誤會變成空資料往下游傳。若系統高度依賴固定格式，先留在 5.5 較穩。報導沒有交代失敗率，這是評估影響最關鍵的缺口。",
+ "image": {
+  "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+  "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "name": "notebookcheck.net"
+ },
  "fields": [],
  "sources": [
   {

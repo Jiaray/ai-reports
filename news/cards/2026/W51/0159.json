@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0159",
  "title": "官方 Zotero MCP 伺服器 0.18.1 版遭入侵植入惡意下載器，影響 Windows 與 macOS",
  "line": "攻擊者用維護者被盜的憑證透過 GitHub 發行基礎設施推出惡意版本，PyPI 已隔離",
@@ -46,6 +46,7 @@
  },
  "summary_html": "威脅行為者入侵了用來連接 AI 助理與 Zotero 的 Python 套件 zotero-mcp-server（PyPI 每週下載逾 1 萬次、GitHub 逾 6,400 顆星），12 月 10 日利用專案合法的 GitHub 發行基礎設施推出含隱藏下載器的 0.18.1 版，目標是 Windows 與 macOS。攻擊者使用維護者被盜的憑證在其不知情下推出該版本。StepSecurity 說，專案發行流程也嘗試發布 0.18.2，但 PyPI 以權杖無權限（403）拒絕，所以 0.18.2 不在 PyPI 上。目前惡意版本已在 PyPI 被隔離，PyPI 與官方 MCP Registry 上最新的安全版為 0.18.0。Socket 研究員說，單純安裝不會執行下載器，要在 MCP 用戶端執行 zotero-mcp 的合法子命令（例如 serve 或 version）時才會觸發，之後下載器取得並啟動原生惡意程式。",
  "dive_html": "MCP 伺服器通常由 AI 工具自動啟動，使用者不會手動「執行」它，這讓「要執行子命令才觸發」的條件在實務上很容易被滿足。若團隊的 AI 助理設定裡有未固定版本的 MCP 套件，應盤點並鎖定到已知安全版；維護者憑證被盜表示發行流程本身的權杖與雙重驗證也要檢查。",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

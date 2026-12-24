@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1047",
  "title": "開源相簿 Immich 釋出 v4.0：新增通行金鑰、Apprise 通知與 FUTO 備份公開測試，含多項破壞性變更",
  "line": "資料庫可更簡單遷移到新版 PostgreSQL，團隊並宣布假期放緩開發",
@@ -45,6 +45,7 @@
  },
  "summary_html": "開源相簿與影片管理專案 Immich 在 12 月 17 日釋出 v4.0.0，官方稱是年底最後一次大版本。亮點包括：通行金鑰（passkeys）、Apprise 通知、FUTO Backups（進入公開測試，內建於 v4.0.0）與 HDR 預覽等。發行說明列有數項破壞性變更，需照遷移指南處理；其中提供了遷移到較新 PostgreSQL 的簡易路徑，官方建議升級到 pg19，使用預設 docker-compose 安裝者只要把資料庫映像由 `postgres:14-vectorchord0.4.3-pgvectors0.2.0` 換成 `postgres:19-vectorchord1.5.0-upgrade`；同時建議在 immich-server 容器掛載 `/cache`。團隊說假期期間會放慢開發、明年再以更多力氣回歸。完整的破壞性變更清單與其他新功能，原文可見片段未列出。此版本在 Hacker News 獲 214 分。",
  "dive_html": "對自架使用者，真正要規劃的是資料庫升級與破壞性變更：預設安裝只換映像看似簡單，但 Postgres 大版本遷移仍應先備份並讀遷移指南；FUTO Backups 為公開測試，不宜取代既有備份。",
+ "image": null,
  "fields": [],
  "sources": [
   {

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0142",
  "title": "Delta3R：以固定大小遞迴記憶做串流 3D 重建，記憶體峰值降約 40%",
  "line": "Delta3R 用逐幀 delta 注意力更新遞迴狀態，在 SpatialBench Dense 上勝過串流與最佳化方法",
@@ -39,6 +39,11 @@
  },
  "summary_html": "串流 3D 重建要從影片串流即時還原相機位姿與場景幾何，難處在有限記憶體與逐幀運算下，同時保留長短距離的幾何證據並限制長序列的誤差累積。論文提出 Delta3R，核心是逐幀 delta 注意力（Frame-wise Delta Attention，FDA）：用進來那一幀的所有 token 一起更新固定大小的遞迴狀態，並依內容調整寫入強度，讓單幀內可以雙向互動、跨幀仍維持因果性。搭配專用的分塊更新實作，模組層級的峰值記憶體比逐 token 的 KDA 低約 40%；錨定的滑動視窗注意力補上局部對應，中間相機監督與殘差相對位姿精修則輔助幾何特徵與軌跡估計。在涵蓋 16 個資料集、119 個場景的擴充 SpatialBench Dense 上，Direct Mode 在 AUC@30、深度精度與點雲 F-Score 分別比各自最強的對手高 2.6、9.7 與 4.6 個百分點。",
  "dive_html": "新意在把線性注意力裡的 delta 規則改成「整幀一起寫入」，同時保有幀內雙向互動與跨幀因果，對需要在固定記憶體下長時間運行的機器人導航、AR 與即時建圖場景有直接意義。記憶體省約 40% 是模組層級的數字，端到端部署的收益摘要沒有說明；評測是作者自行擴充的基準，效果能否在更長影片與動態場景維持，仍待獨立驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31363/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.31363",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

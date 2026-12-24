@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0184",
  "title": "論文：讓 AI 代理直接改權重的「權重空間編程」取代不了 GRPO，效益多半只是修好輸出格式",
  "line": "答案本來就解析得到的題目，WSP 在 20 組設定中只改善 1 組，GRPO 改善 12 組",
@@ -37,6 +37,11 @@
  },
  "summary_html": "〈Can Weight-Space Programming Replace GRPO for LLM Post-Training?〉檢驗近來快速竄紅的權重空間編程（WSP）：讓前沿 LLM 代理不靠梯度、直接編輯模型權重，是否能取代強化學習做後訓練。作者在相同協定下比較 WSP 與 GRPO，涵蓋多個語言模型與四個推理基準，並提出「格式—內容拆分」（FCS），把「找回原本解析不出的正確答案」和真正的內容改善分開計算。結果顯示 WSP 的作用是修復格式與終止行為，而不是 GRPO 的替代品：它的增益來自基礎模型答案解析失敗或被截斷的題目；在答案原本就能解析的題目上，WSP 在 20 組設定中只改善 1 組，GRPO 改善 12 組。消融實驗指出 WSP 的增益主要來自重新縮放一兩個 token 的嵌入，通常是回合結束 token 或標記答案的標籤 token，也就是控制模型何時停止、如何標示答案的部分。與此一致，不需訓練、不改權重的約束解碼就能拿到和 WSP 相同的增益，而 WSP 的編輯跨任務遷移效果很差。",
  "dive_html": "這篇的價值在評測方法：FCS 把「格式分」從「能力分」剝離，揭露一個熱門技術的進步大半是評分器解析問題。對做後訓練與評測的團隊，啟示是任何宣稱大幅提升推理分數的新方法，都該先用約束解碼當基線排除格式因素。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25872/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.25872",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {

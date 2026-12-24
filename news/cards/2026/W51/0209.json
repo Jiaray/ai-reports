@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0209",
  "title": "Cocos 論壇：Creator 3.8.8 在 iPad iOS 26 點數字輸入框會出問題；3.8.7／3.8.8 另有 Label 陰影、文字不清晰回報",
  "line": "有開發者貼出修改 EditBox-ios.mm 的暫時解法，Label 陰影問題則可改溢出模式緩解",
@@ -45,6 +45,7 @@
  },
  "summary_html": "Cocos 中文社區近日有數則針對 Creator 3.8.x 的回報。其一，發文者 597785841 指出 3.8.8 在目標平台 iOS、iPad 搭載 iOS 26 時，點擊純數字文本框必定重現問題；其暫時解法是修改引擎內 `native/cocos/ui/edit-box/EditBox-ios.mm` 第 146、147 行，在 number 類型輸入框維持 `UIKeyboardTypeDecimalPad`，並在 iOS 26 且為 iPad 時把 `allowsNumberPadPopover` 設為 NO（以編譯期 `__IPHONE_OS_VERSION_MAX_ALLOWED &gt;= 260100` 與 `@available(iOS 26.0, *)` 保護）。該帖 0 回覆，官方未回應。其二，377963984 回報 3.8.8 的 Label 陰影問題：調偏移會把字壓扁、拉高行高也不對；回覆中 775739317 稱把字體的溢出模式（overflow）改掉即可，並說這個功能「很少人用」，525649253 則稱行高有變。另有一帖回報 Creator 3.8.7 的 Label 字體不清晰，無內文與回覆可供參考。",
  "dive_html": "這些都是社群使用者回報而非官方確認；iPad 數字輸入框問題限於 3.8.8 在 iOS 26 的 iPad 上，用到原生 EditBox 的專案升級或打包 iPad 版時需實機驗證，修改引擎原始碼的暫時解法須在每次升級引擎時重做。Label 陰影的緩解只有一則回覆驗證，建議自行在目標版本測試。",
+ "image": null,
  "fields": [],
  "sources": [
   {

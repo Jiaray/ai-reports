@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1114",
  "title": "Salesforce 首款決策模型 Koa Decisions 在 Artificial Analysis 決策指數拿下第一，得分 81",
  "line": "Koa Decisions 預覽版指數勝過並列第二的 GLiDE v1.3 與 Gemini Decision 2，但速度落後 Gemini",
@@ -48,6 +48,11 @@
  },
  "summary_html": "Artificial Analysis 12 月 17 日表示，Salesforce Agentforce 釋出首款決策模型 Koa Decisions（預覽版），在其決策指數 v2.1 得 81 分居第一，領先並列第二的 GLiDE v1.3 與 Gemini Decision 2。在自家私有基準 AA-Paperclip 得 87 分居第一，在 EvalSafe-O*NET-AA 得 94 分；HLE-MultiChoice 得 51 分，與 Bison 31B 並列第一；AA-Omniscience-Decision 得 69 分，落後 Gemini Decision 2 的 79 分。決策指數每項任務耗時 251 毫秒，是 GLiDE v1.3（351 毫秒）的 0.7 倍、Gemini Decision 2（123 毫秒）的 2 倍；在研究論文子集上，中位數耗時 12.7 秒，GLiDE v1.3 為 3.3 秒、Gemini Decision 2 為 0.5 秒。模型為專有、上下文 128k token，支援文字、圖片與音訊輸入，透過 Salesforce Agentforce Labs API 預覽，限速免費使用。",
  "dive_html": "這是企業軟體廠首次以自家決策模型登上榜首，顯示 Salesforce 想把 Agentforce 的決策層自行掌握，而非只轉接外部模型。不過第一名靠的是準確度，延遲與論文類任務的速度明顯輸給 Gemini Decision 2，需要即時回應的場景未必佔優。榜單由評測方自家基準組成，且為預覽版，實際企業流程的表現仍待客戶驗證。",
+ "image": {
+  "url": "https://cdn.sanity.io/images/6vfeftx9/articles/ec2188ec5570fb9e33119db904740ffc86c07b44-1200x1200.png?w=1200&auto=format",
+  "source_url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+  "name": "artificialanalysis.ai"
+ },
  "fields": [],
  "sources": [
   {

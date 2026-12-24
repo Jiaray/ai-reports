@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W49-0959",
  "title": "CISA 將 Ping Identity PingIDM 兩個漏洞與 Azure API Management 授權漏洞列入已知遭利用目錄",
  "line": "三個漏洞皆有實際遭利用證據，CISA 呼籲所有組織依風險優先修補",
@@ -51,6 +51,7 @@
  },
  "summary_html": "CISA 12 月 4 日依實際遭利用的證據，把三個漏洞加入已知遭利用漏洞（KEV）目錄：CVE-2026-80325（Ping Identity PingIDM 關鍵資源權限指派不當）、CVE-2026-80326（PingIDM 權限保留不當）與 CVE-2026-139934（Microsoft Azure API Management 授權不當）。CISA 說這類漏洞是惡意行為者常用的攻擊途徑，對聯邦企業構成重大風險，並指出聯邦文職行政部門機構須依 BOD 26-04 優先快速修補列於 KEV 且暴露在公網、利用後可取得資產完全控制權的 CVE；該指令僅適用聯邦機構，但 CISA 鼓勵所有組織採行風險導向的漏洞管理。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

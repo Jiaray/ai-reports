@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0595",
  "title": "shanraisshan/claude-code-best-practice：從 vibe coding 走向 agentic engineering 的 Claude Code 實務整理",
  "line": "以對照表整理 Claude Code 的子代理、指令、技能、Hooks、MCP 等功能與設定位置",
@@ -45,6 +45,7 @@
  },
  "summary_html": "這個 GitHub 專案（HTML）自我介紹為「從 vibe coding 到 agentic engineering——熟能生巧」，以 README 對照表整理 Claude Code 的功能與設定位置，並引用 Boris Cherny 的貼文。「概念」一欄涵蓋子代理（.claude/agents/&lt;name&gt;.md）、指令（.claude/commands）、技能（.claude/skills/&lt;name&gt;/SKILL.md）、工作流程、Hooks（.claude/hooks/）、MCP 伺服器（.claude/settings.json、.mcp.json）、外掛與市集、設定（權限、模型、輸出樣式、沙盒、快捷鍵、Auto Mode）、記憶（CLAUDE.md、.claude/rules/、自動記憶）、檢查點、工作階段、脈絡視窗與 CLI 啟動旗標。「熱門」一欄列出 Ultrareview、背景任務、Devcontainers、Channels、No Flicker 模式、Fast Mode、Advisor、Code Mode、電腦操控、Agent SDK、Chrome 擴充、Claude Code Web、Routines、Slack、Code Review 與 GitHub Actions、遠端控制、Deep Links、動態工作流程、代理團隊、排程任務、/goal 語音輸入與 Git Worktrees 等，並以 Command → Agent → Skill 的 orchestration-workflow 示範實作。今日上榜新增 753 顆星。",
  "dive_html": "創新在整理而非新工具：把分散的官方文件與功能依「設定位置」索引，對剛上手 Claude Code 的團隊有速查價值。限制是 README 以功能清單為主、沒有量化比較，且功能隨版本快速變動，需對照官方文件確認哪些仍適用。",
+ "image": null,
  "fields": [],
  "sources": [
   {

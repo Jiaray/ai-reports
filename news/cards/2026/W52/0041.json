@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0041",
  "title": "google-research/harness2：以遞迴方式最佳化代理執行框架（Harness²），不改模型權重",
  "line": "Google Research 開源的框架，用任務層與框架層兩級遞迴改進代理 harness",
@@ -47,6 +47,11 @@
  },
  "summary_html": "Harness² 把「harness」（模型外圍讓它能當代理的系統：提示、工具、記憶、技能、編排等）視為可最佳化的對象，提出在固定模型權重下做兩層遞迴：任務層以「提案—探測—組合」流程，比較同一任務下不同修改的行為差異來產生改良版 harness，不需標準答案回饋；框架層則把被採納的 harness 與有證據支持的經驗累積成持續改進 harness，用於日後任務。倉庫列出八個可編輯元件：系統提示、護欄、記憶、工具指引、子代理、技能、腳本與外掛。README 稱在三個專業基準與四種模型—harness 組合上，單步 Harness² 讓 GLM-5 與 Gemini 3.5 Flash 超過基準 harness，WorkBuddy-Bench 最多提升 11.5 分、JobBench 4.5 分、LAB 部分通過率 11.8 個百分點；提高遞迴預算可再進步。支援平行與序列遞迴、OpenCode 與 Codex 執行器，需 Linux、Python 3.12 與 uv，附不需憑證的本機示範。",
  "dive_html": "值得看的是它把代理改進從「換模型」轉為「改 harness」，且不依賴標準答案，對資源有限的團隊有借鏡價值；數字全來自作者自選的三個基準，尚無外部重現。使用上要自行承擔模型 API 成本，Linux 與 Docker 等前置需求也提高了試用門檻。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/13bffc6daa9d700e823ec047486f563a212f351925f2a330b53ace5fb7fc0210/google-research/harness2",
+  "source_url": "https://github.com/google-research/harness2",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

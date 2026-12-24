@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1077",
  "title": "Google Project Zero 示範：Linux 核心 CVE-2026-98432（CVSS 9.8）不開 MPTCP、單一普通 TCP 連線也能觸發",
  "line": "核心 TCP 連線建立程式碼的 use-after-free，關掉 MPTCP 並不能完全防護",
@@ -45,6 +45,11 @@
  },
  "summary_html": "Google Project Zero 研究員 Jann Horn 12 月 18 日公布實驗室測試：Linux 核心 TCP 程式碼中的嚴重漏洞 CVE-2026-98432，可在單一普通 TCP 連線上被觸發，因此伺服器不能只因關閉 Multipath TCP（MPTCP）就視為安全。該漏洞是建立新 IPv4 TCP 連線時的競爭條件：核心把連線請求的 IP 選項交給新 socket 時沒有複製，不當時機的重傳可讓一個處理器核心在另一核心釋放後仍讀取這些選項（use-after-free）。漏洞自核心 4.4 版起存在，凡接受外部 IPv4 TCP 連線的未修補系統都有此程式碼，核心團隊評為 CVSS 9.8。Horn 的測試在拉寬時間窗的修改版核心上進行，報告並未主張此技術已可用於實際攻擊。先前公開討論的主要路徑是 MPTCP：Anthropic 10 月 27 日稱其模型寫出的攻擊程式曾在有 MPTCP 監聽的伺服器上，以 root 身分免登入執行指令；Go 安全團隊 10 月已說底層錯誤不限於 MPTCP；Red Hat 在 12 月 5 日更新的公告中稱關閉 MPTCP 不是完整防禦。核心修補自 10 月起可取得。",
  "dive_html": "作業系統核心、遠端可達、無需認證，且修補已出超過兩個月，優先序應提前：不要用「我們沒開 MPTCP」當作暫緩理由。Horn 這次的測試條件較寬鬆，實戰可利用性仍未證實，但公開的 AI 輔助利用先例降低了後續研究者的門檻。雲端主機、容器宿主與面向網際網路的 Linux 伺服器先盤點核心版本與發行版更新狀態。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+  "source_url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

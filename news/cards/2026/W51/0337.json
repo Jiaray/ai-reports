@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0337",
  "title": "openai/plugins：OpenAI 的 Codex 外掛範例集",
  "line": "每個外掛放在 plugins/<name>/，需有 .codex-plugin/plugin.json 資訊清單",
@@ -47,6 +47,7 @@
  },
  "summary_html": "openai/plugins 是 OpenAI 公開的 Codex 外掛範例集合，GitHub Trending 日榜上一日新增約 62 顆星，語言為 JavaScript。每個外掛位於 plugins/&lt;name&gt;/，需有 .codex-plugin/plugin.json 資訊清單，並可附上 skills/、.app.json、.mcp.json、外掛層級的 agents/、commands/、hooks.json、assets/ 等周邊檔案。預設 marketplace 在 .agents/plugins/marketplace.json，指向標準的 plugins/ 目錄；使用 API 金鑰登入的使用者另有 .agents/plugins/api_marketplace.json。README 列出的進階範例包含：figma（use_figma、Code to Canvas、Code Connect、設計系統規則）、notion（規劃、研究、會議與知識整理）、build-ios-apps、build-macos-apps（SwiftUI／AppKit 流程與打包指引）、build-web-apps（部署、UI、付款與資料庫流程）、expo（Expo 與 React Native、SDK 升級、EAS 流程），以及 netlify、remotion、google-slides 等以 skill 與 MCP 為基礎的外掛組合。",
  "dive_html": "這個 repo 是 Codex 外掛格式與目錄結構的官方示範，主要價值是讓開發者知道外掛如何用 skills、MCP 與 hooks 組合。星數增長不多（日榜 62 顆），README 只列結構與範例，沒有效能或採用數據；是否成為第三方外掛的事實標準，要看之後有沒有更多官方與社群外掛加入。",
+ "image": null,
  "fields": [],
  "sources": [
   {

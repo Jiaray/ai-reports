@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0259",
  "title": "Okta、CrowdStrike：中國關聯駭客用 AI 攻擊框架 ARTEX 鎖定美國晶片商與近 300 個組織",
  "line": "CrowdStrike 研判單一操作者用約 200 句中文提示驅動代理，產生近 35.8 萬次 LLM 呼叫",
@@ -54,6 +54,11 @@
  },
  "summary_html": "BleepingComputer 報導，Okta 威脅情報追蹤到代號 O-UNC-103 的活動，使用 AI 攻擊框架 ARTEX 鎖定美國半導體商、聯邦機構與媒體，基礎設施與手法和中國駭客組織 Vapor Panda 有重疊，但 Okta 對歸因的信心不高。攻擊從 11 月初鎖定半導體業開始，之後轉向媒體與出版，最近一次活動在 12 月 11 日；多數案例的初始存取來自外洩的有效帳號憑證或 API／工作階段權杖，可能經惡意程式或供應鏈攻擊竊得。Okta 表示也見過非預期的 MFA 繞過條件、網頁應用存取控制失效等設定錯誤，但所有入侵最共同的特徵是攻擊者握有高權限帳號的憑證，且每一起提供密碼的成功入侵，政策上都沒有要求多因素驗證。Help Net Security 報導，CrowdStrike 對 Vapor Panda 的最新更新稱，該組織用 ARTEX 鎖定約 290 個組織、近 60 個國家與地區；11 月時 CrowdStrike 只確認 9 個組織有入侵後活動，這次未說明 290 個目標中有多少遭入侵。CrowdStrike 研判可能由單一操作者以約 200 句簡短中文提示發動，代理把它們變成逾 9,000 個工作階段、近 35.8 萬次 LLM 呼叫，成本低廉。",
  "dive_html": "一人加 AI 代理就能對近 300 個組織展開行動，攻擊規模與人力不再成正比。但從 Okta 的觀察看，突破口仍是老問題：外洩憑證加上沒強制多因素驗證。台灣半導體與供應鏈業者正是同類目標，優先事項是盤點高權限帳號與長效權杖、確認條件式存取沒有例外漏洞，而非急著買 AI 防禦產品。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/21/chip-fab.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",

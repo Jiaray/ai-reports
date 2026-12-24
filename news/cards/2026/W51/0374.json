@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0374",
  "title": "Hostile Harbor 釣魚套件以 18 秒建立持久存取，自動化接管 265 個組織共 2,800 個 Microsoft 365 帳號",
  "line": "Huntress 稱套件用住宅代理與合法驗證網址，繞過地點型條件式存取",
@@ -47,6 +47,7 @@
  },
  "summary_html": "託管式偵測與回應公司 Huntress 指出，名為 Hostile Harbor 的中間人（AitM）釣魚套件，已被用來自動化接管 265 個組織共逾 2,800 個 Microsoft 365 帳號，並能在 18 秒內建立持久存取。Huntress 9 月發現這波活動，另有報告顯示可追溯到 2 月；其基礎設施與 Push Security 揭露的 RedLogin 重疊，但攻擊鏈在手法上有重大進展。攻擊從來自已被入侵的商業聯絡人的郵件開始，附帶發票、電子簽署請求與文件分享通知，連結濫用 SendGrid、Google、Smartsheet、OneDrive 與微軟驗證平台等合法服務轉址，以避免觸發警示；攻擊者預先在自己的微軟租戶註冊應用程式，產生合法的微軟驗證網址，Huntress 關聯到 11 個這類應用，各自使用最長近兩週。PHP 釣魚頁面仿冒微軟登入頁，並用 Cloudflare Turnstile、IP 過濾與反分析機制篩掉研究人員與掃描器；受害者輸入憑證後，套件會透過受害者所在地區的住宅代理轉送密碼，以規避依地點判定的條件式存取。",
  "dive_html": "",
+ "image": null,
  "fields": [
   {
    "name": "影響範圍",

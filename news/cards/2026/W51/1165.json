@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-1165",
  "title": "德國遊戲雜誌 Retro Gamer 網站經客服工單系統遭入侵，攻擊者取得管理員權限並植入後門",
  "line": "營運方推測攻擊者使用 AI 工具，稱未外洩完整支付資料，建議用戶更換密碼",
@@ -49,6 +49,11 @@
  },
  "summary_html": "德國遊戲媒體 Retro Gamer 通報，攻擊者於 2026 年 12 月 18 日 22:50 透過網站客服工單系統在伺服器植入惡意程式，取得一個管理員帳號、修改其密碼並建立後門；營運方推測過程可能使用了 AI 工具。營運方 12 月 19 日約 13:45 發現入侵，重建管理員帳號、停用工單系統、刪除後門檔案並更換所有串接外部服務（如物流商）的 API 金鑰，約 14:40 認定攻擊已被擋下。由於資料在傳輸時以 AES 加密，營運方目前無法追查攻擊者經後門帶走哪些資料。發行人 Jörg Langer 表示完整支付資料只在 GoCardless、PayPal 與 WooCommerce/Wise 等支付業者手上，即使是 SEPA 轉帳也不存銀行資料，但信用卡付款會保存卡號末四碼、卡別與到期日，PayPal 付款另有帳號的電子郵件。營運方建議用戶預防性更換密碼，並提防含有真實付款資訊的釣魚郵件。",
  "dive_html": "入侵點是第三方客服工單系統，這類附屬系統常權限寬、更新慢，是網站營運常被忽略的攻擊面。對一般用戶來說，因為攻擊者握有真實的付款時間與卡末四碼等資訊，後續釣魚信可信度會偏高。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/2/1-36421360db637936/article-1280x720.ceecf783.jpg",
+  "source_url": "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/",
+  "name": "ComputerBase"
+ },
  "fields": [
   {
    "name": "影響範圍",

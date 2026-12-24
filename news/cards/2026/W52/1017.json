@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-1017",
  "title": "mlflow/mlflow：涵蓋代理、語言模型與傳統模型的 AI 工程平台",
  "line": "集追蹤、評估、提示詞管理與閘道於一體，可完全自架",
@@ -42,6 +42,11 @@
  },
  "summary_html": "MLflow 是開源的 AI 工程平台，協助團隊除錯、評估、監控與最佳化代理、語言模型應用和機器學習模型。README 稱每月下載量超過 6,000 萬次，追蹤、評估、提示詞管理與 AI 閘道都能用 Docker、Kubernetes 或任何雲端自架。追蹤功能建立在 OpenTelemetry 之上，可記錄應用與代理的完整執行過程；評估提供 50 多種內建指標與語言模型評審；提示詞可做版本控管、測試與自動最佳化；閘道則統一各家模型的介面，管理流量限制與費用。官方也提供安裝精靈，會叫用 Claude Code、Codex 或 OpenCode 替專案加上追蹤程式。",
  "dive_html": "它從模型實驗紀錄工具擴到代理觀測，賣點是一個平台顧到新舊兩種工作，適合已在用 MLflow 管模型的團隊。採用 OpenTelemetry 也讓資料較容易搬走。功能面廣的代價是部署與維護較重，若只需要看代理的執行紀錄，專用工具可能更省事。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22",
+  "source_url": "https://github.com/mlflow/mlflow",
+  "name": "GitHub Trending"
+ },
  "fields": [],
  "sources": [
   {

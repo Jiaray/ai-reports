@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W52-0256",
  "title": "AWS AFT 1.25.0 新增 Terraform 雜湊驗證與相依套件鎖定，但預設關閉",
  "line": "防止多帳號建置流程下載到被替換的 Terraform 工具或不一致的 Provider 外掛",
@@ -47,6 +47,11 @@
  },
  "summary_html": "iThome 報導、ICSDA 整理，AWS 為 Control Tower 的帳號建置工具 AFT 推出 1.25.0 版，新增兩道軟體供應鏈防線：管理人員可預設 Terraform 命令列工具的 SHA-256 或 SHA-512 雜湊值，CodeBuild 下載壓縮檔後比對不符就在執行 Terraform 前中止建置；也可強制專案把相依套件鎖定檔納入版本控制，初始化時以唯讀模式使用，讓帳號申請與客製化設定使用一致的 Provider 外掛版本。兩項機制預設關閉，須自行啟用；使用 HCP Terraform 或 Terraform Enterprise 時，AFT 只檢查鎖定檔是否存在。新版另支援以 AWS Organizations 建立帳號時自動配置 VPC、放寬組織單位條件，並新增歐洲主權雲部署支援。",
  "dive_html": "高權限、全自動的帳號建置流程正是供應鏈攻擊的理想目標，雜湊驗證與版本鎖定是基本功。ICSDA 觀點提醒升級不等於變安全，預設關閉的防護要主動打開；用其他 IaC 流程的團隊也可參考同樣作法，替 CI 下載的二進位工具加上雜湊比對。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/07-960.png",
+  "source_url": "https://www.ithome.com.tw/news/181527",
+  "name": "iThome"
+ },
  "fields": [
   {
    "name": "影響範圍",

@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0876",
  "title": "SonicWall 修補 SMA 1000 管理 API 驗證繞過漏洞 CVE-2026-152654（CVSS 9.8），疑似已有利用嘗試",
  "line": "影響 12.4.x 韌體，管理介面可達者免驗證可讀取設定，部分情況可接管作業系統",
@@ -45,6 +45,11 @@
  },
  "summary_html": "SonicWall 發布安全修補，處理 SMA 1000 系列的嚴重漏洞 CVE-2026-152654（CVSS 9.8）。公告指出，12.4.x 韌體的管理主控台 REST API 存在驗證繞過，能連到管理介面的遠端未驗證攻擊者可讀取設備設定並更改與安全相關的設定；若 SSH 可連線，還可能接管底層作業系統。漏洞由 Anthropic 技術人員 Vlad Stolyarov 發現並通報。SonicWall 表示知悉疑似針對此漏洞的利用嘗試，但對客戶系統造成影響仍未證實。",
  "dive_html": "",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+  "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",

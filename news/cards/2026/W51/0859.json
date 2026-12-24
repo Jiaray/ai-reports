@@ -1,5 +1,5 @@
 {
- "schema": 3,
+ "schema": 4,
  "id": "2026-W51-0859",
  "title": "COOK-E 基準：前沿模型與 VLA 在長流程廚房協作中，人機團隊表現平均不如人類單獨作業",
  "line": "評測涵蓋五項長流程廚房任務，GPT-6 Astra、Claude Opus 5.5 等模型皆未能提升團隊表現",
@@ -37,6 +37,11 @@
  },
  "summary_html": "COOK-E（COllaborative Open Kitchen-Evaluation）是一個人機協作基準，包含五項長流程廚房任務，涵蓋先後與平行協作、精細操作、時間限制與共用資源限制，並把推論延遲納入評測。作者以視覺語言模型加上自建狀態引擎做出會動態配合的「人類夥伴」，並評測 GPT-6 Astra、Gemini 4 Argon、Claude Opus 5.5、Claude Fable 5.2 等通用具身代理，以及視覺語言動作（VLA）模型。結果顯示，無論模擬或真實環境，人機團隊平均表現都不如人類單獨作業；失敗並非單一能力瓶頸，而是操作不精確、規劃不足與高推論延遲疊加，造成共用工作區受阻、需要人類出手補救。評測指標包括完成度、團隊效率、人類負擔、人類延遲時間、機器人貢獻與回應。",
  "dive_html": "這個基準的價值在於把延遲與「人類額外負擔」量化進協作評測，而不只看機器人能否單獨完成任務；結論提醒目前具身模型的瓶頸是複合性的，單靠更強的模型可能無法改善。限制是摘要未提供各模型的具體分數與樣本規模，難以判斷差距大小。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27404/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.27404",
+  "name": "HF Papers"
+ },
  "fields": [],
  "sources": [
   {
