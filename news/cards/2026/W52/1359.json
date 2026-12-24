@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1359",
+ "title": "Cocos 4.0 清掉渲染迴圈四處浪費，微信小遊戲記憶體少 22MiB",
+ "line": "改動已合入 v4.0.0 分支，2D 粒子多或開多相機陰影的專案最有感",
+ "born_at": "2026-12-24T20:53:43+08:00",
+ "first_reported_at": "2026-12-24T16:17:05+08:00",
+ "updated_at": "2026-12-24T20:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos 4.0",
+   "垃圾回收",
+   "ParticleSystem2D",
+   "custom-pipeline",
+   "微信小遊戲"
+  ]
+ },
+ "summary_html": "Cocos 引擎團隊說明，Cocos 4.0 清理了渲染程式碼中四處每幀都會觸發的多餘操作，已合入 v4.0.0 分支，升級後不必改業務程式碼。內容包括：2D 動態緩衝上傳改為重複使用視圖（#535）；自訂管線減少臨時物件（#478）、略過對空容器的清除（#481）；節點排序加上空值判斷（#528）。團隊在 PC Chrome 與 OPPO PCLM10 上做 72 輪冷啟動對照：24 組 2D 粒子場景中，渲染提交耗時在 Chrome 降 35.4%、微信真機降 20.2%、抖音真機降 10.3%；3D 多相機陰影場景在抖音的慢幀平均少 24.6%；綜合場景的微信小遊戲記憶體平均少約 22.2MiB。官方強調這是特定壓測結果，以靜態介面為主的專案不會有明顯差別。",
+ "dive_html": "只影響 4.0，留在 3.8 的專案不會自動受惠，但思路可自行移植：重複使用 TypedArray 視圖、清空容器前先看大小。割草、彈幕這類粒子多的小遊戲，值得拿自己的場景測升級前後。要注意的是改動目前在分支裡，官方沒有說何時隨正式版釋出。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/original/3X/3/5/35c3588b3ad66aed81964d92758862368a3d3e5d.png",
+  "source_url": "https://forum.cocos.org/t/topic/178510",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Cocos 4.0 渲染层减负｜清理每帧冗余拷贝与空容器操作，GC优化",
+   "url": "https://forum.cocos.org/t/topic/178510",
+   "time": "2026-12-24T16:17:05+08:00",
+   "added_at": "2026-12-24T20:53:43+08:00",
+   "heat_raw": "208 瀏覽 / 3 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

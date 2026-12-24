@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1346",
+ "title": "Oracle 1 月起只支援 Solaris 11.4，老牌 Unix 又近終點",
+ "line": "其餘版本將停止更新，企業多因長年相容性而遲遲不搬",
+ "born_at": "2026-12-24T20:53:43+08:00",
+ "first_reported_at": "2026-12-24T20:39:00+08:00",
+ "updated_at": "2026-12-24T20:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Oracle",
+   "Gartner"
+  ],
+  "person": [
+   "Alessandro Galimberti"
+  ],
+  "keyword": [
+   "Solaris 11.4",
+   "Unix",
+   "終止支援",
+   "Solaris Zones"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "The Register 報導，Oracle 自 2027 年 1 月起只支援 Solaris 11.4，其他版本不再獲得更新。Solaris 隨 Oracle 2009 年以 74 億美元收購昇陽而來，後來 SPARC 架構式微，市場轉向 x86 與 Linux，但 Oracle 仍因部分客戶需求持續維護。Gartner 副總裁分析師 Alessandro Galimberti 說，這類企業 Unix 通常提供 12 到 15 年的向下相容，Solaris 還能用類似容器的 Zones，在新版上執行 Solaris 8、9 等舊環境，讓自製程式跑得比原定壽命更久。因此使用者擔心，搬家會失去穩定性與長期相容。",
+ "dive_html": "仍在跑 Solaris 10 等舊版的單位，1 月後遇到新漏洞就沒有修補，應先盤點對外服務與存放資料的主機。升到 11.4 並用 Zones 包住舊環境，可以爭取時間，但那只是過渡；熟悉 Solaris 的人力愈來愈少，才是拖延遷移最大的成本。",
+ "image": {
+  "url": "https://image.theregister.com/5316892.jpg?imageId=5316892&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
+   "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
+   "time": "2026-12-24T20:39:00+08:00",
+   "added_at": "2026-12-24T20:53:43+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

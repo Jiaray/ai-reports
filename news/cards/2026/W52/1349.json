@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1349",
+ "title": "SteamOS 3.10 測試版：GeForce 免裝額外驅動就能跑遊戲",
+ "line": "玩家實測效能約為 Nvidia 官方 Linux 驅動的七到九成，睡眠喚醒仍有問題",
+ "born_at": "2026-12-24T20:53:43+08:00",
+ "first_reported_at": "2026-12-24T19:56:00+08:00",
+ "updated_at": "2026-12-24T20:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Valve",
+   "Nvidia"
+  ],
+  "keyword": [
+   "SteamOS 3.10",
+   "GeForce RTX",
+   "NVK",
+   "Nouveau",
+   "Proton"
+  ]
+ },
+ "summary_html": "Valve 的 SteamOS 3.10 已進入測試頻道，最新為 3.10.3，內建開源的 Nouveau 核心驅動與 NVK Vulkan 驅動，GeForce 顯示卡不必另裝驅動就能玩遊戲。ComputerBase 轉述一名 Reddit 使用者的實測：在 RTX 4060 上，《The Finals》跑到 140 至 160 FPS，用 Nvidia 自家 Linux 驅動則是 150 至 175 FPS，他估計整體效能約為後者的七到九成。DLSS 只在部分遊戲可用，畫面生成無效，顯示卡時脈調整與睡眠喚醒仍有問題。安裝映像檔仍是 3.8 版，須先在其他機器安裝再換硬碟。Valve 的更新說明列出 Turing 以後顯示卡的網格著色器支援，以及 Nvidia 顯示卡的穩定性改善；官方支援清單目前只有 AMD，也沒有公布 GeForce 正式支援的日期。",
+ "dive_html": "若正式支援，SteamOS 就能裝進市占最大的顯示卡陣營，PC 遊戲的測試矩陣會多出「Linux 加 Nvidia 開源驅動」這一格。開發團隊現在不必急著支援，但用到 DLSS、畫面生成或較新著色器功能的遊戲，可先在測試版確認有沒有替代路徑。實測只有一人、條件也沒有完整記錄，數字僅供參考。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/7/4-07e42469dbfec978/article-1280x720.1c9d873e.jpg",
+  "source_url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "SteamOS 3.10: Spiele laufen auf GeForce RTX ohne Zusatztreiber",
+   "url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/",
+   "time": "2026-12-24T19:56:00+08:00",
+   "added_at": "2026-12-24T20:53:43+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1358",
+ "title": "Cocos CLI 加入 AI 代理體系，能自己建置、試玩並修錯",
+ "line": "官方實測材質修復首次通過時間少 42%，功能已合入主分支",
+ "born_at": "2026-12-24T20:53:43+08:00",
+ "first_reported_at": "2026-12-24T18:25:07+08:00",
+ "updated_at": "2026-12-24T20:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos CLI",
+   "PinK",
+   "自動試玩",
+   "AI 代理",
+   "Cocos Effect"
+  ]
+ },
+ "summary_html": "Cocos 官方 12 月 24 日在論壇介紹，Cocos CLI 主分支已加入面向 AI 開發的代理體系，由技能、知識庫、規則、工作流程掛鉤與工具組成，可搭配 PinK，或接到其他支援專案指令的 AI 開發環境。重點是自動試玩：AI 寫完後由 CLI 建置網頁版，在 Chromium 模擬鍵盤與滑鼠，檢查節點屬性、畫面與錯誤紀錄，並用「不操作」的對照組排除誤判。官方的早期實驗中，修復共用材質問題的首次試玩通過時間由 322.2 秒降到 187.7 秒，token 少約 24%；Spine 動畫案例的專項檢查從 4/7 升到 7/7，但花了更多時間與 token。安裝指令為 `cocos agent install`，要一併準備瀏覽器試玩環境則加 `--with-browser`。有開發者問 3.8.8 能否直接使用，看到的回覆裡還沒有答案。",
+ "dive_html": "最值得借鏡的是對照組：很多 AI 寫的遊戲「會加分」，卻是不操作也加分，只看結果就會誤收。仍在用 3.8 的團隊先別急著導入，等官方說明版本支援。試玩跑的是桌面 Chromium 的網頁版，微信、抖音小遊戲與真機的問題還是要另外測；兩個案例都是官方自選，效益不宜直接套用。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/4/d/4db77993e7d089fcb9d071273d264d7025efb525_2_922x1024.png",
+  "source_url": "https://forum.cocos.org/t/topic/178514",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【官方】让 AI 真正懂 Cocos：从自动编写游戏到自主试玩与修复",
+   "url": "https://forum.cocos.org/t/topic/178514",
+   "time": "2026-12-24T18:25:07+08:00",
+   "added_at": "2026-12-24T20:53:43+08:00",
+   "heat_raw": "278 瀏覽 / 7 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

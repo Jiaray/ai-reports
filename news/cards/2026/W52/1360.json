@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1360",
+ "title": "Cocos 開發者回報 iOS 下載素材過慢，疑引擎用背景連線遭節流",
+ "line": "30MB 要抓約一分鐘，同時用 Safari 卻很快；官方尚未回覆",
+ "born_at": "2026-12-24T20:53:43+08:00",
+ "first_reported_at": "2026-12-24T17:14:25+08:00",
+ "updated_at": "2026-12-24T20:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Apple"
+  ],
+  "keyword": [
+   "iOS",
+   "backgroundSession",
+   "NSURLSession",
+   "CDN",
+   "遠端資源"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 it4040 回報，iOS 遊戲從 CDN 下載素材時偶爾只剩每秒幾百 KB，數十個檔案、共 30MB 要花約一分鐘，重開 App 也沒有改善；同一時間用 Safari 下載卻很快。他已排除公司網路與 CDN 問題，也開啟了 HTTP/2 與壓縮。遊戲會依需要發出數百個遠端素材請求。他借助 AI 分析後認為，引擎的下載功能使用背景連線工作階段，觸發系統常駐程式 nsurlsessiond 節流，因此詢問為何不用預設設定，以及自行改成 defaultSessionConfiguration 有沒有風險。貼文沒有寫明引擎版本，截至收錄時官方與其他用戶都還沒有回覆。",
+ "dive_html": "節流原因目前只是發文者與 AI 的推測，沒有附上系統紀錄。但背景連線由系統排程、不保證即時，用來抓遊戲進行中要用的小檔確實不合適。遇到類似情況，可先把零碎素材合併成分包、降低請求數，再用小範圍測試比較兩種設定；改用預設設定後，App 切到背景時下載可能中斷，要另做續傳。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【官方进来】【Bug？】iOS backgroundURLSession 下载导触发 守护进程 nsurlsessiond 节流的问题",
+   "url": "https://forum.cocos.org/t/topic/178511",
+   "time": "2026-12-24T17:14:25+08:00",
+   "added_at": "2026-12-24T20:53:43+08:00",
+   "heat_raw": "99 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
