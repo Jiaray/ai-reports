@@ -3169,11 +3169,13 @@
     "2026-W51-1223"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.47；相同的機構人物：交通部公路局、國家災害防救科技中心）",
    "proposed": {},
    "found_at": "2026-12-24T14:47:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-24T14:59:30+08:00",
+   "resolved_by": "model",
+   "resolution": "同一路段、同一波降雪封閉的後續示警，原卡已掛同一系列示警"
   },
   {
    "id": "E197",
@@ -3183,11 +3185,13 @@
     "2026-W52-0514"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.46；相同的機構人物：IBIDEN、Nvidia）",
    "proposed": {},
    "found_at": "2026-12-24T14:47:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-24T14:59:30+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張都在講 IBIDEN 載板產能到 2035 年幾乎售罄"
   },
   {
    "id": "E198",
@@ -3197,11 +3201,13 @@
     "2026-W52-0724"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：Anthropic、OpenAI）",
    "proposed": {},
    "found_at": "2026-12-24T14:47:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-24T14:59:30+08:00",
+   "resolved_by": "model",
+   "resolution": "一張是 HN 評價統計，一張是 CIA 分享情資，只是提到相同公司"
   },
   {
    "id": "E199",
@@ -3210,13 +3216,15 @@
     "2026-W52-0136"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.12）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-24T14:52:33+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-24T14:59:30+08:00",
+   "resolved_by": "model",
+   "resolution": "兩家研調都在預測 2027 年 HBM 市占，補充已寫明出貨與營收口徑不同"
   },
   {
    "id": "E200",
@@ -3225,13 +3233,15 @@
     "2026-W52-0758"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.15）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-24T14:52:33+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-24T14:59:30+08:00",
+   "resolved_by": "model",
+   "resolution": "補充是同一場彰化正副議長選舉的後續人選"
   }
  ]
 }
