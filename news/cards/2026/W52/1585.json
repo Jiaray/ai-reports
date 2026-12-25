@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1585",
+ "title": "開源相容層 Aether 公測，Mac 不用虛擬機就能跑 Android App",
+ "line": "主要以 Rust 寫成，目前驗證 14 款，多是計算機等小工具",
+ "born_at": "2026-12-25T14:53:59+08:00",
+ "first_reported_at": "2026-12-25T13:57:18+08:00",
+ "updated_at": "2026-12-25T14:53:59+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apple",
+   "Google"
+  ],
+  "person": [
+   "ItaloMatosSouza"
+  ],
+  "keyword": [
+   "Aether",
+   "Android",
+   "macOS",
+   "Rust",
+   "相容層"
+  ]
+ },
+ "summary_html": "開發者 ItaloMatosSouza 12 月 24 日在 Reddit 發布 Aether 首個公測版，這是 macOS 上的開源 Android 相容層，不需要虛擬機。它利用 Android 與 Apple Silicon 同為 ARM64 架構，讓 App 程式碼直接在處理器上執行，也不跑完整的 Android 系統，只替單一 APK 準備所需環境；專案約 65.9% 是 Rust。安裝後每款 App 會有自己的圖示與獨立視窗，支援縮放、滑鼠與鍵盤。目前有 14 款通過測試，包括 Fossify 系列、Markor 等，以基本工具為主。下一階段要做音訊播放與錄音，另一條線處理 Google 服務與 Play 商店相容。",
+ "dive_html": "作法像 Wine 之於 Windows，效能會比模擬器好，但相容性得一款一款補。遊戲開發者暫時不必期待，影音還沒做，圖形相容也沒有提到；真正的難關是 Google 服務與完整性驗證，過不了這關，多數商用 App 就開不起來。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "Rust 主力打造：兼容层 Aether 登场，让苹果 Mac 直接跑安卓应用",
+   "url": "https://www.ithome.com/1/047/425.htm",
+   "time": "2026-12-25T13:57:18+08:00",
+   "added_at": "2026-12-25T14:53:59+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
