@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1458",
+ "title": "Thysrael/Horizon：自訂評分標準的 AI 新聞雷達，產生中英文日報",
+ "line": "彙整 RSS、HN、Reddit 等來源，過濾去重後推送到信箱或微信",
+ "born_at": "2026-12-25T08:53:25+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T08:53:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Horizon",
+   "RSS",
+   "新聞摘要",
+   "GitHub Pages"
+  ]
+ },
+ "summary_html": "Horizon 是以 Python 寫成的 AI 新聞彙整工具，從 RSS、Hacker News、Reddit、Telegram、X、GitHub 與財經新聞收集內容，評分、過濾並合併重複報導後，產生中英文每日簡報。v2.0.0 新增「處理設定檔」，可為不同類型內容訂出各自的 0 至 10 分標準、門檻與摘要格式，例如突發新聞著重影響、技術文章著重可用的做法；設定檔用 Markdown 與 JSON 撰寫，不必改程式。它能參考過去簡報、網路背景與社群討論，並限制各類別篇數，避免單一主題洗版。結果可發布到 GitHub Pages，或推送到電子郵件、微信與 webhook。",
+ "dive_html": "比起單一提示詞總結所有來源，依內容類型分開評分比較容易調整，也能找出為何漏掉某則。要留意的是來源越多、模型呼叫費用越高，自動摘要也可能出錯，重要資訊仍應點回原文。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/32fa76a870e9797dea46aec50f98b1e037a443652bcfb6000edf6d38a61bfb5e/Thysrael/Horizon",
+  "source_url": "https://github.com/Thysrael/Horizon",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Thysrael/Horizon - 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "url": "https://github.com/Thysrael/Horizon",
+   "time": null,
+   "added_at": "2026-12-25T08:53:25+08:00",
+   "heat_raw": "+361 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

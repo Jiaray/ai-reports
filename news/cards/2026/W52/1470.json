@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1470",
+ "title": "128 核 Arm 伺服器跑起 macOS 27，AMD 顯示卡也有 Metal 驅動",
+ "line": "樹莓派 5 也能開機，但蘋果不支援、須關閉系統保護",
+ "born_at": "2026-12-25T08:53:25+08:00",
+ "first_reported_at": "2026-12-24T23:42:51+08:00",
+ "updated_at": "2026-12-25T08:53:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple",
+   "AMD",
+   "Ampere"
+  ],
+  "person": [
+   "Jeff Geerling"
+  ],
+  "keyword": [
+   "Hackintosh",
+   "macOS 27",
+   "Metal",
+   "樹莓派"
+  ]
+ },
+ "summary_html": "硬體開發者 Jeff Geerling 12 月 24 日示範，讓搭載 Ampere 128 核處理器的 Thelio Astra 工作站原生啟動 macOS 27，並用社群製作的 Metal 驅動執行 AMD 獨立顯示卡，樹莓派 5 也能開機。他稱 AMD RX 6700 XT 的 Metal 運算勝過 M4 Pro，RX 580 接在樹莓派上，跑小型語言模型的速度勝過基本款 M4 Mac mini。目前 Xcode 與 iPhone 模擬器已能運作，但程式開啟緩慢，也不能用 Apple TV、訊息與 Apple Music；須關閉系統完整性保護，且沒有蘋果支援。貼文在 Hacker News 獲近 400 分。",
+ "dive_html": "能跑 Xcode 讓人想到便宜的 iOS 建置機，但蘋果授權條款限制 macOS 只能用在自家硬體，關閉系統保護也不適合處理簽章金鑰。它是有趣的研究成果，不該放進正式建置流程。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "time": "2026-12-24T23:42:51+08:00",
+   "added_at": "2026-12-25T08:53:25+08:00",
+   "heat_raw": "394 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51039008",
+   "family": "jeffgeerling.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 394,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

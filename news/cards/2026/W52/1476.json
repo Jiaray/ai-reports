@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1476",
+ "title": "（播客）Greptile 執行長：客戶比我們更早放手，讓 AI 合併程式碼",
+ "line": "談審查代理的精準度、成本，以及哪些改動仍該由人把關",
+ "born_at": "2026-12-25T08:53:25+08:00",
+ "first_reported_at": "2026-12-25T03:22:22+08:00",
+ "updated_at": "2026-12-25T08:53:25+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "播客",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Greptile",
+   "Latent Space"
+  ],
+  "person": [
+   "Daksh Gupta"
+  ],
+  "keyword": [
+   "程式碼審查",
+   "Grep Loop",
+   "自動合併"
+  ]
+ },
+ "summary_html": "Latent Space 專訪 AI 程式碼審查公司 Greptile 執行長 Daksh Gupta。他說，審查機器人起源於 2024 年一家倫敦醫療科技公司使用其 API；後來客戶把審查結果接回編碼代理，形成「抓錯、修正、再檢查」的循環，公司才把它做成 Grep Loop。客戶甚至比公司更早授權機器人合併程式碼。節目談到三個評估面向：建議有多少值得採用、省成本會漏掉哪些錯，以及第二個代理能否抓到第一個的錯誤。Greptile 自家基準稱，v6 每次 1 美元的審查能抓到 69.8% 嚴重錯誤。Gupta 認為哪些改動可放行，要看是否碰到計費。",
+ "dive_html": "值得聽的是它把「誤報」的代價講清楚：人會忽略囉唆的建議，代理卻可能照單全收，改壞正常程式。69.8% 是自測數字，也代表約三成嚴重錯誤仍會漏掉，金流、權限這類改動不宜自動合併。",
+ "image": {
+  "url": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png",
+  "source_url": "https://latent.space/p/greptile/",
+  "name": "Latent Space"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "time": "2026-12-25T03:22:22+08:00",
+   "added_at": "2026-12-25T08:53:25+08:00",
+   "heat_raw": "",
+   "family": "Latent Space",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
