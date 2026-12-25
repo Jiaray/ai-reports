@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1637",
+ "title": "2KB Token：快取壓縮 64 倍以上，24GB 顯卡跑 64 條長文本",
+ "line": "所有層共用一份 2KB 壓縮碼，不必解壓就能直接運算",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "KV 快取",
+   "Qwen3-4B",
+   "Llama-3.1-8B",
+   "長上下文推論"
+  ]
+ },
+ "summary_html": "語言模型處理長文本時，KV 快取是主要瓶頸：以 Qwen3-4B 為例，每個 token 要佔 147KB，24GB 顯示卡同時只能跑四條 32k 的序列。這篇論文把一個 token 在所有層的鍵與值壓成一份共用的 2KB int4 編碼，縮小 64 至 72 倍，並讓運算核心直接讀取，不必還原成 bf16。模型權重完全不動，只要在單張 GPU 上花幾小時訓練編碼器與解碼器。在 Qwen3-4B 與 Llama-3.1-8B 上，八項 LongBench 任務保留原精度的 98.8% 至 99.3%；搭配 SnapKV 可再壓到每 token 1KB。單張 24GB 的 L4 最多可同時跑 64 條 32k 序列，尖峰吞吐量提高 2 至 5.25 倍。",
+ "dive_html": "過去的壓縮常省了記憶體卻要花時間還原，這篇的價值在省掉還原，壓縮因此同時換到速度。對自架小模型的團隊，等於用便宜顯卡服務更多長對話。要注意驗證只到 80 億參數與 32k 長度，更大的模型或更長的代理任務是否同樣不掉分，還沒有數據。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40502/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40502",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+   "url": "https://huggingface.co/papers/2612.40502",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "+7",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

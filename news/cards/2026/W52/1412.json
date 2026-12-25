@@ -5,8 +5,8 @@
  "line": "清單列入整個 cloudfront.net，去年 Azure 也曾被誤封",
  "born_at": "2026-12-25T08:47:41+08:00",
  "first_reported_at": "2026-12-25T06:22:50+08:00",
- "updated_at": "2026-12-25T08:47:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -81,13 +81,35 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "公視新聞網",
+   "title": "打詐誤封共用網域波及合法服務 刑事局擬導入AI輔助檢核",
+   "url": "https://news.pts.org.tw/article/841705",
+   "time": "2026-12-25T20:23:51+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-25T20:46:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "刑事局詐欺犯罪防制中心股長羅世傑 12 月 25 日說明，送出封鎖清單前「漏未與現有白名單來比對剔除」，23 日 17 時 30 分接獲通知後立即發文解除。刑事局解釋，詐團租用一個主網域名稱，再自行新增許多前綴子網域當作詐騙網站，所以才一併封鎖主網域。刑事局未來會加強比對白名單，並用 AI 工具輔助檢核。台灣網路資訊中心董事長黃勝雄則建議各單位共用白名單、提高精確度，並守住比例原則。",
+   "update": "刑事局坦承誤封 AWS 共用網域前漏比對白名單，將導入 AI 輔助檢核",
+   "refocus": false,
+   "dive_html": "刑事局的說法證實問題出在漏掉人工比對，而不是沒有白名單。導入 AI 之前，更直接的補法是讓系統強制比對，沒比對就送不出去。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
+  "outlets": 2,
   "regions": 1,
-  "media_weight": 1,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

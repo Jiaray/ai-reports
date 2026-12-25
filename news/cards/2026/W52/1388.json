@@ -5,8 +5,8 @@
  "line": "法院 22 日駁回，檢方稱洩密內容已鑑定為國防機密，一審應屬高院",
  "born_at": "2026-12-24T20:58:09+08:00",
  "first_reported_at": "2026-12-24T14:00:30+08:00",
- "updated_at": "2026-12-24T20:58:09+08:00",
- "version": 1,
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -82,16 +82,37 @@
    "kind": "media",
    "region": "台灣",
    "rank": 2
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] 馬德案洩的密非國防機密　橋頭地院裁定",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1798200463.A.EE7.html",
+   "time": null,
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "17",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-25T20:46:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "《風傳媒》報導，橋頭地院 12 月 22 日的裁定直指「國防機密」爭議：檢方起訴六名被告的洩密部分，用的是《刑法》第 132 條「公務員洩漏國防以外應秘密之文書」，刑責三年以下，檢辯雙方卻沒有具體指出哪項證據含有國防秘密。法院也認為，國民參審不等於證據都要公開，仍可不公開審理或限制旁聽。檢方當時主張證據達 159 項，對國民法官負擔過重；辯護律師則擔心媒體報導造成預斷，也聲請改走一般程序，兩方都被駁回。",
+   "update": "馬德案法院駁回理由：檢方以「非國防機密」罪名起訴，也未指明哪項證據屬國防秘密",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 2,
   "regions": 1,
   "media_weight": 5,
   "community": {
    "hn": 0,
-   "ptt": 0,
+   "ptt": 17,
    "v2ex": 0
   }
  }

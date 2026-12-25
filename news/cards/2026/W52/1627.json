@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1627",
+ "title": "Epoch AI：Rubin 晶片抵 8.8 顆 H100，實際效益恐沒那麼高",
+ "line": "把記憶體算進去，每美元效能只比 Blackwell 多約 20%",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Epoch AI",
+   "Nvidia"
+  ],
+  "keyword": [
+   "Rubin",
+   "Blackwell",
+   "H100",
+   "AI 算力"
+  ]
+ },
+ "summary_html": "研究機構 Epoch AI 分析 Nvidia 8 月開賣的新一代 AI 晶片 Rubin。以紙面上的 8 位元浮點運算（FP8）計，一顆 Rubin 相當於 3.5 顆 GB300 或 8.8 顆 H100，效能與能效的進步幅度和前幾代相當，延續約每兩年翻倍的趨勢。Epoch 估計，未來一年 Nvidia 出貨的算力可能成長三倍以上。但 Rubin 的優勢集中在運算，記憶體與頻寬的進步較小；若用同時計入兩者的推論效能指數，每美元效能只比 Blackwell 高約 20%。目前至少部分實測中，Rubin 相對 Blackwell 的表現也低於規格。Epoch 指出，若平台成熟後仍達不到規格，實質成長可能較接近兩倍。",
+ "dive_html": "對買算力的團隊，「8.8 倍」適用於吃運算的訓練；長上下文、代理這類吃記憶體頻寬的推論，換機的划算程度要打折。它也說明記憶體為何成為瓶頸：運算跑得越快，HBM 越決定實際產出。軟體最佳化還在進行，實測落差可能縮小，採購前宜用自己的工作負載測過再比價。",
+ "image": {
+  "url": "https://epoch.ai/assets/images/posts/2026/nvidia-rubin-ai-compute-buildout/t-nvidia-rubin-ai-compute-buildout.png",
+  "source_url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+  "name": "epoch.ai"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Will Nvidia's Rubin accelerate the AI compute buildout?",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "",
+   "family": "epoch.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

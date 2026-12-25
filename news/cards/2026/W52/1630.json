@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1630",
+ "title": "0x0funky/agent-sprite-forge：讓 AI 代理做 2D 角色與可玩遊戲",
+ "line": "一張定稿圖就能產出整套動作，1.0 版可直接做出瀏覽器遊戲",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "keyword": [
+   "agent-sprite-forge",
+   "Claude Code",
+   "Codex",
+   "Godot",
+   "Aseprite",
+   "精靈圖"
+  ]
+ },
+ "summary_html": "agent-sprite-forge 是給 Claude Code、Codex、Grok 與 Antigravity 用的代理技能，把文字需求變成 2D 遊戲素材。流程是先生成一張角色定稿圖，由人確認後，每個動作各生成一段圖生影片，再用固定邏輯的 Python 工具去背、對齊、找循環點、調整節奏，打包給 Godot、Aseprite 或網頁遊戲。1.0 版新增三種可玩成品：HD-2D 魔王戰、有景深的橫向捲軸關卡、俯視的動態地圖，各是一個 HTML 檔，瀏覽器打開就能玩。README 說，新版會找出壞掉的影格只重畫那幾張；他們的一次攻擊動作測試裡，12 格原本有 4 格壞掉，修補後全部可用。",
+ "dive_html": "可借鏡的是分工：生成交給模型，對齊、循環與節奏交給可重現的程式，品質不必靠運氣。以量測接觸腳的位置來定跑速、避免滑步，也是實務細節。展示的三款遊戲都是作者自己做的，換成別人的美術風格能否維持一致還要實測；商用前也得確認所用生成服務的授權。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/deccda06c7225c25dc0b786d08e4bd0a776f3ed2fe5365af07e840306ac168d5/0x0funky/agent-sprite-forge",
+  "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "0x0funky/agent-sprite-forge - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "time": null,
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "+127 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

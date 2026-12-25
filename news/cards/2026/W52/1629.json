@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1629",
+ "title": "Cocos 開發者分享捕魚遊戲路徑編輯器，可拖點設計魚陣",
+ "line": "適用 Cocos Creator 2.2.1，不保證相容 3.x",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-24T18:27:55+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "BezierEditor",
+   "Cocos Creator 2.2.1",
+   "捕魚遊戲",
+   "貝茲曲線"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 rocketone371 分享捕魚遊戲工具 BezierEditor 的完整工程，用貝茲曲線視覺化設計魚的游動路線。功能包括拖動控制點、左右與上下鏡像、固定隊形的魚群、多組魚種錯開進場的魚陣，以及矩形碰撞框調整；結果可匯出 JSON，魚陣明細可匯出 CSV，路徑也能預先算成取樣資料供遊戲執行時讀取，橫式與直式各有場景。引擎版本是 Cocos Creator 2.2.1，用 JavaScript 與 TypeScript 寫成，在 Windows 以瀏覽器預覽操作。作者說明不承諾相容 3.x，其他 2.x 要自行驗證，微信、抖音等小遊戲與原生平台也沒有做適配。貼文以「商品」稱呼這套工程。",
+ "dive_html": "值得借鏡的是流程：企劃在場景裡調路徑，匯出資料，執行時只讀預算好的取樣點，省下即時計算曲線的開銷。用 3.x 的團隊不要直接搬，資源結構不同，改寫演算法與匯出格式會比移植整個工程省事。採用前也要確認授權與附帶魚素材的來源。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "编辑了一个捕鱼游戏鱼路线编辑器",
+   "url": "https://forum.cocos.org/t/topic/178515",
+   "time": "2026-12-24T18:27:55+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "482 瀏覽 / 6 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

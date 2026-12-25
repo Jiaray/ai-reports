@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1617",
+ "title": "wolfSSL 三個漏洞可繞過用戶端憑證驗證，修補了卻沒有 CVE",
+ "line": "只靠 CVE 追蹤更新的團隊，可能不知道要升級",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-25T17:15:38+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "wolfSSL"
+  ],
+  "person": [
+   "Abhinav Agarwal"
+  ],
+  "keyword": [
+   "wolfSSL",
+   "mTLS",
+   "nginx",
+   "憑證驗證"
+  ]
+ },
+ "summary_html": "資安研究員 Abhinav Agarwal 揭露，TLS 函式庫 wolfSSL 有三種方式可繞過用戶端憑證驗證（mTLS），讓本該被拒絕的連線通過。他用 nginx 1.28.1 搭配 wolfSSL、開啟強制驗證的設定測試；其中一例是，用戶端第一次連線失敗，卻讓伺服器記住它送來的憑證機構，下一次請求就被當成驗證成功，直到伺服器工作程序更換才會消失。其中兩個在 9 月 25 日的 5.9.4 版修好，第三個在上週的 5.9.6 版修好。The Hacker News 查閱專案的版本說明與公告，三個漏洞都沒有專屬 CVE 編號。nginx 預設不開用戶端憑證驗證，也要另外套用修補才會改用 wolfSSL。",
+ "dive_html": "一般網站多用 OpenSSL、也不驗用戶端憑證，受影響面有限；要查的是嵌入式裝置、物聯網閘道，以及用 mTLS 管控內部 API 的服務。更大的教訓在流程：弱點掃描多半靠 CVE 比對，沒有編號就掃不出來，關鍵函式庫應直接追版本說明。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+  "source_url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "wolfSSL 5.9.6 之前的版本，且有啟用用戶端憑證驗證（mTLS）；CVE 編號無；嚴重度原文未提供；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 wolfSSL 5.9.6"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "time": "2026-12-25T17:15:38+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

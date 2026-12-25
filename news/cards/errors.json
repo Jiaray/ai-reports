@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 211,
+ "next_id": 212,
  "items": [
   {
    "id": "E1",
@@ -3409,6 +3409,21 @@
    "resolved_at": "2026-12-25T14:55:49+08:00",
    "resolved_by": "model",
    "resolution": "同一路段連日夜間的預警性封閉，先前各次公告都掛在原卡"
+  },
+  {
+   "id": "E211",
+   "kind": "merged",
+   "cards": [
+    "2026-W52-1412"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.00）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-25T20:46:57+08:00",
+   "resolved_at": null
   }
  ]
 }

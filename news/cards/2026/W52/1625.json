@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1625",
+ "title": "Claude 寫出 7,700 萬行 Lean 證明，數學家想建「黃金圖書館」",
+ "line": "先從量子拓撲學做起，收錄 385 條標誌性定理與 36 個重要猜想",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "David Jordan"
+  ],
+  "keyword": [
+   "Lean",
+   "形式化數學",
+   "量子拓撲學",
+   "Claude"
+  ]
+ },
+ "summary_html": "數學教授 David Jordan 12 月 23 日在 Anthropic 網站撰文，說明他與該公司工程師合作，用 Claude 把量子拓撲學的現有成果翻成 Lean 程式，讓電腦逐步檢查證明，並做出一套建置、測試與稽核形式化數學的工具。成果涵蓋配邊假設與幾何朗蘭茲的證明，這些過去在 Lean 裡幾乎沒有。鈦媒體轉述，第一批共有 385 條標誌性定理與 36 個重要猜想，往回追溯到 1,819 條相關定理與 24,957 個定義，程式碼約 7,700 萬行；其中 25,238 行是在補數學家瑟斯頓一句「細節略去」。Jordan 坦言，對 AI 生成的數學既驚嘆也擔憂，包括嚴謹度、缺乏審查與能否被理解；他認為形式化可以緩解這些問題，但過程也可能出錯。他希望未來一年數學界與各家 AI 實驗室用同一套標準共建。",
+ "dive_html": "機器檢查能保證推導無誤，保證不了「定理敘述有沒有翻對」，所以稽核工具比行數更關鍵。7,700 萬行也帶來維護問題：底層函式庫一改版，誰來修？文章由 Anthropic 刊登，成效屬合作方自述，其他數學家願不願意引用，才是能否成為共同基礎的考驗。對工程師，這套「AI 寫、機器驗」的流程和用型別、測試約束編碼代理是同一個思路。",
+ "image": {
+  "url": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+  "name": "anthropic.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Tools for building a golden library for all of mathematics",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "",
+   "family": "anthropic.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "鈦媒體",
+   "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+   "url": "https://www.tmtpost.com/8252005.html",
+   "time": "2026-12-25T19:07:05+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

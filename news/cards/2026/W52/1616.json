@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1616",
+ "title": "北韓 Lazarus 重寫後門 BLINDINGCAN，附工具解開瀏覽器密碼",
+ "line": "11 月用於攻擊日本一台電腦，初始入侵管道仍不明",
+ "born_at": "2026-12-25T20:46:57+08:00",
+ "first_reported_at": "2026-12-25T18:01:01+08:00",
+ "updated_at": "2026-12-25T20:46:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "JP",
+   "KP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Lazarus Group",
+   "Gen Digital"
+  ],
+  "keyword": [
+   "BLINDINGCAN",
+   "Chrome",
+   "Microsoft Edge",
+   "Operation Dream Job"
+  ]
+ },
+ "summary_html": "資安公司 Gen Digital 揭露，北韓關聯的駭客組織 Lazarus 11 月攻擊日本一台電腦時，用上新一代後門 BLINDINGCAN。研究員 Alexandru-Cristian Bardaș 說，它沿用舊版的指令與回應格式，但程式碼全部重寫，改用 X25519 金鑰交換、ChaCha20 加密與間接系統呼叫。後門以系統服務的形式常駐在 svchost.exe，先由精簡版連上控制伺服器，再載入完整功能；攻擊者另有工具可解開 Chrome 與 Edge 存的密碼。BLINDINGCAN 至少從 2020 年初就被用在假徵才的「Operation Dream Job」行動，透過偽裝成職缺文件的釣魚信散布，能側錄鍵盤、竊取剪貼簿與憑證。這次的初始入侵管道不明。",
+ "dive_html": "受害規模目前很小，值得注意的是 Lazarus 願意整套重寫，靠舊特徵碼的偵測可能失效。它慣用假徵才接近目標，工程師是常見對象：不要在公司電腦開啟陌生職缺文件，重要帳號密碼移出瀏覽器、改用通行密鑰，並監看可疑的新增系統服務。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+  "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "已知一台位於日本的 Windows 電腦；瀏覽器儲存的 Chrome、Edge 密碼有外流風險"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "time": "2026-12-25T18:01:01+08:00",
+   "added_at": "2026-12-25T20:46:57+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
