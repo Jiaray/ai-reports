@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1403",
+ "title": "漏洞公布時你在睡覺？研究：亞洲部分時區開發者最吃虧",
+ "line": "Python 基金會工程師建議避開週五、週六揭露漏洞",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T23:30:53+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Python 軟體基金會",
+   "Microsoft"
+  ],
+  "person": [
+   "Seth Larson"
+  ],
+  "keyword": [
+   "CVE",
+   "漏洞揭露",
+   "時區"
+  ]
+ },
+ "summary_html": "Python 軟體基金會的資安開發者 Seth Larson 分析 2026 年 CVE 資料，探討時區如何影響漏洞的反應時間。過去寫出攻擊程式要好幾天，幾小時的時差不重要；在 AI 輔助下，某地上班時公布的漏洞，別處的開發者睡醒時可能已遭利用。他發現，位於 UTC+4 到 UTC+8 的開發者受影響明顯。公布日是星期幾也有差別，某地的週五，在別處可能已是週末。他建議盡量在週一至週四揭露，避開週五與週六；微軟固定在週二發布更新，有助縮小部分地區的落差。",
+ "dive_html": "台灣正好在 UTC+8，歐美下午公布的漏洞常落在台灣深夜。與其等上班再看通報，不如讓高風險漏洞自動觸發告警，並先授權值班者做關閉對外服務這類可逆的處置。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "UTC+4 至 UTC+8 時區的開發者受影響較明顯"
+  },
+  {
+   "name": "處置",
+   "html": "揭露方優先選週一至週四公布"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Solidot",
+   "title": "时区如何影响漏洞响应速度",
+   "url": "https://www.solidot.org/story?sid=86248",
+   "time": "2026-12-24T23:30:53+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

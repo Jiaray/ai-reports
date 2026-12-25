@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1413",
+ "title": "實測 ARTEX：入侵後吵鬧又低效，但突破大門又快又便宜",
+ "line": "每台受害主機觸發約 26 次警報，完成率還輸給單用 AI 模型",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T06:22:50+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Incalmo",
+   "Malwarebytes",
+   "Huntress",
+   "Flashpoint"
+  ],
+  "keyword": [
+   "ARTEX",
+   "AI 代理",
+   "SentinelOne",
+   "Active Directory"
+  ]
+ },
+ "summary_html": "研究實驗室 Incalmo 在七個模擬企業網路測試開源 AI 攻擊框架 ARTEX，每個網路有 9 至 25 台機器，含 Linux 與 Windows Active Directory 環境。搭配 ARTEX 時，四款模型平均只完成約 20% 目標，單用模型則有 37%；成本卻是 54 美元對 30 美元，每台被入侵主機觸發約 26 次警報，單用模型約 3 次。Malwarebytes 研究員提醒，這只證明它入侵後表現差，它的強項是從暴露的網頁程式、API 與外洩金鑰快速突破，至少五個國家級或求財的攻擊者用過。Flashpoint 稱目前已有 45 種 AI 輔助入侵工具。ICSDA 整理的專家看法是，防守端回應要跟上機器速度。",
+ "dive_html": "對防守方的好消息是警報很多，壞消息是人工排隊看就來不及。處置先後應是修補對外網頁與 API、輪換外洩金鑰，再把「單一主機短時間大量警報」設為自動隔離條件。測試環境的端點防護只記錄、不攔截，實際完成率可能更低。",
+ "image": {
+  "url": "https://www.csoonline.com/wp-content/uploads/2026/10/4238692-0-30475500-1792618060-shutterstock_2442326513.jpg?quality=50&strip=all&w=1024",
+  "source_url": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+  "name": "CSO Online"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "有對外網頁程式、API 或外洩金鑰的組織；ICSDA 標示中危"
+  },
+  {
+   "name": "處置",
+   "html": "修補對外資產、輪換外洩金鑰、啟用行為偵測與自動隔離"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "ARTEX吵翻天,但跑得比你快",
+   "url": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+   "time": "2026-12-25T06:22:50+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

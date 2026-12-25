@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1395",
+ "title": "日本肯德基合作廠商遭駭，最多 1,745 萬名 App 用戶個資恐外洩",
+ "line": "外部雲端數據分析服務被入侵，信用卡與密碼未受影響",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T22:00:43+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "日本肯德基"
+  ],
+  "keyword": [
+   "個資外洩",
+   "第三方服務"
+  ]
+ },
+ "summary_html": "日本肯德基公布，公司使用的第三方雲端數據分析服務遭駭，App 用戶個資可能外洩。入侵發生在 12 月 18 日，合作廠商隔天發現有人未經授權擷取資料。實際受影響人數仍在確認，但這款 App 約有 1,745 萬名用戶，員工資料也可能在內。可能外洩的項目包括會員編號、姓名、電話、生日、電子郵件、肯德基卡號與個人識別碼，以及連結外部服務帳號的資訊。公司說沒有保存信用卡號，App 採電子郵件驗證，因此沒有密碼外洩。日本肯德基在全國有 1,335 家門市。",
+ "dive_html": "又一起從數據分析外包商外洩的案例：公司自己的系統沒被攻破，會員資料卻整批交在別人手上。串接分析平台時，應只送去識別化的欄位；電話與生日這類資料對分析用處有限，外洩後卻最容易被拿來詐騙。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "最多約 1,745 萬名 App 用戶及員工"
+  },
+  {
+   "name": "處置",
+   "html": "調查中；用戶應提防冒名的簡訊與郵件"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "time": "2026-12-24T22:00:43+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

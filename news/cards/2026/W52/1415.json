@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1415",
+ "title": "iPhone 開著 AirDrop 就可能被接管，研究團隊示範零點擊攻擊",
+ "line": "設成「僅限聯絡人」也擋不住，iOS 27.3.1 已修補關鍵漏洞",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T06:22:00+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple",
+   "Calif"
+  ],
+  "person": [
+   "Stefan Esser"
+  ],
+  "keyword": [
+   "CVE-2026-114015",
+   "AirDrop",
+   "iOS 27.3.1",
+   "零點擊"
+  ]
+ },
+ "summary_html": "資安公司 Calif 的 Stefan Esser 12 月 24 日發表研究，指蘋果剛修補的加密連線漏洞 CVE-2026-114015，除了能攔截流量，還能用來發動 AirDrop 零點擊攻擊。團隊示範用一台筆電，對 iOS 27.3 的 iPhone 18 Pro 傳送惡意 PDF；手機的 AirDrop 設為「僅限聯絡人」，全程無人觸碰，最後仍被完全接管。漏洞讓筆電冒充機主本人，手機因此自動接收並打開檔案，後續再搭配團隊自有的漏洞突破沙盒與核心。這些後段漏洞的細節尚未公開，團隊提供了可從系統紀錄查驗的入侵跡象。比對韌體顯示，蘋果在 27.3.1 修正了相關函式。",
+ "dive_html": "整條攻擊鏈要在附近、還要另外的未公開漏洞，一般人短期被打中的機率不高。但前兩步已足以把「要點開檔案」的攻擊變成免互動，公開後別人能接上自己的漏洞。公司測試機與主管手機應先更新，暫時不能更新的就關掉 AirDrop。",
+ "image": {
+  "url": "https://calif.io/og/airdrop.jpg",
+  "source_url": "https://calif.io/research/airdrop",
+  "name": "calif.io"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "iOS 27.3（示範機型 iPhone 18 Pro），CVE-2026-114015；嚴重度原文未提供；利用狀態：已有 PoC（研究團隊影片示範）"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 iOS 27.3.1；無法更新時關閉 AirDrop"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "AirDrop Me If You Can",
+   "url": "https://calif.io/research/airdrop",
+   "time": "2026-12-25T06:22:00+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "5 points",
+   "family": "calif.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

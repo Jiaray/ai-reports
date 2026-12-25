@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1414",
+ "title": "Debian 的 anacron 被藏後門一年，特定檔案可用 root 執行",
+ "line": "Google 研究員稽核時發現，版本 2.3-46 至 2.3-53 受影響",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T04:11:52+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高",
+  "thread": [
+   "anacron 後門事件"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Debian"
+  ],
+  "person": [
+   "Charlie Schaezlein"
+  ],
+  "keyword": [
+   "anacron",
+   "後門",
+   "供應鏈攻擊",
+   "Linux"
+  ]
+ },
+ "summary_html": "Google 研究員 Charlie Schaezlein 等人 12 月 23 日在 oss-security 郵件論壇揭露，稽核 Debian 套件時，發現排程工具 anacron 自 2025 年 12 月起被植入後門，影響 2.3-46 至 2.3-53。後門藏在一項「驗證 anacron 檔案雜湊」的錯誤修正裡，而當初回報錯誤與提交修正的是同一人。它會檢查暫存目錄中符合特定名稱、大小正好 4KB 的檔案，雜湊相符就以 root 權限執行；用來比對的雜湊則偽裝在錯誤訊息文字中。研究員不知道實際的攻擊內容，推測是用來再載入其他程式碼。",
+ "dive_html": "手法類似 XZ 事件：自己報錯、自己修，把後門包在看似加強安全的改動裡。它只認特定檔案，外人很難濫用，但持有者只要有本機寫檔能力就能取得 root。Debian 系的伺服器與以它為底的容器映像都該查套件版本，衍生發行版是否受影響還要看各家公告。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Debian anacron 2.3-46 至 2.3-53；CVE 與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本原文未提供；先查 anacron 版本，不需要的環境移除，並留意 Debian 公告"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "time": "2026-12-25T04:11:52+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "69 points",
+   "family": "openwall.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

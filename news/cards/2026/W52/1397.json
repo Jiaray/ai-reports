@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1397",
+ "title": "盜刷程式擴及 8 國逾 300 個付款頁，繳稅、罰單入口也中招",
+ "line": "上月發現的美國報紙結帳頁遭駭，只是同一行動的一部分",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T22:09:37+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Guardio Labs"
+  ],
+  "keyword": [
+   "信用卡側錄",
+   "付款頁"
+  ]
+ },
+ "summary_html": "資安公司 Guardio Labs 的研究指出，上個月在數十個美國報紙結帳頁發現的信用卡竊取程式，其實屬於一個更大的行動，範圍橫跨八個國家、超過 300 個付款頁面。受影響的類型包括停車罰單與公用事業的繳費入口，也有稅務與社會安全入口。攻擊者在付款頁植入載入程式，在使用者輸入卡片資料時竊取。可得的報導摘要沒有說明攻擊者如何進入網站、有多少張卡被竊，也沒有列出受害機構。",
+ "dive_html": "受害頁面多是民眾非繳不可的公共服務，很難靠「避開可疑網站」自保，開啟刷卡通知比較實際。有自家結帳頁的團隊應盤點頁面載入的所有腳本，並對內容變動設告警。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "8 個國家、逾 300 個付款頁面；ICSDA 標示高危"
+  },
+  {
+   "name": "處置",
+   "html": "網站端盤點付款頁的第三方腳本、設定內容安全政策；民眾啟用交易通知，發現異常立即停卡"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "time": "2026-12-24T22:09:37+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

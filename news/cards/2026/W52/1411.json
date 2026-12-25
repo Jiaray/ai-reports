@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1411",
+ "title": "GitHub 推送保護再擋 8 類憑證，含 GitLab 與 Docker Swarm 金鑰",
+ "line": "誤把金鑰寫進程式碼時，推送當下就會被攔住",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T06:22:50+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "GitLab",
+   "Cloudflare"
+  ],
+  "keyword": [
+   "推送保護",
+   "GitHub Secret Protection",
+   "CI/CD",
+   "Docker Swarm"
+  ]
+ },
+ "summary_html": "GitHub 12 月 22、23 日更新憑證掃描，推送保護預設多攔 8 類憑證：Confluent Cloud API 機密、GitLab 管線觸發權杖、Docker Swarm 解鎖金鑰、Buildkite 使用者權杖、Cloudflare Access 服務權杖、Firebase Cloud Messaging 伺服器金鑰、Flickr API 金鑰與 Siemens Code 權杖。開發者把它們寫進程式碼並推送時，會直接被擋下。公開儲存庫免費使用，私有與內部儲存庫須購買 GitHub Secret Protection。CrowdStrike 與 GoDaddy 的 3 類憑證只會發出警示，不會攔截。",
+ "dive_html": "GitLab 管線觸發權杖沿用建立者的專案權限，外流可能讓人擅自啟動部署，這次補上很實用。私有儲存庫若沒買付費功能，仍要靠提交前掃描；已經推上去的金鑰應視為外洩，直接撤銷重發，只刪除提交沒有用。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/05-1440x630.png",
+  "source_url": "https://www.ithome.com.tw/news/181662",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用上述服務、程式碼放在 GitHub 的團隊；ICSDA 標示低危"
+  },
+  {
+   "name": "處置",
+   "html": "確認已啟用推送保護；私有儲存庫評估 GitHub Secret Protection，並指定專人處理只警示的憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "GitHub推送保護再擋8類憑證",
+   "url": "https://www.ithome.com.tw/news/181662",
+   "time": "2026-12-25T06:22:50+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

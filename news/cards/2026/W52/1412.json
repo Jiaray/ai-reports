@@ -1,0 +1,97 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1412",
+ "title": "刑事局打詐誤封 AWS 共用網域，LINE Pay、遊戲中斷逾 1.5 小時",
+ "line": "清單列入整個 cloudfront.net，去年 Azure 也曾被誤封",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T06:22:50+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "意外事故",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "電信",
+   "遊戲"
+  ],
+  "org": [
+   "刑事局",
+   "TWNIC",
+   "AWS",
+   "LINE Pay",
+   "SHOPLINE",
+   "中華電信"
+  ],
+  "keyword": [
+   "cloudfront.net",
+   "DNS RPZ",
+   "詐欺犯罪危害防制條例"
+  ]
+ },
+ "summary_html": "台灣網路資訊中心（TWNIC）證實，12 月 23 日下午收到刑事局依詐防條例作成的處分，停止解析清單包含 AWS 內容傳遞服務的共用網域 cloudfront.net。TWNIC 下午 4 時 51 分執行封鎖，LINE Pay、SHOPLINE、公視新聞網與多款網路遊戲隨即異常，6 時 25 分恢復解析，歷時 1 小時 34 分鐘。民間實測發現，中華電信 HiNet 的 DNS 到約 7 時 27 分才正常。TWNIC 表示只負責執行，對封鎖對象沒有裁量權。去年 7 月，Azure 的共用網域 azurewebsites.net 也曾被誤封近兩小時。報導截稿前，刑事局沒有說明為何列入整個網域。",
+ "dive_html": "同樣的錯誤隔年重演，顯示清單送出前缺少自動比對雲端共用網域的關卡。遊戲與網站團隊可以做的是：用自有網域介接 CDN，不直接使用 cloudfront.net 子網域，並從不同電信的 DNS 監測解析結果，才能快速分辨是自己故障還是被封。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/dns_rpz_960x420.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181659",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 cloudfront.net 子網域的網站、App 與遊戲；ICSDA 標示中危"
+  },
+  {
+   "name": "處置",
+   "html": "已恢復解析；建議改用自有網域、準備備援路徑，並監控各電信業者的 DNS"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "封詐騙順便封了半個網路",
+   "url": "https://www.ithome.com.tw/news/181659",
+   "time": "2026-12-25T06:22:50+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

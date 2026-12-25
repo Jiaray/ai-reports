@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1407",
+ "title": "OpenAI 推現成程式碼審查代理，唯讀 GitHub 就能查 PR 會弄壞什麼",
+ "line": "沿用 OpenAI 內部審查的提示與設定，目前是 Agents API 測試版",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "GitHub"
+  ],
+  "keyword": [
+   "Agents API",
+   "程式碼審查",
+   "Pull Request"
+  ]
+ },
+ "summary_html": "OpenAI 在 Agents API 測試版提供預建的程式碼審查代理，沿用公司內部審查 PR 的許多提示、技能與設定，團隊可以拿來當範本。它會比較最新提交與兩個分支的共同祖先，拿同一組輸入走過新舊兩版，找出可能壞掉的地方；每個疑似問題還要找到真的會觸發它的呼叫端，並檢查有沒有測試或防護能排除，最後依影響排序並引用程式碼。代理不需要沙盒，只要 GitHub 儲存庫內容與 PR 的讀取權限。單次工作階段可覆寫設定，例如讓一個子代理查呼叫端、另一個查測試。",
+ "dive_html": "「先找到觸發路徑才回報」針對的是 AI 審查最惱人的誤報。導入時權杖要限定儲存庫並維持唯讀，別放進提示或程式碼；文件沒有給誤報率，建議先拿已知有回歸的舊 PR 試跑。",
+ "image": {
+  "url": "https://developers.openai.com/og/api/docs/guides/agents-api/prebuilt-agents/code-review.png",
+  "source_url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+  "name": "developers.openai.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "OpenAI's Code Review Agent",
+   "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "developers.openai.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

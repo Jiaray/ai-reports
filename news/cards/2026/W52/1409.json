@@ -1,0 +1,107 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1409",
+ "title": "Codex 突然不肯寫 MIDI 與樂譜，改要用 OpenAI 新的音效外掛",
+ "line": "用戶抱怨生成的音檔無法取代可編輯的樂譜，HN 討論破 400 分",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T13:23:39+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Codex",
+   "MIDI",
+   "Sound 外掛"
+  ]
+ },
+ "summary_html": "Codex 用戶 12 月 24 日在官方 GitHub 儲存庫回報，OpenAI 加入 Sound 功能後，ChatGPT 與 Codex 會拒絕直接用 MIDI、樂譜或程式碼作曲，即使完全沒有牽涉受著作權保護的素材。回報者使用 codex-cli 0.179.0 與 Astra-6.3，說模型不是拒絕，就是先生成 WAV 音檔再嘗試轉譜。他強調可編輯的 MIDI 與生成音檔是完全不同的工作流程，要求恢復原功能，並允許停用 Sound。這則回報獲得數十個讚，在 Hacker News 也超過 400 分，不少標題直指 OpenAI「禁止」用 Codex 作曲。",
+ "dive_html": "目前只有用戶回報，沒看到 OpenAI 說明，還分不清是刻意限制還是新外掛的副作用。用 Codex 做遊戲音效或程式配樂的人，更新前可先固定舊版並測試既有提示。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/8311972de489fac345e34b77cdb78709992535a90a77f197a0c4bbade14d2d51/openai/codex/issues/70477",
+  "source_url": "https://github.com/openai/codex/issues/70477",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "time": "2026-12-25T04:02:13+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "439 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51042083",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "time": "2026-12-24T20:47:51+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "343 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51036911",
+   "family": "reddit.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "time": "2026-12-24T13:23:39+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "198 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51033607",
+   "family": "reddit.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 439,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

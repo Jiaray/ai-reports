@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1408",
+ "title": "Google 用多個 AI 代理解讀核磁共振光譜，20 題難題答對 95%",
+ "line": "結合化學規則、3D 模型與代理協作，正確率近單一代理的兩倍",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T08:00:00+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "醫藥與生技"
+  ],
+  "org": [
+   "Google Research"
+  ],
+  "keyword": [
+   "NMR",
+   "分子結構",
+   "Antigravity"
+  ]
+ },
+ "summary_html": "Google Research 12 月 23 日發表一套由科學家引導的 AI 系統，能從核磁共振（NMR）原始光譜推回分子結構。同一個分子式可能對應數百萬種結構，訊號又常重疊，複雜分子往往要再做耗時的二維實驗。系統把化學規則工具、3D 機器學習與 Antigravity 的多代理協作合在一起，先模擬候選分子的光譜，再與實測的一維氫譜、碳譜比對排序；若仍有相近異構物，就指出該用二維實驗確認哪些訊號。在 20 題高難度測試中，它答對 95% 的結構，接近單一代理的兩倍，也勝過前沿 AI 模型。",
+ "dive_html": "做法的重點是讓代理的猜測能被物理模擬檢驗，不只靠模型直接給答案。不過 20 題樣本很小，95% 只差一題，是否適用於混合物或雜訊高的實驗室資料還要更大規模測試。",
+ "image": {
+  "url": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+  "source_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "name": "research.google"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "time": "2026-12-24T08:00:00+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "research.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

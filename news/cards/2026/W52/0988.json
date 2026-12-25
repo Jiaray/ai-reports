@@ -5,8 +5,8 @@
  "line": "預設開放註冊的環境都受影響，目前沒有公布修補版本",
  "born_at": "2026-12-24T08:49:01+08:00",
  "first_reported_at": "2026-12-24T00:09:00+08:00",
- "updated_at": "2026-12-24T08:49:01+08:00",
- "version": 1,
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -85,13 +85,34 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "一字之差奪走管理員帳號",
+   "url": "https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html",
+   "time": "2026-12-25T06:22:50+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-25T08:47:41+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 ICSDA 整理 CSO Online 報導，同批公告還有第二個嚴重漏洞 CVE-2026-159120（CVSS 3.1 為 9.4）：密碼重設的缺陷可能洩漏有效的重設憑證，影響從 LDAP 或 SAML 改為本機驗證、因而沒有本機密碼的帳號，範圍是 7.0.23 之前的 7.0 版與 8.0.25 之前的 8.0 版。CVE-2026-155101 則已有公開的概念驗證，帳號名稱只要含有「i」或「s」就可能中招。截至 12 月 24 日沒有公開的實際利用回報。報導建議立即升級；無法當天修補的先關閉自助註冊、把主控台移出網際網路，再查稽核日誌有沒有無人申請的密碼重設與相似的新帳號，測試與災難復原環境也要一併檢查。",
+   "update": "MongoDB Ops Manager 再揭露第二個嚴重漏洞，免登入接管手法已有公開驗證程式",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 3,
   "regions": 2,
-  "media_weight": 2,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

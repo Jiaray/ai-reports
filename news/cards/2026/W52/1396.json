@@ -1,0 +1,101 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1396",
+ "title": "PaperCut 列印伺服器零時差漏洞遭利用，修補版要等 12 月 28 日",
+ "line": "原廠籲立即切斷伺服器對外連線，最新版也受影響",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-24T21:02:50+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "PaperCut NG/MF 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "PaperCut",
+   "Anthropic"
+  ],
+  "keyword": [
+   "PaperCut NG",
+   "PaperCut MF",
+   "零時差漏洞"
+  ]
+ },
+ "summary_html": "列印管理軟體商 PaperCut 12 月 24 日警告，駭客正利用多個未修補漏洞，鎖定連上網際網路的 NG 與 MF 伺服器，手法是由 AI 產生的多步驟攻擊。公司從資安情報團體與 Anthropic 收到漏洞通報，預計 UTC 時間 12 月 28 日 23 時（台灣 29 日上午 7 時）釋出 26.0.8 與 25.0.15。技術細節與漏洞編號都還沒公布，但已確認剛推出的 26.0.7 與 25.0.14 受影響，24 版以前無法移植修補，須先升級。原廠說，業界觀察到修補釋出後 24 至 48 小時內，就會有自動化程式逆向出攻擊方法。這是近幾個月第二波針對其客戶的 AI 輔助攻擊。",
+ "dive_html": "沒有修補版又已遭利用，斷網是眼下唯一可靠的辦法。列印伺服器常與網域帳號整合，被接管後很容易往內網擴散，不該當成次要設備。還在用 24 版以前的單位，要趁這幾天先完成升級，否則 28 日也裝不上。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "PaperCut NG／MF，已確認含 26.0.7 與 25.0.14；完整版本範圍與 CVE 編號原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "立即封鎖伺服器的網際網路存取，檢查陌生管理員帳號、不明外掛、遭竄改的紀錄與可疑對外連線；12 月 28 日修補版釋出後馬上更新"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "time": "2026-12-24T21:02:50+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "time": "2026-12-25T00:02:30+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

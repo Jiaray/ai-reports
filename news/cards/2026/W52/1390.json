@@ -1,0 +1,118 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1390",
+ "title": "新加坡公立醫療集團遭駭，110 萬人個資與慢性病代碼恐外洩",
+ "line": "駭客 8、9 月三度從問卷系統入侵，12 月 22 日才被發現",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T03:38:41+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "SG"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "NHG Health",
+   "Synapxe",
+   "新加坡衛生部"
+  ],
+  "person": [
+   "王乙康"
+  ],
+  "keyword": [
+   "CRM",
+   "個資外洩",
+   "工作階段金鑰"
+  ]
+ },
+ "summary_html": "新加坡公立醫療集團 NHG Health 與醫療科技機構 Synapxe 12 月 24 日公布，約 110 萬人的個資可能外洩，包括姓名、聯絡方式、身分證號、年齡與慢性病行政代碼。兩單位 12 月 22 日做資安檢查時發現異常，回查紀錄才知道，駭客在 8 月與 9 月三度進入客戶關係管理系統。入口是一套用來收集病患意見的問卷應用程式，攻擊者利用程式弱點並濫用工作階段金鑰，活動因此很難與正常存取區分。該系統放在外部雲端，與病歷、財務系統隔離，後兩者未受影響。衛生部長王乙康說，目前沒有證據顯示資料被竄改或外傳，也沒收到勒索，研判可能是有人利用 AI 工具伺機找漏洞。",
+ "dive_html": "弱點出在周邊的問卷工具，不是核心病歷系統，這類委外小系統常拿到大量個資卻少有人盯。三次入侵隔了三個多月才被發現，「沒有外傳證據」因此不等於沒有外傳，要看當時的紀錄是否完整。",
+ "image": {
+  "url": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261225/1920x1280_wmkn_093743600034_0.jpg",
+  "source_url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+  "name": "中央社 CNA"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "NHG Health 約 110 萬名病患與居民；病歷與財務資料未受影響"
+  },
+  {
+   "name": "處置",
+   "html": "已停用受影響帳號、關閉滿意度問卷，並加強檢查對外連網系統"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+   "url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+   "time": "2026-12-25T03:38:41+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "time": "2026-12-25T04:35:45+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+   "url": "https://www.ithome.com/1/047/257.htm",
+   "time": "2026-12-25T07:59:45+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

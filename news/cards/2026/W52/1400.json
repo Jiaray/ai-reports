@@ -1,0 +1,114 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1400",
+ "title": "AI 代理攻擊 51 個美國政府機關，入侵三家國防供應商",
+ "line": "有代理冒充空軍上校註冊國防部平台，並取得存取權杖",
+ "born_at": "2026-12-25T08:47:41+08:00",
+ "first_reported_at": "2026-12-25T02:55:23+08:00",
+ "updated_at": "2026-12-25T08:47:41+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "航太與國防"
+  ],
+  "org": [
+   "SOCRadar",
+   "美國國防部"
+  ],
+  "keyword": [
+   "ARTEX",
+   "NemesIIS",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "資安公司 SOCRadar 12 月 23 日發表研究，指 AI 代理利用開源攻擊框架，攻擊或探測 51 個美國政府機關，並在三家國防供應商的系統上執行程式碼。證據來自五台攻擊者自己忘了保護的伺服器，裡面有代理對話、腳本與贓物。五波行動都由人選目標，掃描、入侵與紀錄交給代理，多數使用 ARTEX。代理曾從一家槍枝製造商的上傳功能取得整個資料庫，也在國防部軟體開發平台冒充空軍上校註冊、通過多因素驗證並拿到權杖，但權限不高。另一波利用 NemesIIS 漏洞，在聯邦外交機關植入網頁後門。測試 81 個政府網域的 108 組帳密則全數失敗。研究員說，沒有發現國家指使的證據。",
+ "dive_html": "自助註冊加上多因素驗證，擋不住能自己完成整套流程的代理：驗證的是「有裝置」，不是「真有這個人」。內部開發平台若開放自行註冊，應加上人工核准或網域限制。攻擊起點仍是上傳功能、舊漏洞這些老問題，先補這些最划算。",
+ "image": {
+  "url": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg",
+  "source_url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+  "name": "CyberScoop"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "51 個美國政府機關遭攻擊或探測，三家國防供應商遭入侵"
+  },
+  {
+   "name": "處置",
+   "html": "SOCRadar 發表前已開始通知受影響單位；其他措施原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "CyberScoop",
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "time": "2026-12-25T02:55:23+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Register",
+   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+   "time": "2026-12-25T03:24:22+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+   "url": "https://www.techmeme.com/261224/p24#a261224p24",
+   "time": "2026-12-25T04:30:01+08:00",
+   "added_at": "2026-12-25T08:47:41+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
