@@ -26,11 +26,11 @@
 
 | 屆 | 場次 | 日期 | 狀態 | 說明 | 依據 | 查證日 |
 |---|---|---|---|---|---|---|
-| 2027 | 庫肯霍夫花園 | 2027/03/18–2027/05/09 | 已公布 | 最推薦 4/14–4/18，有花車遊行；花田多半這時最盛 | 〔主辦〕[庫肯霍夫花園](https://keukenhof.nl/nl/) | 2026/12/24 |
-| 2027 | 花車布置日 | 2027/04/14–2027/04/16 | 已公布 | 在諾德韋克豪特；4/16 只開到上午 11 點 | 〔主辦〕[花車布置日](https://www.bloemencorso-bollenstreek.nl/nl/bezoekersinfo/opbouwdagen) | 2026/12/24 |
-| 2027 | 夜間點燈花車 | 2027/04/16 | 已公布 | 入夜後繞行諾德韋克豪特村中心 | 〔主辦〕[夜間點燈花車](https://www.bloemencorso-bollenstreek.nl/nl/bezoekersinfo/verlicht-bloemencorso) | 2026/12/24 |
-| 2027 | 花車遊行 | 2027/04/17 | 已公布 | 2026 年是 9 點從諾德韋克出發，21:30 才到哈倫 | 〔主辦〕[遊行路線](https://www.bloemencorso-bollenstreek.nl/bezoekersinfo/de-route) | 2026/12/24 |
-| 2027 | 花車展示 | 2027/04/18 | 已公布 | 在哈倫市中心，下午快結束時撤走 | 〔主辦〕[花車展示](https://www.bloemencorso-bollenstreek.nl/bezoekersinfo/praalwagen-expo) | 2026/12/24 |
+| 2027 | 庫肯霍夫花園 | 2027/03/18–2027/05/09 | 已公布 | 最推薦 4/14–4/18，有花車遊行；花田多半這時最盛 | 〔主辦〕[庫肯霍夫花園](https://keukenhof.nl/nl/) | 2026/12/26 |
+| 2027 | 花車布置日 | 2027/04/14–2027/04/16 | 已公布 | 在諾德韋克豪特；4/16 只開到上午 11 點 | 〔主辦〕[花車布置日](https://www.bloemencorso-bollenstreek.nl/nl/bezoekersinfo/opbouwdagen) | 2026/12/26 |
+| 2027 | 夜間點燈花車 | 2027/04/16 | 已公布 | 入夜後繞行諾德韋克豪特村中心 | 〔主辦〕[夜間點燈花車](https://www.bloemencorso-bollenstreek.nl/nl/bezoekersinfo/verlicht-bloemencorso) | 2026/12/26 |
+| 2027 | 花車遊行 | 2027/04/17 | 已公布 | 2026 年是 9 點從諾德韋克出發，21:30 才到哈倫 | 〔主辦〕[遊行路線](https://www.bloemencorso-bollenstreek.nl/bezoekersinfo/de-route) | 2026/12/26 |
+| 2027 | 花車展示 | 2027/04/18 | 已公布 | 在哈倫市中心，下午快結束時撤走 | 〔主辦〕[花車展示](https://www.bloemencorso-bollenstreek.nl/bezoekersinfo/praalwagen-expo) | 2026/12/26 |
 
 ## 為什麼值得去
 
@@ -45,10 +45,10 @@
 
 | 項目 | 必要 | 開放 | 截止 | 狀況 | 備註 | 去哪訂 | 查證日 |
 |---|---|---|---|---|---|---|---|
-| 庫肯霍夫門票 | 必訂 | － | 2027/05/09 | 買得到 | 2027 年成人線上 21 歐元起、現場 27 歐元起；要選日期與入園時段；不能退，可改期到入園前 24 小時 | https://tickets.keukenhof.nl/en-US/tickets | 2026/12/24 |
-| 庫肯霍夫門票＋巴士聯票 | 選訂 | 2027/01 | 2027/05/09 | 未開賣 | 官方寫 1 月中旬開賣；2027 年票價沒查到 | https://tickets.keukenhof.nl/en-US/tickets | 2026/12/24 |
-| 4/16 夜間點燈花車看台票 | 選訂 | － | 2027/04/16 | 沒了 | 諾德韋克豪特；原價 47.5 歐元 | https://shop.bloemencorso-bollenstreek.nl/product/tribuneplaats-noordwijkerhout/ | 2026/12/24 |
-| 4/17 花車遊行看台票 | 選訂 | － | 2027/04/17 | 快賣完 | 29.5 歐元起；利瑟市區已完售，其他鎮還有。不買票也能站在路邊看 | https://shop.bloemencorso-bollenstreek.nl/ | 2026/12/24 |
+| 庫肯霍夫門票 | 必訂 | － | 2027/05/09 | 買得到 | 2027 年成人線上 21 歐元起、現場 27 歐元起；要選日期與入園時段；不能退，可改期到入園前 24 小時 | https://tickets.keukenhof.nl/en-US/tickets | 2026/12/26 |
+| 庫肯霍夫門票＋巴士聯票 | 選訂 | 2027/01 | 2027/05/09 | 未開賣 | 官方寫 1 月中旬開賣；2027 年票價沒查到 | https://tickets.keukenhof.nl/en-US/tickets | 2026/12/26 |
+| 4/16 夜間點燈花車看台票 | 選訂 | － | 2027/04/16 | 沒了 | 諾德韋克豪特；原價 47.5 歐元 | https://shop.bloemencorso-bollenstreek.nl/product/tribuneplaats-noordwijkerhout/ | 2026/12/26 |
+| 4/17 花車遊行看台票 | 選訂 | － | 2027/04/17 | 快賣完 | 29.5 歐元起；利瑟市區已完售，其他鎮還有。不買票也能站在路邊看 | https://shop.bloemencorso-bollenstreek.nl/ | 2026/12/26 |
 
 ## 怎麼安排
 
