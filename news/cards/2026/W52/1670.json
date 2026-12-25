@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1670",
+ "title": "armanlife/arman-vpn-client：非官方的 Firefox VPN 用戶端",
+ "line": "用 Firefox 帳號連線，每月 50GB，與 Mozilla 無關",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mozilla",
+   "Fastly"
+  ],
+  "keyword": [
+   "Arman VPN",
+   "Firefox VPN",
+   "HTTP/3",
+   "uTLS"
+  ]
+ },
+ "summary_html": "Arman VPN 是用 Go 寫的開源用戶端，讓使用者以 Firefox 帳號，把流量經 Mozilla 的伺服器（架在 Fastly 上）傳送，支援 Android、Windows、macOS 與 Linux。README 說每個帳號每月 50GB 免費，可依延遲挑伺服器、設定略過 VPN 的網站與 App，並支援 HTTP/3 與加密 DNS；連線會模仿 Firefox 的 TLS 指紋，網路受阻時還有分段與中繼選項。Linux 伺服器可用網頁面板管理。專案聲明與 Mozilla 完全無關，未獲授權或背書。",
+ "dive_html": "技術上可看它如何重用瀏覽器的 VPN 服務，但模仿官方用戶端可能違反服務條款，帳號有被停用的風險。流量與登入憑證都交給第三方程式，不適合處理公司資料。安裝指令直接把網路腳本交給 shell 執行，應先看過內容。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1424291110/e2c5d5f2-e39c-49af-962a-bcc188b765b7",
+  "source_url": "https://github.com/armanlife/arman-vpn-client",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "armanlife/arman-vpn-client - Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "time": null,
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "+396 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

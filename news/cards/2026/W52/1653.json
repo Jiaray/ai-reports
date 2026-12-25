@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1653",
+ "title": "12 年後找到效能：編譯器修補讓 AMD 舊 FX 晶片最快快 12 倍",
+ "line": "開發者靠 AI 助理抓出 GCC 低效指令，但多數真實軟體差異不大",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": "2026-12-25T17:27:00+08:00",
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "AMD",
+   "GCC"
+  ],
+  "person": [
+   "Laurent Wandrebeck"
+  ],
+  "keyword": [
+   "GCC",
+   "FX-8370E",
+   "Piledriver",
+   "Excavator",
+   "AVX"
+  ]
+ },
+ "summary_html": "德國 ComputerBase 報導，開發者 Laurent Wandrebeck 用自家的 AMD FX-8370E 與 A10-8770E，在 AI 助理協助下找出 GCC 編譯器對舊款處理器產生低效指令的地方，並逐一實測，12 月 23 日送出第四版、共四個修補，等待 GCC 開發者審查。例如把一次 256 位元寫入拆成兩次 128 位元，個別運算快 3.1 至 5.4 倍；避開遮罩寫入後，合成測試 s161 由 26.26 秒縮到 2.14 秒。不過這項改動也有代價，部分測試慢約三倍，幾何平均反而少 1.5% 至 10%。在接近真實用途的 SQLite 與 Zstandard 測試中，Excavator 的改善也很小。",
+ "dive_html": "標題數字來自單一合成測試，不能當成整機變快。值得學的是方法：AI 負責提案，人用真硬體量測、把沒效的丟掉，這正是 AI 協助底層最佳化最可靠的用法。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/8/2-1a96f2c85c32595c/article-1280x720.1d7cb72f.jpg",
+  "source_url": "https://www.computerbase.de/news/prozessoren/12-jahre-spaeter-entwickler-findet-leistungsreserven-in-amds-alten-fx-cpus.100979/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Späte Erkenntnis: Entwickler entlockt AMDs FX-CPUs punktuell die zwölf­fache Leistung",
+   "url": "https://www.computerbase.de/news/prozessoren/12-jahre-spaeter-entwickler-findet-leistungsreserven-in-amds-alten-fx-cpus.100979/",
+   "time": "2026-12-25T17:27:00+08:00",
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

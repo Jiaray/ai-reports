@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1665",
+ "title": "Ruby 4.1 發布：ZJIT 可用於正式環境，啟動快 3.8 倍",
+ "line": "新 JIT 多項測試超越 YJIT，錯誤提示套件改為需要時才載入",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": "2026-12-25T10:58:54+08:00",
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Nithin Bekal",
+   "hsbt"
+  ],
+  "keyword": [
+   "Ruby 4.1",
+   "ZJIT",
+   "YJIT",
+   "Ractor",
+   "Rails"
+  ]
+ },
+ "summary_html": "開發者 Nithin Bekal 整理 12 月 25 日發布的 Ruby 4.1 重點。去年才加入的 JIT 編譯器 ZJIT 已可用於正式環境，多項效能測試超越 YJIT，其他只略慢；YJIT 暖機時仍較快，作者建議依自己的工作負載挑選。錯誤顯示相關的 gem 改成延後載入，在 M1 Pro 上腳本啟動時間由 114 毫秒降到 30 毫秒。平行執行的 Ractor 有了自己的垃圾回收，已能渲染全新的 Rails 專案，但複雜應用還不行。語法上允許方法參數結尾加逗號，並新增 AbstractMethodError、Enumerator::Lazy#tap_each、Module#descendants，`String#tr` 也能傳入雜湊。<a href=\"https://news.ycombinator.com/item?id=51045612\" target=\"_blank\" rel=\"noopener\">HN 討論</a>",
+ "dive_html": "對 Rails 團隊，升級的明顯好處是啟動變快，跑大量短命腳本或測試的 CI 最有感。切換到 ZJIT 前先用正式流量比對記憶體與延遲。Ractor 還不適合上線。作者說這不是完整清單，升級前仍要查官方的不相容變更。",
+ "image": {
+  "url": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+  "source_url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "name": "nithinbekal.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "time": "2026-12-25T10:58:54+08:00",
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "198 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51045612",
+   "family": "nithinbekal.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 198,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

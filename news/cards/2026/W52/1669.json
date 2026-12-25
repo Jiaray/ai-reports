@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1669",
+ "title": "ccch1mneyyy/dsh-Go：把 DeepSeek 等編碼代理裝進手機",
+ "line": "可在手機本機執行，也能用 SSH 遙控電腦上的代理",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "DeepSeek"
+  ],
+  "keyword": [
+   "dsh-Go",
+   "DeepSeek Harness",
+   "Claude Code",
+   "Codex",
+   "ACP",
+   "MCP"
+  ]
+ },
+ "summary_html": "dsh-Go 是社群開發的 DeepSeek Harness 用戶端，以 Dart 寫成，支援 Android、iOS、鴻蒙、Windows、macOS 與 Linux。同一個介面可切換 Claude Code、Codex、Gemini CLI、OpenCode 等代理，也能經 SSH 連到沒安裝 DSH 的主機。「Agent Hive」把手機、電腦與伺服器上的代理放在同一張地圖，可分工或各自思考，權限逐一設定，待核准的指令集中排隊。它也支援 MCP、飛書與 Notion 等連接器，並可選擇讓代理操作手機；README 說，密碼與付款等敏感步驟預設封鎖。iOS 只提供未簽署的安裝檔，要自行簽署。",
+ "dive_html": "上榜原因是解決「離開電腦後怎麼管代理」，跨平台也做得比官方工具廣。但它能連 SSH、存 API 金鑰、控制手機，等於握有很大的權限，又是社群專案。要試用請用獨立金鑰與受限帳號，不要直接連正式主機。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/aef04a6b0ebf95a2b84a045bc8677b1d681995561e0013d8e349c76c32dfaa9e/ccch1mneyyy/dsh-Go",
+  "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "ccch1mneyyy/dsh-Go - dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "time": null,
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "+2,386 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

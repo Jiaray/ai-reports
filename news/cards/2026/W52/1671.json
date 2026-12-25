@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1671",
+ "title": "Gamer92000/echo-dot-assist：舊 Echo 改成不連亞馬遜的語音助理",
+ "line": "保留原廠收音與喚醒詞，接上 Home Assistant，但可能變磚",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Amazon"
+  ],
+  "keyword": [
+   "Home Assistant",
+   "Echo Dot",
+   "ESPHome",
+   "hassmic"
+  ]
+ },
+ "summary_html": "這個 C 語言專案把舊款 Amazon Echo 變成本機的 Home Assistant 語音裝置，不再連到亞馬遜。它保留 Echo 的麥克風處理與喚醒詞引擎，只移除 Alexa，改跑小型常駐程式 hassmic，Home Assistant 會自動辨識為 ESPHome 裝置。支援 Echo Dot 2、3 代、Echo 2 代、Echo Show 5 與 8 等型號，部分只要接 micro-USB，有些要拆機焊接，且必須是指定韌體版本。作者明說程式與文件由 AI（Claude）寫成、未經稽核，每款只在一台上試過；安裝會解鎖開機程式，可能把裝置弄壞，防火牆出錯也可能讓它暴露在網路上。",
+ "dive_html": "作者把「AI 寫的、沒稽核、風險自負」寫在最前面，這種揭露值得其他專案學。適合手邊有閒置 Echo、願意承擔報廢的玩家；試用時先放進隔離的物聯網網段。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/805a50358260eddf98fddc60bcaec6b8f90c96b8595cb9ce246970a51c376ea2/Gamer92000/echo-dot-assist",
+  "source_url": "https://github.com/Gamer92000/echo-dot-assist",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Gamer92000/echo-dot-assist - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "time": null,
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "+308 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

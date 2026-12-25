@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1672",
+ "title": "thesysdev/openui：讓模型邊生成邊畫出可互動介面",
+ "line": "自訂精簡語言，稱比 JSON 最多省 67% 的 token",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "OpenUI",
+   "生成式介面",
+   "React",
+   "Vue",
+   "Slack"
+  ]
+ },
+ "summary_html": "OpenUI 是 TypeScript 寫的生成式介面框架，核心是串流用的精簡語言 OpenUI Lang。開發者先定義允許使用的元件，框架據此產生提示詞，模型輸出後即時渲染成圖表、表單或表格，不必等整段完成。官方支援 React、Vue、Svelte、Angular、SwiftUI 與 Jetpack Compose，也能把同一份輸出變成 Slack、Teams、Discord、Telegram 與 WhatsApp 的互動訊息。README 稱比 JSON 最多省 67% token，並提醒專案沒有發行任何加密貨幣。",
+ "dive_html": "關鍵設計是「元件清單決定模型能畫什麼」，比讓模型直接寫 HTML 安全，風格也一致。省 token 的數字是自家說法，實際要看元件複雜度。已有設計系統的團隊可先拿客服或內部儀表板試做，並評估綁定自訂語言的長期成本。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc",
+  "source_url": "https://github.com/thesysdev/openui",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "thesysdev/openui - The Open Standard for Generative UI",
+   "url": "https://github.com/thesysdev/openui",
+   "time": null,
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "+301 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

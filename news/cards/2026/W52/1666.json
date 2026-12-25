@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1666",
+ "title": "Roc 0.1 推出：語言核心零副作用，讀寫全交給「平台」",
+ "line": "開發者試用後認為，這讓 Roc 程式易測試、也能嵌進別的程式",
+ "born_at": "2026-12-25T20:52:33+08:00",
+ "first_reported_at": "2026-12-25T04:40:16+08:00",
+ "updated_at": "2026-12-25T20:52:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Richard Feldman",
+   "Arjun Bajaj"
+  ],
+  "keyword": [
+   "Roc",
+   "函數式語言",
+   "sans-io",
+   "WebAssembly"
+  ]
+ },
+ "summary_html": "Arjun Bajaj 撰文介紹剛釋出 v0.1 的函數式語言 Roc，由 Richard Feldman 創造，可編譯成執行檔、函式庫與 WebAssembly。他最感興趣的設計是：Roc 標準庫完全沒有副作用，連睡眠、連線這類操作都不提供，要由外部的「平台」供應。會產生副作用的函式名稱必須以 `!` 結尾，純函式不能呼叫它們，由編譯器強制檢查。平台的宿主可以用 Rust、Zig、Go 或 C 寫成，只要提供記憶體管理與少數處理函式，其餘讀寫功能由開發者決定要開放什麼。<a href=\"https://news.ycombinator.com/item?id=51042528\" target=\"_blank\" rel=\"noopener\">HN 討論</a>",
+ "dive_html": "對遊戲與外掛系統很有想像空間：宿主只開放允許的功能，腳本就天然受限，類似沙盒，測試時也能換成假的讀寫。代價是生態很早期，每種用途都得有人維護平台，現階段適合實驗，不適合押正式產品。",
+ "image": {
+  "url": "https://arjunbajaj.com/og/roc-is-sans-io.png",
+  "source_url": "https://arjunbajaj.com/roc-is-sans-io/",
+  "name": "arjunbajaj.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
+   "time": "2026-12-25T04:40:16+08:00",
+   "added_at": "2026-12-25T20:52:33+08:00",
+   "heat_raw": "152 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51042528",
+   "family": "arjunbajaj.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 152,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
