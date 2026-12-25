@@ -1,0 +1,69 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1545",
+ "title": "ReSink：修好混合架構模型丟快取後不斷重複的毛病",
+ "line": "免訓練、延遲增加不到 0.7%，生成到百萬詞元仍不陷入迴圈",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "混合架構",
+   "KV 快取",
+   "注意力匯點",
+   "vLLM",
+   "SGLang"
+  ]
+ },
+ "summary_html": "混合語言模型交錯使用線性遞迴與注意力機制，以節省長文脈的快取記憶體。論文發現，丟掉較舊的 KV 快取、卻保留遞迴狀態時，這類模型會陷入嚴重的重複迴圈，純注意力模型則不會。作者檢視九個混合模型家族，找出原因：起始的零狀態會讓邊界詞形成「注意力匯點」，把狀態帶過切斷處就會抹掉它。據此提出的 ReSink 不必訓練，只讓邊界詞元從零狀態重新計算，其餘照常；不占額外快取欄位，延遲增加不到 0.7%。它在七種快取淘汰策略、三種稀疏路由、長影片問答與推理中途等情境都勝過既有方法，生成到 100 萬詞元仍穩定，並可直接接上未修改的 vLLM 與 SGLang。",
+ "dive_html": "價值在先找到病因再對症下藥，因此修法很小、部署成本低。自架混合架構模型、又靠淘汰快取省記憶體的團隊，遇到長對話鬼打牆時可以先查這個原因。限制是只處理淘汰快取造成的重複，其他原因的重複不會改善。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32186",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://huggingface.co/papers/2612.32186",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

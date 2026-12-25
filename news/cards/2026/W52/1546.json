@@ -1,0 +1,68 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1546",
+ "title": "WorldVerse：任意視角拼成同一個可走動的 3D 世界",
+ "line": "以相機姿態排序取代影格編號，重訪同一處也能保持一致",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "世界模型",
+   "影片擴散模型",
+   "3D Gaussian Splatting",
+   "RankRoPE"
+  ]
+ },
+ "summary_html": "WorldVerse 是一個影片擴散世界模型，想同時解決兩類舊方法的缺點：逐張生成視角的模型軌跡不順，沿軌跡生成影片的模型則浪費運算在過場畫面，重訪時又不一致。它有三項設計：逐影格編碼並用雙向注意力，一次就能處理分散、連續或混合的視角；RankRoPE 以相機姿態的排序取代影格編號，讓軌跡平順並記住去過的地方；再以點雲或 3D 高斯潑濺作為引導，維持沒看過區域的生成品質。作者另做出四步的自迴歸版本，支援串流與長距離探索。實驗顯示，它在單張圖片探索、稀疏視角合成與 3D 場景強化上表現出色。<a href=\"https://world-verse.github.io\" target=\"_blank\" rel=\"noopener\">專案頁</a>",
+ "dive_html": "關鍵新意是把「第幾格」換成「相機在哪」，模型因此能把視角當成空間而不是時間來記。對遊戲與虛擬場景製作，這有助於由少量參考圖搭出可走動的原型。論文摘要沒有列出具體分數與硬體需求，是否能即時互動還要看全文。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39578/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39578",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://huggingface.co/papers/2612.39578",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+29",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

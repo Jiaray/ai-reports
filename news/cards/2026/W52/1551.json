@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1551",
+ "title": "RetakeBench：影片模型換鏡頭常失準，現行評分卻給高分",
+ "line": "83 個案例、七個模型實測，CLIP 與 FID 會獎勵沒照軌跡走的影片",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "RetakeBench",
+   "鏡頭重導",
+   "影片生成",
+   "評測基準"
+  ]
+ },
+ "summary_html": "「鏡頭重導」是把單鏡頭影片改成沿另一條軌跡重拍。論文指出，近來的影片模型雖能產生看似合理的結果，卻可能沒照指定軌跡、讓移動主體變形，或放錯位置，而現有評測抓不到。作者推出 RetakeBench，針對真實動態影片與極端視角變化：先把每支來源影片重建成 4D 場景並補齊主體，做成接近標準答案的參考，再沿多條軌跡重拍，據此計算鏡頭準確度，並提出「物體保真度」。以 83 個案例測試七個模型後發現，CLIP、FID／FVD 與 VBench 常把高分給偏離軌跡或主體崩壞的影片，作者的指標則與人類判斷一致。",
+ "dive_html": "它提醒使用者，影片生成的排行榜分數不等於鏡頭聽話。挑工具做分鏡或廣告時，最好自己用大角度運鏡測一次。限制在參考答案本身也是重建出來的，重建品質差的影片，評分可能跟著失準。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41441/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41441",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+   "url": "https://huggingface.co/papers/2612.41441",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

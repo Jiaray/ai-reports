@@ -1,0 +1,68 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1563",
+ "title": "SingVL：把八種專長併進一個視覺語言模型，拿內容審查試身手",
+ "line": "107 項評測的四大類平均都勝過原本的基礎模型",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SingVL",
+   "視覺語言模型",
+   "線上策略蒸餾",
+   "內容審查"
+  ]
+ },
+ "summary_html": "多模態模型整體能力強，仍可能在局部辨識、時間推理、辨認被干擾的文字與專業知識上偏弱，分開加強也不保證單一模型能一起用。SingVL 以四階段迴圈處理：先在八條專家路線各自強化，再用示範資料微調學生模型，接著以多位教師的分布做線上策略蒸餾，最後依評測結果找出錯誤、指引下一輪，過程中不直接合併專家權重。成品同時支援快速判斷與較慢的證據分析，並讓多條規則共用同一份內容的運算。作者以內容安全審查作為高難度應用，加入拒答校準與安全知識預訓練。107 項評測設定涵蓋一般能力、安全、內部專長與端到端審查四類，SingVL 的四類平均都勝過其基礎模型。",
+ "dive_html": "對經營社群或遊戲聊天室的平台，「一次讀圖、多條規則同時判」能直接壓低審查成本。成績只和自己的基礎模型比，其中兩類還是內部測試，外界無法重現，與其他審查模型孰優孰劣仍看不出來。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.33738/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.33738",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+   "url": "https://huggingface.co/papers/2612.33738",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

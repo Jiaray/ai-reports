@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1513",
+ "title": "Spine 4.2 WASM 版踩雷：動畫更新時記憶體越界、堆疊溢位",
+ "line": "Cocos 開發者附上重現專案與解法，官方尚未回覆",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T10:16:58+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Spine 4.2",
+   "WebAssembly",
+   "spine.wasm",
+   "記憶體越界"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 it4040 於 12 月 25 日回報，Spine 4.2 的 WASM 版有兩個錯誤。第一個是播放時拋出「memory access out of bounds」（記憶體存取越界），呼叫堆疊顯示發生在引擎骨骼系統每幀更新動畫的 updateAnimation；第二個是「Maximum call stack size exceeded」（呼叫堆疊溢位）。發文者附上約 6KB 的示範專案 SpineBugDemo.zip，並說裡面有解決方法，但文中沒有用文字說明觸發條件與修法，也沒有寫引擎版本。截至發文當天還沒有任何回覆，官方也沒有回應。",
+ "dive_html": "WASM 的記憶體越界通常會讓整個骨骼系統停擺，不只壞一支動畫，用 Spine 4.2 的專案應該先下載示範專案，對照自己有沒有同樣的用法。升到 4.2 前，建議在目標平台跑過長時間換動畫的壓力測試。示範檔來自個人上傳，匯入前先在獨立專案檢查。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "Spine4.2 wasm版本的2个Bug，附Demo和解决方法",
+   "url": "https://forum.cocos.org/t/topic/178519",
+   "time": "2026-12-25T10:16:58+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "111 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

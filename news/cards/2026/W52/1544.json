@@ -1,0 +1,67 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1544",
+ "title": "Multivac-RSI：讓 AI 代理連自己的改進方法也能改",
+ "line": "用統一迴圈跑演化演算法，再用統一閘門管控各種設備的存取",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "遞迴自我改進",
+   "演化演算法",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "論文提出通用的遞迴自我改進平台 Multivac-RSI，目標是讓任何對象朝不同目標演化。平台由兩部分組成：「統一迴圈」可自由組合、執行中改寫演化演算法，而且能層層巢狀，讓代理反過來改進自己的改進方法；「統一閘門」則管控對各種設備與環境的存取，確保執行安全、評估可靠。作者在文字、影像、影片與音訊，以及 CPU、GPU、虛擬桌面、容器與 3D 模擬器上驗證，實驗涵蓋科學發現、電腦操作、機器人操控與網路最佳化，顯示演算法能即時自我調整，也能接上不同場景。",
+ "dive_html": "創新在把「改進的對象」與「改進的方法」放進同一個迴圈，並用閘門隔開實驗環境，這比單一任務的自動調參更通用。論文摘要沒有給出任何提升幅度，也沒說閘門擋下過什麼，是否真能累積進步還無從判斷。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39353/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39353",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+43",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

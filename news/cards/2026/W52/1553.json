@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1553",
+ "title": "空間編碼測驗：GPT-6.3 Astra 單張照片估深度，勝過五款專用模型",
+ "line": "測試模型能否把真實場景寫成可執行的 3D 程式，並交給機器人用",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "空間編碼",
+   "GPT-6.3 Astra",
+   "深度估計",
+   "視覺語言模型"
+  ]
+ },
+ "summary_html": "論文推出「Spatial Coding First Exam」基準，測試視覺語言模型能不能把真實場景重建成帶有實際尺寸、可執行的 3D 程式，涵蓋駕駛、室內與桌面環境，同時評估幾何、語意與視覺的準確度。結果顯示，GPT-6.3 Astra 只看一張沒有校正資訊的 RGB 照片，在六個資料集的平均深度誤差與準確率上，都勝過受測的五款專用深度模型。作者也做了模擬與實體實驗：三種模擬情境中，加上深度資訊的重建比只用照片的誤差更小、後續任務成功率更高；在重建場景裡規劃的軌跡，也能成功轉到實體機器人的操作任務。",
+ "dive_html": "通用模型在專用領域勝出，代表空間感可能已隨大模型訓練附帶學到，做深度估計的小模型得靠速度與成本競爭。但作者自己的實驗也顯示，補上深度資訊仍會更準，只靠一張照片還不夠。論文摘要沒有列出具體分數與執行成本。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39846/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39846",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+   "url": "https://huggingface.co/papers/2612.39846",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+7",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1555",
+ "title": "Human-Venus：把每個人當分析單位，看懂影片裡誰在做什麼",
+ "line": "八項公開的人物理解測試拿下七項第一，訓練資料逾 62 萬筆",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Human-Venus",
+   "Individua",
+   "多模態模型",
+   "人物理解"
+  ]
+ },
+ "summary_html": "多模態模型能詳細描述一件事，卻常說不清每個參與者各做了什麼。論文提出以個人為單位的理解框架，從五個面向把一個人的固定身分，與變動的外觀、動作和互動串起來，進而解釋當下的意圖。據此訓練的 Human-Venus，把不同來源的標註連成每個人的證據鏈，得到逾 62 萬筆多層次訓練資料，並以共用的低秩調整加上稀疏專家路由同時學習五個面向。作者另推出 Individua 基準，含 18 項子任務、5,000 題。與 14 款開源模型及 GPT-5.6-Sol、Gemini-3.7-Flash、Qwen3.8-Max 比較，Human-Venus 在 Individua 居冠，八項公開測試有七項第一，三項一般影片測試也勝過原本的基礎模型。",
+ "dive_html": "用途很廣，從體育分析到照護都用得上，但能持續辨識個人並推斷意圖，也正是監控最想要的能力，論文摘要沒有談到使用限制。成績最亮眼的 Individua 是作者自己出的考題，公開測試的七項第一比較有說服力。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32047/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32047",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+   "url": "https://huggingface.co/papers/2612.32047",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

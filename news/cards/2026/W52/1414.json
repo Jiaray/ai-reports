@@ -5,8 +5,8 @@
  "line": "Google 研究員稽核時發現，版本 2.3-46 至 2.3-53 受影響",
  "born_at": "2026-12-25T08:47:41+08:00",
  "first_reported_at": "2026-12-25T04:11:52+08:00",
- "updated_at": "2026-12-25T08:47:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -47,12 +47,17 @@
    "anacron",
    "後門",
    "供應鏈攻擊",
-   "Linux"
+   "Linux",
+   "CVE-2026-159651"
   ]
  },
  "summary_html": "Google 研究員 Charlie Schaezlein 等人 12 月 23 日在 oss-security 郵件論壇揭露，稽核 Debian 套件時，發現排程工具 anacron 自 2025 年 12 月起被植入後門，影響 2.3-46 至 2.3-53。後門藏在一項「驗證 anacron 檔案雜湊」的錯誤修正裡，而當初回報錯誤與提交修正的是同一人。它會檢查暫存目錄中符合特定名稱、大小正好 4KB 的檔案，雜湊相符就以 root 權限執行；用來比對的雜湊則偽裝在錯誤訊息文字中。研究員不知道實際的攻擊內容，推測是用來再載入其他程式碼。",
  "dive_html": "手法類似 XZ 事件：自己報錯、自己修，把後門包在看似加強安全的改動裡。它只認特定檔案，外人很難濫用，但持有者只要有本機寫檔能力就能取得 root。Debian 系的伺服器與以它為底的容器映像都該查套件版本，衍生發行版是否受影響還要看各家公告。",
- "image": null,
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+  "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -75,13 +80,35 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "time": "2026-12-25T13:46:28+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-25T14:48:52+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "這個後門已取得編號 CVE-2026-159651，CVSS 7.0 分。Debian 在 2.3-53.1 版撤回了有問題的程式碼，維護者 Salvatore Bonaccorso 說，目前仍不知道攻擊內容會是什麼。受影響的還有 Ubuntu 26.10（代號 Stonking）收錄的 2.3-50ubuntu1。惡意改動於 2025 年 12 月 16 日提交，另一處修改會在寫入日誌時隱藏這個工作；只要能在暫存目錄寫入符合特定雜湊的檔案，就能以 root 執行。",
+   "update": "anacron 後門修補版 2.3-53.1 釋出，Ubuntu 26.10 也受影響",
+   "refocus": false,
+   "dive_html": "修補版已經有了，處置可以從「查版本」改成「直接升到 2.3-53.1」。Ubuntu 26.10 使用者也要處理；其他 Ubuntu 版本是否受影響，報導沒有說明。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 0,
    "ptt": 0,

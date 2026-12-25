@@ -1,0 +1,69 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1556",
+ "title": "NPO：強化學習練推理又不忘本，解決非同步訓練崩潰",
+ "line": "用會往前看的錨點策略約束更新，一般文字能力幾乎不掉",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "強化學習",
+   "NPO",
+   "GRPO",
+   "離線策略",
+   "FP4"
+  ]
+ },
+ "summary_html": "以可驗證獎勵做強化學習能提升語言模型的推理能力，但實務上資料產生與訓練不同步、策略過時，常讓模型在加強特定能力時損失一般能力。論文指出，GRPO 等常用演算法在這種情境下會嚴重不穩，任務準確率崩落、一般文字的困惑度大幅偏移。作者提出的 Nesterov Policy Optimization（NPO）採用移動的錨點策略：以緩慢的參數平均抑制短期漂移，再往前看一步以跟上目前策略，更新時就向錨點靠攏，不必計算機率比值。在推理與多環境代理測試、FP4 非同步訓練的條件下，NPO 沒有崩潰，準確率明顯高於強基準，一般文字的困惑度也接近原模型。<a href=\"https://github.com/callsys/NPO\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "借用最佳化領域的老技巧處理新問題，實作應該不難，適合用低精度、非同步方式省成本的團隊試用。論文摘要沒有給出提升幅度；另外以困惑度代表「一般能力」較粗，實際對話或寫程式有沒有退步要另外測。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41057/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41057",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Nesterov Policy Optimization",
+   "url": "https://huggingface.co/papers/2612.41057",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+5",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1561",
+ "title": "Omni-Agent：讓任何語言模型讀懂地震波、醫學影像等 126 種資料",
+ "line": "開源框架免訓練，困難任務比 Claude Code 搭 Opus 5 高 12.5 分",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "Omni-Agent",
+   "代理框架",
+   "多模態",
+   "Claude Code"
+  ]
+ },
+ "summary_html": "作者整理出 126 種資料模態，發現原生全模態模型只能直接讀其中 15 種，編碼代理雖然幾乎什麼檔案都打得開，卻常誤讀內容。Omni-Agent 是開源的代理框架，不必訓練就能讓語言模型理解任意模態。它的想法是，模態沒有上限，但承載資料的形式有限：感知層替 11 種資料形式配上工具，先從位元組確認檔案該怎麼解碼，再由粗到細讀取；思考層則以多條獨立路徑解題，答案不一致時回頭重新量測檔案。在十個骨幹模型上，相較只給工具的代理，困難任務的感知平均提升 10.1 分、答案準確率提升 8.8 分。搭配 GPT-6.2-sol 時感知準確率達 98.1%，困難任務比 Claude Code 搭配 Claude Opus 5 高 12.5 分。",
+ "dive_html": "「先驗證檔案怎麼解碼」聽來基本，卻是代理讀資料最常出錯的地方，自己寫代理工具的人可以直接借用。多條路徑加重測會增加呼叫次數，論文摘要沒有交代成本；比較對象用的是 Opus 5，不是目前最新的版本。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35524/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.35524",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://huggingface.co/papers/2612.35524",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

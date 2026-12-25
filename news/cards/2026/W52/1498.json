@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1498",
+ "title": "亞旭 RTF3505VW 路由器漏洞有公開 PoC，免密碼就能取得 root",
+ "line": "問題出在博通 WPS 元件，西班牙電信 Movistar 用戶的光纖路由器受影響",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T11:09:24+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "ES"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "電信",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "亞旭",
+   "博通",
+   "Movistar"
+  ],
+  "keyword": [
+   "WPS",
+   "WPSplinter",
+   "RTF3505VW",
+   "緩衝區溢位"
+  ]
+ },
+ "summary_html": "開發者 Ionavel 在 GitHub 公開工具，把博通 WPS 元件 wps_monitor 的遠端執行漏洞攻擊（WPSplinter），移植到 Movistar 用戶使用的亞旭 RTF3505VW 光纖路由器。作者說明，攻擊者只要在 Wi-Fi 訊號範圍內，不必先連上網路、也不需要密碼，就能以 root 權限執行程式碼並接管 Wi-Fi。根本原因是 wps_monitor 重組分段訊息時，長度檢查可以被繞過，造成緩衝區溢位；這款路由器又沒有常見的記憶體防護。",
+ "dive_html": "漏洞在博通的共用元件，其他採用同一元件的家用路由器也可能受影響，不只這一款。攻擊者得在 Wi-Fi 範圍內，無法從網路大規模掃描，因此風險集中在住宅與小型辦公室。目前只有作者自己的說法，沒有看到亞旭、博通或電信商回應。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/cd5f1f11e452cf2ef5a68b2e6e45bac11d26f35f9452a1d78829a445f63ac555/Ionavel/WPSplinter-askey",
+  "source_url": "https://github.com/Ionavel/WPSplinter-askey",
+  "name": "GitHub"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "亞旭（Askey）RTF3505VW（Movistar 光纖路由器），韌體 ES_s00.00_g003_R3505VWSTD203_n43；CVE 與嚴重度原文未提供；利用狀態：已有 PoC"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本原文未提供；可先關閉路由器的 WPS 功能，並向電信業者詢問更新"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+   "url": "https://github.com/Ionavel/WPSplinter-askey",
+   "time": "2026-12-25T11:09:24+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "14 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51045685",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 14,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

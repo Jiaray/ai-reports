@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1499",
+ "title": "開發者教學：用筆電 TPM 鎖住 SSH 金鑰，偷走檔案也沒用",
+ "line": "改用 ssh-tpm-agent 後，金鑰只能在產生它的那台電腦使用",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-24T16:18:22+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "keyword": [
+   "SSH",
+   "TPM",
+   "ssh-tpm-agent",
+   "P-384",
+   "後量子密碼"
+  ]
+ },
+ "summary_html": "一名開發者 12 月 23 日撰文分享，如何把 SSH 金鑰綁在筆電的可信平台模組（TPM）。他多年來使用沒有密碼的長金鑰，覺得實體金鑰 Yubikey 太貴又容易遺失，後來改用 Foxboron 開發的 ssh-tpm-agent。金鑰的一部分留在 TPM 內，就算 .ssh 目錄外流，別台電腦也用不了。代價是設定稍複雜，偶爾要重啟代理程式；筆電遺失時仍有風險，因此他加上了密碼。目前支援 P-384 橢圓曲線，作者坦言這不是後量子演算法，預期 2030 年前還得再換一次。",
+ "dive_html": "近來竊取開發者憑證的惡意套件很多，把金鑰變成「拿走也沒用」能直接擋掉這類攻擊，效益比單純加長金鑰更大。導入前要先準備備援金鑰，主機板或筆電一壞，綁定的金鑰就救不回來；換電腦也得重新登記公鑰。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "以 SSH 金鑰登入伺服器或 Git 服務的開發者；內建 TPM 的 Linux 筆電"
+  },
+  {
+   "name": "處置",
+   "html": "安裝 tpm2-tools 與 ssh-tpm-agent，產生綁定裝置的新金鑰，再換掉遠端主機上的舊公鑰"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+   "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+   "time": "2026-12-24T16:18:22+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "30 points",
+   "family": "mkir.ch",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

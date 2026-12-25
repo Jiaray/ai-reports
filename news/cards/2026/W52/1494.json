@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1494",
+ "title": "Temurin Java 發行方金鑰外洩，下載連結一度被改指外部主機",
+ "line": "Adoptium 已更換全部機密並關閉下載 API，恢復時間未定",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T14:09:38+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Eclipse Adoptium",
+   "StepSecurity",
+   "SafeDep",
+   "GitHub",
+   "Datadog"
+  ],
+  "keyword": [
+   "Eclipse Temurin",
+   "供應鏈攻擊",
+   "簽章金鑰",
+   "GitHub Actions"
+  ]
+ },
+ "summary_html": "免費 Java 開發套件 Eclipse Temurin 的發行方 Adoptium 證實發生資安事件。12 月 24 日 15 時 26 分（UTC），機器人帳號 adoptium-bot 自行提出並合併一項改動，把 Linux 版 Temurin 17 的市集下載連結指向外部主機，15 時 31 分又全部還原，前後四分多鐘。資安公司 StepSecurity 查驗，偽造清單的簽章能通過官方市集金鑰的驗證，代表金鑰已外流。SafeDep 說，數小時前有人以兩個機器人帳號推送工作流程，把 CI 機密轉成十進位數字印在公開的 GitHub Actions 日誌，避開遮蔽機制。清單仍保留原本的檔名與雜湊值，會核對的用戶端會拒收。市集是否真的送出過被改的清單，還無法確定。有一則提交訊息自稱是獲授權的滲透測試，但沒有公開證實。",
+ "dive_html": "這次沒有釀成大禍，靠的是雜湊值沒被改，下一次未必如此。Datadog 6 月的樣本中，35% 的正式環境 Java 服務使用 Temurin，建置流程自動抓 JDK 的團隊應先檢查有沒有核對雜湊。使用 GitHub Actions 的專案也該記住，日誌遮蔽只認得原樣字串，換個編碼就會漏。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+  "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Eclipse Temurin 的 Java 環境，以及依賴 Adoptium 下載 API 的 CI；被改的是 Linux x64 版 Temurin JDK 17.0.21.1+2 的市集連結。研究人員沒有發現正式發行檔遭更動"
+  },
+  {
+   "name": "處置",
+   "html": "確認下載流程有核對 SHA-256 與 GPG 簽章；依賴下載 API 的 CI 會失敗，須改用其他官方來源或已驗證的快取"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "time": "2026-12-25T14:09:38+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1552",
+ "title": "同條件對打：影片世界模型控制機器人，多數任務勝過視覺語言模型",
+ "line": "114 項模擬任務贏 62 項，有干擾物時差距更大",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "機械與工業製造"
+  ],
+  "keyword": [
+   "WAM",
+   "VLA",
+   "Qwen3-VL",
+   "Wan2.2",
+   "機器人"
+  ]
+ },
+ "summary_html": "控制機器人的兩條路線，視覺語言動作模型（VLA）與世界動作模型（WAM），過去比較時常混雜骨幹與資料差異。這篇論文以規模相近的 Qwen3-VL-8B 與 Wan2.2-TI2V-5B 為骨幹，各配上設計相同、6.38 億參數的動作模組，用相同示範與訓練流程比較。WAM 在 LIBERO、RoboTwin、RoboCasa 的 114 項任務中贏 62 項、平手 20 項；加入擾動後，LIBERO-Plus 與 LIBERO-Pro 各 40 項任務分別贏 29 項與 32 項。真實世界四項任務，一般情境完成率為 78% 對 72%，有干擾物時為 40% 對 26.67%。作者指出優勢來自訓練時預測未來畫面，拿掉後 WAM 在六種設定全部落後。<a href=\"https://github.com/iPPLab/WAM-vs-VLA\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "最有價值的是消融結果：贏的不是影片骨幹本身，而是「預測未來」這項訓練目標，因此 VLA 陣營也可能借用。真實測試只有四項任務，干擾下 40% 的完成率也不高，還不足以判定哪條路線勝出。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41454/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41454",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "https://huggingface.co/papers/2612.41454",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

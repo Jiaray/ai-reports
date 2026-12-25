@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1550",
+ "title": "MoRA-World：讓機器人在生成畫面裡練習，成功率由 18% 升到 66%",
+ "line": "結合影片生成與 3D 引導，一次示範就能衍生出大量訓練場景",
+ "born_at": "2026-12-25T14:48:52+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-25T14:48:52+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "機械與工業製造"
+  ],
+  "keyword": [
+   "機器人學習",
+   "神經模擬器",
+   "MiniMax H3",
+   "具身智慧"
+  ]
+ },
+ "summary_html": "MoRA-World 是混合式神經模擬器，把影片生成與明確的 3D 引導結合，讓機器人不必一再重設真實場景。以 MiniMax H3 為基礎的影片模型，會依引導與初始畫面預測物體對動作的反應，並同步產生頭部與手腕視角。模型先用逾 5,000 小時、涵蓋七種機器人平台與人手的操作影片預訓練，再壓縮到每段四步去噪，可用 VR 以每秒 24 格遙控。訓練策略時，由程式代理把單次示範轉成任務程式，替新的擺放方式規劃動作、失敗後重新規劃，通過模擬驗證的軌跡再配上擬真畫面。三項桌面與兩項移動任務中，真實機器人的平均成功率由基準的 18% 升到 66%。",
+ "dive_html": "由物理引擎判斷對錯、生成模型只負責畫面，避開了世界模型常見的「看起來對、實際不成立」。這種分工比純影片模型更適合拿來訓練。測試只有五項任務，66% 離產線可用仍有距離，換到沒見過的物體表現如何也還不清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40964/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40964",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "https://huggingface.co/papers/2612.40964",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-25T14:48:52+08:00",
+   "heat_raw": "+14",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
