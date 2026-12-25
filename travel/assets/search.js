@@ -1,4 +1,4 @@
-/* 產生檔：trip-materials `npm run site -- --data`（src/site/atlas/status.ts、query.ts 抹型別），不手改。 */
+/* 產生檔：trip-materials `npm run site -- --data`（src/site/atlas/status.ts、src/site/atlas/query.ts、src/parse/events-rank.ts 抹型別），不手改。 */
 (() => {
 'use strict';
 // 頁面端營業判斷：只查 `atlas.ts` 預算的樣式表，不解析 `開放時間`。
@@ -62,7 +62,7 @@ function liveAt(p        , day        , minute        )       {
 /** `library/〔CC〕/01_metros.md`「地區中心」：使用者座標換成最近的地區 */
                                                                                                          
 
-                            
+                     
                            
                               
                                                          
@@ -82,14 +82,14 @@ function liveAt(p        , day        , minute        )       {
                                                                                             
 
 /** `hint`：讀不懂、要人換寫法的段，只提醒不篩 */
-                                                                                                     
+                                                                                              
 /** `raw`＝原文那段，點 × 時從搜尋列移除 */
-                                                                      
+                                                               
 
 /** 一個地區：`〔CC〕/〔METRO〕/〔地區〕` */
-                                                                      
+                                                               
 
-                        
+                 
                                 
                 
                         
@@ -103,7 +103,7 @@ function liveAt(p        , day        , minute        )       {
                       
  
 
-                         
+                  
                 
                         
                               
@@ -114,12 +114,12 @@ function liveAt(p        , day        , minute        )       {
                
  
 
-                                                                                               
-                            
+                                                                                        
+                     
                                                  
                                                                     
  
-                                                                                                         
+                                                                                                  
 
 const DAY = 86400000;
 const WD = '日一二三四五六';
@@ -436,7 +436,329 @@ function createSearch(data           ) {
   return { parse, run, suggest, momentOf, localOf, dayLabel, isoOfDay, patOn, kindName };
 }
 
-                                                     
+// 事件（值得專程去的事）的資料型別與類型字彙。零 import：這支會抹掉型別接進瀏覽器的 `search.js`。
 
-window.AIR.trip = { createSearch, clock, norm };
+                                                    
+                                                     
+                        
+                         
+                                           
+                                           
+                                          
+                                  
+                                         
+                  
+ 
+                          
+                                                             
+                                    
+                            
+                           
+                           
+                                     
+                    
+                                            
+ 
+                          
+                                
+                                                           
+                                                      
+                    
+                                             
+ 
+                            
+                     
+                                          
+                                                                            
+                                                    
+               
+                  
+                
+                     
+                            
+                      
+                              
+                                            
+                                                     
+                     
+                                                                     
+ 
+                                                                                                                                                      
+                             
+                             
+                              
+                                                       
+                                      
+ 
+const EVENT_TYPES = ['祭典', '燈飾煙火', '賞花賞葉', '冰雪', '藝文博覽', '吃的節慶', '自然奇景', '運動'];
+
+                                   
+                                                                                                                                                                                   
+                                                     
+                                                               
+                                                                       
+                                                                                                                                            
+                                                                                                                       
+                                                                                                           
+
+const DAY_MS = 86400000;
+const LONG_DAYS = 30;
+const HARD = '今年不好訂：';
+const ONCE = '只辦一次';
+
+const gapDays = (a        , b        ) => Math.round((Date.parse(b) - Date.parse(a)) / DAY_MS);
+const shiftDay = (d        , n        ) => new Date(Date.parse(d) + n * DAY_MS).toISOString().slice(0, 10);
+const byText = (a        , b        ) => (a < b ? -1 : a > b ? 1 : 0);
+const monthNo = (d        ) => Number(d.slice(5, 7));
+const shortDay = (d        ) => `${monthNo(d)}/${Number(d.slice(8, 10))}`;
+const weekDay = (d        ) => `${shortDay(d)}（${'日一二三四五六'[new Date(Date.parse(d)).getUTCDay()]}）`;
+const spanText = ([a, b]                  ) => (a === b ? weekDay(a) : `${weekDay(a)}–${weekDay(b)}`);
+const spansText = (xs                    ) => xs.map(spanText).join('、');
+const leftOf = (s         , today        ) => s.spans.filter((x) => x[1] >= today);
+const lastDayOf = (s         ) => s.spans.at(-1) [1];
+
+function taipeiDay(ms        )         {
+  return new Date(ms + 8 * 3600000).toISOString().slice(0, 10);
+}
+
+function isEventId(s        )          {
+  return /^[A-Z]{2}-[a-z0-9]+(-[a-z0-9]+)*$/.test(s);
+}
+
+/** 依屆由早到晚；推估一律不算進行中 */
+function pickFrom(sessions           , today        )                {
+  for (const y of [...new Set(sessions.map((s) => s.edition))].sort((a, b) => a - b)) {
+    const rows = sessions.filter((s) => s.edition === y);
+    const main = rows[0] , subs = rows.slice(1);
+    let s                      = leftOf(main, today).length ? main : undefined;
+    s ??= subs
+      .filter((x) => x.state !== '推估' && leftOf(x, today).length && x.spans[0] [0] > main.spans[0] [0])
+      .sort((a, b) => byText(leftOf(a, today)[0] [0], leftOf(b, today)[0] [0]))[0];
+    if (!s) continue;
+    const [from, to] = leftOf(s, today)[0] ;
+    const on = s.state !== '推估' && from <= today;
+    const others = on ? subs.filter((x) => x !== s && x.state !== '推估') : [];
+    const live = others.filter((x) => x.spans.some(([a, b]) => a <= today && today <= b));
+    const next = others.filter((x) => !live.includes(x) && leftOf(x, today).length)
+      .map((x) => ({ name: x.name, day: leftOf(x, today)[0] [0] }))
+      .sort((a, b) => byText(a.day, b.day))[0] ?? null;
+    const long = on && gapDays(today, to) >= LONG_DAYS;
+    return { s, main: s === main, from, to, on, long, key: long ? shiftDay(to, -LONG_DAYS) : from, now: live.map((x) => x.name), next };
+  }
+  return null;
+}
+
+function pickSession(e           , today        )                {
+  return pickFrom(e.sessions, today);
+}
+
+/** 沒結束也沒暫停的，不看天數 */
+function liveItems(d            , today        )             {
+  return d.events.flatMap((e) => {
+    if (e.paused) return [];
+    const p = pickSession(e, today);
+    return p ? [{ e, p }] : [];
+  }).sort((a, b) => byText(a.e.id, b.e.id));
+}
+
+const listed = (xs            , today        ) =>
+  xs.filter(({ e, p }) => p.on || gapDays(today, p.from) <= (e.rhythm === ONCE ? 365 : 180));
+
+/** 同一國最多連續 2 件；`before`＝已經排在前面的，連續件數從那裡算起 */
+function spread(rows            , before             = [])             {
+  const pool = [...rows], out = [...before];
+  while (pool.length) {
+    const a = out.at(-1)?.e.country, b = out.at(-2)?.e.country;
+    const i = a !== undefined && a === b ? pool.findIndex((x) => x.e.country !== a) : 0;
+    out.push(pool.splice(Math.max(i, 0), 1)[0] );
+  }
+  return out;
+}
+
+function groupsOf(items            , mode          )              {
+  const guess = (x          ) => x.p.s.state === '推估';
+  const running = items.filter((x) => x.p.on && !x.p.long).sort((a, b) => byText(b.p.to, a.p.to));
+  const wait = items.filter((x) => !x.p.on || x.p.long)
+    .sort((a, b) => Number(guess(a)) - Number(guess(b)) || byText(a.p.key, b.p.key));
+  const out              = [];
+  if (mode === '熱門') {
+    const hard = wait.filter((x) => x.e.tip.startsWith(HARD));
+    const rest = wait.filter((x) => !hard.includes(x));
+    const kinds = (x          ) => new Set(x.e.named.map((n) => n.kind)).size;
+    // 推估的接在後面另套，不會被同國規則拉到有日期的前面
+    const order = (xs            ) => spread(xs.filter(guess), spread(xs.filter((x) => !guess(x))));
+    out.push({ title: '', items: [...order(rest.filter((x) => kinds(x) >= 3)), ...order(rest.filter((x) => kinds(x) < 3)), ...hard] });
+  } else {
+    const soon = wait.filter((x) => !x.p.on && !guess(x));
+    out.push({ title: '已開始', items: wait.filter((x) => x.p.on) });
+    for (const ym of new Set(soon.map((x) => x.p.from.slice(0, 7)))) {
+      const m = `${monthNo(ym)} 月`;
+      out.push({ title: out.some((g) => g.title === m) ? `${ym.slice(0, 4)} 年 ${m}` : m, items: soon.filter((x) => x.p.from.startsWith(ym)) });
+    }
+    out.push({ title: '日期未公布', items: wait.filter(guess) });
+  }
+  out.push({ title: '正在進行', items: running });
+  return out.filter((g) => g.items.length);
+}
+
+function rankEvents(d            , today        , mode          , type         )              {
+  return groupsOf(listed(liveItems(d, today), today).filter((x) => !type || x.e.types.includes(type)), mode);
+}
+
+function rankTypes(d            , today        )           {
+  const has = new Set(listed(liveItems(d, today), today).flatMap((x) => x.e.types));
+  return EVENT_TYPES.filter((t) => has.has(t));
+}
+
+/** `2027-03-21`–… → 「3 月下旬」；只看開頭那一旬 */
+function thirdText([a, b]                  )         {
+  const m = `${monthNo(a)} 月`;
+  const day = Number(a.slice(8, 10));
+  if (day === 1 && Number(b.slice(8, 10)) > 20) return a.slice(0, 7) === b.slice(0, 7) ? m : `${m}到 ${monthNo(b)} 月`;
+  return m + (day === 1 ? '上旬' : day === 11 ? '中旬' : '下旬');
+}
+
+/** 頭尾兩旬都寫：「3 月中旬到 4 月上旬」；同月的月份只寫一次 */
+function roughText([a, b]                  )         {
+  const day = Number(b.slice(8, 10));
+  const sameMonth = a.slice(0, 7) === b.slice(0, 7);
+  if (a.endsWith('-01') && day > 20) return sameMonth ? `${monthNo(a)} 月` : `${monthNo(a)} 月到 ${monthNo(b)} 月`;
+  const tail = `${monthNo(b)} 月${day === 10 ? '上旬' : day === 20 ? '中旬' : '下旬'}`;
+  const head = `${monthNo(a)} 月${['上旬', '中旬', '下旬'][Math.floor(Number(a.slice(8, 10)) / 10)]}`;
+  if (head === tail) return head;
+  return `${head}到${sameMonth ? tail.split(' 月')[1] : ` ${tail}`}`;
+}
+
+const statePrefix = (s         ) => (s.state === '預測' ? '預測 ' : s.state === '待官方' ? '暫定 ' : '');
+
+function whenText(p        , today        , breaks                      )         {
+  const { s, from, to } = p;
+  if (s.state === '推估') return `往年 ${thirdText(s.spans[0] )}，${s.edition} 年未公布，先別訂機票`;
+  const left = leftOf(s, today);
+  const rest = left.slice(1);
+  if (p.on) {
+    const tail = rest.length ? `，之後還有 ${spansText(rest)}` : '';
+    if (from === to) return `就是今天${tail || (s.spans.length > 1 ? '，最後一場' : '')}`;
+    if (to === today) return (rest.length ? '這一段只到今天' : '只到今天') + tail;
+    return `${p.long ? '已開始' : `${statePrefix(s)}正在進行`}，到 ${weekDay(to)}${tail}`;
+  }
+  const days = gapDays(from, to) + 1 > LONG_DAYS ? s.best : left;
+  const hit = breaks.find((k) => days.some(([a, b]) => {
+    const lo = a > k.from ? a : k.from, hi = b < k.to ? b : k.to;
+    return gapDays(lo, hi) + 1 >= (a === b ? 1 : 2);
+  }));
+  return `${statePrefix(s)}${spansText(left)}・${gapDays(today, from)} 天後${hit ? `・碰上${hit.name || '台灣'}連假` : ''}`;
+}
+
+const endsDay = (b         ) => b.ends.slice(0, 10).replaceAll('/', '-');
+
+function tipText(e           , today        )         {
+  const checks = e.book.filter((b) => b.must && endsDay(b) >= today).map((b) => b.checked).sort();
+  const last = checks.at(-1);
+  if (!e.tip || !last) return '';
+  return gapDays(last, today) > 30 ? '要先訂位或買票，狀況超過 30 天沒查，請看官方頁' : `${e.tip}（${shortDay(last)} 查）`;
+}
+
+function noteText(e           , p        , today        )         {
+  if (e.doubt) return `日期 ${shortDay(e.doubt)} 起沒能再確認，出發前看官方頁`;
+  const more = [p.now.length ? `今天有${p.now.join('、')}` : '', p.next ? `接下來 ${p.next.name} ${weekDay(p.next.day)}` : ''].filter(Boolean);
+  if (more.length) return more.join('；');
+  const best = p.s.best.at(-1);
+  return best && best[1] < today ? '' : p.s.note;
+}
+
+function eventLines(e           , p        , today        , breaks                      )             {
+  return { when: (p.main ? '' : `${p.s.name}　`) + whenText(p, today, breaks), note: noteText(e, p, today), tip: tipText(e, today) };
+}
+
+const MONTH_ZH = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
+
+/** 拆成詞；「2月份」「2月底」「2月中旬」當「2月」；月份一律 `N月`。國字只有緊接「月」才換，「十分」「六義園」不動 */
+function searchWords(q        )           {
+  return q.replace(/(十二|十一|十|[一二三四五六七八九])\s*月/g, (_, z        ) => `${MONTH_ZH.indexOf(z) + 1}月`)
+    .replace(/(\d{1,2})\s*月(?:[上中下]旬|[份初中底])?/g, (_, n        ) => ` ${Number(n)}月 `)
+    .split(/\s+/).filter(Boolean);
+}
+
+function monthsOf(e           , today        )              {
+  const out = new Set        ();
+  for (const [a, b] of e.sessions.flatMap((s) => leftOf(s, today))) {
+    for (let y = Number(a.slice(0, 4)), m = monthNo(a); `${y}-${String(m).padStart(2, '0')}` <= b.slice(0, 7);) {
+      out.add(`${m}月`);
+      if (++m > 12) { m = 1; y++; }
+    }
+  }
+  return out;
+}
+
+function searchEvents(d            , today        , q        , norm                       )             {
+  const words = searchWords(norm(q));
+  if (!words.length) return [];
+  const hits = liveItems(d, today).filter(({ e }) => {
+    const text = norm([e.name, e.place, e.country, ...e.types, ...e.sessions.map((s) => s.name)].join('\n'));
+    const months = monthsOf(e, today);
+    return words.every((w) => (/^\d{1,2}月$/.test(w) ? months.has(w) : text.includes(w)));
+  });
+  return groupsOf(hits, '熱門').flatMap((g) => g.items);
+}
+
+function overlapEvents(d            , e           , today        )             {
+  const mine = pickSession(e, today);
+  if (!mine || mine.s.state === '推估') return [];
+  const spans = leftOf(mine.s, today);
+  const hits = liveItems(d, today).filter((x) => x.e.id !== e.id && x.e.country === e.country && x.p.s.state !== '推估'
+    && leftOf(x.p.s, today).some(([a, b]) => spans.some(([c, f]) => a <= f && c <= b)));
+  return groupsOf(hits, '熱門').flatMap((g) => g.items).slice(0, 3);
+}
+
+const endOf = (xs           , edition        ) => xs.filter((s) => s.edition === edition).map(lastDayOf).sort().at(-1) ;
+const endedText = (end        , today        ) => `${end.slice(0, 4) === today.slice(0, 4) ? '今年' : `${end.slice(0, 4)} 年`}已結束`;
+const lastEdition = (xs           ) => Math.max(...xs.map((s) => s.edition));
+
+function viewEvent(e                         , today        )            {
+  if (e.paused) {
+    // 這一屆＝查證停辦那天還沒結束的最早一屆
+    const { checked } = e.paused;
+    const edition = Math.min(...e.sessions.filter((s) => lastDayOf(s) >= checked).map((s) => s.edition), lastEdition(e.sessions));
+    const end = endOf(e.sessions, edition);
+    return today <= end ? { kind: 'paused' } : { kind: 'ended', text: endedText(end, today) };
+  }
+  const p = pickSession(e, today);
+  if (p) return { kind: 'live', p };
+  if (e.rhythm === ONCE) return { kind: 'ended', text: '已結束，只辦這一次' };
+  const past = e.sessions.filter((s) => lastDayOf(s) < today);
+  return { kind: 'ended', text: endedText(endOf(past, lastEdition(past)), today) + (e.rhythm ? `・${e.rhythm}` : '') };
+}
+
+function opensText(b         )         {
+  const m = /^\d{4}\/(\d{2})(?:\/(\d{2})( \d{2}:\d{2})?)?$/.exec(b.opens);
+  if (b.state !== '未開賣' || !m) return '';
+  return m[2] ? `${Number(m[1])}/${Number(m[2])}${m[3] ?? ''} 開賣` : `${Number(m[1])} 月開賣`;
+}
+
+function bookViews(e           , today        )             {
+  return e.book.filter((b) => endsDay(b) >= today).map((b) => {
+    const link = !b.url || b.state === '沒了' ? '' : b.state === '買得到' || b.state === '快賣完' ? '去訂' : '看官方頁';
+    return { must: b.must, item: b.item, state: b.state, opens: opensText(b), note: b.note, url: b.url, link };
+  });
+}
+
+const BASIS                         = { 主辦: '主辦公布', 觀光單位: '觀光單位公布', 政府: '政府公布', 氣象: '氣象單位預測', 其他: '非官方來源' };
+
+function sessionViews(e           , today        )                {
+  const edition = pickSession(e, today)?.s.edition ?? lastEdition(e.sessions);
+  return e.sessions.filter((s) => s.edition === edition).map((s) => ({
+    name: s.name,
+    when: s.state === '推估' ? `往年 ${roughText(s.spans[0] )}` : statePrefix(s) + spansText(s.spans),
+    basis: s.state === '推估' ? '往年的日期' : BASIS[s.by] ?? '',
+    note: s.note, srcs: s.srcs, checked: s.checked,
+  }));
+}
+
+function updatedLine(d            , today        )         {
+  if (!d.updated) return '';
+  return gapDays(d.updated, today) > 45 ? '推薦超過 45 天沒更新，出發前請看官方頁' : `推薦更新於 ${shortDay(d.updated)}`;
+}
+
+window.AIR.trip = { createSearch, clock, norm, taipeiDay, isEventId, rankEvents, rankTypes, eventLines, searchEvents, overlapEvents, viewEvent, bookViews, sessionViews, updatedLine };
 })();

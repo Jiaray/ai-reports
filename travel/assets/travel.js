@@ -1,8 +1,9 @@
 /* 旅遊頁「現在去哪」（travel/）：搜尋列打地區、時間、想找的（「新宿 晚餐」），或貼座標（「定位」鈕代填），列出那一刻開著的素材。
    座標只換成最近的地區，不放地圖、不算距離；卡片連 Google 地圖。
-   搜尋與營時判斷在 search.js（trip-materials 的 src/site/atlas/query.ts、status.ts 抹型別產生，掛 AIR.trip）；資料讀同目錄 data.json。
+   還沒搜尋時最上面是推薦區（picks.js）。店家 data.json、推薦 events.json 各自載入，一份失敗另一份照常。
+   搜尋與營時判斷在 search.js（trip-materials 抹型別產生，掛 AIR.trip）。
    工具列（首頁｜旅遊｜版面）用 bar.js；樣式在 travel.css（.tv-*，藍圖、地圖、一般三種外觀）。
-   網址 #<搜尋字>：開頁即搜尋；之後打字不改網址。 */
+   網址 #<搜尋字>：開頁即搜尋；之後打字不改網址。#<事件代號>（JP-sapporo-snow-festival）：釘住並展開那一件。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -42,40 +43,86 @@
   });
   const locBtn = el('button', { class: 'tv-loc', id: 'locate', type: 'button', title: '用我現在的位置找最近的地區', 'aria-label': '用我現在的位置找最近的地區' }, ico('locate'), el('span', { class: 'tv-loc-t' }, '定位'));
   const clearBtn = el('button', { class: 'tv-clear', id: 'clear', type: 'button', 'aria-label': '清空', hidden: true }, ico('close'));
+  const omniBar = el('div', { class: 'tv-bar' },
+    el('div', { class: 'tv-omni' },
+      el('div', { class: 'tv-box' }, ico('search', 'tv-ico tv-ico-q'), q, clearBtn, locBtn),
+      el('ul', { class: 'tv-sugg', id: 'sugg', role: 'listbox', hidden: true })));
+  const picksBox = el('section', { class: 'tv-picks', id: 'picks', 'aria-labelledby': 'pk-h', hidden: true });
   app.replaceChildren(
     toolbar,
     el('header', { class: 'masthead tv-head' }, el('h1', { class: 'mast-title' }, '現在去哪')),
     el('main', { id: 'main', class: 'tv' },
-      el('div', { class: 'tv-bar' },
-        el('div', { class: 'tv-omni' },
-          el('div', { class: 'tv-box' }, ico('search', 'tv-ico tv-ico-q'), q, clearBtn, locBtn),
-          el('ul', { class: 'tv-sugg', id: 'sugg', role: 'listbox', hidden: true }))),
+      omniBar,
       el('p', { class: 'tv-msg', id: 'locMsg', role: 'status', hidden: true }),
       el('div', { class: 'tv-toks', id: 'toks' }),
-      el('div', { class: 'tv-quick', id: 'quick', role: 'group', 'aria-label': '常用條件' }),
-      el('p', { class: 'tv-now', id: 'clock' }),
+      el('div', { class: 'tv-quick', id: 'quick', role: 'group', 'aria-label': '常用條件', hidden: true }),
+      el('div', { class: 'tv-recent', id: 'recent', hidden: true }),
+      el('p', { class: 'tv-now', id: 'clock', hidden: true }),
+      picksBox,
       el('div', { class: 'tv-sum', id: 'sum', 'aria-live': 'polite' }),
       el('ol', { class: 'tv-list', id: 'res', role: 'list' }, el('li', { class: 'loading', role: 'status' }, '載入中…'))),
     el('footer', { class: 'foot' }, el('span', { class: 'foot-left', id: 'fData' }, ''), el('span', { class: 'foot-right' }, 'AI Reports')),
   );
 
-  // ── 資料 ──
-  A.getJSON('data.json').then(start, (err) => {
-    $('res').replaceChildren(el('li', { class: 'load-error', role: 'alert' }, `旅遊資料載入失敗（${err.message}），重新整理再試一次。`));
+  // ── 兩份資料各自載入，先到先畫；搜尋列的事件不等資料 ──
+  let stores = null;       // 店家那一半：{ render(v, hits), suggest(v), locate(lat, lng) }
+  let storesError = '';
+  let touched = false;     // 點過搜尋框或打過字：快捷鈕、時間、最近搜尋從此留著（失去焦點就收，按鈕會在點下去之前消失）
+  let hadText = false;
+  const picks = A.picks.create({
+    el, ico, box: picksBox, hasStores: () => !!stores,
+    search: (t) => { const away = picksAway(); setQuery(t); if (t && away) toBar(); },
   });
 
-  function start(DATA) {
-  const S = T.createSearch(DATA);
-  const { places, meta } = DATA;
-  const TYPE_WORD = { area: '地區', scope: '範圍', when: '時間', kind: '型別', tag: '標籤', cond: '條件', word: '關鍵字', id: '索引值', hint: '提示' };
-  const PAGE = 30;
-  const EXAMPLES = ['新宿 晚餐', '台中 早餐', '河口湖 美食 開著', '淺草 甜點', '富士 ★5', '嘉義市 景點'];
+  const mainTop = () => $('main').getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(omniBar).top) || 0);
+  /** 推薦區頂端已經捲到搜尋列後面 */
+  const picksAway = () => window.scrollY > mainTop() && picksBox.getBoundingClientRect().top < omniBar.getBoundingClientRect().bottom;
+  const toBar = () => window.scrollTo(0, mainTop());
+
+  function refresh() {
+    if (composing) return;
+    const v = q.value;
+    const has = !!v.trim();
+    const began = has && !hadText;      // 搜尋列從空的變成有字
+    const away = began && picksAway();  // 清單會從十幾張卡縮成幾張，不捲回去會停在結果尾巴
+    hadText = has;
+    touched = touched || has;
+    clearBtn.hidden = !v;
+    locBtn.disabled = !stores; // 座標要用店家資料換成地區
+    $('recent').hidden = !touched || has || !recent.length;
+    if (!$('recent').hidden) drawRecent();
+    const hits = picks.render(v.trim());
+    if (began) {
+      picks.open('');
+      if (T.isEventId(hashText())) history.replaceState(null, '', location.pathname + location.search);
+    }
+    if (stores) stores.render(v, hits);
+    else if (storesError && !$('res').querySelector('.load-error')) $('res').replaceChildren(el('li', { class: 'load-error', role: 'alert' }, storesError));
+    $('quick').hidden = $('clock').hidden = !touched || !stores;
+    if (away) toBar();
+  }
+  function setQuery(v, { keepFocus = false } = {}) {
+    q.value = v.replace(/\s+/g, ' ').trimStart();
+    showSugg([]);
+    refresh();
+    if (keepFocus) q.focus();
+  }
 
   // 最近搜尋存 localStorage（存不了照常用）；開頁不還原上次搜尋，預設不選條件
   const KEY = 'air-travel-recent';
   let recent = [];
   try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); if (Array.isArray(v)) recent = v.filter((x) => typeof x === 'string').slice(0, 6); } catch (e) { /* 私密視窗／封鎖儲存 */ }
   const saveRecent = () => { try { localStorage.setItem(KEY, JSON.stringify(recent)); } catch (e) { /* 同上 */ } };
+  const chip = (t) => {
+    const b = el('button', { class: 'tv-ex', type: 'button' }, t);
+    b.addEventListener('click', () => setQuery(t));
+    return b;
+  };
+  function drawRecent() {
+    const clear = el('button', { class: 'tv-link', type: 'button' }, '清除');
+    clear.addEventListener('click', () => { recent = []; saveRecent(); refresh(); });
+    $('recent').replaceChildren(el('div', { class: 'tv-exrow' }, el('span', { class: 'tv-exlab' }, '最近'), el('div', { class: 'tv-exs' }, ...recent.slice(0, 4).map(chip), clear)));
+  }
   function pushRecent(v) {
     const t = v.trim();
     if (!t) return;
@@ -85,6 +132,113 @@
     recent.length = Math.min(recent.length, 6);
     saveRecent();
   }
+
+  function removeRaw(v, raw) {
+    let i = v.indexOf(raw);
+    if (i < 0) i = norm(v).indexOf(norm(raw));
+    return i < 0 ? v : `${v.slice(0, i)} ${v.slice(i + raw.length)}`.replace(/\s+/g, ' ').trim();
+  }
+
+  let sugg = [], cursor = -1;
+  function showSugg(list) {
+    sugg = list; cursor = -1;
+    $('sugg').replaceChildren(...list.map((s, i) => {
+      const li = el('li', { role: 'option', id: `sg${i}`, 'aria-selected': 'false' },
+        el('span', { class: 'tv-grp', 'data-t': s.type }, s.group), el('span', {}, s.text), el('span', { class: 'tv-s2' }, s.sub));
+      li.addEventListener('mousedown', (e) => { e.preventDefault(); applySugg(s); });
+      return li;
+    }));
+    $('sugg').hidden = !list.length;
+    $('q').setAttribute('aria-expanded', String(!!list.length));
+    $('q').removeAttribute('aria-activedescendant');
+  }
+  function applySugg(s) {
+    const parts = $('q').value.split(/\s+/);
+    parts.pop();
+    parts.push(s.insert);
+    setQuery(`${parts.join(' ')} `, { keepFocus: true });
+  }
+  /**
+   * 選字中（composition）不碰搜尋列：Enter 是選字、方向鍵挑候選；此時移走焦點或改畫面，輸入法會重送同一段字。
+   * Safari 先發 compositionend 再發該 Enter 的 keydown（keyCode 229），所以 229 一律不理。
+   */
+  let composing = false;
+  const typed = () => { showSugg(stores ? stores.suggest(q.value) : []); setLocMsg(''); refresh(); };
+  q.addEventListener('compositionstart', () => { composing = true; showSugg([]); });
+  q.addEventListener('compositionend', () => { composing = false; typed(); });
+  q.addEventListener('input', (e) => { if (!composing && !e.isComposing) typed(); });
+  q.addEventListener('blur', () => { if (!composing) { showSugg([]); pushRecent(q.value); } });
+  q.addEventListener('keydown', (e) => {
+    if (composing || e.isComposing || e.keyCode === 229) return;
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && sugg.length) {
+      e.preventDefault();
+      cursor = (cursor + (e.key === 'ArrowDown' ? 1 : -1) + sugg.length) % sugg.length;
+      [...$('sugg').children].forEach((li, i) => li.setAttribute('aria-selected', String(i === cursor)));
+      $('sugg').children[cursor].scrollIntoView({ block: 'nearest' });
+      q.setAttribute('aria-activedescendant', `sg${cursor}`);
+    } else if (e.key === 'Enter') {
+      if (cursor >= 0 && sugg[cursor]) { e.preventDefault(); applySugg(sugg[cursor]); }
+      else { showSugg([]); pushRecent(q.value); q.blur(); }
+    } else if (e.key === 'Escape') showSugg([]);
+  });
+  $('clear').addEventListener('click', () => { setLocMsg(''); setQuery('', { keepFocus: true }); });
+
+  // 定位：拿到座標就填進搜尋列（換掉原本的地區、範圍），交給 stores.locate；拿不到請使用者自己貼座標
+  function setLocMsg(kind, ...nodes) {
+    const m = $('locMsg');
+    m.className = `tv-msg ${kind}`;
+    m.replaceChildren(...nodes);
+    m.hidden = !kind;
+  }
+  locBtn.addEventListener('click', () => {
+    if (!navigator.geolocation) { setLocMsg('warn', el('b', {}, '這個瀏覽器不能定位。'), ' 直接貼座標（緯度, 經度），或打地區名。'); return; }
+    locBtn.setAttribute('aria-busy', 'true');
+    setLocMsg('info', '定位中…');
+    navigator.geolocation.getCurrentPosition((pos) => {
+      locBtn.removeAttribute('aria-busy');
+      setLocMsg('');
+      stores.locate(pos.coords.latitude, pos.coords.longitude);
+    }, (err) => {
+      locBtn.removeAttribute('aria-busy');
+      setLocMsg('warn', el('b', {}, err.code === 1 ? '定位被拒。' : err.code === 3 ? '定位逾時。' : '定位失敗。'),
+        err.code === 1 ? ' 到瀏覽器設定允許定位，或直接貼座標（緯度, 經度），或打地區名。' : ' 再按一次，或直接貼座標、打地區名。');
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 60000 });
+  });
+
+  q.addEventListener('focus', () => { if (!touched) { touched = true; refresh(); } });
+
+  const hashText = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; /* 壞掉的跳脫當沒帶 */ } };
+  /** 網址：事件代號就釘住那一件，其餘當搜尋字 */
+  function route(byUser) {
+    const v = hashText();
+    if (T.isEventId(v)) {
+      if (q.value.trim()) setQuery('');
+      picks.open(v, byUser);
+    } else {
+      picks.open('');
+      setQuery(v);
+    }
+  }
+  window.addEventListener('hashchange', () => route(true));
+  route(false);
+  // 每分鐘重算「現在」；焦點在搜尋框時不動店家，推薦照畫，過了午夜才會換日
+  setInterval(() => {
+    if (composing) return;
+    if (document.activeElement === q) picks.render(q.value.trim()); else refresh();
+  }, 60000);
+
+  picks.load().then(refresh);
+  A.getJSON('data.json').then((d) => { stores = start(d); })
+    .catch((err) => { storesError = `店家資料載入失敗（${err.message}），重新整理再試一次。`; })
+    .then(refresh);
+
+  // ── 店家那一半 ──
+  function start(DATA) {
+  const S = T.createSearch(DATA);
+  const { places, meta } = DATA;
+  const TYPE_WORD = { area: '地區', scope: '範圍', when: '時間', kind: '型別', tag: '標籤', cond: '條件', word: '關鍵字', id: '索引值', hint: '提示' };
+  const PAGE = 30;
+  const EXAMPLES = ['新宿 晚餐', '台中 早餐', '河口湖 美食 開著', '淺草 甜點', '富士 ★5', '嘉義市 景點'];
 
   /** `[字](網址)` 轉連結（只收 http/https），其餘當文字 */
   function md(text) {
@@ -97,18 +251,6 @@
     }
     frag.append(text.slice(last).replace(/`/g, ''));
     return frag;
-  }
-  function removeRaw(v, raw) {
-    let i = v.indexOf(raw);
-    if (i < 0) i = norm(v).indexOf(norm(raw));
-    return i < 0 ? v : `${v.slice(0, i)} ${v.slice(i + raw.length)}`.replace(/\s+/g, ' ').trim();
-  }
-  function setQuery(v, { keepFocus = false } = {}) {
-    q.value = v.replace(/\s+/g, ' ').trimStart();
-    shown = PAGE;
-    showSugg([]);
-    render();
-    if (keepFocus) q.focus();
   }
 
   /** 今天／明天照真正的日子；查別天時說當天／隔天 */
@@ -207,34 +349,22 @@
   }
 
   function intro() {
-    const chip = (t, cls) => {
-      const b = el('button', { class: cls, type: 'button' }, t);
-      b.addEventListener('click', () => setQuery(t));
-      return b;
-    };
-    const rows = [];
-    const shownRecent = recent.slice(0, 4);
-    if (shownRecent.length) {
-      const clear = el('button', { class: 'tv-link', type: 'button' }, '清除');
-      clear.addEventListener('click', () => { recent = []; saveRecent(); render(); });
-      rows.push(el('div', { class: 'tv-exrow' }, el('span', { class: 'tv-exlab' }, '最近'), el('div', { class: 'tv-exs' }, ...shownRecent.map((t) => chip(t, 'tv-ex')), clear)));
-    }
-    rows.push(el('div', { class: 'tv-exrow' }, el('span', { class: 'tv-exlab' }, '試試'),
-      el('div', { class: 'tv-exs' }, ...EXAMPLES.filter((t) => !shownRecent.includes(t)).map((t) => chip(t, 'tv-ex')))));
+    const row = el('div', { class: 'tv-exrow' }, el('span', { class: 'tv-exlab' }, '試試'),
+      el('div', { class: 'tv-exs' }, ...EXAMPLES.filter((t) => !(touched && recent.slice(0, 4).includes(t))).map(chip)));
     const gram = [['地區', '新宿・淺草・河口湖・嘉義市'], ['範圍', '東京・富士・台中（整個圈）'],
       ['位置', '貼座標「35.690, 139.700」或按「定位」，換成最近的地區'], ['時間', '早餐・晚餐・明天・後天・晚上 8 點'],
       ['找什麼', '美食・景點・購物・體驗・拉麵・#夜景'], ['條件', '開著・★5']];
     return el('li', { class: 'tv-intro' },
       el('p', { class: 'tv-lead' }, '地區、時間、想找的、條件，空白隔開打在一起。'),
-      ...rows,
+      row,
       el('details', { class: 'tv-gram' }, el('summary', {}, '寫法'),
         el('dl', {}, ...gram.flatMap(([k, v]) => [el('dt', {}, k), el('dd', {}, v)]))));
   }
 
-  let shown = PAGE;
-  function render() {
-    const v = q.value;
-    clearBtn.hidden = !v;
+  let shown = PAGE, last = '';
+  /** hits：推薦區帶出幾件；有的話店家 0 筆不寫「找不到」 */
+  function render(v, hits) {
+    if (v !== last) { shown = PAGE; last = v; }
     const { query, tokens } = S.parse(v);
     const now = Date.now();
     const r = v.trim() ? S.run(query, now) : null;   // 先 run：「8 點」可能改成晚上，標籤要跟著改
@@ -282,86 +412,22 @@
     const items = r.shown.slice(0, shown).map(row);
     if (r.shown.length > shown) {
       const more = el('button', { class: 'tv-moreall', type: 'button' }, `再看 ${Math.min(PAGE, r.shown.length - shown)} 筆（還有 ${r.shown.length - shown}）`);
-      more.addEventListener('click', () => { shown += PAGE; render(); });
+      more.addEventListener('click', () => { shown += PAGE; render(v, hits); });
       items.push(el('li', { class: 'tv-pager' }, more));
     }
-    if (!r.shown.length) {
+    if (!r.all.length && hits) items.push(el('li', { class: 'tv-empty' }, '庫裡還沒有這裡的店'));
+    else if (!r.shown.length) {
       items.push(el('li', { class: 'tv-empty' }, r.all.length ? '篩完沒有了：拿掉「開著」，或換整個圈（東京、台中）。' : '找不到：換個字，或拿掉一兩個條件。'));
     }
     $('res').replaceChildren(...items);
   }
 
-  let sugg = [], cursor = -1;
-    function showSugg(list) {
-    sugg = list; cursor = -1;
-    $('sugg').replaceChildren(...list.map((s, i) => {
-      const li = el('li', { role: 'option', id: `sg${i}`, 'aria-selected': 'false' },
-        el('span', { class: 'tv-grp', 'data-t': s.type }, s.group), el('span', {}, s.text), el('span', { class: 'tv-s2' }, s.sub));
-      li.addEventListener('mousedown', (e) => { e.preventDefault(); applySugg(s); });
-      return li;
-    }));
-    $('sugg').hidden = !list.length;
-    $('q').setAttribute('aria-expanded', String(!!list.length));
-    $('q').removeAttribute('aria-activedescendant');
-  }
-  function applySugg(s) {
-    const parts = $('q').value.split(/\s+/);
-    parts.pop();
-    parts.push(s.insert);
-    setQuery(`${parts.join(' ')} `, { keepFocus: true });
-  }
-  const qi = q;
-  /**
-   * 選字中（composition）不碰搜尋列：Enter 是選字、方向鍵挑候選；此時移走焦點或改畫面，輸入法會重送同一段字。
-   * Safari 先發 compositionend 再發該 Enter 的 keydown（keyCode 229），所以 229 一律不理。
-   */
-  let composing = false;
-  const typed = () => { shown = PAGE; showSugg(S.suggest(qi.value)); setLocMsg(''); render(); };
-  qi.addEventListener('compositionstart', () => { composing = true; showSugg([]); });
-  qi.addEventListener('compositionend', () => { composing = false; typed(); });
-  qi.addEventListener('input', (e) => { if (!composing && !e.isComposing) typed(); });
-  qi.addEventListener('blur', () => { if (!composing) { showSugg([]); pushRecent(qi.value); } });
-  qi.addEventListener('keydown', (e) => {
-    if (composing || e.isComposing || e.keyCode === 229) return;
-    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && sugg.length) {
-      e.preventDefault();
-      cursor = (cursor + (e.key === 'ArrowDown' ? 1 : -1) + sugg.length) % sugg.length;
-      [...$('sugg').children].forEach((li, i) => li.setAttribute('aria-selected', String(i === cursor)));
-      $('sugg').children[cursor].scrollIntoView({ block: 'nearest' });
-      qi.setAttribute('aria-activedescendant', `sg${cursor}`);
-    } else if (e.key === 'Enter') {
-      if (cursor >= 0 && sugg[cursor]) { e.preventDefault(); applySugg(sugg[cursor]); }
-      else { showSugg([]); pushRecent(qi.value); qi.blur(); }
-    } else if (e.key === 'Escape') showSugg([]);
-  });
-  $('clear').addEventListener('click', () => { setLocMsg(''); setQuery('', { keepFocus: true }); });
-
-  // 定位：拿到座標就填進搜尋列（換掉原本的地區、範圍），交給搜尋換成最近的地區；拿不到請使用者自己貼座標
-  function setLocMsg(kind, ...nodes) {
-    const m = $('locMsg');
-    m.className = `tv-msg ${kind}`;
-    m.replaceChildren(...nodes);
-    m.hidden = !kind;
-  }
-  function useCoords(lat, lng) {
-    let v = qi.value;
+  /** 座標換掉原本的地區、範圍，交給搜尋換成最近的地區 */
+  function locate(lat, lng) {
+    let v = q.value;
     for (const t of S.parse(v).tokens) if (t.type === 'area' || t.type === 'scope') v = removeRaw(v, t.raw);
     setQuery(`${lat.toFixed(4)}, ${lng.toFixed(4)} ${v}`);
   }
-  locBtn.addEventListener('click', () => {
-    if (!navigator.geolocation) { setLocMsg('warn', el('b', {}, '這個瀏覽器不能定位。'), ' 直接貼座標（緯度, 經度），或打地區名。'); return; }
-    locBtn.setAttribute('aria-busy', 'true');
-    setLocMsg('info', '定位中…');
-    navigator.geolocation.getCurrentPosition((pos) => {
-      locBtn.removeAttribute('aria-busy');
-      setLocMsg('');
-      useCoords(pos.coords.latitude, pos.coords.longitude);
-    }, (err) => {
-      locBtn.removeAttribute('aria-busy');
-      setLocMsg('warn', el('b', {}, err.code === 1 ? '定位被拒。' : err.code === 3 ? '定位逾時。' : '定位失敗。'),
-        err.code === 1 ? ' 到瀏覽器設定允許定位，或直接貼座標（緯度, 經度），或打地區名。' : ' 再按一次，或直接貼座標、打地區名。');
-    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 60000 });
-  });
 
   $('res').addEventListener('click', (e) => {
     const tg = e.target.closest('[data-more]');
@@ -375,10 +441,6 @@
   });
 
   $('fData').textContent = `營時照素材逐日算（含假日），讀不懂的標「看原文」・${places.length} 筆・算到 ${S.isoOfDay(meta.days - 1)}`;
-  const fromHash = () => { let v = ''; try { v = decodeURIComponent(location.hash.slice(1)); } catch (e) { /* 壞掉的跳脫當沒帶 */ } return v; };
-  window.addEventListener('hashchange', () => setQuery(fromHash()));
-  if (location.hash.length > 1) setQuery(fromHash()); else render();
-  // 每分鐘重算「現在」；展開狀態靠 opened 保留
-  setInterval(() => { if (document.activeElement !== q) render(); }, 60000);
+  return { render, suggest: S.suggest, locate };
   }
 })();

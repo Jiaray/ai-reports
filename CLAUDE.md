@@ -8,7 +8,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - news-aggregator 產生的 `news/` 檔：`index.json`（分類設定）、`threads.json`（事件串對照表）、來源清單 `sources.md`、來源統計 `sources-stats.json` 與來源狀態頁的資料 `sources-status.json`。
 - 新聞卡（news-aggregator 的 cards.py、card_errors.py、card_index 產生）：`news/cards/<Y>/W<ww>/<NNNN>.json`（新聞卡）、`news/cards/<Y>/W<ww>/index.json`（週索引）、`news/cards/recent.json`、`news/cards/focus.json`、`news/cards/thread-index.json`、`news/cards/url-index.json`（全部卡的網址索引）、`news/cards/id-floor.json`（各週編號下限）、`news/cards/errors.json`、`news/aliases.json`、`news/adhoc/<slug>.json`（暫時頁資料）。壞檔備份（`*.broken-*`）與暫存檔（`.*.tmp`）不上傳。
 - 網站：`index.html`、`404.html`、`catalog.json`、`assets/`（全站：site、ui、look-standard、bar、home、page404、地圖外觀的等高線 `contour.svg`）、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`news/manifest.webmanifest`、`news/assets/`（含新聞卡頁的 `card.js`、`card.css`，列表列的 `rows.js`、`rows.css`，標籤的 `tags.js`，分類頁的 `category.js`、`category.css`，事件串頁與事件串目錄的 `thread.js`、`thread.css`，暫時頁的 `adhoc.js`、`adhoc.css`，來源狀態頁的 `sources.js`、`sources.css`，頁面地圖的 `map.js`、`map.css`，本日焦點農民曆的 `almanac.js` 與第三方 `lunar.js`），及新類別的同類檔。
-- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：旅遊頁 `travel/index.html`、`travel/assets/`（`travel.js`、`travel.css` 手寫；搜尋引擎 `search.js` 由 `npm run site -- --data` 產生）、網站資料 `travel/data.json`、首頁清單 `travel/focus.json`（後三個由 `--data` 產生，不手改），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上、店家與景點本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
+- 旅遊（ai-toolkit 的 trip-materials 技能產生與維護）：旅遊頁 `travel/index.html`、`travel/assets/`（`travel.js`、`picks.js`、`travel.css` 手寫；搜尋引擎 `search.js` 由 `npm run site -- --data` 產生）、網站資料 `travel/data.json`、首頁清單 `travel/focus.json`、值得專程去的事 `travel/events.json`（後四個由 `--data` 產生，不手改；`events.json` 也可單獨用 `--events`），值得專程去的事的素材 `travel/library/events/`（一件一個 md 與不收清單 `00_excluded.md`）與收集紀錄 `travel/collect/`（`candidates.tsv`、`media.tsv`、`sources.tsv`），與素材 `travel/library/<CC>/` 底下的 md（字彙檔 `01_metros.md`、`02_tags.md`、`03_currency.md`、`04_holidays.md`、`05_excluded.md`，衍生索引 `00_index.md`，素材分片 `<METRO>/<型別碼>_*.md`）。只收推薦度 ★4 以上的店家與景點、過了收錄門檻的事件，都是本來公開的資訊；行程、訂單、同行者等個人安排一律不放。
 - `README.md`、`CLAUDE.md`、`.gitignore`、`.nojekyll`。
 
 禁止：
@@ -31,6 +31,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - `news/` 的資料只用腳本發布：新聞卡 `cards.py publish --push`（修正 `cards.py correct｜dup｜split｜retag｜image --push`、錯誤紀錄與別名表 `card_errors.py … --push`）；事件串對照表 `thread_review.py … --push`；來源清單與統計 `source_list.py update --push`。腳本只 add／commit 自己產生、且在可上傳清單內的路徑，不帶入其他已 stage 的檔。
 - 手動 commit（改網站）：先跑 `git diff --cached --name-only`，確認全在可上傳範圍；訊息用繁體中文 Conventional Commits。
 - 與遠端整合只交給腳本（news-aggregator 只在一台電腦依序跑、不會兩台同時發布；別台推過的內容只在雲端那一輪與其他電腦手動跑時遇到）：不手動 `git pull --rebase`、不 force。腳本會快轉或把未推的 commit rebase 到遠端、逐檔解衝突、重推最多 3 次。手動 commit 推送被拒 → 在 news-aggregator 的 skill 根目錄跑 `publish.py --sync --push`（本 repo 不在 `~/github/ai-reports` 時加 `--site`）。
+- 值得專程去的事（ai-toolkit 的 trip-events 技能）：用自己的一份副本推 `main`，不在本資料夾改檔；只動 `travel/library/events/`、`travel/events.json`、`travel/collect/`，還原與撞到別台改動時的取捨由程式處理（同一件兩邊都改留遠端的），不 force、不 rebase。
 - 腳本 exit 3＝合併不了（`news/` 以外的檔兩邊都改過、事件串對照表互相矛盾、有進行到一半的 rebase／merge）：已恢復整合前狀態（改動仍在）、記入 news-aggregator 待裁決清單、結束時 Telegram 通知使用者。不自己解衝突；等使用者回覆，以 `publish.py --sync --push` 處理（`--prefer 路徑=遠端|本機` 選邊、`--abort-stale` 放棄進行到一半的整合）。
 - 誤推禁止內容：立刻停手，告訴使用者推了什麼、哪個 commit。不自行改寫歷史，由使用者決定；已推送視同外洩。
 
@@ -61,9 +62,13 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 | `assets/look-standard.css`、`.js` | 外觀「一般」（全站）：樣式（只換代幣與少數元件，其餘同藍圖）；`AIR.look` theme-color（三種外觀都跟 `--color-bg`；`A.looks()` 看 `A.look` 在不在決定列不列「一般」） |
 | `news/manifest.webmanifest` | 主畫面名稱「AI 頭版」 |
 | `travel/library/` | 旅遊素材 md（唯一事實來源；規則、查法、校驗程式在 ai-toolkit `skills/trip-materials/`，改完在那裡跑 `npm run check`） |
-| `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`。搜尋「地區＋時間＋類型」（「新宿 晚餐」）或貼座標（定位鈕代填），座標換成最近的地區；不放地圖、不算距離，卡片只連 Google 地圖 |
-| `travel/assets/search.js` | 搜尋與營時判斷（產生檔：trip-materials `--data` 把技能的 `src/site/atlas/query.ts`、`status.ts` 抹型別接成一段，掛 `AIR.trip`）；改了要換 `?v=` |
+| `travel/index.html`、`travel/assets/travel.js`、`travel.css` | 旅遊頁「現在去哪」（手寫，同新聞頁的全站樣式與版面）：工具列（首頁｜旅遊｜版面）、報頭、黏在工具列下的搜尋列、捷徑與最近搜尋與時間（點過搜尋框才出現）、推薦區（picks.js）、一筆一列的結果（`.tv-*`，三種外觀）；讀同目錄 `data.json`，跟 `events.json` 各自載入，一份失敗另一份照常。搜尋「地區＋時間＋類型」（「新宿 晚餐」）或貼座標（定位鈕代填），座標換成最近的地區；不放地圖、不算距離，卡片只連 Google 地圖 |
+| `travel/assets/picks.js` | `AIR.picks` 旅遊頁的推薦區「接下來值得專程去的事」（手寫）：排序、類型、先列 6 件、展開、搜尋帶出最多 3 件、`#〔事件代號〕` 釘在最上面；選場次、排序與清單文字全用 search.js 的 `AIR.trip`，不自己算 |
+| `travel/assets/search.js` | 搜尋、營時判斷、事件的選場次與排序（產生檔：trip-materials `--data` 把技能的 `src/site/atlas/status.ts`、`query.ts`、`src/parse/events-rank.ts` 抹型別接成一段，掛 `AIR.trip`）；改了要換 `?v=` |
 | `travel/data.json` | 旅遊頁的資料（格式＝該技能 `src/site/atlas/query.ts` 的 `AtlasData`：素材、各國地區中心、180 天的逐日營時） |
+| `travel/library/events/` | 值得專程去的事，一件一個 md（契約在 trip-materials `references/03_event.md`；檔名＝代號＝網址，定了不改） |
+| `travel/events.json` | 推薦區的資料（產生檔；格式＝trip-materials `src/parse/events-rank.ts` 的 `EventsData`：台灣連假、每件的照片、場次、訂位、出處）；結束的事由瀏覽器照台北日期下架 |
+| `travel/collect/` | 收集紀錄三份帳（Tab 分隔；trip-events 用指令寫，不手改，網站不讀）：候選 `candidates.tsv`、判過的推薦網站 `media.tsv`、來源戰績 `sources.tsv`；欄位見 trip-materials `src/events/ledger.ts` |
 | `travel/focus.json` | 最近查證 `{"schema": 1, "built_at", "cards": [{"id", "title", "focus_at"}]}`：查證日新到舊、最多 10 筆，`focus_at`＝查證日當地 0 點；首頁旅遊門在各地都休息或 `data.json` 讀不到時改寫第一筆 |
 
 ## 資料（`news/`）
@@ -96,7 +101,7 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - `news/adhoc.html#<slug>`：暫時頁（adhoc.js；不放進任何選單、面板或目錄，只用網址開）。
 - `news/sources.html`：來源狀態頁（sources.js；不帶參數；只從本日焦點頁尾的入口連過去，不放進任何選單、面板或目錄）。
 - `news/map.html`：頁面地圖（map.js）；`#<分類>` 打開那一段並捲過去。只從分類面板最下面一行與分類頁頁尾連過去，不放進其他選單、目錄。
-- `travel/`：旅遊頁（搜尋列開頭；空白時是例句）。`travel/#<搜尋字，encodeURIComponent>`：開頁即搜尋；`hashchange` 重搜，打字不改網址。
+- `travel/`：旅遊頁（搜尋列開頭；空白時是例句）。`travel/#<搜尋字，encodeURIComponent>`：開頁即搜尋；`hashchange` 重搜，打字不改網址。`travel/#<事件代號>`（例 `#JP-sapporo-snow-festival`：兩碼大寫國家碼＋小寫英數與連字號）：開頁就展開那件事、釘在清單最上面；展開哪一件網址就換成那一件。
 - 連結一律相對路徑（站在 `/ai-reports/` 子路徑下）；`404.html` 例外，用 `/ai-reports/` 開頭的絕對路徑。
 
 ## 用語
@@ -119,11 +124,12 @@ GitHub Pages 靜態站 <https://jiaray.github.io/ai-reports/>，只放 AI 產生
 - 報頭不顯示導言。
 
 載入、快取、版本：
-- 載入順序（全部 `defer`）：site.js → bar.js → look-standard.js → tags.js → rows.js → category.js（`news/index.html` 與頁面地圖）→ report.js → almanac.js（只有 `news/index.html`，排在 front.js 前）→ front.js（新聞卡頁 card.js；事件串頁 thread.js；暫時頁 adhoc.js，不載 tags.js；來源狀態頁 sources.js，只載 site.js → bar.js → look-standard.js → sources.js；頁面地圖 map.js，載 site.js → bar.js → look-standard.js → rows.js → category.js → map.js），執行時 `window.AIR` 已在；category.js 要排在 report.js、map.js 前（直接呼叫 `A.category.render`、`A.category.cards`）；新頁面腳本同樣 `defer` 排在 site.js 後。CSS：site.css → ui.css（全站）→ report.css（新聞各頁共用）→ front.css（本日焦點；事件串頁借它的篩選標籤）→ rows.css（沒有 front.css 的頁排在 report.css 後）→ look-standard.css → 頁面自己的 category.css、card.css、thread.css、adhoc.css、sources.css、map.css（檔內自帶一般外觀的規則；來源狀態頁、頁面地圖只載 site.css → ui.css → report.css → look-standard.css → 自己的 CSS）。首頁：site.css → home.css，site.js → `travel/assets/search.js`（旅遊門判斷開不開）→ home.js；404：site.css → ui.css → look-standard.css → page404.css，site.js → bar.js → look-standard.js → page404.js；旅遊頁：site.css → ui.css → look-standard.css → travel.css，site.js → bar.js → look-standard.js → search.js → travel.js。bar.js、look-standard.* 在 `assets/`。
+- 載入順序（全部 `defer`）：site.js → bar.js → look-standard.js → tags.js → rows.js → category.js（`news/index.html` 與頁面地圖）→ report.js → almanac.js（只有 `news/index.html`，排在 front.js 前）→ front.js（新聞卡頁 card.js；事件串頁 thread.js；暫時頁 adhoc.js，不載 tags.js；來源狀態頁 sources.js，只載 site.js → bar.js → look-standard.js → sources.js；頁面地圖 map.js，載 site.js → bar.js → look-standard.js → rows.js → category.js → map.js），執行時 `window.AIR` 已在；category.js 要排在 report.js、map.js 前（直接呼叫 `A.category.render`、`A.category.cards`）；新頁面腳本同樣 `defer` 排在 site.js 後。CSS：site.css → ui.css（全站）→ report.css（新聞各頁共用）→ front.css（本日焦點；事件串頁借它的篩選標籤）→ rows.css（沒有 front.css 的頁排在 report.css 後）→ look-standard.css → 頁面自己的 category.css、card.css、thread.css、adhoc.css、sources.css、map.css（檔內自帶一般外觀的規則；來源狀態頁、頁面地圖只載 site.css → ui.css → report.css → look-standard.css → 自己的 CSS）。首頁：site.css → home.css，site.js → `travel/assets/search.js`（旅遊門判斷開不開）→ home.js；404：site.css → ui.css → look-standard.css → page404.css，site.js → bar.js → look-standard.js → page404.js；旅遊頁：site.css → ui.css → look-standard.css → travel.css，site.js → bar.js → look-standard.js → search.js → picks.js → travel.js。bar.js、look-standard.* 在 `assets/`。
 - 每個 HTML 的 `<head>` 有 inline 防閃腳本：首次繪製前套 `air-theme`（`data-theme`＋`<meta name=color-scheme>`）、`air-look`（`data-look`，只寫地圖、一般；藍圖由 site.js 設）與 `air-size`（`data-size`）；首頁只套配色。
 - 部署後約 10 分鐘的快取空窗會混到新舊檔：不為空窗寫容錯（〈相容性〉），共用檔（bar.js、rows.js、category.js）的函式直接呼叫、不先檢查在不在。常設的只有選用模組檢查：用 `A.tags`、`A.look`、`A.almanac` 前先檢查（tags.js、look-standard.js、almanac.js 載入失敗時少該功能）。資料檔抓不到照一般錯誤處理（各頁怎麼顯示見〈頁面要點〉）。
 - `?v=`：`index.html`、`404.html`、`news/index.html`、`news/card.html`、`news/thread.html`、`news/adhoc.html`、`news/sources.html`、`news/map.html`、`travel/index.html` 引用 `assets/`、`news/assets/`、`travel/assets/` 的每個 CSS、JS 都帶 `?v=<台北日期＋兩位序號>`（例 `2026112101`）。改了任何 CSS、JS → 九個 HTML 的 `?v=` 全部換成同一個新值、一起 commit。HTML 本身仍快取 10 分鐘。
 - 附圖（rows.js `picture`）：直接連原站，不下載進 repo；一律 `referrerpolicy="no-referrer"`（多數圖床擋外站 referrer）、固定寬高比（不跳動）、先掛 `error` 再設 `src`，載不到就整個移除、不留破圖。縮圖 `loading="lazy"`；大圖不用 lazy（展開列的展開才建），新聞卡頁的加 `fetchpriority="high"`。圖載好後墊淺底（`.is-in`，深淺色都一樣），透明底的黑字標誌在深色模式才看得見。
+- 旅遊照片（picks.js）：同樣只連結、不存檔，做法同上；只用維基共享資源上 `CC0`、`CC BY`、`CC BY-SA`、`Public domain` 的，或官網寫明允許轉用的。圖下一律寫作者（連出處頁）・授權（連授權網址）・拍攝，清單最後寫「照片直接連原站，畫面上有裁切」（授權要求註明有改動）。
 
 樣式：
 - 範圍隔離：`look-standard.css` 只用 `[data-look=standard]` 開頭的選擇器；地圖寫在 `[data-look=atlas]`；`front.css` 的規則對象只限 `.fp`／`.fp-*`、`card.css` 只限 `.cd`／`.cd-*`、`rows.css` 只限 `.rw`／`.rw-*`、`category.css` 只限 `.cp`／`.cp-*`、`thread.css` 只限 `.th`／`.th-*`、`adhoc.css` 只限 `.ah`／`.ah-*`、`sources.css` 只限 `.sx`／`.sx-*`、`map.css` 只限 `.mp`／`.mp-*`、`home.css` 只限 `.hm`／`.hm-*`、`page404.css` 只限 `.nf`／`.nf-*`、`travel.css` 只限 `.tv`／`.tv-*`（都可加 `:root[data-theme]`、`[data-look]` 前綴），不對 `:root`、html 本身設值；藍圖是不加外觀選擇器的基底樣式。report.css 的共用元件另有前綴：分類面板 `.cm-*`、標籤 `.tg-*`、找不到這個分類 `.wip-*`、工具列的事件串連結 `.ed-thread`。別頁借用的元件（事件串目錄的 `.fp-fq` 篩選標籤）樣式留在原檔，不在借用頁覆寫；一般外觀的篩選標籤寫成 `:is(.fp,.th) .fp-chip`。
