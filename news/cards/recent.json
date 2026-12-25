@@ -1,7 +1,73 @@
 {
  "schema": 4,
- "built_at": "2026-12-25T08:53:25+08:00",
+ "built_at": "2026-12-25T08:55:16+08:00",
  "cards": [
+  {
+   "id": "2026-W52-0988",
+   "title": "MongoDB Ops Manager 重大漏洞：免登入即可重設管理員密碼",
+   "line": "預設開放註冊的環境都受影響，目前沒有公布修補版本",
+   "born_at": "2026-12-24T08:49:01+08:00",
+   "updated_at": "2026-12-25T08:55:16+08:00",
+   "version": 3,
+   "archived": false,
+   "late": false,
+   "online_only": false,
+   "dup_of": null,
+   "topic": [
+    "資安"
+   ],
+   "thread": [
+    "MongoDB Ops Manager 漏洞"
+   ],
+   "sector": [
+    "軟體與雲端"
+   ],
+   "event": [
+    "漏洞揭露"
+   ],
+   "region": [
+    "全球"
+   ],
+   "taiwan": "間接",
+   "weight": "中",
+   "relevance": "中",
+   "urgency": "高",
+   "upcoming": false,
+   "org": [
+    "MongoDB",
+    "美國網路安全暨基礎設施安全局"
+   ],
+   "person": [],
+   "form": "新聞",
+   "heat": {
+    "outlets": 3,
+    "regions": 2,
+    "media_weight": 3,
+    "community": {
+     "hn": 0,
+     "ptt": 0,
+     "v2ex": 0
+    }
+   },
+   "categories": {
+    "security": [
+     "other"
+    ]
+   },
+   "last_update": {
+    "at": "2026-12-25T08:55:16+08:00",
+    "kind": "correction",
+    "text": "更正：MongoDB Ops Manager 漏洞已有修補版本 9.0.3 與 8.0.29，舊版應立即升級",
+    "refocus": false
+   },
+   "corrected_at": "2026-12-25T08:55:16+08:00",
+   "first_reported_at": "2026-12-24T00:09:00+08:00",
+   "event_at": "2026-12-24T00:09:00+08:00",
+   "supplemented_at": "2026-12-25T08:47:41+08:00",
+   "heat_rank": 0.19758276405675249,
+   "exploited": false,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
+  },
   {
    "id": "2026-W52-1491",
    "title": "阿根廷國會通過 2027 年預算，總統米雷伊假哭嘲諷反對黨",
@@ -6681,72 +6747,6 @@
    "heat_rank": 0.019442984760903836,
    "exploited": false,
    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
-  },
-  {
-   "id": "2026-W52-0988",
-   "title": "MongoDB Ops Manager 重大漏洞：免登入即可重設管理員密碼",
-   "line": "預設開放註冊的環境都受影響，目前沒有公布修補版本",
-   "born_at": "2026-12-24T08:49:01+08:00",
-   "updated_at": "2026-12-25T08:47:41+08:00",
-   "version": 2,
-   "archived": false,
-   "late": false,
-   "online_only": false,
-   "dup_of": null,
-   "topic": [
-    "資安"
-   ],
-   "thread": [
-    "MongoDB Ops Manager 漏洞"
-   ],
-   "sector": [
-    "軟體與雲端"
-   ],
-   "event": [
-    "漏洞揭露"
-   ],
-   "region": [
-    "全球"
-   ],
-   "taiwan": "間接",
-   "weight": "中",
-   "relevance": "中",
-   "urgency": "高",
-   "upcoming": false,
-   "org": [
-    "MongoDB",
-    "美國網路安全暨基礎設施安全局"
-   ],
-   "person": [],
-   "form": "新聞",
-   "heat": {
-    "outlets": 3,
-    "regions": 2,
-    "media_weight": 3,
-    "community": {
-     "hn": 0,
-     "ptt": 0,
-     "v2ex": 0
-    }
-   },
-   "categories": {
-    "security": [
-     "other"
-    ]
-   },
-   "last_update": {
-    "at": "2026-12-25T08:47:41+08:00",
-    "kind": "supplement",
-    "text": "MongoDB Ops Manager 再揭露第二個嚴重漏洞，免登入接管手法已有公開驗證程式",
-    "refocus": false
-   },
-   "corrected_at": null,
-   "first_reported_at": "2026-12-24T00:09:00+08:00",
-   "event_at": "2026-12-24T00:09:00+08:00",
-   "supplemented_at": "2026-12-25T08:47:41+08:00",
-   "heat_rank": 0.19758276405675249,
-   "exploited": false,
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
   },
   {
    "id": "2026-W52-0968",

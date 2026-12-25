@@ -3284,11 +3284,16 @@
     "2026-W52-0988"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "新報導指 CVE-2026-155101 已在 9.0.3 與 8.0.29 修補，卡上寫這兩版也受影響、沒有修補版本；報導說漏洞紀錄曾誤列，12 月 23 日才更正",
-   "proposed": {},
+   "proposed": {
+    "html": "CVE-2026-155101 已有修補版本：Ops Manager 9.0.3 與 8.0.29。受影響的是 9.0.0 至 9.0.3 之前、8.0.0 至 8.0.29 之前的版本。原先寫這兩版也受影響、沒有修補版本，是因為當時的漏洞紀錄誤列；據 CSO Online 報導，紀錄已在 12 月 23 日更正。使用舊版者應立即升級。",
+    "update": "更正：MongoDB Ops Manager 漏洞已有修補版本 9.0.3 與 8.0.29，舊版應立即升級"
+   },
    "found_at": "2026-12-25T08:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-25T08:55:16+08:00",
+   "resolved_by": "model",
+   "resolution": "ICSDA 整理的 CSO Online 報導指出兩版已修補，先前的漏洞紀錄誤列、12 月 23 日更正"
   },
   {
    "id": "E204",
@@ -3298,11 +3303,13 @@
     "2026-W52-0365"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：Anthropic、OpenAI）",
    "proposed": {},
    "found_at": "2026-12-25T08:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-25T08:55:16+08:00",
+   "resolved_by": "model",
+   "resolution": "一張講數學題拒答，一張講操控機械臂，是同一模型的兩件不同的事"
   },
   {
    "id": "E205",
@@ -3311,13 +3318,15 @@
     "2026-W51-0990"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-25T08:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-25T08:55:16+08:00",
+   "resolved_by": "model",
+   "resolution": "補充講的是同一家 BHV 百貨提前關門，屬同一件事的後續"
   },
   {
    "id": "E206",
@@ -3326,13 +3335,15 @@
     "2026-W52-0751"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-25T08:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-25T08:55:16+08:00",
+   "resolved_by": "model",
+   "resolution": "補充講的是智邦申請更正同一份實體清單別名，屬同一件事的後續"
   },
   {
    "id": "E207",
@@ -3341,13 +3352,15 @@
     "2026-W52-1101"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.03）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-25T08:47:41+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-25T08:55:16+08:00",
+   "resolved_by": "model",
+   "resolution": "補充講的是同一樁邁威爾收購 Lumentum 案的成交機率與中國審查，屬同一件事"
   }
  ]
 }
