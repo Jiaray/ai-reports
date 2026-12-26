@@ -3450,13 +3450,15 @@
     "2026-W52-0581"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.04）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-26T08:47:42+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-26T08:54:48+08:00",
+   "resolved_by": "model",
+   "resolution": "同一套安全監督代理：新來源報的是 Google DeepMind 同一份研究的測試數字，只是下標不同"
   },
   {
    "id": "E214",
@@ -3466,11 +3468,13 @@
     "2026-W52-0715"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：日本防衛省、高市早苗）",
    "proposed": {},
    "found_at": "2026-12-26T08:53:19+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-26T08:54:48+08:00",
+   "resolved_by": "model",
+   "resolution": "同一天內閣通過的同一份 2027 年度預算案，原卡已掛上防衛預算創新高的報導並寫過防衛費大增 48%"
   }
  ]
 }
