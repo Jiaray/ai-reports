@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1845",
+ "title": "開源郵件軟體 Hyperbox：不用瀏覽器引擎，17 毫秒開信",
+ "line": "支援 Linux、macOS 與 Windows，可離線讀寫搜尋，信件存在本機",
+ "born_at": "2026-12-26T14:50:50+08:00",
+ "first_reported_at": "2026-12-26T04:26:59+08:00",
+ "updated_at": "2026-12-26T14:50:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hyperbox"
+  ],
+  "keyword": [
+   "電子郵件",
+   "桌面應用",
+   "Qt",
+   "GPU 繪製",
+   "離線"
+  ]
+ },
+ "summary_html": "開發者 Daedlock 公開桌面郵件軟體 Hyperbox，在 Hacker News 獲得 153 分。它把多個信箱放在同一視窗，附行事曆與預約連結，並主打不內嵌瀏覽器，HTML 信件直接由 GPU 繪製；作者稱從點擊到打開郵件只要 17 毫秒，離線也能讀、寫與搜尋，信件留在自己的電腦。支援 Linux、Apple 晶片與 Intel 版 Mac，以及 Windows，可用 Homebrew、AUR、Nix 或安裝程式取得，Arm 版 Linux 仍是測試版。macOS 版有簽署但沒有經過 Apple 公證，首次開啟須手動放行。",
+ "dive_html": "郵件軟體會拿到整個信箱的存取權，新專案又未經公證，先用次要信箱試，別急著接公司帳號。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/4328464a89deb843e4ff8f7e681ac75adb52d2c6f8c096ab370f6d4d47c6fea3/daedlock/hyperbox",
+  "source_url": "https://github.com/daedlock/hyperbox",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "time": "2026-12-26T04:26:59+08:00",
+   "added_at": "2026-12-26T14:50:50+08:00",
+   "heat_raw": "153 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51053511",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 153,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

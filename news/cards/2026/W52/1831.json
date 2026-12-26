@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1831",
+ "title": "Linux 七款檔案系統實測：XFS 居首，Rust 版 Bcachefs 墊底",
+ "line": "Phoronix 以預設設定測試，資料庫場景中 OpenZFS 最慢",
+ "born_at": "2026-12-26T14:50:50+08:00",
+ "first_reported_at": "2026-12-26T11:31:45+08:00",
+ "updated_at": "2026-12-26T14:50:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Phoronix"
+  ],
+  "keyword": [
+   "XFS",
+   "Bcachefs",
+   "EXT4",
+   "Btrfs",
+   "OpenZFS",
+   "PostgreSQL"
+  ]
+ },
+ "summary_html": "Phoronix 在搭載 AMD Ryzen AI Max+ 395 與 2TB 消費級 NVMe 固態硬碟的主機上，以預設設定比較 Linux 檔案系統，核心採用 Linux 7.5 開發版。綜合成績以 XFS 第一，F2FS 與 EXT4 居次，OpenZFS 2.4.5 略勝 Btrfs，Bcachefs 最後；其中以 Rust 重寫的 Bcachefs 1.40 還比 1.39 慢。資料庫方面，PostgreSQL 19 以 XFS 與 F2FS 最快，TigerBeetle 則以 Btrfs 最快，兩項都是 OpenZFS 最慢。",
+ "dive_html": "資料庫主機可優先試 XFS；OpenZFS 慢在換取快照與完整性檢查，不宜只看速度。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "7 款 Linux 文件系统比武：XFS 领跑，Rust 重写的 Bcachefs 1.40 垫底",
+   "url": "https://www.ithome.com/1/047/820.htm",
+   "time": "2026-12-26T11:31:45+08:00",
+   "added_at": "2026-12-26T14:50:50+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

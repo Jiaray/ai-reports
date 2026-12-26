@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1835",
+ "title": "開源引擎 JasperEngine：介面像 Unity，可輸出手機與 WebGL2",
+ "line": "MIT 授權，用 Lua 或 C++ 寫腳本，內建 AI 代理用的 MCP 伺服器",
+ "born_at": "2026-12-26T14:50:50+08:00",
+ "first_reported_at": "2026-12-23T00:05:50+08:00",
+ "updated_at": "2026-12-26T14:50:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "GameFromScratch"
+  ],
+  "keyword": [
+   "JasperEngine",
+   "遊戲引擎",
+   "Lua",
+   "WebGL2",
+   "MCP",
+   "Doriax"
+  ]
+ },
+ "summary_html": "GameFromScratch 試用開源遊戲引擎 JasperEngine，稱它「出乎意料地完整」。引擎以 Doriax 為基礎，採 MIT 授權，編輯器支援 Windows、macOS 與 Linux，介面與工作流程仿照 Unity，包括階層視窗、屬性面板與 Prefab 變體。腳本可用 Lua 5.4 或 C++，沿用 MonoBehaviour 生命週期。它以 sokol-gfx 為底層，能輸出桌面、Android、iOS 與 WebGL2，功能以手機和瀏覽器的效能為優先；遊戲介面可用 HTML 與 CSS 製作，還內建供 AI 代理操作的 MCP 伺服器。",
+ "dive_html": "對熟悉 Unity 的小團隊，轉換門檻低，授權也沒有抽成疑慮。做 H5 的人應先測兩件事：WebGL2 輸出後的檔案大小與首次載入時間，介紹文沒有給數字。新引擎的外掛、廣告與金流 SDK 通常較少，適合先做原型，不宜直接搬正式專案。",
+ "image": {
+  "url": "https://gamefromscratch.com/wp-content/uploads/2026/12/JasperEngine2LUM1080.jpg",
+  "source_url": "https://gamefromscratch.com/jasperengine-hands-on/",
+  "name": "GameFromScratch"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GameFromScratch",
+   "title": "JasperEngine Hands-On",
+   "url": "https://gamefromscratch.com/jasperengine-hands-on/",
+   "time": "2026-12-23T00:05:50+08:00",
+   "added_at": "2026-12-26T14:50:50+08:00",
+   "heat_raw": "",
+   "family": "GameFromScratch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

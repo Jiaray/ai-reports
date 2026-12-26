@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1849",
+ "title": "論文：自適應梯度下降突破「白銀速率」，最壞情況收斂更快",
+ "line": "每步只查一次梯度，誤差降到 O(T^-1.275)，勝過預先排定步長的極限",
+ "born_at": "2026-12-26T14:50:50+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-26T14:50:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "梯度下降",
+   "凸最佳化",
+   "步長排程",
+   "收斂速率"
+  ]
+ },
+ "summary_html": "論文研究平滑凸函數最小化時，梯度下降最快能收斂到什麼程度。過去的「白銀步長排程」在所有事先固定的確定性排程中，已達到最佳的最壞情況速率，指數約 1.2716。作者提出會依過程調整的確定性步長規則，每次迭代只需一次一階資訊查詢，最後一次迭代的誤差為 O(T^{-51/40})，指數 1.275，而且對所有維度與迭代次數都成立，首度證明自適應方法與事先排定的方法有多項式等級的差距。同一架構也能推出隨機排程，期望值達到相同指數，並改善強凸問題對條件數的依賴。",
+ "dive_html": "指數只從 1.2716 進到 1.275，實務上不會明顯變快，價值在於證明「邊走邊調」原理上勝過「事先排好」，回答了最佳化理論的基本問題。結果限於凸函數，深度學習的損失函數不是凸的，不能直接推論訓練會更省時間。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.38130",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "url": "https://huggingface.co/papers/2612.38130",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-26T14:50:50+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

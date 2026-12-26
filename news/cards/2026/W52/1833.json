@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1833",
+ "title": "編碼代理只留 bash 一個工具？240 次實測全過，還省兩到四成 token",
+ "line": "作者測四款模型，120 次裡沒有一次用到 read 工具",
+ "born_at": "2026-12-26T14:50:50+08:00",
+ "first_reported_at": "2026-12-26T08:25:10+08:00",
+ "updated_at": "2026-12-26T14:50:50+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "編碼代理",
+   "bash",
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6",
+   "token 用量"
+  ]
+ },
+ "summary_html": "一名開發者測試，編碼代理是否還需要 read、write、edit 這些檔案工具。他設計十項小任務，專挑過去容易出錯的狀況，例如巢狀引號、Makefile 的 Tab 與 Windows 換行，讓 GPT-6 Astra、GPT-6.3 Astra、Opus 5.5、Opus 5.6 各跑三次「四種工具」與三次「只有 bash」，共 240 次全數通過。只給 bash 時，輸入 token 減少 20% 至 38%，例如 GPT-6.3 Astra 由 18,360 降到 12,368，每次成本由 0.141 美元降到 0.107 美元。在提供 read 的 120 次裡，沒有模型用過它。",
+ "dive_html": "自己寫代理的團隊可以照樣測一次，工具越少，每一步要重讀的說明就越短。但十項都是小任務，大型專案的長檔案編輯沒有測到；只留 bash 也讓權限更難細分，讀檔與刪檔走同一個入口，必須搭配沙盒與指令限制。",
+ "image": {
+  "url": "https://ytimesy.com/blog/bash-only/banner.jpg",
+  "source_url": "https://ytimesy.com/blog/bash-only",
+  "name": "ytimesy.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Bash is the only tool a coding agent needs",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "time": "2026-12-26T08:25:10+08:00",
+   "added_at": "2026-12-26T14:50:50+08:00",
+   "heat_raw": "93 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51055600",
+   "family": "ytimesy.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 93,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
