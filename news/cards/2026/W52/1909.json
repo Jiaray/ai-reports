@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1909",
+ "title": "google/or-tools：Google 開源的排程與路線最佳化工具",
+ "line": "內建限制規劃、線性規劃與車輛路線求解器，支援 Python、C#、Java",
+ "born_at": "2026-12-26T20:49:53+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:49:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "OR-Tools",
+   "CP-SAT",
+   "組合最佳化",
+   "車輛路線問題"
+  ]
+ },
+ "summary_html": "OR-Tools 是 Google 用 C++ 撰寫的組合最佳化套件，並提供 Python、C# 與 Java 介面。內容包括兩套限制規劃求解器（CP 與 CP-SAT）、兩套線性規劃求解器（Glop 與 PDLP），以及對商用和其他開源求解器的封裝，含混合整數規劃。它也內建裝箱、集合覆蓋、背包問題演算法，旅行推銷員與車輛路線問題，以及最短路徑、最大流等圖論演算法。套件在 Ubuntu 18.04 以上、macOS 與 Windows 測試過，可用 Bazel 或 CMake 建置。",
+ "dive_html": "排班、派車、排產線這類「條件很多、要找最好組合」的問題，用它通常比自己寫規則或請語言模型硬算可靠，結果也能驗證。上榜可能和 AI 代理需要呼叫精確工具有關，但 README 沒有說明。學習門檻在於把現實條件寫成數學限制，不在安裝。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/6dee2d0841aab7426a29e06c3b4929bdd5c2e82f2c530cc5852ef8587e674e22/google/or-tools",
+  "source_url": "https://github.com/google/or-tools",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "google/or-tools - Google's Operations Research tools:",
+   "url": "https://github.com/google/or-tools",
+   "time": null,
+   "added_at": "2026-12-26T20:49:53+08:00",
+   "heat_raw": "+127 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

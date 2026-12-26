@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1900",
+ "title": "MIT 學者：把程式寫快一倍，資料中心就能省下一半電",
+ "line": "晶片進步趨緩，他主張回頭清理臃腫軟體，並讓 AI 幫忙加速",
+ "born_at": "2026-12-26T20:49:53+08:00",
+ "first_reported_at": "2026-12-26T16:30:06+08:00",
+ "updated_at": "2026-12-26T20:49:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "能源",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "麻省理工學院"
+  ],
+  "person": [
+   "Charles Leiserson"
+  ],
+  "keyword": [
+   "軟體效能工程",
+   "資料中心",
+   "摩爾定律"
+  ]
+ },
+ "summary_html": "科技新報引述《富比士》專欄，整理 MIT 電腦科學與人工智慧實驗室學者 Charles Leiserson 今年秋季的 TED 演講。他認為，晶片運算能力的指數成長已走到盡頭，不增加電力而提升 AI 效能有三條路：擴大規模、改善硬體架構，以及「軟體效能工程」，也就是寫出更快的程式。第一條在效率上行不通，第三條則大致被忽略。他說，在相同硬體上把執行時間減半，大約可省一半電，所需晶片也減半。現在多數程式碼由 AI 協助撰寫，但 AI 和人一樣還不擅長寫高效率程式；他期待未來能把耗能的關鍵程式交給 AI，產出功能相同但更快的版本。",
+ "dive_html": "對開發團隊，這提醒了效能就是成本：雲端帳單與電費都跟著執行時間走，先量測、只最佳化最熱的那幾段最划算。但省下的算力常會被拿去跑更多工作，總用電未必下降，這一點報導沒有談到。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/06/12080828/ai-data-center.jpg",
+  "source_url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+  "name": "科技新報"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+   "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+   "time": "2026-12-26T16:30:06+08:00",
+   "added_at": "2026-12-26T20:49:53+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

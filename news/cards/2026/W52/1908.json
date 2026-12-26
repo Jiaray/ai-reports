@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1908",
+ "title": "meta/astryx：Meta 開源內部最大的設計系統，支援 AI 代理",
+ "line": "逾 150 個 React 元件，內部已有 1.3 萬個應用使用",
+ "born_at": "2026-12-26T20:49:53+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:49:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "網路平台"
+  ],
+  "org": [
+   "Meta"
+  ],
+  "keyword": [
+   "設計系統",
+   "React",
+   "StyleX",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "Astryx 是 Meta 內部發展八年的設計系統，支撐超過 1.3 萬個應用，現在以測試版開源。它提供 150 多個無障礙元件、品牌主題、深色模式、頁面範本與命令列工具，需要 React 19 以上。使用者匯入預先編譯的 CSS 與有型別的元件即可，不必加裝建置外掛；底層用 StyleX，但可用 Tailwind、CSS Modules 或一般 CSS 覆寫樣式。主題由 CSS 自訂屬性構成，要深入修改時可把元件原始碼取出到自己的專案。初始化指令會把使用指南寫進 AGENTS.md 或 CLAUDE.md，讓 AI 代理照規則使用元件。",
+ "dive_html": "最有意思的是把 AI 代理當成一級使用者：指南直接放進專案，代理就不必猜元件怎麼用，做內部元件庫的團隊可以仿照。它適合要快速做後台或工具的 React 專案；仍是測試版，且綁定 React 19，舊專案要先評估升級成本。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/cdee1bf29b08efbd261e1ddf2fa9dc5c94da22a204493bb943ab5b7bd8d220ef/meta/astryx",
+  "source_url": "https://github.com/meta/astryx",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "meta/astryx - An open source design system that's fully customizable and agent ready",
+   "url": "https://github.com/meta/astryx",
+   "time": null,
+   "added_at": "2026-12-26T20:49:53+08:00",
+   "heat_raw": "+271 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
