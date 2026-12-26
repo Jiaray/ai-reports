@@ -5,8 +5,8 @@
  "line": "週六至週日清晨最冷，2,000 公尺以上高山可能降雪",
  "born_at": "2026-12-23T14:55:42+08:00",
  "first_reported_at": "2026-12-23T10:33:31+08:00",
- "updated_at": "2026-12-25T20:46:57+08:00",
- "version": 7,
+ "updated_at": "2026-12-26T08:53:19+08:00",
+ "version": 8,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -278,6 +278,66 @@
    "kind": "media",
    "region": "台灣",
    "rank": 2
+  },
+  {
+   "name": "中央社 健康",
+   "title": "寒流來襲　宜蘭太平山飄冰霰成銀白世界",
+   "url": "https://www.cna.com.tw/news/ahel/202612260008.aspx",
+   "time": "2026-12-26T07:53:10+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "NCDR / 中央氣象署",
+   "title": "低溫",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/coldSurge/fifows_cold-surge_202612260652.cap",
+   "time": "2026-12-26T06:52:23+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "官方生效中示警",
+   "family": "NCDR",
+   "kind": "official",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "NCDR / 中央氣象署",
+   "title": "降雨",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612260444.cap",
+   "time": "2026-12-26T04:44:33+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "官方生效中示警",
+   "family": "NCDR",
+   "kind": "official",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "NCDR / 中央氣象署",
+   "title": "強風",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612260427.cap",
+   "time": "2026-12-26T04:27:45+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "官方生效中示警",
+   "family": "NCDR",
+   "kind": "official",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] 天氣／創入冬低溫紀錄！今晨剩8℃　全台",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1798243664.A.582.html",
+   "time": null,
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "2",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
  "log": [
@@ -328,6 +388,14 @@
    "html": "氣象署 12 月 25 日下午更新預報：26 日到 27 日清晨最冷，中部以北、宜蘭與花蓮低溫 8 至 12 度，南部、台東約 12 至 14 度，空曠與近山區再低 1 至 2 度；白天北部與中部也只有 11 至 13 度。北部、宜蘭 1,500 至 2,000 公尺山區，以及其他地區 3,000 公尺以上高山，可能路面結冰或零星降雪。28 日白天起回升，北部約 18 至 20 度；元旦另有一波東北季風增強或冷氣團。氣象署另發布黃色燈號強風特報，25 日下午至 26 日晚上，新北到台南西半部、屏東、宜蘭、花蓮、台東、澎湖與連江局部，可能有平均風 6 級以上或陣風 8 級以上。",
    "update": "寒流 26 日至 27 日清晨最冷，中部以北與宜花低溫探 8 度，1,500 公尺以上可能飄雪",
    "refocus": false
+  },
+  {
+   "at": "2026-12-26T08:53:19+08:00",
+   "kind": "supplement",
+   "version": 8,
+   "html": "12 月 26 日清晨，宜蘭太平山國家森林遊樂區降到攝氏零度，6 時起降下冰霰，地面一片雪白；園區照常開放，宜蘭分署提醒上山要備妥保暖裝備、注意行車。氣象署 26 日清晨發布的示警：台中以北與宜蘭可能持續 10 度左右或以下（橙色燈號），連江約 6 度；台中、彰化、澎湖局部地區可能出現平均風 9 級以上或陣風 11 級以上（橙色燈號），其他多個縣市有 6 級以上平均風；北海岸、台北山區與花蓮山區有局部大雨，須防坍方落石。PTT 轉載的新聞標題稱，今晨低溫 8 度，創入冬最低。",
+   "update": "寒流讓太平山降冰霰一片銀白，中彰與澎湖今防 11 級以上強陣風",
+   "refocus": false
   }
  ],
  "heat": {
@@ -336,7 +404,7 @@
   "media_weight": 5,
   "community": {
    "hn": 0,
-   "ptt": 0,
+   "ptt": 2,
    "v2ex": 0
   }
  }

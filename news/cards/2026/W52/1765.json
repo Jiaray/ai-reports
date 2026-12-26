@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1765",
+ "title": "瀏覽器 Ladybird 新版支援擴充功能側邊欄，密碼管理器更好用",
+ "line": "2026.52.0 仍是 alpha，可安裝簽章過舊而被拒的 Firefox 擴充功能",
+ "born_at": "2026-12-26T08:53:19+08:00",
+ "first_reported_at": "2026-12-25T22:05:26+08:00",
+ "updated_at": "2026-12-26T08:53:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ladybird"
+  ],
+  "keyword": [
+   "Ladybird 2026.52.0",
+   "瀏覽器擴充功能",
+   "Bitwarden"
+  ]
+ },
+ "summary_html": "開源瀏覽器 Ladybird 12 月 22 日釋出 2026.52.0 alpha 版。擴充功能方面，可以在網頁旁顯示側邊欄、自訂快速鍵、取代新分頁，並透過 native messaging 和電腦上的程式溝通；也能個別允許在無痕視窗執行，預設關閉。先前因簽章問題被拒的舊款 addons.mozilla.org 擴充功能現在可以安裝，Bitwarden 的自動填入建議也能正常以清單顯示。介面方面，加入 HTTP 認證的帳密提示、表單輸入建議，並可一次選取多個書籤。macOS 版會自動更新，Linux 版經套件管理器更新。",
+ "dive_html": "能裝既有的 Firefox 擴充功能，是新瀏覽器留住使用者的關鍵，密碼管理器更是日常使用的門檻。對前端開發者來說，它是少數不以 Chromium 為底的引擎，值得拿來多測一次網頁相容性。目前還是 alpha，不適合處理網銀等敏感帳號。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/1205f539fe9814625841f3996b48665b5b2250b07f59a1a8dff1c85238aace5a/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "source_url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "time": "2026-12-25T22:05:26+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "124 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51049698",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 124,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

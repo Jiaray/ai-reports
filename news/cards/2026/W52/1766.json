@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1766",
+ "title": "開發六年的 Ruby 編譯器 Natalie，靠 GPT-6 改寫成 Rust 後接近可用",
+ "line": "作者坦言 AI 曾讓他失去動力，如今用它提升相容性與效能",
+ "born_at": "2026-12-26T08:53:19+08:00",
+ "first_reported_at": "2026-12-26T04:05:39+08:00",
+ "updated_at": "2026-12-26T08:53:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Tim Morgan"
+  ],
+  "keyword": [
+   "Natalie",
+   "Ruby",
+   "Rust",
+   "AOT 編譯器",
+   "GPT-6"
+  ]
+ },
+ "summary_html": "開發者 Tim Morgan 12 月 25 日撰文，介紹他從 2019 年底開始做的 Ruby 預先編譯（AOT）編譯器 Natalie，累積近 50 名貢獻者。他說，2025 年底公司開始用 Claude 後，自己擅長的除錯與耐心被 AI 超越，一度陷入低潮，2026 年大半時間放下專案去玩攝影。後來重拾動力，讓 GPT-6 執行工作，把專案改寫成 Rust，相容性與效能都有進步，他認為 Natalie 已接近自己願意拿來交付軟體的程度。他也強調，這篇文章沒有用 AI 撰寫。",
+ "dive_html": "最值得看的不是編譯器本身，而是老專案如何用 AI 重生：語言實作有大量既有測試可對照，正適合交給代理大改。文中「接近可用」是作者自評，想採用的人要先拿自己的程式測相容性。他談到的失落感，很多資深工程師大概也有同感。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "time": "2026-12-26T04:05:39+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "81 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51053272",
+   "family": "mpov.timmorgan.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 81,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

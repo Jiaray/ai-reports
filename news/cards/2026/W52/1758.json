@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1758",
+ "title": "獨立開發者用微型神經網路做遊戲引擎，RTX 4070 跑到 60 FPS",
+ "line": "每個著色網路只有約 1 萬個權重，支援折射與路徑追蹤反射",
+ "born_at": "2026-12-26T08:53:19+08:00",
+ "first_reported_at": "2026-12-26T08:05:11+08:00",
+ "updated_at": "2026-12-26T08:53:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "遊戲",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "FrostPunchGames",
+   "Nvidia"
+  ],
+  "keyword": [
+   "Neushade",
+   "神經渲染",
+   "路徑追蹤",
+   "RTX 4070"
+  ]
+ },
+ "summary_html": "獨立遊戲開發商 FrostPunchGames 展示實驗性遊戲引擎 Neushade，從零打造，以小型神經網路替 3D 場景著色，稱在 RTX 4070 上能以每秒 60 幀即時執行神經路徑追蹤，也就是用神經網路取代或加速光線計算中最吃算力的部分。示範影片使用圖形研究常見的亞馬遜 Lumberyard Bistro 場景，支援折射與路徑追蹤反射。開發者說，每個著色網路只有約 1 萬個權重；引擎還在調整，偶爾會有渲染瑕疵。Wccftech 指出，用神經網路加速光線計算不是新鮮事，不同的是圍繞它做出一整套引擎。",
+ "dive_html": "數字來自開發者自己的示範，沒有說明解析度與訓練時間，也只跑一個靜態研究場景，離能做遊戲還很遠。值得看的是方向：一張中階顯示卡就能負擔，代表神經著色可能先以外掛或特定材質的形式走進主流引擎，而不是整套換掉。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "独立开发者打造 Neushade 引擎，RTX 4070 跑出 60FPS 神经路径追踪",
+   "url": "https://www.ithome.com/1/047/778.htm",
+   "time": "2026-12-26T08:05:11+08:00",
+   "added_at": "2026-12-26T08:53:19+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
