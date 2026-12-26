@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1718",
+ "title": "Loyal 6GB：270 億參數的助理模型壓到 6.16GB，筆電就能跑",
+ "line": "權重幾乎只有 -1、0、+1 三種值，比 16 位元版本小 8.7 倍",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-26T00:03:19+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Loyal AI"
+  ],
+  "keyword": [
+   "Loyal 6GB",
+   "三元權重",
+   "Qwen 3.8",
+   "llama.cpp"
+  ]
+ },
+ "summary_html": "Loyal AI 在 Hugging Face 釋出本機助理模型 Loyal 6GB。它有 269 億參數，幾乎每個權重都只存成 -1、0 或 +1，整個檔案 6.16GB，比同款模型的 16 位元版本（53.8GB）小 8.7 倍，並保留 26.2 萬 token 的上下文、思考與工具呼叫功能。團隊拿它和同為三元權重的 Bonsai 2.5 27B，以及兩者的基礎模型 Qwen 3.8 27B 比較：指令遵循 IFBench 得 75.9 分，高於 Qwen 的 71.0；完成任務的 τ³-bench 得 84.2 分，Qwen 為 72.8。這是第一個檢查點，團隊仍在訓練。使用時要自行套用修補檔編譯特定版本的 llama.cpp。",
+ "dive_html": "壓縮後分數反而比原模型高，是因為針對助理任務再訓練過，不代表各方面都更強；表中沒有列程式、數學這類能力。多輪工具呼叫只有 53.0 分，複雜的連續任務仍是弱點。目前還得自己編譯修補過的程式，適合想試本機助理的開發者，不適合直接給一般使用者。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/LoyalAI/loyal-6gb.png",
+  "source_url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "name": "Hugging Face"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "time": "2026-12-26T00:03:19+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51050813",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

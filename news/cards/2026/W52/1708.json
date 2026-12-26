@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1708",
+ "title": "Nvidia 開源 nano-code2video，AI 代理寫程式生成可編輯 3D 場景",
+ "line": "示範賽車影片動用 515 個代理、連跑 33 小時，花費約 4,518 美元",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-26T07:45:18+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "keyword": [
+   "nano-code2video",
+   "nano-skill",
+   "Blender",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "Nvidia 研究員 Yukang Chen 12 月 25 日在 X 宣布推出開源 AI 代理 nano-code2video，可用程式碼直接生成能編輯的 3D 場景，並一起開源名為 nano-skill 的技能。團隊搭配 GPT-6.3 Astra 展示一段拉力賽車影片，多個代理在 Blender 裡從底盤開始搭出整輛車，模擬輪胎物理特性，連擦掉擋風玻璃泥水的細節都有。這段影片動用 515 個代理，連續運行 33 小時，消耗 62.8 億個 token，花費 4,518.6 美元。研究員稱，開啟 nano-skill 後在不犧牲畫質的前提下，token 費用可降 69.3%、程式碼量減少 51%。這套做法源自 Nvidia 先前的 Nanolize 框架，差別是 Nanolize 事後精簡程式碼，nano-skill 則要代理從第一行就寫得精簡。",
+ "dive_html": "成品是 Blender 場景而不是一段死的影片，美術可以接手改模型、換鏡頭，這點比直接生成影片更貼近遊戲製作流程。不過一段示範就要四千多美元、跑一天多，現階段較適合做概念展示。省 token 的數字是研究員自己公布的，要用自家專案實測才知道畫質有沒有打折。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+   "url": "https://www.ithome.com/1/047/775.htm",
+   "time": "2026-12-26T07:45:18+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

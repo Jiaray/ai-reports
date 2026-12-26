@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1713",
+ "title": "AI 文字偵測模型 Pangram 4.2 推出，長篇創作漏判率由 48% 降到 0.3%",
+ "line": "架構沒變，靠加入最新前沿模型的生成文字重新訓練",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pangram Labs"
+  ],
+  "keyword": [
+   "Pangram 4.2",
+   "AI 文字偵測",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "Pangram Labs 12 月 23 日推出 AI 文字偵測模型 Pangram 4.2。新版沿用前代架構，主要是擴充合成訓練資料，加入最新前沿模型的生成文字後重新訓練。依公司的模型說明，在最難的測試集上，對 GPT-6.3 Astra 文字的漏判率由 4.1 版的 7.1% 降到 2.2%；在一組困難的長篇 AI 創作上，漏判率由 48% 降到 0.3%。在 11 類人類寫作上，誤把真人文字當成 AI 的比率也由 0.014% 降到 0.009%。新版另修正罕見 Unicode 字元可能影響判定的錯誤。公司說明，它適合 50 字以上、以完整句子寫成的英文等自然語言文章，程式碼等內容不在適用範圍。",
+ "dive_html": "舊版在新模型的創作上漏掉近一半，說明這類工具有保鮮期，新模型一出就得重訓。數字都來自廠商自測，學校或媒體若拿來當處分依據，仍該搭配其他證據。",
+ "image": {
+  "url": "https://www.pangram.com/api/og/model-card/pangram-4-2",
+  "source_url": "https://www.pangram.com/research/model-card/pangram-4-2",
+  "name": "pangram.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Pangram 4.2",
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "pangram.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

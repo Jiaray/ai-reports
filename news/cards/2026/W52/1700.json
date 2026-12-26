@@ -1,0 +1,100 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1700",
+ "title": "Coinbase 入金程式出錯遭利用，公司資金被盜，稱客戶資產沒事",
+ "line": "公司只說損失「小額」，分析師先前指出約有 8,000 萬美元提款",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-25T22:35:00+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Coinbase"
+  ],
+  "keyword": [
+   "入金漏洞",
+   "業務邏輯錯誤"
+  ]
+ },
+ "summary_html": "加密貨幣交易所 Coinbase 表示，12 月 25 日偵測到入金處理流程有程式錯誤，被攻擊者用來盜走公司自己的資金。公司稱損失是「小額」企業現金，漏洞已修補，系統與帳戶沒有遭入侵，客戶資金也沒有受影響。Cointelegraph 報導，公司發表說明之前，有分析師注意到約 8,000 萬美元的提款。Coinbase 沒有公布實際損失金額、錯誤的類型，也沒有說明資金流向。",
+ "dive_html": "「小額」和分析師看到的 8,000 萬美元落差很大，兩者是不是同一筆還沒有釐清，這是最該追問的數字。這類錯誤出在業務流程，弱點掃描很難抓到；有儲值、點數或退款功能的遊戲與電商，可以拿重複請求、金額不符的情境測自家流程，並設即時對帳告警。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Coinbase 自有資金，金額未公布；公司稱客戶資金與帳戶未受影響"
+  },
+  {
+   "name": "處置",
+   "html": "Coinbase 稱已修補，使用者不需要採取動作"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "time": "2026-12-26T01:19:21+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+   "url": "https://www.techmeme.com/261225/p9#a261225p9",
+   "time": "2026-12-25T22:35:00+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

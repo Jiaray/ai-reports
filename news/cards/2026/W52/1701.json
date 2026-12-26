@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1701",
+ "title": "Adminer 登入頁重大漏洞免帳號可執行程式碼，官方 Docker 映像檔仍未更新",
+ "line": "6.3.4 版已修補，維護者評為 9.8 分，用映像檔部署的要自己確認版本",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-25T23:53:47+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高",
+  "thread": [
+   "Adminer 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Adminer"
+  ],
+  "keyword": [
+   "Adminer 6.3.4",
+   "Docker",
+   "PostgreSQL",
+   "遠端執行"
+  ]
+ },
+ "summary_html": "資料庫管理工具 Adminer 釋出 6.3.4 版，修補一個重大漏洞：沒有帳號的訪客只要連得到登入頁，就能在網頁伺服器上執行程式碼。攻擊途徑經過處理 PostgreSQL 連線的程式碼，也就是在使用者還沒通過驗證時就會觸發。維護者在 12 月 25 日的安全公告給予 9.8 分，並指出官方 Docker 映像檔依目前出貨的內容同樣受影響。目前看到的內容沒有提供 CVE 編號與受影響的版本範圍，也沒有提到是否已遭利用。",
+ "dive_html": "Adminer 常被順手放在測試機或 docker compose 裡，之後就忘了，這種沒人管的入口最危險。處置順序是先找出哪些主機或容器在跑、對外開放的立刻關掉，再談升級；重拉官方映像檔不代表已修好，要進容器看版本。漏洞不需要帳號，公告又點出了出問題的位置，出現攻擊程式的時間可能很短。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+  "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Adminer 6.3.4 之前的版本（確切範圍原文未提供）與官方 Docker 映像檔；CVE 編號原文未提供；嚴重度 9.8 分，ICSDA 評為高危；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 6.3.4；用官方 Docker 映像檔的，先確認裡面實際的 Adminer 版本，更新前下線或限制只有內部網路能連登入頁"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "time": "2026-12-25T23:53:47+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

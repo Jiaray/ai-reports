@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "id": "2026-W51-1089",
- "title": "馬斯克稱 Grok 4.8 下週發布、Grok 4.9 約 3 至 4 週後，另一個 3.6T 模型 12 月 24 日開訓",
+ "title": "馬斯克：Grok 4.8 改用 1.8 兆參數迴圈模型，3.6 兆版估 20 天訓完",
  "line": "xAI 公布三款模型的密集發布節奏；Mistral 5 評測亮眼但授權與相容性遭批評",
  "born_at": "2026-12-19T16:48:28+08:00",
  "first_reported_at": "2026-12-18T08:00:00+08:00",
- "updated_at": "2026-12-19T16:48:28+08:00",
- "version": 1,
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -82,13 +82,48 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+   "url": "https://www.ithome.com/1/047/767.htm",
+   "time": "2026-12-26T06:59:49+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "TLDR AI",
+   "title": "We decided to go with the 1.8T looped model for Grok 4.8",
+   "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "threadreaderapp.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-26T08:47:42+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "馬斯克改變發布計畫：Grok 4.8 改用 1.8 兆參數的迴圈式模型，取代原定的 1.7 兆參數非迴圈版本，耶誕節後不久推出測試版，理由是前者表現遠勝後者。3.6 兆參數的迴圈模型已經開始訓練，用約 22 萬張 GB300、迴圈次數 k=2，目標迭代約 130T，他估計約 20 天完成。馬斯克把速度歸功於自家以 C/C++ 寫的訓練程式，稱舊的 JAX 架構擴充不到約 4.5 萬張 GPU 以上，沿用的話同樣訓練要超過 6 個月。以上都是馬斯克自己的說法。",
+   "update": "馬斯克改以 1.8 兆參數迴圈模型推出 Grok 4.8，3.6 兆版估 20 天訓完",
+   "refocus": false,
+   "old_title": "馬斯克稱 Grok 4.8 下週發布、Grok 4.9 約 3 至 4 週後，另一個 3.6T 模型 12 月 24 日開訓",
+   "dive_html": "原本預期 4.8 不會改變排名，前提是它用 1.7 兆參數的非迴圈版本；現在原訂給 4.9 的模型提前上場，4.8 本身就成了檢驗點。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 0,
    "ptt": 0,

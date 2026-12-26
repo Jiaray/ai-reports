@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1717",
+ "title": "HN 熱議：退出訓練後，Anthropic 會不會仍拿對話建訓練環境？",
+ "line": "發問者比對隱私政策兩處條文，目前沒有證據顯示 Anthropic 這麼做",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-25T23:34:21+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI",
+   "人權"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude",
+   "隱私政策",
+   "強化學習環境"
+  ]
+ },
+ "summary_html": "Hacker News 用戶 dmitriisn 發文質疑 Anthropic 隱私政策的模糊地帶，獲 245 分、165 則留言。他指出，政策第 2 節說除非在帳號設定退出，否則資料會用來訓練與改進模型；第 10 節則說輸入與輸出可用於改善服務與進行研究，「不包括模型訓練」。他想知道，使用者退出後，Anthropic 能不能仍拿操作紀錄去建立類似問題的強化學習環境，並猜測這可以解釋訂閱方案為何便宜。留言中有人反駁，訂閱方案虧本只是推測，並沒有證據；也有人說自家公司有員工用掉的量，換算 API 價格是座位費的 20 到 30 倍。",
+ "dive_html": "這是用戶提出的疑問，不是被揭露的事實，討論串裡也沒有看到 Anthropic 的正式回應。爭點在「模型訓練」的定義：拿紀錄當題材設計練習題算不算訓練，條文沒有講清楚。公司若處理機密程式碼，與其猜測，不如直接在企業合約裡寫明用途。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "time": "2026-12-25T23:34:21+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "245 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 245,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "Google 研究員稽核時發現，版本 2.3-46 至 2.3-53 受影響",
  "born_at": "2026-12-25T08:47:41+08:00",
  "first_reported_at": "2026-12-25T04:11:52+08:00",
- "updated_at": "2026-12-25T14:48:52+08:00",
- "version": 2,
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -48,7 +48,8 @@
    "後門",
    "供應鏈攻擊",
    "Linux",
-   "CVE-2026-159651"
+   "CVE-2026-159651",
+   "Kali Linux"
   ]
  },
  "summary_html": "Google 研究員 Charlie Schaezlein 等人 12 月 23 日在 oss-security 郵件論壇揭露，稽核 Debian 套件時，發現排程工具 anacron 自 2025 年 12 月起被植入後門，影響 2.3-46 至 2.3-53。後門藏在一項「驗證 anacron 檔案雜湊」的錯誤修正裡，而當初回報錯誤與提交修正的是同一人。它會檢查暫存目錄中符合特定名稱、大小正好 4KB 的檔案，雜湊相符就以 root 權限執行；用來比對的雜湊則偽裝在錯誤訊息文字中。研究員不知道實際的攻擊內容，推測是用來再載入其他程式碼。",
@@ -104,6 +105,42 @@
    "kind": "aggregator",
    "region": "中國大陸",
    "rank": 9
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "time": "2026-12-25T23:21:32+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "潜伏一年多未被发现：Linux 定时任务工具 Anacron 曝出后门，Ubuntu 26.10 桌面版等中招",
+   "url": "https://www.ithome.com/1/047/772.htm",
+   "time": "2026-12-26T07:26:11+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
+   "url": "https://www.techmeme.com/261225/p12#a261225p12",
+   "time": "2026-12-26T03:10:01+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
  "log": [
@@ -115,12 +152,21 @@
    "update": "anacron 後門修補版 2.3-53.1 釋出，Ubuntu 26.10 也受影響",
    "refocus": false,
    "dive_html": "修補版已經有了，處置可以從「查版本」改成「直接升到 2.3-53.1」。Ubuntu 26.10 使用者也要處理；其他 Ubuntu 版本是否受影響，報導沒有說明。"
+  },
+  {
+   "at": "2026-12-26T08:47:42+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "後門已編號 CVE-2026-159651。受影響版本透過 Debian 的 unstable、testing、experimental 分支散布，Kali Linux 也受影響，12 月 25 日已匯入修補版。Ubuntu 方面，26.10 桌面版預設就裝了受影響的套件，27.04 開發版也中招；Debian 13 穩定版（2.3-43）與 Ubuntu 26.04 LTS 等較早版本不受影響。Debian 的更新紀錄顯示，惡意程式碼在 2025 年 12 月 18 日隨 2.3-46 加入，提交者署名「Henri P」。",
+   "update": "anacron 後門編號 CVE-2026-159651，Kali 也中招，Debian 13 與 Ubuntu 26.04 不受影響",
+   "refocus": false,
+   "dive_html": "先前不清楚的影響範圍有了答案：Debian 13 穩定版與 Ubuntu 26.04 LTS 都沒事。跑長期支援版的伺服器可以放心，優先檢查 Ubuntu 26.10 桌機、Kali，以及用 Debian testing 或 unstable 做底的映像檔。"
   }
  ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

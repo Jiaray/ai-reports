@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1699",
+ "title": "駭客拿印尼大學的防火牆當跳板，掃描逾 35 萬個 WordPress 網站",
+ "line": "Censys 查出兩個 IP 都指向同一台 OPNsense 防火牆",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-26T02:28:52+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "ID"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Censys"
+  ],
+  "keyword": [
+   "WordPress",
+   "OPNsense",
+   "掃描攻擊"
+  ]
+ },
+ "summary_html": "資安公司 Censys 的研究人員 Andrew Northern 等人揭露一起大規模行動：攻擊者把印尼一所大學網路裡的防火牆當成攻擊基礎設施，鎖定 WordPress 網站，掃描規模超過 35.1 萬個。研究人員指出，涉及的兩個 IP 位址屬於該大學網路，實際上對應同一台以 FreeBSD 為基礎的 OPNsense 防火牆。目前看到的內容沒有交代攻擊者怎麼取得這台防火牆的控制權、用了哪些漏洞，也沒有說明多少網站真的被入侵。",
+ "dive_html": "攻擊來自大學的正常 IP，只靠封鎖信譽差的來源擋不住。架有 WordPress 活動站的團隊，該把重點放在更新外掛與限制登入來源。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+  "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "超過 35.1 萬個 WordPress 網站遭掃描，實際入侵數未說明；ICSDA 評為中危"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "time": "2026-12-26T02:28:52+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

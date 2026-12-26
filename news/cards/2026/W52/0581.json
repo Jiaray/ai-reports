@@ -5,8 +5,8 @@
  "line": "已在 Google 內部保護數千萬次開發動作，開始對 Antigravity 與 Gemini 推出",
  "born_at": "2026-12-23T08:48:57+08:00",
  "first_reported_at": "2026-12-22T22:02:46+08:00",
- "updated_at": "2026-12-23T08:48:57+08:00",
- "version": 1,
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -130,13 +130,35 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI代理人終於有監工",
+   "url": "https://www.ithome.com.tw/news/181678",
+   "time": "2026-12-26T06:26:14+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-26T08:47:42+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Google DeepMind 的測試數字出爐：以開源攻擊框架測試，攻擊者躲過安全監督代理的機會，降到只用單一 AI 監控時的四分之一。第三方 Gray Swan AI 對採用 Gemini 3.8 Flash 的代理做提示注入測試，新機制搭配安全護欄後，成功攻擊次數約為只用護欄的三分之一。Google 內部紅隊演練中，多個代理協同的間接提示注入成功次數減半；內部工作流程啟用後，近 99% 的操作沒有受到干擾。",
+   "update": "Google DeepMind 代理監督機制測試：攻擊躲過攔查的機會降至四分之一",
+   "refocus": false,
+   "dive_html": "原本說成效數字只來自 Google、還缺外部測試，現在有了 Gray Swan AI 的第三方結果。攻擊成功次數降到約三分之一，但沒有歸零，高風險動作仍要留人工核准。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 3,
   "regions": 2,
-  "media_weight": 2,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

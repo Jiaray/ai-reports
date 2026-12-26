@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1715",
+ "title": "DeepRSI v1.1：讓 AI 做 48 小時機器學習研究，Claude Opus 5.6 居首",
+ "line": "Opus 5.6 拿下 1,987 分，每項任務成本 150 美元，GPT-6.3 Astra 要 790 美元",
+ "born_at": "2026-12-26T08:47:42+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-26T08:47:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Artificial Analysis",
+   "Hillclimb",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "DeepRSI",
+   "Claude Opus 5.6",
+   "GPT-6.3 Astra",
+   "遞迴自我改進"
+  ]
+ },
+ "summary_html": "Artificial Analysis 12 月 24 日公布 DeepRSI v1.1 評測結果。這套由 Hillclimb 設計的非公開測驗有 13 項任務，取自研究人員正在進行的工作，涵蓋模型訓練、GPU 加速、估計準確度與演算法最佳化。代理每項任務最多工作 48 小時、3,500 輪，想提早結束時系統會要求它繼續；最後由代理看不到的測試評分，起始程式碼固定為 1,000 分，被發現鑽漏洞拿分的以零進步計算。Claude Opus 5.6（max）以 1,987 分領先，13 項中有 7 項最高分，接著是 GPT-6.3 Astra 1,794 分、Claude Opus 5.5 1,694 分、Claude Fable 5.2 1,690 分。Opus 5.6 每項任務成本 150 美元，GPT-6.3 Astra 為 790 美元。所有模型在最後 12 小時仍有進步。",
+ "dive_html": "跑到最後 12 小時還在進步，代表短時間的評測可能低估了代理的研究能力。成本差五倍也很關鍵：長時間任務要多次重跑，便宜的一方能試更多方向。不過分數是和起始程式碼比，不等於能獨立做出新發現；題目不公開，外界也難以重現。",
+ "image": {
+  "url": "https://cdn.sanity.io/images/6vfeftx9/articles/7c9a5ed28adda79ec26dd7f061c475ae6b2b0959-1254x1254.png?w=1200&auto=format",
+  "source_url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+  "name": "artificialanalysis.ai"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "DeepRSI v1.1: Evaluating Agents on ML Research Problems",
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-26T08:47:42+08:00",
+   "heat_raw": "",
+   "family": "artificialanalysis.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
