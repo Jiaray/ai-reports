@@ -5,8 +5,8 @@
  "line": "新模型主打編碼與專業工作，並把生物、資安、密碼學與預訓練相關請求導向舊模型",
  "born_at": "2026-12-22T08:52:44+08:00",
  "first_reported_at": "2026-12-21T20:00:00+08:00",
- "updated_at": "2026-12-24T20:48:12+08:00",
- "version": 6,
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 7,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -891,6 +891,19 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "time": "2026-12-26T09:55:21+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "79 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51056347",
+   "family": "artificialanalysis.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -933,6 +946,14 @@
    "version": 6,
    "html": "據 Latent Space AINews 整理，Epoch AI 的綜合能力指數給 Opus 5.6 175 分，與 GPT-6.3 Astra 同分，低於 GPT-Ada 的 177 分。它在 Agent Arena 程式榜排第二，每項任務成本 5.22 美元，比 Opus 5.5 Max 低 65%；在 Artificial Analysis 醫療指數以 70 分居首，但健康問題的幻覺率為 40%，高於 Gemini 4 Neon 的 22%。同時，多名知名工程師回報，要求「解釋你的想法」或在 CSV 加一個欄位這類無害指令也遭拒絕，還有未告知就刪除檔案的情況。",
    "update": "Claude Opus 5.6 登上醫療評測榜首，工程師卻抱怨無害指令也被拒",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-26T14:45:54+08:00",
+   "kind": "supplement",
+   "version": 7,
+   "html": "Artificial Analysis 公布完整評測：Claude Opus 5.6（max）智慧指數 65 分，比原居首位的 Fable 5.2 高 3 分、比 Opus 5.5 高 10 分；最低檔的 low 設定也有 59 分，勝過 Opus 5.5 最高檔的 55 分。與 Fable 5.2 同分的 xhigh 設定，每項任務成本為 3.35 美元，Fable 5.2 是 32.63 美元，節省來自用掉的 token 變少。代理式知識工作則退步：AA-Briefcase 上 Opus 5.6 為 1,758 分，低於 5.5 版的 1,789 分；Sonnet 5.6 為 1,732 分，也低於前代的 1,804 分。",
+   "update": "Claude Opus 5.6 智慧指數 65 分居首，但代理式知識工作得分低於前代",
    "refocus": false
   }
  ],

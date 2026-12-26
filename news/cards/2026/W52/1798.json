@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1798",
+ "title": "Cocos 開發者回報：PinK 內嵌預覽會一直用舊檔，要重開才更新",
+ "line": "loadRemote 下載的檔案與外部改過的動畫圖，都可能停在舊版",
+ "born_at": "2026-12-26T14:45:54+08:00",
+ "first_reported_at": "2026-12-25T19:15:40+08:00",
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "PinK",
+   "assetManager.loadRemote",
+   "快取",
+   "預覽"
+  ]
+ },
+ "summary_html": "Cocos 中文論壇用戶 20024675 回報，在 PinK 的內嵌瀏覽器預覽時，用 `assetManager.loadRemote` 下載的檔案有時不會更新：伺服器上已是新檔，下載到的仍是舊內容，他希望官方提供清除快取的按鈕。他另外補充，若由 AI 在外部修改動畫圖片，PinK 內也不會重新整理，必須關掉再啟動才看得到變化。貼文沒有附 PinK 或引擎版本，目前也沒有官方回覆。",
+ "dive_html": "遇到「改了卻沒變」時，先用外部瀏覽器開無痕視窗比對，能分清是快取還是程式問題。開發階段可在遠端網址後加版本參數，避開快取；正式版則應沿用檔名雜湊。這是單一用戶回報，原因還沒確認，不必急著改專案設定。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "有时候Pink预览内嵌的浏览器下载的文件缓存无法更新",
+   "url": "https://forum.cocos.org/t/topic/178524",
+   "time": "2026-12-25T19:15:40+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "149 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

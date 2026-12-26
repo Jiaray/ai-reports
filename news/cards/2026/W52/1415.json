@@ -5,8 +5,8 @@
  "line": "設成「僅限聯絡人」也擋不住，iOS 27.3.1 已修補關鍵漏洞",
  "born_at": "2026-12-25T08:47:41+08:00",
  "first_reported_at": "2026-12-25T06:22:00+08:00",
- "updated_at": "2026-12-25T08:47:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -86,13 +86,35 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
+   "url": "https://www.ithome.com/1/047/871.htm",
+   "time": "2026-12-26T14:06:05+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-26T14:45:54+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "研究還揭露一條不靠 CVE-2026-114015 的路徑：AirDrop 私鑰是存在鑰匙圈的 2,048 位元 RSA 金鑰，沒有放進安全隔離區。同一 Apple 帳號下只要有一台裝置被攻破，攻擊者就能用偷來的金鑰攻擊其他裝置，連已升級到 iOS 27.3.1 的也受影響；團隊已示範成功，並說這不在 27.3.1 的修復範圍。團隊另在執行 iOS 27.2.1 的 iPhone 15 Pro 重現原本的攻擊。建議把帳號下所有裝置都升級到 27.3.1，無法升級的將 AirDrop 設為「關閉接收」。",
+   "update": "iOS 27.3.1 只修一部分：同帳號有一台遭駭，AirDrop 仍可攻擊其他裝置",
+   "refocus": false,
+   "dive_html": "原本的建議是先更新主管手機與測試機，現在不夠了：防護要以整個 Apple 帳號為單位，漏掉一台舊 iPad 就可能拖累其他裝置。公司應盤點同帳號登入的設備，共用帳號的測試機尤其要優先處理。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

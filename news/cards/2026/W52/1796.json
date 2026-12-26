@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1796",
+ "title": "開源推論伺服器 Leo：兩台 Mac Studio 跑完整版 DeepSeek V4.1 Flash",
+ "line": "單一連線每秒約 120 個 token，但只支援這款模型與這套硬體",
+ "born_at": "2026-12-26T14:45:54+08:00",
+ "first_reported_at": "2026-12-26T00:15:17+08:00",
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "DeepSeek",
+   "Apple"
+  ],
+  "keyword": [
+   "Leo",
+   "M5 Ultra",
+   "MLX",
+   "Rust",
+   "張量平行",
+   "推測解碼"
+  ]
+ },
+ "summary_html": "開發者 cr0sh 公開推論伺服器 Leo，用兩台以 Thunderbolt 5 RDMA 相連的 Mac Studio（M5 Ultra、64 核 GPU、各 256GB 記憶體）執行完整權重的 DeepSeek-V4.1-Flash-1214。程式以 Rust 寫成，建立在 Apple 的 MLX 上，採張量平行與推測解碼，並提供 OpenAI 相容的 API。作者自測單一連線每秒 120.6 個 token，8 條連線合計約 281 至 303 個；讀入約 105 萬 token 的提示要 349 秒。權重在每台機器占 160GB，下載量 510GB，需要 macOS 27 以上，而且沒有預先編譯的版本，得自行從原始碼建置。",
+ "dive_html": "價值在示範大型開放模型可以不靠資料中心，在桌上完整執行，適合資料不能外傳的團隊參考。不過數據都是作者自測，專案又綁定單一模型與硬體，換模型就得重寫；要正式使用，得把後續維護成本算進去。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/cadd1ccabaad268a7907a2b3fb22b4103b61c280b593795839487475cd12dec8/cr0sh/leo-public",
+  "source_url": "https://github.com/cr0sh/leo-public",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+   "url": "https://github.com/cr0sh/leo-public",
+   "time": "2026-12-26T00:15:17+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "33 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51050915",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 33,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

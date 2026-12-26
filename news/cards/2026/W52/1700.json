@@ -5,8 +5,8 @@
  "line": "公司只說損失「小額」，分析師先前指出約有 8,000 萬美元提款",
  "born_at": "2026-12-26T08:47:42+08:00",
  "first_reported_at": "2026-12-25T22:35:00+08:00",
- "updated_at": "2026-12-26T08:47:42+08:00",
- "version": 1,
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -84,13 +84,35 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "科技新報",
+   "title": "Coinbase 證實存款處理系統有漏洞！駭客搬空約 8,500 萬美元自有資金",
+   "url": "https://infosecu.technews.tw/2026/12/26/coinbase/",
+   "time": "2026-12-26T10:28:15+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-26T14:45:54+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "區塊鏈分析機構 Lookonchain、PeckShield 等依鏈上紀錄估算，流出金額約 8,000 萬至 8,600 萬美元：約 40 個疑似屬於同一實體的錢包，在數小時內密集提走以 USDC 為主的資產，隨後換成約 3.8 萬至 4.2 萬枚以太幣與約 1,868 萬枚 DAI。資安長倫格霍弗（Jeff Lunglhofer）仍稱被取走的是「少量公司自有現金」，團隊正追查涉案者並設法追回，發言人拒絕說明金額。以第三季末約 86.04 億美元現金計算，估算損失約占 1%。",
+   "update": "鏈上數據估 Coinbase 遭竊 8,000 萬至 8,600 萬美元，公司仍稱「少量」",
+   "refocus": false,
+   "dive_html": "原本不確定大額提款與這起事件是不是同一筆，現在多家鏈上分析都把兩者連在一起，「少量」較像是相對公司現金部位的說法。40 個錢包能在數小時內連續提領，也顯示除了修程式，還要設單一來源的提領總量上限與延遲放行。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

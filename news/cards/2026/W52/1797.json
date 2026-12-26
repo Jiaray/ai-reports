@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1797",
+ "title": "Meta 爬蟲六天抓小網站 7,660 次，自家 Facebook 卻禁止 AI 爬蟲",
+ "line": "NewsCompass 比對 41 個網站的 robots.txt，發現多家 AI 業者對外抓、對內擋",
+ "born_at": "2026-12-26T14:45:54+08:00",
+ "first_reported_at": "2026-12-25T23:44:32+08:00",
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Meta",
+   "NewsCompass",
+   "Amazon",
+   "字節跳動",
+   "LinkedIn"
+  ],
+  "keyword": [
+   "AI 爬蟲",
+   "robots.txt",
+   "meta-externalagent"
+  ]
+ },
+ "summary_html": "新聞網站 NewsCompass 查伺服器紀錄發現，12 月 20 至 25 日，Meta 的 meta-externalagent 共請求 7,660 次，涉及 3,885 個網址。Meta 說明這支爬蟲的用途包括訓練 AI 基礎模型。Facebook 自己的 robots.txt 卻寫明，未經書面許可不得自動蒐集資料，並禁止多家 AI 爬蟲進入，名單上也有 Meta 自己的這支。該站檢查 41 個 AI 公司與大型平台的檔案，18 個點名至少一種知名 AI 爬蟲；Amazon、TikTok、LinkedIn、X 也要求 AI 爬蟲不要進入，而 Amazon 與字節跳動自己也有爬蟲出現在該站紀錄。文章也指出，2024 年 12 月的 Facebook 舊檔就已封鎖其他業者的訓練爬蟲。",
+ "dive_html": "robots.txt 只是告示，不具強制力，光寫規則擋不住流量。網站經營者若不想被抓，得在 CDN 或伺服器端依爬蟲名稱與流量限速。這篇的數據來自單一網站，Meta 的回應在讀到的內容裡沒有出現；它證明的是業者標準不一，不足以證明違法。",
+ "image": {
+  "url": "https://newscompass.live/wp-content/uploads/og/6940.jpg?v=1798207398",
+  "source_url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+  "name": "newscompass.live"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+   "url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+   "time": "2026-12-25T23:44:32+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "13 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51050613",
+   "family": "newscompass.live",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 13,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1794",
+ "title": "（評論）AI 代理該管的是沙盒，不是提示詞與核准視窗",
+ "line": "工程師提出四個檢查問題：檔案、網路、憑證與存活時間",
+ "born_at": "2026-12-26T14:45:54+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-26T14:45:54+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Dewan Ahmed",
+   "Simon Willison"
+  ],
+  "keyword": [
+   "沙盒",
+   "提示詞注入",
+   "AI 代理",
+   "最小權限"
+  ]
+ },
+ "summary_html": "工程師 Dewan Ahmed 在系列文章的完結篇主張，沙盒就是 AI 代理的權限模型：提示詞、工具說明與核准視窗都有幫助，真正限制代理的卻是執行環境碰得到什麼。他引用 Simon Willison 的「致命三要素」：能讀私人資料、會接觸不可信內容、又能對外通訊，三者齊備時，提示詞注入就能把代理變成外洩工具。他建議用四個問題檢查沙盒：檔案只開放工作目錄；網路預設拒絕、只放行必要網址；憑證使用短期且限定任務的權杖，不寫進提示詞；環境用完即棄。他還自製工具檢測幾種設定，稱部分結果和「容器」一詞給人的印象不同。",
+ "dive_html": "這四問可以直接拿來檢查團隊正在用的編碼代理。最常漏掉的是網路：檔案隔離做得再好，只要能任意連外，讀到的內容仍可能送出去。若只能先做一件事，先限制連外網址，並把長效金鑰移出代理環境。文章是作者的實務觀點，測試範圍也只有幾種設定。",
+ "image": {
+  "url": "https://www.dewanahmed.com/assets/images/2026/agent-builder-part-5.png",
+  "source_url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+  "name": "dewanahmed.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Sandboxes Are the New Permission Model",
+   "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-26T14:45:54+08:00",
+   "heat_raw": "",
+   "family": "dewanahmed.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
