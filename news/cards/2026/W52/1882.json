@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1882",
+ "title": "sergebulaev/linkedin-skills：替你寫 LinkedIn 貼文的代理技能",
+ "line": "12 個 Claude Code、Codex 技能，草擬貼文與留言，發布前須本人核准",
+ "born_at": "2026-12-26T20:46:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "LinkedIn"
+  ],
+  "keyword": [
+   "Claude Code",
+   "Codex",
+   "代理技能"
+  ]
+ },
+ "summary_html": "這個 MIT 授權專案提供 12 個代理技能，讓 Claude Code 與 Codex 依使用者的語氣撰寫 LinkedIn 貼文、留言與回覆，並去除常見的 AI 腔調、分析動態牆、安排發文節奏。所有內容都要使用者核准後才會發布。它可裝在 Codex CLI、Claude 網頁版與桌面版、Claude Code 及 OpenClaw；網頁版需要付費方案並開啟程式碼執行。讀取貼文、留言與互動者靠 Apify，發布則透過 Publora。同一團隊另有 X、Instagram、YouTube、TikTok 等平台的技能包。",
+ "dive_html": "「先核准再發布」是比較穩妥的設計，但讀取與發布都要經過第三方服務，帳號權限與資料會交到外部。真正有參考價值的是它把語氣、流程與工具拆成多個技能檔，想做自家內容流程的人可以照這個結構改。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "sergebulaev/linkedin-skills - Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "time": null,
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "+33 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

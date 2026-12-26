@@ -5,8 +5,8 @@
  "line": "影響恐持續到跨年後，東京路面結冰、大阪福岡週末也可能降雪",
  "born_at": "2026-12-24T08:59:19+08:00",
  "first_reported_at": "2026-12-23T21:26:11+08:00",
- "updated_at": "2026-12-24T08:59:19+08:00",
- "version": 1,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -14,7 +14,8 @@
  "tags": {
   "topic": [
    "天氣",
-   "生活與休閒"
+   "生活與休閒",
+   "交通"
   ],
   "taiwan": "間接",
   "region": [
@@ -33,12 +34,17 @@
    "天災"
   ],
   "org": [
-   "日本氣象廳"
+   "日本氣象廳",
+   "JR 北海道",
+   "日本航空",
+   "全日空"
   ],
   "keyword": [
    "大雪警報",
    "北海道",
-   "赴日旅遊"
+   "赴日旅遊",
+   "新千歲機場",
+   "札幌路面電車"
   ],
   "upcoming": "是"
  },
@@ -62,13 +68,71 @@
    "kind": "media",
    "region": "台灣",
    "rank": 2
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "北海道破記錄大雪重創交通　路面電車10年來首度因雪停駛",
+   "url": "https://www.cna.com.tw/news/aopl/202612260125.aspx",
+   "time": "2026-12-26T17:56:29+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "北海道大雪交通亂　列車停駛、航班取消衝擊返鄉",
+   "url": "https://www.cna.com.tw/news/aopl/202612260093.aspx",
+   "time": "2026-12-26T16:14:19+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Heavy snow grounds more than 100 flights in Japan; Hokkaido hub suspends arrivals",
+   "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan",
+   "time": "2026-12-26T16:04:56+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Weather agency warns of heavy snow on Sea of Japan coast",
+   "url": "https://www.straitstimes.com/asia/east-asia/weather-agency-warns-of-heavy-snow-on-sea-of-japan-coast",
+   "time": "2026-12-26T15:43:00+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-26T20:46:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "大雪 12 月 26 日重創北海道交通。浦幌町 12 小時降雪 43 公分、森町 40 公分、富良野市 35 公分，都刷新當地 12 月紀錄；截至下午 5 時，札幌 24 小時降雪 44 公分。JR 北海道停駛 488 班列車，含往返新千歲機場的 102 班快速列車；新千歲機場取消 81 班，高速公路封閉也讓機場巴士全面停駛。札幌路面電車自 2016 年以來首度因大雪全線停駛。日本航空與全日空合計取消 89 班，約 7,100 人受影響，並提醒 27 日航班也可能異動。氣象廳另警告，日本海側須留意大雪與雪崩。",
+   "update": "北海道大雪破 12 月紀錄，JR 停駛 488 班、新千歲機場取消 81 班",
+   "refocus": true,
+   "dive_html": "原本提醒的停駛風險已經發生，而且機場的鐵路與巴士同時中斷，到了新千歲也可能進不了札幌。27 日前後搭機的旅客，除了航班，還要確認機場到市區的交通。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1879",
+ "title": "future-agi/future-agi：可自架的 AI 代理評測與改進平台",
+ "line": "把追蹤、評測、模擬與防護串成一個迴圈，找出代理哪裡答錯並驗證修法",
+ "born_at": "2026-12-26T20:46:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Future AGI"
+  ],
+  "keyword": [
+   "LLM 評測",
+   "可觀測性",
+   "AI 代理",
+   "Guardrails"
+  ]
+ },
+ "summary_html": "Future AGI 是以 Apache 2.0 授權開源的 AI 代理改進平台，可自架，也有雲端版。它把流程分成五步：追蹤代理每次執行的每個步驟；用代理、語言模型或程式碼評分，找出成功與失敗的原因；用模擬使用者在測試環境裡對話，情境可取自真實流量；找出能修好失敗案例的改動並在上線前驗證；最後以閘道與防護規則保護正式流量，閘道提供多模型共用 API、路由備援、快取與預算控管。SDK 支援 Python、TypeScript、Java、Go、C#。自架需要 Docker Compose 2.24 以上、2 個 vCPU 與 4 GB 記憶體，映像檔約 800 MB，首次啟動的資料庫遷移通常要 10 至 15 分鐘。",
+ "dive_html": "賣點是把通常分散在好幾套工具的追蹤、評測、模擬與閘道放在同一份資料上，線上失敗案例可以直接變成測試情境。適合已有代理上線、想自己保管對話紀錄的團隊；只需要看追蹤紀錄的小專案，整套部署偏重。README 沒有提供自動改進前後的成效數字，實際能修好多少問題要自己驗。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/61d515a32f0a4eed32d1a22746cb1ea81e94f5fab125155e1330538a5a8e31da/future-agi/future-agi",
+  "source_url": "https://github.com/future-agi/future-agi",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "future-agi/future-agi - Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "url": "https://github.com/future-agi/future-agi",
+   "time": null,
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "+1,180 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

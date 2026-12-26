@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1874",
+ "title": "澳洲服飾 Supré 結帳頁遭植入盜刷程式，3.2 萬人卡號恐外洩",
+ "line": "惡意程式潛伏六週，借瀏覽器視訊通道送出卡號，一般網頁日誌看不到",
+ "born_at": "2026-12-26T20:46:26+08:00",
+ "first_reported_at": "2026-12-26T14:46:11+08:00",
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "AU"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Supré",
+   "Sansec"
+  ],
+  "keyword": [
+   "KghRtc",
+   "WebRTC",
+   "盜刷程式",
+   "第三方腳本"
+  ]
+ },
+ "summary_html": "澳洲服飾零售商 Supré 表示，逾 3.2 萬名顧客的信用卡資料可能遭竊。澳洲廣播公司 ABC 報導，盜刷程式從 11 月 10 日到 12 月 24 日都在結帳頁上，目前已移除。Ohey 與 Sansec 把攻擊歸給 KghRtc（又名 QuickFetch）。研究員 Matt Kirkland 指出，這個團體會利用瀏覽器的視訊通話通道 WebRTC 傳出卡號，一般網頁日誌因此看不到。近日多個盜刷團體不直接攻擊商家網站，而是竄改 jsDelivr 等開源 CDN、無障礙小工具、廣告與分析腳本，或惡意的 Google 代碼管理工具容器；KghRtc 被發現動過 UserWay、Queue-Fair、SeatEngine 等第三方腳本。",
+ "dive_html": "自己的網站沒被入侵，也可能因為一支外部腳本而中招。有付款頁的團隊應先盤點結帳頁載入了哪些第三方程式，能拿掉就拿掉，留下的鎖定版本並驗證雜湊；只看伺服器日誌抓不到這類外洩。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+  "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "逾 3.2 萬名 Supré 顧客；盜刷程式在結帳頁存在於 11 月 10 日至 12 月 24 日。"
+  },
+  {
+   "name": "處置",
+   "html": "Supré 稱已移除；其他網站的處置原文未提供。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "time": "2026-12-26T14:46:11+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "預訓練研究禁令引發輝達、馬斯克等人批評，開發者以授權條款反制",
  "born_at": "2026-12-21T08:48:30+08:00",
  "first_reported_at": "2026-12-20T20:37:23+08:00",
- "updated_at": "2026-12-21T16:49:57+08:00",
- "version": 2,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -19,7 +19,8 @@
   "taiwan": "無",
   "region": [
    "北美",
-   "全球"
+   "全球",
+   "中國大陸"
   ],
   "form": "新聞",
   "weight": "中",
@@ -28,7 +29,8 @@
  },
  "extra": {
   "country": [
-   "US"
+   "US",
+   "CN"
   ],
   "event": [
    "爭議風波",
@@ -40,17 +42,21 @@
   "org": [
    "Anthropic",
    "Nvidia",
-   "GitHub"
+   "GitHub",
+   "StartLux",
+   "英矽智能"
   ],
   "person": [
    "Sam McCandlish",
-   "馬斯克"
+   "馬斯克",
+   "楊立昆"
   ],
   "keyword": [
    "MITNC",
    "預訓練",
    "Claude Opus",
-   "授權條款"
+   "授權條款",
+   "DeClaude"
   ]
  },
  "summary_html": "Anthropic 共同創辦人 Sam McCandlish 12 月 18 至 19 日發文宣布，下一代 Opus 上線後，Claude 將拒絕協助 LLM 預訓練資料、分詞器、模型架構、優化器與規模擴展研究，適用所有參數規模；CNBC 稱理由是避免出現不安全或難以控制的 AI 進展。36氪轉述的最大爭議是，Anthropic 自家內部研究模型不受此限，公司解釋是內部成果可保密、做安全測試並視情況放慢進度。反彈很快出現：Nvidia AI 官方帳號稱「試圖限制研究讓我們困惑」，馬斯克也批評。12 月 19 日開發者在 GitHub 公開「MIT + NO CLAUDE」授權條款（MITNC），保留 MIT 授權但把 Anthropic 及關聯方排除在外；不到一天近 5,000 星，據第三方追蹤至 12 月 20 日已有 817 個非 Fork 公開倉庫採用。Hacker News 上「Block Anthropic traffic from your websites」一文也衝上 1,373 分。",
@@ -233,6 +239,18 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "鈦媒體",
+   "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+   "url": "https://www.tmtpost.com/8253935.html",
+   "time": "2026-12-26T16:17:30+08:00",
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
  "log": [
@@ -242,6 +260,14 @@
    "version": 2,
    "html": "輝達在 12 月 20 日於 X 發文稱 Anthropic「試圖限制研究的做法令人費解」，貼文 8 小時內瀏覽逾 130 萬次，並附上黃仁勳今年 3 月在 Lex Fridman Podcast 談開源模型價值的影片；馬斯克在貼文下留言「說得好」。Hugging Face 執行長戴蘭格（Clement Delangue）稱這是「非常糟糕的決定」，會把極端權力集中在少數人手中；Every 執行長希柏（Dan Shipper）形容在道德上站不住腳。據中央社引述 Axios，McCandlish 回應這是因應資安環境的必要措施，坦言一些正當研究會受影響，並稱正在提高限制精準度以減少誤判；36氪另報，觸發限制的請求會自動降級到舊版模型。Anthropic 截至 12 月 21 日上午未回應輝達貼文。Hacker News 上「Goodbye, Anthropic」與「開發者反彈打破 GitHub 紀錄」等貼文持續上榜，社群上「DeClaude」呼聲增強；鈦媒體稱「MIT + NO CLAUDE」授權在 GitHub 發布一天就破萬星。",
    "update": "輝達官方帳號與馬斯克公開批評 Anthropic 的預訓練研究禁令，Hugging Face 執行長也稱其「非常糟糕」",
+   "refocus": false
+  },
+  {
+   "at": "2026-12-26T20:46:26+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "抵制行動擴大到企業。鈦媒體報導，英矽智能、Antinuous 等公司已宣布停用 Claude，中國 AI 公司 StartLux（原點星輝）也在新版開源決策模型推論引擎 StartLux-Prism 引入 MITNC 相關條款，報導稱是中國率先明確表態「去 Anthropic」的 AI 公司。StartLux 表示，今天的 AI 產業建立在全球科研人員與開發者分享的成果上，「誰也沒有權利在自己進門之後，把門從裡面鎖上」。圖靈獎得主楊立昆也直言「是時候放棄 Claude 了」，社群平台上另有以「DeClaude」為名的抵制行動。",
+   "update": "中國 AI 公司 StartLux 採用排除 Anthropic 的授權條款，抵制 Claude 擴及企業",
    "refocus": false
   }
  ],

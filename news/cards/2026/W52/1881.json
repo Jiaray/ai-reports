@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1881",
+ "title": "opendatalab/MinerU：把 PDF 與 Office 檔轉成 AI 能讀的格式",
+ "line": "4.5 版改善歪斜照片與超長頁面的辨識，Windows、Linux 上快約三倍",
+ "born_at": "2026-12-26T20:46:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenDataLab"
+  ],
+  "keyword": [
+   "MinerU",
+   "OCR",
+   "文件解析",
+   "Markdown"
+  ]
+ },
+ "summary_html": "MinerU 把 PDF、掃描圖片與 Office 文件轉成 Markdown 或結構化 JSON，可抽出文字、表格、公式與圖片，並標出引用的原始頁面或區塊。4.5 版支援超高、超寬與摺頁文件，會自動校正掃描與拍照的歪斜與透視變形；Standard 等級在 OmniDocBench 1.6 得 95.71 分，在真實情境的 Wild-OmniDocBench 得 91.85 分，專案稱勝過 PaddleOCR-VL-1.8。Basic 等級得 93.07 分，整套小模型約 400 MB；預設套件在 Windows、Linux 以 ONNX GPU 解析約比 4.4 版快三倍。核心套件由 3.8 MB 縮到 1.1 MB。專案另提供代理技能，讓 AI 代理分段讀長文件並附上出處，上傳文件到遠端服務前會先詢問。",
+ "dive_html": "文件解析的品質常決定檢索問答的上限，MinerU 的實用處在於可完全在本機跑，敏感文件不必外傳，還能回溯到原始頁面核對。Standard 在真實情境比標準測試低約 4%，拍照或版面複雜的文件仍要抽查；分數是專案自己公布的。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c",
+  "source_url": "https://github.com/opendatalab/MinerU",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "opendatalab/MinerU - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "url": "https://github.com/opendatalab/MinerU",
+   "time": null,
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "+51 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

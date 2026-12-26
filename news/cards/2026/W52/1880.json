@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1880",
+ "title": "anthropics/claude-code-action：在 GitHub 上叫 Claude 審查與改程式",
+ "line": "在 PR 或 Issue 標記 @claude 就能問答、審查、實作，跑在自己的 runner 上",
+ "born_at": "2026-12-26T20:46:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-26T20:46:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "GitHub"
+  ],
+  "keyword": [
+   "Claude Code",
+   "GitHub Actions",
+   "程式碼審查"
+  ]
+ },
+ "summary_html": "Anthropic 官方的 GitHub Action，讓 Claude Code 在 PR 與 Issue 裡回答問題、審查變更，也能實作簡單修正、重構或新功能。它會依工作流程的情境自動判斷模式：回應 @claude 標記、處理指派的 Issue，或照明確的提示詞執行自動化任務，並在留言裡用核取方塊更新進度。輸出可以是經過驗證的 JSON，直接接到後續步驟。認證支援 Anthropic API（金鑰或工作負載身分聯合）、Amazon Bedrock、Google Vertex AI 與 Microsoft Foundry。Action 跑在使用者自己的 GitHub runner，模型呼叫則送往所選的供應商。快速安裝要在 Claude Code 執行 /install-github-app，且須是儲存庫管理員。",
+ "dive_html": "對已經用 GitHub Actions 的團隊，導入成本很低，結構化輸出也讓它能當成流程中的一關，而不只是留言機器人。風險在權限：它會讀外部貢獻者寫的 PR 與留言，也可能握有寫入權與金鑰，公開儲存庫啟用前應先限制誰能觸發、能用哪些工具。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/48c95b7cec1b6e840819e8205a8f0ca876f15b19136c9fa6f2687d1144878332/anthropics/claude-code-action",
+  "source_url": "https://github.com/anthropics/claude-code-action",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "anthropics/claude-code-action - ",
+   "url": "https://github.com/anthropics/claude-code-action",
+   "time": null,
+   "added_at": "2026-12-26T20:46:26+08:00",
+   "heat_raw": "+251 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
