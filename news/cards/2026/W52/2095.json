@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2095",
+ "title": "開發者用 DeepSeek 攻擊自家網站，找到高風險漏洞",
+ "line": "發文者說 Codex 與 Claude 拒絕執行攻擊測試，改用 DeepSeek 才找到",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-26T23:26:31+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "DeepSeek",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "滲透測試",
+   "AI 代理",
+   "Shannon",
+   "ARTEX"
+  ]
+ },
+ "summary_html": "一名開發者在 Hacker News 發文說，為了防範 AI 攻擊，決定先攻擊自己：Claude 與 Codex 拒絕執行，他又無法自架模型，於是用 DeepSeek 的代理工具加 API 金鑰攻擊自家正式伺服器，並給它程式碼存取權。他說 DeepSeek 找到一個高風險漏洞，還寫出驗證程式，之後已修好；先前多次請 Codex 與 Claude 檢查程式碼，只找到低風險問題。留言者說自己定期用開源工具 Shannon 做同樣的事，也有人認為這應成為公司的標準流程。這則貼文有 29 分、6 則留言，沒有公開漏洞細節或測試紀錄。",
+ "dive_html": "這是單一個案，不能推論 DeepSeek 比其他模型會找漏洞，因為前後的做法不同：先前是看程式碼，這次是實際攻擊。想照做的團隊，應在隔離的測試環境跑，不要直接對正式機；把原始碼與金鑰交給外部 API 也要先過公司的資料規範。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "發文者自己的一台正式伺服器；漏洞類型原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "發文者表示已修補；做法原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Attack yourself using DeepSeek API",
+   "url": "https://news.ycombinator.com/item?id=51062079",
+   "time": "2026-12-26T23:26:31+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "29 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51062079",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 29,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

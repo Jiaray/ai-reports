@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2100",
+ "title": "lusor-ai/lusor：讓 AI 代理操作真正的 iPhone 與 Android 手機",
+ "line": "可接自己的手機，也可租每支每月 40 美元的雲端 Android",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Lusor"
+  ],
+  "keyword": [
+   "Lusor",
+   "MCP",
+   "行動裝置自動化",
+   "AndroidWorld",
+   "WebDriverAgent"
+  ]
+ },
+ "summary_html": "Lusor 是 TypeScript 寫的開源工具，讓 Claude、ChatGPT、Cursor、Codex 等代理或程式碼操作實體 iPhone 與 Android 手機上的 App。流程固定時可跑確定性的 phone.* 腳本，畫面改變時再交給 AI 代理，也能用 Playwright 連上 Android 的 Chrome。Android 可經 Wi-Fi 或 USB 直接連線，不需帳號；iPhone 在本機執行需要裝有 Xcode 的 Mac，iOS 27 可用 TestFlight 測試版配對，但須註冊帳號。雲端 Android 每支每月 40 美元。專案說 11 月 9 日的正式版在 AndroidWorld 測試中，用 Mobilerun 的評分器拿到 116 題全對，用 Google 原始評分器為 114 題；README 也註明，這個儲存庫裡的開源命令列工具沒有跑過該測試。",
+ "dive_html": "對手遊與 App 團隊，用途是在真機上走完安裝、登入、付款這類模擬器測不到的流程。最亮眼的跑分屬於商業版，不能直接套用到開源版，README 自己講明了這點，選用前應拿自家 App 實測。讓代理操作已登入的手機等於交出帳號權限，建議用專用測試機與測試帳號。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1400177826/ead6a855-f5d4-431f-b465-d638e57f6f70",
+  "source_url": "https://github.com/lusor-ai/lusor",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "lusor-ai/lusor - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "url": "https://github.com/lusor-ai/lusor",
+   "time": null,
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "+46 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

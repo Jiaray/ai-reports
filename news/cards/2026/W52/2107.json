@@ -1,0 +1,98 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2107",
+ "title": "《科學人》：Anthropic 的 Glasswing 計畫找出逾 13 萬個漏洞",
+ "line": "約四分之一屬高風險或重大，模型只開放給特定夥伴",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T19:00:00+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Google",
+   "Apple",
+   "Microsoft",
+   "JPMorganChase"
+  ],
+  "person": [
+   "Logan Graham"
+  ],
+  "keyword": [
+   "Project Glasswing",
+   "Claude Mythos",
+   "漏洞挖掘",
+   "紅隊演練"
+  ]
+ },
+ "summary_html": "《科學人》把 Anthropic 的 Project Glasswing 選為 2026 年最佳發明之一。這項計畫 4 月啟動，夥伴有數十家，包括 Google、Apple、微軟與 JPMorganChase。Anthropic 沒有公開釋出模型 Claude Mythos，而是先給可信任的夥伴，用來掃描自家軟體、產生修補建議，或模擬攻擊自己的系統，目的是在 AI 攻擊普及前替防守方爭取時間。公司 10 月說，自己與夥伴已找到至少 134,500 個漏洞，約四分之一被評為高風險或重大。負責計畫的 Logan Graham 說，團隊學到只要投入算力就能找出極大量的漏洞。",
+ "dive_html": "數字全部來自 Anthropic，報導沒有說明多少經過獨立驗證，「找到」也不等於「修好」。找漏洞變便宜後，瓶頸移到分類、修補與部署，人手少的開源維護者最吃力。對一般團隊的啟示是縮短更新週期：同樣能力擴散到攻擊方之後，修補公告到遭利用的時間只會更短。",
+ "image": {
+  "url": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200",
+  "source_url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+  "name": "Scientific American"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "計畫夥伴與其軟體；至少 134,500 個漏洞，約四分之一為高風險或重大"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Scientific American",
+   "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+   "url": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+   "time": "2026-12-27T19:00:00+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "",
+   "family": "Scientific American",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

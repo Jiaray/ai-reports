@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2096",
+ "title": "（評論）The Register 專欄：封閉原始碼已守不住，軟體都該開源",
+ "line": "作者預測最後逼廠商開放原始碼的會是資安保險公司",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T09:51:09+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Mark Pesce"
+  ],
+  "keyword": [
+   "開源",
+   "封閉原始碼",
+   "Mythos",
+   "ARTEX",
+   "資安保險"
+  ]
+ },
+ "summary_html": "專欄作家 Mark Pesce 12 月 16 日在 The Register 主張，Mythos 找出的軟體漏洞已多到沒人處理得完，Artex 又讓攻擊變容易，防守方得從根本改變做法，第一步是放棄封閉原始碼軟體。他的理由是：漏洞在廠商推出修補前就已遭利用，而只有廠商握有原始碼、能動手修。他認為開源不會讓微軟或 Oracle 倒閉，企業仍會付費買支援與究責對象。他預測，最先逼廠商開放的不是客戶，而是面臨高額理賠的資安保險公司。作者也承認開源不保證安全，過去「更多眼睛」的好處有限，但編碼代理普及後，客戶與上下游都能拿代理檢查程式碼。",
+ "dive_html": "這篇的論點靠一個前提：防守方的代理會比攻擊方先找到漏洞。原始碼公開後，雙方看到的是同一份東西，小型專案未必有人花錢跑檢查，作者沒有處理這種落差。比較可行的中間路線是要求廠商提供元件清單與原始碼託管審閱，採購合約就能寫進去。",
+ "image": {
+  "url": "https://image.theregister.com/5316917.jpg?imageId=5316917&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+  "name": "The Register"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "作者泛指使用封閉原始碼軟體的企業"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Security through obscurity is over: All software must now be open source",
+   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+   "time": "2026-12-27T09:51:09+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51069256",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

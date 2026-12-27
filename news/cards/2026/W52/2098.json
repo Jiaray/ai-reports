@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2098",
+ "title": "Panniantong/Agent-Reach：讓 AI 代理讀小紅書、B 站與 YouTube",
+ "line": "本機免費安裝，涵蓋 14 個渠道，MIT 授權",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Agent-Reach",
+   "MCP",
+   "AI 代理",
+   "網頁擷取",
+   "小紅書"
+  ]
+ },
+ "summary_html": "Agent Reach 是用 Python 寫的開源工具，讓 Claude Code、Codex、Cursor、OpenClaw 等本機代理讀取一般網頁搜尋抓不完整的平台內容，單日增加 1,925 個星號。README 列出 14 個渠道：B 站、V2EX、GitHub、YouTube 與一般網頁為預設，小紅書、雪球、Boss 直聘、小宇宙、LinkedIn 等為選用。能力包括取影片字幕、把語音轉成文字、讀貼文與留言；語音轉文字需要 Groq 或 OpenAI 的金鑰，小紅書等平台需使用者自行登入。專案說明表示只讀不發文，登入狀態只留在本機。作者另有按量計費的雲端版，可用遠端 MCP 接上 ChatGPT、Claude 等網頁版。",
+ "dive_html": "它補的是代理讀不到登入牆後內容的缺口，中文平台覆蓋是主要特色。限制也在這裡：用自己的帳號讓程式讀小紅書或 LinkedIn，可能違反平台條款而被停權，README 也以「維護小號」形容雲端版省下的麻煩。安裝方式是叫代理照遠端文件執行，建議先自己讀過 install.md 再放行，並避免在存有公司憑證的機器上使用。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/1637480be9b042f54f489a975c3ac147849ea510ef0ee04ac7a5521187753bdf/Panniantong/Agent-Reach",
+  "source_url": "https://github.com/Panniantong/Agent-Reach",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "Panniantong/Agent-Reach - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "time": null,
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "+1,925 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

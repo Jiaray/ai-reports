@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2091",
+ "title": "Windows 主管：AI 代理成新型使用者，微軟用容器限制權限",
+ "line": "開源工具 MXC 由系統強制執行檔案與網路權限，Codex 已預設啟用",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T18:21:40+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "OpenAI",
+   "Meta",
+   "Anthropic"
+  ],
+  "person": [
+   "Pavan Davuluri",
+   "Logan Iyer"
+  ],
+  "keyword": [
+   "Microsoft Execution Containers",
+   "MXC",
+   "AI 代理",
+   "沙箱",
+   "Windows 11"
+  ]
+ },
+ "summary_html": "微軟 Windows 負責人 Pavan Davuluri 受訪時說，作業系統既有的安全設計以「使用者開啟應用程式」為前提，但 AI 代理會連續跑數小時、自己寫程式並執行複雜任務，等於出現一類新的使用者。Windows Latest 報導，微軟的做法是用容器把代理隔離，並套上代理無法自行更改的規則。對應工具是開源的 Microsoft Execution Containers（MXC），10 月 7 日在 Windows 11 正式推出，開發者或企業 IT 可預先設定代理能碰的檔案與網路位址，由 Windows 強制執行。微軟平台與開發者團隊負責人 Logan Iyer 說：「代理不能成為自己的安全權威。」微軟先前透露，OpenAI 已在 Codex 預設啟用 MXC，取代需要管理員權限、檢查較慢的舊沙箱；Meta 已部署在數萬台 Windows 裝置；Anthropic 也在以 MXC 為基礎開發。",
+ "dive_html": "把權限交給作業系統管，比在提示詞裡叮嚀代理「別刪檔」可靠，因為代理讀到惡意內容後可能不再聽話，卻改不了系統規則。對在 Windows 上跑編碼代理的團隊，實際的一步是先列出代理該碰的專案資料夾與網域，其餘預設擋下。MXC 的效果目前都是微軟自述，報導沒有第三方測試，也沒說規則設太寬時會不會提醒。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+   "url": "https://www.ithome.com/1/048/214.htm",
+   "time": "2026-12-27T18:21:40+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

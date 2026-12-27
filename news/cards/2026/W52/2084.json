@@ -1,0 +1,114 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2084",
+ "title": "老牌 BT 站 EZTV 遭駭，抽查 500 筆有 498 筆變惡意壓縮檔",
+ "line": "影集連結被換成 Windows 惡意程式，64 家防毒僅 6 家示警",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T15:51:08+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "娛樂與媒體"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "EZTV",
+   "Censys",
+   "VirusTotal"
+  ],
+  "keyword": [
+   "EZTV",
+   "BitTorrent",
+   "惡意程式",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "TorrentFreak 報導，知名影集 BT 站 EZTV 遭入侵，磁力連結與種子檔被換成惡意 ZIP。該站透過公開 API 抽查 500 筆，498 筆指向 ZIP，連 2016 年的《權力遊戲》舊種子也中招；至少一個官方鏡像站有同樣問題，EZTV 首頁卻沒有公告。異狀在耶誕節當天由論壇用戶發現，起初多指向同一個動畫檔名，後來改用使用者要找的集數命名。ZIP 內有一支帶數位簽章的 Windows 程式與說明檔，12 月初就出現在 VirusTotal，隱藏程式碼會從遠端伺服器下載第二個檔案執行，用途不明。64 家防毒只有 6 家標為惡意，該次掃描的是較早的版本。耶誕前幾天，Vimm&#x27;s Lair、Ziperto 等五個下載站也遇到同類攻擊，資安公司 Censys 追查到一名使用俄語的操作者。",
+ "dive_html": "攻擊者把檔名換成使用者正在找的集數，又帶數位簽章，光看檔名和簽章都判斷不出來；影集不該是 ZIP 或 EXE，才是最可靠的警訊。對公司來說，風險在員工用同一台電腦下載影片又登入公司服務，可在端點擋掉從 BT 用戶端產生的執行檔，並檢查耶誕節以來的下載紀錄。",
+ "image": {
+  "url": "https://torrentfreak.com/images/featcaution.jpg",
+  "source_url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+  "name": "torrentfreak.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "EZTV 網站、公開 API 與至少一個官方鏡像站的下載連結；下載並執行檔案的 Windows 使用者。受害人數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "不要執行壓縮檔裡的 .exe。已執行者應視為遭入侵：斷網、用另一台裝置改重要密碼，再掃毒或重灌"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Solidot",
+   "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+   "url": "https://www.solidot.org/story?sid=86266",
+   "time": "2026-12-27T17:47:53+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "下载电视剧却收到 Windows 恶意软件，知名 BT 网站 EZTV 遭黑客入侵",
+   "url": "https://www.ithome.com/1/048/209.htm",
+   "time": "2026-12-27T17:43:52+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware",
+   "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+   "time": "2026-12-27T15:51:08+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "35 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51071514",
+   "family": "torrentfreak.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 35,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

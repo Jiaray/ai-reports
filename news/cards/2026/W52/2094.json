@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2094",
+ "title": "英特爾公布資料中心 GPU D270 軟體進度，主打推論",
+ "line": "最多 480GB 記憶體、350 瓦、氣冷，產品仍未上市",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T12:46:00+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Intel"
+  ],
+  "keyword": [
+   "Intel GPU D270",
+   "Xe3P",
+   "LPDDR5X",
+   "AI 推論"
+  ]
+ },
+ "summary_html": "英特爾 12 月 23 日發文說明即將推出的資料中心 GPU D270 的軟體準備狀況，強調能快速支援新模型。D270 採 Xe3P 架構，最多配 480GB LPDDR5X 記憶體，功耗 350 瓦，使用標準 PCIe 規格與氣冷，定位是大型模型與長上下文的推論。公司列出已支援的模型，包括 Mistral-5 系列、Mistral-Large-4 與 Inkling-2-Mini 等，並說各世代 GPU 共用同一套 Xe 開放軟體架構。文章在 Hacker News 獲 69 分。",
+ "dive_html": "用便宜的 LPDDR5X 換取大容量，適合放得下模型比速度更重要的場合；效能數字都是英特爾自己測的，要等第三方驗證。",
+ "image": {
+  "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
+  "source_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+  "name": "intel.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "time": "2026-12-27T12:46:00+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "69 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51070459",
+   "family": "intel.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 69,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

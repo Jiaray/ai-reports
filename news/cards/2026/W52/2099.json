@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2099",
+ "title": "openai/whisper：OpenAI 的開源多語語音辨識模型",
+ "line": "一個模型包辦多語辨識、翻譯與語種判斷，共六種大小",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Whisper",
+   "語音辨識",
+   "PyTorch",
+   "ffmpeg"
+  ]
+ },
+ "summary_html": "Whisper 是 OpenAI 開源的通用語音辨識模型，再度登上 GitHub 日榜，單日增加 148 個星號。它用大量多樣的語音資料訓練，以 Transformer 序列對序列架構同時處理多語辨識、語音翻譯、語種判斷與語音活動偵測，用特殊標記指定任務，讓一個模型取代傳統語音流程的多個階段。README 列出六種模型大小，其中四種有純英文版，可在速度與準確度之間取捨。程式碼預期相容 Python 3.8 到 3.11 與近期的 PyTorch，用 pip 安裝，另需系統裝有 ffmpeg；部分平台可能還要安裝 Rust。",
+ "dive_html": "Whisper 的價值在於可以完全離線執行，會議錄音或客服語音不必送到外部服務。官方套件偏向參考實作，要即時字幕或大量轉檔，通常會改用社群的加速版本。README 註明速度數字是在 A100 上轉錄英文測得，用在中文或一般顯卡前應以自己的錄音重測。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/18ef1ac5fbfe542a0b1225789d40b3d173558d50f67cddf85a625acad932ec45/openai/whisper",
+  "source_url": "https://github.com/openai/whisper",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "openai/whisper - Robust Speech Recognition via Large-Scale Weak Supervision",
+   "url": "https://github.com/openai/whisper",
+   "time": null,
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "+148 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

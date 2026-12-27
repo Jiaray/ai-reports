@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2092",
+ "title": "韓國 Naver Cloud 公部門雲遭駭，逾 200 家客戶聯絡資料外洩",
+ "line": "入侵點是代管 Kubernetes 服務，全體客戶的部分 API 功能受限",
+ "born_at": "2026-12-27T20:49:06+08:00",
+ "first_reported_at": "2026-12-27T18:09:23+08:00",
+ "updated_at": "2026-12-27T20:49:06+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "KR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Naver Cloud"
+  ],
+  "keyword": [
+   "Kubernetes",
+   "NKS",
+   "API 金鑰",
+   "公有雲"
+  ]
+ },
+ "summary_html": "Naver Cloud 12 月 27 日表示，提供給公部門的雲端服務遭入侵，影響限於使用代管 Kubernetes 服務（NKS）的 200 多家客戶的管理帳號。已確認部分客戶設定 NKS 時填的電子郵件與電話外洩，這些機構的服務用戶沒有受害。公司說 22 日下午發現外部異常存取，隨即阻斷連線並銷毀管理員憑證，之後刪除或停用公部門 NKS 客戶的 API 金鑰。預防措施也擴及企業與金融雲：所有客戶暫時不能產生金鑰、建立或修改子帳號、重設密碼，先前核發的臨時金鑰全部失效。公司計劃對身分不明的攻擊者提告，入侵途徑與實際損失仍在調查。",
+ "dive_html": "官方說只外洩聯絡資料，處置卻是撤銷全體客戶的臨時金鑰，顯示業者還不能排除憑證被拿走。從 22 日發現到 27 日公開說明隔了五天，這段期間客戶能否自行檢查是缺口。使用任何代管 Kubernetes 的團隊都可以藉機確認：雲端金鑰能否在一天內全部輪替而不中斷服務，叢集稽核紀錄是否存在業者碰不到的地方。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "公部門雲平台上使用代管 Kubernetes 服務（NKS）的 200 多家客戶管理帳號；部分電子郵件與電話外洩"
+  },
+  {
+   "name": "處置",
+   "html": "業者已刪除或停用公部門 NKS 客戶的 API 金鑰、撤銷全部臨時金鑰，客戶需重新申請"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
+   "url": "https://www.ithome.com/1/048/213.htm",
+   "time": "2026-12-27T18:09:23+08:00",
+   "added_at": "2026-12-27T20:49:06+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
