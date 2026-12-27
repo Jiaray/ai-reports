@@ -3686,11 +3686,13 @@
     "2026-W52-0155"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.45；相同的機構人物：Google、Varun Mohan）",
    "proposed": {},
    "found_at": "2026-12-27T14:49:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T14:51:13+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是遠端代理開放給免費用戶，新卡是可直接部署應用到 Google Cloud，兩次不同的功能更新"
   },
   {
    "id": "E228",
@@ -3699,13 +3701,15 @@
     "2026-W51-1232"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.00）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-27T14:49:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T14:51:13+08:00",
+   "resolved_by": "model",
+   "resolution": "同一批 Geodnet 基準站：原卡是國安局示警 47 處，補充是同樣 47 處已全數移除"
   },
   {
    "id": "E229",
@@ -3714,13 +3718,15 @@
     "2026-W52-1839"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.10）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-27T14:49:22+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T14:51:13+08:00",
+   "resolved_by": "model",
+   "resolution": "都在講 2027 年元旦起禁止廚餘養豬，補充的是同一禁令的稽查與廚餘去化安排"
   }
  ]
 }
