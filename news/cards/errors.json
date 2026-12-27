@@ -3736,11 +3736,13 @@
     "2026-W52-1750"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.45；同事件串：塞爾維亞總統大選；相同的機構人物：塞爾維亞進步黨、武契奇）",
    "proposed": {},
    "found_at": "2026-12-27T20:49:06+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T20:55:00+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張都在寫 12 月 27 日塞爾維亞總統大選投票，原卡第 2 段補充已涵蓋投票與選民人數，沒有新發展。"
   },
   {
    "id": "E231",
@@ -3749,13 +3751,15 @@
     "2026-W52-0339"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.07）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-27T20:49:06+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T20:55:00+08:00",
+   "resolved_by": "model",
+   "resolution": "同一項韓國「全民 AI」服務，補充是上線後的錯誤與整改，屬同一件事的後續。"
   },
   {
    "id": "E232",
@@ -3764,13 +3768,18 @@
     "2026-W52-1216"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "第 4 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.15）",
    "proposed": {
-    "log_index": 4
+    "log_index": 4,
+    "title": "澎湖岸邊發現疑似中國製水下無人載具，海巡送台北鑑定",
+    "line": "長約 5 公尺、重約 1 公噸，機身印有「天和防務」字樣",
+    "tags": "主題=國防與軍事、兩岸；台灣關聯=直接；地區=台灣、中國大陸；事件分量=中；讀者關聯=高；急迫性=低；國家=TW、CN；事件類型=調查揭露；機構=海巡署、天和防務；人物=甘禮維；關鍵詞=水下無人載具、澎湖、漁翁島"
    },
    "found_at": "2026-12-27T20:49:06+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T20:55:00+08:00",
+   "resolved_by": "model",
+   "resolution": "澎湖岸邊發現水下無人載具，和中國在台灣以東的海上「執法」是兩件不同的事，報導沒有證實關聯。"
   },
   {
    "id": "E233",
@@ -3779,13 +3788,15 @@
     "2026-W52-1921"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-27T20:49:06+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T20:55:00+08:00",
+   "resolved_by": "model",
+   "resolution": "同屬 HBL 女子組外卡賽，原卡就預告南湖與金甌爭最後一張門票，補充是比賽結果。"
   },
   {
    "id": "E234",
@@ -3794,13 +3805,15 @@
     "2026-W52-2001"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.07）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-27T20:49:06+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-27T20:55:00+08:00",
+   "resolved_by": "model",
+   "resolution": "同樣在講癌症篩檢擴大後放射師人力不足，補充加入公會與健保署的說法。"
   }
  ]
 }
