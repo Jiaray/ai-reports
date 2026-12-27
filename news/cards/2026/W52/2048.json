@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2048",
+ "title": "AI 連解多個數學猜想都用同一套張量理論，數學家起疑",
+ "line": "數論學家 Joshua Zelinsky 懷疑理論或 Lean 驗證系統藏有漏洞",
+ "born_at": "2026-12-27T14:49:22+08:00",
+ "first_reported_at": "2026-12-27T11:15:50+08:00",
+ "updated_at": "2026-12-27T14:49:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科學",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "person": [
+   "Joshua Zelinsky",
+   "Tim Henke",
+   "Levent Alpöge"
+  ],
+  "keyword": [
+   "張量",
+   "abc 猜想",
+   "黎曼猜想",
+   "Lean",
+   "形式驗證"
+  ]
+ },
+ "summary_html": "量子位報導，數論學家 Joshua Zelinsky 發現，AI 近期宣稱證明的多個猜想都用到「張量的歐幾里得幾何」，包括 abc 猜想、Vojta 猜想、Schanuel 猜想與擴展黎曼猜想。他說，這套理論在不同領域強得詭異，開始懷疑其中有隱藏漏洞，或是形式驗證工具 Lean 在這方面不一致。數學研究者 Tim Henke 也說，重大 AI 證明目前都通過檢驗，但同一套框架能解決這麼多不相干的問題，令人起疑。OpenAI 11 月 24 日先公開 7 篇相關論文，主張矩陣乘法指數等於 9/4；12 月 12 日再放出 12 篇手稿，並在更新日誌說，這套理論對超越數問題這麼有用「令人意外」。Anthropic 數學家 Levent Alpöge 早五天也宣布，借助 Claude 證明了其中數個相同的猜想。",
+ "dive_html": "這是直覺上的懷疑，目前沒有人指出具體錯誤。兩家公司得到相近結果，可以是互相印證，也可能踩到同一個漏洞。關鍵在驗證工具：Lean 若有不一致，任何命題都能「證明」，所以最有效的檢查是換一套獨立的證明系統重跑。軟體業用形式驗證做安全保證的團隊，也會關心這個答案。",
+ "image": {
+  "url": "https://img.36krcdn.com/hsossms/20261227/v2_10bcfd3e85334274b774626e3dcf43ce@000000@ai_oswg178374oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+  "source_url": "https://www.36kr.com/p/4129845269276421",
+  "name": "36氪"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+   "url": "https://www.36kr.com/p/4129845269276421",
+   "time": "2026-12-27T11:15:50+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

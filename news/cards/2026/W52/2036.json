@@ -1,0 +1,122 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2036",
+ "title": "駭客用 AI 攻擊中國逾 50 家支付機構，一家遭盜轉數百萬人民幣",
+ "line": "攻擊者入侵企業財務系統後，向銀行送出假的付款指令",
+ "born_at": "2026-12-27T14:49:22+08:00",
+ "first_reported_at": "2026-12-27T14:05:00+08:00",
+ "updated_at": "2026-12-27T14:49:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "NemesIIS 漏洞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融",
+   "軟體與雲端"
+  ],
+  "org": [
+   "金蝶",
+   "用友",
+   "Huntress",
+   "國家計算機病毒應急處理中心"
+  ],
+  "keyword": [
+   "銀企直連",
+   "CVE-2026-142748",
+   "NemesIIS",
+   "ERP",
+   "私鑰外洩"
+  ]
+ },
+ "summary_html": "財新 12 月 26 日報導，駭客利用 AI 入侵中國逾 50 家第三方支付機構的結算帳戶，一家公司損失數百萬人民幣，最新一波發生在 12 月 24 日晚間。攻擊者利用企業內部管理系統的弱點竄改程式，再向銀行送出轉帳指令；報導稱這是 9 月底全球 AI 輔助金融攻擊激增以來，中國大陸首例。《21 世紀經濟報道》指出，被攻破的是連接企業與銀行的 ERP 或 OA 端口，不是銀行核心系統，多起事件可追溯到微軟 12 月 8 日修補的 .NET Framework 漏洞。一家支付機構的安全主管說，攻擊者從暴露的後台與外洩金鑰進入，竊走機構私鑰與商戶金鑰，想動用支付交易時被核驗機制擋下。中國國家計算機病毒應急處理中心 12 月 25 日警告，已捕獲利用該漏洞擴散的蠕蟲。財新引述業界人士說，金融監管機關 26 日也要求機構加強防禦。",
+ "dive_html": "這次被打穿的是財務軟體與銀行之間的信任：銀行只驗簽章，拿到金鑰就等於拿到付款權。有儲值、分潤或自動撥款的遊戲與電商團隊，該先確認付款指令是否有第二道人工或獨立系統核准，簽章金鑰是否和業務主機放在一起。對外的 Windows 網站主機若還沒裝 12 月更新，應列為第一優先，並檢查更新前是否已被入侵。",
+ "image": {
+  "url": "https://cassette.sphdigital.com.sg/image/straitstimes/b650e3bdd2b6c3818202c271d0b29c9fa9b05c7c6d46b941b74f872cd5acf5b5?t=og",
+  "source_url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+  "name": "Straits Times Asia"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "逾 50 家中國第三方支付機構的結算帳戶與多家頭部 ERP 廠商的客戶；銀行核心系統未被侵入。相關漏洞為微軟 .NET Framework 遠端程式碼執行漏洞 CVE-2026-142748，CVSS 9.8，已遭利用；具體受影響的 ERP 版本原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "微軟 12 月 8 日已釋出更新。ERP 廠商與銀行建議：付款改為銀行端二次確認並設收款白名單與限額、夜間與假日關閉直連付款、銀企平台不對公網開放、每日備份。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "21 世紀經濟報道",
+   "title": "警铃大作！银企直连端口遭入侵，有企业出现百万元级损失",
+   "url": "https://m.21jingji.com/article/20261227/herald/bacd3361f0dd072e6789feb3a86f4c42.html",
+   "time": "2026-12-27T14:16:00+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "21 世紀經濟報道",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+   "url": "https://www.techmeme.com/261227/p5#a261227p5",
+   "time": "2026-12-27T14:30:45+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+   "url": "https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+   "time": "2026-12-27T14:05:00+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

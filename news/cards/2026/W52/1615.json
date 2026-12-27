@@ -5,8 +5,8 @@
  "line": "正逢年末返鄉與旅遊潮，政府已設資訊聯絡室警戒交通中斷",
  "born_at": "2026-12-25T20:46:57+08:00",
  "first_reported_at": "2026-12-25T17:08:49+08:00",
- "updated_at": "2026-12-27T08:50:03+08:00",
- "version": 2,
+ "updated_at": "2026-12-27T14:49:22+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -38,7 +38,8 @@
    "日本航空",
    "全日空",
    "星宇航空",
-   "華航"
+   "華航",
+   "JR 西日本"
   ],
   "keyword": [
    "寒流",
@@ -103,6 +104,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "大雪衝擊日本陸空交通　打亂大阪、北海道航班",
+   "url": "https://www.cna.com.tw/news/aopl/202612270045.aspx",
+   "time": "2026-12-27T11:14:22+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Heavy snow may cause traffic disruption along Sea of Japan coast on Dec 27",
+   "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-may-cause-traffic-disruption-along-sea-of-japan-coast-on-dec-27",
+   "time": "2026-12-27T09:59:00+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
   }
  ],
  "log": [
@@ -113,12 +138,20 @@
    "html": "截至 12 月 26 日晚間 8 時，日本國內線取消 204 架次，日本航空 109 架次、全日空 95 架次；JR 北海道有 54 班特急列車停駛，連接新千歲機場的快速列車也停開 102 班，機場一度暫停接收航班。札幌積雪 62 公分、鳥取 36 公分，東京 23 區在內的太平洋側也有降雪，名古屋、大阪、福岡等 21 處觀測點迎來今冬初雪。氣象廳估計，到 27 日傍晚的 24 小時，北陸最多再下 80 公分，呼籲避免非必要外出。台灣方面，星宇 JX861 函館回台北班機改到 27 日，華航札幌航班調整起降時間。",
    "update": "日本大雪取消 204 架次國內線，北海道鐵路大亂，星宇函館回程班機延到 27 日",
    "refocus": true
+  },
+  {
+   "at": "2026-12-27T14:49:22+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "日本氣象廳 12 月 26 日對鳥取縣米子地區發布「短時間大雪防災快訊」，是 5 月改名後首次。鳥取縣大山町 6 小時降雪 40 公分，鳥取市積雪 35 公分，大阪、京都、神戶也都降下初雪。大阪伊丹機場往返北海道、東北與島根的航班陸續取消；JR 西日本的山陰線、舞鶴線、播但線 27 日上午部分停駛，近鐵吉野線也有區間停駛，米子高速公路與阪和高速公路部分封閉。京都府舞鶴線一列特急因倒木緊急停車，25 名乘客沒有受傷。氣象廳預測，到 27 日晚間 6 時，近畿與中國地區 24 小時降雪可能達 60 公分。",
+   "update": "日本大雪打亂關西交通，伊丹機場航班取消、鳥取 6 小時降雪 40 公分",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 2,
-  "regions": 1,
-  "media_weight": 5,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2044",
+ "title": "讓 LLM 直接寫 Transformer 權重：2 萬參數解開全部困難迷宮",
+ "line": "同樣架構用梯度下降訓練，正確率是 0%",
+ "born_at": "2026-12-27T14:49:22+08:00",
+ "first_reported_at": "2026-12-25T08:00:00+08:00",
+ "updated_at": "2026-12-27T14:49:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "權重空間編程",
+   "迴圈式 Transformer",
+   "Maze-Hard",
+   "演算法推理"
+  ]
+ },
+ "summary_html": "這篇論文提出「迴圈式權重空間編程」：大型語言模型很會解釋演算法，卻不擅長用文字一步步執行，所以作者改請模型把演算法的「單一步驟」直接寫進一個 Transformer 區塊的權重，再讓這個區塊依輸入需要重複執行。在 Maze-Hard 測試中，寫出來的模型只有 2 萬個權重，就解開 100% 的測試迷宮；同樣架構用梯度下降訓練是 0%，把寬度加到 16 倍、投入比最強基準更多的計算量，仍是 0%。因為每次重複的都是固定步驟，這組權重能推廣到遠大於檢查範圍的題目，最大到 10 萬乘 10 萬的迷宮。同一做法套到另外八項基準也都達到 100%，每項只花 1 至 37 美元的 token。<a href=\"https://github.com/mbzuai-oryx/LoopedWSP\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "結果說明一件事：架構「裝得下」正確解，不代表訓練「找得到」它，失敗的是最佳化，不是表達能力。作者因此把這類手寫模型當成已知答案，用來檢驗訓練方法與可解釋性工具，這比拿去解迷宮更有用。限制也很清楚：題目都有明確演算法可寫，遇到規則說不清的任務，這招就派不上用場。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41432/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41432",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "https://huggingface.co/papers/2612.41432",
+   "time": "2026-12-25T08:00:00+08:00",
+   "added_at": "2026-12-27T14:49:22+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
