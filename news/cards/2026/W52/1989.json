@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1989",
+ "title": "微軟擬把原生 NVMe 驅動帶到 Windows 11，伺服器實測讀取快 34%",
+ "line": "改掉沿用多年的 SCSI 轉譯，一般電腦能快多少還不清楚",
+ "born_at": "2026-12-27T08:54:57+08:00",
+ "first_reported_at": "2026-12-26T21:39:00+08:00",
+ "updated_at": "2026-12-27T08:54:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Microsoft",
+   "Solidigm"
+  ],
+  "person": [
+   "Greg Garbern"
+  ],
+  "keyword": [
+   "Windows 11",
+   "NVMe",
+   "StorMQ",
+   "SSD"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "德國媒體 ComputerBase 引述 WindowsLatest 報導，微軟打算讓 Windows 11 採用 Windows Server 2025 的原生 NVMe 驅動。Windows 8.1 起雖支援 NVMe，底層卻仍依照只有單一佇列的 SCSI 裝置設計，要多一道指令轉譯；新驅動省去這一步，也讓各 CPU 核心用自己的佇列送出要求。微軟以四顆企業級 SSD、16 執行緒測試，隨機讀取由每秒 1,000 萬次升到 1,340 萬次，增加 34%，平均延遲由 0.203 降到 0.152 毫秒。一般電腦的增幅仍不清楚。微軟也在研究讓 SSD 更有效使用快取，減少大檔複製時的掉速。",
+ "dive_html": "最可能有感的是大量小檔讀取，例如編譯專案、遊戲引擎匯入素材與跑資料庫；開機或一般遊玩差異可能不大，因為瓶頸多半不在佇列。驅動位於系統底層，備份、加密與防毒軟體若相依舊路徑，可能出現相容問題，正式推出後先在測試機驗證較保險。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/8/7-7360a731fb32c3a5/article-1280x720.e90064e9.jpg",
+  "source_url": "https://www.computerbase.de/news/betriebssysteme/windows-11-nativer-nvme-treiber-soll-ssds-um-bis-zu-34-prozent-beschleunigen.100984/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Windows 11: Nativer NVMe-Treiber soll SSDs um bis zu 34 Prozent beschleunigen",
+   "url": "https://www.computerbase.de/news/betriebssysteme/windows-11-nativer-nvme-treiber-soll-ssds-um-bis-zu-34-prozent-beschleunigen.100984/",
+   "time": "2026-12-26T21:39:00+08:00",
+   "added_at": "2026-12-27T08:54:57+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

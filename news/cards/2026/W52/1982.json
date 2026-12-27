@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1982",
+ "title": "agegr/pi-web：編碼代理 pi 的本機網頁介面",
+ "line": "沿用 pi 的設定與對話檔，瀏覽器裡就能續聊、分支與看差異",
+ "born_at": "2026-12-27T08:54:57+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-27T08:54:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "pi",
+   "TypeScript",
+   "Git worktree",
+   "編碼代理"
+  ]
+ },
+ "summary_html": "Pi Web 替終端機編碼代理 pi 加上瀏覽器介面，直接讀取同一套本機設定與對話檔。可以依專案瀏覽、續接、改名、匯出與刪除對話，並看到執行狀態、上下文用量與花費；分支有兩種，一種從舊訊息開獨立對話，一種在同一對話內分支。輸入 # 可引用另一段對話當背景。它也能看 Git 差異、預覽程式碼、PDF 與 DOCX、切換 worktree，並在網頁上設定模型與金鑰。提供 Mac 與 Windows 桌面版，也可用 npx 執行，需要 Node.js 22.19.0 以上，預設只在本機 127.0.0.1:30141 開啟。介面支援繁體中文，當日新增 157 顆星。",
+ "dive_html": "它解決的是終端機代理最弱的一環：對話一多就難以回頭找、難比較不同嘗試。沿用原本檔案、不另建資料庫，隨時能換回終端機，沒有綁定成本。要開放給區域網路其他裝置前須留意，介面能管理 API 金鑰與專案檔案，改變監聽位址等於把這些權限一起開出去。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/1162eedd7347cf81255c32d3a594cb4cb4a4c4dc61fdf185f2223595291ae809/agegr/pi-web",
+  "source_url": "https://github.com/agegr/pi-web",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "agegr/pi-web - Web UI for the pi coding agent",
+   "url": "https://github.com/agegr/pi-web",
+   "time": null,
+   "added_at": "2026-12-27T08:54:57+08:00",
+   "heat_raw": "+157 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

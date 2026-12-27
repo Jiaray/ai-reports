@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1983",
+ "title": "nami：以一個設定檔管理整台電腦，自稱比 Nix 簡單快速",
+ "line": "用 Rust 寫成，可混用 nixpkgs、Homebrew、AUR 與 npm 套件",
+ "born_at": "2026-12-27T08:54:57+08:00",
+ "first_reported_at": "2026-12-26T21:08:10+08:00",
+ "updated_at": "2026-12-27T08:54:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "nami"
+  ],
+  "keyword": [
+   "套件管理",
+   "Nix",
+   "dotfiles",
+   "Rust"
+  ]
+ },
+ "summary_html": "nami 是支援 Linux 與 macOS 的宣告式套件管理工具，把軟體、點設定檔、環境變數與服務都寫在一個 user.nami 檔裡，並用 Git 管理版本。它有自己的套件管理器與設定語言，以 Rust 寫成，不依賴 Nix，但能安裝 nixpkgs 已建置好的套件；來源還包括 Flathub、Homebrew、AUR、App Store、PyPI、npm 與 GitHub 發布檔。網站列出 nixpkgs 約 15.3 萬個、AUR 約 13.2 萬個套件。可以指定版本，例如 python3@3.12，各套件的相依項目彼此隔離；放在 home 資料夾的檔案會自動連結到家目錄。專案在 Hacker News 獲 314 分。",
+ "dive_html": "賣點是保留「一個檔案重建整台電腦」的好處，又省去學 Nix 語言的門檻，對要統一團隊開發環境的人有吸引力。代價是混用多個來源後，可重現程度與安全性取決於最弱的那個，尤其 AUR 由社群上傳。官網標榜更快，但頁面沒有提供與 Nix 的對照數據。",
+ "image": {
+  "url": "https://namios.dev/og/nami-2.png",
+  "source_url": "https://namios.dev/#",
+  "name": "namios.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "time": "2026-12-26T21:08:10+08:00",
+   "added_at": "2026-12-27T08:54:57+08:00",
+   "heat_raw": "314 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51060641",
+   "family": "namios.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 314,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

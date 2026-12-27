@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1990",
+ "title": "開發者讓 2020 年 iPad Pro 直接開機跑 macOS，支援 Apple Pencil",
+ "line": "不是模擬，直接移植核心，需要開發板與另一台 Mac 引導",
+ "born_at": "2026-12-27T08:54:57+08:00",
+ "first_reported_at": "2026-12-27T07:03:01+08:00",
+ "updated_at": "2026-12-27T08:54:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple",
+   "GitHub"
+  ],
+  "person": [
+   "Paul Praschl",
+   "nfzerox"
+  ],
+  "keyword": [
+   "iPad Pro",
+   "macOS",
+   "A12Z",
+   "核心移植"
+  ]
+ },
+ "summary_html": "開發者 Paul Praschl 與 nfzerox 讓 2020 年款 11 吋 iPad Pro（A12Z 晶片）直接開機執行 macOS 27.3.1，並公開原始碼。它不是在 iPadOS 上模擬，而是修改 macOS 核心與 APFS 檔案系統，移植原生驅動，並補上晶片缺少的部分指令。圖形加速、120Hz 更新率、Apple Pencil、喇叭、相機與外接 5K 螢幕都能用。開機需要一塊 RP2350 開發板與一台 Apple 晶片 Mac，沒有一鍵安裝。開發者說，未來可望移植到 A12、A13 系列 iPad。",
+ "dive_html": "證明 iPad 不能跑 macOS 主要是蘋果的產品決定，不是硬體做不到；這仍是玩家專案，別拿日常使用的機器嘗試。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+   "url": "https://www.ithome.com/1/047/996.htm",
+   "time": "2026-12-27T07:03:01+08:00",
+   "added_at": "2026-12-27T08:54:57+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

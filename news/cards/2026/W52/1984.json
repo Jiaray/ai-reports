@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1984",
+ "title": "新 C/C++ 編譯器 FTLC 稱比 GCC 快 405 倍，RocksDB 兩秒編完",
+ "line": "省去目的檔與連結步驟，成品據稱更快也更小，全是自家數據",
+ "born_at": "2026-12-27T08:54:57+08:00",
+ "first_reported_at": "2026-12-27T04:23:20+08:00",
+ "updated_at": "2026-12-27T08:54:57+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Rysana"
+  ],
+  "keyword": [
+   "FTLC",
+   "C++",
+   "WebAssembly",
+   "編譯器"
+  ]
+ },
+ "summary_html": "Rysana 推出 C/C++ 編譯器 FTLC（Faster Than Light Compiler），支援 x86-64、arm64 與 WebAssembly，可在 Linux、macOS 與 Windows 使用。官網稱，以最高最佳化等級完整編譯 RocksDB 只要 1.98 秒，GCC 16 要 19 分 7 秒、Clang 23 要 15 分 57 秒，後兩者都以單執行緒計算。多個專案的幾何平均是：編譯快 405 倍、執行快 1.21 倍、檔案小 1.74 倍。做法是由單一程序把原始碼直接變成完成的程式，不重複讀標頭檔，也沒有目的檔、組譯器與連結器。官網把 AI 代理列為主要用途，認為代理不該等待編譯。",
+ "dive_html": "對照組限定單執行緒，而實務上 GCC、Clang 都會平行編譯，實際差距會小很多。更該確認的是正確性：能不能通過大型專案的既有測試、除錯資訊與平台相容性如何，頁面沒有交代。有大型 C++ 或 WebAssembly 建置的團隊可以在測試分支試跑，正式版仍以成熟工具為準。",
+ "image": {
+  "url": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+  "source_url": "https://rysana.com/ftlc",
+  "name": "rysana.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "time": "2026-12-27T04:23:20+08:00",
+   "added_at": "2026-12-27T08:54:57+08:00",
+   "heat_raw": "94 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51066178",
+   "family": "rysana.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 94,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
