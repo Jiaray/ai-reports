@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2124",
+ "title": "AV1 解碼器 dav1d 1.6.0 發布，64 執行緒快約四成",
+ "line": "排程改成幾乎無鎖，4 到 8 執行緒也快 2% 至 3%",
+ "born_at": "2026-12-27T20:53:14+08:00",
+ "first_reported_at": "2026-12-27T14:48:48+08:00",
+ "updated_at": "2026-12-27T20:53:14+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "VideoLAN"
+  ],
+  "person": [
+   "Jean-Baptiste Kempf",
+   "Henrik Gramner"
+  ],
+  "keyword": [
+   "dav1d",
+   "AV1",
+   "多執行緒",
+   "無鎖"
+  ]
+ },
+ "summary_html": "VideoLAN 發布 AV1 解碼器 dav1d 1.6.0「Concorde」，用於 VLC、FFmpeg、瀏覽器與許多手機。這一版重點在執行緒：Henrik Gramner 把排程器改成幾乎無鎖，只在有工作時才喚醒執行緒，64 執行緒時的上下文切換少了 20 倍。1080p 影片測試顯示，32 執行緒約快 12%，64 執行緒約快 40%，4 或 8 執行緒也快 2% 到 3%；舊版超過 12 執行緒後幾乎不再加速，32 之後還會變慢。團隊也把迴路濾波遮罩的產生移到第二階段，讓下一格能更早開始解碼。這版共 137 個提交、8 位貢獻者。",
+ "dive_html": "一般手機、筆電用戶感受不大，受益最多的是大量轉檔的伺服器與多核心工作站。值得借鏡的是診斷過程：效能瓶頸不是運算，而是執行緒搶同一把鎖，這在自家的工作佇列也常見，可先量上下文切換次數。數字是專案自己在單一影片上測的，升級前要用自己的片源重測。",
+ "image": {
+  "url": "https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png",
+  "source_url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "name": "jbkempf.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "time": "2026-12-27T14:48:48+08:00",
+   "added_at": "2026-12-27T20:53:14+08:00",
+   "heat_raw": "162 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51071146",
+   "family": "jbkempf.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 162,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

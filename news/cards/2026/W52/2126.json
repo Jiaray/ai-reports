@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2126",
+ "title": "Dither：為創意程式設計打造的語言，可編譯成著色器",
+ "line": "同一份程式可在 CPU、GPU、網頁與桌面執行",
+ "born_at": "2026-12-27T20:53:14+08:00",
+ "first_reported_at": "2026-12-27T11:57:34+08:00",
+ "updated_at": "2026-12-27T20:53:14+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Dither",
+   "程式語言",
+   "著色器",
+   "創意程式設計",
+   "WebGL"
+  ]
+ },
+ "summary_html": "Dither 是專為創意程式設計打造的程式語言，在 Hacker News 獲 106 分。它可以直譯執行、快速試驗，完成後再編譯提升速度；程式碼能直接編譯成著色器，並在 Windows、macOS、Linux 與網頁上執行。語言會自動推斷變數型別，向量與矩陣運算直接內建在語法裡，標準函式庫偏重繪圖與聲音。官網示範把有序抖動的片段著色器和視窗、繪製迴圈寫在同一個檔案。網站提供線上編輯器、積木編輯器、教學與原始碼，語法接近 C 系列語言。",
+ "dive_html": "最有意思的是著色器和主程式用同一種語言寫，不必在 GLSL 與宿主語言之間來回傳型別。這很適合原型、教學與視覺實驗。要用在正式遊戲則還早：小眾語言的除錯工具、套件與長期維護都沒有保證，官網也沒有提供效能比較。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "time": "2026-12-27T11:57:34+08:00",
+   "added_at": "2026-12-27T20:53:14+08:00",
+   "heat_raw": "106 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51070142",
+   "family": "dither-lang.netlify.app",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 106,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

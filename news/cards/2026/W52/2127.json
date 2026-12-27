@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2127",
+ "title": "Asahi Linux 進度：M5 初步能開機，修好部分 Mac 喇叭當機",
+ "line": "配合 Linux 7.4，喇叭支援 96 kHz、耳機孔 192 kHz",
+ "born_at": "2026-12-27T20:53:14+08:00",
+ "first_reported_at": "2026-12-27T18:13:54+08:00",
+ "updated_at": "2026-12-27T20:53:14+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Asahi Linux",
+   "Apple"
+  ],
+  "keyword": [
+   "Linux 7.4",
+   "Apple Silicon",
+   "M5",
+   "speakersafetyd"
+  ]
+ },
+ "summary_html": "在 Apple 晶片 Mac 上跑 Linux 的 Asahi Linux 專案，配合 Linux 7.4 發布進度報告。開發者 Yureka 已向核心提交 M5 系列的初步裝置樹，足以開機到畫面；Michael Reeves 提交 M3 系列的 CPU 運作點資料，對省電排程與調頻很重要。影片解碼、音效驅動與 M3 的 USB 支援仍在討論。音效方面，團隊把喇叭播放取樣率上限開到 96 kHz、耳機孔 192 kHz，以減少重新取樣的延遲與 CPU 使用；但 M1 MacBook Air 與 13 吋 M1 MacBook Pro 因此出現 speakersafetyd 當機，追查發現只在播放 96 kHz 時發生，和放大器晶片的時脈訊號方向有關。",
+ "dive_html": "M5 只到「能開機」，離日常使用還很遠；想用 Linux 的人，目前仍以 M1、M2 機型最成熟。",
+ "image": {
+  "url": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+  "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "name": "asahilinux.org"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "time": "2026-12-27T18:13:54+08:00",
+   "added_at": "2026-12-27T20:53:14+08:00",
+   "heat_raw": "89 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51072336",
+   "family": "asahilinux.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 89,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

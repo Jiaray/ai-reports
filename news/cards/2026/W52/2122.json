@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2122",
+ "title": "MIT 開發者公開演算法：讓藤蔓花紋填滿任意形狀不重疊",
+ "line": "用均勻撒點與沃羅諾伊圖切格，讓藤蔓沿格子邊緣走",
+ "born_at": "2026-12-27T20:53:14+08:00",
+ "first_reported_at": "2026-12-27T04:01:22+08:00",
+ "updated_at": "2026-12-27T20:53:14+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "文化藝術"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "MIT 媒體實驗室"
+  ],
+  "person": [
+   "Lingdong Huang"
+  ],
+  "keyword": [
+   "程序化生成",
+   "沃羅諾伊圖",
+   "泊松盤取樣",
+   "字型設計"
+  ]
+ },
+ "summary_html": "MIT 媒體實驗室的 Lingdong Huang 公開一套演算法，能用程序化生成的花草藤蔓填滿任意形狀，花葉與莖互相交錯但不重疊，並示範用在字型上。他先用泊松盤取樣（Mitchell 最佳候選法）撒下均勻的點，作為花葉的位置，再算出沃羅諾伊圖，每一格就是一個元素的邊界。難點是藤蔓：若直接連接各點會穿過花葉，所以他讓藤蔓沿著格子輪廓走，成果比改用三角網格自然。不過格子頂點間距不均，會讓曲線出現扭折，需要再處理。作者認為核心想法可推廣到多數裝飾圖案。貼文在 Hacker News 獲 375 分。",
+ "dive_html": "整套方法只靠經典幾何演算法，不需要訓練資料，結果可重現也沒有版權疑慮，適合遊戲的邊框、地圖裝飾、卡面與場景植被。想用在執行期，應先在編輯器離線算好再輸出成貼圖或向量路徑，因為沃羅諾伊圖和曲線修正的計算量會隨點數增加。",
+ "image": {
+  "url": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+  "source_url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "name": "media.mit.edu"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "time": "2026-12-27T04:01:22+08:00",
+   "added_at": "2026-12-27T20:53:14+08:00",
+   "heat_raw": "375 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51065904",
+   "family": "media.mit.edu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 375,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

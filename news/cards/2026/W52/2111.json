@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-2111",
+ "title": "NVIDIA/warp：用 Python 寫 GPU 加速的物理模擬",
+ "line": "把一般函式即時編譯成 CPU 或 GPU 核心，還可微分",
+ "born_at": "2026-12-27T20:53:14+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-27T20:53:14+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "keyword": [
+   "Warp",
+   "CUDA",
+   "物理模擬",
+   "機器人",
+   "PyTorch"
+  ]
+ },
+ "summary_html": "Warp 是 Nvidia 的開源 Python 框架，把一般 Python 函式即時編譯成能在 CPU 或 GPU 執行的核心程式，用於物理模擬、機器人與幾何處理。核心可微分，能接進 PyTorch、JAX 與 Paddle 的訓練流程；README 用約 20 行程式示範一百萬個粒子的重力模擬。需要 Python 3.11 以上，Windows 與 Linux 支援 CUDA，預設用 CUDA Toolkit 13.4，要 R580 以上驅動與 Turing 以後的顯示卡；CUDA 12 環境要另外下載。macOS 只支援 CPU，不支援 Metal；1.19.0 起提供實驗性的 Windows on Arm 版本。",
+ "dive_html": "它的價值是讓熟 Python 的人不寫 CUDA 也能做大量平行計算，還能把模擬結果的梯度接回模型訓練。對遊戲團隊，適合離線烘焙布料、粒子或產生訓練資料，不適合直接放進遊戲執行期。限制是加速綁定 Nvidia 顯卡，用 Mac 開發的人只能跑 CPU 版。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/48eb2685eefe9f9ff7d033e9e4e68d2f8ed82f146562a96b4e16957614e254e9/NVIDIA/warp",
+  "source_url": "https://github.com/NVIDIA/warp",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "NVIDIA/warp - A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+   "url": "https://github.com/NVIDIA/warp",
+   "time": null,
+   "added_at": "2026-12-27T20:53:14+08:00",
+   "heat_raw": "+208 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
