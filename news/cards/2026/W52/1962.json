@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1962",
+ "title": "（評論）AI 能替你報稅嗎？最強模型仍有一成算錯",
+ "line": "開發者認為難處在稅法本身有矛盾，沒辦法像數學證明一樣驗證",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T06:49:13+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cole Labs"
+  ],
+  "keyword": [
+   "TaxCalcBench",
+   "報稅",
+   "形式驗證"
+  ]
+ },
+ "summary_html": "Cole Labs 部落格的作者認為，AI 已解出黎曼猜想等難題，卻還不能放心替美國人報稅。他引用評測 TaxCalcBench：50 份中等複雜度的申報中，排名第一的 AI 只有 89.8% 算對，而使用者無從得知自己是不是在錯的那 10.2% 裡。作者指出，稅法有錯誤、重疊與模糊之處，不能像數學定理那樣做形式驗證，總得有人在衝突的規定間做決定。他列出可用系統的條件：能處理稅法的複雜與歧義、輸入固定時結果可驗證並交代做了哪些選擇，以及能收集並核對報稅資料；最好還要便宜又快，才能用來試算不同情境。",
+ "dive_html": "文章把「能不能算對」和「能不能確認算對」分開，這個區分適用於所有不容出錯的 AI 應用：準確率接近九成聽起來高，但找不出錯在哪一份，就仍要全部人工複核。實務上較可行的做法，是讓模型收集與整理資料，計算交給可稽核的規則程式。",
+ "image": {
+  "url": "https://blog.colelabs.dev/images/posts/irs-solving-part1/og.png",
+  "source_url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+  "name": "blog.colelabs.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Can AI Do Your Taxes? Not Quite Yet",
+   "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+   "time": "2026-12-27T06:49:13+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "22 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51067754",
+   "family": "blog.colelabs.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 22,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

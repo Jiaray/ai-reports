@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1959",
+ "title": "多家中國公司限制 Anthropic 使用自家產品，螞蟻集團 AI 團隊改授權條款",
+ "line": "理由是掃描紙書訓練、限制 AI 研究用途與封鎖中國用戶",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T08:15:00+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN",
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "螞蟻集團",
+   "inclusionAI",
+   "StartLux",
+   "WavPub"
+  ],
+  "keyword": [
+   "MITNC-1.0",
+   "RefineICL-2",
+   "Claude",
+   "軟體授權"
+  ]
+ },
+ "summary_html": "《南方都市報》引述《環球時報》12 月 26 日報導，多家中國公司宣布限制 Anthropic 使用自家成果。原點星輝（StartLux）24 日發布推理引擎 StartLux-Prism v1.1 時，加入拒絕授權 Anthropic 及相關主體的條款；播客平台聲湃（WavPub）22 日限制 Claude 與相關代理存取，稱過去一年與 Claude 有關的音訊請求，超過 99.2% 來自美國機房的自動爬蟲；螞蟻集團旗下 inclusionAI 同日把表格模型 RefineICL-2 的程式碼與權重改用 MITNC-1.0 授權，禁止 Anthropic 及關聯方拿來抓取、訓練與評估。報導列出的不滿包括以破壞性方式掃描紙本書、使用盜版資料訓練、限制外界用其模型做 AI 研究，以及不對中國地區開放。截至 26 日，MITNC-1.0 在 GitHub 累積 2.48 萬個星號。",
+ "dive_html": "這三家的動作象徵意義大於實際影響：Anthropic 是否真的用過這些產品，報導沒有說明，也沒有 Anthropic 的回應。對開發者較有關的是授權本身。MITNC-1.0 這類點名排除特定公司的條款，不符合一般開源定義裡不歧視使用者的原則，把這類套件放進商業專案前，最好先請法務確認。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "21 世紀經濟報道",
+   "title": "抵制Anthropic！多家中国公司出手",
+   "url": "https://m.21jingji.com/article/20261227/herald/cf8e8b5bac006d0feb3139f49b7cb8fe.html",
+   "time": "2026-12-27T08:15:00+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "21 世紀經濟報道",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

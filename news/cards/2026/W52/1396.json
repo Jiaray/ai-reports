@@ -5,8 +5,8 @@
  "line": "原廠籲立即切斷伺服器對外連線，最新版也受影響",
  "born_at": "2026-12-25T08:47:41+08:00",
  "first_reported_at": "2026-12-24T21:02:50+08:00",
- "updated_at": "2026-12-25T08:47:41+08:00",
- "version": 1,
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -85,13 +85,34 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI連環攻破PaperCut，快斷網",
+   "url": "https://www.ithome.com.tw/news/181677",
+   "time": "2026-12-27T06:24:07+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-27T08:50:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "ICSDA 引述 iThome 整理，PaperCut 公布四項入侵指標：出現不明管理員帳號、管理權限異常變更、出現管理人員沒裝過的外掛程式、伺服器日誌遭刪除或竄改。原廠建議，懷疑遭入侵時先保存現有備份，清除並重建應用程式伺服器，再用出現可疑活動前的乾淨備份還原。Anthropic 研究人員先由自家偵測機制發現可疑活動，再用 Claude 協助找出可能的手法並在實驗室重現，才通報 PaperCut。透過反向代理對外服務的，修補前同樣要在防火牆封鎖，遠端管理可改用 VPN。",
+   "update": "PaperCut 公布零時差攻擊的入侵指標，籲查不明管理員與陌生外掛",
+   "refocus": true
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 2,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

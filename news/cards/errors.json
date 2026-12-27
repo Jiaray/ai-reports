@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 224,
+ "next_id": 227,
  "items": [
   {
    "id": "E1",
@@ -3628,6 +3628,49 @@
    "resolved_at": "2026-12-26T20:51:47+08:00",
    "resolved_by": "model",
    "resolution": "公視報導引述同一篇《紐約時報》調查，並補上經濟部與學者回應，是同一件事，只是下標不同"
+  },
+  {
+   "id": "E224",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W52-1935",
+    "2026-W52-0965"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.44；同事件串：真主黨反政府示威；相同的機構人物：真主黨、黎巴嫩政府）",
+   "proposed": {},
+   "found_at": "2026-12-27T08:50:03+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E225",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W52-1946",
+    "2026-W52-1747"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "近一週兩張卡標題相近（相似度 0.47；相同的機構人物：國際特赦組織、提努布）",
+   "proposed": {},
+   "found_at": "2026-12-27T08:50:03+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E226",
+   "kind": "merged",
+   "cards": [
+    "2026-W52-1832"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.10）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2026-12-27T08:50:03+08:00",
+   "resolved_at": null
   }
  ]
 }

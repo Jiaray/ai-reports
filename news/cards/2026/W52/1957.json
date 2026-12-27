@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1957",
+ "title": "Proxmox VE 主控台漏洞：能開一個容器，就可能取得整台主機 root",
+ "line": "CVE-2026-157312 評分 9.9，更新 spiceterm 3.4.3 即可修補",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T01:35:31+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Proxmox",
+   "StepSecurity",
+   "VulnCheck"
+  ],
+  "person": [
+   "John Jean"
+  ],
+  "keyword": [
+   "CVE-2026-157312",
+   "Proxmox VE",
+   "spiceterm",
+   "容器逃逸"
+  ]
+ },
+ "summary_html": "虛擬化平台 Proxmox 12 月 22 日釋出 spiceterm 3.4.3 與 vncterm 1.9.3，修補主控台程式的五個漏洞。StepSecurity 分析其中的 CVE-2026-157312：spiceterm 在主機上以 root 身分執行，只要能開啟單一容器的主控台，就可能破壞它的記憶體，進而在主機上以 root 執行指令。漏洞由 Wargan 的 John Jean 發現，12 月 17 日通報；公告描述他在兩台 Proxmox VE 9.3 主機上成功執行指令，但沒有公開攻擊程式。StepSecurity 重現了記憶體損毀，並確認修補有效，沒有嘗試執行程式碼。攻擊者需要容器主控台權限、容器內的指令列，以及能連到主機的管理介面與 SPICE 代理。",
+ "dive_html": "風險高低看主控台權限給了誰：只有管理員自己用的內部主機還能排進例行更新；把容器分給不同團隊、外包或客戶使用的，等於隔離失效，應該先修。更新前可先收回一般帳號的主控台權限，並限制管理介面的連線來源。還在跑 8 版的，這次就是升級的理由。",
+ "image": {
+  "url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+  "source_url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+  "name": "stepsecurity.io"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Proxmox VE 的 spiceterm 3.4.3 以前版本，CVE-2026-157312，CVSS 3.1 評分 9.9（VulnCheck 評定）；利用狀態：僅揭露，截至 12 月 25 日沒有遭利用的通報"
+  },
+  {
+   "name": "處置",
+   "html": "Proxmox VE 9 更新到 spiceterm 3.4.3，並一併更新 vncterm 1.9.3；Proxmox VE 8 已在 8 月終止支援，研究者沒找到修補套件"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "time": "2026-12-27T01:35:31+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "137 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51063954",
+   "family": "stepsecurity.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 137,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "涉及系統指令注入、未驗證存取與 SQL 注入，聯邦機關須優先修補",
  "born_at": "2026-12-24T08:49:01+08:00",
  "first_reported_at": "2026-12-24T13:48:28+08:00",
- "updated_at": "2026-12-24T14:52:33+08:00",
- "version": 2,
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -89,6 +89,30 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "CISA 急令修補 CatDV 兩個零時差",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "time": "2026-12-27T06:24:07+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Movable Type 三漏洞遭利用",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "time": "2026-12-27T06:24:07+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
  "log": [
@@ -99,12 +123,20 @@
    "html": "Quantum 公告說，CatDV Server 的兩個漏洞是以零時差方式遭利用：一名使用 10.8.0 版的客戶遭入侵，攻擊者建立未授權的管理員帳號，登入後再利用報表功能把檔案寫入伺服器；目前沒有證據顯示資料遭刪除或損毀。CVE-2026-156441 的 CVSS 為 9.1，免驗證就能建立帳號；CVE-2026-156442 為 7.7，需要高權限帳號。Quantum 已在 10.8.1 版修補，並要求客戶在更新前先將伺服器離線。Movable Type 的 CVE-2026-125615（9.3）與 CVE-2026-144980（8.7）也由日本 JVN 證實有攻擊，細節不明。",
    "update": "Quantum 證實 CatDV Server 兩漏洞遭零時差利用，未更新 10.8.1 前應先離線",
    "refocus": false
+  },
+  {
+   "at": "2026-12-27T08:50:03+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "SecurityWeek 報導，Movable Type 遭實際攻擊的漏洞共有三個，後果包括執行作業系統指令與取得敏感資訊；ICSDA 的整理只依報導摘要，沒有第三個漏洞的編號與受影響版本。CatDV 方面，攻擊者可利用兩個漏洞自行建立管理員帳號，再用它登入應用程式，因此更新後還要清查不明管理員帳號與近期登入紀錄。",
+   "update": "Movable Type 遭利用的漏洞增至三個，CatDV 漏洞可讓駭客自建管理員",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

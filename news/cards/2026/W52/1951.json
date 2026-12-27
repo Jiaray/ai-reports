@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1951",
+ "title": "佛州醫療體系 Orlando Health 遭 AI 駭客工具 ARTEX 攻擊，醫護改用紙筆",
+ "line": "12 月 20 日起主動下線系統，恢復可能要數天到數週",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T00:49:38+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "org": [
+   "Orlando Health",
+   "Epic"
+  ],
+  "keyword": [
+   "ARTEX",
+   "AI 攻擊框架",
+   "MyChart"
+  ]
+ },
+ "summary_html": "美國佛州醫療體系 Orlando Health 證實，近期系統中斷是遭 AI 攻擊工具 ARTEX 攻擊所致。該機構 12 月 20 日晚間主動把部分系統下線，以保護病人、員工與組織；恢復時間估計從幾天到數週不等。所有佛州急診室照常開放，但醫護人員改用紙筆，影像中心的病人須帶紙本檢查單，機構也獲政府機關核准，暫時使用有特殊浮水印的紙本處方箋。病人入口網站 MyChart 週四部分恢復，可查看部分健康資料，但預約、付款與續領處方仍不能用。耶誕節當天的更新說，資訊團隊在圍堵上持續有進展，並要求員工重設密碼。",
+ "dive_html": "這次停擺主要是院方主動斷線造成的，顯示面對自動化程度高的攻擊，隔離速度比逐台處理更重要。平時能不能快速切開網段、斷線後核心業務有沒有紙本或離線備案，決定損失大小。公告沒有說明入侵途徑與是否有病人資料外流，這是接下來最該看的。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Orlando Health 的部分資訊系統；佛州各急診室仍開放，預約、付款與處方續領的線上功能停用"
+  },
+  {
+   "name": "處置",
+   "html": "主動下線系統、要求員工重設密碼，並與資安專家合作圍堵；其他機構可用的偵測指標原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "time": "2026-12-27T00:49:38+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

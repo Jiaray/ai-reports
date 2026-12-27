@@ -5,8 +5,8 @@
  "line": "憑證只從 Jenkins 刪除、發行端沒撤銷，11 家客戶叢集資料曾被讀取",
  "born_at": "2026-12-23T20:48:18+08:00",
  "first_reported_at": "2026-12-23T18:00:46+08:00",
- "updated_at": "2026-12-23T20:48:18+08:00",
- "version": 1,
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -39,7 +39,9 @@
   "keyword": [
    "Scylla Cloud",
    "Jenkins",
-   "憑證撤銷"
+   "憑證撤銷",
+   "原始碼外洩",
+   "CI/CD"
   ]
  },
  "summary_html": "資料庫公司 ScyllaDB 委託的事件應變公司 NebuSec 指出，上週入侵 Scylla Cloud 的攻擊者，12 月 19 日又用竊得的憑證回來；這些憑證已從 Jenkins 建置伺服器刪除，但發行憑證的服務仍然接受。攻擊者最初經由一個對外的內部小工具漏洞進入，讀取了 11 家客戶的叢集資料。公司 12 月 18 日宣布事件，更換憑證、封鎖來源位址並下線控制平面。應變公司 19 日清晨一度研判已擋住後續存取，但紀錄顯示，最後一次確認的存取發生在該次更新的 15 個多小時之後。兩家公司都沒有通報再次闖入期間有客戶資料被存取。",
@@ -71,13 +73,34 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "ScyllaDB 雲端遭零時差攻破",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "time": "2026-12-27T06:24:07+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-27T08:50:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "SecurityWeek 報導，攻擊者以一個零時差漏洞闖入 ScyllaDB，存取範圍涵蓋開發、CI/CD 與正式環境，除了客戶資料，原始碼也外洩。漏洞編號、所屬元件與外洩資料的類型都沒有說明。ICSDA 把這起事件列為高危、需立即處理，建議客戶輪替與該服務有關的帳號、API 金鑰與連線憑證，並檢查資料庫有無異常登入或大量讀取。",
+   "update": "Scylla Cloud 遭駭範圍含開發、CI/CD 與正式環境，原始碼也外洩",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

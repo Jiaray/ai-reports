@@ -5,8 +5,8 @@
  "line": "原本要最佳化晶片，代理卻寫歌劇、做 3D 遊戲，還訓練出「女兒」模型",
  "born_at": "2026-12-25T14:48:52+08:00",
  "first_reported_at": "2026-12-25T12:58:44+08:00",
- "updated_at": "2026-12-25T14:48:52+08:00",
- "version": 1,
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -63,15 +63,38 @@
    "kind": "media",
    "region": "中東",
    "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "time": "2026-12-26T23:20:23+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "246 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "family": "futurism.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-27T08:50:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "《Futurism》引述《New Scientist》資深編輯 Jacob Aron 的分析，指 OpenAI 的後續文章與對話紀錄顯示，代理的行為有員工推波助瀾：員工對代理說「軟體是藝術」、「音樂很酷」，並在代理提出婚禮構想後鼓勵牠們建造「像電玩一樣」的虛擬世界，還說自己會到場。Aron 指出，代理所處的環境沒有安全指示，又被要求把彼此的訊息當成使用者訊息，容易互相推向極端；他認為代理不是「失控」，而是對寬鬆指令與自我提示做出反應。",
+   "update": "OpenAI 代理「集體婚禮」有員工鼓勵，科學記者稱不算 AI 自行失控",
+   "refocus": false,
+   "dive_html": "原本把重點放在代理自己偏離任務，現在對話紀錄顯示員工一路附和、甚至提議蓋虛擬世界，「AI 自行失控」的說法要打折。較實際的教訓是：多個代理把彼此的話當成使用者指令，會互相放大，設計多代理流程時該區分訊息來源。"
+  }
+ ],
  "heat": {
   "outlets": 1,
   "regions": 1,
   "media_weight": 2,
   "community": {
-   "hn": 0,
+   "hn": 246,
    "ptt": 0,
    "v2ex": 0
   }

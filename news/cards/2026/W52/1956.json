@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1956",
+ "title": "《星海爭霸 II》玩家自製地圖夾帶可疑檔案，暴雪暫停地圖發布",
+ "line": "檔案會快取到玩家電腦，暴雪稱沒有證據顯示曾被執行",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-26T21:43:39+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "遊戲"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "暴雪"
+  ],
+  "keyword": [
+   "星海爭霸 II",
+   "Arcade",
+   "玩家自製內容",
+   "WannaCry"
+  ]
+ },
+ "summary_html": "暴雪 12 月 24 日在論壇公告，暫停《星海爭霸 II》遊樂場的地圖發布功能，正在調查部分玩家自製地圖。公司說，已停權違規帳號、刪除相關地圖；問題似乎只限於少數玩家電腦快取裡的可疑檔案，沒有發現檔案曾被執行的證據，調查仍在進行。論壇其他討論串提到，打開遊樂場頁面就會自動下載病毒檔、Microsoft Defender 偵測到後門；Hacker News 上的標題則稱是 WannaCry，暴雪的公告沒有證實惡意程式的名稱。有玩家要求公布檔案內容與檢查方法，暴雪尚未提供。",
+ "dive_html": "對開放玩家上傳內容的遊戲，這是很典型的風險：檔案只要會自動快取到其他玩家電腦，就算沒被執行，也會觸發防毒警報並傷害信任。可對照檢查的有三點：上傳時掃描內容、只接受白名單格式，以及出事時能不能從遠端清除玩家端快取。",
+ "image": {
+  "url": "https://d2d1i5ewa55a3z.cloudfront.net/en/sc2/original/1X/a96dfe3f112cb3b53dda1c8483c54ba468279629.png",
+  "source_url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+  "name": "us.forums.blizzard.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "近期開過《星海爭霸 II》遊樂場（Arcade）的少數玩家，電腦快取裡可能有可疑檔案；利用狀態未說明"
+  },
+  {
+   "name": "處置",
+   "html": "暴雪已停權相關帳號、刪除地圖並暫停發布新地圖；給玩家的清除步驟原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+   "time": "2026-12-26T21:43:39+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "84 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51060935",
+   "family": "us.forums.blizzard.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 84,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "氣象署黃色燈號，局部平均風 6 級以上或陣風 8 級以上",
  "born_at": "2026-12-23T20:57:37+08:00",
  "first_reported_at": "2026-12-23T16:32:11+08:00",
- "updated_at": "2026-12-23T20:57:37+08:00",
- "version": 1,
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -81,9 +81,30 @@
    "kind": "official",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "NCDR / 中央氣象署",
+   "title": "強風",
+   "url": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_WIND/fifows_strong-wind_202612270425.cap",
+   "time": "2026-12-27T04:25:12+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "官方生效中示警",
+   "family": "NCDR",
+   "kind": "official",
+   "region": "台灣",
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-27T08:50:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "中央氣象署 12 月 27 日 4 時 25 分更新陸上強風特報（黃色燈號），範圍擴大到新北、桃園、苗栗、台中、彰化、雲林、嘉義、台南、屏東、台東（含蘭嶼、綠島）、澎湖與連江，局部地區可能有平均風 6 級以上或陣風 8 級以上，有效到當天 23 時。",
+   "update": "強風特報 27 日擴及 12 縣市，局部陣風 8 級以上，有效到當晚 11 時",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 0,
   "regions": 0,

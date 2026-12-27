@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1966",
+ "title": "（評論）生物學不會像數學那樣被 AI 攻下，關鍵在驗證太慢",
+ "line": "作者認為，各領域倒向 AI 的速度取決於多久能知道答案對錯",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T03:49:28+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Bart Kolendowski"
+  ],
+  "keyword": [
+   "驗證速度",
+   "Lean",
+   "黎曼猜想",
+   "藥物開發"
+  ]
+ },
+ "summary_html": "Bart Kolendowski 12 月 26 日發表長文，反駁「數學之後就輪到生物學」的說法。他以黎曼猜想為例：Anthropic 的數學家 11 月 20 日公開用 Claude 寫成的約 1,700 萬行 Lean 證明，隔天維護 Lean 的兩個組織就聯合聲明證明正確，靠的是機器能立刻檢查。他的論點是，每個領域都有「驗證者」，AI 進步的速度受限於驗證要花多久：編譯器、測試與 Lean 幾乎即時，棋類可以自我對弈；生物實驗卻不同，PCR 要幾小時，組織培養要幾天，接著做藥物反應與定序要數週到數月，臨床試驗則以年計。驗證愈慢，被 AI 改變的速度就愈慢。",
+ "dive_html": "這個框架可以拿來判斷自己的工作哪一塊會先被自動化：能寫成自動測試的先變，要等市場或人體反應的後變。作者較少處理的是反向可能，也就是 AI 先把驗證本身變快，例如用模擬或自動化實驗室縮短週期；若這條路走通，他的結論就要調整。",
+ "image": {
+  "url": "https://bartkolendowski.com/content/images/biology-is-not-math-social.jpg",
+  "source_url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+  "name": "bartkolendowski.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Why biology won't fall to AI the way math did",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "time": "2026-12-27T03:49:28+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "17 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51065739",
+   "family": "bartkolendowski.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 17,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

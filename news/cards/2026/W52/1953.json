@@ -1,0 +1,94 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1953",
+ "title": "蘋果下架五款假 Meta App，真登入頁也能偷走臉書登入狀態",
+ "line": "雙因素驗證擋不住，有的還買廣告排在官方 App 前面",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T06:24:07+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Apple",
+   "Meta",
+   "Bitdefender"
+  ],
+  "person": [
+   "Hussein Saleh"
+  ],
+  "keyword": [
+   "App Store",
+   "Muse",
+   "工作階段竊取",
+   "廣告帳號"
+  ]
+ },
+ "summary_html": "研究員 Hussein Saleh 揭露後，蘋果從 App Store 下架五款假冒 Meta 的 App，部分偽裝成 Meta 的 AI 助理 Muse。這些 App 送審時看似無害，上架後不必更新，就能由遠端切換成 Meta 登入畫面。使用者看到的是真正的臉書登入頁，App 偷的是登入完成後的工作階段，因此雙因素驗證擋不住。部分開發者還向蘋果買廣告，搜尋「Facebook」時排在官方 App 之上。Saleh 2025 年測試較早的一款假 App 時，測試帳號的廣告帳號與商務組合數小時內就消失。12 月初蘋果才下架 19 款假 Meta 廣告管理 App，其中九款在通過審查後可改變行為。五款 App 有多少人安裝，原文沒有交代。",
+ "dive_html": "用臉書投放廣告的遊戲與 App 團隊是最直接的目標，廣告帳號一旦被接管，損失的是預算與帳號信譽。與其要求同仁分辨真假登入頁（這次登入頁是真的），不如統一規定只從公司提供的連結安裝管理工具，並定期清查商務組合的管理員與已登入裝置。",
+ "image": {
+  "url": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/12/fake-meta-app.jpg",
+  "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
+  "name": "bitdefender.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "裝過假冒 Meta App 的 iPhone 使用者，尤其是管理臉書廣告帳號的人；受害人數沒有公布。ICSDA 列為中危"
+  },
+  {
+   "name": "處置",
+   "html": "刪除 App 後，還要到臉書登出所有裝置並更換密碼，再檢查廣告帳號與近期貼文；安裝前確認開發者是「Meta Platforms, Inc.」"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "假 Muse 應用蘋果上架，臉書帳號被偷走",
+   "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
+   "time": "2026-12-27T06:24:07+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "bitdefender.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

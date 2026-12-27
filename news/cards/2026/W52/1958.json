@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1958",
+ "title": "伊萊克斯澳洲五個網站遭植入惡意程式近四個月，線上付款已恢復",
+ "line": "惡意腳本 9 月 1 日起就在，耶誕節當天才發現",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T07:24:00+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AU",
+   "SE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "零售與消費"
+  ],
+  "org": [
+   "Electrolux"
+  ],
+  "keyword": [
+   "惡意腳本",
+   "結帳頁側錄",
+   "Westinghouse",
+   "AEG"
+  ]
+ },
+ "summary_html": "瑞典家電商伊萊克斯（Electrolux）表示，澳洲五個零售網站的線上付款已恢復。公司在耶誕節當天得知可能遭入侵，隨即停用所有網站的付款功能；後來確認，惡意腳本自 9 月 1 日起就嵌在網站裡。伊萊克斯在澳洲以 Electrolux、Westinghouse、AEG、Vintec、BeefEater 與 Chef 等品牌銷售家電。發言人 12 月 26 日晚間說，所有網站都已修復並正常運作，調查沒有發現核心系統或資料庫遭入侵的證據，但不願說明有多少顧客可能受影響。11 月底以來，澳洲已有逾 60 個企業與政府機關通報受網攻影響。",
+ "dive_html": "核心資料庫沒事不代表顧客沒事：這類腳本多半是在付款頁直接抄走輸入內容，不需要碰資料庫。近四個月才發現，說明網站缺少對付款頁腳本變動的監控。有自營商城的團隊，可以把付款頁載入的每支第三方腳本列管，一有變動就告警。",
+ "image": {
+  "url": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f0987923ad79564d5c90fb3ce5c0181",
+  "source_url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+  "name": "The Guardian World"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "伊萊克斯在澳洲的五個網站，含主要品牌的電商網站；受影響顧客人數沒有公布"
+  },
+  {
+   "name": "處置",
+   "html": "公司已清除惡意腳本並恢復結帳，建議發現可疑交易的顧客聯絡發卡機構"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Guardian World",
+   "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+   "time": "2026-12-27T07:24:00+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

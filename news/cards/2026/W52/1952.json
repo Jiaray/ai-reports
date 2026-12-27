@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1952",
+ "title": "Kali Linux 2026.4 推出，新增五款工具、桌面升級到 GNOME 51",
+ "line": "核心升到 7.2.15，GNOME 不再支援老舊的 WEP 無線加密",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-26T22:31:40+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Kali Linux"
+  ],
+  "keyword": [
+   "Kali Linux 2026.4",
+   "GNOME 51",
+   "滲透測試",
+   "NetHunter"
+  ]
+ },
+ "summary_html": "滲透測試用的 Linux 發行版 Kali 釋出 2026.4，是今年最後一次更新。新增五款工具：分析加密協定設定的 cryptolyzer、支援多個連線階段的 koi、自動盤點攻擊面的 rekono、從 PDF 文件建立字詞清單的 scrappy，以及支援協作的程式編輯器 zeditor。這版另有 148 個套件更新，核心從 7.1.5 升到 7.2.15。桌面環境換成 GNOME 51，高負載時動畫較順、螢幕錄影較省資源，遠端桌面加入 Kerberos 驗證，同時移除對 WEP 無線加密的支援。行動版 NetHunter 也加強對智慧手錶的支援。",
+ "dive_html": "五款工具裡，cryptolyzer 對一般開發團隊最實用：可以盤點自家服務還在用哪些加密協定與設定，正好接上近來後量子加密遷移的盤點需求。要用 WEP 測試舊設備的人則要留意，GNOME 的網路設定已不再支援，得改用指令列或保留舊版。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 Kali Linux 做滲透測試與資安評估的人員"
+  },
+  {
+   "name": "處置",
+   "html": "可升級到 2026.4；沒有必須立即處理的漏洞"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "time": "2026-12-26T22:31:40+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

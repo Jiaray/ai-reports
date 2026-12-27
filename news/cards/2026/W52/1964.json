@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W52-1964",
+ "title": "研究者在 Qwen3-32B 找到 56 個神經元，專管緩衝區溢位判斷",
+ "line": "關掉這群神經元，模型的判斷約少三分之二，但真實程式碼上看不到訊號",
+ "born_at": "2026-12-27T08:50:03+08:00",
+ "first_reported_at": "2026-12-27T05:18:28+08:00",
+ "updated_at": "2026-12-27T08:50:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "LessWrong"
+  ],
+  "keyword": [
+   "Qwen3-32B",
+   "可解釋性",
+   "緩衝區溢位",
+   "Juliet 1.3"
+  ]
+ },
+ "summary_html": "作者 bweights 12 月 25 日在 LessWrong 發文，用成對的短 C 程式（一份有漏洞、一份已修好）檢查開放權重模型 Qwen3-32B 怎麼判斷緩衝區溢位。結果找到 56 個神經元，98% 集中在第 35 至 48 層且彼此緊密相連；關掉它們，抽樣程式的漏洞判斷約少三分之二，關掉同樣數量的隨機神經元則不影響答案。其中一個神經元在 95% 的測試配對裡，對有漏洞的程式反應較低，鑑別力接近模型本身。把這群神經元放大兩倍，模型排序漏洞的能力略有改善，寫程式時也傾向加上更多防護；反向調整則寫出較不安全的程式碼。作者強調，實驗只用短小的人造程式與單一模型，在真實程式碼上沒有看到訊號。",
+ "dive_html": "有意思的是「找漏洞」和「寫安全程式碼」似乎共用同一組內部機制，將來或許能不重新訓練就調整模型的防禦性。不過真實程式碼上沒有訊號是很大的缺口，代表這組神經元認得的可能是教科書式的寫法。這是個人研究，還不能當成選用審查模型的依據。",
+ "image": {
+  "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+  "source_url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+  "name": "lesswrong.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "time": "2026-12-27T05:18:28+08:00",
+   "added_at": "2026-12-27T08:50:03+08:00",
+   "heat_raw": "106 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51066798",
+   "family": "lesswrong.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 106,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
