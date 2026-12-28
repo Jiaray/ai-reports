@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0270",
+ "title": "thisnick/agent-wechat：不必開官方 App 的開源微信用戶端",
+ "line": "以 Rust 直接連微信，提供桌面版、命令列、API 與 AI 代理外掛",
+ "born_at": "2026-12-28T20:54:16+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-28T20:54:16+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "微信"
+  ],
+  "keyword": [
+   "agent-wechat",
+   "Rust",
+   "OpenClaw",
+   "WebAssembly",
+   "命令列工具"
+  ]
+ },
+ "summary_html": "Agent WeChat 是以 Rust 寫成的開源微信用戶端，不需執行官方 App，也不靠模擬點擊畫面或注入 Windows 程式，而是參考官方 Linux 版的實作，直接和微信連線。它提供桌面程式、`wx` 命令列、HTTP／WebSocket API，以及 OpenClaw 代理外掛，四者共用同一個後端。README 列出的功能包括私訊、群組、原始畫質圖片與影片、語音訊息、語音與視訊通話、朋友圈、收藏與轉帳。<br>給代理使用時有 21 項結構化工具，可設定允許的私訊與群組名單，預設關閉。底層的 wechat-protocol 套件也能在 Node.js 與 WebAssembly 中單獨使用。登入仍要用手機確認。<a href=\"https://github.com/thisnick/agent-wechat\" target=\"_blank\" rel=\"noopener\">GitHub</a>",
+ "dive_html": "創新在於把協定層獨立成純 Rust 套件，不必跟著官方介面改版一起壞掉，比模擬點擊的做法穩定。工程上用同一個後端供應四種介面，再加上範圍受限的 API 權杖，值得做代理工具的人參考。最大風險不在程式，而在帳號：這不是官方授權的用戶端，README 節錄沒有說明封號風險，又涵蓋轉帳功能，不宜拿主要帳號測試。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/626f5862166d3a9a31e2b96e32b3ca4b17d386ab24c15e29fce22e3cde881caf/thisnick/agent-wechat",
+  "source_url": "https://github.com/thisnick/agent-wechat",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "thisnick/agent-wechat - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "time": null,
+   "added_at": "2026-12-28T20:54:16+08:00",
+   "heat_raw": "+1,183 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
