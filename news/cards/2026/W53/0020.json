@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0020",
+ "title": "開發者推非官方 Steam 用戶端，讓破解的 Switch 2 跑 PC 遊戲",
+ "line": "Steamgrator 用 Wine 加 FEX 轉譯，《黑暗靈魂 III》約 30 FPS",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-27T20:10:00+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "任天堂",
+   "Valve"
+  ],
+  "person": [
+   "Marcus André"
+  ],
+  "keyword": [
+   "Steamgrator",
+   "Switch 2",
+   "FEX",
+   "Wine",
+   "破解"
+  ]
+ },
+ "summary_html": "開發者 Marcus André 12 月 26 日發布 Steamgrator，是 Switch 2 上的非官方 Steam 用戶端，只能用在已破解、可執行自製軟體的主機。玩家以 QR Code 登入後，可以下載收藏庫裡的遊戲、同步 Steam 雲端存檔，也支援成就。Switch 2 用 Nvidia 的 ARM 處理器，因此開發者結合改版 Wine 與模擬器 FEX，即時把 x86 指令轉成 ARM；電腦上已安裝的遊戲也能透過家中網路傳到主機或直接讀取。他說《黑暗靈魂 III》已能跑到 30 FPS，但吃 CPU 的遊戲會掉效能，也常因記憶體問題當機。所用的安全漏洞，任天堂已在 11 月的 23.5.0 韌體修補；使用者仍可能遭停權，或因軟體錯誤損壞主機。",
+ "dive_html": "技術上的看點是 FEX 加 Wine 已能在行動級 ARM 晶片跑起 PC 大作，PC 遊戲移植到 ARM 掌機的門檻正在下降。實用價值有限：漏洞已補，新主機用不了，開發者也沒有公布 30 FPS 的解析度與畫質設定。發行商要留意的是，存檔同步與成就能在非官方環境運作。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/6/9/1-eb45990667a13ad9/article-1280x720.f0d39d3b.jpg",
+  "source_url": "https://www.computerbase.de/news/gaming/steamgrator-modder-bringt-steam-und-pc-spiele-auf-die-switch-2.100988/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Steamgrator: Modder bringt Steam und PC-Spiele auf die Switch 2",
+   "url": "https://www.computerbase.de/news/gaming/steamgrator-modder-bringt-steam-und-pc-spiele-auf-die-switch-2.100988/",
+   "time": "2026-12-27T20:10:00+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

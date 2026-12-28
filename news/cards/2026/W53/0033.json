@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0033",
+ "title": "Godot 4.9 首個預覽版推出，新專案預設開啟獨立渲染執行緒",
+ "line": "CPU 吃緊的遊戲可望受惠，既有專案不會自動變更",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-23T20:00:00+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Godot"
+  ],
+  "person": [
+   "Thaddeus Crews",
+   "Ansraer"
+  ],
+  "keyword": [
+   "Godot 4.9",
+   "多執行緒渲染",
+   "遊戲引擎"
+  ]
+ },
+ "summary_html": "Godot 團隊 12 月 23 日釋出 4.9 dev 1，距 4.8 正式版約一週多，也是 2026 年最後一個版本。最大改變是新專案預設開啟獨立渲染執行緒，讓目前影格的渲染，和下一影格的物理、腳本等工作重疊進行，受限於 CPU 的遊戲可望大幅提升效能。既有專案不會自動更改，可在專案設定手動開啟（GH-126034）。這項功能從 Godot 3.1 就有，但過去不夠穩定，官方現在認為可以大規模測試，已知問題集中在 GH-126031 追蹤，目標是 4.9 正式版完全穩定。另外，3D 編輯器的碰撞吸附支援同時移動多個節點（GH-106794）。官方也提供網頁、XR 與 Android 版編輯器試用。",
+ "dive_html": "這是開發中快照，正式專案先別升級。適合現在做的是複製一份專案，手動開啟獨立渲染執行緒，比較影格時間與是否卡頓，有問題趁 4.9 定版前回報。自己寫 GDExtension 或直接呼叫渲染伺服器的專案，更要檢查是否假設所有工作都在主執行緒。",
+ "image": {
+  "url": "https://godotengine.org/storage/blog/covers/dev-snapshot-godot-4-9-dev-1.jpg",
+  "source_url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+  "name": "Godot Engine Blog"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Godot Engine Blog",
+   "title": "Dev snapshot: Godot 4.9 dev 1",
+   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+   "time": "2026-12-23T20:00:00+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Godot Engine",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

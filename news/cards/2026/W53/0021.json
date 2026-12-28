@@ -1,0 +1,137 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0021",
+ "title": "Google 限制 Gemini 破解加密，Carbon、Neon 先上防護",
+ "line": "使用政策將明文禁止拿模型削弱通用加密，防禦與教學用途仍可用",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-27T23:01:07+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規",
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "美國國家安全局",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "Gemini 4",
+   "後量子密碼",
+   "密碼分析"
+  ]
+ },
+ "summary_html": "Google DeepMind 12 月 27 日宣布，已開始在最新的 Gemini 模型 Carbon 與 Neon 加上防護，阻止使用者拿來破解廣泛使用的加密機制、削弱密碼學所依據的困難度假設，並將修訂《生成式 AI 使用限制政策》，把這類用途明文列為禁止。Google 說，近期進展顯示部分通用加密面對 AI 或量子電腦時，不如過去認為的安全。美國國家安全局等機關 12 月 2 日才呼籲加速改用後量子加密，Google 與多家 AI、網路公司隨後承諾配合。Google 表示，把程式碼移植到後量子加密、安全審查、密碼學教學與數學證明都不受影響，也承認可能出現「不必要的拒絕」，會持續調整。TechCrunch 指出，Anthropic 先前限制 Claude 用於 AI 研究時飽受批評，已有網友認為 Google 走上同一條路。",
+ "dive_html": "這等於由模型廠商自行決定哪些密碼學問題能問。對一般開發團隊影響不大，升級加密函式庫、審查程式碼仍在允許範圍；受影響較大的是做密碼分析的學者，攻擊研究與防禦研究常用同一套方法，誤擋難以避免。Google 沒有公布誤擋率，也沒有說明研究者能否申請例外。",
+ "image": {
+  "url": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "name": "TechCrunch"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "time": "2026-12-28T03:32:22+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "科技新報",
+   "title": "Gemini Carbon、Neon 加上密碼分析防護，防堵主流加密遭破解",
+   "url": "https://infosecu.technews.tw/2026/12/28/google-adds-dedicated-safeguards-against-cryptanalysis-misuse-in-gemini/",
+   "time": "2026-12-28T08:14:07+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "time": "2026-12-27T23:01:07+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "166 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51074534",
+   "family": "deepmind.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+   "url": "https://www.techmeme.com/261227/p9#a261227p9",
+   "time": "2026-12-28T00:15:01+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+   "time": "2026-12-28T05:37:46+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 6,
+  "community": {
+   "hn": 166,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

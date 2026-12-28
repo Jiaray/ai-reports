@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0032",
+ "title": "（評論）部落客批 AI 大廠抽走梯子，以安全之名擋競爭",
+ "line": "文章質疑 Anthropic 與 OpenAI 限制模型用途，HN 獲 940 分",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-27T23:02:38+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "使用限制",
+   "模型護欄",
+   "Hacker News"
+  ]
+ },
+ "summary_html": "開發者 Josh Strange 12 月 27 日在部落格撰文，批評 Anthropic 與 OpenAI 最新的使用限制是「抽走身後的梯子」。他認為科技向來是平等的工具，大公司和個人用的處理器差不多，肯花時間就能做出同樣的東西；現在幾家公司卻自行決定模型能用來做什麼，包括不准協助打造 LLM，安全護欄也妨礙使用者找出、修補自己程式碼的漏洞。他說，今天禁的是預訓練，明天可能是任何代理工具，好比英特爾偵測到有人設計晶片就讓 CPU 停機。他也指出，兩家公司都為特定對象提供限制較少的版本，認為部分動機是把能力鎖在更高的付費門檻後。他表示不是全盤否定安全考量，而是不信任由少數私人公司或政府決定。文章在 Hacker News 獲 940 分。",
+ "dive_html": "作者說中的是依賴風險：核心流程綁在單一模型上，供應商一改政策就可能停擺。團隊可以先確認自家用途是否踩到新條款，並保留能替換的開放權重模型。不過文章沒有引用兩家公司對風險的具體說明，營利動機也是作者的推測，HN 高分反映的是開發者的不滿，不等於指控已獲證實。",
+ "image": {
+  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+  "source_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "name": "joshstrange.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "time": "2026-12-27T23:02:38+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "940 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51074546",
+   "family": "joshstrange.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 940,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

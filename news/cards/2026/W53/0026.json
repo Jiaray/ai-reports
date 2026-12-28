@@ -1,0 +1,114 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0026",
+ "title": "Mistral 證實遭駭，Vibe 沙盒內的原始碼與金鑰恐外洩",
+ "line": "受影響的是 11 月 3、4 日建立的環境，官方籲用戶更換憑證",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-28T05:23:47+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mistral"
+  ],
+  "keyword": [
+   "Vibe",
+   "沙盒",
+   "API 金鑰",
+   "憑證外洩"
+  ]
+ },
+ "summary_html": "法國 AI 公司 Mistral 12 月 27 日向法新社證實，11 月曾遭網路攻擊，第三方的未授權存取在數小時內受到控制。事件先由監測網站 Cyberattaque 披露。Mistral 12 月 24 日寄給客戶的通知說，攻擊者進入數量有限的 Vibe 沙盒，這些環境建立於 11 月 3 日與 4 日，只有攻擊當時仍在運作的才可能受影響。公司無法確認環境裡存了什麼、駭客取得哪些資訊；可能外洩的包括放在 GitHub 的專案原始碼、上傳文件、對話紀錄，以及沙盒內的登入憑證、API 金鑰與身分驗證權杖。Mistral 說，遭竊的系統憑證已撤銷，受影響的沙盒全數停用。Cyberattaque 指出，今年 10、11 月 AI 與開發平台事故頻繁，但沒有技術證據顯示彼此有關。",
+ "dive_html": "事件發生在 11 月初，通知 12 月 24 日才寄出，憑證可能已曝光一個多月，所以換金鑰之外，還要回頭查這段期間的存取紀錄。用任何雲端編碼代理都適用同一原則：只給短效、範圍最小的權杖，別把正式環境金鑰放進沙盒。",
+ "image": {
+  "url": "https://s.rfi.fr/media/display/c91efac8-023b-11f2-923e-c96e65c7c051/w:1280/p:16x9/2026-12-02T192021Z-660597006-RC2VZOA8VCDC-RTRMADP-3-FRANCE-NETHERLANDS.jpg",
+  "source_url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E4%B8%9Amistral%E8%AF%81%E5%AE%9E%E6%9B%BE%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E5%B7%B2%E5%8A%A0%E5%BC%BA%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83",
+  "name": "RFI 中文"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "11 月 3、4 日建立、攻擊時仍在運作的 Vibe Code 與 Vibe Work 沙盒；客戶數未公布"
+  },
+  {
+   "name": "處置",
+   "html": "用過這段期間沙盒的人，應撤銷並更換曾放進去的憑證、API 金鑰與權杖，並檢查帳號異常活動"
+  }
+ ],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "time": "2026-12-28T07:04:19+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "RFI 中文",
+   "title": "法国人工智能企业Mistral证实曾遭网络攻击 已加强平台安全防范",
+   "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E4%B8%9Amistral%E8%AF%81%E5%AE%9E%E6%9B%BE%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E5%B7%B2%E5%8A%A0%E5%BC%BA%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E8%8C%83",
+   "time": "2026-12-28T05:23:47+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+   "url": "https://www.techmeme.com/261227/p14#a261227p14",
+   "time": "2026-12-28T07:05:00+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

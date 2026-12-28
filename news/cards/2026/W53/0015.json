@@ -1,0 +1,148 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0015",
+ "title": "英國電信商 Vodafone 遭駭，近 2.5 萬名用戶銀行帳號恐外洩",
+ "line": "入侵發生在 12 月 22 日，密碼與 PIN 碼不在外洩範圍",
+ "born_at": "2026-12-28T08:48:53+08:00",
+ "first_reported_at": "2026-12-28T00:15:21+08:00",
+ "updated_at": "2026-12-28T08:48:53+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "GB"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "Vodafone",
+   "VodafoneThree",
+   "英國資訊委員辦公室"
+  ],
+  "keyword": [
+   "個資外洩"
+  ]
+ },
+ "summary_html": "英國電信商 Vodafone 證實，12 月 22 日發現系統遭未授權存取，隨即把受影響系統下線，受影響客戶不到 2.5 萬人。外流到 Reddit 的通知信列出可能遭存取的資料：電子郵件與聯絡方式、部分支付卡資訊、銀行帳號與分行代碼，以及近期購機紀錄等帳戶資料，各人情況不同；PIN 碼、網銀登入資訊與密碼不在其中。Vodafone 說通訊服務沒有受影響，事發後未再偵測到可疑活動，已通報英國資訊委員辦公室並直接通知客戶。公司沒有透露入侵途徑，也沒有說資料是否已被帶走。Vodafone 去年與 Three 合併，英國客戶約 2,800 萬人。",
+ "dive_html": "人數只占客戶的極小部分，但銀行帳號加上近期購機紀錄，足以編出很像真的客服電話。這類外洩的後續損失多半來自冒名詐騙，不是直接盜刷。Vodafone 還沒交代駭客從哪裡進來，合併後的系統整合是否留下缺口，目前也沒有答案。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Vodafone 英國客戶，不到 2.5 萬人；聯絡資料、銀行帳號與分行代碼、部分支付卡資訊、購機紀錄"
+  },
+  {
+   "name": "處置",
+   "html": "受影響系統已下線、已通知客戶並提供防詐指引；入侵途徑未公開"
+  }
+ ],
+ "sources": [
+  {
+   "name": "AP (Google News fallback)",
+   "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+   "time": "2026-12-28T00:29:10+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "time": "2026-12-28T00:40:59+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "TechCrunch",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "time": "2026-12-28T01:18:49+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "IT 之家",
+   "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+   "url": "https://www.ithome.com/1/048/277.htm",
+   "time": "2026-12-28T07:44:31+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Euronews",
+   "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+   "time": "2026-12-28T02:01:49+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+   "time": "2026-12-28T00:15:21+08:00",
+   "added_at": "2026-12-28T08:48:53+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 6,
+  "regions": 3,
+  "media_weight": 12,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
