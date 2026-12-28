@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0159",
+ "title": "開發者讓 M4 Max 跑 Linux 更省電，自稱續航最多延長 2.8 倍",
+ "line": "修掉一個模糊特效錯誤，捲動時就少耗 1 瓦",
+ "born_at": "2026-12-28T14:53:43+08:00",
+ "first_reported_at": "2026-12-28T08:56:44+08:00",
+ "updated_at": "2026-12-28T14:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Apple",
+   "Hyprland"
+  ],
+  "keyword": [
+   "Aurora",
+   "M4 Max",
+   "Linux",
+   "GPU 驅動",
+   "省電"
+  ]
+ },
+ "summary_html": "開發者公開 Aurora 專案的調校紀錄，自稱讓搭載 M4 Max 的 Mac 執行 Linux 時，電池續航最多延長到 2.8 倍。頁面說明 GPU 驅動與桌面的改動：輕度使用時降低電壓，遊戲與大型 3D 工作仍維持全速；修正視窗管理員 Hyprland 的模糊特效錯誤後，每格畫面由重複繪製九次減為一次，捲動時省下 1 瓦，GPU 忙碌程度由 10.3% 降到 3.1%。繪圖峰值跑分 4,962，沒有下降。作者也列出試過又放棄的方法，例如未壓縮的顯示格式反而多耗 0.65 瓦。",
+ "dive_html": "數字是作者自測，2.8 倍也是上限；但一個漏寫的檢查就吃掉 1 瓦，桌面程式也該把重複繪製列入檢查。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "time": "2026-12-28T08:56:44+08:00",
+   "added_at": "2026-12-28T14:53:43+08:00",
+   "heat_raw": "367 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51080048",
+   "family": "axxzywastaken.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 367,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

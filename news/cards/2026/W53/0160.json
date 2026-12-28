@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0160",
+ "title": "Cocos 開發者自製文字元件，讓「按鈕加文字」只用 1 個 DrawCall",
+ "line": "用靜態圖集避開倒數文字反覆重建圖集，論壇也提出其他省法",
+ "born_at": "2026-12-28T14:53:43+08:00",
+ "first_reported_at": "2026-12-28T11:39:06+08:00",
+ "updated_at": "2026-12-28T14:53:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "DrawCall",
+   "Label",
+   "動態圖集",
+   "UIRenderer",
+   "合批"
+  ]
+ },
+ "summary_html": "Cocos 論壇開發者 371276998 分享，主介面大量的「按鈕圖加文字」會讓 DrawCall 多出幾十個。常見解法是把 Label 的 cacheMode 設為 Bitmap 再開動態圖集，或把文字做成圖片；但遇到倒數計時這類常變的文字，每次更新都要重寫圖集，寫滿還會重建，效能可能比不快取更差。他的做法是先打好含字形的靜態圖集，再繼承 UIRenderer 自寫元件，逐字排成四邊形，和按鈕圖用同一張紋理合批，整段只占 1 個 DrawCall，並把元件放上商店。回覆提出的替代做法：- 2127659226：fnt 點陣字本來就是靜態圖集，效果相近。- tkhoi01281：文字固定在圖上層時，把文字與圖片分到兩個群組、用兩台攝影機渲染。- xiayangqun：改用 sorting2D 元件。<br>原發文者認為雙攝影機可行，但仍要處理圖文交錯的順序。原文沒有寫明引擎版本，也沒有官方回應。",
+ "dive_html": "先別急著買元件：只有數字會變的倒數，用 fnt 字型和按鈕打進同一張圖集就能解決，成本最低；字集很大或多語系時，靜態圖集會變得太大，就不適合。動手前先用效能分析確認瓶頸真的在 DrawCall，發文者自己也說，不處理倒數只多 2 個，影響不大。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/0/4/0470a0922ade7b756fead21b596ddc28609f951b_2_532x1024.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178530",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "[DC优化] 按钮+文字：一个被忽视的 DrawCall 重灾区",
+   "url": "https://forum.cocos.org/t/topic/178530",
+   "time": "2026-12-28T11:39:06+08:00",
+   "added_at": "2026-12-28T14:53:43+08:00",
+   "heat_raw": "260 瀏覽 / 8 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
