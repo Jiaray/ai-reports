@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0099",
+ "title": "亞馬遜機器人學會處理沒看過的商品，四小時掃描逾 1,000 種",
+ "line": "加入動作前的逐步推理後，陌生商品每小時掃描數從 54 件升到 114 件",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T11:40:33+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "零售與消費",
+   "運輸與物流"
+  ],
+  "org": [
+   "Amazon"
+  ],
+  "keyword": [
+   "FAR-1",
+   "Scan Anything",
+   "倉儲機器人",
+   "逐步推理"
+  ]
+ },
+ "summary_html": "亞馬遜機器人實驗室 FAR 訓練出能拿取陌生商品、找到條碼並掃描的機器人。四座工作站以同一套模型連續運作近四小時，處理逾 1,000 種商品；測試用的 1,089 個條碼中，只有 14 個出現在訓練資料裡。模型以 600 億參數的 FAR-1 為基礎，只用人類示範訓練時，遇到新商品常會反覆旋轉；加入每次動作前的逐步推理後，未見過商品的每小時成功掃描數由 54 件升至 114 件。600 億參數模型在六項任務平均得分 84.3%，20 億參數版為 55.8%。基準測試由亞馬遜自行設計，報告沒有公布長時間運作的成功率或錯誤率，也沒有說明何時導入物流網絡。亞馬遜計劃 2027 年把操作訓練資料擴大到 100 萬小時。",
+ "dive_html": "最有意思的是推理對陌生商品的幫助比對熟悉商品更大，顯示「先想再動」補的是泛化能力，不只是把動作練熟。但題目、評分與數據都出自亞馬遜，又沒交代錯誤率；倉庫最在意的正是漏掃與卡住的比例，沒有這個數字，還不能判斷能取代多少人力。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/28104653/Scan-1000-Unique-SKUs-Uncut.jpg",
+  "source_url": "https://technews.tw/2026/12/28/amazon-unveils-new-reasoning-robot/",
+  "name": "科技新報"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "亞馬遜機器人學會處理「沒看過」的商品，近 4 小時掃描逾 1,000 種",
+   "url": "https://technews.tw/2026/12/28/amazon-unveils-new-reasoning-robot/",
+   "time": "2026-12-28T11:40:33+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

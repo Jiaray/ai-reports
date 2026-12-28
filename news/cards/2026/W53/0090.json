@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0090",
+ "title": "Cacti 重大漏洞：特定 Nginx 設定下，免登入就能新增管理員",
+ "line": "影響 1.2.0 至 1.2.31，PoC 已公開、尚無修補版，可先改 PHP 設定擋下",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T13:46:55+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cacti"
+  ],
+  "person": [
+   "musicurgy"
+  ],
+  "keyword": [
+   "Cacti",
+   "Nginx",
+   "PHP-FPM",
+   "身分驗證繞過"
+  ]
+ },
+ "summary_html": "網路監控工具 Cacti 12 月 27 日在 GitHub 公布重大漏洞，未登入者可建立永久的管理員帳號，影響 1.2.0 至 1.2.31 版，公告沒有列出修補版本，概念驗證程式已公開。漏洞只在 nginx 未先確認檔案是否存在、就把請求交給 PHP-FPM 時成立。研究者 musicurgy 在 Rocky Linux 9 以未更動的網頁伺服器設定重現成功，也用 CentOS Stream 附的 PHP 設定重現；EPEL 套件 1.2.30-2.el9 自帶的 nginx 設定則能擋下。Fedora、AlmaLinux 與 Rocky Linux 10 沒有測試，暴露在外的站台數量不明，報告也沒有宣稱能執行系統指令。",
+ "dive_html": "沒有修補版但有公開 PoC，等於要先靠設定自保。Cacti 通常掌握全公司網路設備的監控資料，管理員被冒用的後果比分數看起來嚴重。先確認它是否對外開放，限內網或 VPN 存取，再改 nginx 或 PHP 設定，最後檢查有沒有來路不明的管理員帳號。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Cacti 1.2.0 至 1.2.31；CVE 編號原文未提供；CVSS 9.8（若把特定設定視為額外門檻則為 8.1）；利用狀態：已有 PoC"
+  },
+  {
+   "name": "處置",
+   "html": "尚無修補版本；nginx 加上檔案存在檢查，或把 PHP-FPM 設為 cgi.fix_pathinfo=0，實驗中都能擋下"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "time": "2026-12-28T13:46:55+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

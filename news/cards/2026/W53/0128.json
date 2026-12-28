@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0128",
+ "title": "HOI-World：從一張圖同時預測手拿物品的影片與 4D 幾何",
+ "line": "影片模型加上點雲分支，減少手穿過物體的錯誤",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "HOI-World",
+   "手物互動",
+   "點雲",
+   "影片生成",
+   "MANO"
+  ]
+ },
+ "summary_html": "預測手和物體在 4D 中的互動很難，因為遮擋嚴重、標註資料又少；大型影片模型懂得動作規律，卻只有 2D 表示。HOI-World 在預訓練的影片擴散模型上加一條點雲分支，讓影片與幾何在同一個潛在空間一起去噪。每個點都記錄目前位置、第一格的位置，以及屬於手還是物體，因此未來畫面與 3D 狀態能逐格對應。後處理再還原物體的剛體運動與 MANO 手部參數。實驗顯示，相較既有的手物動作生成方法，它的接觸更一致、穿透更少；同一張起始畫面配上不同提示，影片與 3D 都會走向不同結果。",
+ "dive_html": "可能的用途是替機器人產生抓取示範，或輔助遊戲與動畫的手部動作。借用影片模型的常識補足標註不足，是合理的捷徑。摘要沒有列出改善幅度與生成速度，變形物體是否適用也沒說，目前看得到的是剛體情境。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40471/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40471",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "url": "https://huggingface.co/papers/2612.40471",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+0",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

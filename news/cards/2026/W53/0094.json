@@ -1,0 +1,95 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0094",
+ "title": "假禮物卡查詢網站偷 PIN 碼，Forescout 追出 476 個釣魚主機",
+ "line": "冒用 Apple、Walmart、PayPal，查餘額請直接到官方網站",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T12:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "犯罪與司法"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "零售與消費",
+   "網路平台"
+  ],
+  "org": [
+   "Forescout",
+   "Cloudflare",
+   "Vercel",
+   "Walmart",
+   "Apple",
+   "PayPal"
+  ],
+  "keyword": [
+   "釣魚網站",
+   "禮物卡",
+   "PIN 碼"
+  ]
+ },
+ "summary_html": "資安公司 Forescout 12 月 15 日公布調查，追查到 476 個部署在 Cloudflare Pages 的釣魚主機名稱，對應 197 個假身分驗證應用程式、98 個 PayPal 仿冒頁，以及 95 個與 86 個兩種 Walmart 促銷詐騙頁，誘騙消費者交出電子郵件、禮物卡卡號與 PIN 碼。另一個架在 Vercel 的假 Apple 禮物卡餘額查詢站，背後有管理後台，可檢視卡片資料並設定回應，顯示可能是多名詐騙者共用的系統。97 個外觀相同的 PayPal 仿冒站，首次與最後被觀測到的時間相隔中位數為 254 天。部分頁面留有 Lovable 與 Vercel v0 等 AI 開發工具的痕跡，但無法確認多少程式碼由 AI 產生。",
+ "dive_html": "同一套假站中位數能活 254 天，表示託管平台下架太慢，消費者只能靠自己輸入官網查詢。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/forescout_dec_28.png",
+  "source_url": "https://www.ithome.com.tw/news/181699",
+  "name": "iThome 資安"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "476 個架在 Cloudflare Pages 的釣魚主機名稱，另有架在 Vercel 的假 Apple 禮物卡查詢站；受害人數原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "查禮物卡餘額直接前往零售商官網，不點搜尋結果或訊息裡的連結"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart禮物卡查詢頁面試圖竊取PIN碼",
+   "url": "https://www.ithome.com.tw/news/181699",
+   "time": "2026-12-28T12:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

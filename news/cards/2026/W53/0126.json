@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0126",
+ "title": "TRACER：讓量化後的世界模型長時間生成也不易走樣",
+ "line": "延遲最多降 30.7%、記憶體峰值少 59%，重點校正會影響後續畫面的通道",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "TRACER",
+   "世界模型",
+   "量化",
+   "KV 快取",
+   "影片生成"
+  ]
+ },
+ "summary_html": "因果式世界模型能依鏡頭與動作指令互動生成影片，但運算吃記憶體又慢。把一般影片模型的量化方法直接套用，長時間生成會嚴重走樣。研究者追到原因：每段影片的鍵值只寫入快取一次，卻被後續片段在多個去噪步驟中反覆讀取，誤差因此一路累積。TRACER 在量化後校正鍵值，先估算未來片段對每個快取通道擾動的敏感度，再把有限的低秩修正集中在影響最大的誤差方向，並以閉式解對照全精度目標校準。在四種世界模型與四種量化器上，畫面品質與合理性都有改善；採 W4A8 時，端到端延遲比 BF16 最多降 30.7%，記憶體峰值降 59.0%。",
+ "dive_html": "關鍵是認出誤差會沿著快取往後傳，所以不該平均修補每個通道。這讓互動式遊戲畫面生成離消費級顯卡近一點。摘要沒有交代能穩定生成多長，也沒有給絕對延遲，是否達到可玩的幀率還不知道。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35525/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.35525",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "url": "https://huggingface.co/papers/2612.35525",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

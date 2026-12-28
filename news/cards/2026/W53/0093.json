@@ -1,0 +1,99 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0093",
+ "title": "Vim 高風險漏洞：用終端機打開惡意文字檔，就可能執行指令",
+ "line": "9.2.1608 之前的版本都受影響，嚴格模式擋不住，請盡快更新",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T11:04:29+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Vim"
+  ],
+  "keyword": [
+   "CVE-2026-160591",
+   "Vim",
+   "modeline",
+   "終端機"
+  ]
+ },
+ "summary_html": "Vim 專案 12 月 27 日警告，在有漏洞的終端機版 Vim 開啟特製文字檔，就可能以開檔者的權限執行系統指令，使用者不必做其他動作。漏洞編號 CVE-2026-160591，CVSS 8.5，影響類 Unix 系統上早於 9.2.1608 的所有版本，圖形版不受影響。Vim 會讀取檔案內用來指定顯示方式的 modeline，除了 root 以外預設開啟；嚴格模式雖限制可用選項，卻沒有檢查終端機按鍵碼。攻擊檔可藉此改變終端機回應的意義，讓 Vim 把系統回覆當成使用者輸入。專案說，關閉 modeline 也不是完整防護，因為沙箱機制有同樣的缺口。這是當天六項修補中唯一的高風險漏洞。",
+ "dive_html": "開發者最常在伺服器上用 Vim 看別人的程式碼、日誌與下載檔，這正是觸發情境。優先更新跳板機、建置伺服器與開發機；容器基底映像檔也常附 Vim，要一併重建。更新前，來路不明的檔案先改用圖形介面的編輯器打開。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+  "source_url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "類 Unix 系統上以終端機執行、早於 9.2.1608 的所有 Vim 版本，圖形版不受影響；CVE-2026-160591；CVSS 8.5；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 9.2.1608；單靠關閉 modeline 不是完整的防護"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "time": "2026-12-28T11:04:29+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "終端機版 Vim 驚傳高風險漏洞 CVE-2026-160591，開啟特製文字檔即可執行系統指令",
+   "url": "https://infosecu.technews.tw/2026/12/28/vim-high-risk-vulnerability/",
+   "time": "2026-12-28T14:20:16+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

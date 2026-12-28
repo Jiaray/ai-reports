@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0125",
+ "title": "UniVA-Skill：把影片製作知識包成 99 項技能，先核准才算圖",
+ "line": "開源框架先出分鏡讓人審查，再依核准版本呼叫影片模型",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "UniVA-Skill",
+   "影片生成",
+   "Seedance 2.5",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "影片模型已能生成可用於廣告或短片的鏡頭，但單一提示仍很少做出客戶會接受的成片。UniVA-Skill 是開源的製作框架，把知識包成 99 項技能與七條流程，串接 33 種媒體工具，可供編碼代理、可續跑的服務與網頁時間軸編輯器共用。它先把需求轉成供審查的分鏡、固定提示的執行約定與檢查項目；之後的每次媒體呼叫，都必須符合人類核准過的計畫版本。在兩組 Seedance 2.5 對照中，有規劃的影片達成 16 項需求中的 16 項，直接生成達成 11 項。紀錄也能找出失敗處：追逐片在 12.75 秒切斷了原本要求連續的運鏡。",
+ "dive_html": "對廣告與遊戲宣傳片團隊，最實用的是「核准綁定」：花錢算圖之前先鎖定版本，事後也查得到哪裡走樣。證據還很薄，只有兩組範例，沒有成本與時間數據，也看不出是框架的功勞，還是提示寫得更細。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37753/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37753",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "url": "https://huggingface.co/papers/2612.37753",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0118",
+ "title": "Uspace：同一個多模態模型邊看影片邊重建 3D、回答空間問題",
+ "line": "40 億參數版每格約 33 毫秒，VSI-Bench 得 74.2 分居受測空間模型之首",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Uspace",
+   "3D 重建",
+   "空間推理",
+   "多模態模型",
+   "StreamLink"
+  ]
+ },
+ "summary_html": "研究團隊提出 Uspace，讓一個多模態語言模型同時做串流 3D 重建與空間推理。以往重建模型只輸出幾何、不會推理，語言模型則不輸出或只輸出部分幾何，不然就得另接 3D 模組。Uspace 在單次因果處理中，直接從模型的隱藏狀態解出每格深度與相機位置，並用同一組狀態回答問題、判斷何時該回應。團隊另加入 StreamLink，在視覺編碼階段就把每格畫面和過去畫面連起來。Uspace-4B 在 Co3Dv2 相機位置估計上追平 CUT3R，在 KITTI 影片深度上勝出；VSI-Bench 得 74.2 分，回答時機準確率 96.1%，單張 GPU 每格約 33 毫秒。",
+ "dive_html": "關鍵發現是幾何監督反過來提升空間推理，等於學會量深度也讓模型更懂空間。每格 33 毫秒接近即時，適合機器人與擴增實境。限制是摘要沒有談長時間影片的誤差累積，也沒說明 GPU 型號，實機部署的門檻還看不出來。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41456",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://huggingface.co/papers/2612.41456",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+40",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

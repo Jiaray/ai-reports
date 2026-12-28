@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0092",
+ "title": "HaloPSA 漏洞可免登入執行程式碼，原廠讓全部雲端服務下線",
+ "line": "攻擊程式已公開，自架客戶沒有修補版，原廠建議封鎖端點或關機",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T11:49:24+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Halo Service Solutions",
+   "Huntress",
+   "Field Effect"
+  ],
+  "person": [
+   "Sean Bales"
+  ],
+  "keyword": [
+   "HaloPSA",
+   "Halo2Shell",
+   "MSP",
+   "遠端程式碼執行"
+  ]
+ },
+ "summary_html": "研究者 Sean Bales 12 月 27 日在 GitHub 公開名為 Halo2Shell 的攻擊鏈與可運作的概念驗證程式，不必登入就能在 HaloPSA 伺服器執行程式碼。HaloPSA 是資訊服務代管商與 IT 團隊用來管理工單、帳務與客戶專案的平台，可能存有客戶系統的憑證。原廠 Halo Service Solutions 約兩小時後把所有代管服務下線，整夜修補原始缺陷，並處理後續確認的其他漏洞。資安公司 Field Effect 分析，問題始於建立工單的端點，可被用來取得管理員權限，再進一步寫入檔案、執行程式。原廠與一家資安公司的紀錄都還沒有看到攻擊，但不涵蓋所有自架伺服器；自架客戶當時沒有修補版本。",
+ "dive_html": "這類平台是代管商的鑰匙圈，被攻破會一路波及客戶，風險在下游。即使自己沒用，也該問外包的 IT 廠商有沒有用、是否存了自家憑證；答案是有，就先輪替憑證並限縮權限。原廠寧可全面停機，也說明公開 PoC 後的反應時間只剩幾小時。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+  "source_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "HaloPSA（原廠代管與自架）；版本原文未提供；尚未分配 CVE 編號；嚴重度原文未提供；利用狀態：已有 PoC，截至最近查核沒有攻擊通報"
+  },
+  {
+   "name": "處置",
+   "html": "原廠代管版已下線修補；自架版尚無修補，原廠建議在防火牆封鎖受影響端點，或先把伺服器關閉"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "time": "2026-12-28T11:49:24+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

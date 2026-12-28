@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0122",
+ "title": "Talk2Switch：測機器人能不能聽懂中途改口、不重來就換任務",
+ "line": "搭配 SHINE 框架後，換任務成功率比原始 π0.5 高 63.83 個百分點",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Talk2Switch",
+   "SHINE",
+   "機器人",
+   "VLA",
+   "語音互動"
+  ]
+ },
+ "summary_html": "使用者口頭修改進行中的任務時，機器人必須從已完成的狀態繼續規劃，而不是把環境重設。研究團隊推出 Talk2Switch 評測，包含測不重設換任務的 LIBERO-Goal-Switch，以及測語音互動的 Audio-Switch，並分別計算「改後目標與限制是否都達成」與「任務管理或回答是否正確」。他們同時提出 SHINE 框架，由負責措辭、規劃、驗證與復原的代理共用帶時間標記的場景記憶，引導機器人模型執行，再用遞迴自我改進流程，從失敗中調整示範資料的蒐集。搭配微調後的 π0.5，指令成功率比原始模型高 63.83 個百分點；語音互動成功率則比「語音辨識加代理」的做法高 41.19 個百分點。",
+ "dive_html": "家用與服務型機器人真正會遇到的就是「等等，先不要放那裡」，過去評測多半從頭開始，測不到這點。進步幅度雖大，但同時改了框架又微調模型，摘要看不出各占多少；測試環境以模擬任務為主，實機噪音下的表現還要另測。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37610",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "url": "https://huggingface.co/papers/2612.37610",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

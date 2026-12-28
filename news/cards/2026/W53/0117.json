@@ -1,0 +1,117 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0117",
+ "title": "三星電子雲端系統遭駭，駭客從供應商偷憑證闖入",
+ "line": "韓國議員稱逾 1,600 組員工電話外流，個資保護委員會已調查",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T10:10:23+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "KR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "三星電子",
+   "韓國個人資訊保護委員會"
+  ],
+  "person": [
+   "Kim Hyung-yun"
+  ],
+  "keyword": [
+   "供應鏈攻擊",
+   "憑證竊取",
+   "員工個資"
+  ]
+ },
+ "summary_html": "韓國國會議員 Kim Hyung-yun 12 月 28 日引述政府資安機關資料表示，三星電子的供應商先遭入侵，駭客偷走三星系統使用的安全憑證，再進入負責晶片的裝置解決方案部門雲端系統，取走逾 1,600 組電話號碼與 145 個員工姓名。他說，駭客愈來愈常攻擊大企業的往來廠商，以繞過大企業本身的防護；三星是韓國資安支出最高的企業，仍沒能擋下。三星通報後，個人資訊保護委員會已展開調查，三星表示等候調查結果。韓國政府計劃加重網路犯罪刑罰，並用 AI 對抗日益複雜的攻擊。",
+ "dive_html": "目前公布的資料敏感度不高，真正要追的是駭客在晶片部門的雲端還看了什麼，議員與三星都沒說。這對台灣供應商是雙向提醒：自己可能是別人的破口。發給外包廠商的憑證要設短效期、限來源位址，並能在廠商出事時立即撤銷。",
+ "image": {
+  "url": "https://cassette.sphdigital.com.sg/image/straitstimes/a29b04a26530ed997bc188b46811e54609835b6a92be62206dcdc07d05616f27?t=og",
+  "source_url": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker",
+  "name": "Straits Times Asia"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "三星電子裝置解決方案部門的雲端系統；外流逾 1,600 組電話與 145 個員工姓名"
+  },
+  {
+   "name": "處置",
+   "html": "三星已通報，主管機關調查中；技術處置原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Straits Times Asia",
+   "title": "Hackers breached Samsung’s systems by infiltrating vendor, says South Korean lawmaker",
+   "url": "https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker",
+   "time": "2026-12-28T11:58:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "PTT Stock",
+   "title": "[新聞] 三星驚傳遭駭客入侵！逾1600筆員工個資",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1798428824.A.BBF.html",
+   "time": null,
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "14",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "time": "2026-12-28T10:10:23+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 5,
+  "community": {
+   "hn": 0,
+   "ptt": 14,
+   "v2ex": 0
+  }
+ }
+}

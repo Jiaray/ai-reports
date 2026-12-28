@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0121",
+ "title": "NumericBridge：讓 AI 代理查出模型在 GPU 與 NPU 上結果不同的原因",
+ "line": "開源社群已記錄 1,109 個案例，驗證 279 項修正",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "半導體"
+  ],
+  "keyword": [
+   "NumericBridge",
+   "NPU",
+   "數值誤差",
+   "強化學習"
+  ]
+ },
+ "summary_html": "大型語言模型在 GPU 與 NPU 軟體環境之間搬移時，預測與參數更新可能改變，工程師要跨版本重現、診斷與修正相當費時。研究團隊推出開源框架 NumericBridge，涵蓋推論、監督式微調與強化學習。使用者用一句自然語言提出需求，代理就會自行調整兩邊環境、執行實驗、找出原因、實作並驗證修正，再草擬送往上游專案的合併請求。團隊同時經營開放社群，讓開發者累積可重用的案例、測試與修正。到 2026 年 12 月，社群共記錄 1,109 個案例、677 個問題與 279 項已驗證的修正，並向 21 個上游專案送出 45 個合併請求，其中 3 個已合併。",
+ "dive_html": "晶片供應愈來愈分散，從 GPU 移到 NPU 的團隊最怕的就是「能跑但結果不一樣」，這套案例庫比單一工具更有價值。可信度要看上游：45 個請求只有 3 個合併，可能是剛送出，也可能是維護者還不買單，採用前應自己重跑測試。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41334/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41334",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "url": "https://huggingface.co/papers/2612.41334",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

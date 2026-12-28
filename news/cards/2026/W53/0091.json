@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0091",
+ "title": "Apache ActiveMQ 重大漏洞：開著 WebSocket 就可能免登入被接管",
+ "line": "5.19.13 與 6.4.1 已修補，舊設定檔可能讓連接器在升級後仍開著",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T12:16:20+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache"
+  ],
+  "person": [
+   "Kimheng Lim"
+  ],
+  "keyword": [
+   "CVE-2026-149118",
+   "ActiveMQ Classic",
+   "WebSocket",
+   "遠端程式碼執行"
+  ]
+ },
+ "summary_html": "Apache 揭露訊息中介軟體 ActiveMQ Classic 的重大漏洞 CVE-2026-149118，只要啟用 WebSocket 連接器且外部連得到，攻擊者不必登入就能執行程式碼。特製的連線請求會讓伺服器載入攻擊者控制的設定，而且處理時間早於身分驗證，因此密碼與存取規則都擋不住，程式碼會以伺服器程序的權限執行。受影響的是 5.14.0 至 5.19.12 與 6.0.0 至 6.4.0，修補版 5.19.13 與 6.4.1 已先釋出。Apache 說標準設定預設關閉 WebSocket，但 5.19.6 與 6.2.5 附的設定檔曾預設開啟，並在所有網路介面監聽 61614 埠；沿用當時設定檔一路升級的系統，可能仍然開著。漏洞由研究者 Kimheng Lim 通報。",
+ "dive_html": "最容易漏掉的是「版本新、設定舊」：看版本號判斷不了有沒有曝險，要看實際生效的設定。遊戲後端若用它傳遞訂單或事件，被接管等於能讀寫內部訊息。先封 61614 埠或關掉連接器止血，再排升級。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+  "source_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "ActiveMQ Classic 5.14.0 至 5.19.12、6.0.0 至 6.4.0；CVE-2026-149118；專案評為重大，尚無 CVSS 分數；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 5.19.13 或 6.4.1；並檢查 WS、WSS 連接器是否啟用、連接埠 61614 是否對外"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "time": "2026-12-28T12:16:20+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

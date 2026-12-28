@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0124",
+ "title": "Obs2Act：機器人從失敗中同時改進策略筆記與感測工具",
+ "line": "三輪演化後，實機任務成功率提高 40 個百分點，每次成功用的 token 少 44.3%",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Obs2Act",
+   "機器人",
+   "觸覺",
+   "工具演化",
+   "Qwen3.8 Flash Next"
+  ]
+ },
+ "summary_html": "現有機器人代理多把過去經驗寫成文字，感測與控制工具卻固定不變，無法結合視覺、觸覺與力回饋計算 3D 幾何或接觸條件。Obs2Act 把經驗分成兩種：記錄任務策略的文字記憶，以及經驗證、會自我檢查的感知工具。執行時由共用的「黑板」記下每個子任務的目標、觀察、決策、動作與驗證結果，取代大量影像歷史；每次結束後再回顧，整理出教訓並修補工具。在三項實機任務中，三輪演化讓整體成功率比只用文字記憶的做法高 40 個百分點，每次成功平均耗用的 token 少 44.3%。黑板交接讓上下文輸入減少逾 80%。固定後的工具也能直接用於沒見過的視覺觸覺任務。",
+ "dive_html": "新意是把「學到的東西」拆成想法和程式，程式能測試，也比文字更不容易被誤解，而且不必更新模型參數。做軟體代理的人也能借用這個分法。限制是只有三項實機任務，自動生成的工具若量錯，錯誤可能一路累積，需要更多場景驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40783/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40783",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "url": "https://huggingface.co/papers/2612.40783",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

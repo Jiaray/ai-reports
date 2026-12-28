@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0104",
+ "title": "開發者拆解 Windows 版 Claude 裝置檢查，稱會查 153 項系統資訊",
+ "line": "分析指檢查只在帳號登入模式執行，實際上傳哪些內容仍未確認",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T11:00:08+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "Claude Desktop",
+   "umber-finch",
+   "裝置檢查",
+   "隱私"
+  ]
+ },
+ "summary_html": "一份 12 月 25 日發表在 GitHub 的逆向分析指出，Windows 版 Claude 桌面程式內有名為「umber-finch」的裝置檢查，只在以官方帳號登入時執行，並受遠端開關與帳號條件控制，作者沒有找到使用者可關閉的選項。外層會依伺服器要求蒐集硬體、語言時區、偵錯狀態、5 秒內鍵盤滑鼠次數等資料；加密的內層在離線測試中執行 153 次系統查詢，涵蓋虛擬機與偵錯器特徵、已載入模組、程序命令列、機器識別碼、代理與遠端存取狀態，產生 136 個欄位的報告。作者強調，這份報告描述的是離線測試程序，不等於真實 Claude 當時上傳的內容；伺服器怎麼使用與保存結果、macOS 是否相同，都還不清楚。",
+ "dive_html": "這些項目很像防濫用、防改裝的指紋檢查，遊戲反外掛也查類似的東西；問題在於使用者有沒有被告知。這是單一作者的逆向結果，缺 Anthropic 的說明，也沒有第三方重現。公司電腦若裝了桌面版，可先請資安人員確認命令列與機器識別碼是否屬於可外送的資料。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1508117110/8f0b405c-66ce-4699-8bcb-243dafe2707a",
+  "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+   "time": "2026-12-28T11:00:08+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "34 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51081082",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 34,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

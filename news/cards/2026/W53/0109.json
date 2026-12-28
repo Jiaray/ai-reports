@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0109",
+ "title": "有人把神經網路塞進《超級瑪利歐》，只靠手把輸入就能執行",
+ "line": "利用新發現的記憶體漏洞寫入程式，小型感知器可自行破 1-1 關",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:21:13+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Google",
+   "Anthropic"
+  ],
+  "person": [
+   "Mikola Lysenko"
+  ],
+  "keyword": [
+   "任意程式碼執行",
+   "超級瑪利歐兄弟",
+   "Transformer",
+   "6502",
+   "Gemini 4 Neon"
+  ]
+ },
+ "summary_html": "Mikola Lysenko 耶誕節公布《超級瑪利歐兄弟》的工具輔助快攻，利用 1-2 關的記憶體損毀漏洞，以 56.839 秒創下紀錄。這個漏洞能單靠手把輸入，把任意 6502 指令寫進記憶體，改變執行中的遊戲。另一名開發者接著用 Gemini 4 Neon 產生一連串按鍵，把神經網路放進遊戲記憶體，輸入停止後，網路就自行破關 1-1。它是量化過的四輸入感知器，直接讀取遊戲的記憶體狀態。Neon 也在遊戲裡實作了單層、單注意力頭的迷你 Transformer，嵌入維度 4、上下文 8 個 token、詞彙只有 32 個。",
+ "dive_html": "這是炫技，不是實用模型，但示範了 AI 已能處理很偏門的低階任務：在幾十年前的處理器上，把程式編碼成按鍵序列。對遊戲開發者則是提醒，玩家輸入也是攻擊面，一個記憶體錯誤就足以改寫整個遊戲。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "url": "https://echo.ls/smb1-ace/",
+   "time": "2026-12-28T08:21:13+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "69 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51079811",
+   "family": "echo.ls",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 69,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

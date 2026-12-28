@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0120",
+ "title": "SteerGen：擋下 AI 代理違規動作，還告訴它接下來能怎麼做",
+ "line": "事先算好動作會不會走進死路，任務完成率最多比最強對照組高 18.4 個百分點",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SteerGen",
+   "AI 代理",
+   "護欄",
+   "時序邏輯",
+   "WO-TDL"
+  ]
+ },
+ "summary_html": "客服、訂位這類 AI 代理要在多次工具呼叫中遵守規則，現有護欄常看不出某個動作的後果，拒絕後也很少給指引，代理因此放棄任務或重複犯錯。研究者設計宣告式規則語言 WO-TDL，描述動作順序與資料之間的關係，並利用身分、訂單價格這類事實在交易中通常不變的特性。他們證明，任何用它寫成的規則，都能判斷某個動作之後是否還有合規完成的可能，且可事先算好。動作被拒時，系統會提供替代參數、必要的前置步驟，或說明為何做不到。SteerGen 在 τ²-bench 與 MANTRA 上以 GPT 前沿模型及一款開放權重模型測試，任務完成率比最強對照組最多高 18.4 個百分點。",
+ "dive_html": "新意在護欄的角色從「說不」變成「指路」，而且判斷有形式證明，不靠另一個模型猜。適合退款、訂單這類規則明確的流程。限制在於規則得有人寫成邏輯式，交易中會變動的資料也不符合它的前提，模糊的政策仍要另外處理。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39241",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "url": "https://huggingface.co/papers/2612.39241",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

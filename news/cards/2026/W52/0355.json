@@ -5,8 +5,8 @@
  "line": "觀察人大立法的 NPC Observer 揭露議程，草案內容尚未見於這則整理",
  "born_at": "2026-12-22T14:49:29+08:00",
  "first_reported_at": "2026-12-22T11:18:21+08:00",
- "updated_at": "2026-12-22T14:49:29+08:00",
- "version": 1,
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -35,7 +35,9 @@
    "全國人大常委會"
   ],
   "keyword": [
-   "人工智慧法"
+   "人工智慧法",
+   "人工智能法",
+   "分級分類治理"
   ],
   "upcoming": "是"
  },
@@ -55,13 +57,47 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "中國AI法草案提交人大常委會審議  強調安全",
+   "url": "https://www.cna.com.tw/news/acn/202612280085.aspx",
+   "time": "2026-12-28T12:47:32+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+   "time": "2026-12-28T10:28:57+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-28T14:47:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "中國《人工智能法》草案 12 月 28 日提請全國人大常委會初次審議。新華社報導，草案共 6 章 81 條，涵蓋 AI 發展、治理與國際合作，定位為 AI 領域的基礎性、綜合性立法。草案提出設立國家 AI 協調機制、對 AI 分級分類治理，並對「關鍵 AI」另作特別規定；不履行安全義務而導致風險或嚴重後果，以及危害 AI 自身安全的行為，將明訂法律責任。",
+   "update": "中國 AI 法草案送人大常委會初審，共 81 條、將分級治理並訂法律責任",
+   "refocus": false,
+   "dive_html": "草案現在確定是初審，離表決通常還有一段距離，架構也已清楚：分級分類，關鍵 AI 從嚴。罰則金額、「關鍵 AI」的範圍與開源模型怎麼算，報導仍沒有說明。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 0,

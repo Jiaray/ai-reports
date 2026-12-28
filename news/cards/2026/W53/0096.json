@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0096",
+ "title": "免費開源工具 pathbreak-audit，找出能把自己升成管理員的 AWS 角色",
+ "line": "會列出單一高風險權限與危險組合，並附最小權限的修改建議",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T14:30:17+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pathbreak",
+   "AWS"
+  ],
+  "person": [
+   "Ian Austin"
+  ],
+  "keyword": [
+   "IAM",
+   "權限提升",
+   "最小權限",
+   "pathbreak-audit"
+  ]
+ },
+ "summary_html": "Pathbreak 釋出免費開源工具 pathbreak-audit，讀取 AWS 帳號的 IAM 政策，找出可能被攻擊者用來提升權限的角色與使用者，依嚴重度排序，並逐項建議最小權限的改法。它會標出單獨就危險的權限，例如可替自己附加政策，也會標出合在一起才危險的「毒性組合」，例如能轉交角色又能建立 Lambda 函式。在內建示範帳號中，它掃描 7 個主體，標出 4 個，共 6 項直接問題與 3 組危險組合。共同創辦人 Ian Austin 說明，工具不會解析組織層級的服務控制政策、權限界線、條件與資源範圍，所以列出來不代表一定能升到管理員。",
+ "dive_html": "實用處在「組合」：人工審查政策時，單看每一條都沒問題，合起來才是後門，CI/CD 部署角色最常中。誤報是預期內的，建議先處理能改 IAM 政策的主體，再看毒性組合；執行時用唯讀權限，別為了掃描又多開一把大鑰匙。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21082808/pathbreak-audit-1500.webp",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+  "name": "Help Net Security"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 AWS IAM 的帳號；這是檢查工具，不是漏洞"
+  },
+  {
+   "name": "處置",
+   "html": "可用來盤點角色與使用者權限；結果是待查清單，要再對照組織政策與權限界線"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+   "time": "2026-12-28T14:30:17+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

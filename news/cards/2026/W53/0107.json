@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0107",
+ "title": "510GB 的 DeepSeek 模型塞進單台 GB10，推論每秒 37.3 個 token",
+ "line": "開發者靠量化、推測解碼與 SSD 卸載，速度約為原始 4 位元權重的三倍",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T06:55:25+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "DeepSeek",
+   "Nvidia"
+  ],
+  "keyword": [
+   "DeepSeek-V4.1-Flash",
+   "GB10",
+   "推測解碼",
+   "量化",
+   "spark-engine"
+  ]
+ },
+ "summary_html": "一名開發者公開如何在一台 128GB 統一記憶體的 GB10 上，執行 510GB 的 DeepSeek-V4.1-Flash-1214。他改寫開源的 spark-engine，把最常用的部分留在記憶體，其餘從 SSD 讀取；原專案需要兩到三台 DGX Spark。單一請求在 12 組混合提示下達每秒 37.3 個 token，使用 DeepSeek 原始 4 位元權重時是 12.4 個；程式碼約 50 個，散文 27 個。主要手法是專家權重量化、推測解碼、批次讀取與預先載入專家，以及讓運算和 SSD 讀取重疊。開啟思考模式時，GPQA Diamond 得分 92.9%。除了改用 2 位元權重需要另做品質測試，每次改動都以輸出文字不變為保留條件。",
+ "dive_html": "價值在於做法可照抄：先量時間花在哪裡，一次改一處，輸出不變才留下。限制是測的都是單一請求，多人同時使用時 SSD 讀取可能先成為瓶頸；2 位元量化只報一項基準，代理任務與長文本的品質還要自己測。",
+ "image": {
+  "url": "https://runtimenotes.com/og/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10.jpg?v=14",
+  "source_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+  "name": "runtimenotes.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+   "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+   "time": "2026-12-28T06:55:25+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "52 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51079145",
+   "family": "runtimenotes.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 52,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

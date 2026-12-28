@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0123",
+ "title": "研究：叫模型「愛大象」，它寫出的數字也會變大",
+ "line": "看似無關的輸出會透露特質的含義，動物愈重、數字愈大",
+ "born_at": "2026-12-28T14:47:08+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T14:47:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "潛意識學習",
+   "可解釋性",
+   "Qwen3-4B",
+   "Llama-3.2-3B"
+  ]
+ },
+ "summary_html": "語言模型會在看似無關的資料裡留下自身特質的痕跡，過去多認為只是沒有語意的統計模式。研究者告訴 Qwen3-4B 與 Llama-3.2-3B 自己喜愛 28 種動物之一，再要求它們接續三位數的數列，結果動物愈重、寫出的數字愈大，與體重對數的相關係數分別為 0.69 與 0.63。不提動物時，巨大的東西會拉高數字、微小的會壓低，情緒、顏色與天氣也依溫暖與強烈程度排序。若把偏好訓練進權重，每種動物仍有獨特痕跡，但不再依體重排列。同樣的特質在衣服尺寸上呈現由小到大，在類似 DNA 的字串中則透露名稱的第一個字母。",
+ "dive_html": "這對資料安全有意義：用一個模型的輸出訓練另一個模型時，就算內容乾淨，仍可能帶著可讀出的偏好。另一面是，這種痕跡也能拿來偵測模型被下了什麼指示。測的都是小模型與簡單提示，前沿模型是否同樣明顯，摘要沒有答案。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40074/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40074",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "url": "https://huggingface.co/papers/2612.40074",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T14:47:08+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
