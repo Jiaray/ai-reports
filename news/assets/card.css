@@ -24,9 +24,10 @@
 .cd-title{margin:var(--space-2) 0 var(--space-3);font:700 calc(29px * var(--tx))/1.45 var(--font-body);letter-spacing:.005em;color:var(--color-text)}
 .cd-title:focus{outline:0}
 .cd-title:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:4px}
-/* 跳轉標籤：「更新 ↓」主色框、「N 家報導 ↓」灰框；是按鈕（網址的 # 是編號，不用錨點） */
+/* 跳轉標籤：「更新 ↓」主色框、「N 家報導 ↓」灰框；是按鈕（網址的 # 是編號，不用錨點）。「分享」同樣子、靠右 */
 .cd-jumps{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-3)}
 .cd-jump{display:inline-flex;align-items:center;gap:4px;min-height:30px;margin:0;padding:0 11px;border:1px solid var(--color-neutral-300);border-radius:var(--r-sm);background:transparent;color:var(--color-neutral-700);font:400 13.5px/1.4 var(--font-body);cursor:pointer}
+.cd-share{margin-left:auto}
 .cd-jump.is-up{color:var(--color-accent-700)}
 .cd-jump:hover{background:var(--color-accent-100);color:var(--color-text)}
 .cd-jump:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}

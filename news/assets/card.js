@@ -1,5 +1,5 @@
 /* 新聞卡頁（news/card.html#<編號>）：讀 cards/<Y>/W<ww>/<NNNN>.json 畫一張新聞卡；hashchange 換卡重畫。
-   由上而下：特殊狀態 → 記號　分類・事件時間 → 標題 → 跳轉標籤 → 附圖 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 事件串區塊 → 來源 →
+   由上而下：特殊狀態 → 記號　分類・事件時間 → 標題 → 跳轉標籤與「分享」鈕 → 附圖 → 摘要 → 補充 → AI 解讀 → 領域欄位 → 事件串區塊 → 來源 →
    基本標籤（直接列）＋「其他標籤」（加值標籤，收合）→ 記號說明 → 編號。
    分類與事件時間取那張卡的輕量條目（週索引，沒有再找 recent.json）；標重複的卡條目的 categories 是空的，不列分類、照常打得開。
    事件串區塊讀卡上的 tags.thread（套 threads.json）與 cards/thread-index.json，同一條事件串其他卡的標題與時間依編號讀週索引（每份只讀一次）。
@@ -207,8 +207,35 @@
     if (mk.length) kids.unshift(h('span', { class: 'cd-mks' }, mk));
     return kids.length ? h('p', { class: 'cd-mt' }, kids) : null;
   }
+  // 分享頁（c/<編號>.html，card_index.py 建）：貼到 Telegram 等處有預覽，打開轉回這一頁。舊卡沒有這個檔 → ''（不放「分享」鈕）
+  async function shareUrl(id) {
+    const url = new URL(`c/${id}.html`, location.href).href;
+    try { return (await fetch(url, { method: 'HEAD' })).ok ? url : ''; } catch (e) { return ''; }
+  }
+  // 「分享」：觸控裝置叫出系統分享選單，其他複製分享頁網址
+  function shareButton(url) {
+    if (!url) return null;
+    const label = h('span', { role: 'status' }, ['分享']);
+    const b = h('button', { type: 'button', class: 'cd-jump cd-share' }, [label]);
+    let timer = 0;
+    b.addEventListener('click', async () => {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+        navigator.share({ url }).catch(() => {}); // 使用者取消也會 reject
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        label.textContent = '已複製網址';
+      } catch (e) {
+        label.textContent = '複製失敗';
+      }
+      clearTimeout(timer);
+      timer = setTimeout(() => { label.textContent = '分享'; }, 2000);
+    });
+    return b;
+  }
   // 跳轉標籤：按了捲到那一段、焦點移過去（目標有 tabindex=-1）；捲動照 prefers-reduced-motion
-  function jumps(targets) {
+  function jumps(targets, share) {
     const btns = targets.filter((t) => t.el).map((t) => {
       const b = h('button', { type: 'button', class: `cd-jump${t.cls ? ` ${t.cls}` : ''}`, 'aria-label': t.name }, [
         t.label, h('span', { 'aria-hidden': 'true' }, ['↓']),
@@ -220,6 +247,7 @@
       });
       return b;
     });
+    if (share) btns.push(share);
     return btns.length ? h('div', { class: 'cd-jumps' }, btns) : null;
   }
 
@@ -345,7 +373,7 @@
   }
 
   // ── 一張卡 ──
-  // ctx：entry（輕量條目或 null）、index（index.json）、dup、dupTitle、aliases、paths（事件串路徑）、picks＋lines（事件串區塊）
+  // ctx：entry（輕量條目或 null）、index（index.json）、dup、dupTitle、aliases、share（分享頁網址或空字串）、paths（事件串路徑）、picks＋lines（事件串區塊）
   function cardPage(card, ctx) {
     const ev = eventAt(card, ctx.entry);
     const cats = catsOf(ctx.entry, ctx.index);
@@ -361,7 +389,7 @@
       jumps([
         { label: '更新', name: '更新：跳到最新一段補充', cls: 'is-up', el: log.latest },
         { label: outlets ? `${outlets} 家報導` : '來源', name: outlets ? `${outlets} 家報導：跳到來源` : '跳到來源', el: src },
-      ]),
+      ], shareButton(ctx.share)),
     ]);
     // 頁上已寫的事件串（區塊、封存提示）；標籤裡其餘的事件串連到事件串頁（只有一張卡、沒有區塊的事件串從這裡點進去）
     const shown = ctx.picks.length ? ctx.picks.map((p) => p.path) : (card.archived === true ? ctx.paths : []);
@@ -450,12 +478,13 @@
     // 事件串對照表、別名表、原卡標題、輕量條目、事件串索引並行抓，畫前等它們（讀不到照原樣、少那一塊）。
     // 標了重複的卡不放事件串區塊（thread-index 不收它；頁面只導向原卡）
     const dup = str(card.dup_of) && str(card.dup_of) !== id && cardPath(card.dup_of) ? card.dup_of : '';
-    const [, aliases, dupDoc, entry, threadDoc] = await Promise.all([
+    const [, aliases, dupDoc, entry, threadDoc, share] = await Promise.all([
       A.tags ? A.tags.load() : null,
       aliasDoc,
       dup ? A.getJSON(cardPath(dup)).catch(() => null) : null,
       entryOf(id),
       str(card.dup_of) ? null : once('cards/thread-index.json'),
+      shareUrl(id),
     ]);
     if (my !== ticket) return;
     const paths = threadPaths(card);
@@ -464,7 +493,7 @@
     const lines = await Promise.all(picks.map((p) => timeline(card, p.thread, eventAt(card, entry))));
     if (my !== ticket) return;
     const dupTitle = dupDoc && dupDoc.id === dup ? str(dupDoc.title) : '';
-    show(cardPage(card, { entry, index, dup, dupTitle, aliases, paths, picks, lines }), card.title, moved);
+    show(cardPage(card, { entry, index, dup, dupTitle, aliases, share, paths, picks, lines }), card.title, moved);
   }
 
   // 畫頁出錯：換成錯誤畫面（不能停在「載入中…」或留著上一張）；已有較晚的請求就不蓋掉它
