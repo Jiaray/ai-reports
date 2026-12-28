@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0048",
+ "title": "MIT 論文：CMOS 降到 120 毫伏仍可跑 AI 推論，耗能減 40 倍",
+ "line": "容許電路偶爾出錯，再靠 AI 模型的容錯能力吸收",
+ "born_at": "2026-12-28T08:54:07+08:00",
+ "first_reported_at": "2026-12-28T08:10:36+08:00",
+ "updated_at": "2026-12-28T08:54:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "麻省理工學院"
+  ],
+  "person": [
+   "Trevor McCourt",
+   "Ila R. Fiete",
+   "Isaac L. Chuang"
+  ],
+  "keyword": [
+   "超低電壓",
+   "CMOS",
+   "乘積累加電路",
+   "AI 推論"
+  ]
+ },
+ "summary_html": "麻省理工學院三名研究者 12 月在 arXiv 發表預印本，為超低電壓運算建立一套物理理論，說明 CMOS 電壓逼近極限時，耗能與可靠度如何取捨。他們分析，用於 AI 的乘積累加電路可在低至約 120 毫伏的電壓下有效運作，單次運算耗能比標準 1 伏特設計少約 40 倍，錯誤率仍在能容錯的 AI 模型可接受範圍內，用來執行推論。論文把這種處理器稱為「可靠地不可靠」，並主張晶片內通訊互連等電路的錯誤遵循同樣的物理原理，因此理論可延伸到現代 AI 推論處理器的多數環節。",
+ "dive_html": "省電的代價是把除錯責任從電路移到模型，若成真，AI 晶片的競爭會從製程更小，轉向模型能忍受多少錯誤。但這是理論分析，報導沒有提到做出晶片實測；40 倍也只算單次運算，不含記憶體搬資料的耗電，整機能省多少還要看實作。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2025/02/07161406/shutterstock_2128046906.jpg",
+  "source_url": "https://technews.tw/2026/12/28/cmos-mac-circuit-120mv-40x-energy-reduction/",
+  "name": "科技新報"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "MIT 發表超低電壓 CMOS 物理理論：120mV 即可運作，AI 推論耗能大降 40 倍",
+   "url": "https://technews.tw/2026/12/28/cmos-mac-circuit-120mv-40x-energy-reduction/",
+   "time": "2026-12-28T08:10:36+08:00",
+   "added_at": "2026-12-28T08:54:07+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

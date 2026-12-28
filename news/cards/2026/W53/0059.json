@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0059",
+ "title": "yushui2022/Moltskin-Browser：給多帳號與 AI 代理用的指紋瀏覽器",
+ "line": "基於修改版 Chromium 159，每個視窗有獨立指紋與代理",
+ "born_at": "2026-12-28T08:54:07+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-28T08:54:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Moltskin-Browser",
+   "Chromium",
+   "瀏覽器指紋",
+   "MCP",
+   "Playwright"
+  ]
+ },
+ "summary_html": "Moltskin 是以 MIT 授權開源的反偵測指紋瀏覽器，基於修改過的 Chromium 159，用 10 個 C++ 補丁在核心層調整指紋。每個視窗有獨立的設定檔目錄、Cookie 與代理，並呈現一致的作業系統、GPU、螢幕、字型、Canvas 與 WebAudio 資訊，另有 WebRTC 防洩漏。README 說，它的用途是多帳號操作，也可當成 Claude Code、Codex、Cursor、Playwright 等代理的隔離瀏覽器，並提供命令列工具、MCP 伺服器與敏感動作的人工核准。後端是只在本機執行的 FastAPI 服務，以 SQLite 儲存，機密用系統鑰匙圈或 Windows DPAPI 加密，README 稱沒有雲端帳號、遙測與付費方案。提供 Apple Silicon Mac 與 Windows x64 安裝檔。",
+ "dive_html": "對開發者有用的是把瀏覽器設定檔、代理與 MCP 整合在本機，讓多個 AI 代理互不干擾。但偽裝指紋、管理大量帳號，可能違反許多網站的服務條款，用在自家系統測試較沒有爭議。它也會代管帳密與兩步驟驗證碼，安裝前應先查看程式碼與預建核心的來源，不要直接放進公司帳號。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/f970de816765e41e620ec2142b4bd651d33e0f94fa2db464d4c411a117a0193e/yushui2022/Moltskin-Browser",
+  "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "yushui2022/Moltskin-Browser - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "time": null,
+   "added_at": "2026-12-28T08:54:07+08:00",
+   "heat_raw": "+227 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

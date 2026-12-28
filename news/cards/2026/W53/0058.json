@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0058",
+ "title": "（評論）部落客批 Rust 的 LLM 政策行不通，籲改採其他方案",
+ "line": "作者認為問題出在委員會協商過程，並附上停滯的替代提案",
+ "born_at": "2026-12-28T08:54:07+08:00",
+ "first_reported_at": "2026-12-27T22:29:52+08:00",
+ "updated_at": "2026-12-28T08:54:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Rust 專案"
+  ],
+  "keyword": [
+   "Rust",
+   "LLM 政策",
+   "RFC",
+   "開源治理"
+  ]
+ },
+ "summary_html": "一名 Rust 社群作者撰文，認為 Rust 專案目前的 LLM 政策沒有效果。作者先說明，大型科技公司喜歡 Rust，是因為程式語言會把開發者推向正確方向，能通過編譯的程式較可能正確，這也契合用 LLM 大量嘗試、直到產出可用程式的做法；但 unsafe 程式碼會打破這種保障。文章強調不批評參與制定政策的個人，認為缺點主要是委員會共同協商的累積結果，並請讀者不要騷擾 Rust 成員或貢獻者。作者另提出一份不同的 LLM 政策提案（RFC），撰文時大致已停滯。文章後段以童話比喻，說明用一長串禁止事項來約束，未必能防止新問題。",
+ "dive_html": "對維護開源專案的人，值得借鏡的是把規則寫成原則而非禁令清單，否則總有漏網的新用法。不過文章的替代方案還沒有獲得採納，也沒有提出數據說明現行政策失效的程度；Rust 專案的說法並未出現在文中，讀的時候要當成單方意見。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Rust's LLM policy doesn't work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "time": "2026-12-27T22:29:52+08:00",
+   "added_at": "2026-12-28T08:54:07+08:00",
+   "heat_raw": "28 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51074176",
+   "family": "txt.ltdk.xyz",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 28,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

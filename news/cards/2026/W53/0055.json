@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0055",
+ "title": "英特爾 Linux 顯示驅動換新編譯器，Xe2、Xe3 預設啟用 Jay",
+ "line": "Phoronix 測試顯示，遊戲與 Vulkan AI 工作效能都提升",
+ "born_at": "2026-12-28T08:54:07+08:00",
+ "first_reported_at": "2026-12-28T08:01:41+08:00",
+ "updated_at": "2026-12-28T08:54:07+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Intel",
+   "Phoronix"
+  ],
+  "keyword": [
+   "Mesa 26.3",
+   "Jay 編譯器",
+   "Arc Pro B70",
+   "Vulkan"
+  ]
+ },
+ "summary_html": "Phoronix 報導，英特爾今年持續改進開源圖形驅動 Mesa 裡的著色器編譯器 Jay，準備取代舊的 BRW。隨著 Mesa 26.3 本季發布，採用 Xe2 與 Xe3 架構的顯示卡已預設啟用 Jay；想換回舊版的人，可設定環境變數 anv_disable_jay=true。該媒體以 Arc Pro B70 顯示卡在 CachyOS 測試，Jay 能提升遊戲與繪圖效能，也明顯改善 Vulkan AI 工作的表現。報導預期，2027 年更多 Linux 發行版納入 Mesa 26.3 後，會有更多用戶受惠。報導沒有列出各項測試的提升幅度。",
+ "dive_html": "用英特爾顯卡跑 Linux 的人升級後若畫面異常，可先用環境變數切回舊編譯器排查。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "英特尔 Linux 显卡驱动“战未来”提速：Mesa 26.3 默认启用 Jay 编译器，游戏与 Vulkan AI 性能双提升",
+   "url": "https://www.ithome.com/1/048/281.htm",
+   "time": "2026-12-28T08:01:41+08:00",
+   "added_at": "2026-12-28T08:54:07+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
