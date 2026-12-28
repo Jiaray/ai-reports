@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0196",
+ "title": "調查：近半企業 AI 代理權限不輸真人，過半缺少追蹤或停用機制",
+ "line": "權限較小的代理，缺少控管的比例只有 24%",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T14:00:46+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ory"
+  ],
+  "person": [
+   "Justin Dolly"
+  ],
+  "keyword": [
+   "AI 代理",
+   "身分管理",
+   "最小權限"
+  ]
+ },
+ "summary_html": "身分管理業者 Ory 的調查顯示，47% 受訪者表示，自家 AI 代理的權限和所代表或共事的員工相同，甚至更大。在這群企業中，51% 坦承五項資安能力至少缺一項；代理權限較小的企業，這個比例降到 24%。這五項能力是 Ory 參考 NIST 與 OWASP 的建議訂出，包括能辨識是哪個代理採取行動、並能追蹤與停止代理，不是兩個機構發布的正式標準。報告舉例，被派去修小錯誤的編碼代理，可能連帶繼承開發者修改正式環境的權限；核對發票的代理，也可能有權更改供應商付款資料。Ory 強調，數據只顯示兩者有關聯，不能證明權限大造成控管不足。",
+ "dive_html": "Ory 賣的就是身分管理產品，結論對它有利，不過舉的例子很實際。最容易補的是別讓編碼代理沿用開發者自己的憑證，改發獨立、短效、只限特定儲存庫的權杖，出事時才停得掉，也查得到是誰做的。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145043/agentic_ai-1-1500.webp",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+  "name": "Help Net Security"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "受訪企業中，47% 的 AI 代理權限等於或大於它代表的員工"
+  },
+  {
+   "name": "處置",
+   "html": "逐項確認能否辨識是哪個代理動作、追蹤授權來源並即時停用"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Companies give AI agents human-level access, often without a key security control",
+   "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+   "time": "2026-12-28T14:00:46+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

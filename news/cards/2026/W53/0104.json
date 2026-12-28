@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "id": "2026-W53-0104",
- "title": "開發者拆解 Windows 版 Claude 裝置檢查，稱會查 153 項系統資訊",
+ "title": "Anthropic 證實 Claude 桌面版暗查裝置，稱抓帳號農場、已停用",
  "line": "分析指檢查只在帳號登入模式執行，實際上傳哪些內容仍未確認",
  "born_at": "2026-12-28T14:47:08+08:00",
- "first_reported_at": "2026-12-28T11:00:08+08:00",
- "updated_at": "2026-12-28T14:47:08+08:00",
- "version": 1,
+ "first_reported_at": "2026-12-28T10:32:15+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -28,13 +28,17 @@
  },
  "extra": {
   "event": [
-   "調查揭露"
+   "調查揭露",
+   "聲明評論"
   ],
   "sector": [
    "軟體與雲端"
   ],
   "org": [
    "Anthropic"
+  ],
+  "person": [
+   "Addy Osmani"
   ],
   "keyword": [
    "Claude Desktop",
@@ -64,15 +68,75 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Solidot",
+   "title": "Claude 客户端包含类木马的功能",
+   "url": "https://www.solidot.org/story?sid=86271",
+   "time": "2026-12-28T14:24:26+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "把用户当贼防的Claude，开始偷偷对你的电脑「搜身」",
+   "url": "https://www.36kr.com/p/4131726235182595",
+   "time": "2026-12-28T20:22:26+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read chats, and is now off (Addy Osmani/@addyosmani)",
+   "url": "https://www.techmeme.com/261228/p6#a261228p6",
+   "time": "2026-12-28T18:05:01+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "time": "2026-12-28T10:32:15+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "1718 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51080837",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-28T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Anthropic 工程師 Addy Osmani 在 X 上回應，承認這是針對部分 Claude Desktop 帳號做的測試，目的是找出違反政策的帳號農場，以及轉售 Claude 使用權的帳號。他表示這項功能沒有讀取使用者的對話，測試目前已經關閉。另據 Solidot 轉述的分析，命令列工具 Claude Code CLI 與 Android 版也列入拆解範圍；加密檔的金鑰不存在本機，要由 Anthropic 從遠端啟用後才會送出加密報告。",
+   "update": "Anthropic 工程師證實 Claude 桌面版曾測試檢查使用者裝置，稱為抓帳號農場、現已關閉",
+   "refocus": true,
+   "old_title": "開發者拆解 Windows 版 Claude 裝置檢查，稱會查 153 項系統資訊",
+   "dive_html": "原本缺的官方說法現在有了：Anthropic 承認做過測試，用途也和防濫用的推測相符。不過回應來自工程師的社群貼文，沒有交代影響多少帳號、收走的資料留多久，也沒說明事前有沒有告知使用者。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
-   "hn": 34,
+   "hn": 1718,
    "ptt": 0,
    "v2ex": 0
   }

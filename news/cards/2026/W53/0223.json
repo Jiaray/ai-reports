@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0223",
+ "title": "BenchSage：用一句話需求，自動做出可執行的 AI 代理測驗",
+ "line": "測 14 款模型發現，代理常在現有測試通過後就停手，留下邊界錯誤",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "BenchSage",
+   "代理評測",
+   "基準測試"
+  ]
+ },
+ "summary_html": "論文推出自動出題流程 BenchSage，可把一句白話需求變成經過驗證的 AI 代理測驗。它從 15 個領域、1,167 份既有基準論文與程式庫整理出 269 項可重複使用的技能，再由四種角色分工，獨立的代理會先審查計畫，完成後再實際執行驗證。作者用它做出 30 套程式與科學研究測驗，考 14 款模型。對照的其他自動方法出題太簡單，多數模型都超過 81 分，排名也幾乎不可靠；BenchSage 在鑑別度、信度與效度都最高。分析作答過程發現，寫程式的代理常在現有測試通過後就停下來，結果改壞既有功能；做科學分析的代理則會漏掉資料清理，或寫出與自己輸出矛盾的結論。",
+ "dive_html": "對想評估內部代理的團隊，這種做法比套用公開排行榜實際，因為題目能貼近自己的工作。兩個失敗模式也可以直接拿來用：驗收時多加測試沒涵蓋的邊界情況，並要求代理核對結論與輸出。效度有一部分由語言模型評分，仍需要人抽查。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40707/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40707",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "url": "https://huggingface.co/papers/2612.40707",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

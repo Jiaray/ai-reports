@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0198",
+ "title": "《劍俠世界：起源》三個月由 Unity 換到 Cocos，靠 AI 轉資源",
+ "line": "微信小遊戲暢銷作主程式談遷移：讀取由十幾二十秒縮到約十秒",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T18:21:08+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸",
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "西山居",
+   "Cocos"
+  ],
+  "person": [
+   "鍾朝龍"
+  ],
+  "keyword": [
+   "Unity",
+   "引擎遷移",
+   "微信小遊戲",
+   "鴻蒙",
+   "OOM"
+  ]
+ },
+ "summary_html": "Cocos 官方論壇 12 月 28 日刊出專訪，西山居武俠 MMO《劍俠世界：起源》已把引擎由 Unity 換成 Cocos，第二週完成技術驗證版，全程三個月。主程式鍾朝龍說，選 Cocos 是因為開源、AI 容易操作：第一階段先用 AI 把舊引擎的資源轉成 Cocos 格式，一兩週就跑出能啟動的基礎版，確認可行後才進入最佳化。<br>團隊把介面分頁拆開，不用的先不載入，讀取時間由十幾二十秒縮到約十秒。Cocos 也能註冊自訂資源格式，讓既有的地圖、人物與技能設定直接沿用。過程中遇到鴻蒙系統上文字顯示異常，原因是微信的文字介面回報記憶體不足（OOM），但實際用量並沒有到上限，最後由 Cocos 團隊駐場，並聯絡微信與鴻蒙共同解決。原文沒有寫 Cocos 的版本。",
+ "dive_html": "值得照做的是順序：先用 AI 批次轉資源，換到一個能跑的版本，再決定要不要投入最佳化，兩週內就能停損。要打折看的是，這是官方專訪、標題還帶「Powered BY」宣傳，團隊又有引擎方駐場，一般團隊很難複製三個月的進度。它也沒有給遷移前後的幀率與記憶體數字。鴻蒙文字的 OOM 問題則是實用線索，在微信小遊戲遇到缺字時可先往這裡查。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "西山居《剑侠世界：起源》Unity迁移COCOS实战「Powered BY」",
+   "url": "https://forum.cocos.org/t/topic/178534",
+   "time": "2026-12-28T18:21:08+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "181 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0189",
+ "title": "研究人員誘導亞馬遜 AI 健康助理，讓它列出自己的程式漏洞",
+ "line": "助理能查病歷、管處方，亞馬遜承認不該透露，但否認資料外洩",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T16:00:32+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "IL"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "網路平台",
+   "醫療照護"
+  ],
+  "org": [
+   "Amazon",
+   "Rein Security",
+   "One Medical"
+  ],
+  "keyword": [
+   "AI 健康助理",
+   "提示詞攻擊"
+  ]
+ },
+ "summary_html": "《金融時報》12 月 28 日報導，以色列資安新創 Rein Security 繞過亞馬遜 AI 健康助理的防護，讓它洩漏內部專有資訊，並依指示列出自身程式碼可能被利用的缺陷。這款助理串接 One Medical 與 Amazon Pharmacy，可替使用者查詢病歷、管理處方和提供醫療建議。亞馬遜不完全同意研究團隊的解讀，但承認助理不應該透露這類資訊。公司說，助理的回答只是它對自身程式的理解，不足以證明資料外洩，變化也只發生在研究人員的測試帳號，不代表一般使用情況。",
+ "dive_html": "<strong>各方看法</strong>：助理確實說出了不該說的內容，亞馬遜也承認這點。Rein Security 認為這暴露程式的潛在缺陷；亞馬遜則說那是模型自己的理解，影響只限測試帳號，不構成外洩。<br><strong>我的看法</strong>：我比較在意助理為什麼讀得到自己的內部資訊。就算它列的缺陷有一半是編的，能被說服開口，就代表防線只靠模型自律。能查病歷的助理，權限應該由後端控管，不該交給對話決定。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2022/01/29143821/shutterstock_1569353527.jpg",
+  "source_url": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
+  "name": "科技新報"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "亞馬遜 AI 健康助理；CVE 與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "亞馬遜 AI 健康助理遭誘導，自曝程式碼潛在漏洞",
+   "url": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
+   "time": "2026-12-28T16:00:32+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

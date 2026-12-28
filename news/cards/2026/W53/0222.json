@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0222",
+ "title": "Motion World Models：讓機器人先預測畫面、動作與深度再出手",
+ "line": "只靠一般彩色影像輸入，任務成功率高於只預測畫面的世界模型",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "世界模型",
+   "機器人控制",
+   "影片擴散模型"
+  ]
+ },
+ "summary_html": "論文提出 Motion World Models（MWM），用語言指令控制機器人。它把現成的圖文生成影片模型改造成「Motion Dreamer」，看到目前的彩色畫面與指令後，同時預測未來的畫面、每個像素的移動與相對深度，再把多個鏡頭與三種資訊拼進同一格影片。接著由另一個 Transformer 模組讀取內部特徵，一次運算就輸出一段機器人動作。作者表示，加入動作與深度預測也讓生成的畫面品質更好，在多項機器人基準上的成功率高於只預測彩色畫面的世界模型，而且只需要有限的資料與小規模微調。<a href=\"https://lostxine.github.io/MWMs/\" target=\"_blank\" rel=\"noopener\">程式碼與模型</a>已公開。",
+ "dive_html": "新意是把三種預測拼成一格影片，不必改動原本的生成模型就能多學幾何與運動。部署時只要一般攝影機、不必加裝深度感測器，成本較低。摘要沒有給具體成功率，提升多少要看全文。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41448/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41448",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Motion World Models for Robot Control",
+   "url": "https://huggingface.co/papers/2612.41448",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

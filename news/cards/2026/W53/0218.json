@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0218",
+ "title": "開發者公開自家「小型軟體工廠」：AI 代理只能送 PR、不能部署",
+ "line": "用家用伺服器跑 k3s、Forgejo 與 ArgoCD，人只負責下指令和合併程式碼",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T10:42:00+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Jacob O'Bryant"
+  ],
+  "keyword": [
+   "k3s",
+   "Forgejo",
+   "ArgoCD",
+   "Incus",
+   "AI 編碼代理"
+  ]
+ },
+ "summary_html": "部落格作者 O&#x27;Bryant 分享用 AI 代理寫網頁 App 的個人流程。家中一台實體伺服器跑單節點的 k3s，裡面架 Forgejo 存放所有 App 的程式庫，另有一個程式庫管理叢集設定；代理則在 Incus 容器裡工作。關鍵在權限：代理用第二個 Forgejo 帳號登入，只能讀取和複製程式庫、送出 PR，不能合併，也就不能部署。合併到主分支後，由 CI 與 ArgoCD 自動上線，所以開一個新 App 只需要下指令和合併幾個 PR。整套服務放在 Tailscale 私有網路，資料備份到 DigitalOcean 的物件儲存；作者多半用 Android 平板操作代理。作者坦言 Kubernetes 對個人專案太大，但設定檔反正不是自己寫。",
+ "dive_html": "最值得借用的是帳號切分：把「能寫程式」和「能上線」分成兩組權限，不必靠提示詞約束代理，小團隊用現成的 Git 平台就能做到。弱點是把關全押在人看 PR，代理產量一高就容易變成橡皮圖章；作者也還沒有監控工具。",
+ "image": {
+  "url": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+  "source_url": "https://obryant.dev/p/little-software-factory/",
+  "name": "obryant.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
+   "time": "2026-12-28T10:42:00+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "104 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51080911",
+   "family": "obryant.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 104,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

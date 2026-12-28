@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0197",
+ "title": "中國護照簽發憑證被查出弱金鑰，58 張可輕易還原私鑰",
+ "line": "研究者在國際民航組織公開清單中，找到兩種 RSA 金鑰產生缺陷",
+ "born_at": "2026-12-28T20:48:02+08:00",
+ "first_reported_at": "2026-12-28T19:08:43+08:00",
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "國際民航組織"
+  ],
+  "person": [
+   "Hanno Böck"
+  ],
+  "keyword": [
+   "RSA",
+   "電子護照",
+   "費馬分解",
+   "弱金鑰"
+  ]
+ },
+ "summary_html": "資安研究者 Hanno Böck 12 月 28 日在部落格指出，中國護照簽發機關使用的部分 RSA 金鑰有兩種缺陷，都能輕易還原私鑰。電子護照晶片裡的資料靠這類憑證簽章，國際民航組織（ICAO）會公開各國憑證清單。Böck 發現，20 張憑證的兩個質因數過於接近，用費馬分解法就能算出；另外 38 張和別的金鑰共用質因數，比對最大公因數即可破解。他不清楚是哪個軟體或產品產生這些金鑰。他 2022 年曾在多款印表機發現類似的第一種缺陷，源頭是 Rambus 的 Safezone 函式庫；共用質因數則常見於舊版 Linux 核心開機初期亂數不足。",
+ "dive_html": "拿到簽發私鑰，理論上能替偽造的護照晶片簽出看似合法的資料，影響的是所有靠晶片驗證護照的國家，不只中國。這批憑證是否仍在使用，是判斷風險高低的關鍵。對開發者的提醒是：金鑰產生後用現成工具檢查弱點，成本很低。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "中國護照簽發用的 RSA 憑證，20 張質因數太接近、38 張共用質因數；CVE 與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "time": "2026-12-28T19:08:43+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "19 points",
+   "family": "blog.hboeck.de",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

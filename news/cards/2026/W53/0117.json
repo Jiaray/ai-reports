@@ -5,8 +5,8 @@
  "line": "韓國議員稱逾 1,600 組員工電話外流，個資保護委員會已調查",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T10:10:23+08:00",
- "updated_at": "2026-12-28T14:47:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-28T20:48:02+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -101,13 +101,35 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "三星半導體部門 1,625 筆個資外洩，駭客從合作夥伴下手",
+   "url": "https://infosecu.technews.tw/2026/12/28/samsungs-chip-division-suffers-data-breach-after-external-partner-hack/",
+   "time": "2026-12-28T16:05:25+08:00",
+   "added_at": "2026-12-28T20:48:02+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-28T20:48:02+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "韓國個資主管機關提交國會的文件補上了時間軸：駭客先入侵合作廠商的原始碼儲存庫，偷到連接三星系統的憑證，12 月 6 日至 8 日從雲端儲存空間下載檔案，共流出 1,625 筆個資。三星 9 日偵測到入侵，撤換遭竊憑證並刪除 15 張舊憑證，10 日封鎖外部登入，11 日通報；個人資訊保護委員會 23 日展開調查並到場檢查。目前沒有晶片技術或營運機密檔案遭竊的通報。",
+   "update": "三星晶片部門外洩 1,625 筆個資，駭客從合作廠商的程式碼儲存庫偷走登入憑證",
+   "refocus": false,
+   "dive_html": "原本沒人說清楚的部分有了初步答案：目前沒有技術檔案遭竊的通報，但調查還在進行。破口也更具體，是放在合作廠商程式碼儲存庫裡的憑證，開發團隊應掃描儲存庫有沒有留下金鑰。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 14,
