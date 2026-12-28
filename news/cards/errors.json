@@ -3840,11 +3840,13 @@
     "2026-W52-1217"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.43；同事件串：AI 晶片出口管制；相同的機構人物：Megaspeed、Nvidia、尚穆根、新加坡總檢察署、黃樂）",
    "proposed": {},
    "found_at": "2026-12-28T14:53:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-28T14:55:45+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是預告將起訴，新卡是正式起訴與開庭日期，屬於新發展，兩張卡同一事件串"
   },
   {
    "id": "E237",
@@ -3854,11 +3856,13 @@
     "2026-W52-0956"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.49；一句話也相近（0.73））",
    "proposed": {},
    "found_at": "2026-12-28T14:53:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-28T14:55:45+08:00",
+   "resolved_by": "model",
+   "resolution": "同一份強風特報自 23 日起持續更新，原卡已補充過 27 日版本，28 日版本應併入原卡"
   },
   {
    "id": "E238",
@@ -3867,13 +3871,15 @@
     "2026-W52-1132"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.00）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-28T14:53:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-28T14:55:45+08:00",
+   "resolved_by": "model",
+   "resolution": "阿根廷洪水來自同一條巴拉圭河與同一波聖嬰豪雨，是南美洪災的後續"
   },
   {
    "id": "E239",
@@ -3882,13 +3888,15 @@
     "2026-W52-1388"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.10）",
    "proposed": {
     "log_index": 2
    },
    "found_at": "2026-12-28T14:53:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-28T14:55:45+08:00",
+   "resolved_by": "model",
+   "resolution": "檢察官團體以馬德案的羈押過程呼籲修法，屬於同一案的後續反應"
   },
   {
    "id": "E240",
@@ -3897,13 +3905,15 @@
     "2026-W53-0061"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.14）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-28T14:53:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-28T14:55:45+08:00",
+   "resolved_by": "model",
+   "resolution": "台南行程是盧秀燕聽台灣之旅的其中一站，藍白合作說法也延續原卡"
   }
  ]
 }
