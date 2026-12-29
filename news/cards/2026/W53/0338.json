@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0338",
+ "title": "孟加拉半數銀行因網攻暫停線上服務，五家遭盜轉 5.4 億塔卡",
+ "line": "約 400 筆異常扣款沒觸發通知，已追回約 2 億塔卡",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T06:20:13+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "BD"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "孟加拉央行",
+   "孟加拉農業銀行",
+   "NRB Bank",
+   "Nagad"
+  ],
+  "keyword": [
+   "網路銀行",
+   "行動支付"
+  ]
+ },
+ "summary_html": "孟加拉金融業 12 月接連遭網路攻擊，約半數銀行一度暫停網銀、行動銀行與數位交易。4 家銀行與行動支付業者 Nagad 合計遭盜轉約 5.4 億塔卡，約 433 萬美元，其中約 2 億塔卡已追回；孟加拉農業銀行損失 2.7 億最多，NRB Bank 為 2.1 億。NRB Bank 相關人士透露，攻擊者疑似取得銀行系統的遠端存取權，執行近 400 筆未授權扣款，而且沒有觸發簡訊與電子郵件通知。央行說整體交易系統仍正常、客戶存款有保障，並澄清列入調查的 14 家機構不代表都遭入侵。銀行須完成漏洞評估與滲透測試才能全面恢復，到 12 月 27 日已有超過半數恢復。",
+ "dive_html": "近 400 筆扣款都沒發出通知，說明攻擊者可能從後台直接下指令，繞過了面向客戶的流程。做儲值或金流的團隊可以對照一點：告警若只掛在前台交易流程，後台異動就會無聲無息，應改從帳本變動觸發。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/meng_jia_la_jin_rong_ye_jie_lian_zao_wang_gong_jin_ban_yin_xing_yi_du_zan_ting_xian_shang_fu_wu_chuan_chu_5jia_jin_rong_ji_gou_zao_dao_zhuan_yue_5.4yi_ta_qia_.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181722",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "高危；4 家銀行與 Nagad 遭盜轉，約半數銀行一度停用數位服務"
+  },
+  {
+   "name": "處置",
+   "html": "央行要求遵循 8 項資安要求，完成漏洞評估與滲透測試後才能全面恢復"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "孟加拉銀行遭襲半數停擺",
+   "url": "https://www.ithome.com.tw/news/181722",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

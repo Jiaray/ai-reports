@@ -5,8 +5,8 @@
  "line": "需要校內帳號登入的系統全部無法使用，冬季課程延後",
  "born_at": "2026-12-28T20:48:02+08:00",
  "first_reported_at": "2026-12-28T11:45:35+08:00",
- "updated_at": "2026-12-28T20:48:02+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -42,7 +42,11 @@
  },
  "summary_html": "美國亞利桑那大學表示，12 月 24 日發生資安事件，到 27 日晚間系統仍未恢復。校園 Wi-Fi，以及所有要用 NetID 帳號登入的服務都無法使用，包括 Outlook 郵件、Teams、SharePoint、Zoom、Box 和教學平台 Brightspace。冬季課程將短暫延後，學生與教師 28 日會收到進一步通知。校方已啟動重大事件應變小組，評估對線上教學、宿舍、醫療服務、研究、餐飲與財務的影響，並與外部廠商及資安專家日夜搶修，但無法給出恢復時間。調查仍在初期，校方沒有說明攻擊類型，也沒有說資料是否外洩。",
  "dive_html": "單一登入一斷，連通知師生的郵件都不能用，這次校方只能靠公開網頁更新。用同一套帳號管所有服務的組織，應先準備不依賴該帳號的聯絡管道。",
- "image": null,
+ "image": {
+  "url": "https://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg",
+  "source_url": "https://therecord.media/arizona-cyberattack-university-ai",
+  "name": "The Record"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -66,13 +70,34 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Record",
+   "title": "University of Arizona delays classes after cyberattack",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "time": "2026-12-29T03:15:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T08:49:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "The Record 報導，亞利桑那大學沒有回應攻擊性質的詢問；該校有逾 5.4 萬名學生，教授在社群上說，12 月 24 日起就無法使用校內信箱，改請大家寄到私人信箱。同一週杜克大學與卡內基美隆大學也通報網攻，卡內基美隆資訊長 Stan Waddell 說，AI 輔助攻擊移動極快、擴散迅速，因此決定暫時限制遠端存取。",
+   "update": "亞利桑那大學遭網攻後信箱停用多日，波及逾 5.4 萬名學生，冬季課程延後",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 123,
    "ptt": 0,

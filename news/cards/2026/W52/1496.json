@@ -5,8 +5,8 @@
  "line": "1.1 萬人的帳戶資料、9,000 人的個人編號也可能外流",
  "born_at": "2026-12-25T14:48:52+08:00",
  "first_reported_at": "2026-12-25T13:49:34+08:00",
- "updated_at": "2026-12-25T14:48:52+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -45,7 +45,11 @@
  },
  "summary_html": "IT 之家引述《朝日新聞》報導，日本數位大臣古川俊治 12 月 25 日在內閣會議後表示，行政服務入口 Mynaportal 與相關系統遭非法存取，約 30 萬人的姓名、住址等個資可能外洩，其中 1.1 萬人的金融帳戶資料與 9,000 人的個人編號（My Number）也有外流風險。數位廳將逐一確認並通知，目前沒有發現二次損害。數位廳 22 日發現後，已切斷系統與外部的通訊並暫停服務，民眾暫時無法線上辦理住址變更或申請護照，目標是 1 月儘早恢復。",
  "dive_html": "日本正把行政服務集中到單一入口，這次等於示範了集中的代價：一處被入侵，遷戶籍與辦護照一起停擺。帳戶資料與個人編號同時外流的人，被冒名的風險最高。攻擊手法與入侵了多久都沒有公布。",
- "image": null,
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "name": "BleepingComputer"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -128,13 +132,34 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 2
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "time": "2026-12-29T06:51:08+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T08:49:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "BleepingComputer 引述日本數位廳公告，事件是 12 月 19 日因多項系統錯誤展開調查時發現的，早於先前報導的 22 日。遭入侵的是電子申請系統與公司設立一站式服務，資料主要來自向地方政府與公司設立服務提出的申請，包含沒填完的表單；另有人數未定的電子郵件與電話外流。停用的服務擴及護照線上申請、年金、駕照、公司登記與稅務申請，健保與醫療費用查詢仍可使用。數位廳提醒提防假冒身分的釣魚訊息，人數可能隨調查變動。",
+   "update": "日本數位廳入侵事件波及護照、年金、駕照線上申請，約 30 萬人個資恐外洩",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 6,
-  "regions": 4,
-  "media_weight": 11,
+  "outlets": 7,
+  "regions": 5,
+  "media_weight": 12,
   "community": {
    "hn": 0,
    "ptt": 0,

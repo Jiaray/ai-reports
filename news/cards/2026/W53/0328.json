@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0328",
+ "title": "分析：AI 讓演算法紀錄每天刷新，過去要兩個半月才一次",
+ "line": "作者估 10 月以來發現速度快約 95 倍，但多數不實用",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "keyword": [
+   "演算法複雜度",
+   "Lean",
+   "Big O Speedrun"
+  ]
+ },
+ "summary_html": "部落客 djbinder 在 LessWrong 發表分析，以 MIT 演算法百科 2023 年底收錄的 237 個問題為範圍，用 Claude 整理 2015 年以來改進最壞情況執行時間的結果。他統計，2015 到 2025 年大約每兩個半月才有一項新紀錄，今年 10 月以來則每天超過一項，速度快了約 95 倍，其中有些問題數十年沒有進展；2015 年以來共有 46 個問題找到更快的演算法。計入的條件是有公開證明或 Lean 程式碼、通過 Claude 與 GPT-6.3 Astra 檢查，而且沒有可信的爭議。作者說明，最新的 AI 成果都還沒有正式發表或經過同行審查。TLDR AI 的摘要指出，這些新演算法幾乎都不實用。",
+ "dive_html": "「理論上更快」和「程式跑得更快」是兩回事：這類改進常要輸入大到不切實際才划算，工程師不必急著換函式庫。值得留意的是驗證方式，蒐集與檢查都靠 AI，等於用同一類工具替自己背書；95 倍的數字要等人工抽查才站得穩。",
+ "image": {
+  "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/GfghcWRpJjxdaPGkK/cd7p5hwfuvwnahywxqjo",
+  "source_url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+  "name": "lesswrong.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "AI Systems Are Speeding Up Algorithm Discovery",
+   "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "lesswrong.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

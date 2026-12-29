@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0331",
+ "title": "螞蟻集團開源 Ling-3.3-flash，支援百萬 token 長文",
+ "line": "5,600 億參數每次只啟用 250 億，自稱用字少 27%",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "螞蟻集團"
+  ],
+  "keyword": [
+   "Ling-3.3-flash",
+   "開放權重",
+   "混合專家"
+  ]
+ },
+ "summary_html": "螞蟻集團 12 月 26 日開源多模態語言模型 Ling-3.3-flash，原生支援 100 萬 token 上下文，主打 AI 代理。模型總參數約 5,600 億，每個 token 啟用 250 億，規模與前兩代相同。官方數據顯示，它在 Artificial Analysis 智慧指數由上一代的 30 分升到 41 分，平均每項任務輸出由 26.7 萬 token 降到 19.5 萬，少了 27%；幻覺率由 34.7% 降到 20.8%；Terminal-Bench 4.1 完成率由 35.4% 升到 61.1%。輸入 12.8 萬到 25.6 萬 token 的程式生成測試中，同硬體的尖峰吞吐量是上一代的 2.75 倍。團隊把原本的注意力層換成壓縮稀疏注意力，並改寫推論引擎。",
+ "dive_html": "「Flash」指的是啟用參數少，不是好部署：5,600 億參數仍要多張高階卡才放得下，個人與小團隊多半只能走 API。最有感的是輸出變短，代理任務的費用和等待時間主要由輸出決定。數字都是官方自報、對照上一代，選用前應拿自己的長文任務和同級模型比。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Ant Group's Ling-3.3-flash",
+   "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "developer.ant-ling.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

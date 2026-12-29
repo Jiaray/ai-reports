@@ -5,8 +5,8 @@
  "line": "公司主動停用教學系統，稱受影響的客戶應是少數",
  "born_at": "2026-12-27T08:50:03+08:00",
  "first_reported_at": "2026-12-27T00:09:16+08:00",
- "updated_at": "2026-12-27T08:50:03+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -44,7 +44,11 @@
  },
  "summary_html": "學習管理系統業者 Blackboard 在狀態頁公告，美東時間 12 月 26 日凌晨 4 時 47 分起，因調查資安事件，把 Blackboard LMS 主動下線，影響美洲、歐洲與中東、非洲及亞太各區的雲端服務與行動服務。當天下午 4 時 24 分的更新說，調查仍在進行，受影響的客戶應是個別的一小群，為求謹慎，系統維持停用，預計至少還要 24 小時才能恢復。若確認有客戶資料受影響，公司會直接聯絡。公告沒有說明攻擊手法、入侵時間，也沒有說是否已有資料外流。",
  "dive_html": "事發在耶誕假期，多數學校不在上課，實際衝擊比學期中小，但期末成績與寒假課程可能延誤。只有少數客戶受影響卻選擇全球停機，顯示公司還不確定攻擊者能碰到哪裡。用雲端教學系統的學校，可趁機確認成績與教材有沒有自己的備份。",
- "image": null,
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/04-blackboard-1440x630.png",
+  "source_url": "https://www.ithome.com.tw/news/181733",
+  "name": "iThome"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -68,13 +72,47 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Blackboard單一登入失守停機40小時",
+   "url": "https://www.ithome.com.tw/news/181733",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "time": "2026-12-29T05:37:41+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T08:49:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Blackboard 12 月 28 日證實，入侵源自單一登入（SSO）設定問題，少數機構的資料遭存取，已個別通知；公司沒有公布機構數量與資料類型。全球停機約 40 小時，波及美國政府雲，美東時間 12 月 27 日下午 6 時 30 分起逐步恢復，預計再花 24 到 36 小時。公司已更換確認外洩的憑證，並提前部署原訂 12 月 31 日推出的 SAML 簽章更新，部分客戶須修改驗證設定才能連線。它建議啟用多因素驗證，讓身分提供者同時簽署 SAML 回應與聲明，並提防釣魚。目前沒有勒索組織出面承認。",
+   "update": "Blackboard 證實因單一登入設定問題遭入侵，少數學校資料外流，全球停機約 40 小時",
+   "refocus": false,
+   "dive_html": "原本不知道攻擊者碰到哪裡，現在確認有機構資料遭存取，破口是單一登入設定。學校除了備份成績，還要照公告調整 SAML 簽章，否則可能連不上。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 107,
    "ptt": 0,

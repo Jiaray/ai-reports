@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0342",
+ "title": "惡意程式拆進三個 npm 套件，合起來才變成遠控木馬",
+ "line": "64 MB 安裝程式藏在 SVG 標誌檔，套件已全部下架",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T06:20:13+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SafeDep",
+   "npm"
+  ],
+  "keyword": [
+   "CryRaster",
+   "CryBound",
+   "供應鏈攻擊"
+  ]
+ },
+ "summary_html": "資安公司 SafeDep 揭露代號 CryRaster 的攻擊活動：攻擊者把惡意程式拆成三個 npm 套件，單獨檢視任何一個都不會觸發攻擊，組合後才會在 Windows 上安裝遠端存取木馬。The Hacker News 的標題指出，其中一個套件用 SVG 標誌檔藏了 64 MB 的 Windows 安裝程式，木馬名為 CryBound。三個套件都已從 npm 下架。ICSDA 的整理只取得原報導摘要，沒有列出套件名稱、分工方式與觸發條件，也沒有下載次數或受害案例。",
+ "dive_html": "逐一掃描套件的工具會漏掉這種拆分手法，因為惡意行為要組合後才出現。便宜的補強是看體積：標誌圖檔大到數十 MB 本身就不正常，可以在 CI 對新增相依套件設大小門檻，並預設關閉安裝腳本。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg",
+  "source_url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "中危；裝過這三個 npm 套件的 Windows 開發機與建置主機；套件名稱與受害規模：原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "對照 SafeDep 公布的套件名稱檢查鎖定檔與建置紀錄；確認裝過就隔離主機並重設憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "三包拼裝 npm 套件藏 RAT",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

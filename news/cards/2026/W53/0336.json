@@ -1,0 +1,103 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0336",
+ "title": "Ansible 官方套件庫遭零時差漏洞入侵，網站離線調查中",
+ "line": "攻擊發生在 12 月 7 日，之後下載過套件的組織應檢查完整性",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T01:00:54+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "Ansible Galaxy 入侵事件"
+  ]
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Red Hat",
+   "Lava"
+  ],
+  "keyword": [
+   "Ansible Galaxy",
+   "供應鏈攻擊",
+   "零時差漏洞"
+  ]
+ },
+ "summary_html": "資安公司 Lava 12 月 26 日發現，攻擊者利用零時差漏洞入侵自動化工具 Ansible 的官方套件庫 Ansible Galaxy，取得正式環境的存取權，並在當天通報 Red Hat，網站隨即離線。Ansible 社群團隊 28 日公開證實發生資安事件，調查期間網站會繼續停用。Lava 說，攻擊發生在 12 月 7 日，之後直接或透過鏡像、快取下載過套件的組織，都應該驗證完整性；它認為攻擊速度很快，可能用了 AI 工具。Ansible 用來大量設定伺服器、網路設備與雲端環境，Galaxy 收錄數千個套件、下載數億次。Lava 正與 Red Hat 協調揭露，暫不公布漏洞細節，也提醒鎖定版本的組織同樣要檢查。",
+ "dive_html": "自動化工具通常握有最高權限，一個被動過手腳的套件，可能在一次執行中碰到所有伺服器。目前證實的是套件庫被入侵，還沒有公布哪些套件遭竄改。可先從部署紀錄找出 12 月 7 日以後拉取過套件的工作，暫停自動更新，再輪替那些流程用到的金鑰。<br><strong>我的看法</strong>：我會先當成最壞情況處理。攻擊發生在 12 月 7 日，到被發現隔了將近三週，這段時間足夠做很多事；連鎖定版本的組織同樣要檢查，代表版本號已經不能當成信任依據。對方暫不公布漏洞細節可以理解，但使用者最需要的是受影響套件清單，拖得越久，大家越可能乾脆全部重建。",
+ "image": {
+  "url": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
+  "source_url": "https://lava.security/blog/ansible-galaxy-compromise",
+  "name": "lava.security"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "12 月 7 日以後從 Ansible Galaxy 下載過套件的組織，含使用鏡像或快取者；漏洞編號與嚴重度：原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "驗證 12 月 7 日以後下載的套件完整性，鎖定版本者也要檢查；Galaxy 目前離線，修補細節原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "time": "2026-12-29T01:00:54+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "422 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51090466",
+   "family": "lava.security",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+   "url": "https://www.techmeme.com/261228/p21#a261228p21",
+   "time": "2026-12-29T04:35:23+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 422,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

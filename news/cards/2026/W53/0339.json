@@ -1,0 +1,92 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0339",
+ "title": "AI 找到的漏洞更快遭利用，今年至少 12 起、最快隔天開打",
+ "line": "微軟 IIS 與 ASP.NET 修補後一天就遭攻擊",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T06:20:13+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "研究發表",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "CSO Online",
+   "美國網路安全暨基礎設施安全局",
+   "Google"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "FortiWeb",
+   "CVE-2026-1731",
+   "CVE-2026-26980",
+   "CVE-2026-34197",
+   "CVE-2026-133968"
+  ]
+ },
+ "summary_html": "CSO Online 整理，2026 年至少有 12 個靠 AI 協助找到的嚴重漏洞，揭露後幾天內就遭實際利用，涵蓋 FortiWeb、IIS 與 ASP.NET、WordPress、BeyondTrust、Ghost CMS 與 ActiveMQ 等。FortiWeb 在修補後 6 天、IIS 與 ASP.NET 在修補後 1 天就遭利用，後者還出現自我傳播的蠕蟲；BeyondTrust 一週內被 Google 觀察到六個威脅叢集利用。MONAI Label 的漏洞則是攻擊者自己用 AI 代理找出來的，一台大學伺服器因此遭取得 root 權限。文章也說明證據強弱不一：Linux 核心的 Copy Fail 主要是概念驗證測試，Brotli 與 Rejetto 的實際危害證據有限。",
+ "dive_html": "重點是時間差縮到以天計算，每月排程更新一次的做法已經跟不上。實務上可以分兩軌：對外服務與管理介面收到公告就處理，內部系統維持例行週期。這份清單混合了嚴重程度不同的案例，不宜把 12 起都當成大規模災情，先查自家有沒有對外的那幾項。",
+ "image": {
+  "url": "https://www.csoonline.com/wp-content/uploads/2026/05/4168361-0-93538100-1778155802-shutterstock_2545849245.jpg?quality=50&strip=all&w=1024",
+  "source_url": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+  "name": "CSO Online"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "高危；FortiWeb、IIS 與 ASP.NET、BeyondTrust（CVE-2026-1731）、Ghost CMS（CVE-2026-26980）、ActiveMQ Classic（CVE-2026-34197）、WordPress（CVE-2026-63030、CVE-2026-60137）、MONAI Label（CVE-2026-133968）等；利用狀態：多數已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "Ghost 升級到 6.19.1，其他依各廠商公告更新；管理介面不要直接對外，檢查陌生管理員帳號與網頁後門並輪替憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI挖洞快過修補，12起漏洞遭實戰利用",
+   "url": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

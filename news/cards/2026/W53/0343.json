@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0343",
+ "title": "Exchange Online 1 月底起預設關閉 SMTP 基本驗證",
+ "line": "老舊程式與設備寄信恐被擋，可先豁免 50 個信箱",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-28T22:39:18+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft"
+  ],
+  "keyword": [
+   "Exchange Online",
+   "SMTP AUTH",
+   "OAuth",
+   "Microsoft 365"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "微軟提醒，2027 年 1 月底起會替現有 Exchange Online 租用戶預設關閉 SMTP 基本驗證，需要的客戶可以在 3 月中以前重新啟用；新租用戶預設不提供，只支援 OAuth。微軟新增自助選項，最多可讓 50 個信箱繼續使用到 2027 年 3 月 31 日，最終移除日期會在明年下半年公布。微軟強調這是計畫中的變更，郵件因此被擋不能申請緊急處理。基本驗證會直接送出帳號密碼，容易遭攔截或猜測；微軟研究指出，逾 99% 的密碼噴灑攻擊利用它，停用的客戶遭入侵件數少了 67%。",
+ "dive_html": "最容易出事的不是員工信箱，而是沒人記得的東西：CI 通知、監控告警、報表排程、會寄信的印表機。它們被擋時，剛好就是該發告警的管道失聲。趁 1 月底前從登入紀錄找出仍用基本驗證的帳號，逐一改成 OAuth 或專用寄信服務。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "用帳號密碼透過 SMTP 寄信的程式、掃描機與監控系統（Exchange Online／Microsoft 365）"
+  },
+  {
+   "name": "處置",
+   "html": "改用 OAuth；來不及的可自助豁免最多 50 個信箱到 2027 年 3 月 31 日"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "time": "2026-12-28T22:39:18+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

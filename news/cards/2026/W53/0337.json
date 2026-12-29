@@ -1,0 +1,98 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0337",
+ "title": "聯發科 Wi-Fi 驅動十年老漏洞，靠近就能接管路由器",
+ "line": "不需要密碼，修補已交給廠商，但未必送到每台機器",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T02:10:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "全球",
+   "歐洲",
+   "台灣"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "TW",
+   "DE"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "聯發科",
+   "TP-Link",
+   "華碩"
+  ],
+  "person": [
+   "Daniil Gordeev"
+  ],
+  "keyword": [
+   "CVE-2026-79062",
+   "Wi-Fi",
+   "路由器"
+  ]
+ },
+ "summary_html": "資安研究者 Daniil Gordeev 在漢堡的混沌通訊大會（40C3）展示聯發科 Wi-Fi 驅動程式一個超過 10 年的漏洞。攻擊者只要在無線訊號範圍內，不需要 Wi-Fi 密碼，也不必有人配合，就能以核心權限執行程式、接管路由器。他在 TP-Link Archer C20 與華碩 RT-AX53U 上都示範成功，兩者用的是不同世代的晶片。問題出在處理分段的 Wi-Fi 封包，編號 CVE-2026-79062，12 月中旬公開。聯發科公告列出 10 款晶片，是否受影響還要看驅動版本。修補約兩個月前已提供給設備商，TP-Link 12 月中旬發布多款更新；舊機型會不會有更新仍不確定。",
+ "dive_html": "風險取決於距離與更新：攻擊者得在附近，但辦公室、店面與集合住宅都符合。最麻煩的是修補鏈太長，晶片商修好不等於機器修好。先查辦公室與在家工作者的路由器型號有沒有新韌體；廠商已停止支援的，換機比等待實際，並把訪客與內部網路分開。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/2/0-ce8cdb5da2ff9845/article-1280x720.f48730b2.jpg",
+  "source_url": "https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/",
+  "name": "ComputerBase"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用聯發科 MT7613、MT7615、MT7629、MT7915、MT7916、MT7981、MT7986、MT7990、MT7992、MT7996 且驅動版本受影響的路由器；CVE-2026-79062；嚴重度：原文未提供；利用狀態：未說明（研究者已公開示範）"
+  },
+  {
+   "name": "處置",
+   "html": "安裝路由器廠商的韌體更新；沒有更新就無法修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "MediaTek-WLAN-Treiber: Zehn Jahre alte Lücke ermöglicht Router-Übernahme",
+   "url": "https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/",
+   "time": "2026-12-29T02:10:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

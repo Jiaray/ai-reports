@@ -1,0 +1,112 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0335",
+ "title": "星鏈天線可被遠端完全接管，SpaceX 今年 3 月已修補",
+ "line": "研究者不必拆機，從本地網路就能取得控制權",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-28T21:07:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "AT",
+   "DE",
+   "US"
+  ],
+  "event": [
+   "漏洞揭露",
+   "研究發表"
+  ],
+  "sector": [
+   "電信"
+  ],
+  "org": [
+   "SpaceX",
+   "維也納工業大學",
+   "Chaos Computer Club"
+  ],
+  "person": [
+   "Georg Felber",
+   "Johannes Berndorfer"
+  ],
+  "keyword": [
+   "Starlink",
+   "40C3",
+   "遠端程式碼執行"
+  ]
+ },
+ "summary_html": "維也納工業大學研究者 Georg Felber 與 Johannes Berndorfer，12 月 27 日在漢堡舉行的混沌通訊大會（40C3）示範完整攻擊鏈，能取得星鏈使用者終端（俗稱 Dishy）的完全控制權。他們先拆機取出韌體，花數月讓韌體核心在模擬器上跑起來，再從更新電源模組的網路服務找到漏洞，最後突破應用程式沙盒。過去的攻擊要動手拆天線，這次只要能連上終端的本地網路，例如乙太網路或處於旁路模式的路由器；光是連上對方的 Wi-Fi 不一定足夠。研究者事先私下通報，SpaceX 今年 3 月已修補。兩人說，烏克蘭與美軍都使用星鏈，因此它是國家級駭客的重要目標。",
+ "dive_html": "一般用戶不必緊張：漏洞已修，前提也是能碰到本地網路。比較有參考價值的是破口位置，不是防護嚴密的開機流程，而是替電源模組送韌體的小服務。做連網硬體或主機周邊的團隊，內部維護用的服務也該納入攻擊面盤點。",
+ "image": {
+  "url": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp",
+  "source_url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+  "name": "events.ccc.de"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "星鏈使用者終端；受影響版本、CVE 與嚴重度：原文未提供；利用狀態：僅揭露"
+  },
+  {
+   "name": "處置",
+   "html": "SpaceX 已於 2026 年 3 月修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "time": "2026-12-28T21:07:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "278 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51086990",
+   "family": "events.ccc.de",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Register",
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "time": "2026-12-29T04:40:38+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 278,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

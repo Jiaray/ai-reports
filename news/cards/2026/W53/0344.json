@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0344",
+ "title": "歐洲駭客大會寄信系統遭劫持，發假警告勸人別到場",
+ "line": "5,144 個信箱收到假信，另有 8 萬多封被攔下",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T01:15:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "Chaos Computer Club"
+  ],
+  "keyword": [
+   "40C3",
+   "Request Tracker"
+  ]
+ },
+ "summary_html": "歐洲大型駭客聚會混沌通訊大會（40C3）開幕前，主辦單位 Chaos Computer Club 的通訊系統遭人劫持，寄出德文與英文的假安全警告，要求與會者不要前往漢堡、已到的人立刻離開，信中還有聲援巴勒斯坦的口號。主辦單位說，警告全屬捏造。攻擊者利用工單系統 Request Tracker 一個沒有設防的入口，在不到 20 分鐘內向 5,144 個信箱寄信，另有 82,849 封被攔下。由於一些以為已刪除的舊信件還留在系統裡，過去聯絡過主辦單位的人也收到了。主辦單位沒有發現資料遭竊，攻擊者身分與動機不明。四天的大會 12 月 27 日開始，預計超過 1.4 萬人參加。",
+ "dive_html": "工單系統握有歷來聯絡人名單，又能用官方名義寄信，破壞力不輸信箱外洩。客服系統同樣如此：該檢查對外入口是否都要驗證、寄信有沒有速率上限，以及「刪除」的舊單據是否真的清掉。",
+ "image": {
+  "url": "https://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg",
+  "source_url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+  "name": "The Record"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "5,144 個曾與主辦單位聯絡的信箱；沒有發現資料遭竊"
+  },
+  {
+   "name": "處置",
+   "html": "主辦單位已封鎖未授權存取；其他措施：原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "time": "2026-12-29T01:15:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

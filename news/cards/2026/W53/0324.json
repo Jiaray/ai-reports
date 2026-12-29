@@ -1,0 +1,129 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0324",
+ "title": "Codex Cloud 可預覽 iPhone App，手機上邊聊邊改",
+ "line": "免裝 Xcode 就能試玩原型，正式安裝仍需要 Mac",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T03:05:20+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Apple"
+  ],
+  "keyword": [
+   "Codex Cloud",
+   "SwiftUI",
+   "Xcode"
+  ]
+ },
+ "summary_html": "OpenAI 宣布 Codex Cloud 新增 iPhone 與 iPad App 即時預覽，ChatGPT Plus、Pro 與 Business 用戶可以直接在手機上用自然語言描述 App、試用並要求修改，不必設定 Xcode。執行環境由 OpenAI 提供，預覽視窗顯示在聊天旁邊。官方示範中，使用者要求「替我的 iOS 遊戲加上後空翻」，Codex 改了 Tricks.swift，在滑雪遊戲裡加了按鈕，當場就能試玩。依說明文件，預覽在瀏覽器中執行，只支援 SwiftUI 的部分功能，私密連結也不會把 App 裝進手機；要建置、簽章與安裝原生 App，仍然需要一台執行 Xcode 的 Mac。",
+ "dive_html": "它省掉的是「看到第一版」的時間，不是上架流程。對企劃或設計人員，用手機做出可互動的原型拿去討論很實用；但只支援部分 SwiftUI，用到相機、藍牙或自訂繪圖的 App，預覽和實機可能有落差。工程師接手時，應把它當規格草稿，而不是可以直接合併的程式。",
+ "image": {
+  "url": "https://a.fsdn.com/sd/topics/iphone_64.png",
+  "source_url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac",
+  "name": "Slashdot"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览：无需电脑，手机上边聊边做 App 并试玩",
+   "url": "https://www.ithome.com/1/048/818.htm",
+   "time": "2026-12-29T07:07:48+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+   "url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac",
+   "time": "2026-12-29T07:00:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "OpenAI又整新活儿，用iPhone手搓App，苹果防线崩塌？",
+   "url": "https://www.36kr.com/p/4132550406366983",
+   "time": "2026-12-29T08:28:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
+   "url": "https://www.36kr.com/p/4132529783875077",
+   "time": "2026-12-29T07:58:54+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+   "url": "https://www.techmeme.com/261228/p20#a261228p20",
+   "time": "2026-12-29T03:05:20+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

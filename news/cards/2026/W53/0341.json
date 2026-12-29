@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0341",
+ "title": "Python 套件 adalflow 九個版本遭植入後門，專偷金鑰",
+ "line": "1.1.5 到 1.1.13 都有問題，移除套件可能清不乾淨",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T06:20:13+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "StepSecurity",
+   "PyPI"
+  ],
+  "keyword": [
+   "adalflow",
+   "供應鏈攻擊",
+   "憑證竊取"
+  ]
+ },
+ "summary_html": "資安公司 StepSecurity 指出，身分不明的攻擊者 2026 年 12 月 24 日在約兩小時內，把九個惡意版本推上 PyPI 的 Python 函式庫 adalflow，版本為 1.1.5 至 1.1.13。這些版本會執行憑證竊取程式，目標包括 AI 服務 API 金鑰、雲端憑證與 SSH 相關資料。The Hacker News 的標題指出，竊取程式在套件解除安裝後仍會存活。ICSDA 的整理只取得原報導摘要，沒有說明攻擊者如何取得發布權限、惡意程式何時觸發、資料送往哪裡，也沒有下載次數與受害規模。",
+ "dive_html": "先查有沒有裝過，再談清除：搜尋開發機、CI 與容器映像的鎖定檔，別漏掉間接相依。因為解除安裝後仍可能殘留，只降版不算處理完。發布時間在耶誕夜，自動更新相依套件的流程風險最高；把新版本延後幾天才採用，就能避開多數這類短命的惡意版本。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg",
+  "source_url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "高危；PyPI 套件 adalflow 1.1.5 至 1.1.13；CVE：原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "需立即處理；裝過這些版本的環境視為已遭入侵，從乾淨映像重建，並輪替 AI 金鑰、雲端憑證與 SSH 金鑰"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AdalFlow 套件遭下毒兩小時九連發",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

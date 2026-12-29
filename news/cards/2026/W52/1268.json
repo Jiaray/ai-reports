@@ -5,8 +5,8 @@
  "line": "微軟先提供三種緩解方式，用 RDMA 的系統只能選強制加密",
  "born_at": "2026-12-24T20:48:12+08:00",
  "first_reported_at": "2026-12-24T14:32:03+08:00",
- "updated_at": "2026-12-24T20:48:12+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -110,15 +110,37 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC",
+   "url": "https://github.com/dinosn/CVE-2026-126983",
+   "time": "2026-12-29T03:57:34+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51093215",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T08:49:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "這個 SMB 漏洞的編號是 CVE-2026-126983，研究者已在 GitHub 公開概念驗證程式。公開資料列出的受影響範圍為 Windows 11 23H2 至 26H2、Windows Server 2022 與 2025，截至 12 月 24 日微軟還沒有列出修補版本；Samba 4.15.0 以後的版本也受影響，已在 4.25.3、4.24.10 與 4.23.14 移除 AES-128-GMAC 支援。利用條件是攻擊者位於用戶端與伺服器之間、雙方啟用 SMB 多通道，而且沒有開啟 SMB 加密。",
+   "update": "Windows SMB 簽章漏洞出現公開攻擊程式，微軟仍無修補，Samba 已推新版",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 4,
   "regions": 4,
   "media_weight": 4,
   "community": {
-   "hn": 0,
+   "hn": 10,
    "ptt": 0,
    "v2ex": 0
   }

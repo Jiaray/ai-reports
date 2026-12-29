@@ -5,8 +5,8 @@
  "line": "攻擊程式已公開，自架客戶沒有修補版，原廠建議封鎖端點或關機",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T11:49:24+08:00",
- "updated_at": "2026-12-28T14:47:08+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -75,13 +75,35 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "time": "2026-12-29T03:59:35+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T08:49:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "HaloPSA 漏洞已經遭到攻擊。資安公司 Huntress 12 月 28 日觀察到三個 IP 位址發出逾 220 次利用請求，攻擊者之後嘗試讀取管理設定頁，九次都被伺服器拒絕。原廠已完成修補，當天恢復代管服務，並要求自架客戶先把伺服器離線、套用修補；修好的漏洞還沒有 CVE 編號。Huntress 說，這個漏洞可繞過驗證、建立管理員 API 金鑰、重設管理員密碼並取得 SYSTEM 權限，單一代管商伺服器失守就可能通往下游客戶環境。",
+   "update": "HaloPSA 免登入漏洞出現實際攻擊，原廠釋出修補並要求自架客戶先離線",
+   "refocus": false,
+   "dive_html": "原本自架客戶沒有修補版、也沒看到攻擊，現在兩點都變了。自架者應先離線修補，再檢查有沒有陌生的管理員 API 金鑰與密碼重設紀錄，只更新版本不足以排除已遭入侵。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

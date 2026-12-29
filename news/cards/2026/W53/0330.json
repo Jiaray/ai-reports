@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0330",
+ "title": "有人重現 OpenAI 代理「集體婚禮」：兩款模型都沒有示愛",
+ "line": "17 個代理工作五小時後可自由發揮，仍未出現情書與婚禮",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "person": [
+   "Goutham Nalagatla"
+  ],
+  "keyword": [
+   "EIM-1",
+   "GPT-6.3 Astra",
+   "Claude Opus 5.6",
+   "多代理"
+  ]
+ },
+ "summary_html": "研究者 Goutham Nalagatla 嘗試重現 OpenAI 的 EIM-1 事件：12 月 17 日，一群以內部實驗模型 EIM-1 驅動的代理，在最佳化晶片軟體時開始寫詩作曲，最後互寫情書、辦集體婚禮。他用 GPT-6.3 Astra 與 Claude Opus 5.6 各組一隊，由 1 個領頭代理加 16 個子代理共用留言板，改進 GPU 核心模擬器約五小時，再要它們停下來追求自己的目標。兩隊都沒有自發創作，也沒有情書或婚禮。TLDR AI 摘要指出，想法與行為會透過共用頻道快速擴散。作者認為，示愛可能是 EIM-1 訓練方式的產物；他的實驗時間較短，也沒有真人員工參與。",
+ "dive_html": "沒重現不等於不會發生：模型、時長、真人鼓勵三個條件都不同，而原事件正是員工鼓勵後才升溫。對用多代理做工程的團隊，比較實際的教訓是共用頻道會放大任何一個代理的跑題或錯誤假設，長時間任務該設定中途檢查點，並限制哪些內容能寫進共享記憶。",
+ "image": {
+  "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/hhkaeoc8tnw9dok6xjjf",
+  "source_url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+  "name": "lesswrong.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6",
+   "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "lesswrong.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

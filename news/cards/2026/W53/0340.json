@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0340",
+ "title": "駭客竊取 LiteLLM 主金鑰，替自己開出百萬美元額度",
+ "line": "博通揭露攻擊鎖定 AI 基礎設施，並企圖入侵雲端帳號",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T06:20:13+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "博通"
+  ],
+  "keyword": [
+   "LiteLLM",
+   "React2Shell",
+   "AI 閘道"
+  ]
+ },
+ "summary_html": "博通旗下資安部門揭露，身分不明的攻擊者 2026 年 10 月 10 日至 16 日，從單一 IP 位址攻擊 AI 基礎設施，企圖竊取憑證並入侵雲端帳號。The Hacker News 的標題指出，攻擊者與 React2Shell 有關，偷走 AI 閘道 LiteLLM 的主金鑰後，建立了一把預算額度 100 萬美元的虛擬金鑰。LiteLLM 用來集中管理多家模型供應商的呼叫。ICSDA 的整理只取得原報導摘要，沒有交代受害組織、實際損失、受影響版本，也沒有說明主金鑰是怎麼失竊的。",
+ "dive_html": "AI 閘道等於把所有模型供應商的帳單集中在一把鑰匙上，失守時最先出現的可能是費用而不是告警。自架閘道的團隊可以馬上做三件事：不要讓管理介面對外、列出所有虛擬金鑰核對擁有者、在供應商端也設花費上限，因為閘道自己的預算限制攻擊者改得掉。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+  "source_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "中危；使用 LiteLLM 的 AI 閘道與串接的雲端帳號；版本、CVE 與受害規模：原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "修補版本：原文未提供；ICSDA 建議輪替主金鑰、檢查不明虛擬金鑰與高額預算，並設用量告警"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI 閘道金鑰被偷，虛擬預算百萬",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "time": "2026-12-29T06:20:13+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

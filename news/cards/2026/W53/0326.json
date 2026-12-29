@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0326",
+ "title": "OpenAI 想用「困惑度」替 AI 發展限速，評測機構指有盲點",
+ "line": "GPT-4o 與 o1 的基礎模型分數相同，推理能力卻差很多",
+ "born_at": "2026-12-29T08:49:13+08:00",
+ "first_reported_at": "2026-12-29T05:27:00+08:00",
+ "updated_at": "2026-12-29T08:49:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "METR"
+  ],
+  "person": [
+   "Jakub Pachocki",
+   "奧特曼"
+  ],
+  "keyword": [
+   "perplexity",
+   "預訓練",
+   "AI 安全"
+  ]
+ },
+ "summary_html": "OpenAI 首席科學家 Jakub Pachocki 11 月提議，AI 公司可以依「困惑度」（perplexity）訂出共同上限，集體控制研發速度。困惑度衡量模型預測下一個字時有多意外，分數越低代表預測越準。OpenAI 同時公開多年的內部數據，執行長奧特曼稱這是公司「一段時間以來最重要的發表」；不到兩週後，Anthropic 也公布自己的數字。不過 TechCrunch 報導，評測機構 METR 的初步分析發現，GPT-4o 與 o1 背後的基礎模型，在第一階段訓練結束時困惑度完全相同，兩者的推理能力卻有明顯差距。研究人員正努力處理這類弱點，而兩家公司要在哪裡畫線也很難談攏。",
+ "dive_html": "METR 的例子點出關鍵：困惑度只量預訓練，量不到後續強化學習帶來的能力。若只限制這個數字，實驗室大可把算力移到後訓練，照樣做出更強的模型。它的好處是便宜、可比較，適合當公開揭露的指標；要當限速器，至少得搭配後訓練算力或任務能力評測，還要有人能查核各家自報的數字。",
+ "image": {
+  "url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "name": "TechCrunch"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "time": "2026-12-29T05:27:00+08:00",
+   "added_at": "2026-12-29T08:49:13+08:00",
+   "heat_raw": "",
+   "family": "TechCrunch",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
