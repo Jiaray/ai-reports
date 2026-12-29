@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0381",
+ "title": "開源工具 claymation：AI 代理用 three.js 做黏土動畫",
+ "line": "全用程式碼生成造型，不下載模型也不用影片 AI",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-29T00:52:49+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "three.js",
+   "claymation",
+   "代理技能",
+   "npm"
+  ]
+ },
+ "summary_html": "開發者 fournarin 在 GitHub 開源 claymation，這是一套 three.js 黏土風格工具，附有教編碼代理使用的技能，可搭配 Claude Code、Codex、Cursor 等。使用者描述場景後，代理會捏造型、打光、以每秒 12 格做動畫並輸出影片；所有形狀都由程式碼產生，不下載模型，也不用影片 AI。作者說，測試時每個場景要花代理 3 到 21 分鐘，失敗的也一併公開。執行需要 Node 22.20 以上，輸出影片另需 ffmpeg。不用代理也行：可在網頁編輯器修改，或從 npm 安裝，文件示範搭配 three 0.162.0。專案也附有青蛙跳荷葉的可玩範例，瀏覽器與手機都能開。貼文在 Hacker News 獲 567 分。",
+ "dive_html": "對 H5 小遊戲與活動頁，最吸引人的是素材就是程式碼：檔案小、可參數化、沒有模型授權問題。要留意的是造型用數學函式定義，畫面複雜時運算會不會拖慢低階手機，說明中沒有交代；而且示範綁定 three 0.162.0，專案若用較新版本要先測相容性。先拿載入畫面或節慶頁試，比直接放進遊戲主畫面穩當。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+  "source_url": "https://github.com/fournarin/claymation",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "time": "2026-12-29T00:52:49+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "567 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51090336",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 567,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

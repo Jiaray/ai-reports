@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0386",
+ "title": "一歐元 Wi-Fi 晶片也能測距，慕尼黑團隊開源工具",
+ "line": "ESP32-C3 藏有高精度時間戳，戶外可分辨兩公尺差異",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-29T01:46:00+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "慕尼黑工業大學",
+   "樂鑫"
+  ],
+  "keyword": [
+   "ESP32-C3",
+   "Wi-Fi 測距",
+   "40C3",
+   "Timestamps Unchained"
+  ]
+ },
+ "summary_html": "慕尼黑工業大學研究者在漢堡的混沌通訊大會（40C3）展示，售價約一歐元的樂鑫 ESP32-C3 微控制器，替一般 Wi-Fi 封包也打上高精度時間戳，但官方文件沒有記載。他們釋出開源擴充 Timestamps Unchained 讀取這些資料，不必改硬體，就能依訊號往返時間計算距離。時間戳精度約 1.5 奈秒，相當於 45 公分，但牆面反射等因素會影響實際結果。在空曠中庭的測試中，系統可以可靠分辨兩公尺的差距；判斷是否在 10 公尺範圍內，9.5 公尺以下與 10.5 公尺以上全部正確。樂鑫同意他們分析函式庫。",
+ "dive_html": "適合便宜的近距離判斷，不適合當門鎖憑證；室內反射的誤差，報導沒有給數字。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/0/7-0c6ad3cad5ce6cfa/article-1280x720.0a4454df.jpg",
+  "source_url": "https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Entfernungsmessung per WLAN: 1-Euro-Chip liefert auf 1,5 Nanosekunden genaue Zeitstempel",
+   "url": "https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/",
+   "time": "2026-12-29T01:46:00+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0380",
+ "title": "開源工具 Bloodshot：用程式碼拍片，單一執行檔包辦後製",
+ "line": "3D、特效、剪輯到混音都寫在同一份程式裡",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Anomaly"
+  ],
+  "keyword": [
+   "Bloodshot",
+   "Blood",
+   "路徑追蹤",
+   "程式化動畫"
+  ]
+ },
+ "summary_html": "Anomaly 開源 Bloodshot，這是用 Blood 語言寫成的程式化影片製作工具，把 3D 建模、路徑追蹤、模擬、2D 動態圖像、合成、剪輯與混音放進同一份程式碼。每部影片編譯成約 5 MB 的單一執行檔，每一格都能獨立算圖且結果固定，可以分給多台機器以任意順序處理。功能包括流體、煙火與毛髮模擬、角色對嘴、字體動畫、調色，並可匯出 H.264、HEVC、ProRes 與 EXR。Apple 晶片可用硬體加速，Linux 可在無畫面環境執行。工具也讓 AI 代理能檢查每一格並調整參數。目前版本 0.1.0，作者提醒 1.0 前不保證向後相容。",
+ "dive_html": "最大的好處是可重現：同一份程式永遠算出同樣畫面，適合要大量改版的宣傳片、開場動畫，也容易交給代理批次產生。代價是得學一個還在 0.0 版的新語言，兩者都會大改。現在適合做實驗，不適合放進要長期維護的流程。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/7edf1e83e92128a4925a7a30fc653a74f0461b7e6041daafbc5b861080af9947/anomalyco/bloodshot",
+  "source_url": "https://github.com/anomalyco/bloodshot",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

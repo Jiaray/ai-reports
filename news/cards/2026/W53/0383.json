@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0383",
+ "title": "OpenSSH 10.7 推出，新金鑰預設改用 P-384、加快發版",
+ "line": "下一版將停用多種傳統金鑰交換，未來也會移除壓縮",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-28T21:41:43+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenSSH"
+  ],
+  "keyword": [
+   "OpenSSH 10.7",
+   "P-384",
+   "ML-DSA",
+   "後量子加密"
+  ]
+ },
+ "summary_html": "OpenSSH 12 月 28 日發布 10.7 版。Solidot 整理，由於 P-256 橢圓曲線最近傳出弱點，產生新金鑰時預設改用 NIST P-384，並新增後量子複合簽章 ML-DSA-87 搭配 ECDSA。團隊說，近來收到大量由 AI 找出的漏洞通報，而同一個漏洞常被不同研究者各自發現，代表攻擊者也找得到，因此會更頻繁發版。發行說明預告，下一版用戶端會預設停用有限體 Diffie-Hellman，伺服器端停用小於 384 位元的橢圓曲線金鑰交換；未來也會移除壓縮，因為和 SSH 協定整合的方式有難以可靠修補的密碼學漏洞。可攜版因疏失標成 10.7p2，與 p1 內容相同。",
+ "dive_html": "現在升級風險不大，真正會斷線的是下一版：老舊網路設備、嵌入式主機與舊版用戶端可能談不攏加密方式。可以先用連線除錯訊息盤點誰還在用舊演算法。CI、Git 部署若開了 SSH 壓縮，也該改由傳輸前自行壓縮。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "time": "2026-12-28T21:41:43+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "498 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51087429",
+   "family": "openssh.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Solidot",
+   "title": "OpenSSH 10.7 释出",
+   "url": "https://www.solidot.org/story?sid=86280",
+   "time": "2026-12-28T23:54:00+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 498,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

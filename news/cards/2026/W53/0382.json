@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0382",
+ "title": "Linux 手冊頁維護者停工，贊助商由五家剩三家",
+ "line": "Colomar 稱收入已低於合理水準，也暫停 shadow 專案",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-29T04:16:25+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "勞動"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "人事異動"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 基金會",
+   "Google",
+   "Sovereign Tech Agency"
+  ],
+  "person": [
+   "Alejandro Colomar"
+  ],
+  "keyword": [
+   "man-pages",
+   "shadow",
+   "開源維護"
+  ]
+ },
+ "summary_html": "Linux man-pages 維護者 Alejandro Colomar 12 月 25 日在郵件列表宣布，因為經濟上無法支撐，將暫時且無限期停止維護這個專案，以及管理使用者帳號與密碼的 shadow 專案。他過去兩年靠幾家企業贊助全職工作，金額一開始就偏低，兩年沒有調整，贊助商又從五家減為三家，每年續約還要拖上好幾個月。Google 先前依安全獎勵計畫支付 shadow 的改善費用，現在也認定專案不符資格。他說，Sovereign Tech Agency 等單位沒有回應贊助請求，Linux 基金會雖協助聯繫，但本身沒有出資。他歡迎有意願的公司提出贊助。",
+ "dive_html": "手冊頁停更不會讓系統壞掉，新的系統呼叫沒有文件才是慢性問題。更該擔心的是 shadow：它處理帳號密碼，出現漏洞時若沒人修，影響遍及各發行版。依賴 Linux 的公司若想出力，直接贊助維護者的成本，遠低於自己追這些變更。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "time": "2026-12-29T04:16:25+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "539 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51093501",
+   "family": "LWN.net",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 539,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

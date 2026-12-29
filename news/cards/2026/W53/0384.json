@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0384",
+ "title": "Google 用 Rust 試寫 Chrome 工具列，減少依賴 C++",
+ "line": "目前是實驗功能，Blink 與 V8 引擎不在範圍內",
+ "born_at": "2026-12-29T08:55:15+08:00",
+ "first_reported_at": "2026-12-29T08:34:57+08:00",
+ "updated_at": "2026-12-29T08:55:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "person": [
+   "Alex Attar"
+  ],
+  "keyword": [
+   "Chrome",
+   "Rust",
+   "記憶體安全"
+  ]
+ },
+ "summary_html": "Windows Latest 報導，Google 正逐步用 Rust 改寫 Chrome 部分介面。工程師 Alex Attar 12 月下旬提交程式碼，以 Rust 實作工具列按鈕，後續版本還加入「Rust 驅動的瀏覽器頂部介面」實驗開關。團隊也在嘗試用 Rust 重做整個工具列，包括前進、後退、重新整理、網址列、水平分頁列、分頁搜尋與書籤列，目標平台有 Windows、macOS、Linux 與 ChromeOS。Google 先前表示，正在評估用 Rust 或網頁技術改寫頂層介面，減少對傳統 C++ 框架的依賴。這些原型都沒有取代 Blink 算圖引擎，也沒有取代執行 JavaScript 的 V8。",
+ "dive_html": "網頁開發者不會感受到差異，因為算圖與 JavaScript 引擎都沒動。它的意義在於大型 C++ 專案怎麼漸進換語言：先挑邊界清楚的介面元件、藏在實驗開關後面，出錯就關掉。做桌面用戶端或遊戲工具的團隊可以參考這個順序。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "谷歌工程师用 Rust 重构 Chrome 浏览器标签页、地址栏和工具栏，减少 C++ 依赖",
+   "url": "https://www.ithome.com/1/048/834.htm",
+   "time": "2026-12-29T08:34:57+08:00",
+   "added_at": "2026-12-29T08:55:15+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
