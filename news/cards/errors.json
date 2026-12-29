@@ -4006,11 +4006,13 @@
     "2026-W52-0724"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.40；相同的機構人物：Anthropic、OpenAI）",
    "proposed": {},
    "found_at": "2026-12-29T14:47:38+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T14:57:57+08:00",
+   "resolved_by": "model",
+   "resolution": "一則是四州控告 AI 公司的訴訟與研究員具結聲明，另一則是 CIA 向 AI 公司分享情資，只是當事公司相同，不是同一件事"
   },
   {
    "id": "E247",
@@ -4020,11 +4022,13 @@
     "2026-W52-1396"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.43；同事件串：PaperCut NG/MF 漏洞）",
    "proposed": {},
    "found_at": "2026-12-29T14:47:38+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T14:57:57+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是修補版釋出前的攻擊警告，後開的是修補版釋出與漏洞編號公布，屬同一事件串的新發展，分開成卡"
   },
   {
    "id": "E248",
@@ -4034,11 +4038,13 @@
     "2026-W52-1004"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.44；相同的機構人物：Six Apart、美國網路安全暨基礎設施安全局）",
    "proposed": {},
    "found_at": "2026-12-29T14:47:38+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T14:57:57+08:00",
+   "resolved_by": "model",
+   "resolution": "CISA 不同日期的兩批清單，漏洞編號與產品不同，不是同一件事"
   },
   {
    "id": "E249",
@@ -4047,13 +4053,15 @@
     "2026-W53-0145"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.09）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-29T14:55:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T14:57:57+08:00",
+   "resolved_by": "model",
+   "resolution": "新北捷運跨年通宵營運是前往同一場淡水跨年煙火的交通資訊，補在交通管制卡上合適"
   },
   {
    "id": "E250",
@@ -4062,13 +4070,15 @@
     "2026-W53-0232"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.05）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2026-12-29T14:55:23+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T14:57:57+08:00",
+   "resolved_by": "model",
+   "resolution": "補充的正是原卡預告的金映玉獲頒大綬景星勳章，屬同一次訪問"
   }
  ]
 }
