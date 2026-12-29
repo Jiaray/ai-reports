@@ -4087,11 +4087,16 @@
     "2026-W53-0497"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "卡上寫公私立大專共 40 個碩博班註冊率掛零；中央社報導 40 個是公立大專，公視報導全台為 63 個",
-   "proposed": {},
+   "proposed": {
+    "html": "更正：註冊率掛零的 40 個碩博班是公立大專的數字，不是公私立合計；公視報導，全台合計為 63 個。",
+    "update": "更正：註冊率掛零的碩博班全台共 63 個，40 個是公立大專的數字"
+   },
    "found_at": "2026-12-29T20:54:39+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T21:04:01+08:00",
+   "resolved_by": "model",
+   "resolution": "中央社後續報導明寫 40 個是公立大專，公視統計全台為 63 個，卡上寫成公私立合計有誤"
   },
   {
    "id": "E252",
@@ -4101,11 +4106,13 @@
     "2026-W52-1327"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.70；一句話也相近（0.55））",
    "proposed": {},
    "found_at": "2026-12-29T21:02:10+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-29T21:04:01+08:00",
+   "resolved_by": "model",
+   "resolution": "12 月 24 日與 29 日是兩次不同的進入事件，時間與航出時刻都不同"
   }
  ]
 }
