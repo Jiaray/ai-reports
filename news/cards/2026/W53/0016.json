@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "id": "2026-W53-0016",
- "title": "美東強烈東北風暴來襲，逾 6,000 萬人受洪水警示、航班大亂",
+ "title": "美東風暴至少 3 死，近 70 萬戶停電、逾 1,750 航班取消",
  "line": "紐澤西全州緊急狀態，紐約州北部恐降雪 30 公分",
  "born_at": "2026-12-28T08:48:53+08:00",
  "first_reported_at": "2026-12-28T04:00:00+08:00",
- "updated_at": "2026-12-28T14:53:43+08:00",
- "version": 2,
+ "updated_at": "2026-12-29T14:55:23+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -108,6 +108,54 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "The Guardian World",
+   "title": "At least three killed as powerful storm batters US east coast",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "time": "2026-12-29T11:38:53+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "NPR News",
+   "title": "Several dead as powerful storm hits East Coast with rain and snow",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+   "time": "2026-12-29T14:16:19+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "",
+   "family": "NPR",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+   "time": "2026-12-29T12:38:17+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "US: Powerful storm kills several people on East Coast",
+   "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-12-29T11:53:00+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
  "log": [
@@ -118,12 +166,21 @@
    "html": "航班追蹤網站 FlightAware 統計，美東時間 12 月 24 日到 27 日晚間 6 時，進出美國機場的航班累計逾 2.8 萬架次延誤、近 2,000 架次取消；27 日單日就有逾 6,600 架次延誤。西南航空延誤最嚴重，占當日航班 34%，美國航空 33%，聯合與達美各 18%。聯合與西南也跟進免收改票費，西南並開放受影響旅客申請退款。",
    "update": "美國耶誕假期四天逾 2.8 萬航班延誤、近 2,000 架次取消，西南航空最嚴重",
    "refocus": false
+  },
+  {
+   "at": "2026-12-29T14:55:23+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "風暴 12 月 28 日已造成至少 3 人死亡：維吉尼亞州鄉間兩人遭倒樹壓死，紐約市郊一名男子的車被樹砸中後撞毀。德國之聲報導，近 70 萬戶家庭與商家停電，維吉尼亞與西維吉尼亞最多。FlightAware 統計，美國當天有超過 1,750 班航班取消，佛羅里達、喬治亞、紐約與伊利諾州機場受影響最大。阿帕拉契山區南部大雪，維州西部有駕駛在公路上受困數小時。",
+   "update": "美東風暴釀至少 3 死、近 70 萬戶停電，單日逾 1,750 班航班取消",
+   "refocus": false,
+   "old_title": "美東強烈東北風暴來襲，逾 6,000 萬人受洪水警示、航班大亂"
   }
  ],
  "heat": {
-  "outlets": 4,
-  "regions": 3,
-  "media_weight": 8,
+  "outlets": 7,
+  "regions": 4,
+  "media_weight": 14,
   "community": {
    "hn": 0,
    "ptt": 0,

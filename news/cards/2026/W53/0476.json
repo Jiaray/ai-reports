@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0476",
+ "title": "Cocos 外掛實測：圖文混排 DrawCall 由 10,019 降到 5，畫面不變",
+ "line": "免合併圖集、跨紋理也能合批，桌面網頁壓力測試由 43 FPS 回到 60",
+ "born_at": "2026-12-29T14:55:23+08:00",
+ "first_reported_at": "2026-12-29T14:12:48+08:00",
+ "updated_at": "2026-12-29T14:55:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "coo-ui-batcher",
+   "DrawCall",
+   "合批",
+   "Cocos Creator 3.8.8",
+   "WebGL"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 99755349 介紹合批外掛 coo-ui-batcher，處理背包、聊天這類圖示與文字交錯、DrawCall 被紋理切換打碎的介面。Creator 3.8.8 實測，每個場景 10,000 個顯示物件：網頁版背包 DrawCall 由 2,885 降到 8，單幀 8.54 毫秒降到 4.72 毫秒；聊天由 417 降到 6；壓力場景由 10,019 降到 5，23.08 毫秒降到 6.26 毫秒，FPS 由 43.2 升到 60。原生版壓力場景由 7.53 毫秒降到 3.56 毫秒。作者說它依原本的繪製順序合併，不必預先打包同一張圖集，合批前後逐像素比對沒有差異；紋理來源太多時仍會拆批。貼文還沒有其他人回覆。",
+ "dive_html": "聊天場景值得細看：DrawCall 少了 98%，單幀只省 0.26 毫秒，說明瓶頸不一定在 DrawCall，導入前先用 Profiler 確認。數據來自作者自己的桌面 WebGL 測試，手機與微信小遊戲沒有資料，而那正是合批最需要的地方。建議先挑一個背包頁在中低階手機驗證，特別檢查 Mask、裁剪與自訂材質。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/5/e/5eabccd51a6cedb09af8d4b06178c51715258b5f_2_1024x576.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178540",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【性能优化】Drawcall 终结者",
+   "url": "https://forum.cocos.org/t/topic/178540",
+   "time": "2026-12-29T14:12:48+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "60 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

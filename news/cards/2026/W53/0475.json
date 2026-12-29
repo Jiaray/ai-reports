@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0475",
+ "title": "Cocos 免費外掛：GIF、APNG 動圖頭像填網址就能播，不用拆幀",
+ "line": "支援 Creator 3.3 以上，純 TypeScript 解碼、可裁掉沒用到的格式",
+ "born_at": "2026-12-29T14:55:23+08:00",
+ "first_reported_at": "2026-12-29T11:24:42+08:00",
+ "updated_at": "2026-12-29T14:55:23+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "cocos-animated-image",
+   "GIF",
+   "APNG",
+   "WebP",
+   "Cocos Creator 3.x"
+  ]
+ },
+ "summary_html": "Cocos 論壇用戶 ctzcry 釋出免費開源外掛 cocos-animated-image（MIT 授權），支援 Cocos Creator 3.3 以上。在 Sprite 節點掛上 AnimatedImage 元件、填入圖片網址就能播放；它依檔案內容判斷格式，JPG、PNG 照常顯示，GIF、APNG 自動播放，遠端頭像可共用一個預製體。GIF 與 APNG 用純 TypeScript 解碼，不需第三方函式庫或 WASM，並可在面板的「格式裁剪」只保留用到的格式。作者實測一張 128×128、32 幀的 GIF，原檔約 99 KiB，快取後光 RGBA 資料就占 2 MiB。商店版 v1.1.1 預設關閉 WebP 動圖，開啟需要 Creator 3.8 以上，Web 與小遊戲還要引擎匯出 cc.wasm，否則可能只顯示首幀。",
+ "dive_html": "適合聊天表情與好友頭像這類由使用者上傳的圖；自家美術做的動畫，仍以圖集或 Spine 較省記憶體。最大的坑是同屏數量：一個小頭像 2 MiB，排行榜放 30 個就約 60 MiB，低階手機的小遊戲很容易爆。建議限制同時播放數、離開畫面就釋放，並先裝在測試專案，確認裁剪設定不影響其他工程。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/original/3X/7/b/7b37c17386e68fed74d6c44cc47eeb85796581f1.gif",
+  "source_url": "https://forum.cocos.org/t/topic/178539",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "【免费开源】给 Creator 3.x 写了个动图播放插件，GIF / APNG 不用拆帧就能播",
+   "url": "https://forum.cocos.org/t/topic/178539",
+   "time": "2026-12-29T11:24:42+08:00",
+   "added_at": "2026-12-29T14:55:23+08:00",
+   "heat_raw": "141 瀏覽 / 1 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
