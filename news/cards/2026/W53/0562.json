@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0562",
+ "title": "WeTrain：讓 AI 代理介入模型訓練，先過安全閘門再執行",
+ "line": "實驗發現擋得住錯誤更新，卻不保證模型品質變好",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "WeTrain",
+   "分散式訓練",
+   "AdamW",
+   "TRL"
+  ]
+ },
+ "summary_html": "各家分散式訓練框架，允許外部代理介入的時機與方式不同。WeTrain 是一層控制介面，把代理的提議、規則審查與實際執行分開，訓練迴圈、最佳化器與檢查點仍由原框架掌管。作者指出，用 AdamW 時，錯誤更新後只還原模型參數並不夠，動量估計已被汙染；若所有工作節點在更新前共同否決，狀態就不會改變。在雙 GPU 實驗中，各節點自行判斷時，三次注入錯誤都出現分歧，改成廣播同一決定後差異歸零。但三次沒有錯誤的分片訓練裡，閘門沒有擋下任何一步，準確率仍比沒裝時低 2.6 個百分點；另一組實驗因上下限衝突，19 次調整學習率的提議全被擋下。",
+ "dive_html": "這篇難得把失敗結果寫清楚：規則訂得太死，代理連正確的補救也做不了。想讓代理自動調訓練的團隊，應先檢查各項限制能否同時成立，再談自動化。沒有擋下任何步驟卻變差的原因，論文摘要沒有解釋，採用前要自己做對照組。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45090/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45090",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+   "url": "https://huggingface.co/papers/2612.45090",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

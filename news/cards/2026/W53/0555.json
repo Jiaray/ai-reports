@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0555",
+ "title": "GIFGen-Bench：16 款圖像模型做 GIF，畫面一致但動作接不順",
+ "line": "11 款專有模型的循環連貫度沒有一款超過 68.9 分",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "GIFGen-Bench",
+   "精靈圖",
+   "影格動畫"
+  ]
+ },
+ "summary_html": "圖像模型已能把一段動作的影格畫在同一張精靈圖上，再切開播放成 GIF。論文推出專門檢驗這種能力的 GIFGen-Bench，共 205 個案例，從文字、靜態圖或既有 GIF 出發，以 19 個面向評分。測試 16 款模型後發現，畫得好不等於動得對：11 款專有模型有 9 款的跨影格一致性超過 80 分，循環連貫度卻沒有一款超過 68.9 分；影格愈多，動作愈容易走樣，開放權重模型在規劃與動作上落後最多。作者另提出代理流程 GIFGen，先規劃每一格動作，再偵測接縫切圖，最後檢查並修補，不必改動模型；套用的十款模型總分平均提高 8.1 分。",
+ "dive_html": "對遊戲美術來說，這正是用 AI 產生角色動畫時最常卡的地方：單格漂亮，循環播放卻會跳。GIFGen 不動模型就能加分，做法可直接借用，尤其是先列出每一格動作、再偵測接縫切圖。循環連貫度仍偏低，正式素材還是需要人工修格。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44940/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44940",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "url": "https://huggingface.co/papers/2612.44940",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+5",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

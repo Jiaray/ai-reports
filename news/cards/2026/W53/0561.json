@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0561",
+ "title": "ReDAPT：現成推理模型改成迴圈架構，程式題平均多 19.3 分",
+ "line": "中間層重複跑三次，六款模型的數學成績也都提升",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ReDAPT",
+   "迴圈式 Transformer",
+   "Qwen3",
+   "蒸餾"
+  ]
+ },
+ "summary_html": "迴圈式 Transformer 讓同一組層重複運算，每個 token 得到更多計算。過去多半要從頭訓練，或改造只做過預訓練的模型。論文提出 ReDAPT，直接把已完成後訓練的一般模型，改成中間層跑三次的迴圈模型。第一階段用監督式微調讓模型適應重複運算，第二階段再根據模型自己的回答做蒸餾，讓它善用多出來的深度。作者在 Qwen3、OLMo 3、Ministral 3 共六款模型測試，規模從 17 億到 300 億參數，競賽數學平均提高 13.4 個百分點、程式生成提高 19.3 個百分點，四款 Qwen3 的多輪工具使用提高 17.1 個百分點；同樣訓練配方下，也勝過沒有迴圈的版本。",
+ "dive_html": "價值在於不必重新訓練，就能把手上的開放模型升級，而且參數量不變，記憶體有限的環境特別受惠。代價是中間層要算三次，回應會變慢，論文摘要沒有提到延遲與成本。要不要採用，得看任務是否真的需要更深的推理。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44397/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44397",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+   "url": "https://huggingface.co/papers/2612.44397",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

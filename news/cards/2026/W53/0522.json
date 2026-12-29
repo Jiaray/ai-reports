@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0522",
+ "title": "憂美國 AI 突然斷供，六家歐洲企業改用 Mistral 與中國開源模型",
+ "line": "今年 6 月美國限制外國公民使用 Anthropic 兩款模型，讓企業重估風險",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T20:10:47+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "國際關係"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "北美",
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US",
+   "FR",
+   "SE",
+   "CN"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Mistral",
+   "Anthropic"
+  ],
+  "person": [
+   "Arthur Mensch"
+  ],
+  "keyword": [
+   "開放權重模型",
+   "數位主權",
+   "GLM-5.3"
+  ]
+ },
+ "summary_html": "《商業內幕》12 月 29 日報導，六家企業說明為何轉向 Mistral 等非美國模型。今年 6 月，美國政府以國家安全為由，限制外國公民使用 Anthropic 的 Fable 5 與 Mythos 5，Anthropic 起初還暫停了所有用戶的存取權。行銷公司 Radyant 把原本跑在 Claude Haiku 的工作全數移到 Mistral Small 4，執行長布施納說表現「完全夠用」；要求較高的核心工作，則透過歐洲資料中心使用中國開放權重模型 GLM-5.3。支付公司 Qualy 混用美國、中國與開放權重模型，並改寫程式，讓抓取的資訊能交給任一模型。瑞典顧問公司 Factor10 約兩年前就停用 OpenAI 團隊方案，但寫程式時仍使用 Claude、Codex 等工具。",
+ "dive_html": "這些公司多半不是全面棄用美國模型，而是先做到隨時能換。真正的成本在介面與提示詞的可攜性，Qualy 改寫程式就是在買這份保險。六家企業是個案，看不出整體移轉規模；台灣團隊同樣是外國用戶，可以先測一次主力模型斷線時，備援能撐住多少工作。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+   "url": "https://www.ithome.com/1/049/389.htm",
+   "time": "2026-12-29T20:10:47+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

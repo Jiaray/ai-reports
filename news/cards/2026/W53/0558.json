@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0558",
+ "title": "Crumble：用 145 萬張日常照片，訓練 AI 還原人與物的 3D 互動",
+ "line": "標註不完美也沒關係，靠數量勝過逐張最佳化的方法",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Crumble",
+   "3D 重建",
+   "人物互動",
+   "Open3DHOI"
+  ]
+ },
+ "summary_html": "人拿著或使用物品的照片很多，附 3D 標註的卻很少，而且多半在實驗室拍攝。論文提出 Crumble，用現成的基礎模型分別重建人與物品，再以單張照片的深度估計對齊，自動標註 145 萬張日常照片。單筆標註可能有誤，但數量夠大仍能訓練出模型，從一張圖同時預測全身姿勢、物品位置與兩者間的距離場。在日常照片的 Open3DHOI 測試中，它不需要初始值，也不必逐張最佳化，表現勝過所有最佳化方法與不靠初始值的學習方法；用同一組特徵判斷人體接觸位置，也在 DAMON 與 3DIR 刷新最佳成績。作者表示會公開資料、程式碼與模型。",
+ "dive_html": "省掉逐張最佳化，代表可以大量處理影像，對動作素材與機器人示範資料都有用。以數量換取乾淨標註，是資料稀少領域可以仿效的做法。不過標註來自既有模型，那些模型共同的偏誤也會被學進去，論文摘要沒有說明怎麼檢查。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44439/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44439",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "url": "https://huggingface.co/papers/2612.44439",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0530",
+ "title": "字節跳動 UI-TARS 滿分漏洞遭利用，三個 npm 套件仍未修補",
+ "line": "內建 MCP 伺服器不驗身分，可被遠端執行指令",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T15:50:25+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "字節跳動",
+   "Pluto Security"
+  ],
+  "keyword": [
+   "CVE-2026-81735",
+   "UI-TARS",
+   "MCP",
+   "npm"
+  ]
+ },
+ "summary_html": "字節跳動開源 AI 代理 UI-TARS 的重大漏洞 CVE-2026-81735 已遭利用。資安公司 Pluto Security 6 月發現並通報，隨附的 MCP 伺服器在 HTTP 模式下會監聽所有網路介面，而且不要求任何憑證，攻擊者可能以執行伺服器的使用者身分執行任意指令或存取檔案。字節跳動已在 GitHub 合併修補，卻沒有更新 npm 上的套件，只有自行從原始碼建置的人受到保護；專案也在 11 月 9 日封存。8 月 27 日公布漏洞後到 12 月 26 日，npm 上的指令伺服器仍被下載 11,481 次、檔案系統伺服器 12,721 次。Pluto 另外發現一個 DNS 重新綁定漏洞，CVSS 9.6。",
+ "dive_html": "專案封存加上 npm 沒更新，等於不會再有人來修，最乾脆的做法是移除。團隊可先搜尋鎖定檔有沒有 @agent-infra 開頭的套件，再檢查開發機有哪些 MCP 伺服器監聽在非本機位址。這類工具常由個人自行安裝，資產清單上多半看不到。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "mcp-http-server 1.2.4、@agent-infra/mcp-server-commands 1.2.29、@agent-infra/mcp-server-filesystem 1.2.29；CVE-2026-81735，CVSS 10.0；GHSA-h392-jwjc-v348，CVSS 9.6；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "npm 版本沒有修補；GitHub 原始碼已修，但專案已封存。應停用或移除這三個套件，不讓 MCP 伺服器以 HTTP 模式對外開放"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "time": "2026-12-29T15:50:25+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

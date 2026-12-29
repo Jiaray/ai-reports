@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0526",
+ "title": "MiniMax M4 推論測試：GB300 單一對話每秒約 900 token",
+ "line": "960 個對話同時進行時，每位使用者仍有 130 token 以上",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "MiniMax",
+   "Nvidia",
+   "AMD",
+   "SemiAnalysis",
+   "Zyphra"
+  ],
+  "keyword": [
+   "MiniMax M4",
+   "GB300 NVL72",
+   "vLLM",
+   "SGLang"
+  ]
+ },
+ "summary_html": "據 AINews 整理，MiniMax M4 開放權重前，SemiAnalysis 先公布推論測試。M4 總參數 2.74 兆、每次啟用 660 億，新的稀疏注意力讓快取比 M3 縮小到四分之一，也能把快取移到 SSD。在 Nvidia GB300 NVL72 上，單一對話每秒約 900 個 token，960 個對話同時進行時，每位使用者仍有 130 個以上。vLLM 把提示詞處理與生成拆開後，在 960 個對話下達 136 個；SGLang 在 2,432 個對話下，每張 GPU 每秒 17.46 萬個。另外，Zyphra 稱自家引擎在 AMD MI300X 上執行 GLM-5.3，生成速度是原版 SGLang 的 3 倍，每 GPU 小時營收為 4 倍。",
+ "dive_html": "模型總量破兆仍能快速服務，關鍵是每次只啟用一小部分，加上快取變小。Zyphra 的數字則顯示，AMD 舊卡的瓶頸有一部分在軟體。不過這些多半是廠商或專案自己公布，模型與並發條件各異，不能直接拿來比較 vLLM 與 SGLang 誰比較快。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Inference Systems, Edge Compression, and Post-Training Research: High-concurrency MoE serving on GB300 and MI300X:",
+   "url": "https://latent.space/p/ainews-declaude/#item-9",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

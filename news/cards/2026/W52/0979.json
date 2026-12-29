@@ -5,8 +5,8 @@
  "line": "金額占輝達預估年銷售逾三分之一，旗下 AI 部門已用約 200 萬顆",
  "born_at": "2026-12-24T08:49:01+08:00",
  "first_reported_at": "2026-12-24T00:48:03+08:00",
- "updated_at": "2026-12-24T08:49:01+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -40,7 +40,9 @@
   "org": [
    "SpaceX",
    "Nvidia",
-   "SpaceXSI"
+   "SpaceXSI",
+   "Apollo Global Management",
+   "Evercore ISI"
   ],
   "person": [
    "馬斯克"
@@ -48,7 +50,8 @@
   "keyword": [
    "AI 晶片",
    "資料中心",
-   "客戶集中度"
+   "客戶集中度",
+   "Starmind"
   ]
  },
  "summary_html": "《紐約時報》報導，馬斯克旗下的 SpaceX 預計 2027 年採購約 2,500 億美元的輝達晶片，已成為輝達最大客戶，金額超過輝達預估全年銷售額的三分之一；另有報導提到，SpaceX 享有價格與供貨優惠。SpaceX 的 AI 部門近期改名 SpaceX Super Intelligence，簡稱 SpaceXSI，資料中心使用約 200 萬顆輝達先進晶片。這項採購是馬斯克擴大 AI 基礎設施的一環。採購計畫來自媒體報導，報導沒有說明資金來源與是否已簽約。",
@@ -112,9 +115,31 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+   "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+   "time": "2026-12-29T16:10:36+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T20:49:33+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "馬斯克美東時間 12 月 29 日在 X 上回應，據他所知，SpaceX 付的晶片價格「與所有人一樣」，輝達對維持價格一致非常嚴格；他沒有直接回應採購退佣的說法。SpaceX 第三季財報顯示，今年前九個月伺服器與網通設備退佣達 13.72 億美元。他也證實，雙方正替軌道 AI 運算計畫 Starmind 開發專屬版的 Vera Rubin 平台。資金方面，SpaceX 近期取得 400 億美元 GPU 融資租賃承諾，另與 Apollo 關聯企業簽下最高 513 億美元的設備融資。Evercore ISI 分析師估，它 2027 年地面運算支出可能達 3,360 億美元，總負債逼近 4,000 億美元。",
+   "update": "馬斯克否認 SpaceX 買輝達晶片享特價，未回應退佣傳聞",
+   "refocus": false,
+   "dive_html": "原本缺的資金來源有了輪廓：靠設備融資與租賃撐起採購，負債規模才是要盯的數字。馬斯克只談價格、沒談退佣，兩者可以同時成立，所以「與所有人一樣」還不能算完整澄清。"
+  }
+ ],
  "heat": {
   "outlets": 3,
   "regions": 2,

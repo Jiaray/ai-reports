@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0556",
+ "title": "決策助理：訓練 AI 預測行動後果，成本約對手五十分之一",
+ "line": "作者稱預測能力勝過 Claude Opus 5.5 與 Gemini 4 Neon",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "決策助理",
+   "強化學習",
+   "Reader Outcome Rewards"
+  ]
+ },
+ "summary_html": "這篇論文認為，AI 代理讓執行變快後，瓶頸變成「決定要做什麼」。作者訓練語言模型用自然語言預測某個行動的後果，再由使用者依偏好選擇。訓練資料是從網路收集的個人、公共與科學決策，這些事後都有結果可查。長篇預測難以直接判對錯，團隊因此設計「讀者結果獎勵」：讓另一個模型讀完預測，去回答可驗證的問題，答得準就代表預測有用。他們用這個方法訓練最大 5,940 億參數的模型，稱預測後果的能力勝過 Claude Opus 5.5 與 Gemini 4 Neon，成本約為五十分之一；輸出也更短，並會如實表達不確定程度。",
+ "dive_html": "把「讀完的人能不能答對」當成評分，是處理長文難以驗證的巧妙做法，也能用在報告或摘要。要留意的是，網路上留下紀錄的決策多半較有名、結果較戲劇化，日常選擇未必適用；模型預測得準，也不代表知道什麼選擇對你比較好。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37771/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37771",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Decision Assistants",
+   "url": "https://huggingface.co/papers/2612.37771",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+4",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

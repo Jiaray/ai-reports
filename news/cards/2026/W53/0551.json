@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0551",
+ "title": "多機器人合作新法：共用「大腦」預測未來，各自出手",
+ "line": "協調與控制分開，換掉單一機器人不必重新訓練",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "多機器人協作",
+   "RoboFactory",
+   "RoboTwin 2.0"
+  ]
+ },
+ "summary_html": "這篇論文處理多台機器人合作的兩難：各自控制時缺乏全局協調，集中控制又把協調與動作綁死。作者提出「一起看遠、各自行動」的框架，由共用的「大腦」讀取所有機器人的畫面與語言指令，預測合作接下來的樣子，再替每台機器人的動作專家產生對應指引。預測是以未來多視角的 3D 特徵訓練，完成後大腦固定不變，各台機器人的控制模型分別調整。在 RoboFactory 與 RoboTwin 2.0 雙臂任務中，平均成功率為 86.8% 與 73.5%，高於分散式與集中式的對照方法。",
+ "dive_html": "模組化是最實用的部分：產線換一台手臂，只要換掉那台的控制模型，不必整組重練。這比成功率多幾個百分點更接近工廠需求。目前結果來自模擬環境的測試項目，實機通訊延遲、畫面被擋住時預測會不會失準，論文摘要沒有說明。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45387/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45387",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "url": "https://huggingface.co/papers/2612.45387",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+18",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

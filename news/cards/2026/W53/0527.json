@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0527",
+ "title": "研究整理：只調代理框架，工具任務解題率由 52.4% 升到 79.5%",
+ "line": "另有驗證器研究發現，給出算好的值才修得好數值錯誤",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hugging Face",
+   "AWS"
+  ],
+  "keyword": [
+   "代理框架",
+   "DoSA++",
+   "MARINER",
+   "後訓練"
+  ]
+ },
+ "summary_html": "據 AINews 整理，多項研究把重點放在模型以外的環節。一篇論文在 1 萬個 MCP 工具任務上反覆改進五個框架模組，解題率由 52.4% 升到 79.5%；用這些資料訓練的 Qwen3.6-27B，在 SkillsBench 由 49.26 分升到 62.92 分。AWS 的研究比較驗證器回饋：附上算出的數值與診斷，35 個數值錯誤全部修正；只標示錯誤並給建議，一個都沒修好。Hugging Face 則釋出針對 DeepSeek Harness 調整的 Qwen4-35B，輸出 token 少 33% 至 41%，準確率變化在減 7.3 到加 3.3 之間。訓練方面，MARINER 用小規模實驗估計資料重複的傷害，稱比調校過的 Olmix 省 26% 至 38% 算力。",
+ "dive_html": "對自己做代理的團隊，AWS 那項最容易照做：檢查程式不要只說「這裡錯了」，直接回傳正確計算結果。樣本只有 35 個，仍要在自己的任務上驗證。框架改良帶來的增幅大過許多模型升級，也提醒大家，比較模型分數時要先確認用的是同一套框架。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Inference Systems, Edge Compression, and Post-Training Research: Attention, data mixing, and harness-aware post-training:",
+   "url": "https://latent.space/p/ainews-declaude/#item-11",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

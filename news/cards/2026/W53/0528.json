@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0528",
+ "title": "同一模型跑快一點，代理評測分數就由 30.6% 升到 49.4%",
+ "line": "Unsloth 指時間上限造成偏差，不同框架預設值也讓結果失準",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Unsloth",
+   "Mistral",
+   "DeepSeek"
+  ],
+  "person": [
+   "Daniel Han",
+   "Salvatore Sanfilippo"
+  ],
+  "keyword": [
+   "Qwen4-35B",
+   "Terminal-Bench",
+   "模型量化"
+  ]
+ },
+ "summary_html": "據 AINews 整理，Unsloth 的 Daniel Han 指出，代理評測受時間上限影響很大：Terminal-Bench 2.1 的分數，在每秒 50 個 token 時是 30.6%，提高到每秒 200 個就變成 49.4%。他也發現 Qwen4 在 16% 的回合跳過思考，關閉交錯思考設定時更達 42%，不同量化版本的成績因此難以對照。Unsloth 同時釋出 Qwen4-35B 的新量化版，稱 16GB 記憶體就能執行。小模型方面，Redis 作者 Salvatore Sanfilippo 認為，Mistral 5 Nano 預覽版是他測過千億參數以下最強的模型。DeepSeek-V4.1-Flash-1214 在 Agent Arena 開放權重模型中排第二，每項任務成本中位數為 0.16 美元。",
+ "dive_html": "評測分數其實混合了模型能力與硬體速度，用慢機器跑本機模型的人，拿到的表現會比排行榜差。挑模型時應在自己的硬體、框架與時間限制下重測，並先確認思考模式有沒有真的開啟。Sanfilippo 的評價是個人測試，不是大規模比較。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Evals, Quantization, and Agent Cost Benchmarks: Local and open-weight model standings:",
+   "url": "https://latent.space/p/ainews-declaude/#item-7",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

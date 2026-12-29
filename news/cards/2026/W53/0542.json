@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0542",
+ "title": "輝達研發 2 兆參數 Nemotron，預計 2027 年下半年推出",
+ "line": "每次只啟用 1,000 億參數，團隊把推論加速列為重點",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T19:00:04+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "person": [
+   "George Grigorev"
+  ],
+  "keyword": [
+   "Nemotron",
+   "混合專家模型",
+   "Vera Rubin",
+   "DGX Spark"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "輝達預訓練研究員 George Grigorev 接受 MTS 訪問時透露，公司正在開發旗艦級開放權重模型 Nemotron，總參數約 2 兆，預計 2027 年下半年推出。模型採用稀疏混合專家架構，每次運算只啟用 1,000 億個參數，約占總量 5%，但仍需要大量顯示記憶體。Grigorev 說，團隊正致力提升速度，以「快 6 倍」形容目標，重點是模型在 Vera Rubin 平台上的服務效率與吞吐量。輝達也會繼續做小型模型：移除較少用到的「專家」模組，推出能在 DGX Spark 本機執行的精簡版。",
+ "dive_html": "輝達做開放模型，目的更像是替自家硬體示範最佳用法：模型夠大才需要 Rubin，精簡版又剛好塞進 DGX Spark。這是研究員受訪的說法，不是正式發布，規格與時程都可能改；「快 6 倍」也沒有說明和哪一代、什麼條件相比。",
+ "image": {
+  "url": "https://cimg.cnyes.cool/prod/news/6707889/o/2d27e1ea9861c0207da744d96addd2eb.jpg",
+  "source_url": "https://news.cnyes.com/news/id/6707889",
+  "name": "Anue 鉅亨網"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Anue 鉅亨網",
+   "title": "輝達正研發2兆參數Nemotron AI模型！預訓練研究員：預計2027年下半年亮相",
+   "url": "https://news.cnyes.com/news/id/6707889",
+   "time": "2026-12-29T19:00:04+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

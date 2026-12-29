@@ -1,0 +1,144 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0519",
+ "title": "數發部 MyData 遭駭客用 AI 繞過驗證，45.9 萬戶戶籍資料恐外洩",
+ "line": "約占全國戶籍 4.6%，30 日上午 10 時起可上網查詢",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T17:46:18+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "政治"
+  ],
+  "taiwan": "直接",
+  "region": [
+   "台灣"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高",
+  "thread": [
+   "MyData 戶籍資料外洩"
+  ]
+ },
+ "extra": {
+  "country": [
+   "TW"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "數位發展部",
+   "內政部",
+   "調查局"
+  ],
+  "person": [
+   "王復中",
+   "侯宜秀"
+  ],
+  "keyword": [
+   "MyData",
+   "戶籍謄本",
+   "身分驗證",
+   "API"
+  ]
+ },
+ "summary_html": "數發部 12 月 29 日表示，駭客利用 AI 工具，繞過個人化資料平台 MyData 的身分驗證程式，經由它與內政部戶籍資料庫之間的介面取得資料，共 45 萬 8,986 戶可能遭不當下載或讀取，約占全國戶籍 4.6%。資料是戶籍謄本欄位，含國民身分證資料，不含金融帳戶、手機號碼與電子郵件。資料創新司長王復中說，駭客以美國聖荷西的 IP 當跳板，從 11 月初開始每天多次少量讀取，12 月 16 日因服務量異常才被發現。驗證程式由委外廠商開發，7 月啟用；上線前檢測與 9 月、11 月的檢測都沒有找到弱點，事後換一套 AI 工具才查出，屬高風險。數發部已致歉、報請調查局立案，並表示不會用簡訊、電子郵件或通訊軟體通知當事人，民眾可在 30 日上午 10 時起到 MyData 網站查詢。",
+ "dive_html": "戶籍謄本列出家人關係與身分證資料，換不掉也改不了，最容易被拿去假冒親友或機關詐騙。對開發團隊的提醒是，問題出在驗證程式與後端資料介面之間：後端不該只相信前面已驗過身分，還要限制單一來源的查詢量。<br><strong>我的看法</strong>：我最在意的不是被繞過，而是從 11 月初開始每天多次少量讀取，竟然到 12 月 16 日因服務量異常才被發現，代表平常沒有人在看「誰查了誰」。9 月、11 月的檢測都沒有找到弱點，也說明檢測合格不能當護身符。不會用簡訊、電子郵件或通訊軟體通知當事人，倒是很好的防詐規則，值得大聲宣傳，接下來假通知一定會冒出來。",
+ "image": {
+  "url": "https://news-data.pts.org.tw/media/306342/conversions/Qfkohak0TSHeCbhLivU3XqBRzg28YPqLw4omdoeK-og_jpg.jpg",
+  "source_url": "https://news.pts.org.tw/article/842221",
+  "name": "公視新聞網"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "45 萬 8,986 戶的戶籍謄本資料，不含金融與聯絡資料；漏洞編號與嚴重度：原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "數發部稱已阻斷攻擊、確認現行驗證程式安全；民眾 30 日上午 10 時起自行上 MyData 網站查詢，不要點任何通知連結"
+  }
+ ],
+ "sources": [
+  {
+   "name": "公視新聞網",
+   "title": "平台遭駭釀45萬筆戶籍資料外流 數發部致歉30日開放民眾查詢",
+   "url": "https://news.pts.org.tw/article/842221",
+   "time": "2026-12-29T20:22:22+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "公視新聞網",
+   "title": "數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩",
+   "url": "https://news.pts.org.tw/article/842169",
+   "time": "2026-12-29T17:46:18+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "科技新報",
+   "title": "MyData爆資安事件　數發部：45萬戶籍資料恐被不當下載",
+   "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
+   "time": "2026-12-29T20:12:08+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] 數發部MyData平台遭入侵 全台逾45萬戶個",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1798546952.A.4C2.html",
+   "time": null,
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "3",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "PTT Stock",
+   "title": "[新聞] MyData近46萬戶個資外洩　數發部致歉、明",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1798541867.A.5AA.html",
+   "time": null,
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "86",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 86,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0529",
+ "title": "iOS 27 新功能讓 Defender 網頁防護失效，封鎖網站仍打得開",
+ "line": "微軟建議手動關閉「連線輔助」，尚無修補時程",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T18:56:50+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Apple"
+  ],
+  "keyword": [
+   "iOS 27",
+   "Microsoft Defender for Endpoint",
+   "Connectivity Assist"
+  ]
+ },
+ "summary_html": "微軟 12 月 24 日在 Microsoft 365 訊息中心警告，更新到 iOS 27 的 iPhone，仍可能打開被 Microsoft Defender for Endpoint 網頁防護封鎖的網站。原因是蘋果在 iOS 27 加入「連線輔助」（Connectivity Assist），Wi-Fi 訊號弱或無法使用時會自動改走行動網路，網頁請求因此繞過封鎖。微軟說，釣魚、惡意或公司禁止的網站可能照樣打得開，Defender 卻顯示已封鎖。微軟沒有公布修復時間，暫時做法是關閉這項功能；因為屬於裝置端設定，IT 人員必須請使用者自己動手。",
+ "dive_html": "最麻煩的是後台顯示「已封鎖」，資安人員會以為擋住了。公司若用 iPhone 收信或登入管理後台，應先通知關閉，並暫時把 Defender 的封鎖紀錄視為「曾嘗試連線」。使用其他手機防護產品的團隊，也值得在 iOS 27 上實測一次弱訊號環境。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "安裝 iOS 27、使用 Microsoft Defender for Endpoint 網頁防護的 iPhone；CVE 與嚴重度：原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "到「設定」的 Wi-Fi 頁關閉連線輔助，再逐一點進每個已連線的 Wi-Fi 關閉；尚無修補版本"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "time": "2026-12-29T18:56:50+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

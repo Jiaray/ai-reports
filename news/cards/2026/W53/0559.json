@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0559",
+ "title": "小模型操作實驗儀器：調弱微調強度，卡住次數由 13 降到 3",
+ "line": "不必重新訓練，90 億參數版正確設定由 1 項增到 19 項",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Qwen3.5",
+   "實驗室自動化",
+   "模型蒸餾",
+   "LoRA"
+  ]
+ },
+ "summary_html": "自動操作量測儀器步驟很長，前面設錯，後面的數據就全部作廢。小模型能在實驗室的電腦上執行，但缺乏儀器知識，也容易越做越偏。研究團隊讓 40 億與 90 億參數的 Qwen3.5 學習大模型示範、並在模擬中驗證過的流程，再用「適配器縮放」調弱學到的權重變化，不必重新訓練。結果發現，強度開到最大時反而突然變差，經常卡住。在實體儀器的 22 項任務中，40 億參數版強度降到 70%，卡住次數由 13 降到 3，陷入重複呼叫由 9 次降到 1 次。24 項量測任務中，正確設定數由 0 增到 9，90 億參數版由 1 增到 19。",
+ "dive_html": "微調後模型失去應變能力是常見問題，這篇給了一個幾乎免費的補救：把適配器強度往下調再測。任何用 LoRA 微調的團隊都能試。但 48 項任務中，90 億參數版也只完成 24 項，離無人看管還遠，牽涉高電壓或昂貴儀器時仍需要人員監看。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44020/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44020",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+   "url": "https://huggingface.co/papers/2612.44020",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

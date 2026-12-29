@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0532",
+ "title": "（評論）資安專家 Schneier：不太擔心 AI 破解加密，軟體漏洞更糟",
+ "line": "他引用弱金鑰十多年沒人攻擊的例子，說明加密不是最弱環節",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T20:04:53+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "person": [
+   "Bruce Schneier",
+   "Peter Gutmann"
+  ],
+  "keyword": [
+   "密碼學",
+   "DKIM",
+   "弱金鑰"
+  ]
+ },
+ "summary_html": "資安專家 Bruce Schneier 12 月 29 日在部落格表示，他不太擔心 AI「破解」現行加密系統。他認為，AI 會找出各種理論成果，也許還有一些實用成果，但一般軟體的安全狀況糟得多。他引用 Peter Gutmann 的文章：2012 年研究者發現，許多大型網站用來驗證電子郵件的 DKIM 金鑰非常弱，有的只有 384 位元；近 1.2 萬個使用 DKIM 的網域中，超過 4,000 個可被有心人獨力破解，名單包括亞馬遜、蘋果與 PayPal。14 年後，仍有近 2,500 個組織使用不到 1,024 位元的金鑰。Gutmann 說，至今沒有證據顯示有人真的攻擊過，因為金鑰保護的東西不值得攻擊。",
+ "dive_html": "這篇替近來的「加密危機」踩了煞車：攻擊者會挑最便宜的路，多半是沒修補的漏洞，而不是數學。不過 DKIM 的例子有侷限，郵件簽章價值低，不能直接類推到付款或長期機密。實務上可以兩件事並行：先補漏洞，同時盤點哪些加密日後換得掉。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "觀點文章，未涉及特定產品"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Schneier on Security",
+   "title": "On the AI Cryptography “Crisis”",
+   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "time": "2026-12-29T20:04:53+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "Bruce Schneier",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

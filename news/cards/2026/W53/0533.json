@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0533",
+ "title": "憑證機構 Magnolia 加一台「簽章機」，被駭也藏不住假憑證",
+ "line": "只簽前後一致的公開紀錄，偽造的憑證一定留下痕跡",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T10:09:25+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Magnolia"
+  ],
+  "keyword": [
+   "Merkle Tree Certificates",
+   "憑證機構",
+   "HSM",
+   "憑證透明度"
+  ]
+ },
+ "summary_html": "憑證機構 Magnolia 說明如何用 Merkle 樹憑證當最後防線。這種新做法不逐張簽發憑證，而是對公開紀錄的雜湊樹簽章，沒進紀錄的憑證就等於不存在。團隊在憑證系統與硬體安全模組之間多放一台「簽章機」，只提供一個功能：確認新的樹是由舊的樹接續而來才簽。只有這台機器能向硬體安全模組取得簽章。作者認為，「只簽前後一致的樹」遠比「把整套網域驗證都做對」容易守住。即使攻擊者利用零時差漏洞騙到假憑證，也無法從紀錄中抹掉，網站擁有者監看紀錄就能發現，瀏覽器可以凍結紀錄或撤銷一段範圍，不必讓整個機構失去信任。",
+ "dive_html": "值得借用的是思路：承認外圍可能被攻破，再把最重要的規則縮成一件小事，放到獨立機器執行。程式簽章、遊戲更新檔發布都能照做。前提是真的有人監看公開紀錄，沒人看的話，留下痕跡也只是事後證據。",
+ "image": {
+  "url": "https://blog.magnolia-ca.eu/images/magnolia_signer.png",
+  "source_url": "https://blog.magnolia-ca.eu/signer/",
+  "name": "blog.magnolia-ca.eu"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "架構設計文章，未涉及已知漏洞"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+   "url": "https://blog.magnolia-ca.eu/signer/",
+   "time": "2026-12-29T10:09:25+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "14 points",
+   "family": "blog.magnolia-ca.eu",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

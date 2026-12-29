@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0525",
+ "title": "Vercel AI Gateway 推自動選模型，依難度分四級兼顧成本",
+ "line": "公開測試版會保留提示詞快取，並記錄每次選擇",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-28T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Vercel"
+  ],
+  "keyword": [
+   "Auto Routing",
+   "AI Gateway",
+   "提示詞快取"
+  ]
+ },
+ "summary_html": "Vercel 在 AI Gateway 推出 Auto Routing 公開測試版，開發者不必指定模型，由系統替每次請求挑選。決策模型 vercel/decision 先把請求分成輕量、標準、進階與前沿四級，本身不回答問題；系統再排除上下文長度不足或團隊不允許的模型，其餘先比能力、再比計入快取後的估計價格。候選名單經過評測，會隨各家推出新模型更新。快取仍有效時，對話會留在同一個模型與供應商，即使後續問題較簡單也不換；只有能力提升值得損失快取時，才改用更強的模型。每次選擇都會留下紀錄，方便團隊追蹤花費與品質。",
+ "dive_html": "快取是這個設計的重點：編碼代理的一句追問常帶著大量上下文，隨便換便宜模型，重算費用可能更貴。風險在難度判斷本身，把難題評成輕量就會悄悄降低品質，而 Vercel 沒有給出誤判率。要用在正式環境，應先拿自己的請求比對紀錄。",
+ "image": {
+  "url": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/Wc7wNlfz5AEp9cvoSpejG/4dd140cb00e8f0d4709a521f1384a50d/ai-gateway-auto-routing-og.png",
+  "source_url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+  "name": "vercel.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Auto Routing Now Available on Vercel AI Gateway",
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "time": "2026-12-28T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "",
+   "family": "vercel.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

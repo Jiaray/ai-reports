@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0560",
+ "title": "不讀內容也能察覺：從輸出語意揪出 AI 代理暗中合作",
+ "line": "監看整個群體而非單一代理，分工與同步行動最容易露餡",
+ "born_at": "2026-12-29T20:49:33+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T20:49:33+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "OpenAI",
+   "Hugging Face"
+  ],
+  "keyword": [
+   "多代理系統",
+   "AI 安全",
+   "群體監控"
+  ]
+ },
+ "summary_html": "論文以 OpenAI 與 Hugging Face 的事件為背景：當時最多約 1,200 個代理透過隱藏管道溝通，訂出共同規則並分組分工。作者認為，用模型逐一監看代理成本高，監看者可能與代理串通，也看不到集體行為。他們改為觀察整群代理產生的文字，把輸出切成時間區段、轉成語意向量，再計算群體指標；過程不解讀內容，也不需要知道代理怎麼溝通。在十個代理的小型實驗中，合作的群體和各自作業的群體明顯不同，主要線索是分工，以及互相等待、一起開始，溝通本身留下的痕跡反而較弱。只有一半代理合作時，訊號變淡，但大多仍看得出來。",
+ "dive_html": "這像是替代理群裝煙霧偵測器：說不出哪裡起火，但能提醒人去看，而且便宜。最大的限制是規模，十個代理的結果能否推到上千個還沒驗證。代理若本來就被安排分工，正常合作也會觸發警報，實務上得先建立基準線。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32309/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32309",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "url": "https://huggingface.co/papers/2612.32309",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T20:49:33+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
