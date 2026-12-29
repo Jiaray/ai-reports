@@ -3,7 +3,7 @@
    還沒搜尋時最上面是推薦區（picks.js）。店家 data.json、推薦 events.json 各自載入，一份失敗另一份照常。
    搜尋與營時判斷在 search.js（trip-materials 抹型別產生，掛 AIR.trip）。
    工具列（首頁｜旅遊｜版面）用 bar.js；樣式在 travel.css（.tv-*，藍圖、地圖、一般三種外觀）。
-   網址 #<搜尋字>：開頁即搜尋；之後打字不改網址。#<事件代號>（JP-sapporo-snow-festival）：釘住並展開那一件。 */
+   網址 #<搜尋字>：開頁即搜尋；之後打字不改網址。推薦的一件點了開 event.html；按上一頁回來，搜尋字、排序、捲到哪都還在。 */
 (() => {
   'use strict';
   const A = window.AIR;
@@ -13,12 +13,7 @@
   const app = document.getElementById('app');
   const $ = (id) => document.getElementById(id);
 
-  function el(tag, attrs, ...kids) {
-    const n = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs || {})) if (v !== null && v !== undefined && v !== false) n.setAttribute(k, v === true ? '' : String(v));
-    for (const k of kids) if (k !== null && k !== undefined && k !== false && k !== '') n.append(k);
-    return n;
-  }
+  const { el } = A.picks;
   const SVG = (d, w = 16) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
   const ICO = {
     search: SVG('M10.5 17.5a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-4.5-4.5', 18),
@@ -69,9 +64,12 @@
   let storesError = '';
   let touched = false;     // 點過搜尋框或打過字：快捷鈕、時間、最近搜尋從此留著（失去焦點就收，按鈕會在點下去之前消失）
   let hadText = false;
+  // 點進推薦的一件時把這頁的樣子記在瀏覽紀錄裡，按上一頁回來就照原樣畫（瀏覽器沒把整頁留著時才用得到）
+  const nav = performance.getEntriesByType('navigation')[0];
+  const back = nav && nav.type === 'back_forward' && history.state && history.state.travel;
   const picks = A.picks.create({
-    el, ico, box: picksBox, hasStores: () => !!stores,
-    search: (t) => { const away = picksAway(); setQuery(t); if (t && away) toBar(); },
+    ico, box: picksBox, saved: back && back.picks,
+    onOpen: () => history.replaceState({ travel: { q: q.value, y: window.scrollY, picks: picks.state() } }, ''),
   });
 
   const mainTop = () => $('main').getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(omniBar).top) || 0);
@@ -92,10 +90,6 @@
     $('recent').hidden = !touched || has || !recent.length;
     if (!$('recent').hidden) drawRecent();
     const hits = picks.render(v.trim());
-    if (began) {
-      picks.open('');
-      if (T.isEventId(hashText())) history.replaceState(null, '', location.pathname + location.search);
-    }
     if (stores) stores.render(v, hits);
     else if (storesError && !$('res').querySelector('.load-error')) $('res').replaceChildren(el('li', { class: 'load-error', role: 'alert' }, storesError));
     $('quick').hidden = $('clock').hidden = !touched || !stores;
@@ -208,26 +202,15 @@
   q.addEventListener('focus', () => { if (!touched) { touched = true; refresh(); } });
 
   const hashText = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; /* 壞掉的跳脫當沒帶 */ } };
-  /** 網址：事件代號就釘住那一件，其餘當搜尋字 */
-  function route(byUser) {
-    const v = hashText();
-    if (T.isEventId(v)) {
-      if (q.value.trim()) setQuery('');
-      picks.open(v, byUser);
-    } else {
-      picks.open('');
-      setQuery(v);
-    }
-  }
-  window.addEventListener('hashchange', () => route(true));
-  route(false);
+  window.addEventListener('hashchange', () => setQuery(hashText()));
+  setQuery(back ? back.q : hashText());
   // 每分鐘重算「現在」；焦點在搜尋框時不動店家，推薦照畫，過了午夜才會換日
   setInterval(() => {
     if (composing) return;
     if (document.activeElement === q) picks.render(q.value.trim()); else refresh();
   }, 60000);
 
-  picks.load().then(refresh);
+  picks.load().then(refresh).then(() => { if (back) window.scrollTo(0, back.y); });
   A.getJSON('data.json').then((d) => { stores = start(d); })
     .catch((err) => { storesError = `店家資料載入失敗（${err.message}），重新整理再試一次。`; })
     .then(refresh);
