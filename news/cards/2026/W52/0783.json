@@ -5,8 +5,8 @@
  "line": "CUDA 核心增到 7,168 個，超過 A100，但功耗限制了效能",
  "born_at": "2026-12-23T14:55:42+08:00",
  "first_reported_at": "2026-12-23T13:00:00+08:00",
- "updated_at": "2026-12-23T14:55:42+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T20:54:39+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -65,9 +65,31 @@
    "kind": "media",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "ComputerBase",
+   "title": "Jetzt auch für GeForce: Modder schalten bis zu 20 Prozent mehr CUDA-Kerne frei",
+   "url": "https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/",
+   "time": "2026-12-29T20:00:00+08:00",
+   "added_at": "2026-12-29T20:54:39+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T20:54:39+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "開源專案 nv-uefi-unlocker 的開發者 12 月 28 日在 GitHub 公布，部分 GeForce 顯示卡不必改硬體就能啟用被關閉的運算單元。RTX 4080 由 9,728 個 CUDA 核心增到 9,984 個，運算效能提高 2.64%，100 輪壓力測試沒有出錯；RTX 2060 行動版增加 20%，由 1,920 個變成 2,304 個。RTX 2080 Ti 與 RTX 4070 Ti Super 也有成功案例，增幅分別為 5.9% 與 3%。",
+   "update": "開發者用軟體解鎖 GeForce 隱藏核心，RTX 2060 行動版多 20%、RTX 4080 多 2.6%",
+   "refocus": false,
+   "dive_html": "原本只有一人改一張伺服器卡，現在多款消費級顯示卡都能重現，而且不必動硬體。不過新卡增幅只有 2% 到 3%，還可能影響保固與穩定，實用價值有限。"
+  }
+ ],
  "heat": {
   "outlets": 1,
   "regions": 0,

@@ -5,8 +5,8 @@
  "line": "命名 sHBM，三星與美光也在開發，商用約 2030 年前後",
  "born_at": "2026-12-29T08:55:15+08:00",
  "first_reported_at": "2026-12-29T07:18:25+08:00",
- "updated_at": "2026-12-29T08:55:15+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T20:54:39+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -48,7 +48,8 @@
    "sHBM",
    "3D 堆疊 DRAM",
    "混合鍵合",
-   "先進封裝"
+   "先進封裝",
+   "Coral Rapids"
   ]
  },
  "summary_html": "《韓國經濟日報》報導，SK 海力士把 3D 堆疊 DRAM 命名為「sHBM」，正在清州封裝廠安裝驗證設備，目標 2027 年推出原型；三星與美光的同類產品稱 zHBM、vHBM，業界估 2030 年前後商用。現在的高頻寬記憶體放在 GPU 旁邊，新做法直接疊在 GPU 上方，縮短傳輸距離、降低延遲與耗電。美國新創 DensityAI 已找三星與 SK 海力士合作，設計每個模組至少 7 萬個輸入輸出通道，是 HBM4 的 34 倍以上。SK 海力士目前的底層晶片與整合封裝都和台積電合作，直接堆疊後由誰負責整合與最終封裝，成為新問題。成本與混合鍵合技術仍是挑戰。",
@@ -71,13 +72,34 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM",
+   "url": "https://www.ithome.com/1/049/348.htm",
+   "time": "2026-12-29T19:03:24+08:00",
+   "added_at": "2026-12-29T20:54:39+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T20:54:39+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "SK 海力士正在美國聖荷西招募 sHBM 研發人員，職缺寫明要與台積電、英特爾等晶圓代工夥伴合作；上個月另一份職缺直接把兩家公司列為重要客戶。外界因此猜測，英特爾伺服器處理器 Coral Rapids、Iron Rapids 可能採用疊在邏輯晶片上的 DRAM，英特爾沒有證實。SK 海力士 12 月 15 日在 IEDM 公布的晶圓鍵合技術，把記憶體單元與周邊電路分開製造再接合，稱最高輸入輸出速度可提升 15%。",
+   "update": "SK 海力士為 sHBM 在美徵才，職缺點名台積電與英特爾為重要客戶",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,
