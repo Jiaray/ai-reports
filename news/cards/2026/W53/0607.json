@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0607",
+ "title": "不用 GPS 和 IP，網站靠連線延遲就能猜出你在哪裡",
+ "line": "Roughly Here 向約 56 台伺服器量測，用光速推算範圍",
+ "born_at": "2026-12-29T21:02:10+08:00",
+ "first_reported_at": "2026-12-29T14:49:00+08:00",
+ "updated_at": "2026-12-29T21:02:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "person": [
+   "Gage Berghoff"
+  ],
+  "keyword": [
+   "Roughly Here",
+   "網路延遲",
+   "定位",
+   "VPN"
+  ]
+ },
+ "summary_html": "開發者 Gage Berghoff 在耶誕期間推出網站 Roughly Here，不看 IP 位址，也不用 GPS，只憑網路延遲估計訪客位置。原理是光在光纖中每秒約走 20 萬公里，若一來一回花 10 毫秒，伺服器最遠只會在 1,000 公里內。瀏覽器先連到散布各地的伺服器鎖定大致區域，再挑附近的加測，總共約 56 台，從 43 國 238 台中選出。每台量測多次取最短時間，在地圖上畫圈，重疊處就是可能位置；演算法還會參考 293 條海底電纜的走向，並扣除家中網路造成的延遲。",
+ "dive_html": "只要打開網頁就能量測，靠 VPN 換 IP 未必藏得住大致位置，這是隱私工具要補的缺口。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/2/2-7af8ef60b07a5563/article-1280x720.399e9eaa.jpg",
+  "source_url": "https://www.computerbase.de/news/internet/roughly-here-webseite-schaetzt-den-standort-anhand-von-netzwerklatenzen.101015/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Ohne GPS und IP-Ortung: Webseite nutzt Lichtgeschwindigkeit zur Standortbestimmung",
+   "url": "https://www.computerbase.de/news/internet/roughly-here-webseite-schaetzt-den-standort-anhand-von-netzwerklatenzen.101015/",
+   "time": "2026-12-29T14:49:00+08:00",
+   "added_at": "2026-12-29T21:02:10+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

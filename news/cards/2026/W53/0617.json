@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0617",
+ "title": "pbakaus/impeccable：教 AI 編碼代理做出不像套版的介面",
+ "line": "24 個指令加 63 條規則，專抓紫藍漸層這類 AI 味設計",
+ "born_at": "2026-12-29T21:02:10+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-29T21:02:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Impeccable",
+   "代理技能",
+   "介面設計",
+   "Claude Code"
+  ]
+ },
+ "summary_html": "Impeccable 是裝在編碼代理裡的設計技能集，用來去除 AI 產生介面常見的套版感，例如通篇 Inter 字體、紫到藍漸層、卡片包卡片。使用者可對指定元件下指令：`bolder` 加強視覺，`quieter` 收斂，`critique` 依易用性準則評分並排出優先修正順序，`audit` 檢查無障礙、效能、主題與響應式，問題分成 P0 到 P3。另有 63 條固定規則偵測常見毛病，不需要模型或 API 金鑰。先執行 `init`，它會讀程式碼並寫成產品說明檔，供後續指令參考。支援 Claude Code、Codex、GitHub Copilot、Gemini CLI 等近二十種工具，一行指令就能安裝。",
+ "dive_html": "它把「好看一點」變成具名的動作與明確範圍，讓代理有事可做，這個思路比規則本身更值得借用。63 條固定規則不靠模型，放進自動檢查也不花錢。README 自承最擅長改既有介面，從零設計較難；規則反映作者的審美，團隊已有設計規範時要先寫進說明檔。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/f0f45b4569fb72a27192acf19401f5beedcd24f7bfaea3e3daee2397dc3f1de7/pbakaus/impeccable",
+  "source_url": "https://github.com/pbakaus/impeccable",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "pbakaus/impeccable - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "url": "https://github.com/pbakaus/impeccable",
+   "time": null,
+   "added_at": "2026-12-29T21:02:10+08:00",
+   "heat_raw": "+528 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

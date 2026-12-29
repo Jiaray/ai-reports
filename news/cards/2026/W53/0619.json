@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0619",
+ "title": "shinyobjectz/raea：讓 AI 用 React 寫影片、3D 與遊戲並本機渲染",
+ "line": "以 Rust 與 Bevy 打造，引擎免費，目前仍不穩定",
+ "born_at": "2026-12-29T21:02:10+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-29T21:02:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "raea",
+   "Bevy",
+   "React",
+   "程式化影片"
+  ]
+ },
+ "summary_html": "raea 是用程式產生影片、動態圖像、3D 與遊戲的引擎，使用者在聊天視窗描述需求，由自己的 AI（Claude、ChatGPT、Kimi 或本機模型）寫成 React 與 TypeScript，再用自己的顯示卡渲染。核心以 Rust 與 Bevy 開發，支援 macOS、Linux、Windows。近期版本加入可手動剪輯的時間軸、可走進去並釘上註解的 3D 場景，以及把留言直接交給代理修改的審閱頁。安裝程式會同時加入代理技能，讓 Claude Code 等工具知道怎麼撰寫、渲染與檢查。引擎與 App 免費，雲端儲存與團隊功能收費。README 說明目前仍不穩定，Linux 與 Windows 尤其如此。",
+ "dive_html": "選 React 是聰明的做法，因為模型本來就熟，不必學新語法；手動修改會寫回場景程式碼，人和代理就能輪流編輯同一份檔案。對遊戲團隊，適合快速做宣傳短片或玩法原型。README 自己標明不穩定、更新又頻繁，不宜放進正式產線。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2",
+  "source_url": "https://github.com/shinyobjectz/raea",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "shinyobjectz/raea - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+   "url": "https://github.com/shinyobjectz/raea",
+   "time": null,
+   "added_at": "2026-12-29T21:02:10+08:00",
+   "heat_raw": "+222 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

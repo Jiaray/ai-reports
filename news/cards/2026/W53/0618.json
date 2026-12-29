@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0618",
+ "title": "infiniflow/ragflow：文件理解見長的開源 RAG 引擎，已推出 1.0",
+ "line": "可把文件編成維基、圖譜與心智圖，答案附引用來源",
+ "born_at": "2026-12-29T21:02:10+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-29T21:02:10+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "InfiniFlow"
+  ],
+  "keyword": [
+   "RAGFlow",
+   "檢索增強生成",
+   "知識圖譜",
+   "代理"
+  ]
+ },
+ "summary_html": "RAGFlow 是開源的檢索增強生成引擎，讓語言模型根據企業文件回答問題，11 月 6 日推出 1.0.0。它強調先理解複雜版面再切段，支援 Word、簡報、Excel、PDF、掃描檔與網頁，並提供多種切段範本；切段結果可以視覺化檢查，回答附上可追溯的引用。8 月加入「知識編譯」，能把文件或整個資料集編成維基、圖譜、樹狀結構、心智圖與時間軸；同月推出的代理式檢索會拆解問題、多輪查找並驗證證據，深度分低、中、高、極高四級。另可同步 Google BigQuery 與網站地圖內容。可自行架設，也有雲端服務。",
+ "dive_html": "企業問答失準，常常是文件解析就出錯，RAGFlow 把力氣放在前段是對的方向。知識編譯則是把每次臨時檢索，變成事先整理好的知識，適合規章、規格書這類穩定內容。功能多也代表架設與維運較重，小型專案先評估是否需要整套；README 沒有列出準確率比較。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/2328c9dcb82e64e2e0dc3f9713c01943de7ac7fc08edc801024a39d87de23224/infiniflow/ragflow",
+  "source_url": "https://github.com/infiniflow/ragflow",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "infiniflow/ragflow - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "url": "https://github.com/infiniflow/ragflow",
+   "time": null,
+   "added_at": "2026-12-29T21:02:10+08:00",
+   "heat_raw": "+273 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
