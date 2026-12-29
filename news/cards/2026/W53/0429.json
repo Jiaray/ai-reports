@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0429",
+ "title": "GPT-6.3 Astra 從零重寫 42 套大型軟體，Opus 5.6 居資安黑箱測試之首",
+ "line": "開放權重的 DeepSeek 在 100 個資安環境解出 37 個，全程沒有拒答",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "DeepSeek"
+  ],
+  "keyword": [
+   "ProgramBench",
+   "InferenceBench",
+   "BB Arena",
+   "Claude Opus 5.6",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "據 AINews 整理的年底評測，GPT-6.3 Astra（max）在 ProgramBench 從零重建 200 個大型軟體專案中的 42 個，包括 ffmpeg 與 sqlite，創下紀錄。Claude Opus 5.6 在 InferenceBench 排名第一，評測者說它是首個寫出 megakernel 的模型。資安方面，BB Arena 設了 100 個看不到原始碼的隔離環境，Opus 5.6 解出 44 個，但有 38 次拒答；開放權重的 DeepSeek-V4.1-Flash-1214 解出 37 個、沒有拒答。作者另外指出，AI 幾分鐘就能找到漏洞，而 822 份真實漏洞懸賞報告的結案中位數是 45 天。",
+ "dive_html": "最該注意的是最後一組對比：找漏洞以分鐘計、修漏洞以週計，防守方的瓶頸在修補流程而不是偵測。DeepSeek 與 Opus 只差 7 個環境，又沒有拒答，代表限制封閉模型擋不住想用的人。這些成績多來自評測者的社群貼文，方法細節在整理內容裡看不到。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Evals, Quantization, and Agent Cost Benchmarks: Frontier coding, kernel, and security evals:",
+   "url": "https://latent.space/p/ainews-declaude/#item-6",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

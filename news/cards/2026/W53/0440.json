@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0440",
+ "title": "開源郵件伺服器 mailcow 示警：網頁信箱漏洞遭攻擊，全部信箱恐曝光",
+ "line": "只有 12 月 28 日的 2026-12b 版修好，本月稍早更新過的也要再更新",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T11:01:25+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "mailcow"
+  ],
+  "keyword": [
+   "SOGo",
+   "mailcow 2026-12b",
+   "Dovecot",
+   "Docker"
+  ]
+ },
+ "summary_html": "開源郵件伺服器套件 mailcow 12 月 28 日警告，攻擊者正在利用內建網頁信箱與行事曆服務 SOGo 的漏洞。不必登入就能讀取 SOGo 容器內的檔案，而檔案裡的資訊可能讓人進入伺服器上每一個信箱，因為 SOGo 持有郵件儲存服務 Dovecot 的內部主憑證。唯一修好的版本是 2026-12b，12 月 16 日的 2026-12 與 17 日的 2026-12a 都沒有包含修補。只看版本號分不出來，因為修補前後的 SOGo 都是 5.12.14，差別在容器映像檔：sogo-mailcow 要到 5.12.14-2，dovecot-mailcow 要到 2.3.21.1-7。",
+ "dive_html": "信箱被看光等於各種服務的重設密碼信都被看光，危害會一路擴大。自架的團隊今天就該更新，並用映像檔標籤確認，不要相信畫面上的版本號。更新完要回頭查網頁伺服器紀錄；若有可疑讀取，信箱密碼與信中寄過的憑證都要換。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+  "source_url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "mailcow 2026-12a 以前、有執行 SOGo 的安裝（預設開啟）；CVE 與嚴重度原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "執行 ./update.sh 更新到 2026-12b；手動設過 DOVECOT_MASTER_PASS 的要另外更換；暫時不能更新的設 SKIP_SOGO=y 停用網頁信箱，或套用官方發布說明的 nginx 規則"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "time": "2026-12-29T11:01:25+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

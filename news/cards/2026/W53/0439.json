@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0439",
+ "title": "PaperCut 釋出緊急修補，駭客串聯最多四個漏洞入侵列印伺服器",
+ "line": "所有版本都受影響，更新後仍要檢查是否早已被入侵",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T11:36:54+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "PaperCut NG/MF 漏洞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "PaperCut"
+  ],
+  "keyword": [
+   "PaperCut NG",
+   "PaperCut MF",
+   "CVE-2026-160619",
+   "CVE-2026-160620",
+   "零時差漏洞"
+  ]
+ },
+ "summary_html": "列印管理軟體 PaperCut 釋出 NG 與 MF 的 26.0.8、25.0.15 版，一次修補七個漏洞，其中兩個為重大等級。公司說，攻擊者串聯最多四個漏洞、經過多個步驟，在對外的伺服器執行程式碼；已知有少數針對性攻擊，但還沒確定用了哪幾個漏洞的組合，部分漏洞是後續調查與測試才發現的。重大漏洞 CVE-2026-160619 影響 MF 的裝置整合功能，未登入者在特定條件下可執行程式碼；CVE-2026-160620 影響 NG 與 MF，攻擊者註冊與管理員名稱近似的帳號，就可能取得管理員權限。",
+ "dive_html": "修補版到位後，重點從擋入口轉為找痕跡：漏洞在修補前就被利用，更新不會趕走已經進來的人。列印伺服器常連著網域帳號，卻很少有人看紀錄，建議先查新增的管理員與異常帳號，再確認它有沒有必要對外開放。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+  "source_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "PaperCut NG、MF 在 Windows、Linux、macOS 的所有舊版；CVE-2026-160619、CVE-2026-160620（CVSS 4.0 均為 9.2，廠商自評）等七個漏洞；利用狀態：已遭利用。Hive、Pocket、Mobility Print、Print Deploy 不受影響"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 26.0.8 或 25.0.15；所有安裝都要檢查入侵跡象，包括已更新和不對外的伺服器"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "time": "2026-12-29T11:36:54+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

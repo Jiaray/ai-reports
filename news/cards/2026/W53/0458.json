@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0458",
+ "title": "新演算法破解無斷字古密碼，讀出麥第奇公爵未解信件",
+ "line": "只靠密文與語料庫，同時推斷符號邊界和密鑰",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學",
+   "文化藝術"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IT"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "person": [
+   "Cosimo I de' Medici"
+  ],
+  "keyword": [
+   "替換密碼",
+   "歷史檔案",
+   "期望最大化演算法"
+  ]
+ },
+ "summary_html": "歷史檔案裡有數千封以替換密碼寫成的外交與私人信件，許多至今沒人讀懂；最難的是密文沒有分隔，一個符號可代表多個字母，不同符號又可能代表同一字母，還夾雜無意義符號。論文提出非監督式方法，用正則化的期望最大化演算法，只靠密文與候選語言的一般語料，同時推斷符號邊界與密鑰。在七份已知答案、沒有分隔的歷史密碼上，平均表現優於受測的現有方法。它也解開一封沒有密鑰留存的柯西莫一世·德·麥第奇信件，得到讀得通、與史料相符的義大利文。",
+ "dive_html": "過去要先由人猜出符號怎麼切，這個方法省掉最費工的一步，可能讓檔案館批次處理沒人碰的信件。作者已提供網頁介面。它也有明確界線：若密文已切好、每個符號只對應一個字母，現有工具仍可能更好；破解的是古典密碼，與現代加密安全無關。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38874/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.38874",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "url": "https://huggingface.co/papers/2612.38874",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "+0",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0457",
+ "title": "Coding-WAM：機器人動手前，先讓 AI 寫程式在模擬世界演練",
+ "line": "真機把沒看過的罐子放到指定位置，30 次成功 24 次",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Coding-WAM",
+   "世界動作模型",
+   "數位分身",
+   "RoboTwin 2.0"
+  ]
+ },
+ "summary_html": "世界動作模型會先預測任務影片，再照著控制機器人，預測錯了動作也跟著錯。論文提出 Coding-WAM：先用一張含深度的影像建立現場的物理分身，由編碼代理把指令寫成程式，在模擬中反覆修改到成功，再把成功過程從機器人視角渲染成影片，供模型對照即時畫面執行。在 RoboTwin 2.0 七項沒看過的任務中，同一模型使用分身影片的平均成功率為 61.6%，使用真人示範影片為 54.6%。真機測試把沒看過的罐子放到指定位置，30 次成功 24 次。",
+ "dive_html": "它把「想清楚」和「做得準」分開：程式負責驗證計畫，學習模型負責適應現場，新任務也不必再拍真人示範。成績仍受限於能不能把現場建成可靠的模擬，布料、液體這類難模擬的東西可能就不適用。真機只測一種放置任務，論文摘要也沒有交代演練要花多久。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.42338/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.42338",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Code2World2Action: Code-Guided World Action Models",
+   "url": "https://huggingface.co/papers/2612.42338",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

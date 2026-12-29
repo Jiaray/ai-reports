@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0427",
+ "title": "SandAI 開源 MAGI-2：4,820 億參數，一次生成影片與立體聲",
+ "line": "每次只啟用約 270 億參數，可輸出 720p 影片，也支援華為與摩爾線程晶片",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SandAI",
+   "vLLM"
+  ],
+  "keyword": [
+   "MAGI-2 Base",
+   "影片生成",
+   "開源模型",
+   "混合專家"
+  ]
+ },
+ "summary_html": "據 AINews 整理，SandAI 在 GitHub 與 Hugging Face 開源影音生成基礎模型 MAGI-2 Base，總參數 4,820 億，每個 token 約啟用 270 億。模型支援文字、參考素材與圖片生成影片，可控制首幀，16 步就能同步產生 540p 或 720p 影片（每秒 25 或 12.5 幀）與 44.1 kHz 立體聲。推論框架 vLLM-Omni 首日支援，可在 Nvidia、AMD、Intel 的 GPU，以及華為昇騰、摩爾線程 MTT S5000 上執行。",
+ "dive_html": "開放權重又同時生成畫面與聲音，讓團隊有機會自架而不必按次付費。不過整理內容只有規格，沒有和封閉模型的畫質比較；4,820 億參數即使稀疏啟用，載入仍要大量記憶體，一般工作室未必跑得動。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Releases: BSD Conjecture Proof Claim, Kimi K3.2 Flash, MAGI-2, and Open Robotics: MAGI-2 Base (SandAI)",
+   "url": "https://latent.space/p/ainews-declaude/#item-3",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

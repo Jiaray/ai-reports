@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0446",
+ "title": "失落 38 年，1988 年莫里斯蠕蟲原始碼找到了，癱瘓網路的主因也改寫",
+ "line": "模擬 6 萬台主機後發現，問題不在「七分之一」的重複感染設定",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T10:54:04+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Stratosphere"
+  ],
+  "person": [
+   "Sebastian Garcia",
+   "Robert Morris",
+   "Gene Spafford"
+  ],
+  "keyword": [
+   "莫里斯蠕蟲",
+   "惡意程式史",
+   "40C3"
+  ]
+ },
+ "summary_html": "研究者 Sebastian Garcia 在第 40 屆混沌通訊大會與部落格公布，他花了兩年多找到 1988 年莫里斯蠕蟲的原始碼。這份程式曾是審判證物，之後便下落不明，外界只能靠一份刻意刪改的反組譯版本理解它。他寫信詢問 30 多名當年的分析者都沒有結果，最後由一個不便具名的機構提供磁帶副本。流傳多年的說法是，蠕蟲因為每七次有一次不檢查重複感染而癱瘓網路。團隊模擬 1988 年約 6 萬台主機的網路，改成每次都檢查，結果網路還是癱瘓。真正原因是被標記要結束的蠕蟲仍會繼續攻擊，約 23 分鐘才停，新感染來得比舊的死得快。",
+ "dive_html": "這個案例對今天寫自動重試、排程與 AI 代理的人仍然適用：停止指令若要等手上工作做完才生效，在高負載下就等於沒停。研究也提醒，教科書上的事故原因可能只是大家互抄。模擬靠的是對當年網路的估計，結論仍取決於那些參數。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "歷史研究，不涉及現行系統"
+  },
+  {
+   "name": "處置",
+   "html": "不需處置"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "time": "2026-12-29T10:54:04+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "8 points",
+   "family": "stratosphereips.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

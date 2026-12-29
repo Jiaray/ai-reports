@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0454",
+ "title": "ContrastFlow：不必重新訓練，讓機器人看準目標再動手",
+ "line": "遮住模型正在注意的畫面做對照，放大差異來修正動作",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ContrastFlow",
+   "機器人策略",
+   "視覺語言動作模型",
+   "LIBERO-PRO"
+  ]
+ },
+ "summary_html": "研究發現，通用機器人模型遇到新場景時，注意力其實已找到該看的區域，產生的動作卻仍沿用訓練場景的習慣。團隊提出 ContrastFlow，把被注意的畫面遮掉，得到模型自己的負面參考，再放大有無這些畫面時的預測差異，讓動作依據眼前目標。它只在執行時使用，不需額外訓練或輔助模型。方法改善了 π0.5 與 Cosmos3 在 LIBERO-PRO 分布外測試與 RoboLab 120 項模擬任務的表現；真實環境的四項精細操作中，五款模型都有進步，動作計畫的變異約減半。",
+ "dive_html": "重要的是診斷：問題不在看不到，而在看到了沒用上，所以不必加資料就能補救。它跨三種架構都有效，已部署的機器人也可能直接套用。限制是前提為模型注意力大致正確，若一開始就看錯地方，放大差異可能錯得更遠；論文摘要沒有列出各任務的成功率。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27445/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.27445",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "url": "https://huggingface.co/papers/2612.27445",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "+5",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

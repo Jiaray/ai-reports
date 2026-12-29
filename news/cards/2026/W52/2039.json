@@ -5,8 +5,8 @@
  "line": "TRACE Act 要 Hugging Face、GitHub 這類平台留存上傳者與下載者的個資",
  "born_at": "2026-12-27T14:49:22+08:00",
  "first_reported_at": "2026-12-27T07:38:35+08:00",
- "updated_at": "2026-12-27T14:49:22+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -74,13 +74,47 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Industry and Policy: U.S. TRACE Act (H.R. 11301) open-weight KYC bill",
+   "url": "https://latent.space/p/ainews-declaude/#item-20",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "American companies must protect 'open-weight' AI from regulatory capture",
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "time": "2026-12-29T07:38:45+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "64 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51096430",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T14:47:38+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 AINews 整理，TRACE Act（H.R. 11301）目前在委員會審查，對象是來自中國、俄羅斯、伊朗、北韓的模型，例如 DeepSeek、Qwen、Kimi、GLM；網頁、命令列與 API 下載都要驗證身分，平台須保存 IP 與模型紀錄兩年。量化版、微調、蒸餾、合併這類衍生檔案的上傳者，也要提出政府證件或實質受益人證明，平台每次違規最高罰 5 萬美元。楊立昆在巴黎演講時警告，下載罰則若再加上原始發布者的責任，等於扼殺開源 AI。",
+   "update": "美國 TRACE Act 擬連量化、微調版模型都要驗證上傳者身分，平台每次違規最高罰 5 萬美元",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 118,
    "ptt": 0,

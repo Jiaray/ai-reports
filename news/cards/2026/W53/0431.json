@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0431",
+ "title": "開發者讓三星摺疊機離線讀完 59 篇論文，約 102 萬 token",
+ "line": "只把 10.2 MB 快取留在 NPU，其餘從手機儲存空間串流讀取",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "三星"
+  ],
+  "person": [
+   "Miles Cranmer"
+  ],
+  "keyword": [
+   "Qwen4-35B-A3B",
+   "Galaxy Z Fold 8",
+   "裝置端推論",
+   "KV 快取"
+  ]
+ },
+ "summary_html": "據 AINews 整理，一名開發者在三星 Galaxy Z Fold 8 的 NPU 上離線執行 Qwen4-35B-A3B，處理 59 篇論文共 1,016,824 個 token。做法是只把 10.2 MB 使用中的 KV 快取留在 NPU，較舊的內容以唯讀方式從 UFS 4.0 儲存空間串流，重新載入約 0.7 秒。同期的極小模型實驗還有兩例：Miles Cranmer 用 GPT-6.3 Astra 與符號迴歸工具 PySR 找出含權重只有 154 位元組的手寫數字分類器，準確率 95%；另一名開發者把 12.5 MB 的擴散模型塞進字型檔，約 300 毫秒產生一張圖。",
+ "dive_html": "關鍵在把長文的歷史丟到儲存空間，而不是全塞記憶體，這讓手機處理整批私人文件有了可行路徑。整理內容沒提讀完要多久、耗多少電，也沒有驗證長文問答的正確率，離日常使用還差這幾項。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Inference Systems, Edge Compression, and Post-Training Research: On-device 1M context and extreme model compression:",
+   "url": "https://latent.space/p/ainews-declaude/#item-10",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

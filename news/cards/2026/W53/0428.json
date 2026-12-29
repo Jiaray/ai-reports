@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0428",
+ "title": "MOBIUS-1 Flash 開源：不生成文字、只給機率的 90 億參數決策模型",
+ "line": "開發團隊自測決策基準 93.1%，每次判斷約 70 毫秒",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T14:27:20+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "vLLM"
+  ],
+  "keyword": [
+   "MOBIUS-1 Flash",
+   "決策模型",
+   "Loop Transformer",
+   "Apache-2.0"
+  ]
+ },
+ "summary_html": "據 AINews 整理，vLLM Semantic Router 團隊以 Apache-2.0 授權釋出 90 億參數的 MOBIUS-1 Flash。它讀入文字、圖片、影片或 PDF，不寫出文字，直接給是非、選擇或評分題的機率。團隊自測在 Decision Bench 得 93.1%，高於 Claude Sonnet 5 與 GPT-5.6 Luna 的 92.6%，低於 Microsoft Decision 1.1 的 95.0% 與 Gemini Decision 2 的 94.6%。每次判斷約 70 毫秒；在單張 AMD Instinct MI325X 上，讀一次 2,000 token 文件回答 64 題需 222 毫秒，分開呼叫則要 4.5 秒。INT4 權重約 6.4 GiB。",
+ "dive_html": "分類、審核、路由這類工作本來就只要一個答案，拿通用模型逐字生成是浪費；這種模型的價值在於便宜、快，而且機率可以直接設門檻。分數是開發團隊自己跑的，差距也只有 0.5 個百分點，導入前最好用自家資料再測一次。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Releases: BSD Conjecture Proof Claim, Kimi K3.2 Flash, MAGI-2, and Open Robotics: MOBIUS-1 Flash (vLLM Semantic Router)",
+   "url": "https://latent.space/p/ainews-declaude/#item-4",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

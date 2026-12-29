@@ -5,8 +5,8 @@
  "line": "攻擊發生在 12 月 7 日，之後下載過套件的組織應檢查完整性",
  "born_at": "2026-12-29T08:49:13+08:00",
  "first_reported_at": "2026-12-29T01:00:54+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -87,13 +87,47 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "time": "2026-12-29T11:17:05+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "iThome 資安",
+   "title": "Ansible Galaxy遭零時差漏洞攻擊，官方緊急關閉套件分享平臺",
+   "url": "https://www.ithome.com.tw/news/181739",
+   "time": "2026-12-29T10:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T14:47:38+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "資安公司 StepSecurity 調查發現，攻擊者上傳到 Ansible Galaxy 的套件，是設計來在網站伺服器上執行並竊取憑證；最後一個會查詢資料庫裡使用者的 GitHub OAuth 權杖。目前沒有公開證據顯示權杖被取走或使用。Ansible 團隊已更換憑證、登出所有連線，但沒有說明使用者透過 GitHub 授予的權限是否一併撤銷。StepSecurity 建議，曾用 GitHub 登入 Galaxy 的人都到 GitHub 設定撤銷授權，並輪替發布用權杖；保留 CI 快取與內部鏡像，拿可信任的副本比對 12 月 7 日以後抓過的套件。",
+   "update": "Ansible Galaxy 入侵者鎖定使用者的 GitHub 權杖，曾用 GitHub 登入者應先撤銷授權",
+   "refocus": false,
+   "dive_html": "風險範圍從「下載過套件的人」擴大到「曾用 GitHub 登入的人」，就算本月沒下載也該撤銷授權。這一步幾分鐘就能做完，應排在比對套件之前。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 422,
    "ptt": 0,

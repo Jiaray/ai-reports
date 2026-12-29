@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0447",
+ "title": "北韓 IT 工作者的電腦裡裝什麼？研究者拆解工時與通訊軟體",
+ "line": "臥底接案規模擴大，讓這些內部工具意外流進外國資安偵測資料",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-28T23:29:19+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "KP"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Peter Kálnai",
+   "Ettore Bordoni"
+  ],
+  "keyword": [
+   "Jucheware",
+   "北韓 IT 工作者",
+   "40C3",
+   "逆向工程"
+  ]
+ },
+ "summary_html": "研究者 Peter Kálnai 與 Ettore Bordoni 在第 40 屆混沌通訊大會發表 39 分鐘演講，介紹他們稱為「Jucheware」的軟體：北韓 IT 工作者日常使用的工時追蹤、通訊與 VPN 工具。外界平常只看得到北韓的攻擊程式，對這類非攻擊用途的軟體所知很少；但冒名到外國公司接案的計畫擴大後，這些程式意外出現在國外的資安偵測資料裡。兩人展示介面並做逆向分析，發現有些程式會悄悄常駐、沒有使用者授權條款。過去曝光的北韓軟體還有紅星作業系統、Naenara 瀏覽器與 SiliVaccine 防毒軟體。",
+ "dive_html": "對有遠端外包的軟體與遊戲公司，這是一條新的偵測線索：與其只查履歷，不如看公司配發的電腦上有沒有不明工時或 VPN 程式常駐。這場是研究分享而不是偵測指南，介紹頁沒有列出可直接比對的特徵，要看完整演講才知道能用多少。",
+ "image": {
+  "url": "https://static.media.ccc.de/media/congress/2026/3595-a43a7b29-fe68-5640-9124-d8eda725fd84_preview.jpg",
+  "source_url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+  "name": "media.ccc.de"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "可能雇用到冒名遠端工作者的公司；沒有公布受害數量"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "time": "2026-12-28T23:29:19+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "16 points",
+   "family": "media.ccc.de",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

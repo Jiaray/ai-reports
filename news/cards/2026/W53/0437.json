@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0437",
+ "title": "翻牆工具 Lantern 遭駭後，官網下載的 Android 版仍用外洩金鑰簽章",
+ "line": "Google Play 版已換上傳金鑰，目前沒有假更新的公開證據",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T12:07:44+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Lantern",
+   "Google"
+  ],
+  "keyword": [
+   "VPN",
+   "簽章金鑰",
+   "APK",
+   "供應鏈安全"
+  ]
+ },
+ "summary_html": "非營利 VPN 工具 Lantern 12 月遭入侵，Android 與 Linux 的簽章金鑰外洩。The Hacker News 檢查發現，12 月 27 日釋出的測試版直接下載檔仍用同一把金鑰簽章。開發團隊是刻意保留：已安裝的 App 只接受原憑證簽署的更新，直接換金鑰會讓舊用戶收不到更新，而遷移機制還沒推出。Google Play 的上傳金鑰已經更換，且 Play 送到手機的 App 是用 Google 自己保管的另一把金鑰簽署，不在外洩範圍。受影響最大的，是所在地封鎖 Google Play、只能從官網或 GitHub 下載的人。公開紀錄沒有提到 Windows、macOS、iOS 版的金鑰外洩。",
+ "dive_html": "這是自行發布 APK 的團隊最怕的情境：簽章金鑰一旦外洩，換也不是、不換也不是。遊戲若有官網直載版，現在就該確認金鑰是否放在離線或硬體保管環境，並先把金鑰輪替機制做進 App，不要等出事才補。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+  "source_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "從 lantern.io 或 GitHub 直接下載 APK 的使用者；Linux 簽章金鑰也外洩；沒有證據顯示金鑰已被用來散布假更新"
+  },
+  {
+   "name": "處置",
+   "html": "直接下載版的金鑰遷移尚未推出；可用 Google Play 的地區改用 Play 版，其他人只從官方來源下載"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "time": "2026-12-29T12:07:44+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

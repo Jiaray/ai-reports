@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0442",
+ "title": "CISA 列入三個遭利用漏洞：SonicWall SMA 1000、Movable Type、RTE Web",
+ "line": "美國聯邦機構須在 12 月 31 日前修補，三天內要完成",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T12:00:00+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "SonicWall",
+   "Six Apart",
+   "Rocket Software"
+  ],
+  "keyword": [
+   "CVE-2026-152654",
+   "CVE-2026-139968",
+   "CVE-2026-155261",
+   "SMA 1000",
+   "Movable Type"
+  ]
+ },
+ "summary_html": "美國 CISA 12 月 28 日把三個漏洞列入已遭利用清單，要求聯邦機構 12 月 31 日前修補。第一個是 SonicWall SMA 1000 系列 VPN 設備管理介面的 CVE-2026-152654，未登入者若連得到管理介面，可讀取組態、修改安全設定；若也能連上 SSH，可能進一步控制作業系統。SonicWall 先前通報過疑似利用活動，當時還沒確認客戶遭入侵。第二個是內容管理系統 Movable Type 的 CVE-2026-139968，未登入者可能執行任意程式碼，上週才有另外兩個 Movable Type 漏洞被列入。第三個是終端機模擬器 RTE Web 的 CVE-2026-155261，攻擊者可把它當跳板連到內部主機。",
+ "dive_html": "SMA 1000 是遠端連線入口，危險程度最高，管理介面與 SSH 應先限制只有內部能連。Movable Type 常見於日系官網與活動頁，遊戲公司若有外包製作的舊站，可能沒人記得它還在，值得請廠商盤點。一週內連三個漏洞被利用，也代表攻擊者正盯著這套系統。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/_o8wuxa9voo.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181746",
+  "name": "iThome 資安"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "SonicWall SMA 1000 系列（CVE-2026-152654，CVSS 9.8）；Movable Type（CVE-2026-139968，CVSS 9.3）；Rocket Terminal Emulator Web Edition（CVE-2026-155261，嚴重度原文未提供）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "SMA 1000 更新到 12.4.3-04052；Movable Type 更新到 9.3.3、9.0.13 或 8.8.9；RTE Web 的修補版本原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "美國CISA警告SonicWall SMA 1000等3個系統的漏洞遭積極利用",
+   "url": "https://www.ithome.com.tw/news/181746",
+   "time": "2026-12-29T12:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

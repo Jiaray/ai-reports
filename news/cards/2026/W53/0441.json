@@ -1,0 +1,94 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0441",
+ "title": "VMware vCenter 重大漏洞公開 5 天就遭攻擊，69 秒匯出 1,500 筆目錄資料",
+ "line": "攻擊者還拿走簽章私鑰，修補後惡意管理帳號仍可能留著",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T12:00:00+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Broadcom",
+   "VMware",
+   "Hive Pro",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "CVE-2026-123903",
+   "vCenter",
+   "vSphere",
+   "SSO",
+   "SAML"
+  ]
+ },
+ "summary_html": "資安公司 Hive Pro 指出，Broadcom 11 月 24 日修補的 vCenter 身分驗證繞過漏洞 CVE-2026-123903，5 天後就有人利用公開的概念驗證程式，入侵日本一台暴露在網路上的 vCenter Server 8.0.0。攻擊者不需有效密碼就取得單一登入目錄的管理權限，建立名為 svcmon 的帳號並加入管理員群組，從利用漏洞起算 69 秒內匯出超過 1,500 筆目錄資料，還取得簽章私鑰、Kerberos 主金鑰與 28 個帳號的密碼驗證資料。持有簽章私鑰可能偽造身分權杖、繞過多因素驗證，但研究人員沒有看到實際偽造。攻擊者後續擴大控制的嘗試沒有成功。CISA 在這起攻擊 5 天後，把漏洞列入已遭利用清單。",
+ "dive_html": "vCenter 管著所有虛擬機，失守等於整個機房失守。因為攻擊者會留下帳號與偷走私鑰，11 月 29 日以後才修補的環境，不能只看版本號就安心。順序是先確認管理介面沒有對外，再升級、清查管理帳號，最後視情況換簽章憑證；換憑證會影響串接服務，要先排停機時間。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/cve-2026-123903_hive_pro.png",
+  "source_url": "https://www.ithome.com.tw/news/181750",
+  "name": "iThome 資安"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "VMware vCenter 8.0（8.0 U3m 以前）；CVE-2026-123903，CVSS 3.1 為 9.8；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "vCenter 8.0 升級到 8.0 U3m；檢查有沒有陌生的 SSO 管理帳號；私鑰可能外洩時輪替憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "VMware vCenter重大漏洞公開5天即遭利用，駭客69秒竊取逾1,500筆SSO目錄資料",
+   "url": "https://www.ithome.com.tw/news/181750",
+   "time": "2026-12-29T12:00:00+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

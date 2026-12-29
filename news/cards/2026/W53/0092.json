@@ -5,8 +5,8 @@
  "line": "攻擊程式已公開，自架客戶沒有修補版，原廠建議封鎖端點或關機",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T11:49:24+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 2,
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -87,6 +87,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "time": "2026-12-29T12:18:04+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
  "log": [
@@ -98,6 +110,14 @@
    "update": "HaloPSA 免登入漏洞出現實際攻擊，原廠釋出修補並要求自架客戶先離線",
    "refocus": false,
    "dive_html": "原本自架客戶沒有修補版、也沒看到攻擊，現在兩點都變了。自架者應先離線修補，再檢查有沒有陌生的管理員 API 金鑰與密碼重設紀錄，只更新版本不足以排除已遭入侵。"
+  },
+  {
+   "at": "2026-12-29T14:47:38+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Halo 表示，只在部分沒更新的自架伺服器看到漏洞遭利用；代管環境已全部修補並恢復上線，沒有遭入侵跡象。資安公司 Huntress 說，截至 12 月 28 日至少有一家組織受影響，公開的攻擊程式能建立管理員 API 金鑰、重設管理員密碼並在伺服器執行程式，該事件在擴大前已被控制，受害組織當時尚未安裝更新。這個漏洞還沒有 CVE 編號。自架客戶應更新到 2.250.115（穩定版）或 2.264.9（測試版），再依 Halo 公布的跡象清查 12 月 27 日以後的紀錄。",
+   "update": "Huntress 證實至少一家自架 HaloPSA 的組織遭攻擊，Halo 代管服務已修補並恢復上線",
+   "refocus": false
   }
  ],
  "heat": {

@@ -5,8 +5,8 @@
  "line": "公司不評論價格，業界稱調價將連續四年到 2029 年",
  "born_at": "2026-12-29T08:49:13+08:00",
  "first_reported_at": "2026-12-29T01:33:31+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -51,7 +51,11 @@
  },
  "summary_html": "《經濟日報》報導，台積電先進製程供不應求，傳 2027 年再漲價 5% 至 10%，幅度依製程與下單量而定。台積電 12 月 28 日表示不評論價格，並重申定價以策略為導向，而非以機會為導向。業界說，台積電去年第四季就告知客戶，2026 到 2029 年會連續四年調價；原因包括 AI 需求、生產成本與通膨。包含 A16 在內的 2 奈米家族產能嚴重不足，傳訂單已排到 2028 年以後，連輝達都不夠用。董事長魏哲家先前說，晶圓價格需要反映價值，但不會像記憶體那樣短期暴漲。公司前三季資本支出 406.4 億美元，全年估 600 億至 640 億美元。",
  "dive_html": "事先預告四年、每年小漲，用意是讓客戶能編預算，也避免被貼上趁機哄抬的標籤。真正的瓶頸是產能而非價格：排到 2028 年以後，較小的晶片設計公司就算付得起，也未必排得到，可能被迫留在較舊的製程。漲幅與排程都是業界說法，沒有公司證實。",
- "image": null,
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2022/02/08114550/shutterstock_1624848760.jpg",
+  "source_url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
+  "name": "科技新報"
+ },
  "fields": [
   {
    "name": "關鍵數據",
@@ -70,13 +74,58 @@
    "kind": "media",
    "region": "台灣",
    "rank": 2
+  },
+  {
+   "name": "科技新報",
+   "title": "傳明年先進製程漲價，台積電：與客戶合作提供價值",
+   "url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
+   "time": "2026-12-29T14:00:24+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+   "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+   "time": "2026-12-29T10:24:58+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "IT 之家",
+   "title": "台积电回应涨价传闻：不评论价格问题，公司定价为策略导向，而非机会导向",
+   "url": "https://www.ithome.com/1/049/014.htm",
+   "time": "2026-12-29T13:37:17+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-29T14:47:38+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "台積電 12 月 29 日再度回應，不評論價格，會持續與客戶緊密合作、提供價值。中央社報導，IC 設計廠第四季以來陸續透露，已接到台積電與聯電等晶圓代工廠通知，明年代工價格將調漲；為了維持毛利率，IC 設計廠也醞釀調漲自家產品售價。",
+   "update": "IC 設計廠稱已接獲台積電、聯電明年漲價通知，醞釀跟著調漲晶片售價",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 0,

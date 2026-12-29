@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0452",
+ "title": "Meta 開源 Stem Fission：把歌曲拆成人聲、鼓、貝斯，品質媲美原始分軌",
+ "line": "大型版需約 7 GB 顯示記憶體，小型版快約 40 倍",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T05:28:47+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Meta"
+  ],
+  "keyword": [
+   "Stem Fission",
+   "音源分離",
+   "開源模型"
+  ]
+ },
+ "summary_html": "Meta 研究團隊在 GitHub 釋出音源分離模型 Stem Fission，可把一首歌拆成人聲、鼓、貝斯與其他樂器四軌。團隊稱它發布時表現最佳，聽測者平均給分與真正的原始分軌相當。大型版有 10.34 億參數，權重 4.1 GB，約需 7 GB 顯示記憶體；4.44 億參數的小型版約需 4 GB，速度快約 40 倍，適合裝置端。另有一個去除人聲殘響的模型。工具以命令列操作，需要 Python 3.11 以上，建議使用 GPU；附的是參考推論程式，還有加速空間。",
+ "dive_html": "遊戲音效、影片剪輯與練唱伴奏都用得上，而且能在自己的電腦跑，不必上傳素材。聽測結果是團隊自述，建議先拿混音複雜的曲子驗證。拆軌變容易也會放大版權問題：能拆不代表有權使用，商用前要另外確認授權。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/16249d3c5530a9e6a9acab177a3495093bda62937c34788f3ebc1156f22e0cc0/facebookresearch/stem-fission",
+  "source_url": "https://github.com/facebookresearch/stem-fission",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: Stem Fission, a new music source separation model",
+   "url": "https://github.com/facebookresearch/stem-fission",
+   "time": "2026-12-29T05:28:47+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "96 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51094636",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 96,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "分析指檢查只在帳號登入模式執行，實際上傳哪些內容仍未確認",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T10:32:15+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 3,
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -216,6 +216,79 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "time": "2026-12-29T09:18:53+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "350 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
+   "family": "support.claude.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+   "url": "https://www.ithome.com/1/048/978.htm",
+   "time": "2026-12-29T11:58:37+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Solidot",
+   "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+   "url": "https://www.solidot.org/story?sid=86281",
+   "time": "2026-12-29T13:37:33+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+   "url": "https://www.36kr.com/p/4132736737027843",
+   "time": "2026-12-29T11:29:10+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+   "url": "https://www.techmeme.com/261228/p23#a261228p23",
+   "time": "2026-12-29T09:41:52+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Client Telemetry, Safeguards, and AI Governance: Claude Desktop \"Umber Finch\" telemetry controversy",
+   "url": "https://latent.space/p/ainews-declaude/#item-17",
+   "time": "2026-12-29T14:27:20+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -237,12 +310,21 @@
    "update": "Claude 桌面版新版已移除暗查裝置的 Umber Finch 模組，研究者證實曾有加密報告實際送出",
    "refocus": false,
    "dive_html": "原本只有離線測試，不知道有沒有真的外送；現在有一次實際連線的紀錄，證明資料確實送出過。模組已從安裝包拿掉，比只關遠端開關更可驗證，但影響多少帳號、資料留多久仍沒有交代。"
+  },
+  {
+   "at": "2026-12-29T14:47:38+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "Anthropic 在說明頁交代細節：測試 12 月 15 日至 27 日在 Claude 桌面版進行，涵蓋不到 10% 的 Free、Pro、Max、Ultra 帳號，沒有用在 Team、Enterprise 方案、API 帳號與終端機版 Claude Code。公司說測試沒有讀取對話、文件或輸入內容，收集到的資料正在刪除；同時承認這段程式碼的範圍比測試所需更廣，可能取得公司其實沒有收集的資料，日後會設法更透明。據 IT 之家報導，iOS 與 Android 版 App 也有過類似測試，同樣已經關閉。",
+   "update": "Anthropic 說明 Claude 暗查裝置測試涵蓋不到 10% 個人帳號，將刪除資料，手機版也測過",
+   "refocus": false,
+   "dive_html": "先前缺的影響範圍與資料去向，現在有了官方說法：不到一成個人帳號、資料刪除中。範圍也比原本知道的大，手機版同樣做過測試。剩下的缺口是刪除何時完成、有沒有外部查核。"
   }
  ],
  "heat": {
-  "outlets": 4,
+  "outlets": 5,
   "regions": 3,
-  "media_weight": 3,
+  "media_weight": 4,
   "community": {
    "hn": 1718,
    "ptt": 0,

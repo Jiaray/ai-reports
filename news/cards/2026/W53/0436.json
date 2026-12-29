@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0436",
+ "title": "開源語音代理 Kalino：用說的操控電腦，主打替代 OpenAI Skydive",
+ "line": "Rust 重寫後支援三大桌面系統，可用 ChatGPT 方案、API 金鑰或自架模型",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T04:35:45+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Kalino",
+   "Skydive",
+   "SkyBench",
+   "電腦操作代理"
+  ]
+ },
+ "summary_html": "開源專案 Kalino 12 月 28 日釋出 0.2.2 版，macOS 與 Linux 新增 App 視窗。使用者用說的或打字下指令，它就在電腦上點按、輸入、開啟程式，過程看得到。專案 12 月 21 日才推出第一版，23 日的 0.2.0 以 Rust 重寫並支援 Windows。它可以接 ChatGPT 方案、API 金鑰或自己的伺服器，在 Linux 需要 X11 環境，Mac 則要 macOS 15 以上與 Apple 晶片。作者稱它在 SkyBench 測試中，是 macOS 與 Linux 上排名第一的 Skydive 開源替代品。",
+ "dive_html": "一週內從第一版走到三平台，可見電腦操作代理的門檻降得很快。能接自架模型，對不想把螢幕畫面送到外部的人有吸引力。但這類程式等於拿到整台電腦的操作權，專案又很新，先在虛擬機或測試帳號試比較穩當；排名也出自專案自己的說法。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/2ae14ad44f94708b116034902ed8747566c4124b29526987ef135192f1a5cdda/anycua/kalino",
+  "source_url": "https://github.com/anycua/kalino",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/anycua/kalino",
+   "time": "2026-12-29T04:35:45+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "15 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51093831",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 15,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

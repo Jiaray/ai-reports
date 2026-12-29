@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0438",
+ "title": "Citrix 裝置管理雲端遭駭、客戶資料被複製，全部客戶須更換憑證",
+ "line": "外洩範圍可能含 AD、Entra ID 密碼與蘋果裝置管理憑證",
+ "born_at": "2026-12-29T14:47:38+08:00",
+ "first_reported_at": "2026-12-29T11:48:40+08:00",
+ "updated_at": "2026-12-29T14:47:38+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Citrix",
+   "Apple",
+   "Microsoft"
+  ],
+  "keyword": [
+   "Citrix Endpoint Management",
+   "CVE-2026-90436",
+   "Apache Axis",
+   "Active Directory",
+   "Entra ID"
+  ]
+ },
+ "summary_html": "Citrix 12 月 28 日表示，攻擊者 24 日入侵雲端裝置管理服務 Citrix Endpoint Management，複製了部分客戶的資料。入侵起點是服務使用的過時元件 Apache Axis 1.4 的已知漏洞 CVE-2026-90436，攻擊者先控制一台雲端伺服器，再取得服務憑證、客戶資料庫與備份。資料可能包括使用者姓名、電子郵件、手機號碼、裝置定位紀錄，以及設定在服務裡的密碼、權杖、憑證與金鑰。Citrix 把受影響客戶存放的所有機密都視為外洩，包括加密過的。公司已在新伺服器重建服務、修補元件並更換自己管理的憑證，客戶自行設定的則要客戶自己換。",
+ "dive_html": "裝置管理平台存著進入公司網路的整串鑰匙，所以即使沒收到通知也該照單更換。先後順序建議是 AD 與 Entra ID 服務帳號、VPN 密碼，再處理蘋果憑證；APNs 若用不同 Apple ID 更新，裝置得重新註冊。沒用 Citrix 的團隊，也可趁機盤點自家 MDM 存了哪些高權限帳號。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+  "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Citrix Endpoint Management 雲端服務的客戶；公司要求全部客戶輪替，包括沒接到通知的組織；漏洞 CVE-2026-90436，嚴重度原文未提供，利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "輪替 API 金鑰與蘋果 VPP、DEP 權杖；更新 APNs 等憑證（沿用同一個組織名稱與 Apple ID）；重設 AD、Entra ID 與 LDAP 綁定帳號密碼；更換經政策派送的 Wi-Fi、VPN 密碼；清查 12 月 24 日以後的陌生裝置與帳號"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "time": "2026-12-29T11:48:40+08:00",
+   "added_at": "2026-12-29T14:47:38+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
