@@ -5,8 +5,8 @@
  "line": "所有版本都受影響，更新後仍要檢查是否早已被入侵",
  "born_at": "2026-12-29T14:47:38+08:00",
  "first_reported_at": "2026-12-29T11:36:54+08:00",
- "updated_at": "2026-12-29T14:47:38+08:00",
- "version": 1,
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -74,13 +74,34 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "time": "2026-12-30T04:36:45+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-30T08:49:11+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "PaperCut 說明，這次修補的漏洞來自三個來源：少數對外伺服器遭攻擊的分析、Anthropic 威脅團隊協助發現，以及資安公司 Attack Delta 的分析。先前的預告曾提到攻擊有 AI 輔助。兩個重大漏洞 CVE-2026-160619（Java 反序列化）與 CVE-2026-160620（Unicode 處理不當造成提權）評分都是 9.2；另有三個高風險漏洞涉及卡號轉換腳本、一般使用者竄改受限設定與外部 API 洩漏設定，兩個中風險漏洞可繞過授權建立帳號或寫入任意檔案。",
+   "update": "PaperCut 七個漏洞評分公布，兩個達 9.2，部分由 Anthropic 協助找出",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

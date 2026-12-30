@@ -1,0 +1,92 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0682",
+ "title": "研究者揭兒童手機商 Troomi 後端不查權限，可讀任一孩子通話紀錄",
+ "line": "主打「軍規級安全」，裝置編號卻連號、登入後即可存取他人帳號",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T03:11:52+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露",
+   "調查揭露"
+  ],
+  "sector": [
+   "電信",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Troomi",
+   "Pentester.ca"
+  ],
+  "keyword": [
+   "BOLA",
+   "兒童手機",
+   "API 授權"
+  ]
+ },
+ "summary_html": "資安研究者 Kae 12 月 29 日在 Pentester.ca 公開，美國兒童手機業者 Troomi 的家長後台 API 幾乎每個端點都只檢查有沒有登入，不檢查資料是不是本人的。裝置編號是連續整數，任何登入者都能查看或修改其他家庭的帳號與孩子的裝置，包括通話紀錄、聯絡人姓名與電話；帳號更新介面還能讓人把自己改成管理員，看到整個客戶資料庫。Troomi 向 5 至 17 歲兒童的家長販售三星手機，宣傳「軍規級安全」。研究者說，2025 年 12 月就通報，公司曾答應給予報酬並討論後續稽核，之後便不再回應。目前只有研究者一方的說法。",
+ "dive_html": "這是最基本也最常見的 API 錯誤：驗了身分，沒驗歸屬。遊戲後台的玩家查詢、禮包發放、代理商報表都可能有同樣問題。測試方法很簡單，用甲帳號的權杖去要乙帳號的資料，看伺服器給不給；可以直接寫成自動化測試。",
+ "image": {
+  "url": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
+  "source_url": "https://pentester.ca/blog/troomi",
+  "name": "pentester.ca"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Troomi 家長後台 API 與其用戶；CVE：無；嚴重度與修補狀態：文章節錄未提供；利用狀態：已有 PoC（研究者自測）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文節錄未提供；用戶可向業者確認是否修補。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "time": "2026-12-30T03:11:52+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "86 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51108351",
+   "family": "pentester.ca",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 86,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

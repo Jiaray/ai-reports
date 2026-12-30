@@ -5,8 +5,8 @@
  "line": "約占全國戶籍 4.6%，30 日上午 10 時起可上網查詢",
  "born_at": "2026-12-29T20:49:33+08:00",
  "first_reported_at": "2026-12-29T17:46:18+08:00",
- "updated_at": "2026-12-29T20:49:33+08:00",
- "version": 1,
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -128,13 +128,58 @@
    "kind": "community",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "MyData爆資安事件　在野質疑數發部延遲公布要求徹查",
+   "url": "https://www.cna.com.tw/news/aipl/202612290329.aspx",
+   "time": "2026-12-29T22:00:23+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+   "url": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/",
+   "time": "2026-12-29T20:12:08+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "MyData遭AI繞過驗證，46萬戶資料外洩",
+   "url": "https://www.ithome.com.tw/news/181788",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-30T08:49:11+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "數發部研判，駭客沒有直接入侵 MyData 或戶政系統，而是利用驗證程式的弱點，沿既有介面取得資料；事件已依《資通安全管理法》通報為第 3 級。資安署要求機關強化四件事：盤點並停用無人管理的 API、每次請求都驗證身分與權限、留存紀錄並限制請求頻率、跨機關交換資料時驗證對象。資安署並統計，12 月 1 日至 28 日納管機關通報 241 件資安事件，超過八成是非法入侵。民眾黨立院黨團總召陳清龍質疑，數發部 16 日就知情，卻拖了 13 天才公布，要求部長林宜敬說明；國民黨黨團書記長許宇甄要求行政院徹查駭客身分、資料流向與有無境外勢力介入。",
+   "update": "MyData 外洩列第 3 級資安事件，在野黨質疑數發部延遲 13 天公布",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 4,
   "regions": 1,
-  "media_weight": 3,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 86,

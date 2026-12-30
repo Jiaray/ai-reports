@@ -1,0 +1,94 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0660",
+ "title": "研究者繞過 TPM 防猜機制，40 小時破解四位數 Windows Hello PIN",
+ "line": "須實際拿到電腦並使用特製硬體，六位數 BitLocker PIN 要 20 天",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T22:15:00+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "AMD",
+   "華邦電",
+   "Microsoft"
+  ],
+  "keyword": [
+   "TPM",
+   "Windows Hello",
+   "BitLocker",
+   "RPMC"
+  ]
+ },
+ "summary_html": "資安研究者在第 40 屆德國混沌通訊大會（CCC）發表，在鎖定且加密的測試電腦上，他們繞過 TPM 連續輸錯後強制等待的保護，四位數的 Windows Hello PIN 只要 40 小時就能找出，原本估計要 69 天；六位數的 BitLocker PIN 則約 20 天。攻擊須實際接觸電腦並使用自製硬體。研究鎖定多數現代 x86 電腦採用的韌體式 TPM：它把輸錯次數等狀態存在 SPI 快閃記憶體，新平台用 JEDEC 標準的防重播計數器阻止狀態被還原，研究者在華邦電與 AMD 的實作中找到弱點。PIN 被破解後，還可能取得綁定裝置的金鑰與企業單一登入。",
+ "dive_html": "這不是遠端漏洞，但會改變「筆電遺失」的風險評估：四位數 PIN 不再能當成可靠防線。最便宜的補強是用群組原則提高 PIN 長度與複雜度，並把遺失裝置的憑證撤銷納入流程；優先處理會帶出公司的筆電。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/3/6-9f4585eada6ab5c2/article-1280x720.a3da9210.jpg",
+  "source_url": "https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/",
+  "name": "ComputerBase"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "採韌體式 TPM 的 x86 電腦，涉及華邦電與 AMD 的實作；CVE 與嚴重度：報導節錄未提供；利用狀態：已有 PoC（研究展示，須實體接觸）。"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供修補版本；可改用較長、含英數字的 PIN。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "TPM-Schwachstellen: Windows-Hello-PIN in 40 Stunden geknackt",
+   "url": "https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/",
+   "time": "2026-12-29T22:15:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

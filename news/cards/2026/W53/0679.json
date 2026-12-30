@@ -1,0 +1,92 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0679",
+ "title": "Linux 核心「BunkerBuster」漏洞，IPv6 防火牆擋下的 SSH 仍可能被連到",
+ "line": "CVE-2026-157642 潛伏近 13 年，主要發行版穩定版還沒推出修補核心",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T20:46:39+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ikotas Labs",
+   "Ubuntu",
+   "Debian",
+   "Red Hat"
+  ],
+  "person": [
+   "Ryosuke Iwahashi"
+  ],
+  "keyword": [
+   "CVE-2026-157642",
+   "BunkerBuster",
+   "Linux 核心",
+   "IPv6"
+  ]
+ },
+ "summary_html": "資安公司 Ikotas Labs 12 月 28 日示範，Linux 核心漏洞 CVE-2026-157642（BunkerBuster）可讓公共 IPv6 網路的流量，連到伺服器自己防火牆已經封鎖的 SSH 服務。示範只到密碼提示為止，目前沒有攻擊通報。漏洞從 2014 年 1 月的 3.13 版進入核心。它和本月修補的另一個 IPv6 防火牆繞過漏洞 CVE-2026-139281 是兩回事，裝了那次更新並不能防這個。截至 29 日，Ubuntu、Debian、RHEL 與 Amazon Linux 的穩定版都還沒推出修補核心。Ubuntu 評為中等；Red Hat 評為重要、暫定 CVSS 7.6，描述的影響是系統不穩或阻斷服務，而非繞過防火牆。",
+ "dive_html": "影響最大的是「只靠主機防火牆」的雲端主機，尤其開了 IPv6 卻沒注意的測試機。等更新期間，可在雲端安全群組或外部防火牆擋掉 IPv6 的管理連接埠，並讓 SSH 只接受金鑰登入；別因為月初剛更新過就以為已經處理。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+  "source_url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 3.13 起（另含 3.10.23、3.12.4）；CVE-2026-157642；Red Hat 暫定 CVSS 7.6；利用狀態：已有 PoC（研究示範），尚無攻擊通報。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到核心 6.6.166、6.12.123、6.18.69、7.3.10 或 7.4 以上；5.10、5.15、6.1 尚無修補版，等待發行版更新。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "time": "2026-12-29T20:46:39+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

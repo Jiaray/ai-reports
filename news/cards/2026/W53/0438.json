@@ -5,8 +5,8 @@
  "line": "外洩範圍可能含 AD、Entra ID 密碼與蘋果裝置管理憑證",
  "born_at": "2026-12-29T14:47:38+08:00",
  "first_reported_at": "2026-12-29T11:48:40+08:00",
- "updated_at": "2026-12-29T14:47:38+08:00",
- "version": 1,
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -85,13 +85,59 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Citrix 雲端遭駭，憑證全員重設",
+   "url": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "time": "2026-12-29T21:30:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Hackers breached Citrix’s cloud service for managing work devices",
+   "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+   "time": "2026-12-29T23:34:59+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-30T08:49:11+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Citrix 沒有公布受害客戶數；市調公司 Enlyft 估計約有 1,700 個組織使用它的裝置管理軟體，含醫院、銀行、保險業者與政府機關。遭利用的 Apache Axis 漏洞在 11 月 6 日公開，美國 CISA 於 11 月 18 日列入已遭利用清單，比入侵早一個多月，Citrix 沒有說明為何仍留有這個元件。公司另外警告，攻擊者正對客戶自行管理、還沒修補的 XenMobile Server 利用同一個漏洞，使用 10.15 與 10.16 版的組織應立即安裝修補程式。Citrix 稱沒有證據顯示其他產品遭存取。",
+   "update": "Citrix 警告自管的 XenMobile Server 也正遭同一漏洞攻擊，須立即更新",
+   "refocus": false,
+   "dive_html": "風險不再只限雲端客戶：自行架設 XenMobile 的組織現在也是攻擊目標，順序應改成先裝修補、再換憑證。漏洞列入已遭利用清單五週後仍被打穿，也說明供應商的老舊元件要納入採購與稽核問題。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 5,
   "regions": 2,
-  "media_weight": 2,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,

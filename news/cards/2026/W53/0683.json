@@ -1,0 +1,100 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0683",
+ "title": "glibc 潛伏 26 年漏洞曝光，本機使用者可在主要 Linux 發行版取得 root",
+ "line": "已有修補，但研究團隊稱多數系統仍受影響，Debian 到 RHEL 都重現",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T04:41:35+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Wakefield",
+   "glibc"
+  ],
+  "keyword": [
+   "glibc",
+   "本機提權",
+   "格式化字串",
+   "Debian",
+   "RHEL"
+  ]
+ },
+ "summary_html": "研究團隊 Wakefield 公布，Linux 核心函式庫 glibc 有一個 1999 年 8 月引入的漏洞，已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 與 Arch 上重現，並協助 glibc 修補，但團隊說多數系統目前仍受影響。問題出在 glibc 翻譯系統訊息時，會採用使用者指定的文字編碼，連以高權限執行的程式也沒有排除這項設定，最後讓使用者能控制的內容被當成格式化字串，因而可不用密碼取得 root。團隊表示，漏洞是自家 AI 代理在測試時發現，寫出可用的攻擊程式只花了幾美分。",
+ "dive_html": "它不能從遠端直接打進來，但會把「拿到一個低權限帳號」立刻變成整台淪陷，最怕的是多人共用主機、CI 執行機與跳板機。容器基底映像也含 glibc，要記得重建。先更新有外部人員能登入的機器。",
+ "image": {
+  "url": "https://wakefield.co/og/research-glibc-lpe.png",
+  "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "name": "wakefield.co"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 glibc 的主要 Linux 發行版；CVE 與嚴重度：文章節錄未提供；須已有本機帳號；利用狀態：已有 PoC。"
+  },
+  {
+   "name": "處置",
+   "html": "glibc 已修補，留意各發行版的 glibc 更新並儘快安裝。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "glibc local privilege escalation bug",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "time": "2026-12-30T04:41:35+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "11 points",
+   "family": "wakefield.co",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+   "url": "https://www.techmeme.com/261229/p19#a261229p19",
+   "time": "2026-12-30T05:50:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

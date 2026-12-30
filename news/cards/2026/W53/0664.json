@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0664",
+ "title": "尼泊爾團隊把語音模型塞進一張 QR Code，僅 2,795 位元組",
+ "line": "8,979 個參數的 sanoTTS 掃碼就能把文字唸出來，代價是錯字率 11%",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T08:30:30+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "NP"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ampixa Labs"
+  ],
+  "keyword": [
+   "sanoTTS",
+   "文字轉語音",
+   "QR Code",
+   "ESP32"
+  ]
+ },
+ "summary_html": "尼泊爾 AI 團隊 Ampixa Labs 把完整的文字轉語音模型 sanoTTS 放進單一 QR Code，大小 2,795 位元組、8,979 個參數。做法是把每個數值從 16 位元壓到平均約 2.5 位元，再把模型資料放在網址的「#」之後，瀏覽器不會把這段傳給伺服器。不過執行程式仍要從 Ampixa 網頁載入，拼字轉發音也靠 11.6MB 的開源程式 eSpeak NG；隔天推出的第二個 QR Code 則裝進英文發音規則。200 句英文測試中，單碼版字詞錯誤率 11.04%、雙碼版 19.26%，203KB 的較大版本為 3.89%。開發者坦言放進 QR Code「純屬噱頭」，真正目標是在 Arduino Uno 等極小晶片上執行；有店家在 ESP32-S3 上測試 53KB 版，生成 2.1 秒語音約需 2.3 秒。",
+ "dive_html": "對做嵌入式或網頁小遊戲的人，值得看的是 53KB 版：錯誤率 4.23%，體積小到可以直接打包進資源檔。要留意自然度分數是軟體評的，較早的真人評測只拿到 1.52 分，適合做提示音，還不適合旁白。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/29115408/26435-numbers-how-small-a-neural-voice-can-get.png",
+  "source_url": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+  "name": "科技新報"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
+   "url": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+   "time": "2026-12-30T08:30:30+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

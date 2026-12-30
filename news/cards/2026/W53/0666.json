@@ -1,0 +1,131 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0666",
+ "title": "懷俄明州一個月遭四次網攻，州長宣布緊急狀態並動員國民兵",
+ "line": "耶誕清晨的攻擊竊走民眾與員工個資，官員研判最近兩次有 AI 輔助",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T00:32:43+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低",
+  "thread": [
+   "懷俄明州遭網攻"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件",
+   "政策法規"
+  ],
+  "org": [
+   "懷俄明州政府",
+   "CGI",
+   "CrowdStrike",
+   "美國 CISA"
+  ],
+  "person": [
+   "Mark Gordon"
+  ],
+  "keyword": [
+   "緊急狀態",
+   "國民兵",
+   "AI 網路攻擊"
+  ]
+ },
+ "summary_html": "美國懷俄明州州長 Mark Gordon 12 月 28 日簽署行政命令，宣布進入緊急狀態並動員國民兵。12 月 8 日前後，財務系統供應商 CGI 因資料中心出現可疑活動而關閉系統；隔天 CrowdStrike 通報，有人大規模利用漏洞，波及州政府伺服器；20 日與 25 日，攻擊者又利用網頁伺服器與應用程式漏洞入侵，並試圖竊取加密金鑰。官員證實部分民眾與州政府員工個資遭竊，主要發生在 25 日凌晨 2 時的攻擊。州資訊長 Jeff Clines 依速度與手法研判，最近兩次有 AI 輔助。目前沒有發現勒索軟體，已有 5 名國民兵與 CISA 人員協助調查。",
+ "dive_html": "值得借鏡的是復原條件：先審查、補漏洞、換金鑰，才准重新上線，寧可慢。攻擊者想要金鑰而不是勒索，代表只還原備份並不夠。企業申報期限沒有順延，也提醒對外服務要預先備好停機時的人工流程。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/12-1440x630.png",
+  "source_url": "https://www.ithome.com.tw/news/181785",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "州長辦公室網站、企業登記系統 WyoBiz、行政規則系統與共用登入服務；個資外洩人數仍在調查。"
+  },
+  {
+   "name": "處置",
+   "html": "州政府已隔離伺服器並在安全環境重建，須修補漏洞、更換憑證後才恢復。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Slashdot",
+   "title": "Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks",
+   "url": "https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks",
+   "time": "2026-12-30T06:00:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "12 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "懷俄明州四連擊，州長宣布緊急狀態",
+   "url": "https://www.ithome.com.tw/news/181785",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "time": "2026-12-30T00:32:43+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "time": "2026-12-30T05:19:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

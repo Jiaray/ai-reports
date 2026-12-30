@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0684",
+ "title": "Linux 核心「ConfusedTCP」漏洞：免登入可遠端觸發，已在實驗室執行程式碼",
+ "line": "CVE-2026-157840 影響同時支援 IPv4 與 IPv6 的伺服器，部分版本還沒修補",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T06:02:02+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Linux 核心團隊"
+  ],
+  "person": [
+   "Juan Agustin Niccolini"
+  ],
+  "keyword": [
+   "CVE-2026-157840",
+   "ConfusedTCP",
+   "Linux 核心",
+   "TCP/IP"
+  ]
+ },
+ "summary_html": "研究者 Juan Agustin Niccolini 12 月 29 日在 oss-security 郵件論壇公布 CVE-2026-157840（ConfusedTCP）。這個 Linux TCP/IP 漏洞讓未登入的遠端攻擊者造成核心記憶體損壞，同時支援 IPv4 與 IPv6 的伺服器都受影響，部分途徑在預設設定下就能觸發，但攻擊者須先遠端猜出一個數值。研究者說，已在接近正式環境的條件下讓核心當機，並在實驗室條件下執行程式碼。問題程式碼可追溯到 2005 年，從 2012 年的 3.6 版起可遠端破壞記憶體。修補已進入 7.4、7.3.11 與 6.18.71 版；截至 29 日，6.12、6.6 與 6.1 分支還沒有修補。",
+ "dive_html": "實際風險要分兩層看：讓主機當機比較容易達成，遠端執行程式碼目前只在實驗室成立。對遊戲伺服器來說，光是當機就足以構成服務中斷。先盤點對外主機的核心版本，還沒有修補版的先套用公告裡的防火牆規則，並排入維護時段。<br><strong>我的看法</strong>：我會把它排在本週 Linux 漏洞的第一位，因為部分途徑在預設設定下就能觸發，不需要先有帳號。攻擊者須先遠端猜出一個數值，這能擋掉亂槍打鳥，擋不住有耐心的人。最讓我擔心的是 6.12、6.6 與 6.1 分支還沒有修補，漏洞細節卻已公開，這段空窗正好落在跨年連假。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Linux 核心 3.6 起、7.4 之前；CVE-2026-157840；CVSS：原文未提供；利用狀態：已有 PoC（研究者在實驗環境達成）。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 7.4、7.3.11 或 6.18.71；6.12、6.6、6.1 分支可先依公告以防火牆規則阻擋特定 ICMP 錯誤封包。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "time": "2026-12-30T06:02:02+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "10 points",
+   "family": "openwall.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

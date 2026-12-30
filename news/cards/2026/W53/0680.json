@@ -1,0 +1,87 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0680",
+ "title": "Laravel Livewire 重大漏洞：免登入就可能執行 PHP 程式碼，須升 4.4.14",
+ "line": "只要能碰到有分頁功能的元件就受影響，沒有替代緩解措施",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T20:31:15+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Laravel Livewire"
+  ],
+  "keyword": [
+   "GHSA-cj62-77f8-5j8p",
+   "Livewire",
+   "Laravel",
+   "APP_KEY"
+  ]
+ },
+ "summary_html": "Laravel 的全端框架 Livewire 修補一個重大漏洞，編號 GHSA-cj62-77f8-5j8p，目前沒有 CVE。官方說，4.3.2 到 4.4.13 版允許未登入的攻擊者讓伺服器替特製資料簽章，之後元件更新時會把它當成可信的型別資訊，進而產生任意類別的物件。攻擊者可藉此取得應用程式的 APP_KEY 與設定、讀取資料庫，並在伺服器執行 PHP 程式碼。只要攻擊者能接觸到任何使用 WithPagination 的元件就成立，包括開放註冊後才看得到的頁面，正式環境也受影響。官方沒有提到漏洞已遭利用。",
+ "dive_html": "分頁是後台與列表頁最常見的功能，「需要特定元件」幾乎等於多數網站都符合。沒有 CVE 代表只比對 CVE 的掃描工具可能漏掉，得直接查 composer.lock 的版本。先處理有開放註冊的網站，再查內部後台。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+  "source_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "livewire/livewire 4.3.2 以上、4.4.14 以下；GHSA-cj62-77f8-5j8p（無 CVE）；嚴重度：重大；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 4.4.14，沒有其他緩解方式；懷疑曾被鎖定者應更換 APP_KEY 與設定檔內的憑證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "time": "2026-12-29T20:31:15+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0705",
+ "title": "（播客）語音 AI 的難題是等待：首句回答要壓在 1.5 秒內",
+ "line": "Daily 共同創辦人 Kwindla Hultman Kramer 談語音基準、打斷處理與 Pipecat 框架",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T05:57:06+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "播客",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Latent Space",
+   "Deepgram",
+   "Daily"
+  ],
+  "person": [
+   "Kwindla Hultman Kramer"
+  ],
+  "keyword": [
+   "語音代理",
+   "Pipecat",
+   "延遲"
+  ]
+ },
+ "summary_html": "Latent Space 播客邀請 Daily 共同創辦人、Deepgram 開源主管 Kwindla Hultman Kramer，談他以研討會語音接待員為題做的基準測試。他的目標是 95% 的情況下，第一個回答 token 要在 1.5 秒內出現；一些最準確的模型反而達不到，而使用者還得再等第一段語音。節目也談到 Daily 併入 Deepgram、用開源框架 Pipecat 組對話、語音直通模型與分段流程的取捨、為何 GPT-4.1 仍被沿用、語音代理無法像編碼代理那樣停下來壓縮上下文，以及怎麼訓練模型應付插話與環境噪音。",
+ "dive_html": "對要做語音客服或遊戲語音互動的工程師，這集的價值在評估順序：先用延遲篩掉模型，再比準確率，和一般看排行榜的做法相反。來賓本身經營相關框架與公司，選型建議帶有立場，建議用自己的場景重跑基準。",
+ "image": {
+  "url": "https://latent.space/og/card/post/dailygram/52bbb585e936198bf24f7f063dc7240c6a0f0cef4f3645e6db8fe2808bef7c52.png",
+  "source_url": "https://latent.space/p/dailygram/",
+  "name": "Latent Space"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram/",
+   "time": "2026-12-30T05:57:06+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Latent Space",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0677",
+ "title": "QEMU 虛擬機逃逸漏洞，netcup 要客戶關機再開機才算修補",
+ "line": "只在系統內重新啟動沒有用，虛擬機管理員可能在主機上執行程式碼",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T06:22:37+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "netcup"
+  ],
+  "keyword": [
+   "QEMU",
+   "虛擬機逃逸",
+   "VPS"
+  ]
+ },
+ "summary_html": "據資安日報整理 The Hacker News 報導，德國主機代管商 netcup 警告，虛擬伺服器底層的虛擬化軟體 QEMU 有高風險漏洞。攻擊者若已在虛擬機內取得管理員權限，可能突破隔離，在底層主機上執行程式碼。netcup 表示，客戶必須把虛擬伺服器完整關機再開機，修補才會生效；從作業系統內部重新啟動不算。報導沒有提供 CVE 編號、受影響的 QEMU 版本或受影響客戶數，也沒有說明是否已遭利用。",
+ "dive_html": "租用虛擬機的人本來就有管理員權限，所以「需要管理員」在多租戶主機上幾乎不算門檻。真正容易漏掉的是修補要靠客戶動手：自動更新與重新啟動排程都不會觸發完整關機，租用 VPS 跑測試服或工具站的團隊，應逐台確認開機時間。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg",
+  "source_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 QEMU 的虛擬伺服器（netcup 客戶）；CVE 與版本：原文未提供；嚴重度：高危；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "netcup 客戶從管理介面完整關機再開機；其他主機商的用戶應確認是否需要相同步驟。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "QEMU 逃逸漏洞，重開機不夠要斷電",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

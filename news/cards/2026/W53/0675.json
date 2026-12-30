@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0675",
+ "title": "開源工具 Trapman：用無止境的假網路，消耗 AI 攻擊代理的時間與 token",
+ "line": "虛構一家貨運公司的系統，每條外洩線索都會打開下一個服務",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T19:30:35+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Trapman",
+   "蜜罐",
+   "ARTEX",
+   "AI 攻擊代理"
+  ]
+ },
+ "summary_html": "開發者在 GitHub 公開 Trapman，一套專門對付 ARTEX 這類 AI 攻擊代理的誘捕系統。它模擬一家虛構貨運公司的網路，網站、夥伴 API、原始碼站、建置伺服器與物件儲存都會「不小心」洩漏位址、低權限權杖或交接文件，每條線索都有效，並通往下一個服務，沒有盡頭。背後沒有真的命令列或系統，內容由密鑰即時計算，相同請求永遠得到相同答案，因此不必儲存資料也不會前後矛盾。它只需要 Node 20 以上，不連外、沒有其他相依套件，附操作面板與模擬訪客。專案在 Hacker News 獲得 44 分。",
+ "dive_html": "思路很務實：AI 代理的弱點不是能力，而是會一直把線索追完，每一步都要花錢。它更適合當警報器，因為正常人不會走進去。能拖多久仍取決於代理會不會辨識迷宮，專案也沒有提供對真實攻擊者的成效數據。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
+  "source_url": "https://github.com/colombo-77/trapman",
+  "name": "GitHub"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "防禦工具，非漏洞或外洩事件。"
+  },
+  {
+   "name": "處置",
+   "html": "不適用；試用時應放在與正式環境隔離的網段。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "time": "2026-12-29T19:30:35+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "44 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51102137",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 44,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0702",
+ "title": "西班牙稅務局兩週內二度外洩，納稅人姓名、地址與生日恐遭看光",
+ "line": "官方封鎖受影響表單，沒有公布人數，並警告會有假冒催稅信",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T05:25:08+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "ES",
+   "BE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "西班牙稅務局"
+  ],
+  "keyword": [
+   "個資外洩",
+   "稅務詐騙"
+  ]
+ },
+ "summary_html": "西班牙稅務局 12 月 29 日公告，26 日又偵測到未經授權的存取，這次可能外洩的除了姓名，還包括報稅地址與出生日期。稅務局已封鎖受影響的線上表單並加強監控，但沒有說明影響多少納稅人。17 日它才公布，12 月 4 日至 9 日有人大量查詢，取得與稅號對應的姓名。當局警告，詐騙者可能假冒稅務局寄信，要求支付不存在的欠稅或索取銀行資料，民眾應先到官方網站確認真偽。比利時稅務機關本月也遭網攻，報導稱約 60 萬人受影響。",
+ "dive_html": "兩次外洩合起來，稅號、姓名、地址、生日幾乎湊齊，詐騙信會變得很難分辨。攻擊者用的是查詢表單而不是闖入主機，提醒做公開查詢功能的團隊，流量限制與異常查詢告警和登入驗證一樣重要。",
+ "image": {
+  "url": "https://images.euronews.com/articles/stories/10/05/20/94/1200x675_cmsv2_27507eb6-276c-55cd-ab9c-0eb858de3668-10052094.jpg",
+  "source_url": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+  "name": "Euronews"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "西班牙納稅人，人數未公布；資料含姓名、報稅地址、出生日期。"
+  },
+  {
+   "name": "處置",
+   "html": "官方已封鎖受影響表單；民眾收到催稅通知應到官網查證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Euronews",
+   "title": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+   "url": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+   "time": "2026-12-30T05:25:08+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

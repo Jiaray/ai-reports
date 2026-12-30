@@ -1,0 +1,336 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0663",
+ "title": "Google 證實耶誕期間遭駭，兩款 Gemini 4 模型程式碼被竊",
+ "line": "駭客利用員工憑證相關漏洞闖入獨立測試環境，FBI 已介入調查",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T23:00:16+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "Gemini 4 程式碼遭竊"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Alphabet",
+   "美國聯邦調查局"
+  ],
+  "keyword": [
+   "Gemini 4 Hydrogen",
+   "Gemini 4 Carbon",
+   "8-K",
+   "模型竊取"
+  ]
+ },
+ "summary_html": "Google 母公司 Alphabet 12 月 29 日向美國證管會申報，攻擊者在 12 月 24 日至 25 日利用一個涉及員工憑證的漏洞，闖入獨立的雲端測試環境，竊走 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款已公開提供模型的程式碼副本。公司已切斷對方存取，表示沒有跡象顯示模型遭竄改、有內部人員參與，或客戶、使用者與訓練資料遭未授權存取，也沒有發現其他模型（含未發布的下一代）被碰到。《金融時報》報導，Google 正與 FBI 合作，消息人士說很難靠被竊副本重建模型。Carbon 是主打資安、程式與科學推理的模型。路透社引述專家說，這是首次有領先 AI 公司公開承認程式碼遭竊；幾天前 Mistral 才公布資安事件。",
+ "dive_html": "對使用 Gemini API 的團隊，眼前沒有要處理的事，風險在後面：若有人拿到程式碼研究防護邏輯，繞過安全限制的手法可能增加。官方說法目前只有 Google 一方，「程式碼」是否包含模型權重，是最關鍵也還沒講清楚的一點。<br><strong>我的看法</strong>：我認為最該記住的是失守的位置：獨立的雲端測試環境。測試環境常被當成次要資產，裡面放的卻是正式版的東西。消息人士說很難靠被竊副本重建模型，我會先打折聽，因為那也是最能安撫投資人的說法。幾天前 Mistral 才公布資安事件，我猜接下來會有更多 AI 公司被迫承認類似情況。",
+ "image": {
+  "url": "https://image.theregister.com/5318585.jpg?imageId=5318585&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+  "name": "The Register"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Google 一個代管 Gemini 模型的獨立測試環境；非漏洞修補類事件，官方稱客戶與訓練資料未受影響。"
+  },
+  {
+   "name": "處置",
+   "html": "Google 已封鎖攻擊者存取；一般用戶不必動作。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Google cries thief as attacker steals code from two AI models",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+   "time": "2026-12-30T07:24:30+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "Solidot",
+   "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+   "url": "https://www.solidot.org/story?sid=86291",
+   "time": "2026-12-29T23:02:49+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Solidot",
+   "kind": "aggregator",
+   "region": "中國大陸",
+   "rank": 9
+  },
+  {
+   "name": "36氪",
+   "title": "谷歌急了，Gemini 4被黑客端走了",
+   "url": "https://www.36kr.com/p/4133904928155392",
+   "time": "2026-12-30T08:02:18+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
+   "url": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+   "time": "2026-12-30T08:34:35+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+   "url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+   "time": "2026-12-30T02:04:24+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Slashdot",
+   "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+   "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+   "time": "2026-12-30T01:00:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "18 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "谷歌两款 Gemini 4 模型部分代码失窃，消息称 FBI 已介入调查",
+   "url": "https://www.ithome.com/1/049/450.htm",
+   "time": "2026-12-30T07:34:02+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Google Gemini 4 程式碼聖誕夜被偷",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "time": "2026-12-29T23:00:16+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Record",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "time": "2026-12-29T23:45:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "time": "2026-12-30T01:37:06+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "time": "2026-12-29T23:03:43+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "18 points",
+   "family": "blog.google",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+   "url": "https://www.techmeme.com/261229/p22#a261229p22",
+   "time": "2026-12-30T06:25:02+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+   "url": "https://www.techmeme.com/261229/p15#a261229p15",
+   "time": "2026-12-30T02:55:01+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "PTT Stock",
+   "title": "[新聞] Google證實耶誕節遭駭 兩款Gemini模型程",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1798589312.A.67D.html",
+   "time": null,
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "35",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "The Guardian Technology",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "time": "2026-12-30T01:50:11+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "The Guardian",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Dawn",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "time": "2026-12-30T01:27:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Dawn",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "CNBC",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "time": "2026-12-30T05:08:46+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "FBI investigates theft of Google’s state of the art AI model",
+   "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+   "time": "2026-12-30T03:11:29+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Japan Times",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+   "time": "2026-12-30T08:31:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "time": "2026-12-30T06:13:28+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 15,
+  "regions": 6,
+  "media_weight": 24,
+  "community": {
+   "hn": 0,
+   "ptt": 35,
+   "v2ex": 0
+  }
+ }
+}

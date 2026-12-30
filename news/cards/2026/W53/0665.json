@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0665",
+ "title": "GitHub 錯誤回報區出現假修補留言，誘開發者貼 PowerShell 指令中毒",
+ "line": "45 個儲存庫、50 則留言，鎖定 Codex、Claude Code 等專案的回報者",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T07:30:52+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "ClickFix",
+   "PowerShell",
+   "Codex",
+   "Claude Code",
+   "Bambu Studio"
+  ]
+ },
+ "summary_html": "一名匿名資安研究人員發現，GitHub 的 45 個儲存庫裡，與 Codex、Claude Code、Bambu Studio 及 v2rayN 相關的錯誤回報下方，出現由 36 個帳號發布的 50 則惡意留言。留言幾乎都要人開啟 PowerShell、貼上一行指令，並宣稱照做後問題就解決。內容大同小異，常在回報貼出幾分鐘內就出現，研判由 AI 產生；但它們會引用該問題的技術細節，還有中英文版本，看起來相當可信。指令會隱藏下載網址，把惡意程式載入記憶體執行、不留檔案。VirusTotal 上只有 7 家廠商把網域標為惡意，超過 50 家還沒有；最終會植入什麼程式仍不清楚。",
+ "dive_html": "這招準確踩在開發者最急的時候，中文留言也代表台灣使用者在射程內。更要提防的是 AI 編碼代理：若代理會自動讀 issue 並照著做，等於替攻擊者按下執行。建議把「網路來源的指令需人工核准」寫進代理規則。",
+ "image": {
+  "url": "https://img.technews.tw/wp-content/uploads/2026/12/24120239/IMG_5315.jpg",
+  "source_url": "https://infosecu.technews.tw/2026/12/30/github-fake-fix-clickfix-malicious-comments-malware/",
+  "name": "科技新報"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "在 GitHub 上搜尋或回報 Codex、Claude Code、Bambu Studio、v2rayN 問題的 Windows 使用者；非軟體漏洞，屬社交工程；利用狀態：已遭利用。"
+  },
+  {
+   "name": "處置",
+   "html": "不執行留言提供的 PowerShell 指令；修補只採維護者的正式版本，已執行過的電腦應隔離並更換憑證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "科技新報",
+   "title": "GitHub 出現假修補真 ClickFix 的惡意留言，使用者恐不疑有他下載惡意程式碼",
+   "url": "https://infosecu.technews.tw/2026/12/30/github-fake-fix-clickfix-malicious-comments-malware/",
+   "time": "2026-12-30T07:30:52+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0658",
+ "title": "德國多家銀行耶誕前後遭駭，歐洲央行資安通報一年翻倍到 90 件",
+ "line": "部分民眾一度無法刷卡，漢薩銀行網銀與 App 停擺逾一週",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T00:02:38+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE",
+   "NL"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "歐洲中央銀行",
+   "漢薩銀行",
+   "Sparda 銀行",
+   "PayCenter"
+  ],
+  "person": [
+   "杜米南"
+  ],
+  "keyword": [
+   "供應商風險",
+   "AI 網路攻擊"
+  ]
+ },
+ "summary_html": "德國《商報》報導，多家德國銀行與支付業者在耶誕節前後遭網路攻擊。巴登－符騰堡邦的 Sparda 銀行證實，負責刷卡交易的外包商遭人利用 AI 攻擊，22 日啟動應變，部分簽帳金融卡一度無法使用，23 日恢復後網購仍有額度限制。支付業者 PayCenter 也因外包商遭駭而關閉部分系統；漢薩銀行自 21 日起暫停網銀、App 與線上申辦，已超過一週。歐洲央行銀行監理官員杜米南說，今年銀行通報的資安事件由去年 45 件增至 90 件，令人憂心的是攻擊技術、AI 與加密資產三者結合；所有營運異常中，約四成源自第三方供應商。路透社另報導，三家荷蘭銀行因資安威脅限制服務。",
+ "dive_html": "被打的多半不是銀行本身，而是替它處理刷卡的外包商。遊戲或電商團隊若只接一家金流，這種停擺就是整天沒有營收，值得先確認有沒有備援支付管道，以及外包商出事時的通報時限。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "德國 Sparda 銀行（巴登－符騰堡）、PayCenter、漢薩銀行等；另有金融機構客戶個資遭竊，人數原文未提供。"
+  },
+  {
+   "name": "處置",
+   "html": "業者已將受影響系統下線並更新，原文未提供漏洞細節。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "中央社 CNA",
+   "title": "德國多家金融機構耶誕遭駭　歐洲央行年度資安通報翻倍",
+   "url": "https://www.cna.com.tw/news/aopl/202612300015.aspx",
+   "time": "2026-12-30T07:33:51+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Three Dutch banks limit service due to cybersecurity threats",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
+   "time": "2026-12-30T00:02:38+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 6,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

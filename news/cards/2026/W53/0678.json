@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0678",
+ "title": "企業急推 AI 擴大攻擊面，MCP 伺服器與權限過大的代理成目標",
+ "line": "Dark Reading 指攻擊者急著利用這些弱點，但現在補救還來得及",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-30T06:22:37+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Dark Reading"
+  ],
+  "keyword": [
+   "MCP",
+   "AI 代理",
+   "最小權限"
+  ]
+ },
+ "summary_html": "據資安日報整理 Dark Reading 報導，企業快速導入 AI，讓可被攻擊的範圍跟著擴大，點名的問題包括不安全的 MCP 伺服器與權限過大的 AI 代理，攻擊者正積極想把這些弱點變成武器。報導認為這類風險仍可修正，但企業必須立刻行動。內容沒有提供具體受害案例、CVE 編號或受害規模。建議做法是先盤點組織內所有 MCP 伺服器與代理、釐清負責人，再把權限收斂到完成任務所需的範圍，並以弱點掃描與滲透測試驗證實際暴露情況。",
+ "dive_html": "沒有新案例，但提醒的順序是對的：多數團隊連自己裝了幾個 MCP 伺服器都說不出來。最快的第一步是清查開發者電腦上的代理設定檔，找出帶有正式環境金鑰的項目，把它們換成唯讀或測試帳號。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "正在導入 AI 代理或 MCP 伺服器的組織；嚴重度：中危；CVE：原文未提供；利用狀態：未說明。"
+  },
+  {
+   "name": "處置",
+   "html": "盤點 MCP 伺服器與代理、收斂權限、檢查存取控制，並安排測試。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI 上線太快，攻擊面也跟著爆",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "time": "2026-12-30T06:22:37+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "Dark Reading",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

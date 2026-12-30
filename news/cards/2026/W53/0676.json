@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0676",
+ "title": "Marlin-4B 開源：2.6GB 小模型在 MacBook 每秒跑 115 個 token",
+ "line": "團隊稱六項測驗平均 66%，勝過 Devstral Small 2 24B 與 Phi-4 14B",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T23:45:09+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布",
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Simeron Technologies"
+  ],
+  "keyword": [
+   "Marlin-4B",
+   "迴圈式語言模型",
+   "KV 快取",
+   "Qwen3.5"
+  ]
+ },
+ "summary_html": "Simeron Technologies 開源 Marlin 模型家族與 PyTorch 函式庫，並發表論文，主打替「迴圈式」語言模型加上循環的 KV 記憶。以 Qwen3.5-4B 訓練的 Marlin-4B 量化後 2.6GB、支援 25.6 萬 token 上下文，團隊在 Apple M4 Max 上測得每秒 114.9 個 token，六項測驗平均 66.0%，高於 Devstral Small 2 24B、Ministral 3、Phi-4 14B 與原版 Qwen3.5-4B。較大的 Marlin-9B 為 5.3GB，GPQA Diamond 得分 62.1%，比原版 9B 高 12.6 個百分點。測試統一關閉思考模式，團隊附上原始紀錄，採 Apache-2.0 授權。這個專案在 Hacker News 獲得 432 分。",
+ "dive_html": "小模型贏大模型的關鍵在測試條件：全部關閉思考模式、輸出上限 2,048 token，對靠長推理得分的模型不利，解讀時要打折。真正值得試的是「同樣大小、速度更快」這點，適合本機補全或離線助手。原始紀錄有公開，第三方重測會是下一個看點。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/22aa876a6fba4f41453fade7286a9b24c7796cdcb77dd1af9eab760436b79aef/simeronAI/marlin",
+  "source_url": "https://github.com/simeronAI/marlin",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "time": "2026-12-29T23:45:09+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "432 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51105330",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 432,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

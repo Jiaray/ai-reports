@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0671",
+ "title": "AWS 預覽 OpenAI 託管代理：Codex 框架跑在 Bedrock，工具留在客戶環境",
+ "line": "推論與對話狀態由 Bedrock 管理，工具執行、身分與權限仍由客戶掌控",
+ "born_at": "2026-12-30T08:49:11+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AWS",
+   "OpenAI"
+  ],
+  "keyword": [
+   "Amazon Bedrock",
+   "Codex",
+   "AI 代理",
+   "MCP"
+  ]
+ },
+ "summary_html": "AWS 推出「Amazon Bedrock Managed Agents for OpenAI」預覽版，讓開發者用 OpenAI 模型建立能長時間執行、保留狀態的代理。服務在 Bedrock 上執行 OpenAI 的 Codex 框架，負責推論與保存對話；工具則在客戶自己控制的運算環境執行，沿用現有的身分與權限設定。代理可設定指示、技能、MCP 伺服器提供的工具、執行環境與 IAM 角色。AWS 以發票審核示範：一張金額超出採購單 15% 的發票先由代理查核，供應商更正後，在同一個對話裡接著再查一次。官方說，這能省去自己寫代理迴圈、保存對話、裁切上下文與中斷復原等工作。",
+ "dive_html": "這對已把資料與權限放在 AWS 的團隊最有用：可以用 OpenAI 的代理框架，又不必把工具執行搬到外部。代價是代理迴圈與對話狀態綁在 Bedrock，日後換平台要重做；導入前先確認預覽版支援的區域、計費與對話保存期限。",
+ "image": {
+  "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-featured-image-1-1121x630.png",
+  "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+  "name": "aws.amazon.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "aws.amazon.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

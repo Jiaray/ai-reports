@@ -5,8 +5,8 @@
  "line": "財政部未公布受影響人數，報稅帳戶不受波及",
  "born_at": "2026-12-29T08:49:13+08:00",
  "first_reported_at": "2026-12-29T07:26:53+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-30T08:49:11+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -42,7 +42,11 @@
  },
  "summary_html": "法國經濟與財政部 12 月 28 日公布，公共財政總局的地籍查詢系統在 23 日晚間到 24 日凌晨遭入侵，資料被盜，但沒有說明影響多少納稅人。初步調查顯示，外流資料包括地籍網站的使用者帳號，以及地籍檔案裡的地塊、房屋與屋主資訊。當局 24 日下午暫停網站對外服務，並說報稅網站的帳戶與內容不受影響。財政部提醒，詐騙者可能說出受害者的真實資料來取信於人。這個機關今年 8 月也曾兩度遭入侵，近 70 萬名用戶與約 20 萬個地籍帳戶受波及；個資監管機構 12 月 10 日才要求它在六個月內改善資安。",
  "dive_html": "同一機關四個月內再度失守，而且就發生在監管機構限期改善之後，顯示缺口不是單一漏洞。屋主姓名配上房產資料特別適合做精準詐騙，例如假冒稅務或修繕通知，風險會比帳號外洩拖得更久。",
- "image": null,
+ "image": {
+  "url": "https://s.rfi.fr/media/display/8ae4460a-03d0-11f2-80de-b345180e84f4/w:1280/p:16x9/160447ckdwzbfw55b7h58d-png-thumb.jpg",
+  "source_url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261229-%E6%B3%95%E5%9B%BD%E6%88%BF%E4%BA%A7%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB-%E9%80%BE3500%E4%B8%87%E6%9D%A1%E4%B8%9A%E4%B8%BB%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E6%88%96%E9%81%AD%E7%AA%83",
+  "name": "RFI 中文"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -65,13 +69,34 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "RFI 中文",
+   "title": "法国房产信息系统遭黑客攻击 逾3500万条业主身份信息或遭窃",
+   "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261229-%E6%B3%95%E5%9B%BD%E6%88%BF%E4%BA%A7%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB-%E9%80%BE3500%E4%B8%87%E6%9D%A1%E4%B8%9A%E4%B8%BB%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E6%88%96%E9%81%AD%E7%AA%83",
+   "time": "2026-12-30T05:41:08+08:00",
+   "added_at": "2026-12-30T08:49:11+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-30T08:49:11+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "資料外洩監測網站 FrenchBreaches 12 月 29 日披露，一名駭客聲稱竊走 8,100 萬筆土地與房產登記資料，其中約 3,500 萬個身分識別碼屬於自然人、近 350 萬個屬於法人；另一家資安網站 Zataz 報導，駭客還稱握有 52 萬 4,902 個使用者帳號。FrenchBreaches 指出，目前無法據此推算實際受影響的人數；法國經濟部也說，外洩規模還沒評估完成。",
+   "update": "駭客自稱竊走法國 3,500 萬筆個人屋主識別資料，官方仍未公布外洩規模",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 1,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,
