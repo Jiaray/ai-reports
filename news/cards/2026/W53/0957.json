@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0957",
+ "title": "physicsdolphin/nv-uefi-unlocker：開機前解除 GeForce 算力限制",
+ "line": "支援 GTX 16 到 RTX 40 系列，不改韌體、斷電就還原",
+ "born_at": "2026-12-30T20:54:15+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-30T20:54:15+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "keyword": [
+   "UEFI",
+   "GeForce",
+   "Rust",
+   "張量運算",
+   "Resizable BAR"
+  ]
+ },
+ "summary_html": "這是用 Rust 寫的 UEFI 工具，從隨身碟開機，在顯示卡驅動載入前解除 Nvidia 消費級顯示卡的張量運算限制，再進入 Windows、Linux 等系統。README 稱支援 GTX 16、RTX 20、30、40 系列的桌機與筆電卡，不支援 RTX 50 與 Pascal 以前的產品；過程不刷寫顯示卡 BIOS，斷電後恢復原狀。專案列出的實測是 FP16 張量吞吐最高約 2.6 倍、圖像與影片生成快 14% 到 75%，語言模型推論的提示詞處理最多快 19%、生成階段約 5%。實際增幅受功耗上限與運算精度限制，社群回報的結果則附上條件與來源。",
+ "dive_html": "它上榜是因為讓舊顯示卡多跑一段 AI 工作，對影像生成有感，對語言模型則有限，因為瓶頸在記憶體頻寬。工程上的亮點是斷電還原與逐卡相容性紀錄。限制也明顯：它在開機階段改動硬體保護，可能違反使用條款、影響保固，也要先處理安全開機設定，不適合用在公司或正式環境的電腦。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/dd967c854ad920b89ce9de7f0a9fd715a12a477b9c1b26d0cf910002034f5dac/physicsdolphin/nv-uefi-unlocker",
+  "source_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "physicsdolphin/nv-uefi-unlocker - UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "time": null,
+   "added_at": "2026-12-30T20:54:15+08:00",
+   "heat_raw": "+541 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
