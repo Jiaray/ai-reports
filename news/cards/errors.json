@@ -4155,11 +4155,16 @@
     "2026-W53-0707"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "台灣空軍證實相撞的兩架 F-16 是台灣派駐美國受訓的戰機，卡上標題寫成美國國民兵的戰機",
-   "proposed": {},
+   "proposed": {
+    "html": "原摘要引述路透社報導，稱相撞的是亞利桑那州空中國民兵的戰機，這個說法有誤。台灣空軍司令部證實，兩架都是台灣派駐美國莫里斯基地的 F-16 BLK 20 戰機。",
+    "update": "更正：亞利桑那相撞的兩架 F-16 是台灣駐美戰機，不是美國國民兵所屬"
+   },
    "found_at": "2026-12-30T14:50:11+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-30T14:57:51+08:00",
+   "resolved_by": "model",
+   "resolution": "台灣空軍司令部已證實兩架都是台灣派駐莫里斯基地的戰機，原摘要引述的國民兵所屬說法有誤"
   },
   {
    "id": "E256",
@@ -4169,11 +4174,13 @@
     "2026-W52-1880"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.47；相同的機構人物：Anthropic、GitHub）",
    "proposed": {},
    "found_at": "2026-12-30T14:50:11+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-30T14:57:51+08:00",
+   "resolved_by": "model",
+   "resolution": "一張是抵制 Anthropic 的開源授權，一張是 Anthropic 官方的 GitHub 工具，兩件不同的事"
   }
  ]
 }
