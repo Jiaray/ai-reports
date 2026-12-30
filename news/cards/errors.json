@@ -4122,11 +4122,13 @@
     "2026-W53-0379"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "近一週兩張卡標題相近（相似度 0.45；相同的機構人物：SK 海力士、台積電、美光）",
    "proposed": {},
    "found_at": "2026-12-30T08:55:42+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-30T09:00:57+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡講同一件事：SK 海力士 2027 年推 sHBM 原型與後段封裝由誰負責，原卡已涵蓋"
   },
   {
    "id": "E254",
@@ -4135,11 +4137,16 @@
     "2026-W53-0707"
    ],
    "found_by": "model",
-   "status": "suspected",
+   "status": "applied",
    "note": "標題寫飛行員「送醫評估」，報導只說飛行員正接受醫療評估，沒有說送醫",
-   "proposed": {},
+   "proposed": {
+    "html": "標題所寫的飛行員「送醫評估」有誤：亞利桑那州國民兵只表示飛行員正接受醫療評估，沒有說明是否送醫。",
+    "update": "更正：亞利桑那 F-16 相撞事故，官方只說飛行員接受醫療評估，未提送醫"
+   },
    "found_at": "2026-12-30T08:59:19+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-30T09:00:57+08:00",
+   "resolved_by": "model",
+   "resolution": "報導只說飛行員正接受醫療評估，標題的「送醫」沒有根據"
   }
  ]
 }
