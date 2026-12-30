@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0920",
+ "title": "Cocos CLI 0.2.0-beta.5：場景匯入失敗時，建置會直接報錯",
+ "line": "被套件篩選排除、或不在輸出套件裡的壞場景，不會讓建置失敗",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T18:01:41+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos CLI",
+   "bundleFilterConfig",
+   "建置",
+   "場景匯入"
+  ]
+ },
+ "summary_html": "Cocos CLI 在 12 月 30 日釋出 0.2.0-beta.5，主要改動是建置行為：只要有場景匯入失敗，建置就會失敗（#1188）。檢查只針對這次建置真的會包進去的場景：被 `bundleFilterConfig` 篩掉、或屬於不輸出套件的壞場景會略過；空白的場景項目則照原本的檢查回報為缺少場景。這版也會先解析起始場景，再檢查它的匯入狀態，並更新了場景匯入錯誤相關 API 的型別定義。說明沒有提到適用的 Cocos 版本。",
+ "dive_html": "對用自動化流程出包的 H5 團隊，這是好的改變：壞場景會在建置階段被擋，不用等上線才發現。代價是升級後原本「會過」的專案可能突然變紅，建議先在分支上跑一次，把匯入錯誤清掉再換版。只出單一套件的專案，記得確認篩選設定是否正確排除不需要的場景。這仍是 beta 版，正式環境先鎖定版本。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1050252134/56908a47-f426-4c4e-8a2d-6f9300197778",
+  "source_url": "https://github.com/cocos/cocos-cli/releases/tag/0.2.0-beta.5",
+  "name": "Cocos CLI Releases"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos CLI Releases",
+   "title": "0.2.0-beta.5: fix(builder): fail the build when a scene fails to import (#1188)",
+   "url": "https://github.com/cocos/cocos-cli/releases/tag/0.2.0-beta.5",
+   "time": "2026-12-30T18:01:41+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "Cocos",
+   "kind": "official",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

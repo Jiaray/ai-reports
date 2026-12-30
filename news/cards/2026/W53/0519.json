@@ -5,8 +5,8 @@
  "line": "約占全國戶籍 4.6%，30 日上午 10 時起可上網查詢",
  "born_at": "2026-12-29T20:49:33+08:00",
  "first_reported_at": "2026-12-29T17:46:18+08:00",
- "updated_at": "2026-12-30T14:50:11+08:00",
- "version": 3,
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -284,6 +284,78 @@
    "kind": "community",
    "region": "台灣",
    "rank": 9
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "MyData資安事件　內政部：個資外洩民眾可變更身分證字號",
+   "url": "https://www.cna.com.tw/news/aipl/202612300198.aspx",
+   "time": "2026-12-30T16:16:30+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+   "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
+   "time": "2026-12-30T18:10:10+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "中央社 健康",
+   "title": "MyData資安事件　衛福部：暫不受影響、醫療不中斷",
+   "url": "https://www.cna.com.tw/news/ahel/202612300236.aspx",
+   "time": "2026-12-30T17:21:53+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "DW 中文",
+   "title": "台湾MyData平台遭攻击 近46万户户籍资料疑外泄",
+   "url": "https://www.dw.com/zh/台湾mydata平台遭攻击-近46万户户籍资料疑外泄/a-80320004?maca=chi-rss-chi-all-1127-rdf",
+   "time": "2026-12-30T19:42:00+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] MyData查詢個資打錯也顯示沒外流！數發部",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1798631602.A.3D9.html",
+   "time": null,
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "25",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
+  },
+  {
+   "name": "PTT Gossiping",
+   "title": "[新聞] MyData逾45萬筆戶籍資料外洩 內政部：可",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1798631341.A.052.html",
+   "time": null,
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "21",
+   "family": "PTT",
+   "kind": "community",
+   "region": "台灣",
+   "rank": 9
   }
  ],
  "log": [
@@ -302,12 +374,21 @@
    "html": "數發部 12 月 30 日上午 10 時起開放查詢，網址是 check.moda.gov.tw，輸入身分證字號、姓名與生日就能確認自己的資料是否受影響，也可從 MyData 網站首頁的資安事件公告連過去。國民黨立法院黨團書記長許宇甄要求行政院依個人資料保護法賠償受影響的家庭與個人；民進黨團幹事長莊瑞雄說數發部「要打屁股」，主張司法機關盡快介入調查。",
    "update": "MyData 外洩開放查詢，輸入身分證字號、姓名、生日就能確認有沒有受影響",
    "refocus": true
+  },
+  {
+   "at": "2026-12-30T20:49:09+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "內政部 12 月 30 日表示，戶役政系統沒有被駭；民眾查詢後確認自己在外洩名單內，可以帶身分證、相片（可沿用戶政存檔相片）與戶口名簿，到戶籍地戶政事務所申請變更身分證統一編號。戶政人員確認沒有不得變更的情形後，會一併換發身分證、戶口名簿並核發戶籍謄本，全部免收規費。衛福部次長莊人祥說，衛福部與所屬機關目前未受影響。《德國之聲》引述數發部說明，從沒用過 MyData 的人也可能受影響；承包商若沒有盡到防護義務，將依法追責求償。",
+   "update": "MyData 個資外洩的民眾可免費變更身分證字號，帶證件到戶籍地戶政事務所申請",
+   "refocus": false,
+   "dive_html": "原本說身分證資料換不掉也改不了，現在字號可以免費換新。不過家人關係仍無法更換，銀行、保險等留存的舊字號也可能要自己逐一更新，申請前先盤點用到字號的地方。"
   }
  ],
  "heat": {
-  "outlets": 6,
-  "regions": 1,
-  "media_weight": 10,
+  "outlets": 7,
+  "regions": 2,
+  "media_weight": 12,
   "community": {
    "hn": 0,
    "ptt": 86,

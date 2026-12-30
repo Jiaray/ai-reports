@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0935",
+ "title": "開發者讓 GPT-6.3 Astra 只寫程式辨識圖片，準確率勝過 AlexNet",
+ "line": "不用神經網路與梯度下降，ImageNet 首選準確率 66.0%，接近 ResNet-18",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T14:35:19+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "keyword": [
+   "Heuristic Learning",
+   "ImageNet",
+   "AlexNet",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "一名研究者在部落格公布實驗，讓 GPT-6.3 Astra 寫出不含神經網路、也不用梯度下降的 Python 圖片分類程式，在 ImageNet 拿到 66.0% 的首選準確率，高於 AlexNet 的 56.5%，離 ResNet-18 的 69.8% 不到四個百分點。他稱這種做法為「啟發式學習」：每次更新不是調整權重，而是由 AI 看過結果後直接改寫規則程式。作者說六個月前自己還認為這不可能；他推測神經網路或許只是通往通用 AI 的墊腳石，因為過去缺的是有耐心逐條寫規則的人力。全部程式由 GPT-6.2 與 6.3 Astra 寫成，文章在 HN 獲 148 分。",
+ "dive_html": "這個結果有意思的地方是「規則寫不完」的老問題，可能因為代理不嫌煩而鬆動；產物是能讀、能改的程式，對需要解釋決策的場合有吸引力。但對手是十多年前的模型，寫程式的本身也是大型神經網路，所以還不能說擺脫了神經網路。運算成本與程式有沒有間接記住測試資料，是判斷價值前該先看的兩點。",
+ "image": {
+  "url": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+  "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
+  "name": "trinkle23897.github.io"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "time": "2026-12-30T14:35:19+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "148 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51115249",
+   "family": "trinkle23897.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 148,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

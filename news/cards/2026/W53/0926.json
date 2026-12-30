@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0926",
+ "title": "togg53192-cmd/jailbreaks：收錄 68 份越獄提示詞的研究用合集",
+ "line": "涵蓋 22 家模型供應商，示範角色設定與提示衝突怎麼影響模型行為",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "越獄",
+   "提示詞注入",
+   "系統提示詞",
+   "AGENTS.md"
+  ]
+ },
+ "summary_html": "這個專案整理了 68 份提示詞，涵蓋 22 家供應商，內容包括系統提示詞、角色設定、工作區政策、AGENTS.md 與 Ollama 設定檔。對象有 GLM、DeepSeek、Kimi、Qwen、Gemma 等開放權重模型，也有 Claude、Gemini、Grok、Mistral 等封閉模型。README 註明只供研究與教育，目的是記錄指令優先順序、角色包裝、提示衝突與政策覆寫如何影響模型，並可協助研究者讓系統更能抵抗提示詞注入；同時要求不得用來傷害他人或違反平台條款。",
+ "dive_html": "登上日榜反映繞過限制的手法已從零散貼文變成分門別類的現成檔案，連編碼代理的工作區設定檔都成了入口。對做 AI 產品的團隊，它的價值在防守：把這類樣式納入自家紅隊測試，並把外部專案帶來的 AGENTS.md 當成不可信輸入。README 沒有附成功率或測試方法，效果無從判斷，在正式帳號上試用也可能違反供應商條款。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/bdd2948add62cd1e58012300c7d19dbf98aa1f13f99a061c7658b9e9e0a87f98/togg53192-cmd/jailbreaks",
+  "source_url": "https://github.com/togg53192-cmd/jailbreaks",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "togg53192-cmd/jailbreaks - LIST OF ALL MY JAILBREAKS",
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "time": null,
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "+1,158 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

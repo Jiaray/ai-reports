@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0927",
+ "title": "OpenBMB/VoxCPM：支援 30 種語言的開源語音合成與聲音複製",
+ "line": "20 億參數，用文字描述就能設計新聲音，Apache-2.0 授權可商用",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "開源專案",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenBMB"
+  ],
+  "keyword": [
+   "VoxCPM2",
+   "語音合成",
+   "聲音複製",
+   "閩南語"
+  ]
+ },
+ "summary_html": "VoxCPM 是不先把語音切成離散 token 的文字轉語音系統，直接以擴散自迴歸架構產生連續的語音表示。目前主力版本 VoxCPM2 今年 4 月推出，有 20 億參數，以超過 200 萬小時的多語語音訓練，支援 30 種語言，中文方言列出粵語、四川話、閩南語等。它可以只憑文字描述創造新聲音，也能用一小段錄音複製音色，再調整情緒與語速；輸出為 48kHz。README 稱在 RTX 4090 上的即時率約 0.3，搭配加速引擎可到約 0.13。權重與程式碼採 Apache-2.0 授權，可以商用。",
+ "dive_html": "對遊戲與影音團隊，「用文字描述設計聲音」比複製更好用，可以替配角快速試音，又不牽涉真人授權。單張消費級顯示卡就能即時合成，也適合放在自家環境跑。複製功能則要自己設同意與標示流程，README 列的是自測效能，閩南語是否合台灣腔調要實際聽過才知道。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/06510080131d43079864a3dfd76c7090c8d5821637caa19dd3864724cd66d750/OpenBMB/VoxCPM",
+  "source_url": "https://github.com/OpenBMB/VoxCPM",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "OpenBMB/VoxCPM - VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "time": null,
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "+864 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

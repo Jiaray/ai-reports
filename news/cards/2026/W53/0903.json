@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0903",
+ "title": "通用 AI 模型沒受駕駛訓練，在停車場滿分開完封閉路線",
+ "line": "Gemini 4 Carbon 與 GPT-6 Astra 各自跑完交通錐路線，但最快也要 26 分鐘，真人約 3 分鐘",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T18:20:05+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "汽車"
+  ],
+  "org": [
+   "Axiom Math",
+   "Comma AI",
+   "Google",
+   "OpenAI"
+  ],
+  "keyword": [
+   "DrivingBench",
+   "Gemini 4 Carbon",
+   "GPT-6 Astra",
+   "莫拉維克悖論"
+  ]
+ },
+ "summary_html": "新創 Axiom Math 的研究人員做了一套名為 DrivingBench 的測試，讓通用 AI 模型在停車場的交通錐路線上開真車。模型可以看 Comma AI 套件的鏡頭畫面，再送出轉向、車速與煞車指令，沒有受過專門的駕駛訓練，也沒有用到 Comma 的駕駛模型。第一輪用豐田 Corolla，只有 OpenAI 的 GPT-6 Astra 跑完，Claude Fable 5.1、GPT-5.6 Sol、Grok 4.6 等部分模型在多次嘗試中有進步。第二輪改用特斯拉 Model 3，Google 的 Gemini 4 Carbon 在兩條路線表現最好，但要花 26 到 49 分鐘，真人約 3 分鐘。成員 Aditya Ramabadran 說，外界低估了通用模型的空間與實體能力；報導也指出，測試不是要和 Waymo 這類業者競爭。",
+ "dive_html": "看點是「會開」而不是「開得好」：速度慢上近十倍、場地封閉、沒有其他車與行人，離上路還很遠。真正受影響的可能是硬體控制的開發方式，若通用模型看畫面就能下指令，小型機具與機器人的原型可以先不練專用模型。測試由團隊自己設計與執行，報導沒有說明重複幾次、失敗率多少，成績能否重現還要看後續。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Axios",
+   "title": "AI models are teaching themselves to drive real cars",
+   "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+   "time": "2026-12-30T18:20:05+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

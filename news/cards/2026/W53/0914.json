@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0914",
+ "title": "Mac 惡意程式 RPG Stealer 假冒 Chrome 更新，偷密碼與 AI 工具憑證",
+ "line": "Jamf 揭露它能竊取 Claude Code、Codex、GitHub Copilot 憑證，並遠端操作瀏覽器",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T19:42:48+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Jamf",
+   "Apple",
+   "Google"
+  ],
+  "keyword": [
+   "RPG Stealer",
+   "ClickFix",
+   "macOS",
+   "Claude Code",
+   "GitHub Copilot"
+  ]
+ },
+ "summary_html": "資安業者 Jamf 揭露新的 macOS 竊資程式 RPG Stealer。攻擊者先誘騙使用者在終端機貼上指令，下載帶有有效 Apple 開發者簽章的載入程式；它會偽裝成 Apple 服務常駐，再裝上能竊取資料、並以隱藏瀏覽器視窗遠端操作的代理程式。由於 macOS 不讓程式自行取得完全磁碟取用權限，它會跳出掛著 Chrome 圖示的視窗，謊稱完成安全更新需要這項權限。目標包括瀏覽器密碼、加密貨幣錢包，以及 Claude Code、Codex、GitHub Copilot 等 AI 編碼工具的憑證。該開發者憑證 12 月 7 日生效，Apple 接獲通報後已撤銷。",
+ "dive_html": "對用 Mac 開發的團隊，重點是 AI 工具的憑證也成了目標：憑證外流，對方可能讀到程式碼，也可能燒掉用量額度。有效簽章代表「系統沒擋」不等於安全。門檻在騙人貼指令，所以最先該做的是宣導與限制終端機執行來路不明的指令；疑似中招的，先撤銷 GitHub 與 AI 服務的憑證，再重灌。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+  "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "macOS 使用者；感染數量原文沒有交代。"
+  },
+  {
+   "name": "處置",
+   "html": "不要把網頁給的指令貼進終端機；Chrome 不會要求「完全磁碟取用權限」才能更新，看到就拒絕。Apple 已撤銷該開發者憑證。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "time": "2026-12-30T19:42:48+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

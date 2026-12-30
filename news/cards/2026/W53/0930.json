@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0930",
+ "title": "DaCapo：即時把整段影片的人物換掉，畫質 768p",
+ "line": "不必畫遮罩或抓骨架，用短片訓練就能處理一分鐘等級的影片",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "DaCapo",
+   "影片角色替換",
+   "DiT",
+   "LoRA"
+  ]
+ },
+ "summary_html": "影片角色替換要把片中人物換成指定對象，又保留動作、光線、路人與對嘴，現有方法多半只能處理 5 到 10 秒。DaCapo 先在關鍵畫面定出目標人物的「錨點」，再依錨點、原始影片與已生成的片段，一段一段往後合成，兩步共用同一個模型，不需要遮罩或骨架。訓練只用短片，靠反向配對的真實資料、刻意弄髒歷史畫面，以及定期更新錨點，減少越生成越走樣。最後把生成壓到四步並錯開排程，達到 768p 即時輸出。",
+ "dive_html": "創新在把「人物是誰」和「動作怎麼延續」拆開，長片走樣時只要更新錨點就能拉回來。應用上可替動畫預演、虛擬主播省下逐格去背；同樣的能力也讓即時冒充更容易，視訊驗證身分的流程要跟著調整。論文摘要沒有寫用什麼硬體達到即時，也沒有給品質比較數字。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41409/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.41409",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "url": "https://huggingface.co/papers/2612.41409",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "公司只說損失「小額」，分析師先前指出約有 8,000 萬美元提款",
  "born_at": "2026-12-26T08:47:42+08:00",
  "first_reported_at": "2026-12-25T22:35:00+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 4,
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 5,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -180,6 +180,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "time": "2026-12-30T17:16:32+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
  "log": [
@@ -207,6 +219,15 @@
    "html": "The Record 引述鏈上資安專家，Coinbase 熱錢包共有 8,411 萬美元流向 38 個外部錢包，遭竊資金絕大多數原本是穩定幣 USDC，之後換成以太幣並分散。Coinbase 資安長 Jeff Lunglhofer 說，正在追查行為人並設法追回資金，營運沒有受影響；多名發言人只請媒體參考社群回應，沒有回答其他問題。",
    "update": "Coinbase 耶誕節遭竊估達 8,411 萬美元、流向 38 個錢包，資安長稱正追查行為人",
    "refocus": false
+  },
+  {
+   "at": "2026-12-30T20:49:09+08:00",
+   "kind": "supplement",
+   "version": 5,
+   "html": "Coinbase 12 月 29 日公布，這起事件估計損失 8,750 萬美元，全部是公司資金，約占 9 月底帳上現金與約當現金 86 億美元的 1%。問題出在 Solana 入金處理：系統只核對帳戶地址的餘額，沒有確認帳戶擁有者在交易中已經換人，攻擊者因此讓 54 個帳戶被記入數百筆假存款。公司說，餘額監控在 8 分鐘內發現異常，34 分鐘內停止假入帳，擋下 1,620 萬美元，並在提領前追回另外 1,100 萬美元。修補後，帳目不符會自動暫停 Solana 處理。攻擊手法至少從 2025 年 5 月起就在 Solana 網路上測試。",
+   "update": "Coinbase 證實耶誕節遭竊 8,750 萬美元公司資金，肇因是 Solana 入金沒查帳戶擁有者",
+   "refocus": false,
+   "dive_html": "損失金額有了官方數字，和先前鏈上估算相近，「小額」指的是占現金約 1%。8 分鐘發現、34 分鐘才停住，仍流出八千多萬美元，顯示光有告警不夠，帳目對不上時就要自動停止出金。"
   }
  ],
  "heat": {

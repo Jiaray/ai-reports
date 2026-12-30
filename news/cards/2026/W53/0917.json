@@ -1,0 +1,130 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0917",
+ "title": "法國國民議會網站遭竄改離線，總理稱網攻規模前所未有",
+ "line": "駭客自稱 0xRuby，疑與盜取逾 3,500 萬屋主資料的是同一人",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T15:45:55+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "政治"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "法國網攻潮"
+  ]
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "法國國民議會",
+   "FrenchBreaches"
+  ],
+  "person": [
+   "勒科努",
+   "勒塔約"
+  ],
+  "keyword": [
+   "0xRuby",
+   "網路韌性",
+   "AI 網攻"
+  ]
+ },
+ "summary_html": "法國國民議會與國會選舉網站在 12 月 29 日深夜到 30 日清晨遭駭，一度顯示黑色頁面與「Defaced by 0xRuby」字樣，之後轉為維護中。總理勒科努在 X 表示，法國正面對「規模與強度前所未有」的網攻潮，AI 讓攻擊走向工業化。他要求各部長 1 月提出資安優先事項，先保護現有系統、不急著開發新的數位應用，並在數週內完成 12 月 23 日頒布的網路韌性法相關法規。資料外洩追蹤網站 FrenchBreaches 指出，攻擊者疑與盜取地籍系統資料的是同一人，那次可能外洩逾 3,500 萬名屋主資料。總統候選人勒塔約批評政府應該終於採取行動。",
+ "dive_html": "竄改首頁傷害有限，但同一人若先後得手地籍與國會網站，顯示的是政府各系統共用的弱點，而非單一網站沒顧好。「先守舊系統、緩做新應用」是少見的明確取捨，對資源有限的單位有參考價值。攻擊者身分目前只有追蹤網站的研判，官方沒有證實；也沒有說明選舉網站是否有資料受影響。",
+ "image": {
+  "url": "https://s.rfi.fr/media/display/accfcd40-044b-11f2-a268-c96e65c7c051/w:1280/p:16x9/AP26345388318143.jpg",
+  "source_url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261230-%E6%B3%95%E5%9B%BD%E6%80%BB%E7%90%86%E7%A7%B0%E9%81%AD%E9%81%87%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%B5%AA%E6%BD%AE-%E5%8A%A0%E9%80%9F%E5%BC%BA%E5%8C%96%E6%94%BF%E5%BA%9C%E8%B5%84%E5%AE%89%E9%98%B2%E6%8A%A4",
+  "name": "RFI 中文"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "法國國民議會官網與國會選舉網站；FrenchBreaches 另列稅務地籍系統與新喀里多尼亞政府網站近期也遭攻擊。"
+  },
+  {
+   "name": "處置",
+   "html": "網站改為維護狀態；政府發現攻擊跡象時會預防性暫停部分數位服務。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "RFI 中文",
+   "title": "法国总理称遭遇前所未有网络攻击浪潮　加速强化政府资安防护",
+   "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261230-%E6%B3%95%E5%9B%BD%E6%80%BB%E7%90%86%E7%A7%B0%E9%81%AD%E9%81%87%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%B5%AA%E6%BD%AE-%E5%8A%A0%E9%80%9F%E5%BC%BA%E5%8C%96%E6%94%BF%E5%BA%9C%E8%B5%84%E5%AE%89%E9%98%B2%E6%8A%A4",
+   "time": "2026-12-30T20:22:32+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "RFI 中文",
+   "title": "法国国民议会网站遭黑客攻击后无法访问",
+   "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261230-%E6%B3%95%E5%9B%BD%E5%9B%BD%E6%B0%91%E8%AE%AE%E4%BC%9A%E7%BD%91%E7%AB%99%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E5%87%BB%E5%90%8E%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE",
+   "time": "2026-12-30T17:08:00+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "France 24",
+   "title": "France's National Assembly website down after cyberattack",
+   "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+   "time": "2026-12-30T17:08:05+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Euronews",
+   "title": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
+   "url": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
+   "time": "2026-12-30T15:45:55+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

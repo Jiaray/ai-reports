@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0929",
+ "title": "Naver 發表 HyperCLOVA X OMNI：會操作韓國網站的 AI 代理模型",
+ "line": "692 項韓國網站任務完成 88.3%，每項成本 0.46 美分，為六款中最低",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "KR"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Naver"
+  ],
+  "keyword": [
+   "HyperCLOVA X OMNI",
+   "網頁代理",
+   "K-OnlineWebArena",
+   "混合專家模型"
+  ]
+ },
+ "summary_html": "HyperCLOVA X OMNI 是為真實服務設計的多模態代理模型，可讀文字、圖片、影片與聲音，輸出文字和工具呼叫。在團隊自建的 K-OnlineWebArena 上，它以看畫面的方式完成 24 個韓國網站、692 項任務中的 88.3%，和比較對象中最好的商用模型差 3.9 個百分點以內。採用混合專家架構後，每項任務成本 0.46 美分，是六款受測模型中最低。論文指出，只在提示詞裡寫政策，十款模型都守不住；把控制做進系統、先列出請求事實後，遵守率從 34.4% 升到 47.2%。模型將用在 Naver 與 Naver Cloud 的服務。",
+ "dive_html": "最有用的反而是自曝的弱點：加了系統控制，遵守營運規則的比率仍不到一半，顯示代理要接上付款或會員資料，權限仍須由程式擋，不能靠提示詞。論文列出的三個教訓（長輸入用搜尋勝過整份讀等）也適合直接拿來檢查自家設計。限制是有十二項測試出自團隊自己，韓國網站的成績能否搬到其他語言還不清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43893/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.43893",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "+27",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0916",
+ "title": "怕連假遭駭，15 國 105 個機關企業乾脆關閉或限制網站",
+ "line": "開發者整理公開清單，德國 29 個最多，17 個在公告中提到 AI",
+ "born_at": "2026-12-30T20:49:09+08:00",
+ "first_reported_at": "2026-12-30T18:37:45+08:00",
+ "updated_at": "2026-12-30T20:49:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "歐洲",
+   "大洋洲",
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE",
+   "AU",
+   "JP",
+   "US",
+   "CH"
+  ],
+  "event": [
+   "其他"
+  ],
+  "org": [
+   "蘇黎世邦政府",
+   "巴塞爾城市邦政府"
+  ],
+  "person": [
+   "Adrian Krebs"
+  ],
+  "keyword": [
+   "預防性下架",
+   "連假資安",
+   "AI 代理攻擊"
+  ]
+ },
+ "summary_html": "開發者 Adrian Krebs 整理了一份公開清單，記錄 2026 年 12 月到 2027 年 1 月間，因資安考量或事故復原而關閉、限制線上服務的組織，目前有 15 國、105 個。德國 29 個最多，其次是澳洲 27 個，日本與美國各 10 個；類別以教育 38 個、政府 31 個居多。公告理由提到 AI 的有 17 個，例如瑞士巴塞爾城市邦封鎖境外連線到 1 月 4 日，理由是預期 AI 代理的網攻會在連假進一步增加；蘇黎世邦的建照申請平台則在 12 月 23 日到 29 日離線。清單開放大家在 GitHub 補充。",
+ "dive_html": "「放假就關站」從個案變成跨國做法，顯示不少機關判斷連假人手不足時，停機的代價比被入侵低。對遊戲與線上服務不可能整站關閉的團隊，可借鏡的是分級：後台、管理介面與少用的舊系統先限制來源或下線，核心服務保留並排好值班。清單靠自願回報，國家之間的數字不能當成風險排名。",
+ "image": {
+  "url": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+  "source_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+  "name": "adriankrebs.ch"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "15 國、105 個組織；教育 38 個、政府 31 個、地方政府 14 個、金融 8 個。"
+  },
+  {
+   "name": "處置",
+   "html": "做法包括整站離線、部分離線與只准國內連線，部分是事故後復原中。"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "time": "2026-12-30T18:37:45+08:00",
+   "added_at": "2026-12-30T20:49:09+08:00",
+   "heat_raw": "80 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51117176",
+   "family": "adriankrebs.ch",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 80,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
