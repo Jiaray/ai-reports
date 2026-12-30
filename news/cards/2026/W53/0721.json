@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0721",
+ "title": "開源系統 Haiku 禁用 AI 程式碼，卻冒出一批靠 AI 加速的分支",
+ "line": "官方仍手寫修補，但會參考分支找到的錯誤；樹莓派 4 核心已能啟動",
+ "born_at": "2026-12-30T08:55:42+08:00",
+ "first_reported_at": "2026-12-30T03:58:57+08:00",
+ "updated_at": "2026-12-30T08:55:42+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Haiku Project"
+  ],
+  "person": [
+   "Sean Malseed",
+   "Rui Carmo"
+  ],
+  "keyword": [
+   "Haiku",
+   "BeOS",
+   "air/os",
+   "Vitruvian OS",
+   "LLM 貢獻政策"
+  ]
+ },
+ "summary_html": "The Register 報導，重現 BeOS 的開源作業系統 Haiku 明文禁止 AI 產生的程式碼，但社群出現好幾個擁抱 AI 的分支。air/os 靠 AI 大幅擴充功能，支援 x86-64 與 Arm64，還有 AMD、Nvidia 顯示卡、Framework 筆電與樹莓派版本；Vitruvian OS 0.7 則是 Linux 核心加上 BeOS 的桌面。Haiku 11 月活動報告說，機器人找到的錯誤回報明顯增加，開發者也會注意分支修了什麼（有時修錯），再自己手寫修補，因為「錯誤就是錯誤，不管怎麼發現的」。官方並在移植 Arm64、RISC-V 與 SPARC，樹莓派 4 的核心已能啟動，但還無法掛載開機磁碟。",
+ "dive_html": "這是很好的對照組：同一份程式碼，一邊求可追溯，一邊求速度。官方「不收程式碼、但收線索」的做法，值得其他有 AI 禁令的專案參考。分支能不能長期維護才是關鍵，功能衝得快，日後合併上游的成本也愈高。",
+ "image": {
+  "url": "https://image.theregister.com/5318576.jpg?imageId=5318576&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "AI-free Haiku OS seeing lots of AI-related activity",
+   "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+   "time": "2026-12-30T03:58:57+08:00",
+   "added_at": "2026-12-30T08:55:42+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
