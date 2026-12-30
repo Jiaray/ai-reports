@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0809",
+ "title": "Apache 基金會遭入侵：公開展示站成破口，備份與憑證曝光",
+ "line": "基金會稱專案原始碼與發行版本沒有受影響",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T10:38:42+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中",
+  "thread": [
+   "Apache 基金會入侵事件"
+  ]
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Apache 軟體基金會",
+   "美國網路安全暨基礎設施安全局"
+  ],
+  "keyword": [
+   "Apache Syncope",
+   "CVE-2026-149407",
+   "供應鏈安全"
+  ]
+ },
+ "summary_html": "Apache 軟體基金會公告，入侵者進入部分內部系統，接觸到備份與存放在裡面的憑證，12 月 8 日發現。破口是自家身分管理軟體 Apache Syncope 的公開展示站：網站為了試用而提供管理員帳密，而受影響版本預設附的連接器，能讓管理員在伺服器上執行指令，這個漏洞編為 CVE-2026-149407。基金會已關閉展示站、更換可能曝光的憑證，並通知需要處理的專案；它認為沒有任何專案的原始碼或發行版本受影響。公告沒有說明資料是否被複製、憑證有沒有在別處被使用，也沒有指出是誰做的。",
+ "dive_html": "Apache 的套件遍布 Java 後端，所以「發行版本沒受影響」是最重要的一句，但目前只有基金會自己的判斷。下載時核對簽章與雜湊值仍是便宜的保險。更普遍的教訓是，公開展示站等於把管理員權限送給陌生人，應該放在完全隔離、定期重建的環境，不能連得到內部網路。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+  "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Apache 軟體基金會部分內部系統、備份與憑證；Syncope 3.0.0-M0 至 3.0.16、4.0.0-M0 至 4.0.9、4.1.0-M0 至 4.1.4（CVE-2026-149407，CVSS 7.2）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "Syncope 升級到 4.1.5 或 4.2.0，確認並移除 ConnId CMD 連接器 JAR 檔，再重啟全部 Syncope Core"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "time": "2026-12-30T10:38:42+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

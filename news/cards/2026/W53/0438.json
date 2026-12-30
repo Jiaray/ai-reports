@@ -5,8 +5,8 @@
  "line": "外洩範圍可能含 AD、Entra ID 密碼與蘋果裝置管理憑證",
  "born_at": "2026-12-29T14:47:38+08:00",
  "first_reported_at": "2026-12-29T11:48:40+08:00",
- "updated_at": "2026-12-30T08:49:11+08:00",
- "version": 2,
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -34,14 +34,17 @@
   "org": [
    "Citrix",
    "Apple",
-   "Microsoft"
+   "Microsoft",
+   "Atlassian",
+   "Rapid7"
   ],
   "keyword": [
    "Citrix Endpoint Management",
    "CVE-2026-90436",
    "Apache Axis",
    "Active Directory",
-   "Entra ID"
+   "Entra ID",
+   "Confluence"
   ]
  },
  "summary_html": "Citrix 12 月 28 日表示，攻擊者 24 日入侵雲端裝置管理服務 Citrix Endpoint Management，複製了部分客戶的資料。入侵起點是服務使用的過時元件 Apache Axis 1.4 的已知漏洞 CVE-2026-90436，攻擊者先控制一台雲端伺服器，再取得服務憑證、客戶資料庫與備份。資料可能包括使用者姓名、電子郵件、手機號碼、裝置定位紀錄，以及設定在服務裡的密碼、權杖、憑證與金鑰。Citrix 把受影響客戶存放的所有機密都視為外洩，包括加密過的。公司已在新伺服器重建服務、修補元件並更換自己管理的憑證，客戶自行設定的則要客戶自己換。",
@@ -121,6 +124,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "iThome 資安",
+   "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+   "url": "https://www.ithome.com.tw/news/181799",
+   "time": "2026-12-30T12:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
  "log": [
@@ -132,12 +147,21 @@
    "update": "Citrix 警告自管的 XenMobile Server 也正遭同一漏洞攻擊，須立即更新",
    "refocus": false,
    "dive_html": "風險不再只限雲端客戶：自行架設 XenMobile 的組織現在也是攻擊目標，順序應改成先裝修補、再換憑證。漏洞列入已遭利用清單五週後仍被打穿，也說明供應商的老舊元件要納入採購與稽核問題。"
+  },
+  {
+   "at": "2026-12-30T14:50:11+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Citrix 說，目前沒有發現其他 Citrix 產品或母公司 Cloud Software Group 的服務遭存取，也還沒確認攻擊者身分；公司已封鎖攻擊者的 IP 位址、隔離受影響伺服器調查。這個 Apache Axis 漏洞 11 月公告，CVSS 9.8 分。Rapid7 研究人員發現，已有攻擊者用同一漏洞滲透 Atlassian Confluence 與 N-able N-central。",
+   "update": "打穿 Citrix 雲端的 Apache Axis 漏洞，也被用來入侵 Confluence 與 N-central",
+   "refocus": false,
+   "dive_html": "影響不只 Citrix 用戶了：Confluence 與 N-central 也遭同一漏洞滲透，代表該清查的是「哪些系統內含 Axis 1.4」，自架 Confluence 的團隊要優先確認版本與修補狀態。"
   }
  ],
  "heat": {
-  "outlets": 5,
-  "regions": 2,
-  "media_weight": 5,
+  "outlets": 6,
+  "regions": 3,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 0,

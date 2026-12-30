@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0837",
+ "title": "微軟 FocalRL：找出代理第一個關鍵錯誤，從那裡重練",
+ "line": "90 億參數模型在 BrowseComp 答對 57.9%，同級最高",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft"
+  ],
+  "keyword": [
+   "FocalRL",
+   "GRPO",
+   "強化學習",
+   "BrowseComp",
+   "Qwen3.5-9B"
+  ]
+ },
+ "summary_html": "用強化學習訓練要走很多步的 AI 代理時，常見的 GRPO 會把整趟任務的成敗平均算在每個動作上，分不清哪一步是關鍵。這篇論文發現，價值劇烈變化只集中在少數動作。FocalRL 先請語言模型在失敗紀錄裡找出影響結果的錯誤，寫下該怎麼改的評分標準，再把環境還原到出錯之前，從那裡試幾種短的後續做法並評分，最後和整趟任務的成績一起訓練。在相同的嘗試次數下，它在 BrowseComp、GAIA、SWE-bench Verified 上勝過 GRPO 與多數相關方法。以 Qwen3.5-9B 打造的研究代理在 BrowseComp 答對 57.9%，是 100 億參數以下模型的最高紀錄。程式碼：<a href=\"https://github.com/microsoft/FocalRL\" target=\"_blank\" rel=\"noopener\">GitHub</a>。",
+ "dive_html": "這像是考卷只訂正第一個算錯的步驟，不必整張重寫。限制在環境要能還原到中途：程式碼沙盒做得到，真實網站或有外部副作用的任務就難。找錯的語言模型若判斷失準，訓練方向也會跟著偏。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37570/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.37570",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.37570",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0842",
+ "title": "實測在筆電跑推理模型：與其多次投票，不如換大一點的模型",
+ "line": "測 11 種設定，兩分鐘探測就能替沒看過的 Mac 估出速度",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "keyword": [
+   "Apple Silicon",
+   "Qwen3",
+   "DeepSeek-R1-Distill",
+   "本機推論"
+  ]
+ },
+ "summary_html": "推理模型多花算力通常答得更好，但算力該花在更大的模型、更長的思考還是多次作答，現有建議多針對大型伺服器。這篇論文改在 Apple Silicon 筆電上測試 6 億到 140 億參數的 Qwen3 與 DeepSeek-R1-Distill，共 11 種設定。同時產生八份答案的成本是一份的 2.7 到 6.1 倍，不到 8 倍；不過在 MATH-500 與 GPQA-Diamond 上，花同樣時間，Qwen3 換大模型或延長思考答對的題數都比投票多。團隊另做了成本模型，跑兩分鐘探測就能預測三台沒看過的 Mac 的速度，平均誤差 7.5% 到 18.8%；在 8GB 筆電上，它的規劃平均都沒有超過時限，伺服器式的成本模型則超時 44% 到 49%。",
+ "dive_html": "給本機使用者的結論很直接：先選記憶體放得下的最大模型，再放寬思考長度，最後才考慮多次投票。這個結論只在 Qwen3 和數學、科學選擇題上驗證，寫程式或開放式問題未必相同，也沒有測獨立顯示卡的電腦。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40754/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40754",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+   "url": "https://huggingface.co/papers/2612.40754",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

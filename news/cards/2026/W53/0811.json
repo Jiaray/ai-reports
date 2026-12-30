@@ -1,0 +1,97 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0811",
+ "title": "駭客利用 NemesIIS 漏洞植入 NukeRAT，已有 61 種版本",
+ "line": "開源遠控框架還讓 AI 代理也能操作，單靠檔案雜湊值擋不住",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T12:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高",
+  "thread": [
+   "NemesIIS 漏洞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US",
+   "SG",
+   "HK"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ReversingLabs",
+   "Huntress",
+   "Microsoft"
+  ],
+  "keyword": [
+   "NemesIIS",
+   "CVE-2026-142748",
+   "NukeRAT",
+   "IIS",
+   "MCP"
+  ]
+ },
+ "summary_html": "資安公司 ReversingLabs 分析，攻擊者利用微軟 IIS 漏洞 NemesIIS（CVE-2026-142748）入侵後，開始植入開源遠端控制框架 NukeRAT；Huntress 12 月 9 日就通報過這類案例。NukeRAT 11 月 6 日在 GitHub 公開，支援 Windows、Linux 與 macOS，整合 543 種入侵後工具，還附 MCP 伺服器讓 AI 代理操作。研究人員從 118 個檔案整理出 61 種建置版本，另找到三個修改版，增加竊取憑證、隱藏式遠端畫面等功能，其中一個偽裝成螢幕分享程式，專偷瀏覽器資料與 Discord 權杖。網路上有 43 台疑似控制伺服器，分布在 19 個國家與地區，以美國、新加坡、香港較多。",
+ "dive_html": "對還沒修補 IIS 的團隊，風險已從「被入侵」升高到「被長期控制」，修補後還要回頭查 11 月以來有沒有異常連線與陌生服務。對外沒有 IIS 的開發團隊也別略過 Discord 那個變種：遊戲社群常用 Discord，權杖被偷就能冒名散布惡意連結。118 個檔案不全是攻擊，只有 37 個會連到公開的控制位址。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/nukerat_w.png",
+  "source_url": "https://www.ithome.com.tw/news/181800",
+  "name": "iThome 資安"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "未修補 NemesIIS（CVE-2026-142748）的 Microsoft IIS 伺服器；植入程式支援 Windows、Linux、macOS；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "修補 IIS 相關漏洞，並監控異常連線、遠端控制行為與可疑程序；不能只靠檔案雜湊值偵測"
+  }
+ ],
+ "sources": [
+  {
+   "name": "iThome 資安",
+   "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+   "url": "https://www.ithome.com.tw/news/181800",
+   "time": "2026-12-30T12:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

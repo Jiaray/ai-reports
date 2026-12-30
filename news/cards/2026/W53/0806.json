@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0806",
+ "title": "Superintelligence 1：7,290 萬參數小模型，數學題贏過 GPT-3",
+ "line": "只用 200 億 token 訓練，GSM8K 得 18.95%，權重採 Apache 2.0",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "plasmova"
+  ],
+  "keyword": [
+   "Superintelligence 1",
+   "小型語言模型",
+   "GSM8K"
+  ]
+ },
+ "summary_html": "開發者 plasmova 在 Hugging Face 公開推理模型 Superintelligence 1，只有 7,290 萬個參數，用 200 億個 token 訓練。模型說明頁列出，它在小學數學題 GSM8K 單次作答得 18.95%，高於 GPT-3 1,750 億參數版的 15.6% 與 LLaMA-1 130 億參數版的 17.8%；作答八次取多數，升到 23.58%。難度較高的 MATH-500 得 4.00%，科學常識題 ARC-Challenge 為 27.30%。說明頁強調，它專為數學與科學推理設計，不是通用的知識庫。程式與權重以 Apache 2.0 釋出，要重新訓練作商業用途，須自行確認上游資料集的條款。",
+ "dive_html": "名字很大，成績要放回比例看：贏的多是幾年前、沒有專練推理的模型，GSM8K 仍錯八成。有價值的是資料效率，拿來教學或研究「小模型能學到多少推理」很合適，實際產品還用不上。成績由作者自行公布，沒有第三方重測。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/plasmova/Superintelligence-1.png",
+  "source_url": "https://huggingface.co/plasmova/Superintelligence-1",
+  "name": "Hugging Face"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Superintelligence 1 (Hugging Face Repo)",
+   "url": "https://huggingface.co/plasmova/Superintelligence-1",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

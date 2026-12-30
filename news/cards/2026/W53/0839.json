@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0839",
+ "title": "ChangeJEPA：機器人只預測「會變什麼」，規劃成功率 97.81%",
+ "line": "每次預測 2 到 6 個數字就夠，只用一成資料也有 95.69%",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "ChangeJEPA",
+   "世界模型",
+   "JEPA",
+   "機器人規劃"
+  ]
+ },
+ "summary_html": "世界模型常花力氣重現不會動的背景，對規劃動作沒有幫助。這篇論文先從理論證明，在一類幾何規劃任務中，只預測和任務有關的變化，就能得到和預測完整未來一樣的最佳決策。據此設計的 ChangeJEPA，訓練時只預測位置、角度與畫面大小的累積變化；規劃時先量出目前畫面與目標畫面的差距，再挑預測效果最接近的動作。每個時間範圍只需預測 2 到 6 個數值，在 TwoRoom、PushT、Reacher、Cube 四項任務平均成功率 97.81%；只用 10% 的資料訓練，仍有 95.69%。程式碼：<a href=\"https://github.com/1e12Leon/ChangeJEPA\" target=\"_blank\" rel=\"noopener\">GitHub</a>。",
+ "dive_html": "它的吸引力在小：預測量少到可以在便宜的硬體上即時跑。代價是要事先知道哪些變化重要，推方塊可以，摺衣服、倒水這種形狀一直變的任務就難用幾個數字描述。四項都是簡化的模擬環境，還沒看到真實機器人的結果。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32781/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.32781",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://huggingface.co/papers/2612.32781",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

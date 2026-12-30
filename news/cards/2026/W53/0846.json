@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0846",
+ "title": "Robota-PD：用特權教師蒸餾，機器人代理少想 2.5 倍、成功率反升",
+ "line": "低思考量的 LIBERO 成功率由 13.3% 升到 46.3%，訓練時數減約三分之二",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Robota-PD",
+   "蒸餾",
+   "強化學習",
+   "LIBERO"
+  ]
+ },
+ "summary_html": "機器人代理每一步都要讓視覺語言模型思考，推理太長會拖慢動作，強化學習訓練也很貴。Robota-PD 讓學生模型和一個凍結的教師從相同狀態出發，教師享有「特權」，例如可以想更久，或看得到模擬器的正確答案，但只透過獎勵影響學生。Fast 版縮短現有代理的推理：低思考量下，LIBERO 成功率由 13.3% 升到 46.3%，每回合思考 token 少 2.5 到 2.7 倍。Lite 版從頭訓練，只看一般彩色影像，用 4,000 多 GPU 小時在 LIBERO 三組任務達到 72.7%；對照的 PEAR 用了 13,000 多小時，為 73.6%。",
+ "dive_html": "Lite 版的交換很划算：成功率少約 1 個百分點，算力省下約三分之二，讓資源有限的實驗室也練得起。但 46.3% 仍代表一半以上會失敗，Fast 版目前解決的是「想太久」，還談不上可靠；四組任務合計時，和 PEAR 的差距也擴大到約 3 個百分點。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46308/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.46308",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "url": "https://huggingface.co/papers/2612.46308",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

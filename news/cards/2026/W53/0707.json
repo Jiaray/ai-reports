@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "id": "2026-W53-0707",
- "title": "美國亞利桑那兩架國民兵 F-16 停機坪相撞起火，飛行員送醫評估",
+ "title": "台灣兩架駐美 F-16 在亞利桑那滑行相撞，空軍：人員均安",
  "line": "土桑國際機場冒出大量黑煙，官方尚未說明原因與所屬單位",
  "born_at": "2026-12-30T08:55:42+08:00",
  "first_reported_at": "2026-12-30T05:52:22+08:00",
- "updated_at": "2026-12-30T09:00:57+08:00",
- "version": 2,
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -18,7 +18,8 @@
   ],
   "taiwan": "間接",
   "region": [
-   "北美"
+   "北美",
+   "台灣"
   ],
   "form": "新聞",
   "weight": "中",
@@ -27,7 +28,8 @@
  },
  "extra": {
   "country": [
-   "US"
+   "US",
+   "TW"
   ],
   "event": [
    "意外事故"
@@ -37,11 +39,13 @@
   ],
   "org": [
    "亞利桑那州國民兵",
-   "土桑機場管理局"
+   "土桑機場管理局",
+   "空軍司令部"
   ],
   "keyword": [
    "F-16",
-   "土桑國際機場"
+   "土桑國際機場",
+   "莫里斯基地"
   ]
  },
  "summary_html": "美國亞利桑那州土桑國際機場當地時間 12 月 29 日下午，兩架 F-16 戰機在停機坪相撞後起火，現場影片拍到大量黑煙。亞利桑那州國民兵公共事務辦公室表示，飛行員正接受醫療評估，沒有說明相撞原因。土桑機場管理局證實發生火災，後續消息由國民兵對外說明。路透社報導，相撞的是亞利桑那州空中國民兵的戰機；中央社則指出，飛行員隸屬哪個單位還沒有公布。網路上有貼文稱涉及台灣駐美戰機，目前沒有官方說法證實。",
@@ -112,6 +116,78 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "2架駐美F-16戰機地面滑行碰撞　空軍：人員均安",
+   "url": "https://www.cna.com.tw/news/aipl/202612300023.aspx",
+   "time": "2026-12-30T08:36:09+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "公視新聞網",
+   "title": "我駐美F-16戰機地面相撞 空軍司令部：人員均安",
+   "url": "https://news.pts.org.tw/article/842267",
+   "time": "2026-12-30T09:36:36+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "公視",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "AP (Google News fallback)",
+   "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
+   "time": "2026-12-30T12:09:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+   "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
+   "time": "2026-12-30T12:01:48+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "DW News",
+   "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+   "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-xml-mrss",
+   "time": "2026-12-30T09:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "DW",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "SCMP China",
+   "title": "Taiwanese F-16 fighters collide during training mission in the US",
+   "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
+   "time": "2026-12-30T13:56:15+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "SCMP",
+   "kind": "media",
+   "region": "港澳",
+   "rank": 2
   }
  ],
  "log": [
@@ -122,12 +198,22 @@
    "html": "標題所寫的飛行員「送醫評估」有誤：亞利桑那州國民兵只表示飛行員正接受醫療評估，沒有說明是否送醫。",
    "update": "更正：亞利桑那 F-16 相撞事故，官方只說飛行員接受醫療評估，未提送醫",
    "by": "E254"
+  },
+  {
+   "at": "2026-12-30T14:50:11+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "台灣空軍司令部 12 月 30 日證實，相撞的是空軍派駐美國莫里斯基地的兩架 F-16 BLK 20 戰機，單座與雙座各一架，當地時間 29 日中午 12 時 55 分在例行訓練滑行時碰撞，機體受損、人員平安。美國聯邦航空總署說明，航管要前一架停下等候其他飛機通過，後一架隨即追撞它的機尾。《南華早報》報導，機上共三人，是兩名台灣飛行員與一名美國教官。肇因由美方專案調查，土桑機場維持開放。",
+   "update": "台灣空軍證實：亞利桑那相撞的兩架 F-16 是台灣駐美戰機，三人平安",
+   "refocus": true,
+   "old_title": "美國亞利桑那兩架國民兵 F-16 停機坪相撞起火，飛行員送醫評估",
+   "dive_html": "原本還不能連結到台灣，現在確認就是台灣的戰機，損失也由台灣承擔。美方說是後機追撞停等的前機，焦點落在滑行間距與航管溝通；接下來看維修費用、兩架能否修復，以及飛行員訓練進度會不會延後。"
   }
  ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 6,
+  "outlets": 7,
+  "regions": 5,
+  "media_weight": 17,
   "community": {
    "hn": 0,
    "ptt": 64,

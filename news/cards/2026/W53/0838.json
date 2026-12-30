@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0838",
+ "title": "MemGist：模型自己決定記什麼、何時翻原文，長對話生成快 3.66 倍",
+ "line": "壓縮記憶兼當索引，需要細節時取回逐字內容",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "MemGist",
+   "長期記憶",
+   "KV 快取"
+  ]
+ },
+ "summary_html": "把記憶功能做進語言模型，常見的問題是壓縮後遺失細節，而且何時存、何時取都照固定規則。MemGist 讓選定的記憶 token 同時扮演兩種角色：既是濃縮過的工作記憶，也是找回對應原文的索引。模型透過專用的記憶 token，自己決定要保留什麼、什麼時候回想濃縮記憶、什麼時候調出逐字內容。訓練先分三階段做監督式微調，再用強化學習調整策略。論文說，它在多項評測上勝過其他內建記憶的架構；歷史長度 12.8 萬 token 時，生成速度是完整 KV 快取的 3.66 倍。",
+ "dive_html": "摘要與原文並存是合理的折衷：多數時候看重點就夠，遇到日期、金額再翻原文。摘要沒有交代和完整保留上下文相比，準確率差多少，而這正是決定能不能用在客服或個人助理的關鍵。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45943/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45943",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "url": "https://huggingface.co/papers/2612.45943",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

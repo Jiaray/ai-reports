@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0830",
+ "title": "YiMu v1：打字就能即時指揮虛擬人說話、做動作、換場景",
+ "line": "768p、每秒 24 格串流，第一個畫面 0.9 秒出現",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "YiMu",
+   "虛擬人",
+   "即時影片生成",
+   "MiniMax-H3"
+  ]
+ },
+ "summary_html": "YiMu 是一系列互動影片生成模型，首款 v1 專做即時的有聲虛擬人。使用者給一張參考圖、一段聲音樣本，再持續輸入文字指令，模型就同步生成語音與影像；過程中可以換音色、指揮說話與肢體動作、指定怎麼和物品互動，也能修改場景。研究團隊以 MiniMax-H3 為底，分兩階段把它改成逐段往後生成的架構，再用蒸餾減少生成步驟、壓低長時間累積的誤差。在一分鐘長度的互動測試中，畫質、聲音同步與聽從指令的表現都有競爭力。搭配平行運算與低精度推論，可以串流 768p、每秒 24 格的影片，首次回應 900 毫秒。",
+ "dive_html": "關鍵在生成途中還能改指令，這讓虛擬主播、客服與遊戲角色可以臨場反應，不必先寫好整段腳本。摘要只驗證到一分鐘，直播動輒數小時，角色會不會走樣還不知道，也沒寫需要多少顯示卡。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45409",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+42",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

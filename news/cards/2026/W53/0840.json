@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0840",
+ "title": "SWE-Xplorer：多搜幾輪再選最佳修補，成本比同類方法低 64.9%",
+ "line": "搜尋由三輪加到五輪，SWE-bench 解題率由 54.6% 升到 61.4%",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SWE-Xplorer",
+   "SWE-bench",
+   "編碼代理",
+   "樹狀搜尋"
+  ]
+ },
+ "summary_html": "給編碼代理更多步驟或分支，修 bug 的成果不一定更好。SWE-Xplorer 用反覆的樹狀搜尋來花這些算力：每一輪探索不同路徑，把走到相同程式狀態的路徑資訊合併，選出最有希望的進入下一輪，最後用淘汰賽挑出最佳修補。在 SWE-bench Verified 上搭配 gpt-5-mini，搜尋由三輪增加到五輪，解題率由 54.6% 升到 61.4%；先前的 SWE-Search 只由 54.2% 升到 54.8%。它的 API 成本比 SWE-Search 低 64.9%，平均時間少 32.2%。論文說，它的解題率也高於 Claude Code 與 OpenHands，花費更少。資源公開在 <a href=\"https://mahirlabibdihan.github.io/SWE-Xplorer/\" target=\"_blank\" rel=\"noopener\">專案頁</a>。",
+ "dive_html": "對用便宜模型的團隊很有參考價值：多試幾次再挑，可能比直接換貴的模型划算。但這裡靠的是有測試可跑的題庫，自家專案若測試不足，淘汰賽就選不準。摘要也沒交代 Claude Code 用哪款模型對比，這點影響結論很大。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44936/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44936",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "url": "https://huggingface.co/papers/2612.44936",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

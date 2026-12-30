@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0834",
+ "title": "CodeWorld-Bench：AI 先寫程式搭場景再生成影片，分數多 25 分",
+ "line": "評測 12 組編碼代理與十款影片模型，也發現模型會照抄錯誤",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "CodeWorld-Bench",
+   "程式轉影片",
+   "影片生成評測"
+  ]
+ },
+ "summary_html": "「程式轉影片」的做法是讓編碼代理先寫出場景程式，再用它的畫面引導影片模型。CodeWorld-Bench 為整條流程設計評測，涵蓋六類任務，每題都有目標鏡頭的錄影與可編輯的參考程式，並把「有沒有完成任務」和「有沒有照引導畫面走」分開評分。團隊測了 12 組編碼代理設定與十款影片模型。其中六款也能直接生成的模型，加上代理搭的無貼圖引導後，任務平均分數提高 25.17 分（滿分 100），約為使用標準參考引導時進步幅度的三分之二。團隊再故意改錯參考程式裡的一個事件，40 支影片有 31 支照著錯；沒改的 40 支對照組都沒有出現。",
+ "dive_html": "兩個發現合起來看很實用：粗糙的灰模就能讓影片更聽話，但影片模型不會幫忙抓錯。拿這套流程做動畫或廣告預覽，檢查重點應放在前面的場景程式，等成品出來才檢查就晚了。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45348/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45348",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://huggingface.co/papers/2612.45348",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+16",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

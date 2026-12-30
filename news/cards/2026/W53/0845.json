@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0845",
+ "title": "研究：用 AI 從履歷文字判斷職能等級，三個代理沒有比較準",
+ "line": "以 SFIA 框架 147 項技能、7 個等級測試，延遲加倍、準確率沒升",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "勞動"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "SFIA",
+   "技能擷取",
+   "RAG",
+   "多代理"
+  ]
+ },
+ "summary_html": "自動擷取技能的系統多半只標出會什麼，不標做到什麼層級。這篇論文以資訊業的 SFIA 框架為準，它定義 147 項專業技能與七個責任等級，要求系統從文字判斷「技能加等級」。團隊拿歐洲資通訊職務的專家標註當答案，比較五種做法：字面比對、檢索加語言模型重排、直接請語言模型依格式輸出、單一代理檢索，以及三個代理分工。結果檢索式找出的技能最多，生成式明顯更精準；等級要讓模型明確做判斷才可靠，用相似度去選，錯誤是兩倍以上。三個代理分工讓延遲加倍，準確率沒有提高。",
+ "dive_html": "對想做人才盤點工具的團隊，結論很省錢：先用檢索撈全、再請模型明確判斷等級，不必一開始就上多代理。測試對象是寫得很規整的職務說明，真實履歷常誇大或寫得含糊，結果可能差很多。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.35806/gradient.png",
+  "source_url": "https://huggingface.co/papers/2609.35806",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "url": "https://huggingface.co/papers/2609.35806",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

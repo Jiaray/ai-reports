@@ -1,0 +1,106 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0807",
+ "title": "CISA 再列四個遭利用漏洞：GLPI、CAREL 與 W3C 遭駭的網頁驗證工具",
+ "line": "美國聯邦機關須在 2027 年 1 月 1 日前修補",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T11:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "W3C",
+   "GLPI",
+   "CAREL"
+  ],
+  "keyword": [
+   "CVE-2026-161211",
+   "CVE-2026-149358",
+   "CVE-2026-52728",
+   "CVE-2020-15175",
+   "Nu Html Checker"
+  ]
+ },
+ "summary_html": "美國 CISA 12 月 29 日把四個漏洞列入已遭利用清單。網頁驗證工具 Nu Html Checker 的 CVE-2026-161211（CVSS 9.8）免登入就可能在伺服器上執行指令，The Hacker News 指它與 W3C 遭入侵有關。IT 服務管理平台 GLPI 占兩個：2020 年就修補的 CVE-2020-15175 可能讓管理員的工作階段憑證被偷；外掛 GenericObject 的 CVE-2026-52728 要有修改權限才能利用，但 CISA 說已觀察到攻擊者串聯另一個授權弱點，做到免登入執行程式碼。冷凍空調監控系統 CAREL boss 的 CVE-2026-149358，則是內建高權限帳號使用可預測的憑證。",
+ "dive_html": "最容易漏掉的是 Nu Html Checker：不少團隊把它放進 CI 或架成內部檢查服務，沒人當它是正式系統。只在本機跑指令檢查的風險較小，對外開放成網頁服務的要先更新或下線。GLPI 那個六年前就有修補的漏洞還能得手，說明內部的資產管理平台常被排在更新名單之外。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+  "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Nu Html Checker 26.12.22 以前（CVE-2026-161211，CVSS 9.8）；GLPI 9.5.2 以前（CVE-2020-15175，7.4）；GenericObject 外掛 2.14.15 以前（CVE-2026-52728，8.9）；CAREL boss 系列（CVE-2026-149358，9.3）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "Nu Html Checker 更新到 26.12.22；GLPI 9.5.2 以上；GenericObject 2.14.15 以上；CAREL 安裝 Service Pack 1.15.0（boss mini 為 1.15.0 hotfix 20260501）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "time": "2026-12-30T13:18:45+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "iThome 資安",
+   "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+   "url": "https://www.ithome.com.tw/news/181795",
+   "time": "2026-12-30T11:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

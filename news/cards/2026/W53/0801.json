@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0801",
+ "title": "華為開源 openPangu 訓練推論程式，5,050 億參數模型跑上昇騰 950",
+ "line": "六個程式庫涵蓋訓練、推論、強化學習與沙箱，低精度訓練吞吐多 24%",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T14:03:09+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "華為"
+  ],
+  "keyword": [
+   "openPangu",
+   "昇騰 950",
+   "MXFP8",
+   "MoE"
+  ]
+ },
+ "summary_html": "華為昇騰 CANN 團隊 12 月 30 日宣布，把 openPangu 在昇騰 950 與 A3 上的訓練與推論程式全部開源，共六個程式庫，涵蓋訓練、推論、代理強化學習、沙箱、算子與生成式推薦。官方數據顯示，在 1,024 Rank 的規模下，5,050 億參數的 MoE 模型改用 MXFP8 低精度訓練，算力利用率（MFU）達 51.0%，吞吐比 BF16 高 24.0%；訓練 1 兆個 token，損失值平均只差 0.16%。檢查點恢復由約 15 分鐘縮短到 1 分鐘以內。推論方面，每個 token 的間隔由 9.55 毫秒降到 4.80 毫秒，量化後權重由約 517GB 縮到約 270GB。",
+ "dive_html": "國產晶片長年的弱點不在規格，而在缺少可以照抄的軟體。把整套流程開源，等於替其他中國團隊省掉自己踩坑的時間，也降低離開 CUDA 的門檻。數字全由華為提供，而且是和自家基線比，沒有與 Nvidia 同級設備對照；要看外部團隊能否重現 51% 的利用率。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源",
+   "url": "https://www.ithome.com/1/049/681.htm",
+   "time": "2026-12-30T14:03:09+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

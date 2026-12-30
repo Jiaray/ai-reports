@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0835",
+ "title": "PixelWorld：讓語言模型寫 Python 直接算出影片畫素，不用影片模型",
+ "line": "免訓練、免物理引擎，九項評測主要指標勝過擴散模型",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "PixelWorld",
+   "影片生成",
+   "GPT-6.3 Astra",
+   "物理模擬"
+  ]
+ },
+ "summary_html": "影片模型畫面逼真，物理卻常出錯。PixelWorld 換了做法：讓語言模型寫 Python 程式，算出場景裡的運動，再直接輸出每一格的原始畫素，不用外部物理引擎、3D 渲染器或擴散模型，也不需要訓練。在涵蓋物理影片、機器人影片與圖像任務的九項評測上，搭配 GPT-6.3 Astra 的 PixelWorld 在主要指標上勝過所有對照的擴散與混合方法。團隊另外測了 14 款語言模型，多款都超越現有影片模型；以 GPT-6.2 Sol 做對照實驗時，它也穩定勝過用 Blender 的流程。論文說，生成成本可以低於商用影片 API。",
+ "dive_html": "物理規則寫在程式裡，出錯時可以查、可以改，這是影片模型給不了的，教學動畫與模擬示範很適合。人臉、毛髮這類難以用程式描述的畫面，應該仍是影片模型的強項；勝出的是論文選的物理類評測，不等於一般影片都贏。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47147/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47147",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+14",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0831",
+ "title": "HandCrafter：先生成其他視角，再從單支影片還原 3D 手部動作",
+ "line": "手被物品擋住也能重建，不必先偵測、裁切手部",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "HandCrafter",
+   "手部重建",
+   "影片擴散模型",
+   "MANO"
+  ]
+ },
+ "summary_html": "從一般影片還原手拿物品的 3D 動作很難，因為手常被擋住。HandCrafter 的做法是先補出其他視角：用現成的幾何模型把原影片轉到新視角，留下不完整但位置對齊的畫面，再由影片擴散模型補滿，最後從多個視角的內部特徵推算手部動作。它用稀疏的 2D 關節點定位，不需要先偵測並裁切出手。多視角的手物互動資料稀少，團隊就混用大量單鏡頭影片一起訓練。論文說，在嚴重遮擋與各種真實場景的影片上，表現都優於既有方法。",
+ "dive_html": "機器人學習很缺「人手怎麼拿東西」的資料，網路影片多得是，卻常常看不清手指。這個方法若夠準，就能把舊影片變成教材。風險是被擋住的部分由模型想像，看起來合理不等於真的那樣動；摘要也沒給出誤差數字。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45443/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45443",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://huggingface.co/papers/2612.45443",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+29",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0829",
+ "title": "研究：AI 代理直接改權重，替受損模型救回 78.2% 的分數",
+ "line": "不靠梯度訓練，修復故障有效，提升推理能力仍然困難",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "模型權重編輯",
+   "GPT-6.3",
+   "強化學習",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "這篇論文測試編碼代理能不能不靠梯度，直接改寫語言模型的權重來改善表現。結果顯示，提升推理能力很難：先前研究在 MATH-500 上的進步，有很大部分只是修好了重複輸出的毛病。代理比較擅長控制回答格式、修復訓練故障與調整架構。GPT-6.3 在五種輸出規則上平均遵守率 95.6%；面對 12 個受損的強化學習訓練，它救回 78.2% 失去的分數，固定腳本只有 23.5%。在一個 8 億參數的模型裡，只改約一千個權重，就幾乎消除答完題又重新作答的問題。較早的 GPT-5.6 在沒有梯度時幾乎完全失敗。",
+ "dive_html": "論文把它定位成資料與演算法之外，第三種引導訓練的方法。近期最可能的用途是維修：大型訓練跑到一半壞掉，由代理找出出錯的權重，省下重跑的成本。反過來看，能精準修好行為，也就能精準拿掉安全限制，權重的存取權限會更敏感。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44245",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+45",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

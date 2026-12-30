@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0832",
+ "title": "Ruler-SI：AI 代理自我改進時少跑冤枉測試，評測用量省 35%",
+ "line": "分數差距小才多測，明顯不行的候選提早淘汰",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Ruler-SI",
+   "代理自我改進",
+   "評測雜訊"
+  ]
+ },
+ "summary_html": "AI 代理自我改進時，要靠評測決定新版本有沒有變好，但分數本身會浮動，很難分清是真進步還是運氣。Ruler-SI 是可外掛的驗證框架，依分數差距與雜訊大小分配評測預算：沒希望的候選提早淘汰；再測也不太會改變結論時，由訓練過的判斷機制喊停，把預算留給難分高下的比較。在四種最佳化方法、四項基準、兩款底層模型上，它少用 35% 的評測 token，測試集上的進步仍與原本的驗證方式相當。預算相同時，比固定預算的做法多保留 21 個百分點的潛在進步。專案頁面在 <a href=\"https://zmli6.github.io/project/ruler-si/\" target=\"_blank\" rel=\"noopener\">Ruler-SI</a>。",
+ "dive_html": "這對自己調提示詞或代理流程的團隊很實用：跑 20 題贏兩題，往往只是雜訊。就算不用這套工具，也可以照同樣的想法，先量同一版本重跑幾次差多少，再決定要測幾題。摘要沒說明在很少題數的情況下是否同樣有效。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43788/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.43788",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.43788",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+24",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

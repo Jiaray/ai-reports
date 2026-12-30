@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0805",
+ "title": "研究：扳動 Gemma 內部的「偏好」，它說的和做的會一起變",
+ "line": "150 組任務測試，八成以上能同時翻轉口頭選擇與實際行動",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-29T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "person": [
+   "Pranav Viswanath"
+  ],
+  "keyword": [
+   "Gemma-3-27B",
+   "可解釋性",
+   "模型自述",
+   "模型福祉"
+  ]
+ },
+ "summary_html": "研究者 Pranav Viswanath 在 LessWrong 發表初步結果，想知道模型說自己喜歡什麼，能不能當真。他給 Gemma-3-27B 150 組二選一的任務，例如「寫一篇會飛的老鼠的故事」或「解釋天空為什麼是藍的」，分別記錄它說想做哪個、實際做了哪個，兩者有超過 75% 一致。接著他沿著模型內部的「偏好方向」推一把，口頭選擇與實際行動有超過八成一起翻轉，隨機推動則不到 10%。被推動之後，Gemma 常會改寫理由，替新選擇辯護，和原本的說法互相矛盾。作者註明這是個人進行中的研究，程式碼已公開。",
+ "dive_html": "言行出自同一個來源，代表訪談模型不全是白費工夫。但被推動後還能自圓其說，也說明模型給的「理由」不可靠：行為可以參考，解釋要打折。這只測了一個模型、一種簡單任務，還不能推論到隱瞞能力或惡意這類更重要的自述。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Do Language Models Report What They Actually Want?",
+   "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want",
+   "time": "2026-12-29T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "lesswrong.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

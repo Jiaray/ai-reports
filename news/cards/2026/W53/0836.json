@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0836",
+ "title": "LossSlice：訓練 AI 代理只更新該學的位置，微調快 1.47 倍",
+ "line": "代理對話只有 9% 到 15% 的內容計入學習，其餘不必層層重算",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "LossSlice",
+   "Shared-KV",
+   "Gemma 4",
+   "DeepSeek V4.1 Flash"
+  ]
+ },
+ "summary_html": "訓練多輪代理時，模型的短動作夾在很長的工具輸出之間。論文統計兩套代理資料，只有 9% 到 15% 的位置真正計入損失，但後面的預測仍要看前文。LossSlice 利用部分模型「上層直接讀取下層鍵值」的架構，從計入損失的位置往回追依賴關係，上層只更新這些位置，並把剩餘工作分配到多張 GPU。上層只透過共用鍵值讀前文時，參數梯度完全不變。在 Gemma-4-E4B 上，三輪微調在搜尋任務快 1.47 倍、程式任務快 1.37 倍，線上 GRPO 更新快 1.20 倍。在 DeepSeek-V4.1-Flash 上，32K 長度的 LoRA 更新快 1.54 倍。",
+ "dive_html": "好處是省時間又不犧牲正確性，但前提是模型本來就採共用鍵值的設計，其他架構不能直接套。DeepSeek 那組上層還會交換局部狀態，屬於近似做法，論文靠重算一段前文消掉大部分誤差，導入前要自己驗證品質。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46746/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.46746",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+11",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

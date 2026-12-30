@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0843",
+ "title": "GRAM：讓機器人看懂物品的相對位置，換個擺法也拿得到",
+ "line": "發現現有模型會走捷徑，另推空間能力評測 RoboCasa-Geom",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "GRAM",
+   "RoboCasa",
+   "視覺語言動作模型",
+   "IRON 人形機器人"
+  ]
+ },
+ "summary_html": "近期的機器人模型常先預測未來畫面，再推出該做的動作。這篇論文發現，這類模型會依賴畫面走捷徑，物品換了位置就容易失手，即使額外提供幾何資訊也改不掉。GRAM 把幾何感知、物件關係與動作提案放進同一個模型：先分開描述要互動的各個物件，再建立它們的相對關係，轉成動作提案來引導最後的動作。團隊也推出評測 RoboCasa-Geom，有系統地改變左右位置、深度與高度，檢驗空間上的舉一反三。GRAM 在 RoboCasa GR1 桌面任務、它的分布外版本與新評測上都領先，並在真實的 IRON 人形機器人上驗證。",
+ "dive_html": "真正有用的是它點出的弱點：示範影片裡杯子總在同一處，模型學到的是位置，不是杯子。新評測把這件事量化，之後看機器人成績，要多問一句換了高度還行不行。摘要沒有提供具體成功率，領先多少無從判斷。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40603/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.40603",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "url": "https://huggingface.co/papers/2612.40603",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

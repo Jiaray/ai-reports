@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0813",
+ "title": "釣魚網站近三分之一架在免費平台，Google 服務最多",
+ "line": "PhishEye：Google、Cloudflare、Vercel、GitHub Pages 占免費平台八成以上",
+ "born_at": "2026-12-30T14:50:11+08:00",
+ "first_reported_at": "2026-12-30T14:00:33+08:00",
+ "updated_at": "2026-12-30T14:50:11+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "PhishEye",
+   "Google",
+   "Cloudflare",
+   "Vercel",
+   "GitHub"
+  ],
+  "keyword": [
+   "釣魚網站",
+   "Firebase Hosting",
+   "Cloudflare Pages"
+  ]
+ },
+ "summary_html": "資安業者 PhishEye 分析 2026 年 7 月 15 日至 10 月 20 日收集的 29,300 個釣魚指標，其中 9,169 個架在免費平台，接近三分之一；用自行註冊網域或被駭網站的有 19,717 個。Google 的服務占 3,560 個最多，接著是 Cloudflare、Vercel 與 GitHub Pages，四家合計占免費平台的 83.1%。單一服務以 Firebase Hosting 2,118 個居首，Cloudflare Pages 有 1,985 個。免費子網域幾秒就能啟用，附有效的加密憑證，又沾上大廠網域的信譽，能躲過只盯新註冊網域的防護。研究人員提醒，數字是不重複指標，不是攻擊次數或受害人數，也不代表全球狀況。",
+ "dive_html": "看到鎖頭與大公司網域就放心，這個習慣已經不適用。企業很難整個封鎖 web.app 或 pages.dev，因為自家專案也在用；比較可行的是只放行自己的子網域，其餘在登入頁加上警示，並改用綁定網址的通行金鑰。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2024/04/18125735/phishing-1-1500.webp",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+  "name": "Help Net Security"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "架在免費平台的釣魚指標 9,169 個，占收集樣本約 31%"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Phishers favor free services provided by Google and Cloudflare",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+   "time": "2026-12-30T14:00:33+08:00",
+   "added_at": "2026-12-30T14:50:11+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
