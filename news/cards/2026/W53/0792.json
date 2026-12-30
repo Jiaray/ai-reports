@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0792",
+ "title": "美國太陽能場公開資料集第 3 版，收錄面板由 340 萬增至 540 萬片",
+ "line": "開發者用 DuckDB 與 GDAL 示範分析，新增專案與逆變器資料",
+ "born_at": "2026-12-30T08:59:19+08:00",
+ "first_reported_at": "2026-12-30T04:13:52+08:00",
+ "updated_at": "2026-12-30T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "能源",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "能源與公用事業"
+  ],
+  "keyword": [
+   "GM-SEUS",
+   "太陽能場",
+   "DuckDB",
+   "GDAL",
+   "地理空間資料"
+  ]
+ },
+ "summary_html": "技術部落格 Tech Blog（marksblogg.com）介紹美國地面型太陽能資料集 GM-SEUS 第 3 版，收錄超過 540 萬片太陽能板，第 2 版為 340 萬片。資料集試圖勾勒美國本土大多數太陽能場的陣列與面板位置，這版更新了面板與陣列，也新增專案與逆變器兩組資料。作者在一台個人工作站上，以 GDAL 與 DuckDB 加上空間、Parquet 等擴充套件分析，並附上安裝與查詢步驟。",
+ "dive_html": "筆電等級的工具就能處理全國圖資，做能源或地圖分析的人可照步驟重做。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "time": "2026-12-30T04:13:52+08:00",
+   "added_at": "2026-12-30T08:59:19+08:00",
+   "heat_raw": "70 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51109261",
+   "family": "tech.marksblogg.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 70,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

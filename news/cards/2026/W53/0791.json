@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0791",
+ "title": "（評論）開發者：字串操作是萬惡之源，注入漏洞多半由此而來",
+ "line": "從 CSV、SQL 到檔案路徑，問題都出在把結構資料當文字拼接",
+ "born_at": "2026-12-30T08:59:19+08:00",
+ "first_reported_at": "2026-12-30T05:29:12+08:00",
+ "updated_at": "2026-12-30T08:59:19+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OWASP"
+  ],
+  "person": [
+   "boppreh"
+  ],
+  "keyword": [
+   "字串處理",
+   "注入漏洞",
+   "SQL",
+   "Python"
+  ]
+ },
+ "summary_html": "開發者 boppreh 撰文指出，許多常見錯誤都來自直接操作字串：用逗號切 CSV、把使用者輸入拼進 SQL、檔名以「-」開頭就讓指令稿失敗、路徑裡的「../」讓人讀到私密檔案，或有人把名字取成一段網頁腳本。他說，OWASP 把這類問題歸為「注入」，底下有數十個類別、數以萬計的 CVE，還不包括單純造成資料損壞的錯誤。文章認為問題在於字串看起來太好用：Python 字串有數十種內建方法，另一個不可變型別 tuple 只有兩種，再加上正規表示式，讓人習慣拿文字硬湊。",
+ "dive_html": "道理不新，但很適合當新人與 AI 代理的審查準則：看到字串拼接就問「有沒有現成的結構化介面」。可以直接落地的做法是在程式碼檢查規則裡，禁止拼接 SQL、命令列與 HTML；提示詞拼接也是同一類問題，值得一起管。",
+ "image": {
+  "url": "https://boppreh.com/preview.png",
+  "source_url": "https://boppreh.com/strings",
+  "name": "boppreh.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "String operations are evil",
+   "url": "https://boppreh.com/strings",
+   "time": "2026-12-30T05:29:12+08:00",
+   "added_at": "2026-12-30T08:59:19+08:00",
+   "heat_raw": "60 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51110347",
+   "family": "boppreh.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 60,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
