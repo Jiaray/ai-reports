@@ -146,11 +146,11 @@
     if (!db.events) return [];
     const hits = A.trip.searchEvents(db.events, today, q, A.trip.norm);
     // 名稱、國名就符合的排前面，場次名、說明才符合的在後
-    const named = ({ e }) => { const text = flat(`${e.name}${e.country}`); return words.every((w) => isMonth(w) || has(text, w)); };
+    const named = ({ e }) => { const text = flat([e.name, e.country, ...e.aka].join('\n')); return words.every((w) => isMonth(w) || has(text, w)); };
     return [...hits.filter(named), ...hits.filter((x) => !named(x))].map(({ e, p }) => ({
-      tags: [e.local, e.place, ...e.types, ...e.sessions.map((x) => x.name)],
+      tags: [e.local, ...e.aka, e.place, ...e.types, ...e.sessions.map((x) => x.name)],
       id: e.id, href: at(`travel/event.html#${e.id}`), crumb: e.country, title: e.name, line: e.line, photo: e.photo,
-      right: p.s.state === '推估' ? `往年 ${Number(p.from.slice(5, 7))} 月` : p.on ? '進行中' : `${{ 預測: '預測 ', 待官方: '暫定 ' }[p.s.state] || ''}${shortDay(p.from, today)} 起`,
+      right: !p ? '等下一屆' : p.s.state === '推估' ? `往年 ${Number(p.from.slice(5, 7))} 月` : p.on ? '進行中' : `${{ 預測: '預測 ', 待官方: '暫定 ' }[p.s.state] || ''}${shortDay(p.from, today)} 起`,
     }));
   }
   function searchStores(q, words) {

@@ -1,6 +1,7 @@
 /* 值得專程去的事的內容頁（travel/event.html#<事件代號>）：從旅遊頁的推薦區點進來，或直接開網址；hashchange 換一件重畫。
    由上而下：國家・類型 → 名稱 → 原名 → 日期 → 提醒 → 照片 → 一句話 → 地點、規律、官方頁 → 為什麼值得去 → 要先訂的 → 怎麼安排 →
    場次與依據 → 誰推薦過 → 同一段時間還有、那一區的店家 → 上一件／下一件 → 代號。
+   等下一屆的：日期換成「這一屆已經結束」與往年時間，為什麼值得去後面多放介紹；已經收掉的（events.json 的 closed）只寫「已經結束」。
    讀 events.json（跟清單同一份）；選場次、每行的字由 search.js 的 AIR.trip 算，小零件用 picks.js 的（A.picks）。日期一律台北日期。樣式在 travel.css（.tv-ev*、.tv-d*）。 */
 (() => {
   'use strict';
@@ -36,7 +37,7 @@
       b.link ? link(b.url, `${b.link} →`, 'tv-act') : ''))));
   }
   /** said：報頭已經寫過的那句說明，這裡不重複 */
-  const sessions = (e, today, said) => part('場次與依據', '', el('ul', { class: 'tv-dl tv-rows', role: 'list' }, ...T.sessionViews(e, today).map((s) => el('li', { class: 'tv-ss' },
+  const sessions = (e, today, said, side) => part('場次與依據', side, el('ul', { class: 'tv-dl tv-rows', role: 'list' }, ...T.sessionViews(e, today).map((s) => el('li', { class: 'tv-ss' },
     el('b', {}, s.name), el('span', { class: 'tv-swhen' }, s.when),
     el('span', { class: 'tv-src' }, s.basis, ...sources(s.srcs)), el('span', { class: 'tv-src' }, `${shortDay(s.checked)} 查`),
     s.note && s.note !== said ? el('span', { class: 'tv-dnote' }, s.note) : ''))));
@@ -76,18 +77,21 @@
       return [head(e.name, meta, whenLine(view.kind === 'ended' ? view.text : e.paused.why)),
         main(view.kind === 'paused' ? el('p', { class: 'tv-cnote' }, `${shortDay(e.paused.checked)} 查・`, link(e.paused.url, '依據')) : '', trailBox(data, e.id)), foot('', e.id)];
     }
-    const lines = view.kind === 'live' ? T.eventLines(e, view.p, today, data.breaks) : { when: view.text, note: '', tip: '' };
+    const lines = view.kind === 'live' ? T.eventLines(e, view.p, today, data.breaks) : { when: view.text, note: view.guess || '', tip: '' };
+    const waiting = view.kind === 'waiting';
     return [
       head(e.name, meta, e.local === e.name ? '' : el('p', { class: 'tv-evl' }, e.local), whenLine(lines.when),
         lines.note ? el('p', { class: 'tv-cnote' }, lines.note) : '', lines.tip ? el('p', { class: 'tv-ctip' }, lines.tip) : ''),
       main(figure(e.photo, true, true), el('p', { class: 'tv-evline' }, e.line), facts(e, lines.when),
-        part('為什麼值得去', '', points(e.why)), booking(e, today), part('怎麼安排', '', points(e.plan)), sessions(e, today, lines.note), named(e),
+        part('為什麼值得去', '', points(e.why)), ...(waiting ? e.intro.map((x) => part(x.title, '', points(x.points))) : []),
+        booking(e, today), part('怎麼安排', '', points(e.plan)), sessions(e, today, lines.note, waiting ? '已經結束的那一屆' : ''), named(e),
         ...next(data, e, today), trailBox(data, e.id)),
       foot(CROP, e.id),
     ];
   }
   const back = () => el('a', { href: './' }, '回旅遊頁');
   const missing = () => [head('找不到這件事'), main(el('p', { class: 'tv-evmiss' }, '網址裡的代號不對，或這件事已經拿掉了。', back()))];
+  const closed = () => [head('已經結束'), main(el('p', { class: 'tv-evmiss' }, back()))];
   const failed = (err) => [head('內容載入失敗'), main(el('p', { class: 'load-error', role: 'alert' }, `原因：${err.message}。重新整理再試一次，或`, back(), '。'))];
 
   // ── 畫頁：換一件時捲回頂端、焦點移到標題（首次開頁不搶焦點）──
@@ -96,14 +100,14 @@
     day = T.taipeiDay(Date.now());
     const id = location.hash.slice(1);
     const e = data && T.isEventId(id) ? data.events.find((x) => x.id === id) : null;
-    app.replaceChildren(toolbar, ...(error ? failed(error) : e ? page(data, e, day) : missing()));
+    app.replaceChildren(toolbar, ...(error ? failed(error) : e ? page(data, e, day) : data.closed.includes(id) ? closed() : missing()));
     document.title = `${app.querySelector('h1').textContent}｜AI Reports`;
     if (!moved) return;
     window.scrollTo(0, 0);
     app.querySelector('h1').focus({ preventScroll: true });
   }
   A.getJSON('events.json').then((d) => {
-    if (!d || d.schema !== 1 || !Array.isArray(d.events) || !Array.isArray(d.breaks)) throw new Error('資料不完整');
+    if (!d || d.schema !== 2 || !Array.isArray(d.events) || !Array.isArray(d.closed) || !Array.isArray(d.breaks)) throw new Error('資料不完整');
     data = d;
   }).catch((err) => { error = err; }).then(() => {
     draw(false);

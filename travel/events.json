@@ -1,5 +1,5 @@
 {
- "schema": 1,
+ "schema": 2,
  "updated": "2026-12-31",
  "breaks": [
   {
@@ -48,6 +48,7 @@
    "name": ""
   }
  ],
+ "closed": [],
  "events": [
   {
    "id": "ES-seville-april-fair",
@@ -101,13 +102,32 @@
    ],
    "cc": "ES",
    "local": "Feria de Abril",
+   "aka": [
+    "塞維亞春會",
+    "塞維利亞四月節",
+    "Seville Fair",
+    "April Fair"
+   ],
    "place": "塞維亞（洛斯雷梅迪奧斯區的春會會場）",
+   "spots": [
+    {
+     "name": "塞維亞",
+     "lat": 37.37,
+     "lon": -6
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "白天看幾百匹馬和馬車在條紋帳篷間繞行，晚上鑽進帳篷跳舞到凌晨",
    "official": "https://www.spain.info/en/calendar/april-fair/",
    "rhythm": "復活節前的聖週結束兩週後，週二到週日共 6 天；前一晚點燈",
+   "wiki": 14,
+   "fate": "自動",
+   "words": [
+    "塞維亞春會",
+    "四月春會"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Feria2018001.jpg/960px-Feria2018001.jpg",
@@ -151,6 +171,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：下午先看馬，待到晚上再進帳篷；2026 年的導覽寫馬約 19:00 離場，20:00 後就是夜場。",
@@ -229,7 +250,8 @@
      "url": "https://www.theolivepress.es/spain-news/2026/04/18/sevilles-feria-de-abril-2026-ultimate-guide-spains-wildest-spring-party-tips/",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "FR-menton-lemon-festival",
@@ -360,13 +382,34 @@
    ],
    "cc": "FR",
    "local": "Fête du Citron",
+   "aka": [
+    "Lemon Festival",
+    "蒙頓檸檬節"
+   ],
    "place": "芒通（比奧維花園、海邊的太陽步道）",
+   "spots": [
+    {
+     "name": "比奧維花園",
+     "lat": 43.774,
+     "lon": 7.498
+    },
+    {
+     "name": "太陽步道",
+     "lat": 43.773,
+     "lon": 7.501
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "看好幾噸柑橘堆成的巨型雕塑，再看裝飾檸檬和柳橙的花車沿海邊遊行",
    "official": "https://www.fete-du-citron.com/",
    "rhythm": "每年 2 月中旬到 2 月底或 3 月初（2026 年 2/14–3/1，2027 年 2/13–2/28）",
+   "wiki": 9,
+   "fate": "自動",
+   "words": [
+    "檸檬節"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/F%C3%AAte_du_Citron_%C3%A0_Menton_2017.jpg/960px-F%C3%AAte_du_Citron_%C3%A0_Menton_2017.jpg",
@@ -414,6 +457,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：只去一天就選 2/18 或 2/25（週四），9:00–18:00 看雕塑展，晚上接著看花車和煙火。",
@@ -510,7 +554,8 @@
      "url": "https://monacolife.net/fete-du-citron-2026-when-to-go-and-how-to-do-it-for-free/",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "ID-bali-ogoh-ogoh",
@@ -564,13 +609,44 @@
    ],
    "cc": "ID",
    "local": "Ogoh-ogoh / Nyepi",
+   "aka": [
+    "安寧日",
+    "靜居日",
+    "寧靜日",
+    "Nyepi",
+    "Ogoh-ogoh"
+   ],
    "place": "峇里島（登巴薩、烏布、庫塔、沙努爾、努沙杜瓦）",
+   "spots": [
+    {
+     "name": "登巴薩",
+     "lat": -8.656,
+     "lon": 115.217
+    },
+    {
+     "name": "烏布",
+     "lat": -8.507,
+     "lon": 115.263
+    },
+    {
+     "name": "庫塔",
+     "lat": -8.718,
+     "lon": 115.169
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "看村民扛著好幾公尺高的惡靈巨偶遊街，隔天全島熄燈、誰都不能出門",
    "official": "https://lovebali.baliprov.go.id/event/detail/1772511070825/denpasar-ogoh---ogoh-parade",
    "rhythm": "每年 3 月前後，跟著峇里島的薩卡曆移動；遊行在安寧日前一晚",
+   "wiki": 23,
+   "fate": "自動",
+   "words": [
+    "安寧日",
+    "寧靜日",
+    "惡靈巨偶"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ogohogoh_bali.jpg/960px-Ogohogoh_bali.jpg",
@@ -622,6 +698,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "2026 年看遊行的地點：登巴薩 Catur Muka 路口、烏布皇宮前的路口、努沙杜瓦 ITDC 入口。",
@@ -706,7 +783,8 @@
      "url": "https://www.timeout.com/asia/news/news-nyepi-in-bali-032025",
      "year": "2025"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "IN-holi",
@@ -835,13 +913,41 @@
    ],
    "cc": "IN",
    "local": "होली",
+   "aka": [
+    "侯麗節",
+    "霍利節",
+    "Holi"
+   ],
    "place": "北方邦馬圖拉與溫達文、拉賈斯坦邦齋浦爾等地",
+   "spots": [
+    {
+     "name": "馬圖拉",
+     "lat": 27.496,
+     "lon": 77.686
+    },
+    {
+     "name": "溫達文",
+     "lat": 27.575,
+     "lon": 77.694
+    },
+    {
+     "name": "齋浦爾",
+     "lat": 26.916,
+     "lon": 75.819
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "同一個節各地玩法不同：有女人拿棍追打男人的村子，也有改撒花瓣的廟",
    "official": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027",
    "rhythm": "照印度曆的滿月日定，通常在 3 月，日期每年不同",
+   "wiki": 86,
+   "fate": "自動",
+   "words": [
+    "灑紅節",
+    "侯麗節"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Barsana_Holi_Festival.jpg/960px-Barsana_Holi_Festival.jpg",
@@ -885,6 +991,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：想一次看到棍棒與撒彩粉，行程抓 3/15–3/23，提前一天到；官方逐日時間出來前，不要訂不能改的票。",
@@ -946,7 +1053,8 @@
      "url": "https://www.outlooktraveller.com/destinations/india/where-holi-lasts-10-days-the-ultimate-guide-to-celebrating-in-braj",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "IT-venice-carnival",
@@ -1113,13 +1221,34 @@
    ],
    "cc": "IT",
    "local": "Carnevale di Venezia",
+   "aka": [
+    "威尼斯面具節",
+    "Venice Carnival"
+   ],
    "place": "威尼斯（聖馬可廣場、大運河、軍械庫）與梅斯特雷",
+   "spots": [
+    {
+     "name": "威尼斯",
+     "lat": 45.434,
+     "lon": 12.338
+    },
+    {
+     "name": "梅斯特雷",
+     "lat": 45.494,
+     "lon": 12.241
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "看人戴面具穿古裝，最後六天每晚水上秀、天天街頭表演，閉幕日公布當年女主角",
    "official": "https://carnevale.venezia.it/",
    "rhythm": "每年大齋期前兩週多，最後一天是肥胖星期二；日期跟著復活節移動（2026 年 1/31–2/17，2027 年 1/23–2/9）",
+   "wiki": 41,
+   "fate": "自動",
+   "words": [
+    "威尼斯"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Venice_Carnival_-_Masked_Lovers_%282010%29.jpg/960px-Venice_Carnival_-_Masked_Lovers_%282010%29.jpg",
@@ -1163,6 +1292,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：只去一次就選 2/4–2/9，街頭表演、水上秀、晚宴秀每天都有。",
@@ -1277,6 +1407,18 @@
      "url": "https://www.afar.com/magazine/how-to-attend-carnival-in-venice-italy",
      "year": "2025"
     }
+   ],
+   "news": [
+    {
+     "id": "2026-W52-2007",
+     "title": "威尼斯 2027 年一日遊入城費增至 72 天，8 月首度納入",
+     "day": "2026-12-27"
+    },
+    {
+     "id": "2026-W50-0133",
+     "title": "威尼斯賭場捲入 6 億歐元稅收抵免詐欺調查，前滑雪選手被疑經賭場洗錢約 48 萬歐元",
+     "day": "2026-12-07"
+    }
    ]
   },
   {
@@ -1368,13 +1510,36 @@
    ],
    "cc": "JP",
    "local": "お木曳行事",
+   "aka": [
+    "御木曳行事",
+    "式年遷宮"
+   ],
    "place": "三重縣伊勢市（宮川到外宮、五十鈴川到內宮）",
+   "spots": [
+    {
+     "name": "外宮",
+     "lat": 34.487,
+     "lon": 136.704
+    },
+    {
+     "name": "內宮",
+     "lat": 34.455,
+     "lon": 136.725
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "看穿法被的居民喊著號子，用長繩把蓋神宮新殿的木材拉過街頭；夏天改成下河拉",
    "official": "https://www.isesengu.jp/okihiki.html",
    "rhythm": "每 20 年一次，連辦兩年；這次是 2026、2027 年",
+   "wiki": 1,
+   "fate": "自動",
+   "words": [
+    "御木曳",
+    "伊勢神宮",
+    "式年遷宮"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%E3%81%8A%E6%9C%A8%E6%9B%B3%E3%81%8D%E8%A1%8C%E4%BA%8B_%E5%B7%9D%E6%9B%B3.jpg/960px-%E3%81%8A%E6%9C%A8%E6%9B%B3%E3%81%8D%E8%A1%8C%E4%BA%8B_%E5%B7%9D%E6%9B%B3.jpg",
@@ -1431,6 +1596,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：只能去一次就選陸曳的週六或週日，早上在宮川那頭看出發，下午到外宮北御門看進場。",
@@ -1516,7 +1682,8 @@
      "url": "https://time.com/collection/worlds-greatest-places/2026/ise-jingu/",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "JP-nagasaki-lantern-festival",
@@ -1617,7 +1784,23 @@
    ],
    "cc": "JP",
    "local": "長崎ランタンフェスティバル",
+   "aka": [
+    "長崎元宵燈會",
+    "Nagasaki Lantern Festival"
+   ],
    "place": "長崎縣長崎市（新地中華街與湊公園、中央公園、眼鏡橋、唐人屋敷、濱町拱廊）",
+   "spots": [
+    {
+     "name": "新地中華街",
+     "lat": 32.742,
+     "lon": 129.875
+    },
+    {
+     "name": "眼鏡橋",
+     "lat": 32.747,
+     "lon": 129.88
+    }
+   ],
    "types": [
     "燈飾煙火",
     "祭典"
@@ -1625,6 +1808,11 @@
    "line": "約 1.5 萬盞燈籠掛滿市中心，中華街一片紅、眼鏡橋一片黃，週末有古裝遊行",
    "official": "https://www.at-nagasaki.jp/lantern-festival",
    "rhythm": "近兩屆都從 2 月第一個星期五開始（2026 年 2/6–2/23、2027 年 2/5–2/21）",
+   "wiki": 2,
+   "fate": "自動",
+   "words": [
+    "長崎燈會"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Lanterns_in_Nagasaki.jpg/960px-Lanterns_in_Nagasaki.jpg",
@@ -1668,6 +1856,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：想看皇帝遊行，排 2/13 或 2/20 的週六；台灣春節連假只遇得到 2/7 的媽祖行列。",
@@ -1737,7 +1926,8 @@
      "url": "https://matcha-jp.com/jp/23496",
      "year": "2025"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "JP-sapporo-snow-festival",
@@ -1774,13 +1964,39 @@
    ],
    "cc": "JP",
    "local": "さっぽろ雪まつり",
+   "aka": [
+    "札幌雪節",
+    "Sapporo Snow Festival"
+   ],
    "place": "北海道札幌（大通公園、薄野、つどーむ）",
+   "spots": [
+    {
+     "name": "大通公園",
+     "lat": 43.06,
+     "lon": 141.348
+    },
+    {
+     "name": "薄野",
+     "lat": 43.055,
+     "lon": 141.353
+    },
+    {
+     "name": "つどーむ",
+     "lat": 43.116,
+     "lon": 141.375
+    }
+   ],
    "types": [
     "冰雪"
    ],
    "line": "大通公園排開 5 座大雪像，晚上再去薄野看霓虹燈下的 60 座冰雕",
    "official": "https://www.snowfes.com/",
    "rhythm": "每年 2 月上旬，8 天（2023 到 2026 年都是 2/4–2/11）",
+   "wiki": 29,
+   "fate": "自動",
+   "words": [
+    "雪祭"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%E7%AC%AC67%E5%9B%9E%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%88The_67th_Sapporo_Snow_Festival%EF%BC%89_-_panoramio_%282%29.jpg/960px-%E7%AC%AC67%E5%9B%9E%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%88The_67th_Sapporo_Snow_Festival%EF%BC%89_-_panoramio_%282%29.jpg",
@@ -1824,6 +2040,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "想看雕刻過程就排 2/4–2/6，閉幕隔天早上雪像就全部打掉；薄野的冰雕在開幕前約 3 天開始做，早到也看得到，大通和つどーむ開幕前不能進。",
@@ -1904,7 +2121,8 @@
      "url": "https://travel.yam.com/article/139353",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "JP-shirakawago-lightup",
@@ -1948,13 +2166,31 @@
    ],
    "cc": "JP",
    "local": "白川郷ライトアップイベント",
+   "aka": [
+    "合掌村點燈",
+    "白川鄉點燈",
+    "Shirakawa-go"
+   ],
    "place": "岐阜縣白川村荻町",
+   "spots": [
+    {
+     "name": "荻町",
+     "lat": 36.254,
+     "lon": 136.906
+    }
+   ],
    "types": [
     "燈飾煙火"
    ],
    "line": "積雪的合掌造村落入夜點燈，窗裡也亮著燈，還有人住在裡面",
    "official": "https://shirakawa-go.gr.jp/events/441/",
    "rhythm": "每年 1 月到 2 月初挑 4 晚，多半是週日（2026 年是 1/12、1/18、1/25、2/1）",
+   "wiki": 0,
+   "fate": "自動",
+   "words": [
+    "合掌村",
+    "白川鄉"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Shirakawa-go_002.jpg/960px-Shirakawa-go_002.jpg",
@@ -2002,6 +2238,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "要上展望台只有兩種票：住村內的含票方案、五家路線巴士的含票團。不單賣，時段不能選，台上禁用腳架。",
@@ -2116,7 +2353,8 @@
      "url": "https://supertaste.tvbs.com.tw/asia/361477",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "JP-tokyo-sakura",
@@ -2192,13 +2430,56 @@
    ],
    "cc": "JP",
    "local": "東京の桜",
+   "aka": [
+    "東京櫻花",
+    "花見",
+    "Hanami"
+   ],
    "place": "東京（千鳥淵、上野、目黑川、隅田川、六義園、新宿御苑）",
+   "spots": [
+    {
+     "name": "千鳥淵",
+     "lat": 35.691,
+     "lon": 139.747
+    },
+    {
+     "name": "上野公園",
+     "lat": 35.714,
+     "lon": 139.774
+    },
+    {
+     "name": "目黑川",
+     "lat": 35.644,
+     "lon": 139.699
+    },
+    {
+     "name": "隅田公園",
+     "lat": 35.716,
+     "lon": 139.803
+    },
+    {
+     "name": "六義園",
+     "lat": 35.733,
+     "lon": 139.746
+    },
+    {
+     "name": "新宿御苑",
+     "lat": 35.685,
+     "lon": 139.71
+    }
+   ],
    "types": [
     "賞花賞葉"
    ],
    "line": "在千鳥淵划船，從水面抬頭看夜櫻；隅田川的櫻花跟亮燈的晴空塔同框",
    "official": "https://www.gotokyo.org/tc/story/guide/hanami-guide/index.html",
    "rhythm": "每年 3 月下旬到 4 月上旬，跟著當年氣溫變動",
+   "wiki": 57,
+   "fate": "自動",
+   "words": [
+    "櫻花",
+    "賞櫻"
+   ],
    "areas": [
     "JP/TYO/上野御徒町",
     "JP/TYO/淺草",
@@ -2250,6 +2531,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：機票抓預測滿開日 3/27 起的一週，不要抓開花日 3/19。",
@@ -2330,7 +2612,8 @@
      "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/988039/x",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "JP-yokohama-green-expo",
@@ -2367,7 +2650,19 @@
    ],
    "cc": "JP",
    "local": "GREEN×EXPO 2027（2027年国際園芸博覧会）",
+   "aka": [
+    "國際園藝博覽會",
+    "園藝博覽會",
+    "GREEN EXPO"
+   ],
    "place": "神奈川縣橫濱市旭區、瀨谷區（舊上瀨谷通信設施）",
+   "spots": [
+    {
+     "name": "舊上瀨谷通信設施",
+     "lat": 35.486,
+     "lon": 139.49
+    }
+   ],
    "types": [
     "賞花賞葉",
     "藝文博覽"
@@ -2375,6 +2670,12 @@
    "line": "會場種了約 1,000 萬株花與綠，開幕初期還有約 600 棵櫻花同時開",
    "official": "https://expo2027yokohama.or.jp/",
    "rhythm": "只辦一次",
+   "wiki": 1,
+   "fate": "自動",
+   "words": [
+    "花博",
+    "園藝博覽會"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%E5%B8%82%E9%81%93%E7%92%B0%E7%8A%B6%EF%BC%94%E5%8F%B7%E7%B7%9A_%E6%B5%B7%E8%BB%8D%E9%81%93%E8%B7%AF_2027%E5%B9%B4%E5%9B%BD%E9%9A%9B%E5%9C%92%E8%8A%B8%E5%8D%9A%E8%A6%A7%E4%BC%9A_%E4%BC%9A%E5%A0%B4%E9%9A%A3%E6%8E%A5%E6%A4%8D%E6%A0%BD_20260712_003.jpg/960px-%E5%B8%82%E9%81%93%E7%92%B0%E7%8A%B6%EF%BC%94%E5%8F%B7%E7%B7%9A_%E6%B5%B7%E8%BB%8D%E9%81%93%E8%B7%AF_2027%E5%B9%B4%E5%9B%BD%E9%9A%9B%E5%9C%92%E8%8A%B8%E5%8D%9A%E8%A6%A7%E4%BC%9A_%E4%BC%9A%E5%A0%B4%E9%9A%A3%E6%8E%A5%E6%A4%8D%E6%A0%BD_20260712_003.jpg",
@@ -2418,6 +2719,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：想同時看櫻花，選 3 月下旬到 4 月上旬；官網說開幕初期有約 40 種、600 棵櫻花。",
@@ -2512,7 +2814,8 @@
      "url": "https://matcha-jp.com/tw/27643",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "KR-hwacheon-sancheoneo",
@@ -2574,13 +2877,30 @@
    ],
    "cc": "KR",
    "local": "얼음나라화천 산천어축제",
+   "aka": [
+    "山鱒魚節",
+    "冰釣節",
+    "Hwacheon Sancheoneo Ice Festival"
+   ],
    "place": "江原道華川（華川邑華川川）",
+   "spots": [
+    {
+     "name": "華川川",
+     "lat": 38.106,
+     "lon": 127.711
+    }
+   ],
    "types": [
     "冰雪"
    ],
    "line": "在結冰的河面釣山鱒，也能穿短袖下水徒手抓，抓到現場烤來吃",
    "official": "https://www.narafestival.com/01_icenara/",
    "rhythm": "每年 1 月，約 23 天",
+   "wiki": 0,
+   "fate": "自動",
+   "words": [
+    "山鱒魚"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg/960px-Hwacheon_Sancheoneo_Ice_Festival_01_%2852620586388%29.jpg",
@@ -2633,6 +2953,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "當地 12/29 的報導說，預約釣場已經結冰，下游也開始結，冰厚還在觀察；當日票的人數上限會看冰況調整。",
@@ -2706,7 +3027,8 @@
      "url": "https://www.telltrip.com/festival/hwacheon-sancheoneo-ice-festival/",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "KR-seoul-yeondeunghoe",
@@ -2764,7 +3086,24 @@
    ],
    "cc": "KR",
    "local": "연등회",
+   "aka": [
+    "蓮燈會",
+    "蓮燈節",
+    "Lotus Lantern Festival"
+   ],
    "place": "首爾鍾路（興仁之門到曹溪寺）",
+   "spots": [
+    {
+     "name": "興仁之門",
+     "lat": 37.571,
+     "lon": 127.01
+    },
+    {
+     "name": "曹溪寺",
+     "lat": 37.574,
+     "lon": 126.982
+    }
+   ],
    "types": [
     "燈飾煙火",
     "祭典"
@@ -2772,6 +3111,12 @@
    "line": "傍晚到入夜站在鍾路邊，看提燈隊伍和一座座發光的大型神將燈走過",
    "official": "https://www.llf.or.kr/info/schedule.php",
    "rhythm": "佛誕日（農曆四月初八）前 1 週左右的週末；日期跟著農曆移動",
+   "wiki": 18,
+   "fate": "自動",
+   "words": [
+    "燃燈會",
+    "蓮燈會"
+   ],
    "areas": [
     "KR/SEL/鍾路區"
    ],
@@ -2821,6 +3166,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：住 5/8、5/9 兩晚，週六看遊行，週日白天逛曹溪寺前街、晚上再看一次提燈隊伍。",
@@ -2890,7 +3236,8 @@
      "url": "https://www.afar.com/magazine/lantern-festivals-thatll-brighten-your-life",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "NL-tulip-season",
@@ -3015,7 +3362,29 @@
    ],
    "cc": "NL",
    "local": "Tulpenseizoen",
+   "aka": [
+    "鬱金香花季",
+    "庫肯霍夫",
+    "Keukenhof"
+   ],
    "place": "利瑟的庫肯霍夫花園、諾德韋克到哈倫",
+   "spots": [
+    {
+     "name": "庫肯霍夫",
+     "lat": 52.27,
+     "lon": 4.547
+    },
+    {
+     "name": "諾德韋克",
+     "lat": 52.241,
+     "lon": 4.446
+    },
+    {
+     "name": "哈倫",
+     "lat": 52.384,
+     "lon": 4.644
+    }
+   ],
    "types": [
     "賞花賞葉",
     "祭典"
@@ -3023,6 +3392,12 @@
    "line": "看成片花田和庫肯霍夫花園，再碰上一場 42 公里長的鮮花花車遊行",
    "official": "https://keukenhof.nl/nl/",
    "rhythm": "每年 3 月中下旬到 5 月上旬，約 8 週；花車遊行在 4 月中的星期六",
+   "wiki": 48,
+   "fate": "自動",
+   "words": [
+    "鬱金香",
+    "庫肯霍夫"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lisse%2C_veld_met_tulpen_bij_de_Zwartelaan_IMG_8946_2021-04-27_11.19.jpg/960px-Lisse%2C_veld_met_tulpen_bij_de_Zwartelaan_IMG_8946_2021-04-27_11.19.jpg",
@@ -3075,6 +3450,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：想同時看花園、花田和花車，就排 4/14–4/18 這一週，把 4/17（六）留給遊行。",
@@ -3189,7 +3565,8 @@
      "url": "https://www.lonelyplanet.com/articles/best-tulips-amsterdam",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "TH-songkran",
@@ -3309,13 +3686,51 @@
    ],
    "cc": "TH",
    "local": "สงกรานต์",
+   "aka": [
+    "宋干節",
+    "潑水節",
+    "Songkran"
+   ],
    "place": "曼谷、清邁、芭達雅、大城、帕巴登等全國各地",
+   "spots": [
+    {
+     "name": "曼谷隆路",
+     "lat": 13.728,
+     "lon": 100.534
+    },
+    {
+     "name": "清邁塔佩門",
+     "lat": 18.788,
+     "lon": 98.993
+    },
+    {
+     "name": "芭達雅",
+     "lat": 12.937,
+     "lon": 100.887
+    },
+    {
+     "name": "大城",
+     "lat": 14.354,
+     "lon": 100.565
+    },
+    {
+     "name": "帕巴登",
+     "lat": 13.659,
+     "lon": 100.534
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "泰國人過新年，全國放三天假，滿街的人互相潑水",
    "official": "https://www.tatnews.org/2026/03/songkran-festival/",
    "rhythm": "每年 4 月 13–15 日全國放假，部分城市提早開始或延到 4 月下旬",
+   "wiki": 52,
+   "fate": "自動",
+   "words": [
+    "潑水節",
+    "宋干節"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chiang-Mai_Thailand_Songkran-Festival-2017-03.jpg/960px-Chiang-Mai_Thailand_Songkran-Festival-2017-03.jpg",
@@ -3350,6 +3765,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "城市場次等 3 月底再定：2026 年的全國名單是 3/26 才發布。",
@@ -3423,7 +3839,8 @@
      "url": "https://travel.yam.com/article/134121",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "TW-matsu-blue-tears",
@@ -3481,13 +3898,44 @@
    ],
    "cc": "TW",
    "local": "藍眼淚",
+   "aka": [
+    "Blue Tears",
+    "夜光藻"
+   ],
    "place": "連江縣（南竿、北竿、莒光、東引）",
+   "spots": [
+    {
+     "name": "南竿",
+     "lat": 26.153,
+     "lon": 119.939
+    },
+    {
+     "name": "北竿",
+     "lat": 26.225,
+     "lon": 119.997
+    },
+    {
+     "name": "莒光",
+     "lat": 25.972,
+     "lon": 119.933
+    },
+    {
+     "name": "東引",
+     "lat": 26.367,
+     "lon": 120.49
+    }
+   ],
    "types": [
     "自然奇景"
    ],
    "line": "在沒有燈光的海邊看浪花泛出藍光，或搭搖櫓船進漆黑的坑道，撥動水面找光點",
    "official": "https://www.matsu-nsa.gov.tw/zh-TW/festivals/5",
    "rhythm": "每年 4 月起出現，4–6 月最多，9–10 月間結束",
+   "wiki": 0,
+   "fate": "自動",
+   "words": [
+    "藍眼淚"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%E7%99%BC%E5%85%89%E7%9A%84%E8%97%8D%E7%9C%BC%E6%B7%9A.jpg/960px-%E7%99%BC%E5%85%89%E7%9A%84%E8%97%8D%E7%9C%BC%E6%B7%9A.jpg",
@@ -3539,6 +3987,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：排 4–6 月、至少住兩晚，回程隔天別排不能改的事。管理處也建議把天數拉長，並挑吹南風的日子、對照漲退潮時間去看。",
@@ -3621,7 +4070,8 @@
      "url": "https://www.islands.com/1850460/coast-taiwan-breathtaking-matsu-islands-sparkle-bioluminescent-blue-tears-night/",
      "year": "2025"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "TW-pingxi-sky-lantern",
@@ -3675,7 +4125,23 @@
    ],
    "cc": "TW",
    "local": "新北市平溪天燈節",
+   "aka": [
+    "平溪放天燈",
+    "Sky Lantern Festival"
+   ],
    "place": "新北市平溪區（十分廣場、平溪國中）",
+   "spots": [
+    {
+     "name": "十分廣場",
+     "lat": 25.047,
+     "lon": 121.782
+    },
+    {
+     "name": "平溪國中",
+     "lat": 25.024,
+     "lon": 121.733
+    }
+   ],
    "types": [
     "祭典",
     "燈飾煙火"
@@ -3683,6 +4149,11 @@
    "line": "上百盞天燈一波一波同時升空，一年只有兩晚",
    "official": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081958",
    "rhythm": "跟著農曆元宵節移動；元宵節前後辦兩晚，十分廣場與平溪國中各一晚，兩晚不相連",
+   "wiki": 3,
+   "fate": "自動",
+   "words": [
+    "天燈"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99.jpg/960px-%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99.jpg",
@@ -3726,6 +4197,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：想看一波放最多盞的，選 2/20 十分場；2026 年十分場每波比平溪場多 50 盞。",
@@ -3786,7 +4258,8 @@
      "url": "https://supertaste.tvbs.com.tw/travel/358481",
      "year": "2026"
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "TW-yanshui-beehive-fireworks",
@@ -3818,13 +4291,34 @@
    ],
    "cc": "TW",
    "local": "鹽水蜂炮",
+   "aka": [
+    "鹽水武廟蜂炮",
+    "Beehive Fireworks"
+   ],
    "place": "台南市鹽水區（鹽水武廟、鹽水國中、鹽水市區）",
+   "spots": [
+    {
+     "name": "鹽水武廟",
+     "lat": 23.324,
+     "lon": 120.266
+    },
+    {
+     "name": "鹽水國中",
+     "lat": 23.323,
+     "lon": 120.264
+    }
+   ],
    "types": [
     "祭典"
    ],
    "line": "戴著全罩安全帽站在炮城前，讓蜂炮在身邊四處亂竄、打在身上",
    "official": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019&lid=081961",
    "rhythm": "跟著農曆元宵節移動；農曆正月十四、十五兩晚",
+   "wiki": 2,
+   "fate": "自動",
+   "words": [
+    "蜂炮"
+   ],
    "areas": [],
    "photo": {
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg/960px-Yanshui_Beehive_Fireworks_Festival_in_Taiwan.jpg",
@@ -3872,6 +4366,7 @@
      ]
     }
    ],
+   "intro": [],
    "plan": [
     {
      "text": "建議：只能去一晚就選 2/20（週六，元宵節），2026 年的主炮城是第二晚才放。",
@@ -3948,7 +4443,8 @@
      "url": "https://www.islands.com/1834158/dangerous-festival-world-spectacular-asian-island-country-taiwan-lantern",
      "year": "2025"
     }
-   ]
+   ],
+   "news": []
   }
  ]
 }

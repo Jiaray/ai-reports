@@ -158,7 +158,7 @@
     async function load() {
       try {
         const d = await A.getJSON('events.json');
-        if (!d || d.schema !== 1 || !Array.isArray(d.events) || !Array.isArray(d.breaks)) throw new Error('資料不完整');
+        if (!d || d.schema !== 2 || !Array.isArray(d.events) || !Array.isArray(d.breaks)) throw new Error('資料不完整');
         data = d;
       } catch (err) {
         error = `活動載入失敗（${err.message}），重新整理再試一次。`;
