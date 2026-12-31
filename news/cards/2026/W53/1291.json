@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1291",
+ "title": "研究：Windows 校時常只連一台伺服器，出錯也無從比對",
+ "line": "逾半測試只拿到一個微軟時間伺服器位址，國際建議至少四個來源",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T19:33:00+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Apple",
+   "Google",
+   "IETF",
+   "RIPE NCC",
+   "Telstra"
+  ],
+  "keyword": [
+   "NTP",
+   "時間同步",
+   "time.windows.com",
+   "RFC 8633"
+  ]
+ },
+ "summary_html": "八名歐洲研究者在《Proceedings of the ACM on Networking》發表論文，檢查微軟、蘋果、Google、Ubuntu、AWS、Cloudflare 與 Meta 怎麼替使用者校時。微軟、蘋果、Google 至少負責 66 億台裝置的時間，但都有缺點。<br>團隊從 183 個國家逾 1.5 萬個測點查詢，其中約 9,000 個測微軟，超過一半只得到 time.windows.com 的單一 IP。這代表伺服器若停擺或報錯時間，電腦無法和其他來源比對；網際網路工程任務組（IETF）建議至少用四個時間來源。單一來源也較容易讓時鐘漂移。今年 7 月，澳洲電信商 Telstra 就因一台時間伺服器把時間撥回 2006 年，行動網路中斷 12 小時。研究者說，這些問題「很容易修」。",
+ "dive_html": "一般家用電腦差幾秒影響不大，伺服器就不同：時間一跑掉，憑證驗證、登入權杖、日誌排序與資料庫複寫都可能出錯，而且很難聯想到是時鐘。管理 Windows 主機的人可以檢查校時設定，沒加入網域的機器補上多個 NTP 來源；網域環境則確認負責授時的網域控制站連到可靠的外部來源，並對時間偏差設監控。",
+ "image": {
+  "url": "https://image.theregister.com/5313873.jpg?imageId=5313873&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+   "time": "2026-12-31T19:33:00+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

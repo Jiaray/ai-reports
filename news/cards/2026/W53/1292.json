@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1292",
+ "title": "空中巴士把 70 個敏感應用搬離 AWS，改用法國雲端 Scaleway",
+ "line": "2028 年底完成，但仍有約 600 個應用留在 AWS，合作還在擴大",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T17:15:00+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "企業經營"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲",
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "FR",
+   "US"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "航太與國防",
+   "軟體與雲端"
+  ],
+  "org": [
+   "空中巴士",
+   "Scaleway",
+   "AWS",
+   "Google"
+  ],
+  "person": [
+   "Catherine Jestin"
+  ],
+  "keyword": [
+   "數位主權",
+   "雲端遷移"
+  ]
+ },
+ "summary_html": "The Register 報導，空中巴士開始準備把 70 個處理敏感工作的應用，從 AWS 遷到法國雲端業者 Scaleway，預計 2028 年底完成。數位部門執行副總裁 Catherine Jestin 說，第一步是建好基礎環境，明年初就緒後開始第一批遷移。<br>這不是全面離開 AWS。Jestin 估計，美國業者仍託管另外約 600 個應用，雙方還在擴大合作；「我們不是每件事都需要主權」，多數應用沒有這種需求。空中巴士在加拿大的 A220 計畫大多使用 Google Cloud，另有數千個應用在自家資料中心，正評估是否搬上公有雲。公司去年啟動招標，7 月選定 Scaleway。",
+ "dive_html": "這是「數位主權」落到實務的樣子：不是整個換掉美國雲，而是把最敏感的約一成挑出來。分級的做法比口號值得學，先盤點哪些資料若受外國法律調閱會出事，其他照成本與功能選。遷 70 個應用要花近兩年，也提醒企業搬家成本有多高，新系統一開始就該避免綁死單一雲端的專屬服務。Scaleway 能否撐住航太等級的需求，會影響其他歐洲大廠是否跟進。",
+ "image": {
+  "url": "https://image.theregister.com/5316470.jpg?imageId=5316470&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+   "time": "2026-12-31T17:15:00+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

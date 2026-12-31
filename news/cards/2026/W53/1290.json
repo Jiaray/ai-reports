@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1290",
+ "title": "免費開源套件 LibreCodec，讓 Windows 直接播 HEVC、開 iPhone 照片",
+ "line": "不必付費買微軟商店擴充，內建播放器與相片 App 都能用，但安裝檔沒有數位簽章",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T13:30:00+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "LibreCodec",
+   "Microsoft"
+  ],
+  "person": [
+   "tiadiff"
+  ],
+  "keyword": [
+   "HEVC",
+   "HEIC",
+   "VVC",
+   "AV1",
+   "Windows 11"
+  ]
+ },
+ "summary_html": "德國科技媒體 ComputerBase 介紹開源套件 LibreCodec。Windows 開啟 HEVC 影片時，常會要求到微軟商店購買付費擴充；LibreCodec 以系統原生介面提供解碼器，內建的媒體播放器、相片 App 與檔案總管縮圖都能直接使用，也支援 iPhone 的 HEIC 照片、VVC、AV1、JPEG XL 等格式。<br>它採 MIT 授權，用到 FFmpeg、dav1d 等函式庫，盡可能以硬體加速。開發者測試，0.15.0 版能開啟 3,912 個檔案中的 3,875 個，前一版為 3,094 個。Firefox 可借助它解碼 HEVC，Edge 仍須使用微軟擴充。安裝檔約 19MB，適用 Windows 10（1809 版起）與 Windows 11 的 x86-64 電腦，沒有數位簽章。",
+ "dive_html": "安裝檔沒有簽章，請只從專案官方頁下載並核對雜湊值，公司電腦宜先問資訊部門。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/6/2-d28090cf7c769a52/article-1280x720.62d39120.jpg",
+  "source_url": "https://www.computerbase.de/news/audio-video-foto/sparen-statt-store-librecodec-liefert-hevc-und-co-gratis-fuer-windows-11.101046/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Sparen statt Store: LibreCodec liefert HEVC und Co. gratis für Windows 11",
+   "url": "https://www.computerbase.de/news/audio-video-foto/sparen-statt-store-librecodec-liefert-hevc-und-co-gratis-fuer-windows-11.101046/",
+   "time": "2026-12-31T13:30:00+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

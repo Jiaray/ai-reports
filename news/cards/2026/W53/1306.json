@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1306",
+ "title": "soxoj/maigret：用一個帳號名稱，搜遍 3 萬個網站的公開資料",
+ "line": "開源情報工具，不需 API 金鑰，可輸出關係圖與報告",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "maigret",
+   "OSINT",
+   "帳號搜尋",
+   "Python"
+  ]
+ },
+ "summary_html": "Maigret 是 Python 寫的開源情報（OSINT）工具，輸入一個使用者名稱，就會檢查大量網站上是否有同名帳號，並整理頁面上的公開資訊，不需要 API 金鑰。它支援 3 萬多個網站，預設只查流量最高的 500 個，也能依類別或國家篩選。<br>找到的其他帳號名稱會再拿去遞迴搜尋；網站資料庫每 24 小時自動更新。它可當命令列工具，也能嵌入 Python 程式，並附網頁介面，以關係圖瀏覽結果與下載報告，另有選用的 AI 摘要功能。README 稱，套件每月從 PyPI 安裝逾 7.5 萬次，有 100 多個 GitHub 公開專案依賴它。",
+ "dive_html": "它的價值在把「帳號重複使用」的風險變得看得見：先拿自己的帳號名稱跑一次，就知道哪些舊帳號該刪。企業資安團隊可用來找仿冒帳號。限制也很明顯，同名不等於同一人，結果必須人工確認，AI 摘要更可能把不同人湊在一起。拿它蒐集他人資料可能涉及個資法與騷擾，只適合查自己、取得授權的調查或正當的資安工作；README 裡的代理與身分調查廣告也與專案本身無關。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/275386910/d6d7e536-6597-40dc-a204-391431ce57db",
+  "source_url": "https://github.com/soxoj/maigret",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "soxoj/maigret - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "url": "https://github.com/soxoj/maigret",
+   "time": null,
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "+134 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

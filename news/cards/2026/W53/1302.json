@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1302",
+ "title": "PinK 0.0.2.5 測試版：建置支援 Wasm 分包，隨包附上 cocos-cli",
+ "line": "新增 OP、GI 平台打包，Web Mobile 不再輸出編譯設定檔，升級前要檢查腳本",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T18:00:31+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "PinK 0.0.2.5",
+   "Cocos 4",
+   "cocos-cli",
+   "Wasm 分包",
+   "小遊戲"
+  ]
+ },
+ "summary_html": "Cocos 的 AI 開發工具 PinK 12 月 31 日釋出 0.0.2.5 Beta。主要新功能：- 建置外掛支援 Wasm 分包，新增 OP 與 GI 平台外掛- 隨包提供 cocos-cli，CLI 與引擎 SDK 可分開安裝，也能用 npm 安裝更新- 聊天與第三方代理可用 @ 引用場景、節點與資源，並能修改問題後重送- Cocos 4 新增溫控模組，可動態調整幀率與渲染解析度<br>行為改變：Web Mobile 不再輸出編譯設定檔；場景匯入失敗時，建置會直接報錯並顯示路徑；Java、Android SDK、CMake 等路徑設定移到各平台外掛；Android 計費元件升到 Play Billing 8.3.0；移除 Python 2.7。另修正輸出目錄名稱含 # 時試玩網址 404 的問題。官方註明這是測試版，可能仍有已知或未知問題。",
+ "dive_html": "對小遊戲團隊最實用的是 Wasm 分包，首包大小常是上架與載入速度的關卡。要小心的是自動化流程：自製腳本若會讀 Web Mobile 的編譯設定檔，或依賴 PinK 內附的 Python 2.7，升級後會壞掉；場景匯入失敗改成直接中止，也可能讓以前「默默成功」的建置突然變紅，但那其實是好事。建議先在分支上跑一輪完整建置，正式專案等穩定版。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/9/b/9bef6b5e1a993dd5e09975403cf6b19665b777e6_2_512x1024.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178559",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "PinK 0.0.2.5 Beta 版本发布",
+   "url": "https://forum.cocos.org/t/topic/178559",
+   "time": "2026-12-31T18:00:31+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "119 瀏覽 / 2 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

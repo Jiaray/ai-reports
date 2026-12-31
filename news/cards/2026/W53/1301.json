@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1301",
+ "title": "Cocos 開發者回報：Xcode 升到 27.3 後抓不到模擬器",
+ "line": "macOS 27.3.1 加 Cocos 3.8.8 建置的專案出現問題，目前無人回覆、無解法",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T12:17:53+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos",
+   "Apple"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "Xcode 27.3",
+   "iOS 模擬器",
+   "macOS 27.3.1"
+  ]
+ },
+ "summary_html": "一名開發者（service1）12 月 31 日在 Cocos 中文社區發帖，表示把 macOS 升到 27.3.1、Xcode 升到 27.3 之後，用 Xcode 打開 Cocos 3.8.8 建置出來的專案，就不再列出模擬器。<br>帖中只附一張畫面，沒有提供錯誤訊息，也沒說明是否換過其他專案測試。截至素材擷取時沒有任何回覆，官方也未回應。",
+ "dive_html": "只有一人回報，還分不出是 Xcode 本身、缺少模擬器元件，還是 Cocos 產生的專案設定不相容。最快的分辨方法是在同一台機器新建一個空白 iOS 專案：若也看不到模擬器，就是 Xcode 環境問題；若只有 Cocos 專案看不到，再檢查支援的處理器架構與最低系統版本。正在準備上架的團隊，建議先別升級，或保留一份舊版 Xcode 並存；真機測試通常不受影響。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/e/9/e975b8cda9149014ae9e81abf9d7ff83700b61a0_2_492x1024.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178556",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "mac电脑操作系统升级到27.3.1 然后xcode升级到27.3 后，xcode就不识别模拟器了",
+   "url": "https://forum.cocos.org/t/topic/178556",
+   "time": "2026-12-31T12:17:53+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "138 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

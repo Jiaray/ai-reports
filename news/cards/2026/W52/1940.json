@@ -5,8 +5,8 @@
  "line": "伊朗海軍通報，船名、傷亡與漏油情況都沒有說明",
  "born_at": "2026-12-27T08:50:03+08:00",
  "first_reported_at": "2026-12-27T00:55:29+08:00",
- "updated_at": "2026-12-27T08:50:03+08:00",
- "version": 1,
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -68,13 +68,34 @@
    "kind": "media",
    "region": "中東",
    "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+   "time": "2026-12-31T15:22:21+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-31T20:58:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "路透社 12 月 31 日報導，伊朗表示共有 7 艘油輪在荷莫茲海峽觸雷後起火。",
+   "update": "伊朗稱荷莫茲海峽已有 7 艘油輪觸雷起火",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 5,
   "community": {
    "hn": 0,
    "ptt": 0,
