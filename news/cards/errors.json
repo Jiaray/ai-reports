@@ -4206,13 +4206,18 @@
     "2026-W53-0117"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "applied",
    "note": "第 2 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.07）",
    "proposed": {
-    "log_index": 2
+    "log_index": 2,
+    "title": "勒索組織 Hyflock 公開自稱竊自三星的資料，要 Check Point 驗證",
+    "line": "宣稱偷走三星 8 國據點約 1 TB 資料，真偽未確認，三星也還沒證實",
+    "tags": "主題=資安；台灣關聯=間接；地區=東北亞、歐洲；事件分量=中；讀者關聯=中；急迫性=低；國家=KR；事件類型=資安事件；產業=半導體、硬體與消費電子；機構=三星、Check Point；關鍵詞=Hyflock、勒索軟體、資料外洩"
    },
    "found_at": "2026-12-31T14:48:21+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-31T15:03:19+08:00",
+   "resolved_by": "model",
+   "resolution": "Hyflock 自稱 11 月入侵三星集團並竊走約 1 TB，與供應商憑證外洩造成的員工電話外流是兩起事件，報導也說沒有證據顯示有關"
   },
   {
    "id": "E259",
@@ -4222,11 +4227,13 @@
     "2026-W53-0008"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.61；相同的機構人物：川普、白宮、美國財政部）",
    "proposed": {},
    "found_at": "2026-12-31T15:01:55+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-31T15:03:19+08:00",
+   "resolved_by": "model",
+   "resolution": "原卡是宣布打算禁止匯款，後開的是正式簽署行政命令並公布例外規定，屬新發展"
   },
   {
    "id": "E260",
@@ -4236,11 +4243,13 @@
     "2026-W53-0782"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "近一週兩張卡標題相近（相似度 0.43；同事件串：美國空襲古巴；相同的機構人物：川普、美國國會）",
    "proposed": {},
    "found_at": "2026-12-31T15:01:55+08:00",
-   "resolved_at": null
+   "resolved_at": "2026-12-31T15:03:19+08:00",
+   "resolved_by": "model",
+   "resolution": "兩篇是不同的《大西洋》文章，一篇談空襲動機，一篇談國會如何約束總統"
   }
  ]
 }

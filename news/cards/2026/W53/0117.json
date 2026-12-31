@@ -5,8 +5,8 @@
  "line": "韓國議員稱逾 1,600 組員工電話外流，個資保護委員會已調查",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T10:10:23+08:00",
- "updated_at": "2026-12-31T14:48:21+08:00",
- "version": 3,
+ "updated_at": "2026-12-31T15:03:19+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -113,18 +113,6 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
-  },
-  {
-   "name": "iThome 資安",
-   "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
-   "url": "https://www.ithome.com.tw/news/181826",
-   "time": "2026-12-31T11:00:00+08:00",
-   "added_at": "2026-12-31T14:48:21+08:00",
-   "heat_raw": "",
-   "family": "iThome",
-   "kind": "media",
-   "region": "台灣",
-   "rank": 3
   }
  ],
  "log": [
@@ -144,12 +132,19 @@
    "html": "韓國媒體 DailySecure 報導，11 月自稱入侵三星集團的勒索組織 Hyflock，12 月 28 日在外洩網站公開部分資料，稱三星沒有在 11 月 30 日期限前聯絡，並要求資安公司 Check Point 驗證真偽。該組織宣稱取得虛擬化主機管理權限、竊走約 1 TB 資料，涉及三星在荷蘭、德國、印度、英國等 8 國的據點。資料真實性尚未確認，三星也還沒證實這起入侵；目前沒有證據顯示它與員工電話外洩事件有關。",
    "update": "勒索組織 Hyflock 公開部分自稱竊自三星的資料，還要求資安公司 Check Point 驗證真偽",
    "refocus": false
+  },
+  {
+   "at": "2026-12-31T15:03:19+08:00",
+   "kind": "correction",
+   "version": 4,
+   "html": "更正：12/31 14:48 的補充（第 2 段）屬於另一件事，已移到新聞卡 <a href=\"https://jiaray.github.io/ai-reports/news/card.html#2026-W53-1143\" target=\"_blank\" rel=\"noopener\">2026-W53-1143</a>。",
+   "update": "更正：「勒索組織 Hyflock 公開部分自稱竊自三星的資料，還要求資安公司 Check Point 驗證真偽」這段屬於另一件事，已另開新聞卡"
   }
  ],
  "heat": {
-  "outlets": 4,
+  "outlets": 3,
   "regions": 3,
-  "media_weight": 7,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 14,
