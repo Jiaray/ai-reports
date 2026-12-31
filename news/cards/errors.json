@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 261,
+ "next_id": 263,
  "items": [
   {
    "id": "E1",
@@ -4250,6 +4250,34 @@
    "resolved_at": "2026-12-31T15:03:19+08:00",
    "resolved_by": "model",
    "resolution": "兩篇是不同的《大西洋》文章，一篇談空襲動機，一篇談國會如何約束總統"
+  },
+  {
+   "id": "E261",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W53-0908",
+    "2026-W53-0323"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "兩張卡掛了同一篇報導（Latent Space AINews：Anthropic \"Umber Finch\" Fingerprinting Backlash and Alignment Disputes: Model over-enforcement and IP friction）",
+   "proposed": {},
+   "found_at": "2026-12-31T16:35:03+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E262",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W53-1071",
+    "2026-W53-0856"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "兩張卡掛了同一篇報導（AP (Google News fallback)：Cuba detains and harasses dissenters after US strike, fueling fear of a crackdown）",
+   "proposed": {},
+   "found_at": "2026-12-31T16:35:03+08:00",
+   "resolved_at": null
   }
  ]
 }

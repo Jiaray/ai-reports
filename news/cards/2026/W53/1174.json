@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1174",
+ "title": "Cocos 開發者問：3.8.8 能否完全離線首次啟動並建置微信小遊戲？",
+ "line": "想用斷網的 Windows 沙盒保護原始碼，官方還沒回覆",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-28T13:55:25+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.8",
+   "離線建置",
+   "Windows Sandbox",
+   "微信小遊戲"
+  ]
+ },
+ "summary_html": "一名個人開發者在 Cocos 中文社區發文，詢問 Cocos Creator 3.8.8 能不能在完全斷網的環境首次啟動。他打算用 Windows 10 專業版的 Windows 沙盒建立一次性的隔離環境，裡面沒有 Dashboard 登入紀錄、帳號快取，也不複製主機上的憑證，只需要本機開發與建置微信小遊戲測試包。他列出的疑問包括：能否離線匯入既有專案、能否用命令列建置、是否至少要連網登入一次、卡在哪個環節，以及有沒有官方離線安裝包。發文至今沒有回覆，官方也沒有回應。",
+ "dive_html": "這題對 CI 與外包環境同樣重要：如果編輯器首次啟動一定要登入，用完即丟的建置機就很難自動化，也得把帳號憑證放進去。在官方回覆前，較穩妥的做法是先在連網機器完成一次登入與匯入，再把設定做成映像檔測試斷網後能不能建置，並確認授權條款允許這樣使用。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "请教 Cocos Creator 3.8.8 在完全离线的 Windows 沙盒中首次启动及微信小游戏构建问题",
+   "url": "https://forum.cocos.org/t/topic/178532",
+   "time": "2026-12-28T13:55:25+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "307 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

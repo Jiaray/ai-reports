@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1199",
+ "title": "開源工具 tgk：在終端機直接顯示圖表、網頁與 WebGL 畫面",
+ "line": "透過 SSH 也能用，還有 Claude Code 外掛讓代理在對話裡畫圖",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-31T03:51:05+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Poimandres"
+  ],
+  "keyword": [
+   "Terminal Graphics Kit",
+   "tgk",
+   "Claude Code 外掛",
+   "wgpu",
+   "Rust"
+  ]
+ },
+ "summary_html": "開源開發者團體 Poimandres 推出 Terminal Graphics Kit（tgk），可把像素畫面直接串流到終端機，本機或透過 SSH 都能用。它分成三種用法：命令列工具能開啟圖片、圖表與網頁；Claude Code 外掛讓代理在對話中畫圖表、流程圖與本機開發伺服器的即時預覽，支援熱更新；函式庫則可寫全螢幕或圖文混合的介面，範例以 Rust 搭配 wgpu，並能用獨立行程的 Ladybird 引擎載入網頁。圖表種類包括折線圖、K 線、桑基圖與熱力圖，也能讀取 JSON Lines 檔持續更新數據。",
+ "dive_html": "對遠端開發最有用：訓練曲線、壓測結果或頁面排版不必再開通道轉埠，直接在 SSH 裡看。用編碼代理的人也能少切視窗。導入前要先確認自己的終端機支援圖形顯示協定，tmux 這類多工工具常會擋掉；另外，讓代理載入外部網頁時仍有提示注入的風險，建議只開放本機網址。",
+ "image": {
+  "url": "https://www.tgk.dev/og.png",
+  "source_url": "https://www.tgk.dev/",
+  "name": "tgk.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "time": "2026-12-31T03:51:05+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "96 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51123381",
+   "family": "tgk.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 96,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

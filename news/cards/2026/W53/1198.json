@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1198",
+ "title": "（評論）密碼學者 Gutmann：大家忙著怕加密被破解，卻忽略每天的入侵",
+ "line": "他舉例，兩千多個組織用弱金鑰多年，沒有證據顯示有人去攻擊",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-31T05:55:29+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "大洋洲",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "NZ"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "org": [
+   "奧克蘭大學"
+  ],
+  "person": [
+   "Peter Gutmann"
+  ],
+  "keyword": [
+   "後量子加密",
+   "DKIM",
+   "弱金鑰",
+   "資料外洩"
+  ]
+ },
+ "summary_html": "奧克蘭大學密碼學者 Peter Gutmann 在 12 月 19 日的郵件論壇長文中，批評密碼學界有「主角症候群」。他說，光是澳洲與紐西蘭，過去一週就有 164 起資料外洩，荷蘭一週也有五百起，許多幾乎是全面失守；同一時間，外界卻為量子電腦與 AI 破解加密陷入恐慌，前者他認為投入 25 年仍無人證明可行，後者連提出的人都說不實用。他舉電子郵件驗證機制 DKIM 為例：2012 年發現逾 4,000 個網域使用很弱的金鑰，14 年後仍有近 2,500 個組織用低於 1024 位元的金鑰，卻沒有證據顯示有人攻擊過，因為那裡沒有值得偷的東西。",
+ "dive_html": "他的提醒對資源有限的團隊很受用：先補更新、權限與備份，再談換演算法，順序不該顛倒。不過這篇寫於美國機關點名 P-256 與 Ed25519 之前，如今有了官方期限，換演算法已不只是理論爭論。另外，「沒有證據有人攻擊」也不等於安全，可能只是沒被發現；長期機密與簽章金鑰仍應提早規劃。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非漏洞；評論"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "time": "2026-12-31T05:55:29+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "110 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51125003",
+   "family": "metzdowd.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 110,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1166",
+ "title": "Mac 版 Office 更新元件須升到 4.87，否則 2 月起裝不了新版",
+ "line": "蘋果 2027 年 2 月 1 日停用舊憑證機構，關掉自動更新的電腦要手動處理",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-31T06:48:25+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft",
+   "Apple"
+  ],
+  "keyword": [
+   "Microsoft AutoUpdate",
+   "MC1610553",
+   "Microsoft 365",
+   "憑證"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "微軟在 Microsoft 365 管理中心發布公告 MC1610553，向 Mac 版 Office 目前通道用戶推送 Microsoft AutoUpdate（MAU）4.87，標記為「重大變更」。MAU 是負責更新 Office 的元件，這次主要是更換憑證：蘋果將在 2027 年 2 月 1 日停用簽發舊安裝程式憑證的機構，舊版 MAU 無法辨識新簽章，會拒絕該日期之後發布的安全更新。沒有升級的電腦仍能下載更新檔，但可能安裝失敗，Office 內也會出現提示。多數用戶會在背景自動更新，不必手動操作。",
+ "dive_html": "真正會中招的是用裝置管理工具鎖住自動更新的公司電腦，表面看起來正常，2 月後卻默默收不到安全修補。IT 人員可在一月先盤點 Mac 上的 MAU 版本，統一推送 4.87，並確認部署腳本裡打包的安裝檔也是新憑證簽署的。個人用戶打開 Office 檢查一次更新就夠了。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "IT 之家",
+   "title": "微软发布“重大变更”预警，Mac 版 Office 不升级 MAU 明年 2 月将无法更新",
+   "url": "https://www.ithome.com/1/050/065.htm",
+   "time": "2026-12-31T06:48:25+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

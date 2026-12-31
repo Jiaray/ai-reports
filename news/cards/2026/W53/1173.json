@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1173",
+ "title": "教學：把 Ed25519 的 SSH 金鑰換成 P-384，附檢查指令",
+ "line": "作者建議先用 P-384，不支援就用 RSA-4096，抗量子金鑰工具還沒備齊",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-30T20:03:40+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub",
+   "GitLab",
+   "OpenSSH"
+  ],
+  "person": [
+   "Hugo van Kemenade",
+   "Seth Larson"
+  ],
+  "keyword": [
+   "SSH 金鑰",
+   "P-384",
+   "Ed25519",
+   "RSA-4096",
+   "ML-DSA"
+  ]
+ },
+ "summary_html": "開發者 Hugo van Kemenade 在部落格示範如何升級 SSH 金鑰。他的建議順序是優先用 P-384，工具不支援再退回 RSA-4096，避免使用 P-256 與過去常被推薦的 Ed25519；抗量子演算法還沒準備好，但之後大概要養成輪換金鑰的習慣。第一步是盤點，他引用 Seth Larson 的指令，用 `ssh-add -L` 篩出 nistp256 與 25519 類型，再用 `gpg -k` 檢查 GPG 金鑰，並以 `ssh -Q key` 確認本機是否支援 ML-DSA。他自己的結果是有一把 Ed25519 SSH 金鑰要換、沒有 GPG 金鑰要處理，也還不能建立抗量子金鑰。",
+ "dive_html": "美國機關剛把 Ed25519 列入該汰換名單，這篇正好可以照做。團隊換金鑰最容易漏掉的不是個人電腦，而是 CI、部署機器與 GitHub、GitLab 上的部署金鑰。建議先加新金鑰、確認能登入後再刪舊的，避免把自己鎖在門外；硬體金鑰與老舊伺服器要先測 P-384 是否相容。",
+ "image": {
+  "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/feature.jpg",
+  "source_url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+  "name": "hugovk.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Upgrading SSH keys",
+   "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+   "time": "2026-12-30T20:03:40+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "30 points",
+   "family": "hugovk.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

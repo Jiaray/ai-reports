@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1169",
+ "title": "名古屋大學用 5.7 萬參數小模型網格，排序長題勝過四倍大的對手",
+ "line": "64 個共用權重的 Transformer 小單元互相溝通，20 位數加法答對 93.4%",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-30T18:40:07+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東北亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "JP"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "名古屋大學",
+   "Hugging Face"
+  ],
+  "person": [
+   "楊立昆"
+  ],
+  "keyword": [
+   "Neural Network of Transformers",
+   "長度泛化",
+   "Retrieval Layers",
+   "推測解碼"
+  ]
+ },
+ "summary_html": "據 AINews 整理，名古屋大學提出「Transformer 組成的神經網路」（NNT），把共用權重的 Transformer 小單元排成 8×8 網格，用學來的線性映射互相溝通，總共只有 5.7 萬參數。在比訓練時更長的題目上，它排序 50 個項目答對 93.3%，23.2 萬參數的迴圈式 Transformer 是 79.7%；20 位數二進位加法是 93.4% 比 72.5%。同一則還提到 Retrieval Layers：在語言模型裡插入稀疏注意力層，讓模型自己檢索，準確率與預填速度都勝過外掛式 RAG。Hugging Face 也有新工具，可把 vLLM 的推測解碼草稿模型轉成量化 GGUF。",
+ "dive_html": "NNT 的看點是「遇到更長的題目還能不能做對」，這正是一般 Transformer 的弱項。不過排序與加法都是規則明確的小題目，能不能擴大到真正的語言任務還看不出來。對工程團隊較近期有用的反而是 GGUF 轉換工具，本機推論的人可以直接用上原本只給伺服器的加速模型。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Post-Training Systems, RL Research, and Formal Math: Architecture and inference research:",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/#item-14",
+   "time": "2026-12-30T18:40:07+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

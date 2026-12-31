@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1200",
+ "title": "SlopBench：AI 改寫 16 輪自己愈看愈好，真人只有 8% 認同",
+ "line": "Claude 評審 98% 至 100% 選改過的版本，GPT 評審也有 69% 至 86%",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-31T06:34:47+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Anthropic",
+   "OpenAI"
+  ],
+  "person": [
+   "Su Hyeong Lee",
+   "Jordan Fisher",
+   "Ben Levinstein"
+  ],
+  "keyword": [
+   "SlopBench",
+   "LLM 評審",
+   "遞迴改寫",
+   "Opus 4.8"
+  ]
+ },
+ "summary_html": "一篇 12 月 24 日上傳 arXiv 的論文提出測試 SlopBench，檢驗「讓模型自己改、自己評」會不會走偏。研究者 Su Hyeong Lee 等三人取 50 篇 Opus 4.8 寫的開放式短文，連續改寫 16 輪，再由五款 Claude 與三款 GPT 模型當評審。Claude 評審在 98% 至 100% 的比較中選擇改過 16 輪的版本，GPT 評審是 69% 至 86%；不知道版本的真人只有 8.0% 選它，絕大多數認為改過的文章更差、更沒用。作者指出，這類題目沒有標準答案可以驗證，改寫的模型與評分的模型可能有相同盲點。程式碼與資料集已公開。",
+ "dive_html": "用模型評模型已經是很多產品的品管方法，這個結果等於說：分數上升時，成品可能正在變糟。最直接的對策是定期抽樣給真人盲評，並限制自動改寫的輪數，而不是改到評審滿意為止。論文只測短文，而且起點都由 Opus 4.8 寫成，程式碼這類能跑測試的任務不一定有同樣問題。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "time": "2026-12-31T06:34:47+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "84 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51125566",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 84,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

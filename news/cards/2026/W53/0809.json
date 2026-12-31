@@ -5,8 +5,8 @@
  "line": "基金會稱專案原始碼與發行版本沒有受影響",
  "born_at": "2026-12-30T14:50:11+08:00",
  "first_reported_at": "2026-12-30T10:38:42+08:00",
- "updated_at": "2026-12-30T14:50:11+08:00",
- "version": 1,
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -88,7 +88,16 @@
    "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-31T16:35:03+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Apache Syncope 安全團隊已在 12 月 21 日釋出更新，修補這次被用來入侵的 CVE-2026-149407；問題出在 ConnId CMD 連接器套件。基金會說，仍未找到任何專案原始碼或發行版本曝光的證據，也沒有交代入侵者是何時進入系統。",
+   "update": "Apache Syncope 已修補遭用來入侵基金會的漏洞 CVE-2026-149407",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 2,
   "regions": 2,

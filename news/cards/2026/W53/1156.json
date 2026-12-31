@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1156",
+ "title": "德國 Hanseatic Bank 網銀停擺九天，承認遭網攻、部分客戶個資外洩",
+ "line": "銀行起初稱是系統維護，攻擊經由一家服務供應商，信用卡扣款照常進行",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-30T21:41:00+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "DE"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "Hanseatic Bank"
+  ],
+  "keyword": [
+   "GenialCard",
+   "供應商入侵",
+   "網路銀行"
+  ]
+ },
+ "summary_html": "德國 Hanseatic Bank 的網路銀行與 App 從 12 月 20 日深夜起無法使用，銀行原本只說是「異常」或「維護」，最近寄給客戶的電子郵件才承認遭網路攻擊。攻擊者經由一家服務供應商入侵，「有限數量的客戶」個資被竊；銀行沒有公布人數、資料種類與供應商名稱，表示目前沒有客戶蒙受金錢損失，並已個別通知受影響者、鎖住他們的網銀。信用卡仍可刷卡與提款，月底也照常扣款，但帳單要等網銀恢復才看得到，客戶難以在扣款前核對。恢復時間未定。",
+ "dive_html": "又一次由供應商引起，而且最傷信任的不是停機，是先說「維護」九天後才改口。任何線上服務遇到類似狀況，先承認「正在調查資安事件」，通常比事後更正付出的代價小。另一個提醒是，自動扣款與帳單查詢若綁在同一套系統，停機時應同步延後扣款，別讓客戶在看不到明細時付錢。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/5/1-de3e423113fa4930/article-1280x720.cc147244.jpg",
+  "source_url": "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/",
+  "name": "ComputerBase"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Hanseatic Bank 網銀與 App（GenialCard 發卡銀行）；個資外洩人數未公布"
+  },
+  {
+   "name": "處置",
+   "html": "受影響客戶已由銀行個別通知並鎖定網銀；其他客戶銀行稱目前不需處理"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Hanseatic Bank: Online-Banking abge­schal­tet, Abbuchungen laufen weiter",
+   "url": "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/",
+   "time": "2026-12-30T21:41:00+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1197",
+ "title": "圖解「大型語言模型怎麼運作」，互動教學文獲 HN 686 分",
+ "line": "從「法國的首都是」這句話開始，用可操作的機率表一步步講到現代模型",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-31T00:38:29+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "教育"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "person": [
+   "Jonathan L. Huang"
+  ],
+  "keyword": [
+   "LLM",
+   "二元語法模型",
+   "token",
+   "教學"
+  ]
+ },
+ "summary_html": "Jonathan L. Huang 12 月 29 日發表互動教學，解釋大型語言模型如何預測下一個字，在 Hacker News 獲 686 分。文章以輸入「The capital of France is」、模型回答「Paris」為例，先介紹最簡單的二元語法模型：把「這個字後面接哪個字」的機率做成一張表，再按機率抽出下一個字。示範用的表只有 12 個 token，讀者可以直接按鈕執行，看到「is」後面有 50% 機率接 Paris、30% 接 Berlin。文章接著說明，詞彙表除了單字還要包含標點與結束符號，表中的機率則可從網路等大量文字統計而來。",
+ "dive_html": "好處在於從最笨的方法講起：讀者先看到只記得前一個字的模型為何會答錯，才會明白為什麼需要注意力機制。適合拿來給非工程同事或新人當第一篇入門。它談的是預測原理，想了解推理模型、工具使用或訓練成本的人，還需要別的材料。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "time": "2026-12-31T00:38:29+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "686 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51120884",
+   "family": "jonathanlhuang.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 686,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

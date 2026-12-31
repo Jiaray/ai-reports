@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1167",
+ "title": "LibreYOLO26 開源：五種視覺任務、五種尺寸，COCO 達 57.7 mAP",
+ "line": "採 Apache 2.0 授權，跨領域測試分數高於 Ultralytics YOLO26n",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-30T18:40:07+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ultralytics",
+   "Telegram",
+   "AssemblyAI"
+  ],
+  "keyword": [
+   "LibreYOLO26",
+   "TinyASR",
+   "物件偵測",
+   "語音辨識"
+  ]
+ },
+ "summary_html": "據 AINews 整理，開源視覺模型 LibreYOLO26 以 Apache 2.0 授權釋出程式碼與權重，涵蓋偵測、分割、姿態、旋轉框與分類五種任務，有 n 到 xl 五種尺寸；在 COCO 達 57.7 mAP，T4 上約 14 毫秒，在 RF100-VL 以 57.7 比 52.0 勝過 Ultralytics YOLO26n。同一則也提到兩項語音更新：Telegram 的免費裝置端語音辨識模型 TinyASR 支援 75 種語言，登上 Hugging Face 總榜第一；AssemblyAI 的聽寫 API 加入即時預覽，在 VoiceArena 聽寫測試零修改率 87.98%，排名第一。",
+ "dive_html": "對想把物件偵測放進商業產品的團隊，授權可能比分數更重要：Apache 2.0 不要求公開自家程式碼，法務上較單純。要小心的是比較基準，對手列的是最小的 n 尺寸，原文沒有交代 LibreYOLO26 是用哪個尺寸比，導入前應在相同尺寸與硬體上重測。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Open-Weight Models, Multimodal Launches, and Benchmarks: On-device speech and open vision:",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/#item-8",
+   "time": "2026-12-30T18:40:07+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1168",
+ "title": "Baseten 公開 Nibbling 訓練細節：輸出 token 少四成，準確率相近",
+ "line": "公開軟體工程題經三個辯論代理加裁判稽核，只留下 11%",
+ "born_at": "2026-12-31T16:35:03+08:00",
+ "first_reported_at": "2026-12-30T18:40:07+08:00",
+ "updated_at": "2026-12-31T16:35:03+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Baseten"
+  ],
+  "keyword": [
+   "Nibbling",
+   "Inkling 2 Small",
+   "GRPO",
+   "後訓練"
+  ]
+ },
+ "summary_html": "據 AINews 整理，Baseten 公開把 Inkling 2 Small 後訓練成 Nibbling 的完整做法，輸出 token 由 4.1 萬降到 2.8 萬，保留測試的準確率相近。資料方面，團隊用三個辯論代理加一個裁判代理稽核，公開的軟體工程任務只留下 11%。訓練方面，先用 GRPO 練出軟體工程、知識、科學與視覺三類專家，再以不到 50 步合併，沒有另外加長度懲罰。系統方面，較長的任務另走低並行的「延遲通道」，處理非同步訓練中 39% 因過期而浪費的 token；394GB 的權重每次同步只傳約 5GB 差異。",
+ "dive_html": "最值得借鏡的是資料那一步：近九成公開題目被判定不適合，說明很多團隊可能拿有瑕疵的題目在訓練與評測。少用四成 token 直接等於推論成本下降，對代理類工作尤其有感。這些數字由 Baseten 自己公布，還缺第三方重現，題目被淘汰的標準也需要對照原報告。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Post-Training Systems, RL Research, and Formal Math: Baseten \"Nibbling\" post-training and RL infrastructure report",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/#item-12",
+   "time": "2026-12-30T18:40:07+08:00",
+   "added_at": "2026-12-31T16:35:03+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
