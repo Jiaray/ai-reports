@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1262",
+ "title": "R-DiT：同一層反覆運算，三個區塊就讓圖像生成追上大模型品質",
+ "line": "ImageNet 測試 FID 達 1.65，以多算幾次換取更少參數",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "R-DiT",
+   "擴散模型",
+   "Transformer",
+   "ImageNet"
+  ]
+ },
+ "summary_html": "擴散模型過去靠兩條路變強：增加去噪步數，或把模型加大。前者效果遞減，後者吃參數與記憶體。R-DiT 提出第三條路「遞迴深度」：讓共用的 Transformer 區塊反覆修正同一份內部表示，計算變深，參數卻不必跟著變多。<br>為了讓重複使用的區塊有效，模型同時依擴散時間與遞迴次數調整；另外在固定算力下，把較多遞迴分配給更需要的去噪階段。在 ImageNet 256×256 上，只用一個區塊的 FID 為 2.25，三個區塊為 1.65（愈低愈好）。文字生圖部分，單一多模態區塊加深遞迴後，GenEval 由 13.46 升到 81.12。論文稱在圖像、語言與分子擴散上都改善了品質、算力與參數之間的取捨。",
+ "dive_html": "把參數與計算量拆開，對記憶體吃緊的裝置最有吸引力：手機或瀏覽器裝不下大模型，卻可以多等一會兒。讓不同去噪階段用不同遞迴次數，也是值得借鏡的省算力做法。要小心的是參數少不等於快，重複運算仍要花時間與電，論文摘要沒有給出實際生成速度。GenEval 的大幅進步起點是單一區塊的極弱基線，不能直接當成勝過主流文生圖模型。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48479/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48479",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+19",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

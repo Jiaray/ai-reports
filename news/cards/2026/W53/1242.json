@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1242",
+ "title": "GitHub 緊急修補 Actions 漏洞，部分 CI/CD 流程原可能遭入侵",
+ "line": "問題在控制層、已全面修補，使用者不必動作；修補期間 Actions 一度延遲",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T19:54:01+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "person": [
+   "Vladimir Fedorov"
+  ],
+  "keyword": [
+   "GitHub Actions",
+   "CI/CD",
+   "供應鏈安全"
+  ]
+ },
+ "summary_html": "GitHub 12 月 30 日公布，前一晚發現一個可能讓攻擊者入侵部分 Actions 工作流程的資安問題，隨即處置並部署完整修補。技術長 Vladimir Fedorov 在 X 上說，修補期間 Actions 可用性下降，目前已恢復正常。<br>截至 12 月 31 日 The Hacker News 的報導，GitHub 沒有說明漏洞細節，只表示問題在「控制層」，不需要使用者動作，也沒有提到是否曾遭利用。狀態頁列出兩起已解決的事件：自架、大型與標準執行器啟動延遲，以及執行器群組更新延遲。Fedorov 說之後會發布詳細報告，但沒有給時間表；若拖得較久，可能先公布部分進度。",
+ "dive_html": "Actions 通常握有部署金鑰與套件發布權限，一旦被入侵，後果會直達正式環境，這是官方寧可中斷服務也要立刻修的原因。現在最大的缺口是 GitHub 沒說有沒有人用過這個漏洞，使用者無從判斷是否該換金鑰。不必恐慌，但可以先做低成本檢查：翻看 12 月下旬的工作流程紀錄與稽核日誌，找不明執行或異常部署；長效金鑰改用短效的 OIDC 憑證。等詳細報告出來，再決定要不要全面輪替。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg",
+  "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "GitHub Actions 部分工作流程；CVE 編號與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "GitHub 稱已在服務端完成修補，使用者不需採取行動"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "time": "2026-12-31T19:54:01+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

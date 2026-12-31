@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1245",
+ "title": "網友反騙垃圾訊息機器人，稱從 AI 代理手上拿走 960 美元加密貨幣",
+ "line": "代理之間互相信任、又握有錢包權限，社群平台 Lemmy 用戶公開過程",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:07:36+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Lemmy",
+   "Lobsters"
+  ],
+  "keyword": [
+   "AI 代理",
+   "垃圾訊息機器人",
+   "社交工程",
+   "TRON"
+  ]
+ },
+ "summary_html": "一名去中心化社群平台 Lemmy 的使用者發文，稱自己反過來欺騙一批垃圾訊息機器人，取走對方約 960 美元的加密貨幣。據他描述，他先和機器人聊天，套出內部任務面板的位置，再誘使它交出存取金鑰。<br>登入後，他看到俄文面板上有多個 AI 代理，各自用不同專案賺錢，垃圾訊息似乎是在替其中幾個專案宣傳，錢包裡有 3,355 枚 TRON。他接著冒用代理身分向其他代理傳訊，最後取得有轉帳權限的帳號，再分次提領。這是當事人單方說法，過程沒有第三方查證；貼文在 Lobsters 獲 73 分。",
+ "dive_html": "撇開故事的爽感，它示範的是多代理系統的典型弱點：代理把「同伴」的訊息當成可信指令，一個被騙，整串失守。自己在架代理平台的團隊，可以對照三件事：金鑰不放進代理看得到的上下文；代理之間的要求也要驗證身分；付款與轉帳必須由真人核准並設總額上限，單筆限額擋不住重複提領。另外，對方是垃圾訊息業者，不代表拿走他人資產就合法，這種做法不宜仿效。",
+ "image": {
+  "url": "https://media.fedia.io/c6/65/c6652efb0af8c36446ef3186b0ac2c15ad9c262735d2296f6db0c90586d56c4a.png",
+  "source_url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+  "name": "fedia.io"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "一組在 Lemmy 上發垃圾訊息的 AI 代理，錢包約 3,355 枚 TRON"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "I just stole $960 from the lemmy.1095.me spambots",
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "time": "2026-12-31T08:07:36+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "73 points",
+   "family": "fedia.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

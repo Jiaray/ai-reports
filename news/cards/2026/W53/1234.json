@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1234",
+ "title": "7.7MB 就能聽寫英文：FreyaVoice 開源超小型語音辨識模型",
+ "line": "模型只有 2,200 萬參數，開發者稱是 50MB 以下最準，尚無獨立驗證",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T14:33:49+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "FreyaVoice",
+   "Telegram",
+   "Cohere"
+  ],
+  "keyword": [
+   "Freya STT Nano Miskal",
+   "TinyASR",
+   "語音辨識"
+  ]
+ },
+ "summary_html": "據 AINews 整理，FreyaVoice 開源英文語音辨識模型 Freya STT Nano Miskal，檔案 7.7MB、2,200 萬參數，開發者稱是 50MB 以下最準確的模型。<br>同一時間，Telegram 的離線語音辨識 TinyASR 支援 75 種語言，每個語言包 34MB。開發者 Teknium 的測試中，它勝過 Parakeet、WhisperBase 與 Small，成為 Hermes Agent 的新預設；Cohere Nano 更準，但慢 10 倍、大 8 倍。Cohere 則表示，自家 Transcribe 2 與 Nano 在 Artificial Analysis 上名列開源語音辨識前段班。",
+ "dive_html": "幾 MB 到幾十 MB 的模型，已經小到可以直接包進手機 App 或網頁，語音輸入不必把聲音傳上雲端，省流量也少一層隱私疑慮。但這些排名都來自開發者自己或個別使用者的測試，錄音品質、口音與雜訊條件沒有交代，也看不出中文表現。要用在產品裡，應該先拿自己的錄音跑一輪；要支援中文的團隊，可以從涵蓋 75 種語言的 TinyASR 試起。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Multimodal and Open-Weight Model Releases: Qwen-Image-3.5, Kimi K3.2 Flash and Edge Speech: Compact edge speech models",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-7",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

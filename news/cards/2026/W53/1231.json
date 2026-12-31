@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1231",
+ "title": "vLLM-Router 改以整段代理對話排程，首字平均快 5.58 秒",
+ "line": "16 張 H20 重播測試中排隊時間縮短，但整體延遲只少 1.71%、吞吐量幾乎沒變",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "vLLM"
+  ],
+  "keyword": [
+   "vLLM-Router",
+   "前綴快取",
+   "AI 代理",
+   "推論"
+  ]
+ },
+ "summary_html": "vLLM 團隊說明 vLLM-Router 的新排程方式：把編碼代理一整段多輪對話當成一個程式來安排，而不只逐一處理請求。<br>團隊用 16 張 Nvidia H20-3e、128 個同時進行的工作階段重播 AgentX Full。新舊版的前綴快取命中率都約 95%，但 0.1.15 版的請求平均仍要在引擎排隊 19.58 秒，實驗版估計降到 14.14 秒，使用者收到第一個 token 的時間由 21.23 秒縮到 15.65 秒。平均端到端延遲只從 70.68 秒降到 69.47 秒，吞吐量增加 0.14%。團隊解釋，同一對話的後續請求會回到原本那台機器重用快取，多段對話的工具同時跑完時，就會擠在同一台排隊，其他機器卻有空。",
+ "dive_html": "這組數字最有用的提醒是：快取命中率高，不代表使用者不用等。自架推論叢集跑編碼代理的團隊，除了命中率還該監看各副本的排隊時間。改善也要看清楚範圍，縮短的主要是首字等待，整段完成時間幾乎沒差，互動式工具會感覺變快，批次工作則不必急著換。測試由開發團隊自己做，又是實驗版在單一負載下的結果，導入前最好用自己的流量重播一次。",
+ "image": {
+  "url": "https://vllm.ai/blog-assets/figures/2026-12-28-vllm-router-agent-aware-scheduling/router-architecture.png",
+  "source_url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+  "name": "vllm.ai"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Agent-Aware Scheduling in vLLM-Router",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "vllm.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

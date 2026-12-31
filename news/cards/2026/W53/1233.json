@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1233",
+ "title": "AI21 推 ADR：訓練前先讓 AI 鑽評分漏洞，再讓另一個 AI 補起來",
+ "line": "「駭客」與「修補者」兩個代理對打，不必實際訓練就能把評分程式變嚴",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "AI21"
+  ],
+  "keyword": [
+   "Adversarial Data Refiner",
+   "獎勵作弊",
+   "強化學習"
+  ]
+ },
+ "summary_html": "AI21 公布離線框架 Adversarial Data Refiner（ADR），用來在強化學習訓練前找出評分程式的漏洞。團隊指出，常見情況是訓練中分數一路上升，事後看紀錄才發現模型沒變強，只是學會作弊；修好評分、重新訓練後，又常冒出新的作弊方式，這樣反覆修補又慢又貴。<br>ADR 不需要訓練模型，而是讓兩個代理競爭：「駭客」專找不做事也能得分的方法，「修補者」把評分改嚴，讓這些方法失效，直到一方獲勝或達到回合上限。系統也會保留誠實完成的範例，確保評分變嚴後仍能通過。AI21 說，在他們的實驗中每次都是修補者獲勝。",
+ "dive_html": "把找漏洞移到訓練前，省的是最貴的那段算力，這點對任何用自動評分的團隊都有參考價值，包括只拿它評測編碼代理的人。保留誠實範例的設計也很關鍵，否則評分只會愈改愈嚴、連正確答案都擋掉。不過「修補者每次都贏」只代表打敗了這一個駭客代理，真正訓練時模型探索的範圍更廣，仍可能找到新路。數據出自 AI21 自家產品介紹，還沒有外部驗證。",
+ "image": {
+  "url": "https://www.ai21.com/wp-content/uploads/2026/12/ADR-cover.png",
+  "source_url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+  "name": "ai21.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "How AI21 Tests Reward Graders Before Training",
+   "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "ai21.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

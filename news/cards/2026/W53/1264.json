@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1264",
+ "title": "WeaveWAM：只用公開人類與機器人影片，練出 310 億參數操作模型",
+ "line": "處理逾 6 萬小時第一人稱影片，雙臂實機測試成功率 90% 與 80%",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "機械與工業製造"
+  ],
+  "keyword": [
+   "WeaveWAM",
+   "世界動作模型",
+   "RoboTwin 2.0",
+   "機器人"
+  ]
+ },
+ "summary_html": "要訓練通用的機器人模型，光靠遠端操作收資料已經不夠。WeaveWAM 是約 310 億參數的世界動作模型，預訓練與中期訓練只用公開取得的資料，把人類第一人稱影片與機器人紀錄合在一起。<br>資料流程處理逾 6 萬小時影片：濾掉鏡頭跳接、重建 3D 手部與鏡頭位置、用視覺語言模型檢查字幕，再把人手動作對應到夾爪。模型會先自己生成一個視覺目標，之後邊動邊更新，執行時不必每次都生成未來影片。它在 RoboTwin 2.0 達 96.37%，為比較對象中最高；RoboDojo 探索性評測為 28.53%；實機雙臂任務在單張 RTX 5090 上成功率為 90.0% 與 80.0%，每秒輸出 37.8 至 50 個動作。",
+ "dive_html": "最有意義的是資料來源：如果公開影片就夠用，沒有大型遠端操作團隊的實驗室也有機會跟上。能在一張消費級顯示卡上即時運作，也降低了部署門檻。不過 RoboDojo 只有 28.53%，和 RoboTwin 的高分落差很大，顯示換一套任務就會吃力；實機測試做了哪些任務、幾次，論文摘要沒有交代，還不能推論到一般家務或產線。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48085/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48085",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+   "url": "https://huggingface.co/papers/2612.48085",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+10",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

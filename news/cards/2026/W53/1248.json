@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1248",
+ "title": "bytedance/deer-flow：字節跳動開源、能跑數小時任務的 AI 代理框架",
+ "line": "2.0 版從頭重寫，用子代理、記憶與沙盒分工，處理研究、寫程式與內容製作",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "字節跳動"
+  ],
+  "keyword": [
+   "DeerFlow",
+   "AI 代理",
+   "沙盒",
+   "子代理"
+  ]
+ },
+ "summary_html": "DeerFlow 是字節跳動開源的「超級代理框架」，把子代理、記憶、沙盒、工具與可擴充技能組在一起，處理從幾分鐘到數小時的研究、寫程式與創作任務。目前的 2.0 版是完全重寫，和 1.x 沒有共用程式碼；原本的深度研究框架仍在 1.x 分支維護。專案 2026 年 2 月 28 日曾登上 GitHub Trending 第一。<br>安裝可用互動精靈，約兩分鐘產生設定檔，官方建議以 Docker 執行，也可在本機開發模式跑，需要 Node.js 22 以上、pnpm、uv 與 nginx。README 還提供一句話提示，讓 Claude Code、Codex、Cursor 等編碼代理代為安裝，並整合 BytePlus 的搜尋與爬取工具 InfoQuest。",
+ "dive_html": "它的賣點是把長任務常見的麻煩一次包好：沙盒隔離執行、子代理分工、記憶保留上下文，適合想自架代理平台、又不想從零拼裝的團隊。讓編碼代理讀安裝說明代勞，也是值得借鏡的上手設計。代價是元件多，需要 Docker、前後端與快取，只想做單一自動化會嫌太重；README 也明顯導向字節自家的 BytePlus 服務。讓它跑數小時的任務前，要先設好模型花費上限與沙盒的網路權限。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/728f886c7284b5cd2c83379f1ad115da1d1861492701dab1642be396ecda05c0/bytedance/deer-flow",
+  "source_url": "https://github.com/bytedance/deer-flow",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "bytedance/deer-flow - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+   "url": "https://github.com/bytedance/deer-flow",
+   "time": null,
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+329 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1263",
+ "title": "SketchInbetween：AI 補手繪動畫中間格，線條誤差比次佳方法少 61%",
+ "line": "先預測線條怎麼移動再生成畫面，還能給出多種合理動作",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "SketchInbetween",
+   "動畫中間格",
+   "線稿"
+  ]
+ },
+ "summary_html": "用關鍵格自動生成中間畫面，可以減輕手繪動畫的人力，但線稿要保持乾淨才能用在後續上色等工序。線條稀疏，前後兩張不容易對準，就算對準端點，中間怎麼動仍不確定。<br>SketchInbetween 用影片生成的目標，同時訓練一個稀疏點的軌跡預測器，把「點對點」和「怎麼移動」分開處理，並能產生多種合理動作，藉此保住細線與輪廓連續。團隊另提出動作稀疏注意力，利用同一組軌跡，把有限的運算集中在動作相關的區塊。在自建的合成測試上，線條誤差（Chamfer Distance）比次佳方法低 61%，鏡頭一致性最高；在 ML240 測試上，注意力計算量減半而品質未降。",
+ "dive_html": "補中間格是動畫業最耗人力的環節之一，能輸出乾淨線稿、又給多種動作讓人挑，比直接生成成片更貼近實際流程，2D 遊戲的角色動畫也用得上。主要的疑慮是 61% 來自團隊自建的合成資料，真實手稿有粗細筆觸、遮擋與誇張變形，難度更高。論文摘要也沒提到動畫師的使用評估，能否少改幾張才是採用關鍵。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47616/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47616",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+   "url": "https://huggingface.co/papers/2612.47616",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+19",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

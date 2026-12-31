@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1267",
+ "title": "CineLong：做長篇有聲影片，讓 AI 記得角色長相與聲音",
+ "line": "附 70.9 萬支影片的資料集，總長約 2 萬小時，單支最長 148 秒",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "CineLong",
+   "影音生成",
+   "長影片",
+   "角色一致性"
+  ]
+ },
+ "summary_html": "生成多鏡頭的長篇影音，要讓角色與場景前後一致，動作和聲音也要接得上。研究團隊先建立 CineLong-709K 資料集，收錄 708,794 支、合計約 2 萬小時的影片，單支最長 148 秒，並標註角色身分、局部事件、對白與跨段落的關聯。<br>在此之上的 CineLong 框架有兩種記憶：長期記憶找回角色、聲音與場景，短期記憶延續進行中的動作與對話。生成時，記憶代理依目標提示挑出相關的歷史段落與最有用的關鍵畫面，並保留對應聲音；訓練時則刻意混入模型自己的影音錯誤，提高耐受度。在團隊的 CineLong-Bench 上，它在角色與背景記憶、跨段聲音連續與忠於劇本方面勝過現有方法，畫質則維持競爭力。",
+ "dive_html": "把聲音也當成要記住的身分，是這篇比單純畫面一致更進一步的地方，短劇與預告片最怕角色換鏡就變聲。挑選記憶而不是全部塞進去，也是控制成本的合理做法。評測由團隊自建，畫質只說「有競爭力」而沒說領先，顯示一致性可能是用部分畫質換來的。資料集影片最長不到兩分半，離真正的長片還遠，影片授權來源也值得查清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48799/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48799",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+   "url": "https://huggingface.co/papers/2612.48799",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+7",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

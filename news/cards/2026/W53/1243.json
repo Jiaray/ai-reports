@@ -1,0 +1,92 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1243",
+ "title": "Android 12 以上將預設用抗量子加密連線，1 月底前分批推出",
+ "line": "Google 同時將停止信任 P-256 公開根憑證，時程緊跟 Chrome 3 月 15 日之後",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T16:34:19+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "X25519MLKEM768",
+   "ML-KEM",
+   "P-256",
+   "TLS 1.3",
+   "後量子加密"
+  ]
+ },
+ "summary_html": "Google 宣布升級 Android 的網路元件，在 2027 年 1 月底前，對支援的 Android 12 以上裝置推出混合式抗量子金鑰交換 X25519MLKEM768，作為 TLS 1.3 的優先選項。它把傳統的 X25519 和 NIST 標準 ML-KEM-768 併用；伺服器不支援時，依序退回 P-384、X25519、P-256。<br>Google 也會逐步停止信任採用 ECDSA P-256 的公開根憑證與中繼憑證，時間在 Chrome 於 2027 年 3 月 15 日轉換之後不久。公司另計畫 2027 年初支援私有的 ML-DSA 信任錨點，同年稍晚推出以 Merkle Tree 憑證為基礎的抗量子信任庫。背景是外界擔心美國 AI 實驗室的數學發現威脅部分傳統公鑰加密，美英政府已建議加速遷移。",
+ "dive_html": "金鑰交換升級對多數 App 是自動的，舊伺服器會退回傳統演算法，不至於連不上。真正會讓服務中斷的是憑證那一半：後端若掛在 P-256 的公開憑證鏈上，3 月中之後 Chrome 與 Android 使用者可能先後出現不信任警告。建議先列出所有對外網域與 API 的憑證鏈，問憑證商何時能換發，同時檢查 App 有沒有把 P-256 憑證寫死（憑證綁定）。中間的防火牆與負載平衡器也要測，因為抗量子交握封包較大，舊設備可能處理不了。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg",
+  "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "支援的 Android 12 以上裝置，以及使用 ECDSA P-256 公開憑證的伺服器"
+  },
+  {
+   "name": "處置",
+   "html": "伺服器端宜支援 X25519MLKEM768，並盤點 P-256 根憑證與中繼憑證；其他措施原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "time": "2026-12-31T16:34:19+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

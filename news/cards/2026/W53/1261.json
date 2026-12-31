@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1261",
+ "title": "Youtu-VL-GUI：小模型只靠螢幕與鍵鼠，三大系統都能操作",
+ "line": "在 macOS 測試領先受測開源模型，MacArena 得 89.6%，Windows 為 67.5%",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Youtu-VL-GUI",
+   "電腦操作代理",
+   "GUI",
+   "強化學習"
+  ]
+ },
+ "summary_html": "Youtu-VL-GUI 是開放的電腦操作代理，用精簡模型操作 macOS、Windows 與 Ubuntu，只看螢幕截圖、只用滑鼠鍵盤，不靠命令列或應用程式介面。團隊認為這條路不需要額外整合，而且使用者能在同一個畫面看著它、隨時打斷與修正。<br>訓練上，團隊設計可由程式驗證結果的任務，先用驗證過的示範由短到長做監督式微調，再在真實桌面上做強化學習，並用前綴樹判斷每一步的功勞。結果在 MacAgentBench 得 75.0%、MacArena 得 89.6%，領先受測的開源模型；Ubuntu 的長流程測試 OSWorld2.1 為 56.1%，是比較中最高的純 GUI 成績；Windows Agent Arena 為 67.5%，與大它一個數量級的開源模型相當。",
+ "dive_html": "只用畫面操作的價值在舊系統與沒有 API 的軟體，企業內部很多流程正是如此，也比給代理命令列權限容易控管。小模型能追上大它十倍的對手，表示可驗證的任務設計比參數量更值錢。但長流程仍有四成多失敗，離放手自動化還遠，適合有人在旁邊看的情境。論文摘要說的領先限於「納入比較的開源模型」與純 GUI 條件，不代表勝過封閉模型。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48633",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+36",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

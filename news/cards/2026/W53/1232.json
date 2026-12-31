@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1232",
+ "title": "機器人缺哪種訓練資料？改燈光、加雜物，找出最會出錯的畫面再補",
+ "line": "Rerun 工程師重現澳洲 CSIRO 論文，原研究只補 20 個例子就明顯變穩",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "機械與工業製造"
+  ],
+  "org": [
+   "Rerun",
+   "CSIRO"
+  ],
+  "person": [
+   "Timothy Saucer"
+  ],
+  "keyword": [
+   "模仿學習",
+   "反事實資料",
+   "LeRobot",
+   "MuJoCo"
+  ]
+ },
+ "summary_html": "靠模仿學習訓練的機器人很脆弱，光線換邊、桌墊換色或桌上多一個杯子，都可能讓它失常。常見解法是多收集示範，但遠端操作又慢又貴，新資料也多半重複。<br>Rerun 的 Timothy Saucer 重現澳洲 CSIRO 團隊的論文作法：拿已訓練好的模型，看同一刻的原始畫面，以及只改了燈光或多放物品的版本；如果模型預測的動作差很多（論文稱為「動作漂移」），就表示那裡是弱點。挑出一小批漂移最大、彼此不同的畫面微調，模型就會變穩，原論文只用 20 個例子就有明顯改善。Saucer 先在 MuJoCo 模擬的方塊傳遞任務上重現，再用到公開的 LeRobot 真實示範資料集。",
+ "dive_html": "這套方法把「多收資料」換成「先找弱點再補」，對資料預算有限的小團隊特別實用，思路也能搬到其他視覺模型的測試。限制在於它只測得出你想得到的變化，沒列進去的干擾一樣會漏掉；而且動作偏移大不必然代表任務失敗。Rerun 是賣資料檢視工具的公司，文章同時在展示自家產品，成效宜以原論文的實驗為準。",
+ "image": {
+  "url": "https://rerun.com/blog/counterfactual-learning/og.jpg",
+  "source_url": "https://rerun.com/blog/counterfactual-learning",
+  "name": "rerun.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "How to Find the Training Examples a Robot Needs",
+   "url": "https://rerun.com/blog/counterfactual-learning",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "rerun.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

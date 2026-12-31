@@ -1,0 +1,109 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1239",
+ "title": "研究者：Claude 桌面版把聊天標題以明文傳給第三方防詐公司 Sift",
+ "line": "追蹤程式掛在 Anthropic 網域下，標題連同帳號代碼與約 75 項裝置特徵一起送出",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T12:22:46+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Sift"
+  ],
+  "person": [
+   "David Bellamy"
+  ],
+  "keyword": [
+   "Claude Desktop",
+   "CNAME 偽裝",
+   "裝置指紋",
+   "隱私"
+  ]
+ },
+ "summary_html": "研究者 David Bellamy 在 GitHub 公開從 macOS 版 Claude Desktop 快取取出的檔案，稱其中載入了第三方防詐追蹤程式 Sift Science。程式透過 Anthropic 的子網域 s-cdn.anthropic.com 轉接到外部主機（CNAME 偽裝），看起來像 Anthropic 自家流量。<br>他列出的一筆 9 月 11 日紀錄顯示，傳出的資料包含明文的私人對話標題（內容是一則健康問題）、Claude 帳號代碼、對話網址，以及約 75 項硬體與瀏覽器特徵；對話內文不在這筆資料裡。Bellamy 也註明，Anthropic 公開的次處理商名單上有列出 Sift，用途是「偵測詐欺與濫用」。他附上檔案雜湊值與驗證步驟。貼文在 Hacker News 獲 496 分。",
+ "dive_html": "爭點不在用了防詐服務，Anthropic 已經揭露這一點，而在標題也一起送出，以及用自家子網域轉接，讓使用者與阻擋工具不容易察覺。Claude 的對話標題由系統自動依內容產生，常會透露健康、法律或公司專案，敏感度不低。目前證據來自一名研究者的裝置，素材裡沒有 Anthropic 的回應，也看不出其他平台與企業帳號是否相同。處理機密資料的團隊，可以先查網路紀錄有沒有連到 s-cdn.anthropic.com，並避免在開頭訊息寫出敏感字眼。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/f59925398e205a367af5bcb7fc9de32d872cd04a7a5c0d08063b819fe94a0fd8/DavidBellamy/claude-sift-beacon-evidence",
+  "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "time": "2026-12-31T16:50:46+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "496 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51130170",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+   "url": "https://www.techmeme.com/261231/p7#a261231p7",
+   "time": "2026-12-31T18:45:01+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude sending plain-text chat titles to Sift Science",
+   "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+   "time": "2026-12-31T12:22:46+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "30 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51128617",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 496,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

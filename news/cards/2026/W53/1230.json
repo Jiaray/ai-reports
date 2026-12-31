@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1230",
+ "title": "寫程式預算 10 美元怎麼花？試算稱便宜模型跑三次，勝過最貴的跑一次",
+ "line": "部落客用 Terminal-Bench 資料計算，10 美元預算下 Kimi K3.1 Pro 跑三次可能優於 GPT-6.3 Astra",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "person": [
+   "Lukas Schwab"
+  ],
+  "keyword": [
+   "pass@k",
+   "Terminal-Bench 4.1",
+   "Kimi K3.1 Pro",
+   "GPT-6.3 Astra"
+  ]
+ },
+ "summary_html": "工程師 Lukas Schwab 用 Terminal-Bench 4.1 排行榜的資料試算：如果解一道難題的預算是 10 美元，只跑一次的話，OpenAI 的 GPT-6.3 Astra（max）表現最好；但各家模型價差可達數個量級，只比單次並不公平。改成同一題讓便宜模型平行跑多次，資料顯示該選的是開放權重的 Kimi K3.1 Pro，跑三次。<br>他用的指標是 pass@k，也就是 k 個代理交出的答案中，至少一個正確的機率。k 愈大，成功率必然上升，花費也跟著增加。作者強調，文章依據的是某個時間點的第三方評測快照，目的是說明怎麼解讀這類資料，不是替 Terminal-Bench 的方法背書。",
+ "dive_html": "這筆帳有個重要前提：你得有辦法從三份答案裡認出對的那份。有完整測試的程式任務可以自動篩，沒有測試、要靠人看的工作，多跑幾次只是把成本轉嫁給審查者。pass@k 量的也只是「有一個對」，不等於實際交付的成功率。對工程團隊來說，實用的作法是先把驗收測試補齊，再試便宜模型平行跑；測試愈可靠，這招省得愈多。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Can you take Pass@k to the Cost-Intelligence Frontier?",
+   "url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "lukasschwab.me",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
