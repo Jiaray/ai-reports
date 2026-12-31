@@ -26,7 +26,7 @@
 
 | 屆 | 場次 | 日期 | 狀態 | 說明 | 依據 | 查證日 |
 |---|---|---|---|---|---|---|
-| 2027 | 山鱒魚節（冰釣、徒手抓魚） | 2027/01/09–2027/01/31 | 待官方 | 最推薦平日，週末上午常額滿；會看結冰調整日期 | 〔主辦〕[山鱒魚節官網](https://www.narafestival.com/01_icenara/?wr_id=4)、[12/21 結冰與預購公告](https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449) | 2026/12/26 |
+| 2027 | 山鱒魚節（冰釣、徒手抓魚） | 2027/01/09–2027/01/31 | 已公布 | 最推薦平日，週末上午常額滿；人數上限看冰況調整 | 〔主辦〕[山鱒魚節官網](https://www.narafestival.com/01_icenara/?wr_id=4)、[12/21 預購公告](https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449)、[當日冰釣](https://www.narafestival.com/01_icenara/?wr_id=14) | 2026/12/31 |
 | 2027 | 室內冰雕廣場與山鱒燈街 | 2026/12/26–2027/02/09 | 已公布 | 只有冰雕與燈街，冰釣 1/9 才開始 | 〔主辦〕[山鱒魚節官網](https://www.narafestival.com/01_icenara/?wr_id=4) | 2026/12/26 |
 
 ## 為什麼值得去
@@ -40,11 +40,11 @@
 
 | 項目 | 必要 | 開放 | 截止 | 狀況 | 備註 | 去哪訂 | 查證日 |
 |---|---|---|---|---|---|---|---|
-| 預約冰釣（線上預購） | 選訂 | 2026/12/31 14:00 | 2027/01/31 | 未開賣 | 一般 25,000 韓元、持外國護照 20,000；開賣時間是預定，可能再改；沒搶到可當天排隊買；公告沒寫外國人能不能線上買 | https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449 | 2026/12/26 |
+| 預約冰釣（線上預購） | 選訂 | 2026/12/31 14:00 | 2027/01/31 | 沒查到 | 一般 25,000 韓元、持外國護照 20,000；預定 12/31 開賣，賣票網站讀不到，不知道剩多少；沒搶到可當天排隊買；公告沒寫外國人能不能線上買 | https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449 | 2026/12/31 |
 
 ## 怎麼安排
 
-- 主辦方 12/21 說，高溫加上下雨，正在觀察結冰，會期可能調整；當地 12/29 的報導說，預約釣場已經結冰，下游也開始結，冰厚還在觀察。〔[官網公告](https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449)、[江原新聞](https://www.gwnews.org/news/articleView.html?idxno=274059)〕
+- 當地 12/29 的報導說，預約釣場已經結冰，下游也開始結，冰厚還在觀察；當日票的人數上限會看冰況調整。〔[江原新聞](https://www.gwnews.org/news/articleView.html?idxno=274059)、[官網・當日冰釣](https://www.narafestival.com/01_icenara/?wr_id=14)〕
 - 建議：機票與住宿訂可以退改的，出發前一週再看一次官網公告。
 - 沒搶到預約也進得去：當日票平日 08:30、週末 07:00 開始排隊購買，週末常在上午就截止。〔[官網・當日冰釣](https://www.narafestival.com/01_icenara/?wr_id=14)〕
 - 從首爾的東首爾巴士站搭往華川的巴士，約 2 小時 55 分，首班 06:45、末班 18:10。〔[官網・交通](https://www.narafestival.com/01_icenara/?wr_id=8)〕
