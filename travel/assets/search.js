@@ -43,7 +43,7 @@ function liveAt(p        , day        , minute        )       {
 
 // 搜尋列：一格字 → 條件，再判各列在查的那一刻開不開。
 // 不算距離：地名與座標都只換成「看哪個地區」，開不開照查的那一刻判。
-// 無 DOM、只 import `status.ts`（`atlas.ts` 抹型別接成網站的 `travel/assets/search.js`）；畫面在 ai-reports 的 `travel/assets/travel.js`。
+// 無 DOM、只 import `status.ts`（`atlas.ts` 抹型別接成網站的 `travel/assets/search.js`）；畫面在 ai-reports：店家頁 `travel/assets/places.js`、全站搜尋 `assets/search.js`。
 // 封閉字彙一律從資料來；這裡只寫搜尋手感（同義字、新字體、語助詞、預設時刻），不是事實。
 
 
@@ -97,6 +97,8 @@ function liveAt(p        , day        , minute        )       {
                                         
                                   
                                  
+                               
+                
                         
                                                                        
                               
@@ -232,6 +234,14 @@ function createSearch(data           ) {
   for (const t of meta.tags) dict.push({ term: norm(t.slice(1)), type: 'tag', label: t });
   dict.sort((a, b) => b.term.length - a.term.length);
 
+  /** 店名（含原名）→ 那幾筆；跟地區、型別、標籤同名的不收，那些字照原本的意思 */
+  const byName = new Map                      ();
+  for (const p of places) {
+    for (const n of new Set([norm(p.name).trim(), norm(p.local).trim()])) {
+      if (n && !dict.some((d) => d.term === n)) byName.set(n, [...(byName.get(n) ?? []), p]);
+    }
+  }
+
   function stripStops(w        , kinds             )         {
     let s = w;
     for (let again = true; again && s; ) {
@@ -249,7 +259,7 @@ function createSearch(data           ) {
     let s = ` ${input.normalize('NFKC')} `;
     const q        = {
       areas: [], scope: null, kinds: new Set(), tags: new Set(), open: false, minStars: 0,
-      ids: [], words: [],
+      ids: [], words: [], whole: norm(input).trim(),
       dayOff: null, minute: null, presetMinute: null, nextDay: false, ambig: null,
     };
     const tokens          = [];
@@ -265,6 +275,13 @@ function createSearch(data           ) {
       s = out + s.slice(last);
     };
     const g = (m                  , i        ) => m[i] ?? '';
+
+    // 整串就是店名：不拆（「築地場外市場」會被拆成地區、關鍵字、標籤，反而找不到）；同名的一起列
+    const same = byName.get(q.whole);
+    if (same) {
+      q.ids = same.map((p) => p.id);
+      return { query: q, tokens: [{ type: 'id', label: same[0] .name, raw: input.trim() }] };
+    }
 
     // 座標（「緯度, 經度」，小數三位以上，免得「1.5 3」被當位置）→ 最近的地區中心；標籤寫出對到哪裡，貼錯看得出來
     take(/(-?\d{1,2}\.\d{3,})\s*[,，]\s*(-?\d{1,3}\.\d{3,})/g, (m) => {
@@ -388,7 +405,7 @@ function createSearch(data           ) {
   const text = new Map(places.map((p) => [p.id, norm([p.name, p.local, p.tldr, p.tags.join(' '), p.region, p.addr, p.cost].join(' '))]         ));
   const wordHit = (p            , w        ) => (SYN.get(w) ?? [w]).some((a) => (text.get(p.id) ?? '').includes(a));
 
-  /** 有地區只看那幾區，沒有就找全庫；排序：開著的先，同狀態星多的先 */
+  /** 有地區只看那幾區，沒有就找全庫；0 筆時改比店名；排序：開著的先，同狀態星多的先 */
   function run(q       , nowMs        )            {
     const moment = momentOf(q, nowMs);
     const areaKeys = new Set(q.areas.map((a) => a.key));
@@ -402,6 +419,9 @@ function createSearch(data           ) {
       if (q.tags.size && ![...q.tags].every((t) => p.tags.includes(t))) continue;
       if (q.words.length && !q.words.every((w) => wordHit(p, w))) continue;
       all.push(judge(p, moment.ms));
+    }
+    if (!all.length && q.whole.length >= 2) {
+      for (const p of places) if (norm(`${p.name}\n${p.local}`).includes(q.whole)) all.push(judge(p, moment.ms));
     }
     const counts = { open: 0, soon: 0, shut: 0, unk: 0 };
     for (const j of all) {
@@ -691,15 +711,21 @@ function monthsOf(e           , today        )              {
   return out;
 }
 
+/** 每個詞都要符合；只有一句話符合的排在後面 */
 function searchEvents(d            , today        , q        , norm                       )             {
   const words = searchWords(norm(q));
   if (!words.length) return [];
-  const hits = liveItems(d, today).filter(({ e }) => {
-    const text = norm([e.name, e.place, e.country, ...e.types, ...e.sessions.map((s) => s.name)].join('\n'));
+  const head             = [], line             = [];
+  for (const x of liveItems(d, today)) {
+    const { e } = x;
+    const text = norm([e.name, e.local, e.place, e.country, ...e.types, ...e.sessions.map((s) => s.name)].join('\n'));
+    const more = norm(e.line);
     const months = monthsOf(e, today);
-    return words.every((w) => (/^\d{1,2}月$/.test(w) ? months.has(w) : text.includes(w)));
-  });
-  return groupsOf(hits, '熱門').flatMap((g) => g.items);
+    const all = (hit                        ) => words.every((w) => (/^\d{1,2}月$/.test(w) ? months.has(w) : hit(w)));
+    if (all((w) => text.includes(w))) head.push(x);
+    else if (all((w) => text.includes(w) || more.includes(w))) line.push(x);
+  }
+  return [head, line].flatMap((xs) => groupsOf(xs, '熱門').flatMap((g) => g.items));
 }
 
 function overlapEvents(d            , e           , today        )             {

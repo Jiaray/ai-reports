@@ -32,9 +32,9 @@
 :root{--sec-c:var(--color-accent-600);--vw-on-bg:var(--color-accent-600);--vw-on-fg:var(--color-bg)}
 /* 工具列按鈕；.ed-link[aria-current]＝目前位置（本日焦點、事件串目錄與事件串頁）：2px 主色底線（不只靠顏色） */
 .dd{position:relative;flex:none;display:flex}
-/* 右邊一組「分類｜事件串｜版面」：組裡第一個推到最右（分類還沒建時照樣成立） */
-.editions>:is(.cm,.ed-thread,.vw){margin-left:auto}
-.editions>:is(.cm,.ed-thread)~:is(.ed-thread,.vw){margin-left:0}
+/* 右邊一組「搜尋｜分類｜事件串｜版面」：組裡第一個推到最右（分類還沒建、搜尋沒載到時照樣成立） */
+.editions>:is(.ed-search,.cm,.ed-thread,.vw){margin-left:auto}
+.editions>:is(.ed-search,.cm,.ed-thread)~:is(.cm,.ed-thread,.vw){margin-left:0}
 .dd-toggle,.ed-link{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 10px;background:transparent;color:var(--color-neutral-700);border:0;border-radius:var(--r-sm);font:500 14.5px/1 var(--font-body);white-space:nowrap;cursor:pointer;transition:background-color .15s,color .15s}
 .dd-toggle:hover,.ed-link:hover{background:var(--color-accent-100);color:var(--color-text)}
 .dd-toggle[aria-expanded=true]{background:var(--color-accent-100);color:var(--color-accent-700)}

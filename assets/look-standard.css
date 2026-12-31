@@ -1,6 +1,6 @@
 /* 外觀「一般」：系統字、中性紙白、字最大、留白最多，讀起來像一篇排好的文章；沒有裝飾線與底色塊，層次只靠字級與間距。
    這裡只換代幣與少數元件；其餘規則跟藍圖同一份（代幣對過去就跟著換）。各頁專屬的差異寫在各頁自己的 css。
-   定案不做：Logo、快訊列、分類主選單、深淺切換鈕、搜尋、分享、作者、相關新聞。 */
+   定案不做：Logo、快訊列、分類主選單、深淺切換鈕、分享、作者、相關新聞。 */
 :root[data-look=standard]{
   --font-sans:-apple-system,BlinkMacSystemFont,"PingFang TC","Segoe UI",Roboto,"Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif;
   --font-heading:var(--font-sans);--font-body:var(--font-sans);--font-num:var(--font-sans);

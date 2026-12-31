@@ -1,7 +1,7 @@
 /* 首頁（home.js）：兩扇門。規則對象只限 .hm／.hm-*（可加 :root[data-theme] 前綴）。
    首頁不跟三種外觀（使用者 2026-12-18 定案）：只有這一套樣式，深淺色照 air-theme（site.js），沒存就跟系統。
    每個類別一扇門 .hm-door（整扇連進類別頁）：大字 .hm-word＋一句會變的話 .hm-hook（小字 .hm-sub、大字 .hm-main 各最多兩行）。
-   寬版並排、窄版上下疊，都剛好一個畫面；門的顏色照順序輪四組（--d1…--d4）。左上角品牌 .hm-brand、右下角頁尾 .hm-foot 疊在門上。
+   寬版並排、窄版上下疊，都剛好一個畫面；門的顏色照順序輪四組（--d1…--d4）。左上角品牌 .hm-brand、右下角頁尾 .hm-foot、中縫上的搜尋框 .hm-find 疊在門上。
    home.js 寫入 --hm-n（門數，大字照它縮）與 --hm-foot（頁尾字色＝最後一扇門的小字色）。 */
 .hm{
   --d1-bg:#1d2733;--d1-fg:#eef1f4;--d1-sub:#a7b3bf;
@@ -41,6 +41,15 @@
 .hm-door:hover .hm-main,.hm-door:focus-visible .hm-main{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
 .hm-door:focus-visible{outline:3px solid currentColor;outline-offset:-10px}
 
+/* 搜尋框：跨在兩扇門的中縫上（寬版在上方三分之一、窄版在上下兩扇的交界），按了打開全站搜尋 */
+.hm-find{position:absolute;z-index:2;top:34%;left:50%;translate:-50% -50%;display:flex;align-items:center;gap:12px;width:min(560px,calc(100% - 2.4rem));height:60px;padding:0 18px;border:0;border-radius:30px;background:light-dark(#fff,#2a333c);color:light-dark(#1d2733,#eef1f4);box-shadow:0 18px 50px -18px rgb(8 16 24 / .55);font:500 17px/1 var(--font-body);text-align:left;cursor:text;transition:box-shadow .2s}
+.hm-find:hover{box-shadow:0 22px 60px -16px rgb(8 16 24 / .7)}
+.hm-find:focus-visible{outline:3px solid #6fa8dc;outline-offset:3px}
+.hm-find-t{flex:1;color:light-dark(#56616d,#b4bfca)}
+.hm-find-i svg{display:block;width:21px;height:21px}
+.hm-find .sf-kbd{border-color:light-dark(#cfd6dd,#4a5663);color:inherit}
+@media(pointer:coarse){.hm-find .sf-kbd{display:none}}
+
 .hm-brand{position:absolute;z-index:1;top:clamp(1.2rem,3vw,2rem);left:var(--hm-pad);margin:0;font:600 14px/1 var(--font-body);letter-spacing:.04em;color:var(--d1-sub);pointer-events:none}
 .hm-foot{position:absolute;z-index:1;right:var(--hm-pad);bottom:.9rem;margin:0;font:400 12px/1.4 var(--font-body);color:var(--hm-foot,var(--d2-sub));pointer-events:none}
 /* 目錄讀不到、沒開 JavaScript：只剩一行連結 */
@@ -54,5 +63,9 @@
   .hm-word{font-size:clamp(4.2rem,22vw,6rem);margin-bottom:.9rem}
   .hm-hook{min-height:0}
   .hm-foot{left:var(--hm-pad);right:auto;bottom:.7rem}
+  /* 上面那扇的字讓開搜尋框 */
+  .hm-find{top:50%;height:56px;font-size:16.5px}
+  .hm-find .sf-kbd{display:none}
+  .hm-door:first-child{padding-bottom:52px}
 }
-@media(forced-colors:active){.hm-door{border:2px solid LinkText}}
+@media(forced-colors:active){.hm-door{border:2px solid LinkText}.hm-find{border:2px solid ButtonText}}

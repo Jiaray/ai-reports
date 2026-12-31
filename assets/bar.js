@@ -1,8 +1,8 @@
-/* 全站報頭共用元件（404、旅遊頁與新聞各頁：report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js；首頁不用），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。樣式在 assets/ui.css。
+/* 全站報頭共用元件（404、旅遊各頁與新聞各頁：report.js、category.js、front.js、card.js、thread.js、adhoc.js、sources.js、map.js；首頁不用），掛 AIR.bar（介面見檔尾），依賴 AIR.h、#app。樣式在 assets/ui.css。
    1. 圖示（aria-hidden；按鈕名稱靠文字或 aria-label）
    2. 下拉 dropdown()（功能鈕開時為底部面板）
    3. 元件 categoryMenu（分類設定 categories）、toolbar、navLink、threadLink、roving。
-      工具列組成：左邊「新聞首頁」（連本日焦點），右邊一組「分類｜事件串｜版面」
+      工具列組成：左邊「新聞首頁」（連本日焦點），右邊一組「搜尋｜分類｜事件串｜版面」
    4. 工具列凍結：--bar-h、.is-stuck
    5. 手機右下角功能鈕（扇面）
    7. 「版面」下拉 layoutPanel()（外觀＋配色，全站每頁都有） */
@@ -198,7 +198,15 @@
 
   // ── 3. 元件 ──
   // 工具列須是 #app 的直接子節點（第 4、5 段靠 :scope > .editions 找）
-  const toolbar = (kids) => h('nav', { class: 'editions', 'aria-label': '報頭工具列' }, kids.filter(Boolean));
+  // 「搜尋」（search.js）放在右邊一組最前面，每一頁都有；手機改用功能鈕左邊的常駐鈕，不進扇面
+  function toolbar(kids) {
+    const list = kids.filter(Boolean);
+    if (A.search) {
+      const i = list.findIndex((el) => el.matches('.cm, .ed-thread, .vw'));
+      list.splice(i < 0 ? list.length : i, 0, A.search.button());
+    }
+    return h('nav', { class: 'editions', 'aria-label': '報頭工具列' }, list);
+  }
   // current＝aria-current：page＝這頁本身，true＝這頁屬於它（事件串頁之於事件串目錄）
   const navLink = (text, icon, href, current) => h('a', { class: 'ed-link', href, 'aria-current': current || null }, [
     h('span', { class: 'dd-ico', html: ICON[icon] }), h('span', null, [text]),

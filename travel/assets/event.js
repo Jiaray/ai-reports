@@ -42,14 +42,14 @@
     s.note && s.note !== said ? el('span', { class: 'tv-dnote' }, s.note) : ''))));
   const named = (e) => part('誰推薦過', '', el('p', {}, ...between('・', e.named.map((n) => el('span', {}, `${n.kind} `, link(n.url, n.name),
     `（${n.year === '常設' ? '常設介紹' : n.kind === '觀光單位' ? `${n.year} 年活動頁` : n.year}）`)))));
-  /** 接著看：同一段時間同一國的其他件、庫裡那個地區的店家（回旅遊頁搜尋） */
+  /** 接著看：同一段時間同一國的其他件、庫裡那個地區的店家（到店家頁搜尋） */
   function next(data, e, today) {
     const same = T.overlapEvents(data, e, today);
     return [
       same.length ? el('div', { class: 'tv-same' }, el('span', {}, `同一段時間，${e.country}還有`), ...same.map((x) => el('a', { class: 'tv-jump', href: pageOf(x.e.id) }, x.e.name))) : '',
       e.areas.length ? el('div', { class: 'tv-same' }, ...e.areas.map((a) => {
         const name = a.split('/').at(-1);
-        return el('a', { class: 'tv-jump', href: `./#${encodeURIComponent(`${name} ★4`)}` }, `${name} ★4 店家`);
+        return el('a', { class: 'tv-jump', href: `places.html#${encodeURIComponent(`${name} ★4`)}` }, `${name} ★4 店家`);
       })) : '',
     ];
   }
