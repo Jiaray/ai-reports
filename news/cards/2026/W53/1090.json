@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1090",
+ "title": "給 AI 編碼代理獨立 GitHub 帳號，讓同事分得出是誰推的程式碼",
+ "line": "開發者公開做法：私鑰留在主機，容器裡的代理只能請求簽章",
+ "born_at": "2026-12-31T14:58:08+08:00",
+ "first_reported_at": "2026-12-30T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "keyword": [
+   "SSH 金鑰",
+   "commit 簽章",
+   "AI 代理",
+   "Docker"
+  ]
+ },
+ "summary_html": "開發者 alexghr 分享，他替自己的編碼代理開了獨立的 GitHub 帳號 alexghr-bot 與 SSH 金鑰，因為代理完成任務後自動推送分支、開 PR，別人看來都像是他本人做的。他先前的做法是把金鑰放在 YubiKey，推送時必須用手觸碰，但人不在電腦前就無法作業。在自製的代理框架 Pact 裡，代理跑在 Docker 容器，直接掛入私鑰會洩漏，轉接 ssh-agent 又無法限制可用的儲存庫。他利用 Git 的 gpg.ssh.program 與 core.sshCommand 設定，讓代理只拿到公鑰，要簽章或連線時，把請求送到主機上的中介程式處理。",
+ "dive_html": "這套做法值得直接套用：代理身分獨立後，稽核紀錄、分支保護與撤權都能分開設定，出事時停用一個帳號就好。團隊可先做最小版本，也就是機器人帳號加上只限特定儲存庫的權限，再考慮私鑰代理。記得要求人來合併，別讓機器人審自己的 PR。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Giving Coding Agents Their Own GitHub Identity",
+   "url": "https://www.alexghr.me/blog/coding-agent-identity",
+   "time": "2026-12-30T08:00:00+08:00",
+   "added_at": "2026-12-31T14:58:08+08:00",
+   "heat_raw": "",
+   "family": "alexghr.me",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1082",
+ "title": "自製引擎瀏覽器 Ladybird 推出 Windows 測試版",
+ "line": "因社群要求提前移植，目前是 alpha，只支援 x64 電腦",
+ "born_at": "2026-12-31T14:58:08+08:00",
+ "first_reported_at": "2026-12-31T00:50:14+08:00",
+ "updated_at": "2026-12-31T14:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ladybird Browser Initiative"
+  ],
+  "keyword": [
+   "Ladybird",
+   "瀏覽器引擎",
+   "LibWeb",
+   "Direct3D"
+  ]
+ },
+ "summary_html": "非營利組織 Ladybird 12 月 30 日宣布，開源瀏覽器 Ladybird 推出 Windows alpha 測試版，版本號 2026.53.0，只支援 x64 電腦。它不用 Chromium，網頁排版的 LibWeb 與 JavaScript 引擎 LibJS 都是自行開發。Windows 版採原生設計，以 Direct3D 繪圖、用 GPU 解碼影片，並在沙盒中執行網頁內容。Linux 與 macOS 版 11 月先推出，Windows 版原本要晚很多，因社群大量詢問才提前。專案起源於 SerenityOS 作業系統，經費靠捐款與贊助，不接受預設搜尋引擎的分潤，也不從用戶身上變現。消息在 Hacker News 獲得逾 1,000 分。",
+ "dive_html": "對網頁與 H5 開發者，多一個非 Blink、Gecko、WebKit 的引擎，是檢查自己是否依賴 Chrome 特有行為的好工具。alpha 階段不適合日常使用或登入重要帳號，也還不必納入正式相容清單；先拿自家遊戲頁跑一次，回報問題最有價值。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/6/3-1f30e2310459dfb1/article-1280x720.8de83aab.jpg",
+  "source_url": "https://www.computerbase.de/news/apps/ladybird-alternativer-browser-mit-eigener-engine-erreicht-windows.101047/",
+  "name": "ComputerBase"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "Ladybird: Alternativer Browser mit eige­ner Engine erreicht Windows",
+   "url": "https://www.computerbase.de/news/apps/ladybird-alternativer-browser-mit-eigener-engine-erreicht-windows.101047/",
+   "time": "2026-12-31T13:00:00+08:00",
+   "added_at": "2026-12-31T14:58:08+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "独立内核浏览器 Ladybird 启动 Windows 测试，此前已支持 macOS 与 Linux",
+   "url": "https://www.ithome.com/1/050/234.htm",
+   "time": "2026-12-31T13:47:39+08:00",
+   "added_at": "2026-12-31T14:58:08+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "time": "2026-12-31T00:50:14+08:00",
+   "added_at": "2026-12-31T14:58:08+08:00",
+   "heat_raw": "1060 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51120999",
+   "family": "ladybird.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 1060,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
