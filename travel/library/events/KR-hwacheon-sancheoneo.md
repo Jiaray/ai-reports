@@ -44,7 +44,7 @@
 
 ## 怎麼安排
 
-- 主辦方 12/21 說，高溫加上下雨，正在觀察結冰，會期可能調整。〔[官網公告](https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449)〕
+- 主辦方 12/21 說，高溫加上下雨，正在觀察結冰，會期可能調整；當地 12/29 的報導說，預約釣場已經結冰，下游也開始結，冰厚還在觀察。〔[官網公告](https://www.narafestival.com/bbs/board.php?site_code=news&bo_table=N000&wr_id=74449)、[江原新聞](https://www.gwnews.org/news/articleView.html?idxno=274059)〕
 - 建議：機票與住宿訂可以退改的，出發前一週再看一次官網公告。
 - 沒搶到預約也進得去：當日票平日 08:30、週末 07:00 開始排隊購買，週末常在上午就截止。〔[官網・當日冰釣](https://www.narafestival.com/01_icenara/?wr_id=14)〕
 - 從首爾的東首爾巴士站搭往華川的巴士，約 2 小時 55 分，首班 06:45、末班 18:10。〔[官網・交通](https://www.narafestival.com/01_icenara/?wr_id=8)〕
