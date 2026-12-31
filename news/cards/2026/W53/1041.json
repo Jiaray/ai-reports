@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1041",
+ "title": "Cocos 推遊戲開發評測：90 道題讓 14 款 AI 模型實作、引擎判分",
+ "line": "斷網容器內開發，由真實引擎重建並操控試玩，不靠模型自評",
+ "born_at": "2026-12-31T14:54:22+08:00",
+ "first_reported_at": "2026-12-31T10:14:44+08:00",
+ "updated_at": "2026-12-31T14:54:22+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "遊戲",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "COCOS Game Benchmark",
+   "AI 代理",
+   "Claude Code"
+  ]
+ },
+ "summary_html": "用戶 wanlai_sud 在 Cocos 論壇公布 COCOS Game Benchmark，用來評估 AI 代理以 Cocos 引擎開發 2D、3D 遊戲的能力，首批測了 14 款模型，資料截至 12 月 25 日。評測共 90 題：80 題「開發切片」考單項功能，每題獨立跑三次、只分通過或不通過；10 題「完整交付」涵蓋動作、解謎、競速等類型，採百分制。所有模型用同版引擎與 Claude Code 2.1.329，在斷網容器中開發，之後由另一個容器從原始碼重建，再用程式模擬點擊與鍵鼠操作，交叉檢查遊戲狀態、場景樹與畫面像素。例如賽車飛越斷橋後，離地 0.48 公尺、超過 0.40 公尺上限，就判不通過。詳細榜單在 <a href=\"https://benchmark.sud.tech/\" target=\"_blank\" rel=\"noopener\">benchmark.sud.tech</a>。帖子沒有寫明引擎版本。回覆中有人好奇搭配 PinK 的效果，也有人質疑實用性，認為大家早知道哪款模型最好。",
+ "dive_html": "最值得借用的不是排名，而是驗收方法：虛擬時鐘、固定亂數種子，加上「狀態、場景、像素」三方比對，團隊可照搬成自家小遊戲的自動回歸測試。選模型時別只看總分，榜單也列單題成本與耗時，日常改功能與從零做完整遊戲適合的模型可能不同；評測只用一種代理框架，換工具結果會變。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/4/4/442ea792ed5e5c3d8bc9fdd79e192baed4964c13_2_1024x435.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178554",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "游戏开发评测基准：COCOS Benchmark",
+   "url": "https://forum.cocos.org/t/topic/178554",
+   "time": "2026-12-31T10:14:44+08:00",
+   "added_at": "2026-12-31T14:54:22+08:00",
+   "heat_raw": "278 瀏覽 / 5 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
