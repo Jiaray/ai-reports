@@ -5,8 +5,8 @@
  "line": "攻擊程式已公開，自架客戶沒有修補版，原廠建議封鎖端點或關機",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T11:49:24+08:00",
- "updated_at": "2026-12-29T14:47:38+08:00",
- "version": 3,
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -99,6 +99,18 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "time": "2026-12-31T09:14:13+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
  "log": [
@@ -118,6 +130,15 @@
    "html": "Halo 表示，只在部分沒更新的自架伺服器看到漏洞遭利用；代管環境已全部修補並恢復上線，沒有遭入侵跡象。資安公司 Huntress 說，截至 12 月 28 日至少有一家組織受影響，公開的攻擊程式能建立管理員 API 金鑰、重設管理員密碼並在伺服器執行程式，該事件在擴大前已被控制，受害組織當時尚未安裝更新。這個漏洞還沒有 CVE 編號。自架客戶應更新到 2.250.115（穩定版）或 2.264.9（測試版），再依 Halo 公布的跡象清查 12 月 27 日以後的紀錄。",
    "update": "Huntress 證實至少一家自架 HaloPSA 的組織遭攻擊，Halo 代管服務已修補並恢復上線",
    "refocus": false
+  },
+  {
+   "at": "2026-12-31T14:48:21+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "威脅情報公司 Lupovis 指出，早在 Halo2Shell 公開前 24 天，就有人用名為 Numa 的 AI 代理工具濫用 HaloPSA 不需登入的開工單功能。12 月 3 日，對方在約半小時內建立標題含「numa pentest probe」的測試工單，並對一個代管客戶的環境送出 1,506 次請求，其中 48 次不必登入就得到回應。Lupovis 研判操作者說俄語，工具會讓一個代理負責攻擊、另一個負責檢查，並在規則裡把每項工作都稱為「已授權」。漏洞現有正式編號 CVE-2026-160777（CVSS 9.3）；Halo 另在知識庫投票功能找到同類的缺少授權檢查漏洞 CVE-2026-160778（CVSS 9.2）。",
+   "update": "HaloPSA 漏洞公開前 24 天，已有人用 AI 代理試探開工單功能，漏洞編號為 CVE-2026-160777",
+   "refocus": false,
+   "dive_html": "清查範圍要往前拉：先前多從 12 月底公開後查起，現在應回頭找 12 月 3 日前後、標題含 numa 的匿名工單。這次紀錄顯示的是試探，沒有證據說當時已取得完整控制權。"
   }
  ],
  "heat": {

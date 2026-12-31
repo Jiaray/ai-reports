@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1003",
+ "title": "字型也能騙人：畫面顯示的網址，和複製到剪貼簿的可以不同",
+ "line": "開發者做出示範網站，提醒別照著網頁複製安裝指令",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T01:38:27+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "字型",
+   "剪貼簿",
+   "釣魚",
+   "npm"
+  ]
+ },
+ "summary_html": "一名部落客示範，字型檔本身就能把一串文字顯示成另一串，不需要 JavaScript。起因是 X 上有人推出能在畫面上即時遮蔽姓名與社會安全號碼的字型；作者指出，同樣的能力也能反過來欺騙使用者，讓眼睛看到的安裝指令網址、加密貨幣錢包位址或 npm 套件名稱，和實際複製的內容不一樣。他做了在瀏覽器端執行的示範工具 ttf.wtf，可修改字型來替換指定字串。",
+ "dive_html": "這打破「我有看過才貼上」的安全感，AI 代理讀取的是底層文字，人看到的卻是畫面，兩者也可能不一致。實用的習慣是先貼到純文字編輯器看一眼再執行，內部文件網站也應限制載入外部字型。目前是概念示範，沒有提到實際攻擊。",
+ "image": {
+  "url": "https://techiavellian.com/fonts-can-do-what/i-am-software.png",
+  "source_url": "https://techiavellian.com/fonts-can-do-what/",
+  "name": "techiavellian.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "會載入自訂字型的網頁與文件；CVE 與嚴重度原文未提供；利用狀態：已有 PoC"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Fonts can do WHAT?",
+   "url": "https://techiavellian.com/fonts-can-do-what/",
+   "time": "2026-12-31T01:38:27+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "10 points",
+   "family": "techiavellian.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

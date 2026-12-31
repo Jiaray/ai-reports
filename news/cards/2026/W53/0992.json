@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0992",
+ "title": "Citrix NetScaler 漏洞遭大規模攻擊，8 秒取得 94 個未授權工作階段",
+ "line": "平安夜一波掃描鎖定 69 國 9,337 個端點，修補版早已釋出",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T06:20:06+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Citrix",
+   "SOCRadar"
+  ],
+  "keyword": [
+   "NetScaler",
+   "CVE-2026-19490"
+  ]
+ },
+ "summary_html": "資安公司 SOCRadar 指出，12 月 24 日有攻擊者針對 Citrix NetScaler 發動大規模攻擊，目標分布在 69 個國家、共 9,337 個端點，利用的是繞過身分驗證的漏洞 CVE-2026-19490，CVSS 為 9.3。The Hacker News 的標題提到，攻擊者在 8 秒內取得 94 個未授權的工作階段。這個漏洞已有修補，風險集中在還沒更新、又對外開放的設備。漏洞成因、受影響版本與受害組織，ICSDA 的整理都沒有交代。",
+ "dive_html": "NetScaler 多半架在公司網路入口，工作階段被拿走等於直接進門，光更新還不夠：更新後要強制登出所有連線，再查 12 月 24 日前後的登入紀錄。挑平安夜動手，顯示攻擊者看準沒人值班，元旦連假前先確認更新狀態比較安全。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+  "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Citrix NetScaler，受影響版本原文未提供；CVE-2026-19490，CVSS 9.3，ICSDA 標為高危；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "套用 Citrix 修補、終止可疑工作階段並重設憑證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Citrix 漏洞遭大規模掃描",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "time": "2026-12-31T06:20:06+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

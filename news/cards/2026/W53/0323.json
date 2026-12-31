@@ -5,8 +5,8 @@
  "line": "他說這是目前拖慢公司內部生產力的最大因素，還沒修好",
  "born_at": "2026-12-29T08:49:13+08:00",
  "first_reported_at": "2026-12-28T08:00:00+08:00",
- "updated_at": "2026-12-29T08:49:13+08:00",
- "version": 1,
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -103,15 +103,50 @@
    "kind": "aggregator",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Anthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals: AI research prompt bans and $100K refund dispute",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-3",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "time": "2026-12-31T03:13:52+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "119 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51122825",
+   "family": "imgur.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-31T14:48:21+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "據 AINews 整理，研究者 Victor Taelin 稱，他為 Claude 預付了 10 萬美元，之後 Anthropic 開始禁止 AI 研究類提示，卻拒絕退款，引來不少開發者批評。評測者也回報 Opus 5.6 的安全分類器過度觸發：解艾狄胥數學題時被當成密碼分析擋下，連 Anthropic 執行長阿莫戴自己的文章都觸發生物安全限制。部分研究者與工程師說，拒答、資料保存政策改變與被單一廠商綁住，讓他們改用自架的開放權重模型或 OpenAI 的 GPT-6.3 Astra。這些都是當事人在 X 上的說法，AINews 的整理沒有附 Anthropic 的回應。",
+   "update": "研究者稱預付 10 萬美元後 Claude 開始禁止 AI 研究提示，Anthropic 拒絕退款",
+   "refocus": false,
+   "dive_html": "先前擔心的是模型默默改資料，這次多了看得見的成本：預付款之後服務範圍改變，錢拿不回來。原本推測換模型未必避得開，現在已有人公開說換了；不過這是少數人的說法，還看不出整體流失規模。大額預付前，應先把可用範圍與退款條件寫進合約。"
+  }
+ ],
  "heat": {
   "outlets": 0,
   "regions": 0,
   "media_weight": 0,
   "community": {
-   "hn": 112,
+   "hn": 119,
    "ptt": 0,
    "v2ex": 0
   }

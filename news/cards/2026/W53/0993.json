@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0993",
+ "title": "UniFi OS 一次修補 10 個漏洞，最嚴重達 CVSS 9.6",
+ "line": "路由器、閘道器與防火牆都受影響，可能被繞過登入或洩漏資料",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T06:20:06+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Ubiquiti"
+  ],
+  "keyword": [
+   "UniFi OS",
+   "CVE-2026-162355"
+  ]
+ },
+ "summary_html": "網路設備商 Ubiquiti 發布 UniFi OS 安全更新，一次修補 10 個漏洞，受影響的產品涵蓋 UniFi 路由器、閘道器與防火牆。其中有嚴重等級的缺陷，攻擊者可能藉此取得敏感資訊或繞過身分驗證。已公布的 CVE-2026-162355，CVSS 為 9.6，屬於檔案名稱或路徑可被外部控制的問題。攻擊者需要什麼權限、受影響的版本，以及有沒有遭到利用，ICSDA 的整理都沒有提供。",
+ "dive_html": "UniFi 常見於小型辦公室與分店，往往裝好就沒人管，最容易漏掉的正是這些角落。先清點設備並開啟更新，再確認管理介面沒有對外開放。細節還不完整，不必斷定已有人入侵，但邊界設備能繞過登入，不該等到例行維護才處理。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+  "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "UniFi OS 路由器、閘道器、防火牆，版本原文未提供；CVE-2026-162355 為 CVSS 9.6，ICSDA 標為高危；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "更新到修補後的 UniFi OS，版本號原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "UniFi OS 十洞齊補,認證可被繞過",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "time": "2026-12-31T06:20:06+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

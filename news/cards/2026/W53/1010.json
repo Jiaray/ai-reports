@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1010",
+ "title": "OmniALE：影音專業工作考 AI 代理，最高分 Opus 5.6 只有 62 分",
+ "line": "88 項任務中，拿零分的有七成是沒交件或沒過驗收",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "OmniALE",
+   "AI 代理",
+   "影音製作",
+   "Claude Opus 5.6"
+  ]
+ },
+ "summary_html": "論文提出 Omni Agents&#x27; Last Exam（OmniALE），測 AI 代理能不能獨立完成專業影音工作。測驗共 88 項長流程任務、分 8 個領域，都必須同時聽懂聲音、看懂畫面才能交出可用成品。所有代理在同樣的 GPU 環境操作專業軟體與 24 個本機專門模型，成品由程式檢查完整性、重新算圖、計算指標，再加上多模態評審。研究者對 17 種模型與框架組合各跑三輪，最高的 Claude Opus 5.6 平均只有 62.34 分（滿分 100）。得零分的情況中，70.5% 是沒有交出成品或沒通過驗證關卡；感知與理解則是最大的錯誤來源。",
+ "dive_html": "對想用代理剪片、配音的團隊，這組結果提醒要先守住「有沒有交件」：檔案檢查與重算驗證應寫進流程，不能只看代理自稱完成。測驗同時評模型與框架，分數不能單純當模型排名；摘要也沒有交代各領域差距。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48994",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+20",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

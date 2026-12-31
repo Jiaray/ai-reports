@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1017",
+ "title": "不用神經網路的文字辨識：35 項測試贏 Tesseract 16 項，錯誤可追查",
+ "line": "只拿字型當訓練資料，每個判讀都能回到圖上解釋",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "OCR",
+   "Tesseract",
+   "可解釋性"
+  ]
+ },
+ "summary_html": "論文〈OCR Without Neural Nets〉想把機器讀字的過程完全攤開檢查。作者回到傳統影像處理，利用字的形狀與字間空白，同時判斷讀到什麼字、字與字在哪裡分開，訓練資料只有字型。在三個公開測試集的 35 項任務中，它有 16 項勝過開源辨識工具 Tesseract，整體仍由 Tesseract 領先。作者強調，明確的模型不只看準確率：每段辨識結果都能追溯到影像，並比較不同的出錯原因。完整程式與瀏覽器示範已公開。",
+ "dive_html": "它的用處在需要交代「為什麼讀成這樣」的場合，例如票據或檔案數位化的爭議複核。只用字型訓練，代表手寫與嚴重變形的字多半不是強項。對工程師來說，瀏覽器就能跑、沒有模型檔，也是輕量工具的好範例。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47867/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47867",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "OCR Without Neural Nets",
+   "url": "https://huggingface.co/papers/2612.47867",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+7",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0978",
+ "title": "美國五機關點名受 AI 威脅的加密演算法，P-256、Ed25519 限 2027 年底停用",
+ "line": "淘汰期限比 10 月的計畫提早八年，DSA 等三類要求立即處理",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T06:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "中",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國國家安全局",
+   "美國網路安全暨基礎設施安全局",
+   "NIST",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "keyword": [
+   "後量子加密",
+   "P-256",
+   "Ed25519",
+   "DSA"
+  ]
+ },
+ "summary_html": "美國國家安全局、CISA、NIST 等五個聯邦機關 12 月 30 日發表聯合聲明，首度點名受 AI 實驗室數學新發現影響的公開金鑰演算法。DSA、已淘汰的 Diffie-Hellman 群組與配對式橢圓曲線加密被列為最脆弱，應「立即」處理；P-384、P-521 以外的質數域橢圓曲線，例如 P-256 與 Ed25519，則要加速汰換。NIST 同時修訂時程：小於 384 位元的曲線即日起列為淘汰，2027 年 12 月 31 日後不准用於新的簽章與金鑰交換，比 10 月公布的計畫提早八年；RSA 與 P-384 以上可用到 2028 年底，2033 年起停用。既有簽章仍可驗證。P-256 用在許多 TLS 連線與憑證，Ed25519 常用於 SSH 金鑰與軟體簽章。聲明沒有解釋弱點內容、攻擊難度，也沒有提到實際利用；機關 12 月初「沒有立即且廣泛威脅」的評估沒有改變。",
+ "dive_html": "這是 NIST 核准的標準，不是對所有企業的法律期限，但合約與稽核規範常直接引用。先盤點用到 P-256 與 Ed25519 的地方：憑證、SSH 金鑰、程式碼簽章、遊戲更新檔簽章；再確認函式庫是否支援後量子演算法。<br><strong>我的看法</strong>：我認為政府知道的比說出來的多。一面說「沒有立即且廣泛威脅」的評估沒有改變，一面把期限提前到 2027 年底，兩句話放在一起很難不讓人多想。聲明又沒有解釋弱點內容、攻擊難度，工程師只能憑信任搬家。我會把這當成該立刻排進明年計畫的事，但不必連假加班；最容易拖垮時程的，多半是沒人記得的舊設備與第三方套件。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用 DSA、IKE 群組 22 至 24、配對式加密、P-256、Ed25519 的系統；CVE 與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "前三類立即改用核准的加密或加上補償控制；P-256、Ed25519 改用 NIST 後量子標準，過渡期可用 P-384、P-521"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "time": "2026-12-31T06:47:28+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "time": "2026-12-31T10:17:50+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "AI 威脅加劇，美國公布傳統加密演算法淘汰時程",
+   "url": "https://technews.tw/2026/12/31/us-government-pqc/",
+   "time": "2026-12-31T13:36:52+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Slashdot",
+   "title": "NIST Issues Guidance On Migrating To Post-Quantum Cryptography",
+   "url": "https://it.slashdot.org/story/26/12/31/0142228/nist-issues-guidance-on-migrating-to-post-quantum-cryptography",
+   "time": "2026-12-31T11:30:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "9 comments",
+   "family": "Slashdot",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Lab Security, Exfiltration and Cryptographic Risks: Post-quantum cryptography transition accelerated by AI math discoveries",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-9",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "The Record",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "time": "2026-12-31T06:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CyberScoop",
+   "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+   "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+   "time": "2026-12-31T06:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Lobsters",
+   "title": "Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "time": "2026-12-31T08:47:14+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "5 points",
+   "family": "csrc.nist.gov",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "經濟日報",
+   "title": "美國國家安全局帶頭提倡後量子遷移加快腳步 資安股買氣火熱",
+   "url": "https://money.udn.com/money/story/5607/9973005",
+   "time": "2026-12-31T13:36:51+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "Techmeme",
+   "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+   "url": "https://www.techmeme.com/261230/p35#a261230p35",
+   "time": "2026-12-31T08:35:02+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+   "url": "https://www.techmeme.com/261230/p32#a261230p32",
+   "time": "2026-12-31T06:30:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Financial Times",
+   "title": "US urges companies to accelerate efforts to upgrade encryption",
+   "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+   "time": "2026-12-31T06:27:46+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Japan Times",
+   "title": "AI warnings trigger a push to replace world’s cryptography",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/",
+   "time": "2026-12-31T09:33:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
+   "time": "2026-12-31T12:06:17+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 9,
+  "regions": 5,
+  "media_weight": 15,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

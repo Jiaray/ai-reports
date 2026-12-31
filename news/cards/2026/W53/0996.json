@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0996",
+ "title": "假 IT 客服騙員工開遠端，80 分鐘搬走 43 GB 公司資料",
+ "line": "Unit 42 在一家公司確認三次入侵，惡意程式名為 SynkLoader",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-30T23:26:18+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Palo Alto Networks"
+  ],
+  "keyword": [
+   "SynkLoader",
+   "社交工程",
+   "遠端支援"
+  ]
+ },
+ "summary_html": "Palo Alto Networks 旗下 Unit 42 指出，有攻擊者假冒 IT 支援，透過外部聊天與語音通話，誘騙員工執行遠端支援工具與指令，在約 80 分鐘內從一家組織搬走超過 43 GB 資料到雲端。活動發生在 11 月 20 日至 12 月 10 日，研究人員在一家組織確認三次入侵，另有兩家的系統曾連到或查詢攻擊者的伺服器，總受害數不明。惡意程式 SynkLoader 是以可攜式 Python 執行的後門，有一次以「DefenderUpdate.bat」的名稱偽裝成 Defender 更新，另一次用自稱 FactAuth 的安裝檔，並會連到以太坊測試網路。",
+ "dive_html": "這類攻擊不靠漏洞，更新再勤也擋不住，防線在流程：規定 IT 不會主動從外部帳號來電，員工一律回撥內線確認。協作軟體可限制外部組織傳訊，並封鎖未核准的遠端工具。80 分鐘搬完也提醒，大量上傳雲端的告警要即時，不能隔天才看。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "至少一家組織確認遭入侵、兩家有連線跡象；Windows 環境"
+  },
+  {
+   "name": "處置",
+   "html": "限制外部聊天與未核准的遠端支援工具，檢查使用者資料夾下名稱隨機的 Python 目錄與排程工作"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "time": "2026-12-30T23:26:18+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1016",
+ "title": "VisionCoder：要 AI 把影片重建成可執行的 3D 物件，學懂物理",
+ "line": "只練單一物件重建，機器人操作成績也提升最多 5.2 個百分點",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "VisionCoder",
+   "物理模擬",
+   "Qwen4",
+   "強化學習"
+  ]
+ },
+ "summary_html": "論文提出「用程式當生成器」的訓練法：模型看完影片後，要寫出一段可執行的模擬程式，重建能互動的 3D 物件，再放進物理引擎檢查可行性、外觀與動態。這種做法不需要人工標註、參考程式或機器人軌跡，只要有 3D 素材就能擴充。研究者建立含 6,311 個物件、1,309 類的 VisionCoder-Sim，以 Qwen4-35B-A3B 為基礎訓練。模型只練單一物件重建，就能直接用到三個沒看過的領域：3DHarnessBench 的幾何誤差減少 37%，兩項空間問答各進步 3.4 與 2.5 個百分點，機器人操作最多進步 5.2 個百分點，推理 token 最多少 43%。",
+ "dive_html": "創新在把物理引擎當成自動改考卷的老師，答案對不對可以跑出來，不靠人標。副產品也實用：影片轉成可互動 3D 物件，正是遊戲原型需要的。限制是目前只有單一物件，多物件碰撞與柔軟材質，摘要沒有談到。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48731",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "url": "https://huggingface.co/papers/2612.48731",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+8",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

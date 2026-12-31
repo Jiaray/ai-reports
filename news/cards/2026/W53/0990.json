@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0990",
+ "title": "2026 資安回顧：CVE 破 11 萬筆增逾一倍，AI 讓攻擊方占上風",
+ "line": "比對修補程式找漏洞只要幾美元，修補一發布就是攻擊起跑點",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T06:20:06+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "數據發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "美國網路安全暨基礎設施安全局",
+   "Microsoft",
+   "Hugging Face"
+  ],
+  "keyword": [
+   "CVE",
+   "漏洞修補",
+   "AI 攻擊"
+  ]
+ },
+ "summary_html": "CSO Online 回顧 2026 年，指 AI 大幅壓低找漏洞與寫攻擊程式的成本。CVE 數量 12 月初已超過 11 萬筆，2025 全年約 4.8 萬筆；微軟今年已修補近 6,500 個漏洞，光 12 月就有 1,329 個。美國 CISA 的已遭利用清單成長 44%，從公開到利用由數週縮短為數小時。用 AI 找全新的零時差漏洞可能要花逾 10 萬美元，比對修補前後的差異卻只要幾美元，所以研究員 Costin Raiu 認為，剛修補的漏洞比零時差更危險。防守方則跟不上：Black Duck 統計，修補時間中位數為 28 至 39 天；Off-By-1 Labs 的實驗中，AI 產生的修補只有 26% 完整解決問題；Veracode 發現，44% 的 AI 生成程式碼含常見高風險漏洞。Hugging Face 調查入侵時，還遇到商用模型因安全限制拒絕分析證據。",
+ "dive_html": "對開發團隊最實際的改變，是把「更新公告當天」當成最危險的一天：對外服務要有數小時內上修補的流程，其餘才排週期。AI 寫的修補也要重測，不能看它說修好了就結案。各數據來自不同廠商，多半有產品要賣，看趨勢比看單一數字可靠。",
+ "image": {
+  "url": "https://www.csoonline.com/wp-content/uploads/2026/04/4163355-0-48497000-1777280744-shutterstock_2311984335.jpg?quality=50&strip=all&w=1024",
+  "source_url": "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
+  "name": "CSO Online"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "整體趨勢，不涉及單一產品；ICSDA 標為高危"
+  },
+  {
+   "name": "處置",
+   "html": "縮短對外系統修補週期、以已遭利用清單排優先序、人工複核 AI 產生的程式碼與修補"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI 讓攻擊方大贏,防守方被關小黑屋",
+   "url": "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
+   "time": "2026-12-31T06:20:06+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

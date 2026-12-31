@@ -5,8 +5,8 @@
  "line": "駭客利用員工憑證相關漏洞闖入獨立測試環境，FBI 已介入調查",
  "born_at": "2026-12-30T08:49:11+08:00",
  "first_reported_at": "2026-12-29T23:00:16+08:00",
- "updated_at": "2026-12-30T08:49:11+08:00",
- "version": 1,
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -464,13 +464,94 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "CNBC",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "time": "2026-12-31T02:24:15+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Verge",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "time": "2026-12-30T22:28:47+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "NPR News",
+   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "time": "2026-12-31T01:16:54+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "NPR",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "AP (Google News fallback)",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+   "time": "2026-12-31T03:17:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "AP",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Lab Security, Exfiltration and Cryptographic Risks: Google Gemini 4 code exfiltration",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-8",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "鈦媒體",
+   "title": "Google的Gemini被黑了，AI模型成了黑客的新目标",
+   "url": "https://www.tmtpost.com/8258999.html",
+   "time": "2026-12-31T11:06:36+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-31T14:48:21+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "CNBC 12 月 30 日報導，Alphabet 是用美國證管會 8-K 表的 1.05 項揭露這起事件，也就是公司認定對投資人「重大」的資安事件專用條款，但沒有說明重大在哪裡，也沒有列出財務或營運影響。揭露規則專家認為，考量的可能是被竊智慧財產的價值、商譽受損，以及在 AI 競爭上的長期風險。據 AINews 整理，Google 的說明至今沒有確認模型權重是否外流。",
+   "update": "Google 以「重大事件」條款申報 Gemini 4 程式碼遭竊，卻沒說明重大在哪裡",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 23,
+  "outlets": 27,
   "regions": 7,
-  "media_weight": 36,
+  "media_weight": 44,
   "community": {
    "hn": 0,
    "ptt": 35,

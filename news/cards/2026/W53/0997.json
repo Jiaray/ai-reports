@@ -1,0 +1,100 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0997",
+ "title": "Zoho 兩名員工帳號遭騙走，客戶發票與合約資料外洩",
+ "line": "密碼、卡號與應用程式內的業務資料沒有外流",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T02:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "IN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Zoho"
+  ],
+  "keyword": [
+   "社交工程",
+   "商業詐騙"
+  ]
+ },
+ "summary_html": "企業軟體商 Zoho 本週公告，攻擊者用社交工程接管兩名員工的工作帳號，並用其中一個帳號，從存放客戶紀錄的系統複製資料。可能外洩的包括姓名、職稱、電子郵件、電話、公司名稱與地址，以及訂閱、續約、發票、付款與合約內容，也可能含客戶與業務、客服的往來紀錄。公司說，密碼、權杖、卡號、銀行帳號，以及客戶存在應用程式裡的業務資料都沒有外流，兩個帳號已鎖定，並會直接聯絡受影響的客戶；公告沒有說明人數。Zoho 提醒，不要理會要求改匯款帳戶的信件或電話，並強調不會在電話或郵件中索取密碼與驗證碼。",
+ "dive_html": "對客戶來說，危險不在帳號而在付款：攻擊者手上有真實的發票金額與續約日，假催款信會很難分辨。用 Zoho 的公司應立刻通知會計，凡是更改收款帳戶一律用既有電話回撥確認。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+  "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "部分 Zoho 客戶的聯絡、發票、合約資料，人數未公布"
+  },
+  {
+   "name": "處置",
+   "html": "Zoho 已關閉存取並鎖定兩個帳號；付款變更請以既有管道確認"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "time": "2026-12-31T09:18:44+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "iThome 資安",
+   "title": "Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩",
+   "url": "https://www.ithome.com.tw/news/181829",
+   "time": "2026-12-31T02:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

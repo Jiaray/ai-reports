@@ -1,0 +1,88 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0977",
+ "title": "LibreOffice 修補 13 個漏洞，伺服器自動預覽文件就可能中招",
+ "line": "研究者靠一份特製文件，在企業聊天平台的伺服器上執行程式碼",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-30T23:41:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "LibreOffice",
+   "Codean"
+  ],
+  "keyword": [
+   "LibreOffice",
+   "Apache OpenOffice",
+   "文件預覽"
+  ]
+ },
+ "summary_html": "荷蘭資安公司 Codean 的研究者 Thomas Rinsma 與 Edoardo Geraci 公開報告，指出 LibreOffice 有 13 個漏洞。許多線上服務會在背景用它產生文件縮圖或轉檔，伺服器會自動打開使用者上傳的檔案。研究者利用這點，只上傳一份特製文件，就在一個大型企業聊天平台上執行程式碼，過程不需要任何人點開；部分雲端儲存與文件管理服務也受影響，報告沒有點名。漏洞同樣存在於桌面版，最嚴重的只要開啟文件就會執行指令，其他還包括繞過巨集保護、讀寫檔案。10 月底發布的 26.8.2 版已全部修補，部分漏洞也影響 Apache OpenOffice，10 月的 4.1.17 版已更新。研究者說，還不是所有 Linux 發行版都拿到修補。",
+ "dive_html": "最該檢查的不是員工電腦，而是自家服務裡負責轉檔、產生預覽圖的容器映像檔，那裡常裝著很久沒更新的 LibreOffice。先更新，再把轉檔程序放進不能連外、沒有憑證的隔離環境，之後再出現類似漏洞也能限制損害。",
+ "image": {
+  "url": "https://pics.computerbase.de/1/2/6/7/5/3-896ad8bdde9cc9ca/article-1280x720.0ff11ffb.jpg",
+  "source_url": "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/",
+  "name": "ComputerBase"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "LibreOffice 26.8.2 之前版本，部分漏洞也影響 Apache OpenOffice；CVE 編號與嚴重度原文未提供；利用狀態：未說明"
+  },
+  {
+   "name": "處置",
+   "html": "升級到 LibreOffice 26.8.2；Apache OpenOffice 升級到 4.1.17"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ComputerBase",
+   "title": "LibreOffice: 13 Schwachstellen ermög­lichen weitrei­chende Angriffe",
+   "url": "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/",
+   "time": "2026-12-30T23:41:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1015",
+ "title": "WorldBind：替影片世界模型加上可靠記憶，走回原地場景不變樣",
+ "line": "只有多個視角一致時才更新 3D 幾何，避免錯誤愈積愈多",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "WorldBind",
+   "世界模型",
+   "3D 記憶"
+  ]
+ },
+ "summary_html": "影片世界模型在鏡頭移動後再回到原處，場景常會走樣。論文指出，現有的 3D 記憶靠空間距離配對表面，容易誤併、誤分並覆蓋舊資料；檢索式記憶則缺少一致的 3D 對齊，漂移的畫面會污染後續生成。WorldBind 採混合記憶，用小面片記錄 3D 幾何，並連到歷史關鍵影格的紋理。它在 2D 畫面追蹤對應關係，只有多視角光線一致時才更新幾何，外觀則固定參考較早、可信的影格。作者稱，在記憶受損、多次重訪與長距離漫遊測試中，都勝過現有兩類系統，且記憶用量精簡。",
+ "dive_html": "新意是「寧可不更新，也不要寫錯」，把長時間生成的問題當成資料可信度來處理。若要用生成場景做遊戲原型，回頭路不變樣是基本門檻。摘要沒有給出量化差距與生成速度，能否即時互動仍不清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47186/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47186",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+   "url": "https://huggingface.co/papers/2612.47186",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1013",
+ "title": "Reelvolve：讓 AI 自己做實驗，學會怎麼用 3D 程式指揮影片模型",
+ "line": "自我演化後，總分比初始代理高 6% 至 7.1%",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "Reelvolve",
+   "影片生成",
+   "自我改進"
+  ]
+ },
+ "summary_html": "有些影片代理會先用 3D 程式排好場景、算出粗略的代理影片，再交給影片模型生成。論文指出這種合作有兩難：影片模型可能不照程式指定的互動時機，也可能太忠實地複製代理影片的粗糙外觀。Reelvolve 讓代理自己做對照實驗，從結果決定該修改行為指令、開發可重用工具，還是重整流程，並把驗證過的程式與心得一起傳給下一代。研究者另提出 CVRSI-Bench 評測自我改進能力。實驗中，總分在搭配 MiniMax H3 時比初始代理高 7.1%，搭配 Seedance 2.5 時高 6.0%。",
+ "dive_html": "有意思的是讓代理學「該控制多少」，而不是一味加強控制，換影片模型時也能重新摸索。進步幅度屬於個位數，演化過程要耗掉多少生成費用，摘要沒有說明，這會決定小團隊用不用得起。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45391/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.45391",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "url": "https://huggingface.co/papers/2612.45391",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+14",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

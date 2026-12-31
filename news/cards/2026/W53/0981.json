@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0981",
+ "title": "Claude Opus 5.6 傳取消零資料保留，企業須接受保存 30 天或申請例外",
+ "line": "據 AINews 整理，被安全系統標記的提示最長可保存 2 年",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T14:33:49+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Palantir",
+   "OpenAI"
+  ],
+  "keyword": [
+   "Claude Opus 5.6",
+   "零資料保留",
+   "ZDR"
+  ]
+ },
+ "summary_html": "據 AINews 整理 X 用戶 @choblin29 的說法，Anthropic 已不再對 Claude Opus 5.6 普遍提供「零資料保留」（ZDR）。原本採用這項保證的客戶，直接呼叫 API 會收到 HTTP 400 錯誤，透過 Google Cloud 則是 403，除非個別取得例外，或接受提示與輸出保存 30 天；被安全系統標記的提示最長保存 2 年，安全分數保存 7 年。影響所及，Palantir 的平台據稱會擋下所有沒有 ZDR 的 Anthropic 模型，Opus 5.6 因此無法使用；與客戶簽有不儲存條款的新創 day.ai，也得逐一取得豁免才能上線。Twin Sun 執行長 Dave Lane 稱這是「信任的侵蝕」。OpenAI 則推銷連自家員工都看不到內容的加密推論服務。整理中沒有 Anthropic 的說明。",
+ "dive_html": "對簽有保密或個資條款的公司，這比模型強弱更直接：原本能用的合約基礎可能不成立。升級到 Opus 5.6 前，應先確認自家帳號目前適用哪種保存條件，並查客戶合約有沒有禁止第三方留存。這則消息的源頭是單一用戶整理，條款細節要以 Anthropic 正式文件為準。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Anthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals: Zero-Data-Retention (ZDR) revoked for Claude Opus 5.6",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-2",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

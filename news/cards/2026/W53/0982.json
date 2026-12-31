@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0982",
+ "title": "阿里 Qwen-Image-3.5 改圖並列第三，每張輸出 0.012 美元起",
+ "line": "同一模型可生圖、改圖與多輪編輯，支援透明背景",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T14:33:49+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸",
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "網路平台",
+   "軟體與雲端"
+  ],
+  "org": [
+   "阿里巴巴"
+  ],
+  "keyword": [
+   "Qwen-Image-3.5",
+   "圖像編輯",
+   "Arena"
+  ]
+ },
+ "summary_html": "據 AINews 整理，阿里巴巴推出 Qwen-Image-3.5，把文字生圖、圖生圖與多輪編輯併在同一個模型。官方稱連續編輯 100 輪以上仍能維持像素穩定，最多融合 10 張參考圖，可直接輸出帶透明通道的圖，解析度最高 420 萬像素。價格是輸入每張 0.008 美元，輸出 1K 圖 0.012 美元、2K 圖 0.024 美元；前一代 3.0-Pro 的 1K 輸出是每千張 40 美元。第三方評測方面，它在 Arena 的圖片編輯榜以 1,481 分並列第三、多圖編輯第四；Artificial Analysis 則排圖片編輯第五、文字生圖第八。目前可在 QwenCloud 與 fal 使用。同一期電子報標題提到，這次的模型不再開放權重。",
+ "dive_html": "對做遊戲與網頁素材的團隊，實用處在原生透明背景與低價：1K 輸出單價約是前代的三成，適合大量試稿。代價是不開放權重，無法自架或微調，素材得送上雲端。「100 輪不走樣」是官方說法，導入前最好拿自己的角色圖連續改幾十次驗證。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Multimodal and Open-Weight Model Releases: Qwen-Image-3.5, Kimi K3.2 Flash and Edge Speech: Qwen-Image-3.5",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-4",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

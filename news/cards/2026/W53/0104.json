@@ -5,8 +5,8 @@
  "line": "分析指檢查只在帳號登入模式執行，實際上傳哪些內容仍未確認",
  "born_at": "2026-12-28T14:47:08+08:00",
  "first_reported_at": "2026-12-28T10:32:15+08:00",
- "updated_at": "2026-12-30T08:49:11+08:00",
- "version": 6,
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 7,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -570,6 +570,69 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "ComputerBase",
+   "title": "Claude Desktop: Umber Finch war offen­bar nicht allein",
+   "url": "https://www.computerbase.de/news/apps/claude-desktop-hinweise-auf-zwei-weitere-fingerprinting-verfahren-bei-anthropic.101045/",
+   "time": "2026-12-31T05:55:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "ComputerBase",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Anthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals: Additional device fingerprinting found in Claude Desktop",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-1",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "time": "2026-12-31T09:14:32+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "399 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
+   "family": "reddit.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "time": "2026-12-31T13:56:02+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "123 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51129158",
+   "family": "hallattorneys.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "time": "2026-12-31T12:22:03+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "204 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "family": "declauding.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
  "log": [
@@ -618,6 +681,15 @@
    "update": "Anthropic 說明 Claude 暗查裝置測試 12 月 15 日至 27 日執行，工程師道歉承認檢測過頭",
    "refocus": false,
    "dive_html": "原本缺的外部查核有了第一份：研究者認為 macOS 版不像間諜軟體，但能把裝置綁定到硬體金鑰，辨識力不低。這也是今年第二次事後才撤下，問題已從單一模組變成揭露慣例。"
+  },
+  {
+   "at": "2026-12-31T14:48:21+08:00",
+   "kind": "supplement",
+   "version": 7,
+   "html": "Umber Finch 模組移除後，開發者檢查新版 macOS 的 Claude 桌面程式，指出還有兩套辨識裝置的機制。據 AINews 與 ComputerBase 整理，一套是第三方防詐廠商 Sift 的程式，透過一個 1×1 像素的圖片請求，把約 77 至 79 項參數（螢幕尺寸、記憶體、CPU 執行緒數、時區等）送到 Anthropic 的網域；另一套代號 Glistening Summit，會讀取 23 項瀏覽器與裝置屬性，部分邏輯放在加密的 WebAssembly 裡。兩者在更新後是否仍在執行，還沒有確認；Anthropic 網站有把 Sift 列為多數產品使用的廠商。12 月 30 日，美國加州北區聯邦法院收到一件針對 Claude 桌面版隱私的集體訴訟起訴狀（Boswell v. Anthropic），內容目前只是原告的指控，法院尚未認定事實，也還沒核准集體訴訟。",
+   "update": "Claude 桌面版被指另有兩套裝置辨識機制，美國用戶對 Anthropic 提起隱私集體訴訟",
+   "refocus": false,
+   "dive_html": "爭議從一個已下架的模組，擴大成「還有哪些沒說清楚」，並首度進入法院。Sift 屬於公開列出的防詐廠商，性質和未揭露的測試不同，兩者應分開看；訴訟若進入證據開示，實際蒐集與保存範圍才可能有可核對的答案。"
   }
  ],
  "heat": {

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1009",
+ "title": "LYNIC：讀 209 萬次住院紀錄，預測病人下一步的醫療世界模型",
+ "line": "在兩家醫院 606 項預測與檢索任務上測試，不必重新訓練就能通用",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "LYNIC",
+   "世界模型",
+   "電子病歷"
+  ]
+ },
+ "summary_html": "論文提出 LYNIC，一個學習住院病程變化的醫療世界模型。研究者整理 5.064 億筆臨床事件，用 149 萬名病人、209 萬次住院紀錄預先訓練，把超過 5.3 萬個診斷、用藥、檢驗與處置概念，連同自由文字病歷放進同一個表示空間。模型以自監督方式學習預測「下一個臨床事件何時發生、會是什麼」，再把已發生與預測的事件合成病人表示。測試涵蓋兩家醫院 37,074 名病人、10 類共 606 項任務，凍結的表示就能支援病人分型、風險評估與出院後預後預測，也能當搜尋引擎，用文字條件找出相似病程或符合收案條件的病人。",
+ "dive_html": "新意在把不規則的時間間隔也當成學習目標，而不只預測診斷碼，比較貼近病房的實際節奏。最快能落地的可能是找臨床試驗收案對象，錯了還有人複核。摘要沒有給出與既有模型的差距，也沒說明換到不同國家的病歷系統是否仍有效。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47620",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://huggingface.co/papers/2612.47620",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "+25",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

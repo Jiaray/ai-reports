@@ -1,0 +1,137 @@
+{
+ "schema": 4,
+ "id": "2026-W53-0985",
+ "title": "紐時：SpaceX 工程師暗用 Claude 訓練 Grok，馬斯克否認",
+ "line": "Anthropic 投訴後，SpaceX 切斷員工權限並叫停數百人參與的專案",
+ "born_at": "2026-12-31T14:48:21+08:00",
+ "first_reported_at": "2026-12-31T02:09:34+08:00",
+ "updated_at": "2026-12-31T14:48:21+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "企業經營"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波",
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "航太與國防"
+  ],
+  "org": [
+   "SpaceX",
+   "Anthropic",
+   "Tesla",
+   "OpenAI"
+  ],
+  "person": [
+   "馬斯克"
+  ],
+  "keyword": [
+   "蒸餾",
+   "Grok",
+   "Claude"
+  ]
+ },
+ "summary_html": "《紐約時報》訪問十多名 SpaceX 現任與前任員工後報導，該公司工程師一年多來用 Anthropic 的 Claude 改進自家聊天機器人 Grok，有人直接把 Claude 的回答上傳到 Grok，也就是用別家模型的輸出訓練自己模型的「蒸餾」。Anthropic 的服務條款禁止這種做法。今年 1 月 Anthropic 切斷權限後，部分工程師改用個人帳號，帳號被封再轉向 Blackbox AI 等第三方服務。上個月 Anthropic 高層向 SpaceX 投訴，SpaceX 隨後切斷員工權限，並叫停涉及數百人的訓練專案；特斯拉員工也一度失去權限。馬斯克在 X 上說報導不實，權限中斷是因為「受污染數據」的爭議，幾天內就恢復，特斯拉並已和 Anthropic 簽下長期協議。Anthropic 與 OpenAI 拒絕置評。報導也指出，Anthropic 預計每月付 30 億美元，租用馬斯克旗下資料中心的算力。",
+ "dive_html": "<strong>各方看法</strong>：SpaceX 與特斯拉員工上月確實一度失去 Claude 的使用權限。《紐約時報》引述的員工說，原因是 Anthropic 發現工程師大量蒸餾其模型並提出投訴。馬斯克否認，稱那是資料歸屬的爭議，用過 AI 工具不代表對方擁有你的智慧財產。Anthropic 沒有公開說明。<br><strong>我的看法</strong>：我認為雙方都不想把事情鬧大。Anthropic 的條款寫明禁止蒸餾，卻又每月付 30 億美元向馬斯克租算力，還和特斯拉簽了長期約，翻臉的代價太高。這也讓外界很難指望當事人自己把事實講清楚；沒有法院或第三方查核，蒸餾禁令對大客戶恐怕只剩談判籌碼的作用。",
+ "image": {
+  "url": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-articleLarge.jpg",
+  "source_url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/",
+  "name": "紐約時報中文網"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "紐約時報中文網",
+   "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+   "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/",
+   "time": "2026-12-31T12:54:09+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "New York Times",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "RFI 中文",
+   "title": "SpaceX工程师秘密利用Anthropic人工智能模型训练Grok",
+   "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261230-spacex%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%A7%98%E5%AF%86%E5%88%A9%E7%94%A8anthropic%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83grok",
+   "time": "2026-12-31T04:03:59+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Industry, Policy and Competitive Disputes: xAI Claude distillation report vs. Musk rebuttal",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-16",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "time": "2026-12-31T02:09:34+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "500 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "family": "New York Times",
+   "kind": "media",
+   "region": "北美",
+   "rank": 1
+  },
+  {
+   "name": "CNBC",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "time": "2026-12-31T03:43:26+08:00",
+   "added_at": "2026-12-31T14:48:21+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 7,
+  "community": {
+   "hn": 500,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
