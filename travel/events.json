@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "breaks": [
   {
    "from": "2027-01-01",
@@ -41,6 +41,11 @@
    "from": "2027-12-24",
    "to": "2027-12-26",
    "name": "行憲紀念日"
+  },
+  {
+   "from": "2027-12-31",
+   "to": "2028-01-02",
+   "name": ""
   }
  ],
  "events": [
@@ -952,7 +957,7 @@
      "edition": 2027,
      "main": true,
      "name": "嘉年華全期",
-     "note": "最推薦 2/4–2/9，表演每天都有；水上遊行只有 1/24",
+     "note": "最推薦 2/4–2/9，表演每天都有；百船遊行只有 1/24",
      "spans": [
       [
        "2027-01-23",
@@ -973,12 +978,12 @@
        "url": "https://carnevale.venezia.it/en/news/2026/i-carnevali-del-mondo-si-incontrano-in-laguna-portando-le-tradizioni-carnascialesche-dei-cinque-continenti/"
       }
      ],
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     },
     {
      "edition": 2027,
      "main": false,
-     "name": "水上遊行",
+     "name": "開幕水上遊行",
      "note": "上午 11 點左右在海關角集合",
      "spans": [
       [
@@ -995,7 +1000,7 @@
        "url": "https://carnevale.venezia.it/festa-veneziana-corteo-acqueo-carnevale/"
       }
      ],
-     "checked": "2026-12-25"
+     "checked": "2026-12-31"
     },
     {
      "edition": 2027,
@@ -1021,17 +1026,21 @@
        "url": "https://carnevale.venezia.it/arsenale-water-show/"
       }
      ],
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     },
     {
      "edition": 2027,
      "main": false,
      "name": "瑪麗節",
-     "note": "1/30 坐船亮相，2/9 在聖馬可廣場宣布當年的瑪麗",
+     "note": "1/30 坐船亮相，2/7 梅斯特雷遊行，2/9 公布瑪麗",
      "spans": [
       [
        "2027-01-30",
        "2027-01-30"
+      ],
+      [
+       "2027-02-07",
+       "2027-02-07"
       ],
       [
        "2027-02-09",
@@ -1047,13 +1056,13 @@
        "url": "https://carnevale.venezia.it/festa-delle-marie-2027/"
       }
      ],
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     },
     {
      "edition": 2027,
      "main": false,
      "name": "街頭表演",
-     "note": "1/23–1/24 只有預演；節目可能調整",
+     "note": "1/23–1/24 只有搶先場；節目可能調整",
      "spans": [
       [
        "2027-01-30",
@@ -1073,7 +1082,7 @@
        "url": "https://carnevale.venezia.it/venice-carnival-street-show/"
       }
      ],
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     },
     {
      "edition": 2027,
@@ -1099,7 +1108,7 @@
        "url": "https://carnevale.venezia.it/carnival-official-dinner-show/"
       }
      ],
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     }
    ],
    "cc": "IT",
@@ -1108,7 +1117,7 @@
    "types": [
     "祭典"
    ],
-   "line": "最後六天每晚有水上秀、天天有街頭表演，閉幕日公布當年的嘉年華女主角",
+   "line": "看人戴面具穿古裝，最後六天每晚水上秀、天天街頭表演，閉幕日公布當年女主角",
    "official": "https://carnevale.venezia.it/",
    "rhythm": "每年大齋期前兩週多，最後一天是肥胖星期二；日期跟著復活節移動（2026 年 1/31–2/17，2027 年 1/23–2/9）",
    "areas": [],
@@ -1145,7 +1154,7 @@
      ]
     },
     {
-     "text": "水上遊行只有 1/24 一天：約一百艘裝飾過的手划船在海關角集合，沿大運河划到里亞爾托橋，由紙漿做的大老鼠「Pantegana」領頭。",
+     "text": "開幕的水上遊行在 1/24：約一百艘裝飾過的手划船在海關角集合，沿大運河划到里亞爾托橋，由紙漿做的大老鼠「Pantegana」領頭。",
      "srcs": [
       {
        "label": "官網：水上遊行",
@@ -1190,15 +1199,19 @@
      ]
     },
     {
-     "text": "建議：想看水上遊行就得開幕週末到：1/23 在聖馬可廣場以化裝舞會開幕，1/24 是水上遊行，只有這一天；街頭表演那兩天還只是預演。",
+     "text": "建議：想看約一百艘船的開幕水上遊行，就要 1/24 到；趕不上的話，1/30 和 2/9 下午，瑪麗們也會坐船走大運河。",
      "srcs": [
       {
-       "label": "官網公告",
-       "url": "https://carnevale.venezia.it/en/news/2026/i-carnevali-del-mondo-si-incontrano-in-laguna-portando-le-tradizioni-carnascialesche-dei-cinque-continenti/"
+       "label": "官網：1/30 坐船遊行",
+       "url": "https://carnevale.venezia.it/evento/la-festa-delle-marie-il-corteo-acqueo/"
       },
       {
-       "label": "官網：街頭表演",
-       "url": "https://carnevale.venezia.it/venice-carnival-street-show/"
+       "label": "2/9 坐船遊行",
+       "url": "https://carnevale.venezia.it/evento/marie-dei-nicoloti-corteo-e-presentazione-ufficiale-della-maria-del-carnevale-di-venezia/"
+      },
+      {
+       "label": "官網：水上遊行",
+       "url": "https://carnevale.venezia.it/festa-veneziana-corteo-acqueo-carnevale/"
       }
      ]
     },
@@ -1229,19 +1242,19 @@
      "opens": "",
      "ends": "2027/02/09",
      "state": "快賣完",
-     "note": "650 歐元起，滿 18 歲、穿古裝才能進場；不能退、改、轉讓；2/4–2/8 標「剩餘少」。不訂也能看街頭表演與水上遊行",
+     "note": "650 歐元起，滿 18 歲、穿古裝才能進場；不能退、改、轉讓；12/31 只有 1/31 那場餘票多，其他場都標「剩餘少」。不訂也能看街頭表演與水上遊行",
      "url": "https://carnevale.venezia.it/carnival-official-dinner-show/",
-     "checked": "2026-12-25"
+     "checked": "2026-12-31"
     },
     {
      "item": "軍械庫水上秀",
      "must": false,
      "opens": "",
      "ends": "2027/02/09",
-     "state": "未開賣",
-     "note": "14 歐元起；官網只寫即將開賣，沒寫哪天",
+     "state": "買得到",
+     "note": "14 歐元起；對號入座，不能退、改、轉讓；12/31 每一場都還有很多位子",
      "url": "https://carnevale.venezia.it/arsenale-water-show/",
-     "checked": "2026-12-24"
+     "checked": "2026-12-31"
     }
    ],
    "nobook": null,
