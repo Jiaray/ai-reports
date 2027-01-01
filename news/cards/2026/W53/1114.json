@@ -5,8 +5,8 @@
  "line": "該國每年收到逾 30 億美元家庭匯款，人道援助有例外",
  "born_at": "2026-12-31T15:01:55+08:00",
  "first_reported_at": "2026-12-31T10:15:35+08:00",
- "updated_at": "2026-12-31T15:01:55+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T08:54:57+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -53,7 +53,11 @@
  },
  "summary_html": "美國總統川普 12 月 30 日簽署行政命令，禁止從美國匯款、經由美國匯款，或由美國人從任何地方匯款到索馬利亞。白宮事實清單說，目的是避免資金流入與蓋達組織有關的恐怖組織青年黨；命令是在歐巴馬時期兩項國家緊急狀態的基礎上擴大。美國政府公務、部分人道援助與特定商業活動可以例外，財政部長也能另發許可，任何規避行為都在禁止之列。白宮指出，索馬利亞每年收到逾 30 億美元的個人家庭匯款，並稱常遭青年黨攔截。報導與公告沒有提到索馬利亞政府或移民團體的反應。",
  "dive_html": "家庭匯款規模龐大，禁令最直接的影響是仰賴親友寄錢買食物、付學費的家庭，資金可能轉往更難監管的地下管道。真正要看財政部的許可尺度：若小額生活費能申請例外，衝擊會小很多。",
- "image": null,
+ "image": {
+  "url": "https://s.rfi.fr/media/display/373a1168-04f9-11f2-9021-595a5dbdf734/w:1280/p:16x9/AFP-20260619-AA-19062026-2837180-v1-HighRes-OneOfTheLargestAndBusiestCommercial.jpg",
+  "source_url": "https://www.rfi.fr/en/africa/20261231-somali-families-face-hardship-as-trump-bans-money-transfers-from-us",
+  "name": "RFI Africa"
+ },
  "fields": [],
  "sources": [
   {
@@ -91,13 +95,46 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "Axios",
+   "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+   "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+   "time": "2027-01-01T02:09:36+08:00",
+   "added_at": "2027-01-01T08:54:57+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "RFI Africa",
+   "title": "Somali families face hardship as Trump bans money transfers from US",
+   "url": "https://www.rfi.fr/en/africa/20261231-somali-families-face-hardship-as-trump-bans-money-transfers-from-us",
+   "time": "2026-12-31T21:08:30+08:00",
+   "added_at": "2027-01-01T08:54:57+08:00",
+   "heat_raw": "",
+   "family": "France 24／RFI",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T08:54:57+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Axios 指出，這項禁令比美國對北韓、古巴匯款的限制還嚴，而索馬利亞是美國的反恐夥伴。財政部 12 月 30 日已發出許可，企業付款可持續到 3 月 3 日；人道團體與企業也可另外申請。命令稱青年黨幾乎從每一美元匯款抽成，但白宮沒有提供資料佐證。調查明尼蘇達州詐領補助案的聯邦檢察官 2025 年 12 月曾說，沒有證據顯示被告有意資助恐怖主義。",
+   "update": "川普禁匯款索馬利亞比對北韓還嚴，企業付款可寬限到 3 月 3 日",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 3,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 0,

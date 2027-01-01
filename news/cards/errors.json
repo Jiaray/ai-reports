@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "next_id": 267,
+ "next_id": 269,
  "items": [
   {
    "id": "E1",
@@ -4347,6 +4347,35 @@
     "log_index": 1
    },
    "found_at": "2027-01-01T08:50:43+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E267",
+   "kind": "duplicate",
+   "cards": [
+    "2026-W53-1111",
+    "2026-W53-0717"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "兩張卡掛了同一篇報導（CNBC：Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes）",
+   "proposed": {},
+   "found_at": "2027-01-01T08:54:57+08:00",
+   "resolved_at": null
+  },
+  {
+   "id": "E268",
+   "kind": "merged",
+   "cards": [
+    "2026-W53-1099"
+   ],
+   "found_by": "program",
+   "status": "suspected",
+   "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.03）",
+   "proposed": {
+    "log_index": 1
+   },
+   "found_at": "2027-01-01T08:54:57+08:00",
    "resolved_at": null
   }
  ]
