@@ -1,0 +1,82 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1470",
+ "title": "分析者指 Kimi K2.5、MiniMax M4 報告的訓練曲線是程式補出來的",
+ "line": "插值加固定亂數就能重現圖中數據，月之暗面已改圖並縮減資料點",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T10:03:22+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "調查揭露",
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "月之暗面",
+   "MiniMax"
+  ],
+  "keyword": [
+   "Kimi K2.5",
+   "MiniMax M4",
+   "訓練曲線",
+   "OCRBench"
+  ]
+ },
+ "summary_html": "據 AINews 整理，X 用戶 @loveCDaily 分析兩份中國模型的技術報告，發現部分訓練曲線能用「插值加固定種子的高斯雜訊」重現。Kimi K2.5 報告圖 2 的 OCRBench 曲線，用 28 個控制點做三次樣條插值、再加上種子 42 的雜訊，就與其餘 53 個點全部吻合，最大誤差只有 3.84×10⁻¹²。月之暗面 12 月 29 日提交「修正錯誤插值」，arXiv 第三版把資料點由 81 個減為 28 個。MiniMax M4 報告圖 17 的四條評測曲線也能用同類方法重現，三條輸出長度曲線同樣吻合。整理內容沒有提到 MiniMax 的回應。",
+ "dive_html": "誤差小到 10⁻¹²，幾乎不可能是巧合，顯示圖上多數的點不是實際量測值。但這不等於模型成績造假：控制點可能是真的，只是把圖畫得比實驗密。讀技術報告時，應把曲線的平滑與波動當成示意，改看有沒有公開原始紀錄，以及第三方能不能重測。",
+ "image": {
+  "url": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
+  "source_url": "https://latent.space/p/ainews-grok-5/#item-40",
+  "name": "Latent Space AINews"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Research Breakthroughs, Eval Integrity and Benchmark Economics: Synthetic training curves in Kimi K2.5 and MiniMax M4 reports",
+   "url": "https://latent.space/p/ainews-grok-5/#item-40",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

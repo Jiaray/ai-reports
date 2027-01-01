@@ -5,8 +5,8 @@
  "line": "Anthropic 投訴後，SpaceX 切斷員工權限並叫停數百人參與的專案",
  "born_at": "2026-12-31T14:48:21+08:00",
  "first_reported_at": "2026-12-31T02:09:34+08:00",
- "updated_at": "2026-12-31T14:48:21+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -157,13 +157,47 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+   "url": "https://www.ithome.com/1/050/761.htm",
+   "time": "2027-01-01T14:02:44+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Distillation Rumors Rebutted by Independent Failure Analysis: In response to community rumors alleging Grok 5 was distilled from Anthropic…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-22",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "SemiAnalysis 創辦人 Dylan Patel 1 月 1 日發文，認為 Grok 5 不是從 Claude 蒸餾而來。他用自家 GDPx 評測比較 11 個領域，Grok 5 與 Claude Opus 5.6 的強弱項並不重合：資安是 59.3 分對 11.1 分，晶片設計則是 20.9 分對 61.0 分。馬斯克轉發並回應「完全正確」。X 用戶 Mo Bavarian 傾向同意這個判斷，但指出這種分析排除不了蒸餾：若同時向多個模型蒸餾，再混入自有資料，成績本來就未必像任何一個來源。",
+   "update": "SemiAnalysis 稱 Grok 5 強弱項與 Claude 不同、不像蒸餾，馬斯克轉發認同",
+   "refocus": false,
+   "dive_html": "原本沒有第三方查核，現在有了一份分析。不過它談的是 Grok 5 的成績輪廓，回答不了《紐約時報》報導的另一件事：員工有沒有違反條款把 Claude 的回答上傳到 Grok。"
+  }
+ ],
  "heat": {
-  "outlets": 4,
-  "regions": 3,
-  "media_weight": 10,
+  "outlets": 5,
+  "regions": 4,
+  "media_weight": 11,
   "community": {
    "hn": 500,
    "ptt": 0,

@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1488",
+ "title": "Dropout Forcing：訓練時隨機遮住舊畫面，AI 長片較不會愈生愈歪",
+ "line": "60 秒與 240 秒影片的畫質與穩定度都改善，每段延遲少 11.1%",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "Dropout Forcing",
+   "自迴歸影片生成",
+   "KV 快取"
+  ]
+ },
+ "summary_html": "逐段生成影片的模型會參考先前畫面保持連貫，但舊畫面的錯誤也會一路傳下去。Dropout Forcing 想讓模型別太依賴這些不完美的歷史。研究者發現，直接固定丟掉一部分歷史資料行不通：同一批內容會永遠看不到，也會讓注意力權重產生偏差。他們改成每個去噪步驟重新抽選遮罩，而且只對歷史的「值」做隨機丟棄，保留全部的「鍵」，讓注意力的期望輸出不變。這樣訓練的模型習慣了不完整的歷史，生成時也能直接丟掉部分快取。套用到 Self Forcing、Causal Forcing 與 LongLive 三種方法，60 秒與 240 秒影片的畫質、動態與穩定度都提升，每段延遲減少 11.1%。",
+ "dive_html": "它的吸引力在簡單：不改模型架構，只改訓練時丟資料的方式，既有的長影片模型較容易採用。加速只有一成，真正的價值在四分鐘長度仍能維持品質。論文摘要沒說丟掉歷史後，角色離開再回來會不會走樣，做劇情片的人應先測這一點。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49296/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.49296",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "url": "https://huggingface.co/papers/2612.49296",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "+5",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

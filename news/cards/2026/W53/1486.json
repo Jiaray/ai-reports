@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1486",
+ "title": "webProgramBench：要 AI 照著網站重做一套，五款頂尖模型全沒過關",
+ "line": "40 個真實應用只准操作、不給原始碼，沒有一個達到 95% 通過率",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "webProgramBench",
+   "編碼代理",
+   "黑箱測試",
+   "評測基準"
+  ]
+ },
+ "summary_html": "webProgramBench 測試編碼代理能不能只靠操作一個運作中的網站，從零重建出可部署的版本。代理看不到原始碼，必須自己探索功能再實作。過去的評測多半看畫面像不像，或只抽查部分功能，容易被只有外觀的假網站騙過；這套方法改成同時驗證介面、後端服務與資料儲存。題目有 40 個真實應用，分屬六個領域，參考實作合計 1,851 萬行程式碼，並自動產生 14,302 個可執行測試、52.6 萬條檢查。研究者測試五款領先的語言模型，沒有任何一款在任何一個應用上達到 95% 的測試通過率，也就是「接近完整重建」的門檻。",
+ "dive_html": "它抓住了現行展示最常見的漏洞：畫面做得像，不代表資料真的存得進去。對想用 AI 仿製或重寫舊系統的團隊，驗收時應把後端與資料保存一起測。不過 95% 是很高的門檻，論文摘要沒有給各模型的實際分數，看不出是差一點還是差很多。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.44359",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "url": "https://huggingface.co/papers/2612.44359",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

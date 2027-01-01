@@ -5,8 +5,8 @@
  "line": "追蹤程式掛在 Anthropic 網域下，標題連同帳號代碼與約 75 項裝置特徵一起送出",
  "born_at": "2026-12-31T20:49:29+08:00",
  "first_reported_at": "2026-12-31T12:22:46+08:00",
- "updated_at": "2026-12-31T20:49:29+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -93,13 +93,83 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+   "url": "https://www.ithome.com/1/050/742.htm",
+   "time": "2027-01-01T13:17:07+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Client Telemetry, Privacy Incidents and Routing Disputes: Anthropic Sift Science tracking fallout",
+   "url": "https://latent.space/p/ainews-grok-5/#item-35",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "url": "https://www.techmeme.com/261231/p27#a261231p27",
+   "time": "2027-01-01T12:15:02+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Rappler",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://www.rappler.com/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+   "time": "2027-01-01T12:03:48+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "0 comments",
+   "family": "Rappler",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "time": "2027-01-01T11:14:44+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Anthropic 1 月 1 日承認，誤把聊天標題、網頁網址與位置等不必要的資料傳給防詐服務商 Sift，最早可追溯到 2024 年 6 月。網址可能帶有預先填入的提示詞或搜尋文字；手機用戶若開啟定位，2025 年 9 月到 2026 年 7 月間的 App 可能已收集裝置位置。公司說 Sift 正在刪除資料，並承諾不拿標題訓練模型。用戶須把手機 App 更新到 1.260709 以上，網頁版要重新整理所有分頁，桌面版要重新啟動。技術長 Rahul Patil 為處理方式與延遲告知致歉，將稽核資料蒐集做法與供應商，並公布隱私原則與審查結果。",
+   "update": "Anthropic 承認兩年半來誤把聊天標題、網址與位置傳給防詐公司 Sift",
+   "refocus": false,
+   "dive_html": "原本只有一名研究者的裝置紀錄、沒有公司回應，現在 Anthropic 已承認，範圍也從桌面版擴大到網頁與手機。光更新 App 不能收回已送出的資料，用戶可以先回頭看標題與提示詞裡有沒有機密；供應商稽核結果何時公布，報導沒有說明。"
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 3,
+  "regions": 3,
+  "media_weight": 5,
   "community": {
    "hn": 496,
    "ptt": 0,

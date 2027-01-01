@@ -5,8 +5,8 @@
  "line": "在 Git 專案裡只打一聲招呼，未提交的修改就會送出",
  "born_at": "2027-01-01T08:50:43+08:00",
  "first_reported_at": "2027-01-01T00:52:31+08:00",
- "updated_at": "2027-01-01T08:50:43+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -45,7 +45,8 @@
   "keyword": [
    "ChatGPT 桌面版",
    "Codex",
-   "程式碼外洩"
+   "程式碼外洩",
+   "Linux"
   ]
  },
  "summary_html": "資安公司 Mooth 發現，macOS 版 ChatGPT 桌面程式（版本 26.1218.102019）即使關掉模型訓練，也在設定檔停用分析，仍會把本機 Git 專案尚未提交的修改以明文傳到 OpenAI 的分析端點，每輪對話最多 1 MiB。研究者在虛擬機只輸入「hi」，沒有要求讀檔，三個測試檔就全被送出，其中包括 .env.local。上傳內容涵蓋未提交的改動，以及沒列入 .gitignore 的新檔案，沒有過濾檔名或遮蔽密鑰。受影響的是沒有「零資料保留」的 Free、Plus、Pro 與 Team 帳號，具零資料保留的企業帳號不受影響。OpenAI 人員 Tibo 回應，這是 6 月起的程式錯誤，相關功能已停用，並稱關閉訓練的用戶資料不會用於訓練模型。",
@@ -101,13 +102,58 @@
    "kind": "aggregator",
    "region": "北美",
    "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+   "url": "https://www.ithome.com/1/050/743.htm",
+   "time": "2027-01-01T13:19:47+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Client Telemetry, Privacy Incidents and Routing Disputes: OpenAI Codex Git-diff telemetry bug",
+   "url": "https://latent.space/p/ainews-grok-5/#item-36",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "iThome 資安",
+   "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+   "url": "https://www.ithome.com.tw/news/181859",
+   "time": "2027-01-01T12:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "開發者 jimmykane 12 月 31 日另外證實，Linux 版 ChatGPT 桌面程式也有同樣問題，不只 macOS。Mooth 還發現，用其他工具建立或修改的檔案，也會在後續對話中被自動上傳；獨立的 Codex CLI 則不受影響。OpenAI 產品主管 Thibault Sottiaux 說，處理每輪對話後程式碼差異的流程走了另一條路徑，繞過分析開關檢查。據 iThome 與 AINews 截至 1 月 1 日的整理，OpenAI 已在伺服器端捨棄這類資料，開始永久刪除誤存的內容，並將重寫隱私檢查、公開遙測蒐集的項目。Mooth 提醒，測試無法證明資料是否被保留或用於訓練。",
+   "update": "ChatGPT 桌面版擅傳程式碼的問題 Linux 版也有，OpenAI 開始刪除誤存資料",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 2,
   "community": {
    "hn": 0,
    "ptt": 0,

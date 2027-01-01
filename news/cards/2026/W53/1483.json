@@ -1,0 +1,92 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1483",
+ "title": "開源 App「Pocket Signer」把 SSH 金鑰搬進 iPhone，用 Face ID 簽署",
+ "line": "筆電不再放長期金鑰，平常靠 12 小時憑證連線",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T09:13:03+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "GitHub"
+  ],
+  "person": [
+   "Gavin Carothers"
+  ],
+  "keyword": [
+   "Pocket Signer",
+   "SSH",
+   "P-256",
+   "Ed25519",
+   "後量子加密"
+  ]
+ },
+ "summary_html": "工程師 Gavin Carothers 公開開源工具 Pocket Signer，由電腦上的 SSH 代理程式搭配 iPhone App 組成，長期金鑰不放在筆電，簽署時用 Face ID 確認，預設發出 12 小時有效的憑證，平常連線不必一直按確認。起因是美國五個機關 12 月 30 日把 P-256、Ed25519 列入加速淘汰名單，他盤點後發現自己 MacBook 上的金鑰全是 P-256、Ed25519 或 RSA。他認為，直接在筆電產生新的 P-384 或 ML-DSA 長期金鑰並不划算：開發用電腦整天執行第三方套件、建置腳本與 AI 編碼代理，任何一個被入侵的腳本都能悄悄複製金鑰檔，而放在 iPhone 安全晶片裡的私鑰則不會離開。",
+ "dive_html": "它點出換演算法之外更急的問題：金鑰檔案被偷，用哪種曲線都沒差。團隊不一定要用這個剛公開的新工具，已有的硬體金鑰或短效憑證也能達到同樣效果。要採用的話，先看誰審過程式碼，以及手機遺失時怎麼復原連線。",
+ "image": {
+  "url": "https://gavin.carothers.name/_astro/img_0265.1QQ6pZMq_ZovJA6.jpeg",
+  "source_url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+  "name": "gavin.carothers.name"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "在筆電上存放長期 SSH 金鑰的開發者；這是防護工具介紹，不是漏洞通報"
+  },
+  {
+   "name": "處置",
+   "html": "程式碼已在 GitHub 公開，TestFlight 版截至 2026 年 12 月 31 日仍在蘋果審查中"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Keeping SSH keys off my laptop",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "time": "2027-01-01T09:13:03+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "62 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51141224",
+   "family": "gavin.carothers.name",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 62,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

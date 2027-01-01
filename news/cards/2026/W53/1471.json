@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1471",
+ "title": "便宜模型加一層檢查機制，28 道程式題通過率追上 Claude Opus 5.5",
+ "line": "平均提高約 20 個百分點，單題成本不到 1 美元，論文未經同儕審查",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T10:27:19+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "DeepSeek",
+   "Meta",
+   "Mistral",
+   "Anthropic"
+  ],
+  "person": [
+   "Ryan Mahoney"
+  ],
+  "keyword": [
+   "Pi Modulator",
+   "DeepSeek V4.1 Flash",
+   "Muse Ember 1.1",
+   "Claude Opus 5.5",
+   "編碼代理"
+  ]
+ },
+ "summary_html": "開發者 Ryan Mahoney 發表預印本，主張低成本模型其實會寫大部分程式，輸在沒檢查邊界情況就停手。他在開源編碼代理 Pi 外面加一層執行期控制 Pi Modulator，不重新訓練，也不呼叫更大的模型。在 28 道題、1,258 次執行中，DeepSeek V4.1 Flash 通過率由 77.4% 升到 97.6%，Meta 的 Muse Ember 1.1 由 67.9% 升到 94.0%，Mistral 5 Flash 升到 94.0%；對照的 Claude Opus 5.5 是 92.9%。三者單題成本為 0.18 至 0.71 美元，Opus 是 3.77 美元，但耗時 17 至 23 分鐘，比 Opus 的 12 分鐘長。作者註明，前四名與 Opus 的差距都在信賴區間內。論文沒有經過同儕審查。",
+ "dive_html": "標題說「勝過」，統計上只能說打平，而且 Opus 用的是沒加控制層的原版 Pi，不是同條件比較。有用的是另一個訊號：收尾檢查能補回約 20 個百分點。用便宜模型的團隊，可以先在流程裡強制跑邊界測試，再決定要不要換大模型；趕時間的工作則要把多花的幾分鐘算進去。",
+ "image": {
+  "url": "https://pathguided.com/images/marketing/pages-og/report-workhorses.png?v=9addef455aff389f",
+  "source_url": "https://pathguided.com/reports/workhorses",
+  "name": "pathguided.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+   "url": "https://pathguided.com/reports/workhorses",
+   "time": "2027-01-01T10:27:19+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "60 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51141956",
+   "family": "pathguided.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 60,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
