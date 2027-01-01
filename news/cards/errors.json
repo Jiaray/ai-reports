@@ -4341,13 +4341,15 @@
     "2026-W53-0825"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.12）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2027-01-01T08:50:43+08:00",
-   "resolved_at": null
+   "resolved_at": "2027-01-01T09:02:50+08:00",
+   "resolved_by": "model",
+   "resolution": "同一件事的後續：都是人民幣對美元年底升值，補充的是全年收盤數字"
   },
   {
    "id": "E267",
@@ -4357,11 +4359,13 @@
     "2026-W53-0717"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "兩張卡掛了同一篇報導（CNBC：Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes）",
    "proposed": {},
    "found_at": "2027-01-01T08:54:57+08:00",
-   "resolved_at": null
+   "resolved_at": "2027-01-01T09:02:50+08:00",
+   "resolved_by": "model",
+   "resolution": "兩張卡主題不同：一張談美國是否再打伊朗，一張談 2026 年油價與供需，只是同一篇報導兩邊都提到"
   },
   {
    "id": "E268",
@@ -4370,13 +4374,15 @@
     "2026-W53-1099"
    ],
    "found_by": "program",
-   "status": "suspected",
+   "status": "rejected",
    "note": "第 1 段補充掛上的來源和卡上原有的標題差很多，可能是另一件事（最高相似度 0.03）",
    "proposed": {
     "log_index": 1
    },
    "found_at": "2027-01-01T08:54:57+08:00",
-   "resolved_at": null
+   "resolved_at": "2027-01-01T09:02:50+08:00",
+   "resolved_by": "model",
+   "resolution": "同屬上海年底整頓網約車：約談平台是同一波監管的官方動作，補上原卡缺少的官方要求"
   }
  ]
 }
