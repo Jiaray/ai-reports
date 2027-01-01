@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1544",
+ "title": "HN 熱議 Claude 替代品：有人勸別急著換模型，先換掉綁定的工具",
+ "line": "提問者不滿 Claude Opus 5.5 擅自改動與隱私事件，貼文獲 408 分",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T06:05:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Hacker News"
+  ],
+  "keyword": [
+   "Claude Opus 5.5",
+   "Claude Code",
+   "Pi",
+   "供應商綁定"
+  ]
+ },
+ "summary_html": "一名 Hacker News 用戶發文求 Claude 的替代品，稱 Opus 5.5 近來常以「安全」或改善為由自行改動程式，卻很少告知，再加上近期的隱私事件，決定不再使用。貼文獲 408 分、257 則留言。最前面的回覆認為，教訓不是 Anthropic 特別糟，而是任何模型供應商都不能當成穩定地基；真正該換的是 Claude Code，改用能隨時切換模型的開放框架，他推薦 Pi。另一名用戶反對，認為保留 Claude 備用仍是在支持一家損害用戶的公司，應立即停用。",
+ "dive_html": "兩派其實都同意不能只靠一家。團隊可以先做的是把提示詞、規則檔與測試集放在自己的程式庫，而不是某家工具的設定裡，這樣換模型只剩跑一次測試。這是 HN 用戶的個人經驗，不能代表整體使用者流失。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "time": "2027-01-01T06:05:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "408 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51139409",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 408,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

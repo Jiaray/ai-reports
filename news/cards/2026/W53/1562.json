@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1562",
+ "title": "RoboITT：把機器人失敗過程倒帶兩次，實體任務成功率由 14% 升到 84%",
+ "line": "一次在出錯前接手教預防，一次在出錯當下接手教補救",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "RoboITT",
+   "VLA",
+   "機器人學習",
+   "RoboTwin 2.0"
+  ]
+ },
+ "summary_html": "機器人任務失敗，只能看出模型哪裡弱，卻沒有示範正確做法。RoboITT 把失敗過程重播到兩個時間點再接手：在第一個看得見的錯誤之前接手，教模型預防；在錯誤剛發生時接手，教它恢復。模擬環境由凍結的模型或程式提供新動作，實機則由模型或人接手；重播的動作與局部瑕疵不列入訓練。在 RoboTwin 2.0 的 50 項任務中，兩輪訓練讓 π0.5 在乾淨場景的成功率由 70.68% 升到 83.28%，隨機場景由 43.74% 升到 57.14%。五項實體任務平均由 14% 升到第一輪的 67%、第二輪的 84%。",
+ "dive_html": "它的貢獻是把原本丟掉的失敗紀錄變成教材，而且只從關鍵時刻開始示範，省下重錄整段的人力。實機進步遠大於模擬，可能是因為起點只有 14%，五項任務的樣本也小。限制是要能把場景重設回失敗前的狀態，物品已經打翻或變形的工作就難以套用。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51119/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.51119",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "url": "https://huggingface.co/papers/2612.51119",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

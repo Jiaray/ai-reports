@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1563",
+ "title": "HiBlock：讓擴散語言模型自己決定一次生成多長，跨領域更穩",
+ "line": "區塊大小由人工設定改成模型學來的動作，在 13 項評測驗證",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "HiBlock",
+   "擴散語言模型",
+   "GRPO",
+   "區塊解碼"
+  ]
+ },
+ "summary_html": "擴散式語言模型把文字切成固定大小的區塊，區塊內的字同時生成。論文指出，不同領域適合的區塊大小不同，沒有一種尺寸處處最好；現有的自適應做法靠換行等外部規則延伸邊界，模型本身並沒有學會選擇。HiBlock 用強化學習方法 GRPO 訓練兩層策略：上層選擇區塊大小，下層在這個大小下生成回答。訓練時嘗試多種大小，推論時先替每個任務選好再開始生成。研究者稱，13 項評測顯示它能改善跨領域表現。",
+ "dive_html": "擴散模型的賣點是快，區塊愈大愈快、也愈容易出錯，所以這其實是讓模型自己權衡速度與品質。論文摘要沒有給出提升幅度，也沒說選大小要多花多少時間，實用性還不能下結論。另一個限制是一題只選一次，遇到前半推理、後半寫程式的混合任務，可能仍不夠靈活。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47860/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.47860",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "url": "https://huggingface.co/papers/2612.47860",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

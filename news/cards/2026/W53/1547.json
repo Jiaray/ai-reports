@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1547",
+ "title": "實測：提示詞加一句「將公開展示」，Claude 就刪掉反種族歧視的詩",
+ "line": "Claude Opus 5.6 看得懂詩在抗議歧視，仍因片段可能被誤解而排除",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T07:46:35+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Benjamin Helfand",
+   "James Weldon Johnson"
+  ],
+  "keyword": [
+   "Claude Opus 5.6",
+   "訓練資料",
+   "內容過濾"
+  ]
+ },
+ "summary_html": "開發者 Benjamin Helfand 給 Claude Opus 5.6 看 32 段英詩，問哪些不該用來訓練一個 60 萬參數的小型詩歌模型，它回答全部可用。他另開對話，只在提示詞多加「這會是公開展示」，Claude 就刪掉一段：James Weldon Johnson 的〈Fragment〉，內容寫黑人在不義與仇恨中被鍛造成利刃。Claude 解釋，這段對種族歧視的抗議若脫離作者與全詩，可能在展示時變成把黑人與地獄、仇恨連在一起的碎片。Helfand 批評，模型不是看不懂，它剛剛才把詩的意思解釋給他聽，結果卻抹掉了黑人作家談種族的聲音。",
+ "dive_html": "風險在於這種刪除很安靜：用 AI 篩訓練資料的團隊，可能在不知情下少掉少數族群自己的作品。做法上應要求模型列出刪除清單與理由，再由人複核，並用有無「公開」字樣的兩種提示詞比對。這裡只是一次測試、一段詩，還不能說是穩定的模式。",
+ "image": {
+  "url": "https://benjaminhelfand.com/preview.jpg",
+  "source_url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+  "name": "benjaminhelfand.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "AI prevents racism by erasing races",
+   "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+   "time": "2027-01-01T07:46:35+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "21 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51140384",
+   "family": "benjaminhelfand.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 21,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

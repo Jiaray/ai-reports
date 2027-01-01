@@ -5,8 +5,8 @@
  "line": "追蹤程式掛在 Anthropic 網域下，標題連同帳號代碼與約 75 項裝置特徵一起送出",
  "born_at": "2026-12-31T20:49:29+08:00",
  "first_reported_at": "2026-12-31T12:22:46+08:00",
- "updated_at": "2027-01-01T14:48:26+08:00",
- "version": 2,
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -153,6 +153,18 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "time": "2027-01-01T18:32:44+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
  "log": [
@@ -164,12 +176,20 @@
    "update": "Anthropic 承認兩年半來誤把聊天標題、網址與位置傳給防詐公司 Sift",
    "refocus": false,
    "dive_html": "原本只有一名研究者的裝置紀錄、沒有公司回應，現在 Anthropic 已承認，範圍也從桌面版擴大到網頁與手機。光更新 App 不能收回已送出的資料，用戶可以先回頭看標題與提示詞裡有沒有機密；供應商稽核結果何時公布，報導沒有說明。"
+  },
+  {
+   "at": "2027-01-01T20:48:34+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Anthropic 列出誤傳標題給 Sift 的產品與期間：網頁版與 Claude Desktop 為 2024 年 6 月到 2026 年 12 月，涵蓋全部方案；Android 與 iOS 從 2025 年 9 月開始；Claude Code 網頁版為 2026 年 1 月到 5 月，桌面版內的 Claude Code 為 2026 年 1 月到 12 月。Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、終端機版 Claude Code 與政府版不受影響。公司說完整對話沒有外傳，Sift 保證沒拿標題訓練模型，並正配合刪除資料。手機用戶應更新到 1.260709 以上，網頁與桌面版用戶應重新整理分頁、重開程式。",
+   "update": "Anthropic 列出誤傳聊天標題的產品與期間，API 與終端機版 Claude Code 不受影響",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 3,
-  "regions": 3,
-  "media_weight": 5,
+  "outlets": 4,
+  "regions": 4,
+  "media_weight": 6,
   "community": {
    "hn": 496,
    "ptt": 0,

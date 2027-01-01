@@ -5,8 +5,8 @@
  "line": "7 州不適用，其他州分兩批上路，部分州還沒準備好",
  "born_at": "2027-01-01T08:54:57+08:00",
  "first_reported_at": "2027-01-01T00:15:07+08:00",
- "updated_at": "2027-01-01T08:54:57+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -31,7 +31,8 @@
    "US"
   ],
   "event": [
-   "政策法規"
+   "政策法規",
+   "訴訟判決"
   ],
   "sector": [
    "醫療照護"
@@ -40,7 +41,8 @@
    "美國聯邦醫療保險與補助服務中心"
   ],
   "person": [
-   "川普"
+   "川普",
+   "Jennifer Snow"
   ],
   "keyword": [
    "Medicaid",
@@ -80,13 +82,35 @@
    "kind": "media",
    "region": "北美",
    "rank": 2
+  },
+  {
+   "name": "Axios",
+   "title": "Sick people face stress test from Medicaid work rules",
+   "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+   "time": "2027-01-01T20:20:07+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "Axios",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T20:48:34+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Axios 報導，法院已兩度推翻聯邦細則的部分內容：12 月 28 日的判決刪掉「須證明病重到無法工作」等規定，以及病人自行聲明次數的限制；10 月另一案也撤銷須證明失能的規定，川普政府已就那案上訴。病情多嚴重才能豁免仍沒有明確界線，同樣是關節炎或自閉症，不同州的結果可能不同。超過一半的州一邊準備、一邊暫停執行，其他州則全速推動。全國精神疾病聯盟的 Jennifer Snow 說，「幾乎每件事都會因州而異」。",
+   "update": "美國醫療補助工作要求上路，法院刪除病人舉證規定，過半州暫停執行",
+   "refocus": false,
+   "dive_html": "原本擔心的是大家一起被文書卡住，現在過半州先不執行，風險集中到全速推動的那些州，病人住在哪裡變得比病情更關鍵。法院雖放寬舉證，上訴結果仍可能翻盤，受保人還是該把診斷證明先備好。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
+  "outlets": 3,
   "regions": 1,
-  "media_weight": 4,
+  "media_weight": 6,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1561",
+ "title": "Amazon 賣的玩具手機暗藏程式，會回報 SIM 卡識別碼並代發簡訊",
+ "line": "這台玩具沒有 SIM 卡槽，多半發作不了，但同一程式也在其他手機韌體出現",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T16:13:18+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "Amazon",
+   "BLU",
+   "MediaTek"
+  ],
+  "keyword": [
+   "PH05",
+   "韌體",
+   "IMSI",
+   "兒童玩具"
+  ]
+ },
+ "summary_html": "一名開發者拆解母親在 Amazon 買給孫子的玩具手機（型號 PH05），並請 Claude 協助分析韌體，發現一支隱藏程式：它會把 SIM 卡的用戶識別碼 IMSI 回報給伺服器，並照伺服器要求發簡訊。程式要等手機累計開機 20 天才首次連線，他的這台只累計 9 天多，沒有找到曾連上伺服器的跡象。拆機後也找不到 SIM 卡槽與天線，晶片沒有 Wi-Fi，因此很可能無法運作。他認為軟體是從別的產品抄來的；同一程式也出現在另外五款手機的韌體，其中四款在模擬器裡看來能執行。文章註明由 AI 撰寫、作者編修，相關結果尚待第三方確認。",
+ "dive_html": "對家長來說，這款玩具的立即風險低；真正該小心的是能插 SIM 卡的兒童手錶與廉價手機，它們用同一批來路不明的軟體就可能真的發簡訊扣款。",
+ "image": {
+  "url": "https://aaddrick.com/og/post/a-toy-phone-that-knows-how-to-phone-home.png",
+  "source_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+  "name": "aaddrick.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "作者拆解的玩具手機 PH05 與另外五款手機的韌體；實際受影響人數未提供"
+  },
+  {
+   "name": "處置",
+   "html": "若玩具或兒童手錶使用同一套軟體又能插 SIM 卡，不要插卡"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "time": "2027-01-01T16:13:18+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "105 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51144190",
+   "family": "aaddrick.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 105,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

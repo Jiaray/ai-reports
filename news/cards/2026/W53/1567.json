@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1567",
+ "title": "ReClassic：讓 AI 找公式，分割醫學影像不必再跑神經網路",
+ "line": "一到五張標註影像就勝過七款深度網路，單核 CPU 每張 15 至 32 毫秒",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "醫療照護"
+  ],
+  "keyword": [
+   "ReClassic",
+   "醫學影像分割",
+   "傳統影像算子"
+  ]
+ },
+ "summary_html": "深度網路能圈出醫學影像中的病灶，但判斷藏在數百萬個參數裡，難以追查。ReClassic 改讓語言模型協助搜尋由傳統影像公式組成的演算法，分成擷取線索、形成區域、調整邊界三步；找出哪一步失敗後，再請模型修改公式，係數則由數值最佳化決定，並淘汰增加複雜度卻沒有明顯改善的項目。完成後，實際使用時不需要神經網路或語言模型。研究者稱，它在超音波、顯微與腹腔鏡影像上追平或勝過七款深度網路，單一 CPU 執行緒每張只要 15 至 32 毫秒；只有一到五張標註影像時，在每個資料集都勝過七款對手。",
+ "dive_html": "這是把大模型用在設計階段、而不是執行階段，成品小、快，又能逐行檢查，適合算力有限的醫療設備。標註少時優勢最大，正好對應醫院缺標註的現實。限制是搜尋出的公式可能只適合特定機型與部位，論文摘要沒有說明換醫院或換設備後的表現。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.50249/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.50249",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+   "url": "https://huggingface.co/papers/2612.50249",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+0",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1549",
+ "title": "Foxit 管理主控台遭入侵，16 分鐘內登入 100 家企業的 Entra 租戶",
+ "line": "修補不會撤銷已外洩的密鑰，用過單一登入整合的客戶要自己動手",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T15:02:29+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露",
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Foxit",
+   "Huntress",
+   "Microsoft"
+  ],
+  "keyword": [
+   "Foxit Admin Console",
+   "Microsoft Entra",
+   "用戶端密鑰",
+   "單一登入"
+  ]
+ },
+ "summary_html": "PDF 軟體商 Foxit 證實，攻擊者利用 Foxit Admin Console 的跨租戶授權漏洞，取得部分客戶的整合設定與憑證，公司已釋出緊急修補。資安公司 Huntress 說，12 月 31 日 07:18 至 07:34（UTC），同一個 IP 用密鑰登入 100 個租戶的 Foxit 應用程式，16 分鐘共 591 次；先測試密鑰，成功後再索取 Azure 資源管理、Key Vault、儲存體與 Exchange Online 的權杖。Foxit 的時間軸顯示，最早的未授權活動可追溯到 11 月 24 日，12 月 29 日才在主控台發現異常。截至 1 月 1 日的報導，Foxit 仍在調查完整範圍。",
+ "dive_html": "關鍵在這個應用程式在你的租戶裡有多少權限：只有讀取目錄，外洩的多半是員工與群組名單；若有 Azure 角色或郵件權限，就要當成完整入侵調查。先撤銷密鑰、暫停目錄同步，再看 12 月 31 日的登入與稽核紀錄，並趕在保存期限前匯出。這也提醒管理員盤點其他廠商的 Entra 應用程式，很多密鑰建好後就沒人再看。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+  "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "在 Microsoft Entra 設定 Foxit 單一登入或目錄同步的 Admin Console 客戶；CVE 與嚴重度原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "撤銷 Foxit 應用程式註冊的用戶端密鑰與舊密鑰、暫停目錄同步且暫不新增密鑰；查 149.88.98[.]71 的登入；檢查應用程式權限與 Azure 角色；匯出稽核與登入紀錄"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "time": "2027-01-01T15:02:29+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
