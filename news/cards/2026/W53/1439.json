@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1439",
+ "title": "Nim 後繼者 Nimony 6.0 推出首個穩定版，承諾相容整個 6 系列",
+ "line": "改用一套並行系統，編譯時就證明索引不會越界",
+ "born_at": "2027-01-01T09:01:13+08:00",
+ "first_reported_at": "2027-01-01T00:39:45+08:00",
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nimony"
+  ],
+  "person": [
+   "Andreas Rumpf"
+  ],
+  "keyword": [
+   "Nim",
+   "程式語言",
+   "編譯器",
+   "並行"
+  ]
+ },
+ "summary_html": "程式語言 Nim 的新一代實作 Nimony 發布 6.0.0，由 Nim 作者 Andreas Rumpf 等人開發，也是第一個穩定版。團隊承諾，能以 6.0.0 編譯的程式，在整個 6 系列都能繼續編譯，約每三個月一版，2027 年第一版為 6.1。和 Nim 2 相比，泛型在宣告處就做型別檢查，工具較容易分析；以編譯器外掛取代巨集；async 與執行緒兩套並行機制合併成一套，不必寫 Future 或 await；陣列索引在編譯時就證明不會越界，省去執行時的檢查。公告半開玩笑說開發過程「燒掉十億 token」，但強調每一行程式碼都有人讀過。",
+ "dive_html": "值得注意的是先把編譯器收得很嚴再宣布穩定，因為以後放寬不會弄壞別人的程式。現有 Nim 2 專案要評估巨集與 async 的改寫量，不宜急著搬。語言小眾，函式庫與編輯器支援會決定它能不能走出愛好者圈。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "time": "2027-01-01T00:39:45+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "146 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51135159",
+   "family": "nimony.org",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 146,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

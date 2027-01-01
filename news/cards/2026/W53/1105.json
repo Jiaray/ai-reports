@@ -5,8 +5,8 @@
  "line": "還不能證明是感染源，367 名接觸者目前沒有人續發",
  "born_at": "2026-12-31T15:01:55+08:00",
  "first_reported_at": "2026-12-30T22:00:49+08:00",
- "updated_at": "2026-12-31T15:01:55+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -67,13 +67,47 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "WHO says household contact of MERS patient in China tests positive",
+   "url": "https://www.straitstimes.com/asia/east-asia/who-says-household-contact-of-mers-patient-in-china-tests-positive",
+   "time": "2026-12-31T22:25:00+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "WHO says household contact of MERS patient in China tests positive",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
+   "time": "2026-12-31T22:33:19+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T09:01:13+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "世界衛生組織說，中國一名 MERS 病患的同住接觸者檢驗呈陽性。中國 12 月在烏魯木齊確認三例 MERS，是 2015 年以來首見。",
+   "update": "世衛：中國 MERS 病患的同住接觸者檢驗陽性，烏魯木齊疫情添新例",
+   "refocus": false,
+   "dive_html": "先前 367 名接觸者都沒有續發病例，這次出現同住者陽性，代表家庭內可能傳播；是否在醫院或社區擴散，要看後續接觸者的檢驗結果。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 7,
   "community": {
    "hn": 0,
    "ptt": 0,

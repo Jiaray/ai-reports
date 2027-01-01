@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1441",
+ "title": "比特幣考古：研究者重挖中本聰早期區塊，重解五執行緒之謎",
+ "line": "休眠舊幣若遭量子或 AI 破解，中本聰約 110 萬枚首當其衝",
+ "born_at": "2027-01-01T09:01:13+08:00",
+ "first_reported_at": "2027-01-01T06:13:04+08:00",
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Bitslog"
+  ],
+  "person": [
+   "Sergio Demian Lerner",
+   "中本聰"
+  ],
+  "keyword": [
+   "Patoshi",
+   "比特幣",
+   "P2PK",
+   "橢圓曲線"
+  ]
+ },
+ "summary_html": "研究比特幣早期區塊多年的 Sergio Demian Lerner 在部落格 Bitslog 發文，重新分析據信由中本聰挖出的「Patoshi」區塊。起因是美國國安局 12 月初要求改用後量子加密，讓人擔心比特幣使用的 256 位元曲線；約 170 萬枚比特幣放在公鑰直接曝光的舊格式，其中約 110 萬枚被認為屬於中本聰。他想解開兩個 2013 年留下的問題：為何用五個執行緒挖礦，又為何每隔幾天重啟。他推翻自己過去的答案，指出 2009 年全網出塊比目標慢 15% 至 25%，四個或六個執行緒都不會改變難度；重啟時間不分日夜，看來是程式自動執行。他為此重挖了難度為 1 時期的所有 Patoshi 區塊。",
+ "dive_html": "趣味之外，它點出真正的難題：沒人能動的舊幣一旦可被破解，社群得決定凍結還是放任。",
+ "image": {
+  "url": "https://bitslog.com/wp-content/uploads/2026/12/image-c9742c4c.png",
+  "source_url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+  "name": "bitslog.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+   "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+   "time": "2027-01-01T06:13:04+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "49 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51139488",
+   "family": "bitslog.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 49,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1440",
+ "title": "開發者提出 Anchorsort：不到百行就做出穩定、原地又夠快的排序",
+ "line": "理論複雜度維持最佳，重點是好懂，不追求實測速度",
+ "born_at": "2027-01-01T09:01:13+08:00",
+ "first_reported_at": "2027-01-01T03:20:25+08:00",
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "排序演算法",
+   "穩定排序",
+   "合併排序"
+  ]
+ },
+ "summary_html": "開發者在部落格 orlp.net 發表名為 Anchorsort 的排序演算法，以合併排序為基礎，同時滿足三項條件：相等元素保持原順序的「穩定」、不需額外記憶體的「原地」，以及最壞情況 O(n log n)。作者說，1970 年代就知道這種組合可行，但既有方法多半很複雜，要先找出不重複的元素，再把資訊藏在元素的相對順序裡，還得準備備用策略，連他自己都看得吃力。Anchorsort 不需要這些手法，不到 100 行程式碼就能完成。據作者所知，這是新的演算法；他也說明沒有為實際執行速度做最佳化，目的是讓人看懂。",
+ "dive_html": "對一般專案沒有換排序函式的理由，標準函式庫更快；它的用處在教學，以及記憶體極少、又需要結果固定的嵌入式環境。是不是真的首創，還要等其他演算法研究者檢視。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "time": "2027-01-01T03:20:25+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "90 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51137522",
+   "family": "orlp.net",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 90,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
