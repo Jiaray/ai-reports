@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1594",
+ "title": "LadybirdBrowser/ladybird：不靠 Chromium，從零打造的獨立瀏覽器",
+ "line": "每個網站在各自的沙盒程序執行，目前仍是會當機的 Alpha 版",
+ "born_at": "2027-01-01T20:54:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T20:54:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Ladybird"
+  ],
+  "keyword": [
+   "瀏覽器引擎",
+   "LibWeb",
+   "LibJS",
+   "Rust",
+   "BSD 授權"
+  ]
+ },
+ "summary_html": "Ladybird 以網頁標準為基礎，自行開發瀏覽器引擎。架構採多程序：介面一個主程序，不同網站的文件各自在獨立的渲染程序執行並隔離在沙盒內，圖片解碼與網路連線也依網站分開處理，降低惡意內容的影響。網頁渲染、JavaScript、WebAssembly、加密與影音等核心元件多承襲自 SerenityOS。現提供 Linux、macOS 與 Windows 的 Alpha 版，README 明說部分網站不能用、有時會當機，使用者可從瀏覽器內回報問題。採 BSD 二條款授權。",
+ "dive_html": "它的價值在於多一個獨立的標準實作，網站若只在 Chromium 上測試，相容性問題會在這裡先暴露。前端團隊可以拿來檢查有沒有用到非標準功能，但還不適合當日常瀏覽器，更別拿來登入重要帳號。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/065cd29beb9e5cc049301176d75c97407ee498c18130e5460ee8e6115f759d53/LadybirdBrowser/ladybird",
+  "source_url": "https://github.com/LadybirdBrowser/ladybird",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "LadybirdBrowser/ladybird - Truly independent web browser",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "time": null,
+   "added_at": "2027-01-01T20:54:26+08:00",
+   "heat_raw": "+303 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

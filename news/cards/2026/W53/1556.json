@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1556",
+ "title": "huggingface/speech-to-speech：不用雲端，在自己電腦上跑語音助理",
+ "line": "相容 OpenAI 即時語音協定，四個環節都能換成別的開源模型",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "語音代理",
+   "Qwen3-TTS",
+   "Parakeet TDT",
+   "WebRTC",
+   "Python"
+  ]
+ },
+ "summary_html": "Hugging Face 的開源專案，用一行指令就能在本機開始語音對話，不需要 API 金鑰或雲端服務。預設流程依序是 Silero VAD 偵測說話、Parakeet TDT 轉文字、Qwen3.5-4B 產生回答、Qwen3-TTS 合成語音，每一段都能替換。伺服器以 WebSocket 與 WebRTC 提供 OpenAI Realtime 協定，原本接 OpenAI 的應用程式可改指向自己的機器。README 說，這套流程已是數千台 Reachy Mini 機器人的對話後端。支援 Python 3.11 到 3.14；Linux 跑完整測試，Apple Silicon Mac 只測安裝，Windows 不在測試範圍。",
+ "dive_html": "最有用的是協定相容：先用雲端做出產品，再把敏感或大量的語音流量搬回自家機器，前端幾乎不用改。四段串接的好處是哪一段不好就換哪一段，代價是延遲會逐段累加，打斷與語氣也不如端到端語音模型自然。README 沒有列出延遲數字，採用前要在目標硬體上量。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/7bac63bda79e67cee9bc61b83aa038f73254e832a53111ed14fa618ab0c21706/huggingface/speech-to-speech",
+  "source_url": "https://github.com/huggingface/speech-to-speech",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "huggingface/speech-to-speech - Build voice agents with open-source models",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "time": null,
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+258 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

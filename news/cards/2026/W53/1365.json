@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1365",
+ "title": "（評論）匿名作者籲系統管理員改用 RSA-4096，別急著聽 NSA",
+ "line": "理由是 NSA 有前科，能破解 RSA 的量子電腦還沒出現",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2027-01-01T00:04:45+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低",
+  "thread": [
+   "AI 破解加密傳聞"
+  ]
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "org": [
+   "美國國家安全局",
+   "NIST"
+  ],
+  "keyword": [
+   "RSA-4096",
+   "Dual_EC_DRBG",
+   "後量子加密"
+  ]
+ },
+ "summary_html": "一個匿名網頁主張，系統管理員直接用 RSA-4096 就好，不必急著跟隨美國國家安全局（NSA）的最新建議。作者舉 2006 年的亂數產生器標準 Dual_EC_DRBG 為例：NSA 大力推薦，隔年研究者就指出常數選擇可能藏有後門，直到 2014 年才被 NIST 移出建議。他認為 RSA 經過近半世紀公開檢驗，數學問題清楚，也不必接受情報機關提供、來歷不明的曲線常數。對量子電腦的威脅，他說理論上成立，但還沒有人公開展示能破解實用長度 RSA 的機器。作者承認例外：資料須保密三十年，或基礎設施十年內無法更換的，可以評估後量子加密；一般的網站憑證與套件簽章則不急。",
+ "dive_html": "對 NSA 的懷疑有歷史根據，但文章避開了這次警告的重點：受點名的原因是 AI 研究發現弱點，不只是量子電腦。換成 RSA-4096 確實能避開被淘汰的小曲線，代價是簽章較慢、金鑰較大。可以當過渡選項，不能當成不必盤點的理由，因為 NIST 也替 RSA 訂了停用年限。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Lobsters",
+   "title": "Sysadmins: Just use RSA-4096 and stop caring",
+   "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+   "time": "2027-01-01T00:04:45+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "26 points",
+   "family": "just-use-rsa-4096-and-stop-caring.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

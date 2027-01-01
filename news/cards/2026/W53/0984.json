@@ -5,8 +5,8 @@
  "line": "消息人士說沒有模型權重、程式碼或客戶資料受影響",
  "born_at": "2026-12-31T14:48:21+08:00",
  "first_reported_at": "2026-12-31T02:00:00+08:00",
- "updated_at": "2026-12-31T14:48:21+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -128,15 +128,98 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "time": "2026-12-31T16:51:31+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Euronews",
+   "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+   "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+   "time": "2026-12-31T16:58:53+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Hacker News",
+   "title": "Anthropic is making security its top priority in the new year – Dario Amodei",
+   "url": "https://twitter.com/DarioAmodei/status/2138418069097906601",
+   "time": "2026-12-31T09:07:38+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51127128",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "time": "2027-01-01T00:14:11+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "經濟日報",
+   "title": "AI 大廠成為駭客新獵物 Anthropic 躲過駭客攻擊",
+   "url": "https://money.udn.com/money/story/11162/9974029",
+   "time": "2027-01-01T01:46:02+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Anthropic is making security its top priority in the new year",
+   "url": "https://threadreaderapp.com/thread/2138418069097906601.html",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "threadreaderapp.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T08:50:43+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "執行長阿莫戴已公開證實遭到攻擊，他在 X 上說：「我們避開了這一週的攻擊，但誰擋得住、誰會中招，可能很靠運氣」，並稱公司的資安必須在短期內大幅加強。Google 沒有回應有關 Anthropic 的提問，只說知道還有其他未具名的 AI 公司成為目標。",
+   "update": "Anthropic 執行長證實遭駭客攻擊未遂，坦言能否擋下「可能很靠運氣」",
+   "refocus": false,
+   "dive_html": "原本只有匿名消息，現在執行長自己證實了攻擊，也沒有把結果說成防守成功。仍缺的是技術細節：沒有公布入侵途徑，其他公司無從對照檢查。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 4,
+  "outlets": 6,
+  "regions": 4,
+  "media_weight": 10,
   "community": {
-   "hn": 0,
+   "hn": 10,
    "ptt": 0,
    "v2ex": 0
   }

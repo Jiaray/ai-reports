@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1362",
+ "title": "滑雪度假村集團 Vail 遭勒索外洩，890 萬名旅客信箱曝光",
+ "line": "含姓名、生日與部分信用卡資料，員工職稱與薪資也在內",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T23:49:47+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美",
+   "大洋洲",
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "觀光"
+  ],
+  "org": [
+   "Vail Resorts",
+   "Have I Been Pwned"
+  ],
+  "keyword": [
+   "Inception",
+   "單一登入",
+   "個資外洩"
+  ]
+ },
+ "summary_html": "勒索集團 Inception 公開竊自 Vail Resorts 的資料，外洩查詢服務 Have I Been Pwned 分析後找到 890 萬個不重複的電子郵件地址，搭配姓名、聯絡方式、生日、問卷回覆、Epic Pass 購買紀錄與部分信用卡資料；部分旅客紀錄還有推估收入，員工紀錄則有職稱與薪資。Vail 在美國、加拿大、澳洲與瑞士經營 42 座滑雪場，每年逾 1,500 萬人次。當地媒體《Vail Daily》引述資訊長給員工的信說，入侵者只進入部分網路，屬於鎖定數十家企業的行動之一，公司已通報聯邦執法機關，營運不受影響。Inception 從 11 月底起大規模騙取企業的單一登入帳密，12 月 2 日把 Vail 列上外洩網站，6 日公開資料，自稱握有 270 GB。",
+ "dive_html": "單一登入帳號一旦被騙走，等於一次交出多套系統，這正是此類集團的生財方法。防守重點是改用可抗釣魚的登入方式，並對大量匯出設警示。去過旗下滑雪場的人要提防附有真實訂單的釣魚信。",
+ "image": {
+  "url": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
+  "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "name": "BleepingComputer"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "890 萬名旅客與部分員工；ReversingLabs 指同一行動的釣魚網站還冒充任天堂、Reddit、Anthropic"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "time": "2026-12-31T23:49:47+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1540",
+ "title": "（評論）前沿模型搶走機器人研究？學者：剩下的優勢在真實部署資料",
+ "line": "通用模型已能直接預測機器人動作，小型團隊自練模型的空間變窄",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端",
+   "機械與工業製造"
+  ],
+  "org": [
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "Physical Intelligence"
+  ],
+  "person": [
+   "Chris Paxton"
+  ],
+  "keyword": [
+   "機器人學習",
+   "RoboColosseum",
+   "API"
+  ]
+ },
+ "summary_html": "機器人研究者 Chris Paxton 認為，前沿模型進步太快，讓同行擔心自己變得多餘。他的依據是，這些模型現在能直接預測動作，在沒見過的任務上遠勝最好的機器人專用模型，公開評測 RoboColosseum 的排行榜也已被它們占滿。同時，機器人模型變得愈來愈大，例如 Perceptron 的 Isaac 0.5 有 360 億參數，很難在機器人上的運算模組執行，多家公司因此改以 API 提供。他認為這能省去客戶自建訓練團隊的成本，卻也讓這些公司直接與 OpenAI、Anthropic、Google 競爭，客戶隨時能換成當週最強的模型。電子報 TLDR AI 摘述，他看好的優勢是從真實部署蒐集並測試資料；文中有一台機器人一天摺了 850 條餐巾，成功率 99.4%，速度約為人類的六成。",
+ "dive_html": "他的說法等於把機器人公司的護城河從模型搬到現場：誰有客戶的工廠與倉庫，誰就有別人買不到的失敗案例。弱點是實體設備不能等雲端回應，產線斷網就停，所以能在機器上跑的小模型仍有市場。採購方簽約前，該先談清楚自家現場資料歸誰。",
+ "image": {
+  "url": "https://substackcdn.com/image/fetch/$s_!P2Ra!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d2f15a3-5b0e-453d-9266-fdcb56720215_1672x941.png",
+  "source_url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+  "name": "itcanthink.substack.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "What's Left for Robot Learning?",
+   "url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "itcanthink.substack.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

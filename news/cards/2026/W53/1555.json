@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1555",
+ "title": "google/osv-scanner：查專案依賴有沒有已知漏洞，還會建議怎麼升級",
+ "line": "支援十多種語言、Linux 套件與容器映像檔，資料來自公開的 OSV.dev",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google"
+  ],
+  "keyword": [
+   "OSV-Scanner",
+   "相依套件",
+   "弱點掃描",
+   "Go",
+   "容器"
+  ]
+ },
+ "summary_html": "Google 以 Go 撰寫的開源弱點掃描工具，把專案的相依套件清單與 OSV.dev 漏洞資料庫比對。支援 C/C++、Go、Java、JavaScript、PHP、Python、Rust 等語言，以及 npm、pip、maven、cargo、nuget 等套件管理工具，也能掃 Linux 系統套件與容器映像檔的各層。呼叫分析可判斷有漏洞的函式是否真的被用到，減少誤報；修補建議則依相依深度、最低嚴重度與投資報酬，推薦要升級哪些版本。OSV.dev 的公告來自 GitHub、RustSec、Ubuntu 等公開來源，並以機器可讀的格式標明受影響版本。README 目前說明的是 V2 測試版。",
+ "dive_html": "它的強項是資料開放、版本比對精準，能直接放進自動建置流程，不必買商業授權。真正省時間的是呼叫分析與升級建議：掃出上百個漏洞不難，難在先修哪一個。限制是只認得已公開的漏洞，剛被植入後門的套件或自家程式的錯誤抓不到，仍要搭配固定版本與程式碼審查。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/c133a297dd948cf9ad9f4506c8b48602db69cffe62fa423d5f6c896656ea3f29/google/osv-scanner",
+  "source_url": "https://github.com/google/osv-scanner",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "google/osv-scanner - Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+   "url": "https://github.com/google/osv-scanner",
+   "time": null,
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+358 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

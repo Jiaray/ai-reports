@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1552",
+ "title": "新手用 AI 做微信小遊戲上線心得：先限定修改範圍，別讓它大改",
+ "line": "以 Cocos Creator 3.8.6 開發，怪群走位、包體與記憶體比寫程式更難",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2026-12-30T11:05:44+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "網頁遊戲",
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "遊戲"
+  ],
+  "org": [
+   "Cocos"
+  ],
+  "keyword": [
+   "Cocos Creator 3.8.6",
+   "微信小遊戲",
+   "ORCA",
+   "Tiled",
+   "AI 寫程式"
+  ]
+ },
+ "summary_html": "開發者 pearfang 在 Cocos 論壇分享，用 Cocos Creator 3.8.6 與 TypeScript，靠 AI 協助完成第一款微信小遊戲並上線。他列出的問題包括：- AI 不了解原有架構，改一個小功能會影響其他系統，甚至改壞正常功能；技能命中、動畫與傷害判定也可能不同步。他的做法是先讓 AI 檢查現有實作、明確限定修改範圍，再實機測試。- AI 生圖容易，做成可用素材難：要統一朝向與比例，地圖改用 Tiled 的 32×32 圖塊拼接。- 大量怪物會擠成一團或抖動，單純加排斥力不穩定，他正在研究 ORCA 避讓演算法，並限制計算頻率與數量、重複使用物件。- 上線前才發現記憶體峰值偏高，回頭處理紋理壓縮、圖集與資源釋放。他向社群詢問大量怪物移動與 3.8.x 特效載入的做法，貼文目前沒有回覆。",
+ "dive_html": "最值得照做的是順序：檢查、限定範圍、測試，這比換更強的模型更能避免改壞舊功能。怪群問題可以先用空間分區找附近的鄰居、分幀更新方向，畫面仍不自然再上 ORCA，小遊戲的 CPU 未必撐得住每幀全算。記憶體應在第一個可玩版本就設上限，留到上線前才查，往往要重切圖集。",
+ "image": {
+  "url": "https://forum.cocos.org/uploads/default/optimized/3X/0/0/009b547a38812b384e736c995b7e96aed4479b27_2_1024x1024.jpeg",
+  "source_url": "https://forum.cocos.org/t/topic/178548",
+  "name": "Cocos 中文社區"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Cocos 中文社區",
+   "title": "小白用 AI 开发游戏，第一款游戏终于上线了！记录一下开发心路历程",
+   "url": "https://forum.cocos.org/t/topic/178548",
+   "time": "2026-12-30T11:05:44+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "358 瀏覽 / 0 回覆",
+   "family": "Cocos 中文社區",
+   "kind": "community",
+   "region": "中國大陸",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -5,8 +5,8 @@
  "line": "密碼、卡號與應用程式內的業務資料沒有外流",
  "born_at": "2026-12-31T14:48:21+08:00",
  "first_reported_at": "2026-12-31T02:00:00+08:00",
- "updated_at": "2026-12-31T14:48:21+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -84,13 +84,46 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Zoho員工被騙，客戶互動紀錄遭複製",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "time": "2027-01-01T06:23:33+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "SecurityWeek",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "time": "2026-12-31T22:45:30+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "BleepingComputer",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T08:50:43+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Zoho 補充，被騙的是兩名在美國、負責面對客戶的員工，他們本來就沒有權限接觸客戶存在應用程式裡的資料。ManageEngine 與旗下其他品牌使用獨立系統，不受影響。公司已通報美國執法機關，調查仍在進行，沒有公布受影響客戶數。",
+   "update": "Zoho 客戶紀錄外洩案已通報美國執法機關，ManageEngine 等品牌不受影響",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 2,
+  "outlets": 4,
+  "regions": 3,
+  "media_weight": 4,
   "community": {
    "hn": 0,
    "ptt": 0,

@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1385",
+ "title": "24GB 記憶體的 Mac mini 跑本機模型，每秒 70 至 80 token 夠寫小功能",
+ "line": "顧問公司實測：能補充付費模型，還不能取代",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T22:04:36+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nightwatch Cybersecurity"
+  ],
+  "keyword": [
+   "Qwen3.6",
+   "本機推論",
+   "Splash",
+   "Mac mini"
+  ]
+ },
+ "summary_html": "Nightwatch Cybersecurity 12 月 31 日分享本機推論的設定：在 M4 晶片、24GB 記憶體的 Mac mini 上，用開源軟體 Splash 執行 Qwen3.6-35B-A3B 的 Q2 量化版，搭配編碼代理框架 Pi，速度約每秒 70 至 80 個 token。作者說，這樣的速度足以寫函式、做簡單重構等小型工作，可以補充前沿實驗室的訂閱，但無法取代，也不適合大量代理並行。團隊同時測了 16GB 記憶體的 MacBook Air。他們挑選的條件是市售硬體、開源、有圖形介面、容易安裝；其他試過的模型不是太慢就是太大。Splash 內建下載模型的選單，也能一鍵接上常見編碼代理。",
+ "dive_html": "這篇實用之處是門檻低：一台入門級 Mac mini 就能重現。代價是 Q2 這種很低的量化精度，文中「夠用」是單人主觀感受，沒有附正確率測試。適合拿來處理不能外傳的程式碼，或在額度用完時墊檔；要交付的改動仍該交給較強的模型複查。",
+ "image": {
+  "url": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png",
+  "source_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "name": "wwws.nightwatchcybersecurity.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "time": "2026-12-31T22:04:36+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "244 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51132881",
+   "family": "wwws.nightwatchcybersecurity.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 244,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

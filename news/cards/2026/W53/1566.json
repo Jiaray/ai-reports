@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1566",
+ "title": "塞爾維亞國會 2,150 小時語音資料集，每個字母都標出時間",
+ "line": "涵蓋 2013 至 2022 年 419 個會議日，對齊工具不用 AI 模型也不用 GPU",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "RS"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "塞爾維亞國民議會"
+  ],
+  "keyword": [
+   "語音資料集",
+   "ParlaSpeech",
+   "強制對齊",
+   "CAWN Etalon Aligner"
+  ]
+ },
+ "summary_html": "研究者發布 2,150.7 小時的塞爾維亞國會語音，切成 457,865 段，取自 2013 年 8 月到 2022 年 12 月的 419 個會議日。它只收既有 ParlaSpeech 語料沒有的日期，欄位相同，兩者可以合用。文字採官方速記紀錄，缺漏的日子用 ParlaMint 的文本。語音與文字用 CAWN Etalon Aligner 對齊，不需要訓練好的模型或 GPU，每個單字與字母都有起訖時間；一天的會議除投票外，至少 95% 的字能對上才收錄。另有 283.2 小時被排除，最大宗是主席發言，因為紀錄裡的制式句子常和實際說的不同。",
+ "dive_html": "對小語種來說，這種公開會議錄音是少數能合法大量取得的語音，做法也能搬到其他國會。要注意官方紀錄經過潤飾，字句不一定等於口語，拿來訓練會偏向正式用語。國會發言的題材與年齡層也窄，日常對話的辨識效果不能直接推論。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49429/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.49429",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+   "url": "https://huggingface.co/papers/2612.49429",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+0",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

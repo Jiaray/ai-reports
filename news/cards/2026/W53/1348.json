@@ -1,0 +1,189 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1348",
+ "title": "首套 iOS 27 攻擊程式鎖定真實訪客測試，3.5 億支 iPhone 未更新",
+ "line": "造訪遭植入程式的網站就可能中招，升級到 iOS 27.3 可防",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2027-01-01T01:16:37+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "漏洞揭露"
+  ],
+  "sector": [
+   "硬體與消費電子"
+  ],
+  "org": [
+   "iVerify",
+   "Report URI",
+   "Apple"
+  ],
+  "person": [
+   "Austin Larsen"
+  ],
+  "keyword": [
+   "CVE-2026-132519",
+   "d0wnp0ur",
+   "iOS 27.3",
+   "Safari"
+  ]
+ },
+ "summary_html": "行動資安公司 iVerify 與 Report URI 12 月 31 日公布，一組身分不明的駭客正利用 Safari 漏洞 CVE-2026-132519，在真實網站上邊測試邊改良攻擊程式「d0wnp0ur」，這是已知第一套針對 iOS 27 的攻擊鏈。研究者 12 月 27 日公開漏洞利用程式碼後約 14 小時，對方就開始拿網站訪客測試，iVerify 看到程式碼至少改了 449 次。使用者只要用 Safari 造訪遭植入程式的網站就可能受影響，發現的網站包括土耳其語串流站與一個阿拉伯語成人網站。若開發成功，可竊取網路流量資料，不需密碼或驗證碼就登入帳號。蘋果約兩週前已在 iOS 27.3 修補；iVerify 估計最多 3.5 億支、約三分之一的 iPhone 尚未更新。蘋果沒有回應路透詢問。",
+ "dive_html": "風險最高的是能直接登入工作帳號的手機，公司配發與同事自帶的 iPhone 都要確認版本。兩篇報導對成熟度說法不同：CyberScoop 引述說已用來感染目標，路透說仍在開發，但處置都一樣。<br><strong>我的看法</strong>：我會把這件事當成今天就做的事。蘋果約兩週前已在 iOS 27.3 修補，可是約三分之一的 iPhone 尚未更新，對方又開始拿網站訪客測試，等於用一般人的手機除錯。公開攻擊程式碼對研究有益，但這次只換來半天的緩衝。以後「有空再更新」這個習慣，代價會愈來愈高。",
+ "image": {
+  "url": "https://cimg.cnyes.cool/prod/news/6710861/o/773be184dcae72a1831ecc30ea14b988.jpg",
+  "source_url": "https://news.cnyes.com/news/id/6710861",
+  "name": "Anue 鉅亨網"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "iOS 27.3 之前、攻擊程式鎖定的版本；CVE-2026-132519；嚴重度原文未提供；利用狀態：iVerify 稱已在真實網站對訪客使用（已遭利用），路透報導則說程式接近完成"
+  },
+  {
+   "name": "處置",
+   "html": "更新到 iOS 27.3"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anue 鉅亨網",
+   "title": "iPhone快更新！駭客盯上3.5億支舊版iOS 不用點連結也可能中招",
+   "url": "https://news.cnyes.com/news/id/6710861",
+   "time": "2027-01-01T04:50:05+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "MacRumors",
+   "title": "Why You Should Update Your iPhone Software Before the New Year",
+   "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+   "time": "2027-01-01T01:16:37+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "MacRumors",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁",
+   "url": "https://www.ithome.com/1/050/674.htm",
+   "time": "2027-01-01T07:10:46+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Hacker News",
+   "title": "Hackers race to exploit newly found iPhone flaws",
+   "url": "https://www.rnz.co.nz/news/business/3397220/hackers-race-to-exploit-newly-found-iphone-flaws",
+   "time": "2027-01-01T07:50:27+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "11 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51140421",
+   "family": "rnz.co.nz",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+   "time": "2027-01-01T01:44:15+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "CyberScoop",
+   "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+   "time": "2027-01-01T02:34:16+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "CyberScoop",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "研究：駭客武器提升　3.5億支iPhone不更新iOS恐遭駭",
+   "url": "https://www.cna.com.tw/news/ait/202701010123.aspx",
+   "time": "2027-01-01T13:30:43+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Japan Times",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "time": "2027-01-01T14:30:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Japan Times",
+   "kind": "media",
+   "region": "東北亞",
+   "rank": 2
+  },
+  {
+   "name": "Rappler",
+   "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "url": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/",
+   "time": "2027-01-01T17:59:59+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "0 comments",
+   "family": "Rappler",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 8,
+  "regions": 6,
+  "media_weight": 13,
+  "community": {
+   "hn": 11,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

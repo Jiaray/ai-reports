@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1428",
+ "title": "開源專案 unkernel 把真正的 Linux 核心編成 WebAssembly，瀏覽器就能跑",
+ "line": "不必模擬整台電腦，也能當伺服器端程式的沙盒",
+ "born_at": "2027-01-01T09:01:13+08:00",
+ "first_reported_at": "2027-01-01T07:47:39+08:00",
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "unkernel",
+   "Cloudflare"
+  ],
+  "person": [
+   "Pooya Parsa",
+   "Simon Willison"
+  ],
+  "keyword": [
+   "WebAssembly",
+   "Linux",
+   "沙盒",
+   "Wasmtime"
+  ]
+ },
+ "summary_html": "開發者 Simon Willison 介紹新專案 unkernel，它自稱是「編譯成 WebAssembly 的真正 Linux 核心」，作者 Pooya Parsa 也是 Nitro、H3 與 UnJS 的維護者。過去在瀏覽器跑 Linux 多用 v86 模擬整台電腦，unkernel 則讓系統呼叫直接由以 WebAssembly 執行的核心處理，體積較小、速度較快。專案 11 月推出，更新頻繁。衍生的 unkernel-rs 提供 Rust 與 Python 套件，以 Wasmtime 執行 Linux 7.x 微型虛擬機，Willison 用一行指令就跑出 Linux 7.3.4 的版本資訊。另有專案 computerplease 用它在 Cloudflare 的 Durable Objects 裡執行低成本的 Linux 環境。",
+ "dive_html": "最實際的用途是執行 AI 產生的程式碼：隔離靠 WebAssembly，啟動比容器輕，又能放進網頁教學與線上編輯器。專案才兩個月，安全性沒有經過長期檢驗，文中也沒有效能數據，現階段適合實驗，不宜直接拿來隔離不受信任的正式流量。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Simon Willison",
+   "title": "unkernel",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "time": "2027-01-01T07:47:39+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "",
+   "family": "Simon Willison",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

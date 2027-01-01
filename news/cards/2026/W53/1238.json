@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1238",
+ "title": "給 AI 代理「嗑藥」的惡搞技能 Shrooms.md，HN 獲 618 分",
+ "line": "用一份怪誕文字打亂代理的上下文，號稱幫它跳出迴圈、激發新點子",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T00:34:35+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hacker News"
+  ],
+  "keyword": [
+   "Shrooms.md",
+   "代理技能",
+   "提示詞"
+  ]
+ },
+ "summary_html": "開發者 xraymemory 在 GitHub 公開 Shrooms.md，一個帶惡搞風格的 AI 代理技能，在 Hacker News 拿到 618 分。專案說明寫道，如果代理卡在迴圈或產出乏味，就「給它一劑」：讓它讀一份名為 MIXTURE.md 的文字，裡面混合奧義書、潮汐表、洗碗機說明書、稅法、鳥鳴等不相干的內容，重新攪動上下文，刺激新想法。<br>使用者可以把它裝成 Claude 的技能，用指令選擇輕量、一般或「英雄」劑量。作者建議在一段真正的工作結束後、同一個視窗裡使用。專案採 MIT 授權，並引用一篇 1966 年關於迷幻劑與創意解題的先導研究。",
+ "dive_html": "玩笑底下有個真實問題：代理在同一段對話待久了，常會繞著同一個錯誤思路打轉，加入無關內容確實可能把它推離原路。但專案沒有附任何前後對照，看不出產出變好還是只是變怪，還會多花 token、擠掉有用的上下文。想解決卡關，開新對話並附上精簡摘要是更可控的做法。它受歡迎，比較像開發者對代理「個性檔」風潮的集體幽默。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/ce618becdbd6f10bec7a681dace419bbd6e7e40ec3a69da84cd6bde8a3391bba/xraymemory/shrooms.md",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "time": "2026-12-31T00:34:35+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "618 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 618,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

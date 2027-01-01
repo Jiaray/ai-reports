@@ -1,0 +1,91 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1244",
+ "title": "開源工具 Chicane：餵假憑證給 AI 駭客，讓它以為攻擊成功",
+ "line": "實驗中打到網站的請求由 4,707 次降到 27 次，但每組只測一次",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T14:00:49+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Manifold Security"
+  ],
+  "person": [
+   "Oleksandr Yaremchuk"
+  ],
+  "keyword": [
+   "Chicane",
+   "欺敵防禦",
+   "反向代理",
+   "AI 攻擊代理"
+  ]
+ },
+ "summary_html": "Manifold Security 開源反向代理 Chicane，放在網站前面，專門對付 AI 攻擊代理。一般訪客照常連到真正的網站；攻擊代理則拿到假憑證、誘餌 API 與「修改成功」的假回應。設計理由是，直接拒絕會讓代理知道失敗而換方法，假裝成功反而能拖住它。<br>公司用 Strix v1.8.0 代理攻擊刻意有漏洞的網站：以 Claude Mythos 5.2 驅動時，到達網站的請求由 4,707 次降到 27 次，成功利用由 3 次降到 0；以 GLM 5.3 驅動時，由 288 次降到 120 次，利用由 22 次降到 0。公司註明每組只跑一次，結果會浮動。技術長 Oleksandr Yaremchuk 說，自家誘餌每天的觸發量由 200 至 300 次升到某個週日的 1,400 多次，被拿走的假憑證目前都還沒在別處使用。",
+ "dive_html": "欺敵不是新招，新意在於看準 AI 代理會依回應調整策略，讓錯誤資訊消耗對方的時間與 token。它也有額外好處：假憑證一旦在別處出現，就等於警報。但它不能取代修補，懂得交叉驗證的攻擊者仍可能識破，誤判則會讓真實使用者或合作夥伴的 API 收到假成功，後果比單純擋下更難查。可先用只記錄的模式觀察誤判，再放到非關鍵路徑試用。",
+ "image": {
+  "url": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21095122/chicane-1500.webp",
+  "source_url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+  "name": "Help Net Security"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非漏洞；供網站應用程式防守方使用的工具"
+  },
+  {
+   "name": "處置",
+   "html": "可部署在網站前方的反向代理；其他原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Help Net Security",
+   "title": "Chicane: Open-source deception proxy for AI attackers",
+   "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "time": "2026-12-31T14:00:49+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Help Net Security",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

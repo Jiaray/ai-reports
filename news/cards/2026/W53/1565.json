@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1565",
+ "title": "VTrace：追查視覺語言模型的答案，到底根據圖片哪裡和哪些字",
+ "line": "把間接推理路徑也算進去，並校正「文字被高估、圖片被低估」",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "VTrace",
+   "可解釋性",
+   "視覺語言模型",
+   "歸因"
+  ]
+ },
+ "summary_html": "視覺語言模型會推理，卻很難知道答案依據圖片哪個區域、提示詞哪幾個字。論文發現，既有的歸因方法多為純文字模型設計，用在圖文上有兩個問題：圖片證據的分數容易被文字壓低，而且只追蹤少數推理路徑，漏掉圖片經中間步驟產生的影響。VTrace 先算出每對字詞之間的貢獻，再以封閉公式加總所有向前路徑，同時計入直接與間接影響；接著依回答機率的變化，校正圖片與文字的分數，排成同一份名單。研究者稱，它在六項視覺推理評測中，忠實度優於七種對照方法。",
+ "dive_html": "這類工具最直接的用途是抓「看似看圖、其實在猜」的回答，醫療影像與文件審核特別需要。但「忠實」在這裡只表示拿掉那些字詞後，答案機率掉得快，不代表人看得懂或推理正確。論文摘要沒有寫運算成本，能不能線上即時使用仍不清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2609.37656/gradient.png",
+  "source_url": "https://huggingface.co/papers/2609.37656",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+   "url": "https://huggingface.co/papers/2609.37656",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

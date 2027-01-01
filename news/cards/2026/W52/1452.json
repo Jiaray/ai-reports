@@ -5,9 +5,9 @@
  "line": "上海宇量昇缺鏡頭與感測器，原目標是 12 台",
  "born_at": "2026-12-25T08:53:25+08:00",
  "first_reported_at": "2026-12-24T22:48:18+08:00",
- "updated_at": "2026-12-25T08:53:25+08:00",
- "version": 1,
- "archived": false,
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 2,
+ "archived": true,
  "late": false,
  "dup_of": null,
  "online_only": false,
@@ -55,7 +55,11 @@
  },
  "summary_html": "半導體研究機構 SemiAnalysis 12 月 23 日發布報告，指中國主要的深紫外光（DUV）曝光機製造商上海宇量昇，因缺少鏡頭與影像感測器等關鍵零組件，今年只能生產 5 台浸潤式機台；《金融時報》9 月報導的目標是 12 台。業界人士稱，正在驗證的初期機台，晶圓產能與疊對精度遠遜於 ASML。該公司明年目標是 20 台，但報告認為要追上核心技術仍需許多年。美國國會通過的法案禁止向中國企業出售先進晶片設備，並可能限制 ASML、東京威力科創供貨與維修。",
  "dive_html": "若維修禁令落實，影響會比禁售更快出現：現有進口機台一旦缺零件，自製機台補不上，中國成熟製程的擴產就會受限。對台灣成熟製程業者來說，這可能暫時緩解低價競爭，但也會促使中國加碼補貼自製設備。",
- "image": null,
+ "image": {
+  "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261231/1280x671_81928415363.jpg",
+  "source_url": "https://www.cna.com.tw/news/aopl/202612310225.aspx",
+  "name": "中央社 CNA"
+ },
  "fields": [],
  "sources": [
   {
@@ -129,9 +133,42 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "美晶片管制法將上路　路透揭中國晶片廠仰賴外國設備面臨挑戰",
+   "url": "https://www.cna.com.tw/news/aopl/202612310225.aspx",
+   "time": "2026-12-31T17:07:32+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "科技新報",
+   "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
+   "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
+   "time": "2026-12-31T18:10:11+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-12-31T20:58:08+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "路透社檢視 50 多份中國企業紀錄，發現晶片廠高度依賴外國設備與維修。中芯國際北京子公司一台 2021 年啟用的 ASML 浸潤式機台，原始成本 5.16 億元人民幣，到 2025 年 8 月重置成本估達 8.21 億元，增加近六成。上海積塔半導體 11 月 27 日還向東京威力科創訂購 5 台塗佈顯影設備。<br>知情人士說，部分零件每一兩個月就要更換，不能維修會拉低良率、甚至停機；江蘇大摩半導體則拆解二手設備取得零件。含 MATCH 法案條款的美國出口管制新法 2027 年 1 月 1 日生效。Counterpoint 副總監王哲宏稱這是「雙輸」，對中國的衝擊可能大於對西方與日本設備商。",
+   "update": "路透查 50 多份企業紀錄：中國晶片廠離不開 ASML 與日本設備維修",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 4,
   "regions": 3,

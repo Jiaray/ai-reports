@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1427",
+ "title": "十個 AI 代理共用一個程式庫，先壞的不是合併衝突而是共享狀態",
+ "line": "30 天 1,052 次提交的實錄：工作樹吃光硬碟、測試互相砍掉",
+ "born_at": "2027-01-01T09:01:13+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2027-01-01T09:01:13+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hugging Face"
+  ],
+  "keyword": [
+   "編碼代理",
+   "Git worktree",
+   "持續部署"
+  ]
+ },
+ "summary_html": "一名開發者在 Hugging Face 論壇公開團隊多個編碼代理並行的紀錄：11 月 29 日至 12 月 28 日主幹有 1,052 次提交，845 次來自代理，共 709 個工作階段，最忙時一小時有 17 個階段同時提交，66% 的提交在別人提交後 10 分鐘內落地。Git 衝突不是最大問題，真正出事的是共享狀態：代理切換分支、提交到別人的半成品；改到共用的 Git 設定，影響全部階段；互相砍掉對方的測試程序；132 個工作樹占掉 82 GB，硬碟只剩 115 MB；提交被記到錯的階段；一天部署 27 次，還因鎖只在單機有效而兩秒內重複部署。好消息是代理互審有用：有個改動通過 4,831 項測試，仍被第二個代理找出錯誤。",
+ "dive_html": "可以直接拿來當檢查表：每個代理獨立工作樹、限制測試程序數、定期清理、部署鎖放在中央服務，重要規則用程式強制而不是寫在提示詞。這是單一團隊的經驗，不過問題都和模型無關，換哪一家代理都會遇到。先從硬碟與測試程序的上限做起，成本最低。",
+ "image": {
+  "url": "https://us1.discourse-cdn.com/hellohellohello/original/2X/d/de4155eb4aa4108ecb32a1389d7cc37ae69f88b7.png",
+  "source_url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+  "name": "Hugging Face"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Ten Coding Agents, One Repo",
+   "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T09:01:13+08:00",
+   "heat_raw": "",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

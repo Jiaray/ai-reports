@@ -1,0 +1,94 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1299",
+ "title": "研究：WhatsApp 讀不到訊息，仍能記下你跟誰、怎麼互動",
+ "line": "拆解 Mac 版發現，單一對話的分析紀錄多達 198 個欄位",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": "2026-12-31T14:05:35+08:00",
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "資安",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Symbolic Software",
+   "WhatsApp",
+   "Meta"
+  ],
+  "keyword": [
+   "中繼資料",
+   "端對端加密",
+   "隱私",
+   "逆向工程"
+  ]
+ },
+ "summary_html": "資安公司 Symbolic Software 逆向分析 Mac 版 WhatsApp 27.1.19，指它不必讀取訊息，就能拼出使用者與某人的關係史。單一對話的分析紀錄有 198 個欄位，包含收發數量、開啟對方個人檔案幾次、哪些限時訊息沒看就過期。<br>研究稱，開始打字與清空輸入框各有事件紀錄，但不含輸入的內容；錄語音時可記下音量與背景噪音；想截圖「僅看一次」照片，即使被擋也會留紀錄。七種回報程序可共用同一個每月更新的對話代碼，因此能把拒接電話次數與是否封鎖、檢舉對方對起來。作者說，這些資料會傳回 Meta。文章在 Hacker News 獲 301 分，沒有寫出 Meta 的回應。",
+ "dive_html": "端對端加密保護的是內容，不是行為，這篇把差別寫得很具體。要小心的是，程式「能夠」記錄，和每位使用者實際都被收集是兩回事；分析也只針對 Mac 版的單一版本。對敏感聯絡，光看「有加密」不夠，還要看服務保存多少中繼資料，Signal 這類收集較少的工具會更合適。做通訊或社群功能的團隊也可以自問：分析事件是否真的需要綁定到單一對話。",
+ "image": {
+  "url": "https://symbolic.software/og/post_hu_bdea773d9dde08fb.png",
+  "source_url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "name": "symbolic.software"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+   "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "time": "2026-12-31T14:05:35+08:00",
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "301 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51129195",
+   "family": "symbolic.software",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+   "url": "https://www.techmeme.com/261231/p26#a261231p26",
+   "time": "2027-01-01T11:55:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 301,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

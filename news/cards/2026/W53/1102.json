@@ -5,8 +5,8 @@
  "line": "美國情報單位未能證實，白宮另指中俄伊在古巴蒐集情報",
  "born_at": "2026-12-31T14:58:08+08:00",
  "first_reported_at": "2026-12-30T20:38:08+08:00",
- "updated_at": "2026-12-31T14:58:08+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T20:54:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -43,10 +43,12 @@
   "org": [
    "白宮",
    "美國中央情報局",
-   "美國國務院"
+   "美國國務院",
+   "NBC News"
   ],
   "person": [
-   "川普"
+   "川普",
+   "巴格赫里"
   ],
   "keyword": [
    "古巴無人機",
@@ -98,13 +100,46 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+   "time": "2027-01-01T06:05:40+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "川普接獲以色列情報　稱古巴無人機恐襲佛州莊園",
+   "url": "https://www.cna.com.tw/news/aopl/202701010134.aspx",
+   "time": "2027-01-01T14:41:08+08:00",
+   "added_at": "2027-01-01T20:54:26+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T20:54:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "川普 12 月 31 日親口告訴 NBC News，他確實聽過以色列情報簡報，指古巴無人機可能鎖定他在佛州的莊園。他說：「只要我們知情，就沒有危險。」這篇訪問沒有簡報細節。伊朗外交部發言人巴格赫里同日否認向古巴提供無人機，稱這是「徹頭徹尾的謊言」，但也說伊朗有權與合適的國家展開防衛合作。知情人士透露，空襲以來約 160 名美國人向國務院求助離開古巴。",
+   "update": "川普證實聽過以色列情報，稱古巴無人機可能鎖定他的莊園，伊朗否認供應",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 1,
-  "media_weight": 2,
+  "outlets": 3,
+  "regions": 2,
+  "media_weight": 8,
   "community": {
    "hn": 0,
    "ptt": 0,

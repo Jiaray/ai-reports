@@ -1,0 +1,199 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1239",
+ "title": "研究者：Claude 桌面版把聊天標題以明文傳給第三方防詐公司 Sift",
+ "line": "追蹤程式掛在 Anthropic 網域下，標題連同帳號代碼與約 75 項裝置特徵一起送出",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T12:22:46+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 3,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Sift"
+  ],
+  "person": [
+   "David Bellamy"
+  ],
+  "keyword": [
+   "Claude Desktop",
+   "CNAME 偽裝",
+   "裝置指紋",
+   "隱私"
+  ]
+ },
+ "summary_html": "研究者 David Bellamy 在 GitHub 公開從 macOS 版 Claude Desktop 快取取出的檔案，稱其中載入了第三方防詐追蹤程式 Sift Science。程式透過 Anthropic 的子網域 s-cdn.anthropic.com 轉接到外部主機（CNAME 偽裝），看起來像 Anthropic 自家流量。<br>他列出的一筆 9 月 11 日紀錄顯示，傳出的資料包含明文的私人對話標題（內容是一則健康問題）、Claude 帳號代碼、對話網址，以及約 75 項硬體與瀏覽器特徵；對話內文不在這筆資料裡。Bellamy 也註明，Anthropic 公開的次處理商名單上有列出 Sift，用途是「偵測詐欺與濫用」。他附上檔案雜湊值與驗證步驟。貼文在 Hacker News 獲 496 分。",
+ "dive_html": "爭點不在用了防詐服務，Anthropic 已經揭露這一點，而在標題也一起送出，以及用自家子網域轉接，讓使用者與阻擋工具不容易察覺。Claude 的對話標題由系統自動依內容產生，常會透露健康、法律或公司專案，敏感度不低。目前證據來自一名研究者的裝置，素材裡沒有 Anthropic 的回應，也看不出其他平台與企業帳號是否相同。處理機密資料的團隊，可以先查網路紀錄有沒有連到 s-cdn.anthropic.com，並避免在開頭訊息寫出敏感字眼。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/f59925398e205a367af5bcb7fc9de32d872cd04a7a5c0d08063b819fe94a0fd8/DavidBellamy/claude-sift-beacon-evidence",
+  "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "time": "2026-12-31T16:50:46+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "496 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51130170",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+   "url": "https://www.techmeme.com/261231/p7#a261231p7",
+   "time": "2026-12-31T18:45:01+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Hacker News",
+   "title": "Claude sending plain-text chat titles to Sift Science",
+   "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+   "time": "2026-12-31T12:22:46+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "30 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51128617",
+   "family": "twitter.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+   "url": "https://www.ithome.com/1/050/742.htm",
+   "time": "2027-01-01T13:17:07+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Client Telemetry, Privacy Incidents and Routing Disputes: Anthropic Sift Science tracking fallout",
+   "url": "https://latent.space/p/ainews-grok-5/#item-35",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+   "url": "https://www.techmeme.com/261231/p27#a261231p27",
+   "time": "2027-01-01T12:15:02+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Rappler",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://www.rappler.com/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+   "time": "2027-01-01T12:03:48+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "0 comments",
+   "family": "Rappler",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 3
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "time": "2027-01-01T11:14:44+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "The Hacker News",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "time": "2027-01-01T18:32:44+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "Anthropic 1 月 1 日承認，誤把聊天標題、網頁網址與位置等不必要的資料傳給防詐服務商 Sift，最早可追溯到 2024 年 6 月。網址可能帶有預先填入的提示詞或搜尋文字；手機用戶若開啟定位，2025 年 9 月到 2026 年 7 月間的 App 可能已收集裝置位置。公司說 Sift 正在刪除資料，並承諾不拿標題訓練模型。用戶須把手機 App 更新到 1.260709 以上，網頁版要重新整理所有分頁，桌面版要重新啟動。技術長 Rahul Patil 為處理方式與延遲告知致歉，將稽核資料蒐集做法與供應商，並公布隱私原則與審查結果。",
+   "update": "Anthropic 承認兩年半來誤把聊天標題、網址與位置傳給防詐公司 Sift",
+   "refocus": false,
+   "dive_html": "原本只有一名研究者的裝置紀錄、沒有公司回應，現在 Anthropic 已承認，範圍也從桌面版擴大到網頁與手機。光更新 App 不能收回已送出的資料，用戶可以先回頭看標題與提示詞裡有沒有機密；供應商稽核結果何時公布，報導沒有說明。"
+  },
+  {
+   "at": "2027-01-01T20:48:34+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "Anthropic 列出誤傳標題給 Sift 的產品與期間：網頁版與 Claude Desktop 為 2024 年 6 月到 2026 年 12 月，涵蓋全部方案；Android 與 iOS 從 2025 年 9 月開始；Claude Code 網頁版為 2026 年 1 月到 5 月，桌面版內的 Claude Code 為 2026 年 1 月到 12 月。Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、終端機版 Claude Code 與政府版不受影響。公司說完整對話沒有外傳，Sift 保證沒拿標題訓練模型，並正配合刪除資料。手機用戶應更新到 1.260709 以上，網頁與桌面版用戶應重新整理分頁、重開程式。",
+   "update": "Anthropic 列出誤傳聊天標題的產品與期間，API 與終端機版 Claude Code 不受影響",
+   "refocus": false
+  }
+ ],
+ "heat": {
+  "outlets": 4,
+  "regions": 4,
+  "media_weight": 6,
+  "community": {
+   "hn": 496,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

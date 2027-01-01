@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1550",
+ "title": "Zapier 客戶資料遭查詢近四個月，直接寫在流程裡的金鑰恐外洩",
+ "line": "存在標準連線功能裡的憑證沒有外洩跡象，寫死在步驟裡的要全部更換",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": "2027-01-01T14:54:38+08:00",
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "高"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Zapier"
+  ],
+  "keyword": [
+   "Zapier",
+   "Looker",
+   "API 金鑰",
+   "Webhook"
+  ]
+ },
+ "summary_html": "流程自動化平台 Zapier 揭露，有人利用一名員工的帳號進入分析工具 Looker，在 2026 年 3 月 30 日到 7 月 27 日之間查詢客戶紀錄與流程設定。被查詢的資料包括姓名、電子郵件、雜湊過的密碼與部分客服工單。若客戶把 API 金鑰、權杖或密碼直接寫在 Webhooks、Code by Zapier 步驟或網址裡，Zapier 要求一律視為外洩；透過標準 App Connections 儲存的憑證沒有外洩證據，流程執行時處理的內容也沒有遭存取。公司已停用該帳號、強制單一登入與多因素驗證，並提供清理工具、通知可能受影響的組織，但沒有說明帳號如何被盜，也沒有公布受影響人數。",
+ "dive_html": "不要等通知信，先搜尋所有流程裡的 Authorization、token、key 字樣，找到就換，並回頭看那些服務從 3 月底起有沒有異常呼叫。串接 GitHub、雲端或付款服務的流程優先處理。入侵點是內部分析工具而不是主系統，自家的報表平台若能查到客戶設定，也該列入權限盤點。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+  "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "曾把憑證直接寫進 Zap 步驟的客戶；另有姓名、電子郵件、雜湊密碼與部分客服工單遭查詢，人數未公布"
+  },
+  {
+   "name": "處置",
+   "html": "用官方清理工具找出明文憑證並更換、撤銷；改存 App Connections；檢查第三方服務的活動紀錄；啟用多因素驗證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "time": "2027-01-01T14:54:38+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

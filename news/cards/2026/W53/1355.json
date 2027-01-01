@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1355",
+ "title": "螞蟻 LLaDA3.0-Air 預覽版：一次草擬多個 token，生成快 3.27 倍",
+ "line": "同一個模型自己打草稿、自己驗證，不必另備小模型",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "螞蟻集團"
+  ],
+  "keyword": [
+   "LLaDA3.0-Air-Preview",
+   "推測解碼",
+   "擴散語言模型"
+  ]
+ },
+ "summary_html": "螞蟻集團的 inclusionAI 在 Hugging Face 開放 LLaDA3.0-Air-Preview，這是一款超過 1,000 億參數的視覺語言模型。它的「自我推測解碼」先用區塊擴散一次草擬多個 token，再由同一個模型用一次自迴歸運算驗證，不需要另外的草稿模型。團隊稱，和同一模型逐字生成相比，一般任務端到端快 3.27 倍，視覺語言任務快 2.58 倍，代理任務每個步驟快 2.44 倍。模型以 1,240 億參數、每次啟用 55 億的 Ling-3.2-Air 為底繼續訓練。官方成績包括 AIME 2026 的 93.33、GPQA Diamond 的 86.11、Terminal-Bench 2.1 的 73.03 與 SWE-bench Pro 的 51.98；說明也指出各模型的測試設定並不相同。",
+ "dive_html": "省掉草稿模型，部署時少管一份權重與記憶體，這比倍數本身更吸引自架團隊。不過基準是「同一模型逐字生成」，不是和已經用了推測解碼的服務相比，實際增幅可能小得多。評估時應看自己的併發量，推測解碼的好處通常在高負載下會縮水。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png",
+  "source_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+  "name": "Hugging Face"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Ant's LLaDA Drafts Tokens in Parallel",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

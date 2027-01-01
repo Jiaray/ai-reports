@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1472",
+ "title": "改一個詞，AI 偵測器 Pangram 就從「100% AI」變成「100% 真人」",
+ "line": "把貼文裡的 Claude 換成 Chrome 就翻盤，連刪掉一個逗號也會",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2026-12-31T23:09:57+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "調查揭露"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Pangram",
+   "Anthropic"
+  ],
+  "person": [
+   "Max Spero",
+   "Addy Osmani"
+  ],
+  "keyword": [
+   "AI 文字偵測"
+  ]
+ },
+ "summary_html": "The Decoder 報導，X 帳號「alice」測試 AI 文字偵測器 Pangram，發現同一篇貼文只要把出現兩次的「Claude」改成「Chrome」，判定就從 100% AI 生成變成 100% 真人撰寫；換成「ChatGPT」又被判為 AI。把「fingerprinting」改成「tracking」、「developer」改成「user」，甚至刪掉一個逗號，結果也會翻轉。測試起因是 Anthropic 員工 Addy Osmani 為公司蒐集用戶資料致歉的貼文，被人用 Pangram 判為全由 AI 撰寫；他說文章是自己寫的，發文前也看過分數。Pangram 執行長 Max Spero 表示正在改善，可能在真人寫作的訓練資料裡加入較新的 AI 用語。",
+ "dive_html": "這個例子顯示偵測器可能把「談 AI 的話題」當成「AI 寫的」，科技業的人最容易被誤判。學校、媒體或主管若拿單一分數當證據，風險很高；比較合理的用法是當成進一步詢問的理由，再看草稿與編輯紀錄。",
+ "image": {
+  "url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+  "source_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+  "name": "the-decoder.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "time": "2026-12-31T23:09:57+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "35 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51133798",
+   "family": "the-decoder.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 35,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

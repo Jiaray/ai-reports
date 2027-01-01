@@ -5,8 +5,8 @@
  "line": "修正後可保留現有簽章、不凍結舊幣，啟用日期還沒定",
  "born_at": "2026-12-31T14:54:22+08:00",
  "first_reported_at": "2026-12-31T12:10:50+08:00",
- "updated_at": "2026-12-31T14:54:22+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -38,13 +38,16 @@
   ],
   "person": [
    "Antoine Poinsot",
-   "Matt Corallo"
+   "Matt Corallo",
+   "James O'Beirne"
   ],
   "keyword": [
    "比特幣",
    "Waystone",
    "抗量子",
-   "secp256k1"
+   "secp256k1",
+   "Hashstone",
+   "P2MR"
   ]
  },
  "summary_html": "比特幣 12 月 31 日亞洲時段一度漲逾 5% 至 7%，突破 51,500 美元，台北時間下午 1 時 20 分左右仍在 51,200 美元以上。鉅亨網引述 CoinGlass 資料，過去 24 小時比特幣空頭部位爆倉約 3.5 億美元，占整體爆倉八成以上。報導把漲勢歸因於抗量子升級出現初步共識：開發者 Matt Corallo 與 Antoine Poinsot 修改名為 Waystone 的提案，讓用戶可保留目前的 secp256k1 簽章，不強制棄用。Poinsot 說，團隊不會用凍結代幣或禁止交易來完成升級。Wave Digital Assets 的 Rajiv Sawhney 則提醒，啟用日期未定，交易所、託管機構與錢包的遷移仍需時間。",
@@ -84,9 +87,30 @@
    "kind": "media",
    "region": "台灣",
    "rank": 3
+  },
+  {
+   "name": "科技新報",
+   "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
+   "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/",
+   "time": "2027-01-01T14:35:39+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "科技新報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "《科技新報》整理，Waystone 讓步後，與開發者 James O&#x27;Beirne 12 月 19 日提出的競爭方案 Hashstone 已大致相同，兩者都採用名為 P2MR 的新輸出類型。Waystone 團隊 12 月 30 日提交三份改進提案草案徵求意見，但如何定義簽章組合、驗證成本怎麼算仍有人質疑，啟用機制也留待日後決定。草案提醒，啟用前不要把資金轉入 P2MR 輸出，因為現行規則不需要簽章就能動用。比特幣 12 月 31 日最高到 51,636 美元，2026 年全年仍跌逾 40%。",
+   "update": "比特幣兩派抗量子方案趨於一致，草案警告啟用前別把錢轉進新格式",
+   "refocus": false
+  }
+ ],
  "heat": {
   "outlets": 2,
   "regions": 1,

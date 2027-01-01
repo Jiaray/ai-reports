@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1307",
+ "title": "hatchet-dev/hatchet：用 Postgres 就能架的背景任務與代理調度平台",
+ "line": "支援 Python、TypeScript、Go、Ruby，內建重試、排程、限流與監控",
+ "born_at": "2026-12-31T20:58:08+08:00",
+ "first_reported_at": null,
+ "updated_at": "2026-12-31T20:58:08+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Hatchet"
+  ],
+  "keyword": [
+   "Hatchet",
+   "任務佇列",
+   "Postgres",
+   "工作流程"
+  ]
+ },
+ "summary_html": "Hatchet 是以 Go 撰寫的調度平台，處理背景任務、AI 代理與長時間工作流程，支援 Python、TypeScript、Go、Ruby，可用雲端服務或自架。它提供佇列、自動重試、即時監控、告警與日誌。<br>和同類工具不同的是，它用 Postgres 同時保存任務執行與監控資料，自架時不必再維護其他元件。功能包括排程、事件與 webhook 觸發、可從失敗處接續的耐久任務、有向圖（DAG）流程、任務優先順序、依使用者限流與公平排程。官方建議先試雲端版；本機可安裝命令列工具啟動，需要 Docker。",
+ "dive_html": "多數團隊本來就有 Postgres，少養一套 Redis 或訊息佇列，是小團隊最有感的好處。耐久任務也很適合 AI 代理：流程跑到一半當機，可以從上一步繼續，不必重付一次 token。代價是佇列與監控寫入都壓在資料庫上，量大時應和正式業務資料庫分開。若只需要簡單的定時工作，用現有的排程就夠；已深度使用 Temporal 或 Celery 的團隊，要衡量搬遷成本。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/9af3e9433a32cf4ca8fa988d03b549216734c669d9be1f819672c0df892069d5/hatchet-dev/hatchet",
+  "source_url": "https://github.com/hatchet-dev/hatchet",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "hatchet-dev/hatchet - 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "time": null,
+   "added_at": "2026-12-31T20:58:08+08:00",
+   "heat_raw": "+22 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

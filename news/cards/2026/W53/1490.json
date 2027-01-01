@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1490",
+ "title": "資料集「濃縮」能省訓練費嗎？13 種方法實測：選參數可以，取代不行",
+ "line": "濃縮資料排參數名次大致準，挑模型架構就差一截",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "資料集蒸餾",
+   "DataDistillBed",
+   "超參數搜尋",
+   "ImageNet-1K"
+  ]
+ },
+ "summary_html": "資料集蒸餾是把大量訓練資料濃縮成一小批合成資料，希望用很低的成本得到相近效果。研究者認為只看準確率不夠，還要看「一致性」：濃縮資料替參數或架構排出的名次，和完整資料是否相同。他們建立測試平台 DataDistillBed，涵蓋 13 種方法與五個資料集，最大到 ImageNet-1K。結果是訓練預算相同時，濃縮資料還不能取代完整資料；但每類 50 張圖時，它排訓練參數的名次大致準確，相關係數中位數 0.83，排模型架構則只有 0.52。研究者據此設計兩階段搜尋，先用濃縮資料初篩，成績追平最強的完整資料基準，模擬的搜尋成本約省一半。",
+ "dive_html": "這篇的用處是劃清界線：濃縮資料適合當便宜的初賽，不適合當決賽，尤其不該單靠它決定架構。作者也提議用隨機抽出的相同訓練設定比較各方法，可以減少論文靠調參數墊高分數。實驗以卷積架構與影像分類為主，能否套用到語言模型還不知道。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43762/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.43762",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "In Search of Lost Consistency in Dataset Distillation",
+   "url": "https://huggingface.co/papers/2612.43762",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

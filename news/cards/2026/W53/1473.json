@@ -1,0 +1,89 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1473",
+ "title": "Bittensor 晚兩週沒補漏洞遭駭，22.9 萬枚 TAO 被轉走",
+ "line": "出事的是用來防量子破解的錢包遷移功能，損失約 3,600 萬美元",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T10:03:26+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "加密資產"
+  ],
+  "org": [
+   "Opentensor 基金會",
+   "RISC Zero",
+   "Chainalysis"
+  ],
+  "keyword": [
+   "Bittensor",
+   "TAO",
+   "後量子遷移",
+   "GHSA-2hwm-f3w3-mqh4"
+  ]
+ },
+ "summary_html": "負責 Bittensor 的 Opentensor 基金會揭露，這個去中心化 AI 網路 12 月 30 日遭駭，六個帳戶被接管，約 22.9 萬枚 TAO 從其中五個帳戶轉出，價值約 3,600 萬美元，已追回約 9.1 萬枚。攻擊者利用的是 RISC Zero 的漏洞，Bittensor 靠這個第三方函式庫，在錢包改用後量子金鑰時驗證所有權。這項遷移功能 12 月 10 日才上線；RISC Zero 15 日公開漏洞並釋出修補，但 Bittensor 的開發者到 30 日遭攻擊時還沒套用。區塊鏈分析公司 Chainalysis 因攻擊者的操作失誤，把這起事件連到至少六起近期的去中心化金融攻擊。以上依 The Hacker News 1 月 1 日的報導。",
+ "dive_html": "諷刺的是，為了防未來的量子電腦，反而替今天的駭客開了門。急著換後量子加密的團隊要留意，新加的驗證函式庫本身就是攻擊面，成熟度通常不如舊的。從修補公開到出事隔了 15 天；會碰到資金或身分驗證的第三方元件，應訂出幾天內必須更新的規則，來不及就先關掉功能。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg",
+  "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "去中心化 AI 網路 Bittensor 的六個帳戶遭接管，其中五個被轉走約 22.9 萬枚 TAO；漏洞在第三方函式庫 RISC Zero（GHSA-2hwm-f3w3-mqh4），利用狀態：已遭利用；CVE 與嚴重度原文未提供"
+  },
+  {
+   "name": "處置",
+   "html": "RISC Zero 12 月 15 日已釋出修補，使用這個函式庫的專案應盡快更新；修補版本號原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Hacker News",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "time": "2027-01-01T10:03:26+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

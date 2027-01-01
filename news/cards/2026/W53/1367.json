@@ -1,0 +1,125 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1367",
+ "title": "Datadog 傳遭駭客入侵，取得 API 金鑰並進入合作夥伴帳戶",
+ "line": "公司稱未見帳戶被更動，路透引述說法指問題已解決",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2027-01-01T01:55:00+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "企業經營"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Datadog"
+  ],
+  "keyword": [
+   "API 金鑰",
+   "供應鏈攻擊",
+   "雲端監控"
+  ]
+ },
+ "summary_html": "The Information 取得 Datadog 寄給一家合作夥伴的資安通知，指本週稍早有人未經授權進入 Datadog 的一套系統，取得包括 API 金鑰在內的敏感資訊，再用其中一組金鑰進入該夥伴的帳戶。Datadog 告訴夥伴，沒有發現帳戶遭到更動的跡象。路透社的標題則引述公司說法，稱這起合作夥伴網路問題源自員工憑證外洩，已經解決。Datadog 提供雲端系統監控服務，股價 12 月 31 日盤中一度跌逾 4%。Yahoo Finance 檢視六家資安與監控業者過去七起入侵事件，事發後兩個交易日股價跌 2% 至 23%，一年後有四起高於事發時水準。目前沒有人宣稱這起事件是 AI 所為。",
+ "dive_html": "監控平台通常握有許多系統的金鑰，所以問題不在它自己，而在它能通往哪裡。使用者不必等正式通知，可先清點交給監控服務的憑證、縮到唯讀並輪替。兩篇報導講的是否為同一件事、影響幾家客戶，還要看公司的正式公告。",
+ "image": {
+  "url": "https://cimg.cnyes.cool/prod/news/6710925/o/1da42f836cbce75affcb7cd1093aa035.jpg",
+  "source_url": "https://news.cnyes.com/news/id/6710925",
+  "name": "Anue 鉅亨網"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "已知一家合作夥伴的帳戶；是否波及其他客戶，報導沒有說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Anue 鉅亨網",
+   "title": "資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫",
+   "url": "https://news.cnyes.com/news/id/6710925",
+   "time": "2027-01-01T06:10:04+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "Techmeme",
+   "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+   "url": "https://www.techmeme.com/261231/p13#a261231p13",
+   "time": "2027-01-01T01:55:00+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "time": "2027-01-01T06:27:29+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Industry, Policy and Governance: Commercial scale and partner breaches",
+   "url": "https://latent.space/p/ainews-grok-5/#item-50",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

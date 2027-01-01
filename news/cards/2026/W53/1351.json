@@ -1,0 +1,562 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1351",
+ "title": "SpaceXSI 推出 Grok 5 測試版，獨立評測 60 分、追近 GPT-6.3 Astra",
+ "line": "比前代多約 25 分，先開放 Ultra 訂戶與受邀者使用",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 2,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "SpaceXSI",
+   "Artificial Analysis",
+   "SemiAnalysis"
+  ],
+  "person": [
+   "馬斯克"
+  ],
+  "keyword": [
+   "Grok 5",
+   "CodeBench",
+   "API 定價"
+  ]
+ },
+ "summary_html": "SpaceX Super Intelligence（SpaceXSI）12 月 31 日推出 Grok 5 測試版，主攻寫程式、工程與知識工作，先開放每月 200 美元的 Ultra 訂戶與受邀測試者。第三方評測機構 Artificial Analysis 的智慧指數給 60 分左右，前代 Grok 4.7 約 34 至 35 分；排名在 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra 之後，略高於 Gemini 4 Neon。公司稱它在自家 SpaceX 與特斯拉工程題上勝過所有公開模型，CodeBench 4.1 得 67.5%，與 GPT-6.3 Astra 的 67.7% 相近；但 Terminal-Bench 4.1 的 67.7% 低於 Opus 5.6 的 73.7%。定價為每百萬輸入 token 2 美元、輸出 6 美元，測試期間半價。公司也揭露這是 1.8 兆參數的迴圈式 Transformer，用 22 萬顆 Nvidia GPU 訓練 11 天。",
+ "dive_html": "最值得看的是價格與分數的組合，正式價若維持，會壓縮其他前沿模型的寫程式生意。但最亮眼的「勝過所有模型」出自 SpaceX 與特斯拉自己的題目，外人無法重現，應以第三方分數為準。想換模型的團隊，先拿自己的程式庫試跑，並把測試期半價和正式價分開算。",
+ "image": {
+  "url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+  "source_url": "https://spacexsi.com/news/grok-5",
+  "name": "spacexsi.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "time": "2027-01-01T04:43:39+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "610 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51138528",
+   "family": "spacexsi.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+   "url": "https://www.ithome.com/1/050/682.htm",
+   "time": "2027-01-01T08:01:35+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Grok 5",
+   "url": "https://threadreaderapp.com/thread/2138440381725319215.html",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "threadreaderapp.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+   "url": "https://www.techmeme.com/261231/p22#a261231p22",
+   "time": "2027-01-01T05:40:01+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+   "url": "https://www.techmeme.com/261231/p21#a261231p21",
+   "time": "2027-01-01T05:20:01+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+   "url": "https://www.techmeme.com/261231/p20#a261231p20",
+   "time": "2027-01-01T05:02:43+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "鈦媒體",
+   "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "url": "https://www.tmtpost.com/8259885.html",
+   "time": "2027-01-01T10:34:06+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "0 comments",
+   "family": "鈦媒體",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "url": "https://www.36kr.com/p/4136905972392453",
+   "time": "2027-01-01T10:27:41+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "36氪",
+   "title": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+   "url": "https://www.36kr.com/p/4136868679673609",
+   "time": "2027-01-01T09:51:25+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道、1609 公里任你飙，马斯克直呼“要成爆款”",
+   "url": "https://www.ithome.com/1/050/764.htm",
+   "time": "2027-01-01T14:32:41+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.: Official beta launch",
+   "url": "https://latent.space/p/ainews-grok-5/#item-1",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.: Internal dogfooding and product rollout",
+   "url": "https://latent.space/p/ainews-grok-5/#item-2",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.: Looped architecture and 3.6T successor",
+   "url": "https://latent.space/p/ainews-grok-5/#item-3",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.: Independent eval confirmation",
+   "url": "https://latent.space/p/ainews-grok-5/#item-4",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.: Explicit anti-refusal / pro-RSI positioning",
+   "url": "https://latent.space/p/ainews-grok-5/#item-5",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Base architecture",
+   "url": "https://latent.space/p/ainews-grok-5/#item-6",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Context window",
+   "url": "https://latent.space/p/ainews-grok-5/#item-7",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Reasoning effort tiers",
+   "url": "https://latent.space/p/ainews-grok-5/#item-8",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Standard pricing (≤256K tokens)",
+   "url": "https://latent.space/p/ainews-grok-5/#item-9",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Long-context pricing (>256K tokens)",
+   "url": "https://latent.space/p/ainews-grok-5/#item-10",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Confirmed Model Specs & API Pricing (via @ArtificialAnlys and @elonmusk):: Prompt caching",
+   "url": "https://latent.space/p/ainews-grok-5/#item-11",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Community Architecture & Compute Estimates (analyst inferences, not officially confirmed by SpaceXSI):: Independent analyst @teortaxesTex estimated from Musk's disclosures and cluster…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-12",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Community Architecture & Compute Estimates (analyst inferences, not officially confirmed by SpaceXSI):: Based on ~150B unique active parameters (~200B effective active with looping)…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-13",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Research Evals: Artificial Analysis Intelligence Index",
+   "url": "https://latent.space/p/ainews-grok-5/#item-14",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Research Evals: Artificial Analysis Sub-Benchmarks:",
+   "url": "https://latent.space/p/ainews-grok-5/#item-15",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Research Evals: SemiAnalysis GDPx",
+   "url": "https://latent.space/p/ainews-grok-5/#item-16",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Research Evals: Mercor APEX-Agents",
+   "url": "https://latent.space/p/ainews-grok-5/#item-17",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Independent Research Evals: Harvey LAB 2.0 (Legal)",
+   "url": "https://latent.space/p/ainews-grok-5/#item-18",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Official Claims & Early Demos (Unverified Independently): SpaceXSI reported Grok 5 beats all frontier models on internal SpaceX/Tesla…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-19",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Official Claims & Early Demos (Unverified Independently): Musk asserted a \"clear path to #1\" with daily improvements and #1 ranking on…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-20",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Official Claims & Early Demos (Unverified Independently): In an early showcase, @JasonBud claimed a single Grok 5 session autonomously…",
+   "url": "https://latent.space/p/ainews-grok-5/#item-21",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Supporting Perspectives: Competitive relief & anti-censorship",
+   "url": "https://latent.space/p/ainews-grok-5/#item-23",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Supporting Perspectives: Hands-on beta & peer reactions",
+   "url": "https://latent.space/p/ainews-grok-5/#item-24",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Supporting Perspectives: Rare transparency",
+   "url": "https://latent.space/p/ainews-grok-5/#item-25",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Skeptical, Critical & Cautious Perspectives: Pre-launch branding skepticism",
+   "url": "https://latent.space/p/ainews-grok-5/#item-26",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Skeptical, Critical & Cautious Perspectives: Gated availability & hype",
+   "url": "https://latent.space/p/ainews-grok-5/#item-27",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Context: Why This Release Matters: Looped Transformers enter the frontier",
+   "url": "https://latent.space/p/ainews-grok-5/#item-28",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Context: Why This Release Matters: Vertically integrated hardware & RSI loop",
+   "url": "https://latent.space/p/ainews-grok-5/#item-29",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Latent Space AINews",
+   "title": "Context: Why This Release Matters: Geopolitical and competitive timing",
+   "url": "https://latent.space/p/ainews-grok-5/#item-30",
+   "time": "2027-01-01T10:03:22+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Anue 鉅亨網",
+   "title": "馬斯克推出Grok 5跑分屠榜！22萬張輝達GPU僅花11天訓練、3.6兆參數下一代模型已開跑",
+   "url": "https://news.cnyes.com/news/id/6711261",
+   "time": "2027-01-01T18:10:03+08:00",
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "",
+   "family": "鉅亨網",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [
+  {
+   "at": "2027-01-01T14:48:26+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "更多第三方評測出爐。Artificial Analysis 的知識工作測驗 AA-Briefcase 由 Grok 5 以 1822 分居首，幻覺率 6%，是測過的模型中最低的一批；SemiAnalysis 的 GDPx 得 29.9%，排第三，落後 Claude Opus 5.6 的 33.7%。高難度推理 HLE-Diamond 則只有 60.2%，低於 Opus 5.6 的 75.9%。輸入超過 25.6 萬 token 時，價格加倍為輸入 4 美元、輸出 12 美元。馬斯克說，3.6 兆參數的後續模型預訓練已完成 35%，總共只需 18 天。官方也展示由 2.9 萬個代理重建的曼哈頓，以及可在瀏覽器玩的舊金山賽車遊戲。",
+   "update": "Grok 5 知識工作評測居首，馬斯克稱 3.6 兆參數後續模型已訓練 35%",
+   "refocus": false
+  }
+ ],
+ "heat": {
+  "outlets": 4,
+  "regions": 2,
+  "media_weight": 4,
+  "community": {
+   "hn": 610,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1265",
+ "title": "StreamingR2V：影片生成到一半，也能隨時加入或移除角色",
+ "line": "解決舊畫面蓋過新角色、錯誤愈積愈多的問題，稱表現不輸領先商用模型",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "娛樂與媒體"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "媒體與娛樂"
+  ],
+  "keyword": [
+   "StreamingR2V",
+   "參考影片生成",
+   "角色一致性"
+  ]
+ },
+ "summary_html": "現有「參考圖生影片」技術能忠實呈現指定人物，但只能做短片，而且參考圖要在開始前就定好。研究團隊把它延伸成串流版本：影片長度不設限，生成途中可以加入或移除參考角色。<br>團隊指出，難題集中在換角那一刻：先前畫面已帶有舊角色，會壓過新加入的參考圖；而新角色在歷史畫面中沒出現過，那一段容易出錯，誤差又會往後累積。StreamingR2V 用一個閘門，從歷史畫面扣掉參考圖已能解釋的身分資訊；另外在訓練時依生成深度準備不同的歷史誤差，模擬錯誤累積。在涵蓋角色進出場的測試上，它在多項指標追平或勝過領先商用模型與多個基準，長時間一致性與互動服從度尤其突出。",
+ "dive_html": "能中途換角，讓影片生成從一次成片變成邊看邊導，對互動劇情、直播虛擬場景這類用途才有實際意義。把問題鎖定在換角瞬間也很聰明，兩個設計都針對那個點，而不是全面加大模型。需要保留的是，測試題是團隊自己定義的新任務，商用模型本來就沒為此設計；論文摘要沒列出對手名單與生成速度，能不能真的即時互動還看不出來。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46912/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.46912",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+   "url": "https://huggingface.co/papers/2612.46912",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+9",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

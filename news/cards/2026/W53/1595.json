@@ -1,0 +1,76 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1595",
+ "title": "t8y2/motty：SSH、檔案傳輸、遠端桌面與 AI 助理合在一個視窗",
+ "line": "用 Go 寫的原生桌面程式，另有 Docker 版可從瀏覽器使用",
+ "born_at": "2027-01-01T20:54:26+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T20:54:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "SSH",
+   "SFTP",
+   "VNC",
+   "RDP",
+   "MCP",
+   "Go"
+  ]
+ },
+ "summary_html": "Motty 把終端機、SFTP 檔案面板、連接埠轉發、VNC／RDP 遠端桌面與 AI 助理放進同一個視窗，以 Go 開發、不使用網頁視圖，並支援 MCP。可從 OpenSSH 設定、PuTTY、MobaXterm 等匯入主機，密碼存入 AES-256-GCM 加密的保管庫，金鑰放在系統的密鑰儲存。連線旁可即時看主機的 CPU、記憶體、磁碟與網路；Mosh 模式能在切換網路時保持連線。支援 macOS、Windows、Linux，另有 Docker 映像檔供 NAS 或無螢幕伺服器使用。README 稱不做使用分析，預設會檢查更新，並列出遠端桌面尚未支援的功能。",
+ "dive_html": "省掉在多個工具間切換是賣點，風險也集中在一起：這個程式握有全部主機的憑證，又讓 AI 助理讀得到終端機內容。正式環境先不要開助理，或改接自架模型，並確認輸出中的密鑰不會送出去。瀏覽器版更要放在 VPN 後面，不能直接對外開放。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/c718e4f400401899875ec7d8bfc5ca6d1ed8455b75fddb4d13f703e5dfae4ebf/t8y2/motty",
+  "source_url": "https://github.com/t8y2/motty",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "t8y2/motty - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "url": "https://github.com/t8y2/motty",
+   "time": null,
+   "added_at": "2027-01-01T20:54:26+08:00",
+   "heat_raw": "+271 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

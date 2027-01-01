@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1268",
+ "title": "PAMPA：1.18 億筆多語地理文字開放，教 AI 看懂衛星影像",
+ "line": "涵蓋 88 種語言、260 萬個地圖區塊與 890 萬張照片，補足偏窄的詞彙與地區",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "科學"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "PAMPA",
+   "遙測",
+   "OpenStreetMap",
+   "視覺語言模型",
+   "開放資料"
+  ]
+ },
+ "summary_html": "用在衛星遙測的視覺語言模型，訓練文字多半來自高解析影像的說明或土地覆蓋圖，詞彙與地區都偏窄。PAMPA 開放 1.18 億筆帶地理位置的多語文字來補這個缺口。<br>第一部分是 9,990 萬句、88 種語言的文字，對應 260 萬個 OpenStreetMap 區塊，取自網站、維基百科、維基導遊與製圖者的描述，每句附兩個小型語言模型判定的土地利用相關性，非英文的附英譯。第二部分替來自八個平台的 890 萬張地理標記照片，寫出 1,780 萬則圖說。在與訓練區域分開的測試地區，加入文字後，預測棲地與土地覆蓋類別在多數情況下優於不看文字的基準；被判為與土地利用相關的句子更有用，翻譯則幾乎不影響表現。",
+ "dive_html": "它的價值在於把「當地人怎麼描述這塊地」接到影像上，能教模型認得市場、梯田、廟宇這類土地分類表沒有的概念。翻譯幾乎不影響結果，也表示非英語資料可以放心納入。要留意的是，網路文字與照片集中在觀光區和富裕地區，資料量大不代表偏鄉被涵蓋；圖說由模型產生，錯誤會跟著傳下去。照片來自多個平台，再利用前應確認各自的授權。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48898/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48898",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+   "url": "https://huggingface.co/papers/2612.48898",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "+6",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

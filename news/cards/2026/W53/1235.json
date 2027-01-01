@@ -1,0 +1,84 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1235",
+ "title": "Baseten 與 Goodfire 開放審核制 AI，讓資安團隊少被模型拒答",
+ "line": "首批四款開放權重模型調整成願意協助滲透測試，並即時監看內部訊號",
+ "born_at": "2026-12-31T20:49:29+08:00",
+ "first_reported_at": "2026-12-31T14:33:49+08:00",
+ "updated_at": "2026-12-31T20:49:29+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Baseten",
+   "Goodfire"
+  ],
+  "keyword": [
+   "Inkling 2 Small",
+   "DeepSeek V4.1 Flash",
+   "GLM-5.3",
+   "紅隊演練"
+  ]
+ },
+ "summary_html": "據 AINews 整理，Baseten 與 Goodfire 推出審核制計畫，提供資安防禦團隊經過偏好調整的開放權重模型，減少在正當的程式碼審查、滲透測試與紅隊演練中拒答。首批模型是 Inkling 2 Small、DeepSeek V4.1 Flash、GLM-5.3 與 GLM-5.3 Flash。<br>Goodfire 負責即時檢查模型內部的活動訊號，標出沒有寫在推理過程裡的未授權行為。Baseten 另稱，自家全天候紅隊代理群 Cartographer，讓每個已驗證漏洞的成本降到約百分之一。",
+ "dive_html": "前沿模型對資安問題拒答愈來愈多，防守方反而綁手綁腳，這個計畫補的正是這個缺口。以審核使用者取代要求模型一律拒絕，方向合理，但效果取決於審核有多嚴，整理中沒有說明標準。內部訊號監測是新意所在，能否抓到真正的濫用還沒有公開數據；成本降百倍也是 Baseten 自己的內部結果。想採用的團隊應先問清楚誤報率，以及送進去的程式碼如何保存。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "非漏洞；適用通過審核的資安防禦團隊"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Latent Space AINews",
+   "title": "Frontier Lab Security, Exfiltration and Cryptographic Risks: Baseten Trusted Access with Goodfire activation monitoring",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/#item-11",
+   "time": "2026-12-31T14:33:49+08:00",
+   "added_at": "2026-12-31T20:49:29+08:00",
+   "heat_raw": "",
+   "family": "Latent Space AINews",
+   "kind": "aggregator",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

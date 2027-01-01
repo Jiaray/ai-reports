@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1489",
+ "title": "UniPR：把圖文影音先寫成一支程式，跨格式生成才不會走樣",
+ "line": "理解與生成共用同一份可執行程式，不必重新訓練模型",
+ "born_at": "2027-01-01T14:48:26+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-01T14:48:26+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "UniPR",
+   "全模態",
+   "多模態模型",
+   "程式化表示"
+  ]
+ },
+ "summary_html": "要讓 AI 同時處理文字、圖像、聲音與影片，難處在理解到的內容常常沒有完整帶進輸出。統一模型的理解與生成彼此對不上；用提示詞串接多個工具，沒寫到的細節又會由各個生成器自行補上。UniPR 改用一份可執行的程式當共同語言：宣告層寫明事實、角色、關係與時間事件，實作層再用程式碼產生各種格式。系統不需要訓練，只用一個現成的多模態模型，把輸入拆解成程式、編譯成輸出，並在多輪對話中修改。實驗顯示，它的語意品質與配有專用生成模型的系統相當，理解與生成的配合優於現有統一模型，內容跨格式與多輪修改也能保持一致。",
+ "dive_html": "把中間結果寫成程式，好處是人看得懂、改得動，要換掉一個角色不必整段重生，適合簡報、教學動畫這類規格明確的內容。代價是畫面由程式碼產生，寫實影像與細膩質感可能是弱項；論文摘要只提語意品質相當，沒有交代視覺品質的比較。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48314/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48314",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "url": "https://huggingface.co/papers/2612.48314",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-01T14:48:26+08:00",
+   "heat_raw": "+3",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

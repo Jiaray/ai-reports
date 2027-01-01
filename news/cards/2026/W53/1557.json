@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1557",
+ "title": "NVIDIA/SkillEvaluator：檢查 AI 代理技能的品質、安全與實際效果",
+ "line": "內建 500 多條靜態規則，不必 API 金鑰，也能查出技能為何沒被載入",
+ "born_at": "2027-01-01T20:48:34+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T20:48:34+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "半導體",
+   "軟體與雲端"
+  ],
+  "org": [
+   "Nvidia"
+  ],
+  "keyword": [
+   "Agent Skills",
+   "Claude Code",
+   "Codex",
+   "CI",
+   "Python"
+  ]
+ },
+ "summary_html": "Nvidia 開源的命令列工具，用來檢查 AI 代理的技能與外掛。檢查分三層：第一層用 500 多條靜態規則查品質、格式、個資、授權與安全，不需要語言模型金鑰；第二層找出內容重疊的技能；第三層實際讓代理執行任務，比較有無技能時的結果。另有相容性檢查，能指出技能在 Codex 被截短、或在 Claude Code 與 Copilot CLI 沒被載入的原因，例如描述超過 1,024 字元上限。安全掃描使用 SkillSpector、Gitleaks、Bandit 與選用的 Semgrep。一行指令可在 GitHub 專案開設定用的 PR，讓每次修改都自動檢查。",
+ "dive_html": "技能多半是純文字，寫壞了不會報錯，只會悄悄沒生效，相容性檢查正好補這個洞。更關鍵的是第三層：很多技能只是看起來有用，要和沒有技能的對照組比過才知道。限制是靜態分數高不等於有效，README 也說明安全與實際影響要另外檢查。維護多個技能的團隊可先把第一層放進 CI。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/e36655767f079cb5825211055f1d750cb26e9fcb2904d8b60faddda999dccb79/NVIDIA/SkillEvaluator",
+  "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "NVIDIA/SkillEvaluator - Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "time": null,
+   "added_at": "2027-01-01T20:48:34+08:00",
+   "heat_raw": "+153 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
