@@ -1,0 +1,79 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1356",
+ "title": "阿里 Qwen-Audio-4-Live 上線：邊聽邊說，任務做到一半也能改口",
+ "line": "前景模型負責對話，複雜工作交給背景推理模型",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T08:00:00+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "阿里巴巴"
+  ],
+  "keyword": [
+   "Qwen-Audio-4-Live",
+   "全雙工語音",
+   "語音代理"
+  ]
+ },
+ "summary_html": "阿里雲上架語音互動模型 Qwen-Audio-4-Live，主打原生全雙工，也就是能同時聽與說。官方說明指出，它會依對話脈絡、語調與停頓，分辨使用者是在猶豫、附和、補充還是真的要打斷；模型也能主動插話。架構分兩層：前景的語音模型直接處理簡單工作，複雜任務交給背景的推理模型，兩者可各自註冊工具。任務執行期間，使用者可以繼續聊天、追加指示、修改或取消，進度與結果會接回對話。官方另稱改善了語音自然度、方言、唱歌與角色扮演，說明中沒有附上獨立評測。",
+ "dive_html": "前景、背景分工正在變成語音代理的共同做法，近期幾款開源語音模型也走這條路。對做客服或遊戲語音 NPC 的團隊，關鍵不是會不會說話，而是取消任務後工具有沒有真的停下來；目前只有功能描述、沒有延遲與誤判率，接入前要自己測。",
+ "image": {
+  "url": "https://img.alicdn.com/imgextra/i3/O1CN01eBklSt1jT2S77Xekm_!!6000000004548-2-tps-224-224.png",
+  "source_url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+  "name": "qwencloud.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Qwen-Audio-4-Live Listens While It Speaks",
+   "url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+   "time": "2026-12-31T08:00:00+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "qwencloud.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

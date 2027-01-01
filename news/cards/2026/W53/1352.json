@@ -1,0 +1,108 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1352",
+ "title": "River AI 開放 2.66 兆參數模型權重，4 人團隊約 60 天練成",
+ "line": "前 xAI 共同創辦人帶隊，訓練費用估約 750 萬美元",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2027-01-01T02:35:42+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "River AI"
+  ],
+  "person": [
+   "Igor Babuschkin"
+  ],
+  "keyword": [
+   "River-1-Base",
+   "開放權重",
+   "混合專家模型"
+  ]
+ },
+ "summary_html": "由 xAI 共同創辦人 Igor Babuschkin 帶領的 River AI，12 月 31 日釋出開放權重的基礎模型 River-1-Base：總參數 2.66 兆，每個 token 只啟用 528 億，支援 100 萬 token 上下文。公司說，模型由 4 人團隊用 Nvidia GB300 在約 60 天內完成，運算利用率達 57%，並稱表現勝過預訓練算力多 2 至 10 倍的模型；比較依據主要是自家的非公開評測集。據開發者 Simon Willison 引述，整個訓練約用 138 萬 GPU 小時，以每小時 5.45 美元計約 750 萬美元。權重檔在 Hugging Face 上約 5.32 TB，授權要求衍生模型的名稱必須明確帶有「River」。這是未經對話調校的基礎模型。",
+ "dive_html": "價值在透明度：少見有團隊把算力、利用率與成本一起攤開，若數字站得住，代表前沿規模的預訓練不再只屬於巨頭。限制也很實際，5.32 TB 的權重一般公司跑不動，又沒有對話調校，短期受惠的是雲端商與做後訓練的團隊。成績還缺第三方驗證。",
+ "image": {
+  "url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+  "source_url": "https://river.ai/river-1-base",
+  "name": "river.ai"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "time": "2027-01-01T02:35:42+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "511 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51136885",
+   "family": "river.ai",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+   "url": "https://www.techmeme.com/261231/p14#a261231p14",
+   "time": "2027-01-01T02:54:34+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
+  },
+  {
+   "name": "Simon Willison",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "time": "2027-01-01T07:33:36+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Simon Willison",
+   "kind": "official",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 511,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

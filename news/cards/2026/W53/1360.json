@@ -1,0 +1,108 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1360",
+ "title": "歐洲六國至少 18 家銀行限制線上服務，荷蘭有人領不到生活津貼",
+ "line": "部分遭入侵、部分是預防，荷蘭 ASN 銀行暫停受理新開戶",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T19:00:00+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "金融市場"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "高",
+  "relevance": "低",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "NL",
+   "MT",
+   "DE",
+   "IT",
+   "FR"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "金融"
+  ],
+  "org": [
+   "BNG Bank",
+   "ASN Bank",
+   "Bank of Valletta",
+   "歐洲央行"
+  ],
+  "keyword": [
+   "網路銀行",
+   "委外廠商",
+   "社福津貼"
+  ]
+ },
+ "summary_html": "資安媒體 The Record 統計，過去兩週歐洲六國至少 18 家銀行限制線上服務，有的是遭入侵，有的是預防。影響最直接的是荷蘭：負責約 95% 市鎮津貼撥款的 BNG Bank 發生資安事件，入口網站關閉，瓦赫寧恩市有 116 名居民領不到每週津貼，部分市政府改發現金。BNG 說仍在調查系統是否遭未授權存取。馬爾他最大的 Bank of Valletta 承認客戶資料的機密性受影響，但沒有發現未授權交易。荷蘭國營的 ASN Bank 則暫停受理新帳戶與保險申請，稱是預防措施、沒有證據顯示遭入侵；荷蘭當局本週警告，駭客正鎖定銀行的新客戶申請系統。歐洲央行 12 月指出，大型銀行通報的重大事件約四成與外部技術供應商有關。",
+ "dive_html": "新客戶申請系統成為目標很合理：它必須對陌生人開放，又要讀取上傳檔案。遊戲與金融服務的註冊、上傳證件流程也有相同弱點，應和核心系統隔離。<br><strong>我的看法</strong>：我覺得最該警惕的是集中。負責約 95% 市鎮津貼撥款的 BNG Bank 發生資安事件，受罪的是每週等津貼過活的人，不是銀行股東。部分市政府改發現金，說明老方法還是得留著。再加上重大事件約四成與外部技術供應商有關，光要求銀行自己加強防守不夠，監管應直接查供應商，也該要求關鍵撥款至少有第二條路。",
+ "image": {
+  "url": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+  "source_url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "name": "The Record"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "歐洲六國至少 18 家銀行的客戶，以及仰賴 BNG 撥款的荷蘭市鎮居民"
+  },
+  {
+   "name": "處置",
+   "html": "各銀行暫停或限制線上服務；用戶端措施原文未提供"
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Record",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "time": "2026-12-31T19:00:00+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "The Record",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "Euronews",
+   "title": "Dutch bank suspends new account applications amid cybercrime threat",
+   "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat",
+   "time": "2026-12-31T20:40:20+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 2,
+  "regions": 2,
+  "media_weight": 3,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

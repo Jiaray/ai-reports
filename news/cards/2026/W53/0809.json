@@ -5,8 +5,8 @@
  "line": "基金會稱專案原始碼與發行版本沒有受影響",
  "born_at": "2026-12-30T14:50:11+08:00",
  "first_reported_at": "2026-12-30T10:38:42+08:00",
- "updated_at": "2026-12-31T16:35:03+08:00",
- "version": 2,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -86,6 +86,18 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "Apache示範站失守洩備份",
+   "url": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html",
+   "time": "2027-01-01T06:23:33+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "CSO Online",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
   }
  ],
  "log": [
@@ -96,12 +108,20 @@
    "html": "Apache Syncope 安全團隊已在 12 月 21 日釋出更新，修補這次被用來入侵的 CVE-2026-149407；問題出在 ConnId CMD 連接器套件。基金會說，仍未找到任何專案原始碼或發行版本曝光的證據，也沒有交代入侵者是何時進入系統。",
    "update": "Apache Syncope 已修補遭用來入侵基金會的漏洞 CVE-2026-149407",
    "refocus": false
+  },
+  {
+   "at": "2027-01-01T08:50:43+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "受影響的是 Apache Syncope 3.0.0-M0 至 3.0.16、4.0.0-M0 至 4.0.9 與 4.1.0-M0 至 4.1.4，CISA 給 CVE-2026-149407 的嚴重度為 7.2。修補版是 4.1.5 與 4.2.0，已拿掉有問題的連接器；這次公告共修補 24 個漏洞，其中 CVE-2026-138704 可讓未授權者取得加密用的祕密金鑰。升級後還要移除殘留的 ConnId CMD 連接器檔案、重新啟動服務，並輪替相關金鑰、重新加密受影響的資料。",
+   "update": "Apache Syncope 一次修補 24 個漏洞，用戶升級到 4.1.5 或 4.2.0 後還須輪替金鑰",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 2,
+  "outlets": 3,
   "regions": 2,
-  "media_weight": 2,
+  "media_weight": 3,
   "community": {
    "hn": 0,
    "ptt": 0,

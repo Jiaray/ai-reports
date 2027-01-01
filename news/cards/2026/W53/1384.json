@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1384",
+ "title": "效能專家 Gregg 公開正式環境用的提示詞：一句話找出 10 個可加速處",
+ "line": "他稱效能工程進入第三個時代，由提示詞、技能與代理主導",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T20:15:39+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenAI"
+  ],
+  "person": [
+   "Brendan Gregg"
+  ],
+  "keyword": [
+   "效能分析",
+   "CPU 剖析",
+   "提示詞"
+  ]
+ },
+ "summary_html": "系統效能專家、現任職 OpenAI 的 Brendan Gregg 12 月 29 日發文，認為效能工程繼數學時代與工具時代之後，進入以 AI 提示詞、技能和代理為主的第三個時代。他公開自己在正式環境使用的最佳化提示詞：要 AI 從持續剖析工具抓某個應用程式最近一小時的 CPU 剖析資料，找出 10 個可改善之處，先不寫程式，只列表估計加速幅度並依幅度排序，附上取捨與缺點。提示詞還要求搜尋內部紀錄，排除別人正在做或剛送出修正的項目；他說少了這句，AI 會一直找到同事幾小時前已修好、但還沒部署的問題。文章附上他在 SREcon EU 與 Linux Plumbers 的演講影片。",
+ "dive_html": "這份提示詞好在約束，不在技巧：要有剖析資料當依據、先列表不動手、寫出代價、避開重複工作，四點都可以直接搬去用。遊戲與前端團隊可把資料來源換成瀏覽器或引擎的剖析檔。但預估加速只是模型推算，仍要逐項實測，尤其是它沒看過的工作負載。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "time": "2026-12-31T20:15:39+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "304 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51131787",
+   "family": "brendangregg.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 304,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

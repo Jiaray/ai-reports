@@ -5,8 +5,8 @@
  "line": "淘汰期限比 10 月的計畫提早八年，DSA 等三類要求立即處理",
  "born_at": "2026-12-31T14:48:21+08:00",
  "first_reported_at": "2026-12-31T06:00:00+08:00",
- "updated_at": "2026-12-31T14:48:21+08:00",
- "version": 1,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -274,13 +274,82 @@
    "kind": "media",
    "region": "東南亞",
    "rank": 3
+  },
+  {
+   "name": "ICSDA 資安日報",
+   "title": "後量子轉型倒數，先盤點再升級",
+   "url": "https://www.ithome.com.tw/news/181855",
+   "time": "2027-01-01T06:23:33+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  },
+  {
+   "name": "CNBC",
+   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "time": "2027-01-01T01:37:44+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "The Register",
+   "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+   "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+   "time": "2027-01-01T01:17:01+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "安全人员跨年也得加班？美国国家安全局点名四类受 AI 威胁的密码技术",
+   "url": "https://www.ithome.com/1/050/685.htm",
+   "time": "2027-01-01T08:30:34+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "經濟日報",
+   "title": "美國加速淘汰高風險加密技術 資安商機升溫 中華資安、創泓等台廠受惠",
+   "url": "https://money.udn.com/money/story/11162/9974024",
+   "time": "2027-01-01T01:47:57+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "經濟日報",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-01T08:50:43+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "美國國家經濟會議主任哈塞特 12 月 31 日受 CNBC 訪問時說，從 NSA 首次敦促企業轉向後量子加密以來，這幾週網路風險已經下降；這番話就在五機關聯合聲明發布後數小時。實作方面，微軟 12 月 18 日宣布替程式碼掃描工具 MDASH 增加四類檢測，協助找出 P-384、P-521 以外曲線、低於 3,072 位元的 RSA、AES-128 與 SHA-256 等用法；它目前是須經核准的預覽服務，不支援已編譯的檔案，沒被標示也不等於合規。",
+   "update": "美五機關點名受 AI 威脅的加密後，白宮經濟顧問哈塞特稱網路風險已下降",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 11,
+  "outlets": 14,
   "regions": 7,
-  "media_weight": 17,
+  "media_weight": 21,
   "community": {
    "hn": 0,
    "ptt": 0,

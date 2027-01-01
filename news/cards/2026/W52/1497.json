@@ -5,8 +5,8 @@
  "line": "虛擬網路服務商在狀態頁發布資安事件公告",
  "born_at": "2026-12-25T14:48:52+08:00",
  "first_reported_at": "2026-12-25T10:49:27+08:00",
- "updated_at": "2026-12-25T14:56:56+08:00",
- "version": 2,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -40,7 +40,11 @@
  },
  "summary_html": "虛擬網路服務商 ZeroTier 在官方狀態頁發布資料安全事件公告。",
  "dive_html": "",
- "image": null,
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+  "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "name": "The Hacker News"
+ },
  "fields": [
   {
    "name": "影響範圍",
@@ -64,6 +68,18 @@
    "kind": "official",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "The Hacker News",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "time": "2026-12-31T23:17:26+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
  "log": [
@@ -74,12 +90,20 @@
    "html": "本卡開卡時沒有寫出公告內容，補正如下。ZeroTier 公告，12 月 21 日發現系統遭未授權存取，初步判斷入侵期間為 12 月 18 日至 22 日，範圍包括內部網路、資料庫、部分帳單資料，以及可能的程式碼儲存庫。攻擊者可能取得代管的控制器金鑰，藉此更改用戶網路設定、加入未授權裝置；ZeroTier 說沒有證據顯示已發生，但也無法確認金鑰是否被存取。網路流量為端對端加密，外人無法讀取。<strong>處置</strong>：官方建議重建 ZeroTier 網路並移轉所有裝置、重設多重驗證，並檢查帳號有沒有不認識的裝置、管理員或設定。公司已更換全部憑證與金鑰，將通報執法機關，並直接聯絡可能受影響的客戶。",
    "update": "ZeroTier 12 月 18 至 22 日遭入侵，建議用戶重建網路、重設多重驗證",
    "by": "user"
+  },
+  {
+   "at": "2027-01-01T08:50:43+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "ZeroTier 說，入侵者疑似利用舊版管理平台 Legacy Central 的零時差漏洞，目標包括內部網路、資料庫、部分帳務資料，可能還有程式碼庫。攻擊者可能接觸到 ZeroTier 代管控制器的金鑰，一旦取得，就能更改用戶網路設定、加入陌生裝置；公司說無法確認金鑰是否被存取，也沒有看到證據。漏洞已修補、憑證已全部更換。自架控制器、ZeroTier One 軟體與協定、代管根伺服器都不受影響；受影響用戶數沒有公布。",
+   "update": "ZeroTier 稱入侵者疑用舊平台零時差漏洞，代管網路的控制金鑰可能曝光",
+   "refocus": false
   }
  ],
  "heat": {
-  "outlets": 0,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 70,
    "ptt": 0,

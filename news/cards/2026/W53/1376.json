@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1376",
+ "title": "OpenBMB/MiniCPM-o：邊看邊聽邊說，還能同時操作工具的開源模型",
+ "line": "5.5 版可在 M4 iPad 上即時運作，記憶體用量砍掉 82%",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "版本更新"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "OpenBMB"
+  ],
+  "keyword": [
+   "MiniCPM-o 5.5",
+   "全雙工",
+   "多模態代理"
+  ]
+ },
+ "summary_html": "OpenBMB 12 月 29 日開源 MiniCPM-o 5.5，README 稱它是全球第一個原生全雙工的全模態代理模型：一邊接收即時影像與聲音，一邊說話、推理與呼叫工具，工具執行時仍持續觀察，使用者插話就能改變方向。模型採 350 億參數、每次啟用 30 億的混合專家架構。官方評測 Omni-StreamingEval 得 76.6、FDB v1.5 得 86.4、FDB v3 得 60.0，自稱超過 Doubao-Seed-Realtime-1.0、GPT-Live-1 與 Gemini 4 Live。它能把操作電腦等長任務交給 Codex、Claude Code 之類的外部代理。經量化與記憶體最佳化後，用量由 42.4 GiB 降到 7.58 GiB，可在 M4 iPad 本機執行；支援 vLLM、SGLang-Omni 與 llama.cpp。",
+ "dive_html": "上榜的理由很清楚：把「對話」和「做事」放在同一條時間軸，又能在平板離線跑。用小型前端模型負責即時互動、重活丟給大型代理，是值得借鏡的架構，適合做語音助理、陪玩或現場導引。要注意領先對手的成績是官方自測，而且三項評測各贏一個不同對手，不是全面勝出。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/197b913105f1459448a5949d4a08c35efd093c50050d5e83fed455927f1a3c64/OpenBMB/MiniCPM-o",
+  "source_url": "https://github.com/OpenBMB/MiniCPM-o",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "OpenBMB/MiniCPM-o - See, listen, and speak while thinking and acting.",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "time": null,
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "+213 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

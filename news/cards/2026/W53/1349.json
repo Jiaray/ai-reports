@@ -1,0 +1,93 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1349",
+ "title": "印度廣告網路程式碼遭竄改，逾兩週向 iPhone 訪客載入攻擊程式",
+ "line": "單日就有 58 個網站中招，含全國性新聞網站",
+ "born_at": "2027-01-01T08:50:43+08:00",
+ "first_reported_at": "2026-12-31T22:15:16+08:00",
+ "updated_at": "2027-01-01T08:50:43+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "IN"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "網路平台",
+   "媒體與娛樂"
+  ],
+  "org": [
+   "Adgebra",
+   "Business Standard",
+   "Meta",
+   "TikTok"
+  ],
+  "keyword": [
+   "iOS 惡意程式",
+   "廣告供應鏈",
+   "加密貨幣錢包"
+  ]
+ },
+ "summary_html": "資安媒體 Infohawk 12 月 30 日報導，印度大型廣告網路 Adgebra 放在合作網站上的程式碼 12 月遭人竄改，會載入攻擊 iPhone 的程式。研究者一天內看到 58 個網站送出被改過的程式，持續超過兩週，從全國性新聞網站到小型部落格都有。Adgebra 自稱每月觸及逾 5 億人，實際碰到的人數無法統計，作者估計可能達數百萬。印度財經報《Business Standard》說自己沒有直接和 Adgebra 合作，是另一家廣告公司把程式帶進來；該報 12 月 21 日已修復，並把 Adgebra 移出核准名單。另一條管道是垃圾廣告：8 月起有人在 Meta 與 TikTok 買廣告，導向帶有同類攻擊的網頁，不少是為了偷加密貨幣錢包資料。WhatsApp 主管 11 月底曾呼籲 iPhone 用戶更新系統。",
+ "dive_html": "網站自己沒被入侵，卻成了散布點，問題在廣告層層轉包後沒人知道頁面載入了誰的程式。營運網頁遊戲或內容站的團隊，應清點第三方腳本，並用內容安全政策限制可載入的網域。人數估計來自單一研究來源，沒有 Adgebra 的說明。",
+ "image": {
+  "url": "https://www.infohawk.com/_app/immutable/assets/2026-12-30-adgebra-iphone-malware.HWlvYmuu.png",
+  "source_url": "https://www.infohawk.com/news/2026-12-30-adgebra-iphone-malware",
+  "name": "infohawk.com"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "使用舊版 iOS、造訪 58 個以上遭波及網站的用戶；確切版本與 CVE 原文未提供；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "更新 iOS；網站業者檢查第三方廣告程式碼，移除未直接合作的供應商"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Large Indian ad network may have exposed users to iPhone malware",
+   "url": "https://www.infohawk.com/news/2026-12-30-adgebra-iphone-malware",
+   "time": "2026-12-31T22:15:16+08:00",
+   "added_at": "2027-01-01T08:50:43+08:00",
+   "heat_raw": "10 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51133024",
+   "family": "infohawk.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 10,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
