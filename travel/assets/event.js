@@ -1,7 +1,9 @@
 /* 值得專程去的事的內容頁（travel/event.html#<事件代號>）：從旅遊頁的推薦區點進來，或直接開網址；hashchange 換一件重畫。
-   由上而下：國家・類型 → 名稱 → 原名 → 日期 → 提醒 → 照片 → 一句話 → 地點、規律、官方頁 → 為什麼值得去 → 要先訂的 → 怎麼安排 →
-   場次與依據 → 誰推薦過 → 同一段時間還有、那一區的店家 → 上一件／下一件 → 代號。
-   等下一屆的：日期換成「這一屆已經結束」與往年時間，為什麼值得去後面多放介紹；已經收掉的（events.json 的 closed）只寫「已經結束」。
+   兩種狀態，同一個網址：
+   有日期＝國家・類型 → 名稱 → 原名 → 日期、提醒 → 12 格月份條（這一屆）→ 照片 → 一句話 → 地點、規律、官方頁 → 為什麼值得去 → 要先訂的 →
+   怎麼安排 → 這是什麼（有寫介紹的才有）→ 場次與依據 → 誰推薦過 → 相關新聞 → 同一段時間還有、那一區的店家 → 上一件／下一件 → 代號。
+   等下一屆＝日期換成往年時間、月份條標往年月份，照片前先說這一屆已經結束；這是什麼提到為什麼值得去前面，不列要先訂的，場次換成歷屆日期。
+   已經收掉的（events.json 的 closed）只寫「已經結束」。
    讀 events.json（跟清單同一份）；選場次、每行的字由 search.js 的 AIR.trip 算，小零件用 picks.js 的（A.picks）。日期一律台北日期。樣式在 travel.css（.tv-ev*、.tv-d*）。 */
 (() => {
   'use strict';
@@ -36,13 +38,22 @@
         b.note ? el('span', { class: 'tv-dnote' }, b.note) : ''),
       b.link ? link(b.url, `${b.link} →`, 'tv-act') : ''))));
   }
-  /** said：報頭已經寫過的那句說明，這裡不重複 */
-  const sessions = (e, today, said, side) => part('場次與依據', side, el('ul', { class: 'tv-dl tv-rows', role: 'list' }, ...T.sessionViews(e, today).map((s) => el('li', { class: 'tv-ss' },
+  /** 場次、歷屆日期的一段；said：報頭已經寫過的那句說明，這裡不重複 */
+  const dates = (title, rows, said) => part(title, '', el('ul', { class: 'tv-dl tv-rows', role: 'list' }, ...rows.map((s) => el('li', { class: 'tv-ss' },
     el('b', {}, s.name), el('span', { class: 'tv-swhen' }, s.when),
     el('span', { class: 'tv-src' }, s.basis, ...sources(s.srcs)), el('span', { class: 'tv-src' }, `${shortDay(s.checked)} 查`),
     s.note && s.note !== said ? el('span', { class: 'tv-dnote' }, s.note) : ''))));
   const named = (e) => part('誰推薦過', '', el('p', {}, ...between('・', e.named.map((n) => el('span', {}, `${n.kind} `, link(n.url, n.name),
     `（${n.year === '常設' ? '常設介紹' : n.kind === '觀光單位' ? `${n.year} 年活動頁` : n.year}）`)))));
+  /** 介紹：結束後留著等下一屆時寫的，往後每年都放著 */
+  const about = (e) => (e.intro.length ? part('這是什麼', '', ...e.intro.flatMap((x) => [el('h3', { class: 'tv-dh3' }, x.title), points(x.points)])) : '');
+  const news = (e) => (e.news.length ? part('相關新聞', '', el('ul', { class: 'tv-dl tv-rows', role: 'list' }, ...e.news.map((n) => el('li', { class: 'tv-nw' },
+    el('a', { href: `../news/card.html#${n.id}` }, n.title), el('span', { class: 'tv-nwd' }, shortDay(n.day)))))) : '');
+  /** 12 格月份條：一年裡的哪幾個月 */
+  function yearBar(e, today) {
+    const on = T.yearMonths(e, today);
+    return el('div', { class: 'tv-yr', role: 'img', 'aria-label': `在 ${on.join('、')} 月` }, ...Array.from({ length: 12 }, (_, i) => el('span', { class: on.includes(i + 1) ? 'is-on' : null }, String(i + 1))));
+  }
   /** 接著看：同一段時間同一國的其他件、庫裡那個地區的店家（到店家頁搜尋） */
   function next(data, e, today) {
     const same = T.overlapEvents(data, e, today);
@@ -77,15 +88,19 @@
       return [head(e.name, meta, whenLine(view.kind === 'ended' ? view.text : e.paused.why)),
         main(view.kind === 'paused' ? el('p', { class: 'tv-cnote' }, `${shortDay(e.paused.checked)} 查・`, link(e.paused.url, '依據')) : '', trailBox(data, e.id)), foot('', e.id)];
     }
-    const lines = view.kind === 'live' ? T.eventLines(e, view.p, today, data.breaks) : { when: view.text, note: view.guess || '', tip: '' };
     const waiting = view.kind === 'waiting';
+    const lines = view.kind === 'live' ? T.eventLines(e, view.p, today, data.breaks) : { when: waiting ? view.guess : view.text, note: '', tip: '' };
+    const why = part('為什麼值得去', '', points(e.why));
+    const plan = (side) => part('怎麼安排', side, points(e.plan));
+    const past = waiting ? T.pastViews(e, today) : [];
     return [
       head(e.name, meta, e.local === e.name ? '' : el('p', { class: 'tv-evl' }, e.local), whenLine(lines.when),
-        lines.note ? el('p', { class: 'tv-cnote' }, lines.note) : '', lines.tip ? el('p', { class: 'tv-ctip' }, lines.tip) : ''),
-      main(figure(e.photo, true, true), el('p', { class: 'tv-evline' }, e.line), facts(e, lines.when),
-        part('為什麼值得去', '', points(e.why)), ...(waiting ? e.intro.map((x) => part(x.title, '', points(x.points))) : []),
-        booking(e, today), part('怎麼安排', '', points(e.plan)), sessions(e, today, lines.note, waiting ? '已經結束的那一屆' : ''), named(e),
-        ...next(data, e, today), trailBox(data, e.id)),
+        lines.note ? el('p', { class: 'tv-cnote' }, lines.note) : '', lines.tip ? el('p', { class: 'tv-ctip' }, lines.tip) : '',
+        view.kind === 'ended' ? '' : yearBar(e, today)),
+      main(waiting ? el('p', { class: 'tv-evst' }, `${view.text}。`) : '', figure(e.photo), el('p', { class: 'tv-evline' }, e.line), facts(e, lines.when),
+        ...(waiting ? [about(e), why, plan(`${past[0].name}那一屆的資料`), dates('歷屆日期', past, '')]
+          : [why, booking(e, today), plan(''), about(e), dates('場次與依據', T.sessionViews(e, today), lines.note)]),
+        named(e), news(e), ...next(data, e, today), trailBox(data, e.id)),
       foot(CROP, e.id),
     ];
   }

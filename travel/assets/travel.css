@@ -1,4 +1,4 @@
-/* 旅遊頁（travel.js、清單 picks.js）、店家頁（places.js）、活動頁（event.js）：規則對象只限 .tv／.tv-*（可加 [data-look] 前綴）。藍圖是基底，地圖、一般在後面兩段；
+/* 旅遊頁（travel.js、timeline.js）、店家頁（places.js）、活動頁（event.js）：規則對象只限 .tv／.tv-*（可加 [data-look] 前綴）。藍圖是基底，地圖、一般在後面兩段；
    報頭、工具列、版面面板、代幣用全站的 site.css、ui.css、look-standard.css。
    一筆＝一列（比照新聞列表列）：左緣色線＝現在的狀態（營業中綠、還沒開或快收了橙、休或已收紅、看原文灰；一般外觀不用色線），
    上方小字最前面是狀態記號（外框字，同新聞的列記號）。單欄、寫滿 .wrap 的 880px。 */
@@ -53,8 +53,7 @@
 button.tv-pill{cursor:pointer;text-decoration:underline;text-decoration-color:var(--color-divider);text-underline-offset:3px}
 button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoration-color:currentColor}
 
-/* ── 旅遊頁的清單（picks.js）：切換列（左類型、右看法；手機看法在上、一排平分），第一件整排寬大圖，其餘放得下兩個 300px 就兩欄。
-   整張卡都點得到（標題連結的 ::after 撐滿） ── */
+/* ── 旅遊頁（timeline.js）：切換列（左類型、右看法；手機看法在上、一排平分），下面是時間軸或熱門清單 ── */
 .tv-picks{margin:var(--space-3) 0 0}
 .tv-recent{margin:var(--space-3) 0 0}
 .tv-pkbar{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--space-3)}
@@ -63,49 +62,116 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
 .tv-pkt{min-height:44px;padding:0 10px;border:0;border-radius:var(--r-sm);background:none;color:var(--color-neutral-700);font:500 15px/1 var(--font-body);cursor:pointer}
 .tv-pkt:hover{background:var(--color-accent-100)}
 .tv-pkt[aria-pressed=true]{color:var(--color-accent-700);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
-.tv-pkarea{margin:var(--space-4) 0 0}
-.tv-pkg{margin:var(--space-8) 0 var(--space-3);font:600 calc(16px * var(--tx))/1.5 var(--font-body);color:var(--color-neutral-700)}
-.tv-pkg:first-child{margin-top:0}
-.tv-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:32px 24px;margin:0;padding:0;list-style:none}
-.tv-card{position:relative;min-width:0}
-.tv-card.is-lead{grid-column:1/-1}
 .tv-cfig{margin:0 0 10px}
 .tv-cimg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-md);background:var(--color-neutral-100)}
-:is(.is-lead,.tv-ev) .tv-cimg{aspect-ratio:2/1}
+.tv-ev .tv-cimg{aspect-ratio:2/1}
 .tv-ccap{margin-top:4px;font:400 12.5px/1.5 var(--font-body);color:var(--color-neutral-600)}
-.tv-card .tv-ccap a{position:relative;z-index:1}
 .tv-ccap a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.tv-ch{margin:0;font:600 calc(20px * var(--tx))/1.4 var(--font-body);color:var(--color-text)}
-.is-lead .tv-ch{font-size:calc(28px * var(--tx))}
-.tv-ctg{display:flex;align-items:center;gap:var(--space-2);min-height:44px;color:inherit}
-.tv-ctg::after{content:"";position:absolute;inset:0}
-.tv-ctg:hover .tv-cname{color:var(--color-accent-700)}
-.tv-cname{min-width:0}
-.tv-ctg .tv-chev{transform:rotate(-90deg)}
-:is(.tv-card,.tv-evh) p{margin:0}
+.tv-evh p{margin:0}
 .tv-cmeta{font:400 13.5px/1.6 var(--font-body);color:var(--color-neutral-600)}
-:is(.tv-card,.tv-evh) .tv-cwhen{margin-top:6px;font:600 calc(15px * var(--tx))/1.5 var(--font-num);color:var(--color-accent-700)}
+.tv-evh .tv-cwhen{font:600 calc(15px * var(--tx))/1.5 var(--font-num);color:var(--color-accent-700)}
 .tv-nb{display:inline-block}
-.tv-card .tv-cline{margin-top:6px;font:400 calc(16px * var(--tx))/1.7 var(--font-body);color:var(--color-neutral-800)}
-.is-lead .tv-cline{font-size:calc(18px * var(--tx))}
-:is(.tv-card,.tv-ev,.tv-evh) .tv-cnote{margin-top:4px;font:400 calc(14.5px * var(--tx))/1.6 var(--font-body);color:var(--color-neutral-600)}
-:is(.tv-card,.tv-evh) .tv-ctip{margin-top:8px;padding-left:10px;border-left:3px solid var(--tv-warn);font:400 calc(14.5px * var(--tx))/1.6 var(--font-body);color:var(--tv-warn)}
-.tv-moreall.tv-pkmore{display:block;min-height:44px;margin:var(--space-8) auto 0}
+:is(.tv-ev,.tv-evh) .tv-cnote{margin-top:4px;font:400 calc(14.5px * var(--tx))/1.6 var(--font-body);color:var(--color-neutral-600)}
+.tv-evh .tv-ctip{margin-top:8px;padding-left:10px;border-left:3px solid var(--tv-warn);font:400 calc(14.5px * var(--tx))/1.6 var(--font-body);color:var(--tv-warn)}
 .tv-footgo{display:inline-flex;align-items:center;color:var(--color-accent-700);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .tv-pkfoot{margin:var(--space-6) 0 0;font:400 13.5px/1.6 var(--font-body);color:var(--color-neutral-600)}
-.tv-pknone{margin:0 0 var(--space-4);padding:var(--space-4) 0;font:400 15px/1.7 var(--font-body);color:var(--color-neutral-700)}
+.tv-pknone{margin:var(--space-4) 0;padding:var(--space-4) 0;font:400 15px/1.7 var(--font-body);color:var(--color-neutral-700)}
 
-/* ── 內容頁（event.js）：報頭（國家・類型、名稱、原名、日期、提醒）→ 照片 → 一句話 → 各段；字級、段距比照新聞卡頁 ── */
+/* 照片出處（清單的收在頁尾，內容頁寫在圖下） */
+.tv-cr{margin-top:var(--space-2);font:400 13px/1.7 var(--font-body);color:var(--color-neutral-600)}
+.tv-cr summary{display:inline-block;padding:6px 0;cursor:pointer}
+.tv-cr ul{margin:4px 0;padding-left:1.2em}
+.tv-cr p{margin:0}
+.tv-cr a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* ── 葉形照片：旅遊區唯一的造型（使用者 2026-12-31 定案，藍圖外觀一律直角的唯一例外）。對角兩個圓、兩個尖，尖角接在枝上；還沒公布日期的變灰 ── */
+.tv-leaf{display:block;overflow:hidden;border-radius:42% 2px;background:var(--color-neutral-200)}
+.tv-leaf img{display:block;width:100%;height:100%;object-fit:cover}
+.is-wait .tv-leaf img{filter:grayscale(1) contrast(.9);opacity:.62}
+.tv-when2{font:600 calc(15.5px * var(--tx))/1.4 var(--font-num);color:var(--color-accent-700)}
+.is-wait .tv-when2{color:var(--color-neutral-700)}
+
+/* ── 時間軸：月份列黏在工具列下；樹幹在正中間，照片是葉子、文字在對面。藍圖的樹幹是一把直的比例尺 ── */
+.tv-tlrail{position:sticky;top:var(--bar-h,0px);z-index:5;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin-top:10px;background:var(--color-bg);border-bottom:1px solid var(--color-divider)}
+.tv-tlrail button{position:relative;min-width:0;height:44px;padding:0;border:0;background:none;color:var(--color-text);font:600 16px/1 var(--font-num);cursor:pointer}
+.tv-tlrail button:hover{background:var(--color-accent-100)}
+.tv-tlrail button::after{content:"";position:absolute;left:50%;bottom:6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--color-accent-600)}
+.tv-tlrail .is-zero{color:var(--color-neutral-600);font-weight:400}
+.tv-tlrail .is-zero::after{display:none}
+.tv-tlrail button[aria-current=true]{color:var(--color-accent-700);box-shadow:inset 0 -3px var(--color-accent-600)}
+.tv-tl{--tk:64px;--stem:var(--color-accent-600);--twig:1.75;position:relative;padding:20px 0 28px}
+.tv-tl::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:9px;margin-left:-4.5px;background:linear-gradient(var(--color-neutral-300) 0 0) 50% 0/1px 100% no-repeat,repeating-linear-gradient(var(--color-neutral-300) 0 1px,transparent 1px 8px)}
+.tv-tlm{position:relative;scroll-margin-top:30px} /* 月份列高，工具列與 16px 留白已在 ui.css 的 scroll-padding */
+.tv-tlh{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 3px;width:max-content;margin:0 auto 10px;padding:22px 14px 4px;background:var(--color-bg);font:600 17px/1.2 var(--font-body);color:var(--color-text)}
+.tv-tlm:first-child .tv-tlh{padding-top:4px}
+.tv-tlh:focus{outline:0}
+.tv-tln{font:700 34px/1 var(--font-num)}
+.tv-tlh small{flex:1 0 100%;font:500 13px/1.5 var(--font-num);text-align:center;color:var(--color-neutral-600)}
+:is(.tv-tlnow,.tv-tlgo,.tv-tlnone){width:max-content;max-width:min(30em,100%);margin:0 auto 12px;padding:3px 12px;background:var(--color-bg);font:500 14px/1.6 var(--font-body);text-align:center;color:var(--color-neutral-600)}
+.tv-tlm .tv-tlnow{border-radius:var(--r-sm);background:var(--color-accent-600);color:var(--color-bg);font-weight:600}
+.tv-tlgo a{color:var(--color-accent-700);text-decoration:underline;text-underline-offset:3px}
+/* 沒有活動的月份縮成一行 */
+.tv-tlm.is-empty{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;width:max-content;max-width:100%;margin:12px auto;padding:2px 14px;background:var(--color-bg)}
+.is-empty .tv-tlh{margin:0;padding:0;font-size:14px;color:var(--color-neutral-600)}
+.is-empty .tv-tlh small{flex:none;margin-left:4px}
+.is-empty .tv-tln{font-size:22px;font-weight:500}
+.is-empty :is(.tv-tlnow,.tv-tlgo,.tv-tlnone){margin:0 0 0 10px;padding-inline:0}
+.is-empty .tv-tlnow{padding-inline:10px}
+.tv-tll{margin:0;padding:0 0 22px;list-style:none}
+.tv-tli+.tv-tli{margin-top:26px}
+.tv-tli>a{position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--tk) minmax(0,1fr);grid-template-areas:"l t r";align-items:center;color:var(--color-text)}
+.tv-tli .tv-leaf{aspect-ratio:4/3;transition:border-radius .3s var(--ease)}
+.is-r .tv-leaf{grid-area:r;transform-origin:0 100%}
+.is-l .tv-leaf{grid-area:l;border-radius:2px 42%;transform-origin:100% 100%}
+.is-r>a:hover .tv-leaf{border-radius:12px 2px}
+.is-l>a:hover .tv-leaf{border-radius:2px 12px}
+/* 枝：從樹幹彎上去，接到葉子的尖角；等下一屆的是虛線、圓點空心 */
+.tv-tlb{position:absolute;bottom:-14px;width:calc(var(--tk) / 2 + 3px);height:22px}
+.is-r .tv-tlb{left:50%}
+.is-l .tv-tlb{right:50%}
+.tv-tlb svg{display:block;width:100%;height:100%;overflow:visible}
+.tv-tlb path{fill:none;stroke:var(--stem);stroke-width:var(--twig);stroke-linecap:round}
+.is-wait .tv-tlb path{stroke-dasharray:3 5}
+.tv-tldot{position:absolute;left:50%;bottom:-19px;width:11px;height:11px;margin-left:-5.5px;background:var(--color-accent-600);box-shadow:0 0 0 3px var(--color-bg)}
+.is-wait .tv-tldot{border:2px solid var(--color-neutral-600);background:var(--color-bg)}
+.tv-tlt{display:grid;gap:3px;min-width:0}
+.is-r .tv-tlt{grid-area:l;justify-items:end;text-align:right}
+.is-l .tv-tlt{grid-area:r}
+.tv-tlname{font:700 calc(20px * var(--tx))/1.4 var(--font-body)}
+.tv-tli>a:hover .tv-tlname{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.tv-tls{font:400 calc(14.5px * var(--tx))/1.55 var(--font-body);color:var(--color-neutral-600)}
+.tv-tlline{margin-top:4px;font:400 calc(15px * var(--tx))/1.7 var(--font-body);color:var(--color-neutral-800)}
+/* 捲到才展葉：從枝頭那一角張開（不支援的瀏覽器、減少動態時直接顯示） */
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .tv-tli .tv-leaf{animation:tv-unfurl linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+  .is-l .tv-leaf{--rot:16deg}
+  .is-r .tv-leaf{--rot:-16deg}
+}}
+@keyframes tv-unfurl{from{transform:scale(.35) rotate(var(--rot,0deg));opacity:.2}}
+
+/* ── 熱門：一件一列，葉形小圖加三行字；桌機兩欄 ── */
+.tv-hot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin:22px 0 0;padding:0;list-style:none}
+.tv-hoti a{display:flex;align-items:center;gap:14px;color:var(--color-text)}
+.tv-hoti .tv-leaf{flex:none;width:120px;height:90px}
+.tv-hott{display:grid;gap:2px;min-width:0}
+.tv-hott b{font:600 calc(17.5px * var(--tx))/1.4 var(--font-body)}
+.tv-hoti a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* ── 內容頁（event.js）：報頭（國家・類型、名稱、原名、日期、提醒、12 格月份條）→ 照片 → 一句話 → 各段；字級、段距比照新聞卡頁 ── */
 .tv-evh{padding-bottom:var(--space-4)}
 .tv-evh .tv-cmeta{margin-top:var(--space-3);font-size:14px}
 .tv-evt{margin:var(--space-1) 0 0;font:700 calc(29px * var(--tx))/1.45 var(--font-body);color:var(--color-text)}
 .tv-evt:focus{outline:0}
 .tv-evl{font:400 calc(15px * var(--tx))/1.6 var(--font-body);color:var(--color-neutral-600)}
 .tv-evh .tv-cwhen{margin-top:var(--space-3);font-size:calc(17px * var(--tx))}
+.tv-yr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;max-width:420px;margin:14px 0 12px}
+.tv-yr span{padding:4px 0 3px;border-bottom:3px solid var(--color-divider);font:500 13px/1.3 var(--font-num);text-align:center;color:var(--color-neutral-600)}
+.tv-yr .is-on{border-color:var(--color-accent-600);background:var(--color-accent-100);color:var(--color-accent-800);font-weight:700}
 .tv-ev{margin-top:28px;font:400 calc(16.5px * var(--tx))/1.8 var(--font-body);color:var(--color-neutral-800);overflow-wrap:anywhere}
 .tv-ev p{margin:0}
 .tv-ev a:not(.tv-act,.tv-jump,.tv-tra){color:var(--color-accent-700);text-decoration:underline;text-underline-offset:2px}
 .tv-ev .tv-ccap a:any-link{color:inherit}
+.tv-ev .tv-evst{margin-bottom:20px;padding:10px 14px;border-radius:var(--r-sm);background:var(--color-neutral-200);font-size:calc(15.5px * var(--tx));line-height:1.75}
 .tv-ev .tv-evline{margin-top:var(--space-6);font-size:calc(18px * var(--tx));color:var(--color-text)}
 .tv-evf{display:grid;grid-template-columns:3em minmax(0,1fr);gap:4px var(--space-4);margin:var(--space-4) 0 0;font-size:calc(15.5px * var(--tx))}
 .tv-evf dt{color:var(--color-neutral-600)}
@@ -115,6 +181,8 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
 .tv-act{display:inline-flex;align-items:center;min-height:44px;color:var(--color-accent-700);font-weight:600;white-space:nowrap}
 .tv-act:hover{text-decoration:underline;text-underline-offset:2px}
 .tv-dh{display:flex;align-items:baseline;justify-content:space-between;gap:var(--space-3);margin:0 0 var(--space-3);padding-bottom:6px;border-bottom:1px solid var(--color-text);font:700 calc(18px * var(--tx))/1.5 var(--font-body);color:var(--color-text)}
+.tv-dh3{margin:var(--space-4) 0 var(--space-1);font:600 calc(16.5px * var(--tx))/1.6 var(--font-body);color:var(--color-text)}
+.tv-dh+.tv-dh3{margin-top:0}
 .tv-dside{font-weight:400;font-size:13px;color:var(--color-neutral-600)}
 .tv-dl{margin:0;padding-left:1.2em}
 .tv-dl>li+li{margin-top:10px}
@@ -132,6 +200,8 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
 .tv-ss{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px}
 .tv-ss>.tv-dnote{flex:1 0 100%}
 .tv-swhen{font-family:var(--font-num)}
+.tv-nw{display:flex;justify-content:space-between;gap:14px}
+.tv-nwd{flex:none;font:500 14px/2 var(--font-num);color:var(--color-neutral-600)}
 .tv-same{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:var(--space-8)}
 .tv-same+.tv-same{margin-top:var(--space-3)}
 .tv-jump{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--color-neutral-300);border-radius:var(--r-sm);background:transparent;color:var(--color-accent-700);font:500 14.5px/1.4 var(--font-body)}
@@ -189,7 +259,9 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
 .tv-gram dt{color:var(--color-neutral-600)}
 .tv-gram dd{margin:0;color:var(--color-neutral-800)}
 
-:is(.tv-loc,.tv-clear,.tv-q,.tv-tg,.tv-go,.tv-ex,.tv-moreall,.tv-tok button,.tv-link,button.tv-pill,.tv-gram summary,.tv-pkt,.tv-ctg,.tv-footgo,.tv-jump,.tv-act,.tv-ccap a,.tv-ev a,.tv-evt):focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+:is(.tv-loc,.tv-clear,.tv-q,.tv-tg,.tv-go,.tv-ex,.tv-moreall,.tv-tok button,.tv-link,button.tv-pill,.tv-gram summary,.tv-pkt,.tv-footgo,.tv-cr summary,.tv-cr a,.tv-tlgo a,.tv-jump,.tv-act,.tv-ccap a,.tv-ev a,.tv-evt):focus-visible{outline:2px solid var(--color-accent-600);outline-offset:2px}
+.tv-tlrail button:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:-3px}
+:is(.tv-tli,.tv-hoti)>a:focus-visible{outline:2px solid var(--color-accent-600);outline-offset:6px}
 @media(max-width:40em){
   .tv-bar{margin-top:var(--space-2)}
   .tv-quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1 * var(--space-4));padding-right:var(--space-4)}
@@ -201,13 +273,21 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
   .tv-pksort{order:-1;margin:0;border-bottom:1px solid var(--color-divider)}
   .tv-pksort .tv-pkt{flex:1;border-radius:0;font-size:16px}
   .tv-pksort .tv-pkt[aria-pressed=true]{font-weight:700;text-decoration:none;box-shadow:inset 0 -3px var(--color-accent-600)}
-  :is(.is-lead,.tv-ev) .tv-cimg{aspect-ratio:3/2}
-  .is-lead .tv-ch{font-size:calc(24px * var(--tx))}
+  .tv-ev .tv-cimg{aspect-ratio:3/2}
   .tv-evt{font-size:calc(24px * var(--tx))}
-  .is-lead .tv-cline{font-size:calc(16px * var(--tx))}
+  /* 時間軸滿版：一格月份約 30px、葉子每邊約 155px；文字少一句話 */
+  .tv-tlrail{margin-inline:-20px;padding-inline:8px}
+  .tv-tl{--tk:34px;margin-inline:-6px}
+  .tv-tlname{font-size:calc(17px * var(--tx))}
+  .tv-when2{font-size:calc(14px * var(--tx))}
+  .tv-tls{font-size:calc(13.5px * var(--tx))}
+  .tv-tlline{display:none}
+  .tv-tli+.tv-tli{margin-top:30px}
+  .tv-tln{font-size:30px}
+  .tv-hot{grid-template-columns:minmax(0,1fr);gap:18px}
 }
-@media(pointer:coarse){.tv-footgo{min-height:44px}.tv-evf .tv-act{min-height:44px;margin-block:-8px}.tv-loc,.tv-clear,.tv-q,.tv-go,.tv-ex,.tv-moreall{min-height:44px}.tv-clear{width:44px}.tv-tok button{width:36px;height:36px;position:relative}.tv-tok button::after{content:"";position:absolute;inset:-4px}button.tv-pill{position:relative}button.tv-pill::after{content:"";position:absolute;left:-4px;right:-4px;top:calc(50% - 22px);height:44px}.tv-tg{min-height:44px;align-items:center}}
-@media(forced-colors:active){.tv-q[aria-pressed=true]{outline:2px solid;outline-offset:-4px}.tv-row{border-left:3px solid}.tv-pill::before{background:CanvasText}}
+@media(pointer:coarse){.tv-footgo{min-height:44px}.tv-cr summary{padding-block:10px}.tv-evf .tv-act{min-height:44px;margin-block:-8px}.tv-loc,.tv-clear,.tv-q,.tv-go,.tv-ex,.tv-moreall{min-height:44px}.tv-clear{width:44px}.tv-tok button{width:36px;height:36px;position:relative}.tv-tok button::after{content:"";position:absolute;inset:-4px}button.tv-pill{position:relative}button.tv-pill::after{content:"";position:absolute;left:-4px;right:-4px;top:calc(50% - 22px);height:44px}.tv-tg{min-height:44px;align-items:center}}
+@media(forced-colors:active){.tv-q[aria-pressed=true]{outline:2px solid;outline-offset:-4px}.tv-row{border-left:3px solid}.tv-pill::before{background:CanvasText}.tv-tl::before,.tv-tldot{background:CanvasText}.tv-yr .is-on{outline:2px solid}}
 @media(prefers-reduced-motion:reduce){.tv-chev{transition:none}}
 
 /* ── 地圖：圓角、淡底卡片、4px 色線（同新聞列表列的地圖樣式） ── */
@@ -218,10 +298,16 @@ button.tv-pill[aria-pressed=true]{color:var(--st);font-weight:700;text-decoratio
 [data-look=atlas] .tv-list{padding:0 20px;border-top:0;border-radius:var(--r-md);background:var(--color-surface)}
 [data-look=atlas] .tv-list>:last-child{border-bottom:0}
 [data-look=atlas] .tv-mk{border:0;background:color-mix(in srgb,var(--st) 11%,transparent);line-height:20px}
-[data-look=atlas] .tv-card{padding:14px;border-radius:var(--r-md);background:var(--color-surface)}
+/* 樹幹：地圖是一條河 */
+[data-look=atlas] .tv-tl{--stem:var(--color-accent-300);--twig:2.5}
+[data-look=atlas] .tv-tl::before{width:26px;margin-left:-13px;background:var(--stem);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='240'%3E%3Cpath d='M12.5-2 13 0C22 40 22 80 13 120S4 200 13 240l.5 2' fill='none' stroke='%23000' stroke-width='6'/%3E%3C/svg%3E") 0 0/26px 240px repeat-y;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='240'%3E%3Cpath d='M12.5-2 13 0C22 40 22 80 13 120S4 200 13 240l.5 2' fill='none' stroke='%23000' stroke-width='6'/%3E%3C/svg%3E") 0 0/26px 240px repeat-y}
+[data-look=atlas] .tv-tldot,[data-look=standard] .tv-tldot{border-radius:50%}
 [data-look=atlas] .tv-evs{margin-top:var(--space-4);padding:16px 20px;border-radius:var(--r-md);background:var(--color-surface)}
 [data-look=atlas] .tv-evf{margin-bottom:28px}
 [data-look=atlas] :is(.tv-dh,.tv-tr){border-color:var(--color-divider)}
+/* 樹幹：一般是一條細線 */
+[data-look=standard] .tv-tl{--stem:var(--color-accent-300);--twig:2.5}
+[data-look=standard] .tv-tl::before{width:2px;margin-left:-1px;background:var(--stem)}
 [data-look=standard] .tv-list{border-top:0}
 [data-look=standard] .tv-dh{margin-bottom:var(--space-1);border-bottom:0;font-size:calc(20px * var(--tx))}
 [data-look=standard] .tv-tr{border-color:var(--color-divider)}

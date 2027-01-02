@@ -48,7 +48,7 @@
     try { data = A.trip ? await A.getJSON(`${c.path}events.json`) : null; } catch (e) { /* 讀不到就退回最近查證 */ }
     if (!data) return last;
     const today = taipeiDay();
-    const all = A.trip.rankEvents(data, today, '時間').flatMap((g) => g.items);
+    const all = A.trip.rankEvents(data, today);
     const next = all.filter(({ p }) => !p.on && p.s.state !== '推估').sort((a, b) => (a.p.from < b.p.from ? -1 : 1))[0];
     if (next) {
       const days = Math.round((Date.parse(next.p.from) - Date.parse(today)) / (24 * HOUR));
