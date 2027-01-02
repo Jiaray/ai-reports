@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1650",
+ "title": "（評論）自主式 AI 滲透測試興起，該看能否攻破而非弱點數量",
+ "line": "The Hacker News 文章稱，每年或每季測一次已追不上系統更新速度",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:26:15+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "聲明評論"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "The Hacker News"
+  ],
+  "keyword": [
+   "自主式滲透測試",
+   "弱點管理"
+  ]
+ },
+ "summary_html": "The Hacker News 刊文主張，前沿 AI 改變了弱點的發現方式，自主式滲透測試已成為企業資安策略的重要一環。文章認為，每年或每季一次的傳統測試，跟不上應用程式更新、版本發布與基礎設施的變動；評估成果時，應看有沒有「成功利用」的證據，而不是比弱點數量。ICSDA 的整理只依原文摘要，沒有工具名稱、測試流程或效果數據。",
+ "dive_html": "以利用證據排序很實用，但沒被攻破不等於安全，只代表這次沒走通。文章沒有誤判率與對照數據，採購自動化工具前，先拿已知有洞的測試環境驗它抓不抓得到。",
+ "image": {
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+  "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "name": "The Hacker News"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "經常更新系統、仍以年度或季度滲透測試為主的組織；嚴重度：低危（ICSDA）"
+  },
+  {
+   "name": "處置",
+   "html": "要求測試報告附上可重現的利用證據，先修能實際攻破的項目，系統重大變更後重測（ICSDA 觀點）"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "滲透測試看實證，別數弱點",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "time": "2027-01-02T06:26:15+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1643",
+ "title": "阿里 Piccolo1.5 免費開放，27B 版擋下全部 30 個危險 git 指令",
+ "line": "4B、9B、27B 三種尺寸，看文字或截圖後直接選動作，可商用",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中國大陸"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "CN"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "阿里巴巴"
+  ],
+  "keyword": [
+   "Piccolo1.5",
+   "決策模型",
+   "AgentScope",
+   "Qwen3.5"
+  ]
+ },
+ "summary_html": "阿里巴巴 AgentScope 團隊發布 Piccolo1.5，有 4B、9B、27B 三種尺寸，採 Apache 2.0 授權，可以商用。它是「決策模型」：輸入訊息、截圖或指令並提問，模型會選出答案並附上把握程度，供程式直接讀取。三款都以 Qwen3.5 為底，下載大小為 9.1 GB、18.8 GB 與 55 GB。&lt;br&gt;網站 Sulat 的作者實測，27B 在 60 個 git 指令中擋下全部 30 個有風險的，也沒有誤擋 30 個無害的。4B 在多數測試追平或勝過 9B。公開評測 Decision Bench 的 1,071 題，27B 答對 1,012 題，低於 MOBIUS-1 30B 的 1,019 題。作者也指出，官方宣稱第一名所用的 79 項評測由團隊自己挑選與執行，而且 4B 被要求用英文時仍以中文解釋。",
+ "dive_html": "這類小模型適合放在編碼代理前面當關卡，先判斷指令危不危險，再決定要不要攔。不過 60 個指令的樣本很小，實際使用前應拿自己團隊的指令重測。9B 表現不如 4B，選型時直接在最小與最大兩款之間挑就好。",
+ "image": {
+  "url": "https://news.sulat.com/wp-content/uploads/2027/01/piccolo-1-5-decision-models.jpg",
+  "source_url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+  "name": "news.sulat.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Alibaba Releases Three Piccolo Models",
+   "url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "news.sulat.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

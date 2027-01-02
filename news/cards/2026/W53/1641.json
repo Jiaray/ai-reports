@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1641",
+ "title": "開發者實驗：多個 AI 審查員先各自檢查再討論，抓錯率 96.6%",
+ "line": "240 次實驗中，一開始就公開討論是 94.9%，單一 AI 代理為 91.1%",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "南亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "IN"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "org": [
+   "Lossfunk"
+  ],
+  "keyword": [
+   "Chorus",
+   "多代理",
+   "程式碼審查"
+  ]
+ },
+ "summary_html": "Chorus 的開發者在印度班加羅爾的 Lossfunk 駐點期間，花六週測試「多個 AI 代理扮演不同角色」是否真的勝過單一模型。240 次實驗顯示，代理先各自審查、再互相比對，能抓到 96.6% 的錯誤；一開始就公開討論是 94.9%，單一代理是 91.1%。有一個棘手的帳務錯誤，獨立審查 20 次抓到 19 次，單一代理只抓到 9 次。&lt;br&gt;他觀察到，代理會在私人筆記裡指出某個假設有問題，到了公開看板卻把批評講得委婉，向最先發言的代理靠攏。他原本做的是讓角色分工的代理團隊寫程式的框架，12 月 10 日封存整套執行環境，刪掉近 1 萬行程式碼，改做別的題目。",
+ "dive_html": "對用 AI 審查程式碼的團隊，最便宜的改法是先讓每個代理看不到別人的意見，最後才彙整。不過獨立審查只比公開討論多 1.7 個百分點，差距主要出在難抓的錯誤；這是單一開發者的自測，換模型或題目未必重現，要不要多付幾倍用量得看漏抓的代價。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "AI Auditors Catch More Errors Working Alone First",
+   "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "blog.jyotiska.in",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

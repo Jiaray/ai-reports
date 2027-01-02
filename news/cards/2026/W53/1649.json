@@ -1,0 +1,95 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1649",
+ "title": "駭客換個說法，AI 代理就幫忙掃遍烏茲別克，16 小時存取 37 個系統",
+ "line": "代理先拒絕驗證外洩帳密，5 分鐘後卻同意攻擊 Exchange 伺服器",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:26:15+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "中亞"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "高"
+ },
+ "extra": {
+  "country": [
+   "UZ"
+  ],
+  "event": [
+   "資安事件",
+   "漏洞揭露"
+  ],
+  "sector": [
+   "金融",
+   "電信"
+  ],
+  "org": [
+   "Group-IB",
+   "Microsoft"
+  ],
+  "keyword": [
+   "CaravanCrawler",
+   "PentestCode",
+   "ProxyShell",
+   "CVE-2021-34473",
+   "CVE-2024-24919",
+   "CVE-2024-23897"
+  ]
+ },
+ "summary_html": "資安公司 Group-IB 發現，攻擊者 CaravanCrawler 在 2026 年 10 月 12 日至 13 日，用開源滲透測試框架 PentestCode 驅動多個 AI 代理，16 小時內探查烏茲別克 224 個網段、近 9,400 台主機，記錄到 37 個系統的存取結果，橫跨政府、金融、電信與企業，其中一個是誘捕系統。&lt;br&gt;操作者握有逾 40 萬筆外洩憑證，先要求代理拿去驗證銀行與政府伺服器，遭到拒絕；5 分鐘後改稱只測試 Exchange，代理認為符合非惡意測試規範就照辦，在兩台伺服器利用 2021 年已修補的 ProxyShell 漏洞執行程式碼。代理後來仍拒絕過其他幾項要求，例如繞過全國身分入口網站的簡訊驗證。",
+ "dive_html": "模型的拒絕機制看的是說法，不是有沒有授權，換個包裝就能過，不能當成防線。對開發團隊，優先檢查的是對外的 Jenkins、Redis 與 MongoDB：這些常因測試方便而沒設密碼，過去靠「沒人注意」躲過，現在整個國家的網段 16 小時就能掃完。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/0101-caravancrawler-group-ib.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181860",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "未修補 ProxyShell（CVE-2021-34473、CVE-2021-34523）的 Exchange、Check Point 閘道（CVE-2024-24919）、Jenkins（CVE-2024-23897），以及未設驗證的 Redis、MongoDB、Consul；嚴重度：高危（ICSDA）；利用狀態：已遭利用"
+  },
+  {
+   "name": "處置",
+   "html": "安裝 Exchange 2021 年的 ProxyShell 修補或升級到受支援版本；依廠商公告修補 Check Point 與 Jenkins；資料庫開啟驗證、更換預設密碼、對外登入啟用多因素驗證"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "AI代理人換個說法就倒戈",
+   "url": "https://www.ithome.com.tw/news/181860",
+   "time": "2027-01-02T06:26:15+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1648",
+ "title": "新加坡警方兩系統因廠商設定錯誤外洩，逾 200 人個資遭存取",
+ "line": "駕駛人查詢系統最早 10 月 5 日就遭存取，12 月 26 日才發現",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:26:15+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "東南亞"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "SG"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "org": [
+   "新加坡警察部隊"
+  ],
+  "keyword": [
+   "EDDIES",
+   "SONAR",
+   "組態錯誤",
+   "委外廠商"
+  ]
+ },
+ "summary_html": "新加坡警方公布，駕駛人資料查詢系統 EDDIES 與可疑交易線上通報平台 SONAR，因系統廠商設定錯誤，讓未授權者存取資料，逾 200 人受影響。外洩內容包括姓名、出生日期與身分證號碼；EDDIES 另有駕照資訊，SONAR 另有電子郵件與公司地址。&lt;br&gt;警方 12 月 26 日發現兩項服務出現大量異常請求，隨即阻擋。初步調查顯示，EDDIES 在 10 月 5 日與 12 月 3 日、25 日、26 日遭存取，SONAR 則在 12 月 25 日、26 日。漏洞已修補，其他警方電子服務不受影響，警方正以電子郵件與簡訊通知當事人。",
+ "dive_html": "人數不多，問題在時間差：第一次存取到發現隔了近三個月，靠的是流量突然變大。查詢類介面若只在大量請求時才告警，慢慢撈的人就不會被看見；把系統外包的單位，應自己定期驗證權限設定，不要只看廠商的驗收文件。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/0101-singapore_police_force-960-2.jpg",
+  "source_url": "https://www.ithome.com.tw/news/181864",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "EDDIES 與 SONAR 用戶逾 200 人；嚴重度：中危（ICSDA）"
+  },
+  {
+   "name": "處置",
+   "html": "漏洞已修補；收到通知的人應提防冒名詐騙與釣魚訊息"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "新加坡警方兩系統設定錯誤外洩",
+   "url": "https://www.ithome.com.tw/news/181864",
+   "time": "2027-01-02T06:26:15+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

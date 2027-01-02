@@ -1,0 +1,86 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1651",
+ "title": "網域與主機商 Gandi 部分故障第五天，後台與 SFTP 仍不能用",
+ "line": "網站與私有網路已恢復，官方稱客戶資料安全、沒有完全修復的時間",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:43:48+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "科技"
+  ],
+  "taiwan": "無",
+  "region": [
+   "歐洲"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "FR"
+  ],
+  "event": [
+   "意外事故"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Gandi"
+  ],
+  "keyword": [
+   "Simple Hosting",
+   "SFTP",
+   "服務中斷"
+  ]
+ },
+ "summary_html": "網域與主機服務商 Gandi 的狀態頁顯示，主機平台自 12 月 28 日起部分故障，一度停用主機操作。截至 1 月 1 日 16 時 40 分（世界協調時間），網站與私有網路應已恢復，但緊急主控台、SFTP 存取、後台的建立、續約與虛擬主機管理，以及流量數據仍無法使用。&lt;br&gt;Gandi 說所有客戶資料安全，即將到期的虛擬機已自動延長，受影響客戶都已收到電子郵件，但無法給出完全恢復的時間。Hacker News 的貼文標題推測這是資安事件，狀態頁本身沒有這樣說，只稱仍在查明原因並處理。",
+ "dive_html": "停用管理功能卻讓網站繼續跑，像是在保護後台，但不能據此認定遭入侵。用 Gandi 的團隊現在無法透過 SFTP 部署，應先確認手上有站台備份與另一條部署路徑，等官方說明原因後再決定要不要換金鑰。",
+ "image": null,
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Gandi 主機平台客戶（含 Simple Hosting）；是否為資安事件官方未說明"
+  },
+  {
+   "name": "處置",
+   "html": "原文未提供；官方稱到期的虛擬機會自動延長"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Gandi.net outage, looks to be a security incident",
+   "url": "https://status.gandi.net",
+   "time": "2027-01-02T06:43:48+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "16 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51153254",
+   "family": "status.gandi.net",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 16,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

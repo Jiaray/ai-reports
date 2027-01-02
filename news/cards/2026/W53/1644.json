@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1644",
+ "title": "Google 未發表的 Gemini 4 Neon 2 現身，找出 4 個 Linux 核心漏網錯誤",
+ "line": "工程師的設計文件提到模型名稱，10 個被 AI 審查漏掉的錯誤找到 4 個",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Google",
+   "Linux 基金會"
+  ],
+  "person": [
+   "Roman Gushchin"
+  ],
+  "keyword": [
+   "Gemini 4 Neon 2",
+   "Sashiko",
+   "TLA+",
+   "Linux 核心"
+  ]
+ },
+ "summary_html": "網站 Sulat 報導，Google 工程師 Roman Gushchin 的公開設計文件提到 gemini-4-neon-2-high，這是 Google 還沒宣布的模型，沒有價格、發布日期或模型說明。文件規劃替 Linux 核心的 AI 審查工具 Sashiko 增加一個步驟：由模型用 TLA+ 描述程式行為，再用檢查器試遍各種執行順序，找出只在特定時序下才出現的錯誤。&lt;br&gt;試驗給模型 10 個 Sashiko 漏掉的錯誤，它找到 4 個；另外 5 個案例它回報了別的問題，其中一個後來證實是另一個錯誤，其餘 4 個尚未逐一查證；還有一個什麼都沒找到。文件坦言，無法分辨功勞屬於新模型、新方法還是檢查器。作者拿公開版 Gemini 4 Neon 試一個已修好的錯誤，六次都找到，其中三次沒有用檢查器。",
+ "dive_html": "看點在方法多過新模型：讓 AI 代寫形式驗證模型，把原本昂貴的並行錯誤檢查變得可行。但 10 題樣本太小，而且檢查器跑完 37 萬個狀態仍可能因為模型寫錯一個前提而白費，產出還是要回頭對照真正的程式碼。",
+ "image": {
+  "url": "https://news.sulat.com/wp-content/uploads/2026/12/gemini-4-neon-2-linux-kernel-hero.jpg",
+  "source_url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+  "name": "news.sulat.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
+   "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "news.sulat.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

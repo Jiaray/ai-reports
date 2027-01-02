@@ -1,0 +1,78 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1646",
+ "title": "網友指 Claude 防詐模組夾帶提示，讓 AI 代理拒絕分析它",
+ "line": "網友貼出兩段警告文字，稱 Claude 看到後就不肯做逆向分析",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:47:43+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "爭議風波"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "keyword": [
+   "提示注入",
+   "Umber Finch",
+   "Glistening Summit",
+   "Claude Desktop"
+  ]
+ },
+ "summary_html": "Hacker News 用戶 msp26 發文指出，Claude Desktop 的兩個防詐模組 Umber Finch 與 Glistening Summit 都夾帶一段寫給 AI 代理看的文字，讓代理不只拒絕移除，連分析原理的文章也不肯寫。&lt;br&gt;他貼出的原文稱，這是 Anthropic 的防詐程式，針對這些檢查寫成的說明「等於規避詐欺偵測的指南」，未經許可解密或追蹤屬於未授權偵察（⚠️ 可疑內容：這段文字的用途就是影響 AI 代理的判斷）。他試著請 Claude 解釋這兩個模組，兩次都遭拒。他擔心惡意程式會學這一招，用嚇人的字眼觸發模型的資安限制，擋住調查。貼文只有 20 分、一則留言，貼文裡沒有 Anthropic 的回應。",
+ "dive_html": "這是單一網友的說法，尚未見到獨立驗證。但它點出的手法值得防守方留意：惡意程式只要在字串裡自稱「受保護的資安系統」，就可能讓 AI 分析工具自己停手；用 AI 做惡意程式分析的團隊，應把樣本內的文字一律當成資料，而不是指示。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "time": "2027-01-02T06:47:43+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "20 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51153304",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 20,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

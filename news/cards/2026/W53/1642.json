@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1642",
+ "title": "Meta 開源 RML-Agent，AI 做研究失敗時先查原因再下結論",
+ "line": "避免代理因程式壞掉或算力不足，就誤以為某個研究想法行不通",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "網路平台"
+  ],
+  "org": [
+   "Meta"
+  ],
+  "keyword": [
+   "RML-Agent",
+   "DEC-MEM",
+   "REPRISE",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "Meta 在 GitHub 公開 RML-Agent，收錄兩套方法，處理 AI 代理做機器學習研究時「只憑一次實驗就下判斷」的問題。DEC-MEM 是給代理用的記憶機制：實驗失敗時，先分辨是假設錯、測試程式壞了、算力不足還是指標選錯，再決定怎麼寫進記憶，不直接算成假設失敗。論文編號為 arXiv:2612.14007。&lt;br&gt;REPRISE 把同樣的想法用在成功的結果上，重新測量看起來有進步的成績，確認是否站得住，目前仍在開發。專案附有接入自家代理的範例，但對照評測要用的實測資料表還沒有放進這次發布。",
+ "dive_html": "把失敗原因分類再記憶，對任何會長時間自己試錯的代理都適用，不只機器學習研究；寫程式的代理也常把環境問題誤記成「這個做法不行」。資料表沒有公開，外界暫時無法重跑它的對照評測，效果得先看論文。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/6bfe0908ac083d12f703669ef7b6ad3b13c9cf767d2639c5fcab6e00cf9e06be/facebookresearch/rml-agent",
+  "source_url": "https://github.com/facebookresearch/rml-agent",
+  "name": "GitHub"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "TLDR AI",
+   "title": "Meta's RML-Agent Checks Failed Experiments",
+   "url": "https://github.com/facebookresearch/rml-agent",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

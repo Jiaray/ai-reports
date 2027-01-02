@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "id": "2026-W53-0047",
- "title": "開發者讓 Mac mini 外接 Radeon RX 9070 XT，跑分達四倍",
+ "title": "開源驅動 Windfall 讓 Mac mini 外接 AMD 與 Nvidia 顯卡，跑分逼近 M5 Ultra",
  "line": "開源驅動 Windfall 目前只支援部分程式，桌面仍用 Apple GPU",
  "born_at": "2026-12-28T08:54:07+08:00",
  "first_reported_at": "2026-12-28T00:31:00+08:00",
- "updated_at": "2026-12-28T08:54:07+08:00",
- "version": 1,
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -36,7 +36,8 @@
   "org": [
    "AMD",
    "Apple",
-   "System76"
+   "System76",
+   "Nvidia"
   ],
   "person": [
    "Jeff Geerling"
@@ -45,7 +46,9 @@
    "Windfall",
    "Radeon RX 9070 XT",
    "macOS",
-   "Raspberry Pi 5"
+   "Raspberry Pi 5",
+   "RTX PRO 6000",
+   "SIP"
   ]
  },
  "summary_html": "以樹莓派實驗聞名的開發者 Jeff Geerling 展示開源驅動 Windfall，讓 ARM 版 macOS 能使用 AMD 顯示卡，Apple 本身沒有提供這類驅動。M4 版 Mac mini 透過外接顯示卡座接上 Radeon RX 9070 XT，在 Geekbench 7 的 Metal 測試拿到 225,756 分，約是內建 GPU（55,821 分）的四倍，但目前只有部分程式能用，桌面畫面仍由 Apple GPU 負責。他也改寫核心，讓 macOS 在 128 核心的 Ampere Altra Max 工作站上運作，過程放在 GitHub。另外兩項計畫讓 macOS 27 能直接在 Raspberry Pi 5 執行，搭配舊款 RX 580 跑 Llama 3.2 3B 時，文字生成速度甚至勝過一台 Mac mini。",
@@ -68,13 +71,36 @@
    "kind": "media",
    "region": null,
    "rank": 9
+  },
+  {
+   "name": "IT 之家",
+   "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+   "url": "https://www.ithome.com/1/050/841.htm",
+   "time": "2027-01-01T23:16:02+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-02T08:50:36+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "開發者 Jeff Geerling 12 月 31 日正式發布 Windfall，除了 AMD 顯示卡，也支援 Nvidia。M4 Mac mini 外接 RTX PRO 6000 Max-Q，在 Geekbench 7 的 Metal 測試拿到 357,621 分，接近 M5 Ultra 版 Mac Studio 的 363,052 分。現在外接顯卡也能輸出 macOS 桌面、硬體編解碼影片、接多台螢幕，並可用於 Blender 與 Godot。&lt;br&gt;搭配內建 GPU 與 RX 9070 XT 跑約 33GB 的 Qwen3 Next 80B 模型，速度約為 Mac 原生的兩倍。限制是須有 Thunderbolt 4 或 5、macOS 27 以上，且公開版要關閉系統完整性保護（SIP），作者不建議一般用戶這樣做。",
+   "update": "開源驅動 Windfall 讓 Mac 外接 Nvidia 顯卡，跑分逼近 M5 Ultra，但須關閉系統保護",
+   "refocus": false,
+   "old_title": "開發者讓 Mac mini 外接 Radeon RX 9070 XT，跑分達四倍",
+   "dive_html": "桌面輸出與 Nvidia 都已可用，成熟度比先前高很多；但得關掉 SIP，適合獨立的測試機，不適合放公司資料的工作機。"
+  }
+ ],
  "heat": {
-  "outlets": 1,
-  "regions": 0,
-  "media_weight": 0,
+  "outlets": 2,
+  "regions": 1,
+  "media_weight": 1,
   "community": {
    "hn": 0,
    "ptt": 0,

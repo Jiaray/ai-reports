@@ -1,0 +1,90 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1647",
+ "title": "Basecamp 開發商 37signals 金鑰外露逾一年，7.6 萬個帳號資料遭讀取",
+ "line": "內部金鑰誤放公開程式碼，存取紀錄只留一個月，更早的情況無從查起",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T06:26:15+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "資安",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "資安事件"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "37signals"
+  ],
+  "keyword": [
+   "Basecamp",
+   "HEY",
+   "Fizzy",
+   "金鑰外洩"
+  ]
+ },
+ "summary_html": "Basecamp 開發商 37signals 揭露，一把內部金鑰誤放在公開程式碼裡超過一年，外部人士 12 月 30 日用它讀取 Basecamp、HEY、Fizzy 與早期產品約 7.6 萬個帳號的資料，包括姓名、電子郵件、帳號名稱與訂閱方案；部分帳號還有帳單地址、信用卡末四碼與有效期限。&lt;br&gt;公司說，對方沒有取得密碼、完整卡號或客戶存放的內容，也沒有發現帳號遭修改。37signals 當天停用金鑰，之後更換並限制可用金鑰存取帳務系統的來源。現有紀錄沒有發現 12 月 30 日以前遭外人使用，但紀錄只保留約一個月，更早的情況已無法查核。",
+ "dive_html": "對開發團隊最直接的教訓有兩個：公開程式庫要連提交歷史一起掃描，因為刪掉檔案不等於收回金鑰；紀錄保存期至少要長過金鑰可能外露的時間。外洩的方案與帳單資料，足以做出很逼真的續約釣魚信。",
+ "image": {
+  "url": "https://www.ithome.com.tw/sites/default/files/field/image/09-37signals-key-1440x630-v2.png",
+  "source_url": "https://www.ithome.com.tw/news/181863",
+  "name": "iThome"
+ },
+ "fields": [
+  {
+   "name": "影響範圍",
+   "html": "Basecamp、HEY、Fizzy 與 37signals 早期產品約 7.6 萬個帳號；嚴重度：中危（ICSDA）"
+  },
+  {
+   "name": "處置",
+   "html": "用戶不要點帳單或續約信裡的連結，改從官網登入確認；開發團隊應掃描程式庫中的金鑰、限制金鑰來源並拉長存取紀錄保存期"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICSDA 資安日報",
+   "title": "37signals金鑰裸奔逾一年，7.6萬帳號遭讀",
+   "url": "https://www.ithome.com.tw/news/181863",
+   "time": "2027-01-02T06:26:15+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "iThome",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

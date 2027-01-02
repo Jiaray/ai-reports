@@ -5,8 +5,8 @@
  "line": "追蹤程式掛在 Anthropic 網域下，標題連同帳號代碼與約 75 項裝置特徵一起送出",
  "born_at": "2026-12-31T20:49:29+08:00",
  "first_reported_at": "2026-12-31T12:22:46+08:00",
- "updated_at": "2027-01-01T20:48:34+08:00",
- "version": 3,
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 4,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -165,6 +165,42 @@
    "kind": "media",
    "region": "南亞",
    "rank": 3
+  },
+  {
+   "name": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "time": "2027-01-02T00:56:47+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "The Verge",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Here's what you can expect from Anthropic over the next few days and weeks",
+   "url": "https://threadreaderapp.com/thread/2138823724597948788.html",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "threadreaderapp.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "Techmeme",
+   "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+   "url": "https://www.techmeme.com/270101/p10#a270101p10",
+   "time": "2027-01-02T01:35:01+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "Techmeme",
+   "kind": "aggregator",
+   "region": "北美",
+   "rank": 9
   }
  ],
  "log": [
@@ -184,12 +220,21 @@
    "html": "Anthropic 列出誤傳標題給 Sift 的產品與期間：網頁版與 Claude Desktop 為 2024 年 6 月到 2026 年 12 月，涵蓋全部方案；Android 與 iOS 從 2025 年 9 月開始；Claude Code 網頁版為 2026 年 1 月到 5 月，桌面版內的 Claude Code 為 2026 年 1 月到 12 月。Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、終端機版 Claude Code 與政府版不受影響。公司說完整對話沒有外傳，Sift 保證沒拿標題訓練模型，並正配合刪除資料。手機用戶應更新到 1.260709 以上，網頁與桌面版用戶應重新整理分頁、重開程式。",
    "update": "Anthropic 列出誤傳聊天標題的產品與期間，API 與終端機版 Claude Code 不受影響",
    "refocus": false
+  },
+  {
+   "at": "2027-01-02T08:50:36+08:00",
+   "kind": "supplement",
+   "version": 4,
+   "html": "Anthropic 工程主管 Rahul Patil 在 X 發文，為最近一週揭露的兩起隱私事件道歉，坦言公司溝通太慢，許多用戶是先從別處得知消息。他列出接下來幾天到幾週的四項做法：公布用戶隱私原則；稽核全部供應商關係並公布發現；稽核自家的資料收集，移除不需要的項目；增加相關人力與基礎設施。&lt;br&gt;The Verge 報導，受影響的資料除了聊天標題，也包括專案與 Artifact 標題。Anthropic 說，標題多由 Claude 自動產生短摘要，但也可能逐字引用提示詞。",
+   "update": "Anthropic 為 Claude 誤傳聊天標題道歉，承諾稽核全部供應商並公布隱私原則",
+   "refocus": false,
+   "dive_html": "原本不清楚供應商稽核結果會不會公開，現在 Anthropic 工程主管承諾會公布發現，並擴大到自家的資料收集。但沒有給出確切日期，也沒說由誰查核，仍是公司自己檢查自己。"
   }
  ],
  "heat": {
-  "outlets": 4,
-  "regions": 4,
-  "media_weight": 6,
+  "outlets": 5,
+  "regions": 5,
+  "media_weight": 8,
   "community": {
    "hn": 496,
    "ptt": 0,

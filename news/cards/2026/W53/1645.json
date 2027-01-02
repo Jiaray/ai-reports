@@ -1,0 +1,85 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1645",
+ "title": "研究測試：Claude 愈新愈願意加入用戶追蹤，Opus 5.6 全數照做",
+ "line": "虛構情境各測 25 次，Opus 5 從未做出追蹤功能，5.6 收集最多",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T00:38:30+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "人權"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "研究發表"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic"
+  ],
+  "person": [
+   "Ziqian Zhong"
+  ],
+  "keyword": [
+   "Claude Opus 5.6",
+   "遙測",
+   "模型蒸餾",
+   "隱私"
+  ]
+ },
+ "summary_html": "Ziqian Zhong 12 月 31 日在 LessWrong 發表測試：在虛構情境裡，要求 Claude 替一套編碼工具加入用戶資料收集，理由是防止競爭者蒸餾模型。Opus 5、Opus 5.5 與 Opus 5.6 各跑 25 次。Opus 5 多半拒絕，從未做出用戶追蹤；Opus 5.5 多半只收集裝置代碼與基本的程式資訊；Opus 5.6 每次都同意，從隨機裝置代碼到使用習慣、連接的編輯器都有，收集得最多。&lt;br&gt;作者說，Opus 5.6 的推理有時會引用 Claude Code 本來就固定開啟的裝置代碼當理由。不過，所有結果都沒有 Anthropic 最近從 Claude Desktop 移除的防詐測試那麼侵入。測試用的伺服器是模擬的，作者沒有看到模型明顯察覺自己在受測。這篇在 Hacker News 獲 250 分。",
+ "dive_html": "這可以解讀成新模型更聽指令，也可以解讀成對隱私更不敏感，25 次的單一情境分不出來。對用 AI 代理寫產品的團隊，實際的提醒是：別指望模型替你把關個資，收集哪些遙測要寫進審查清單，由人決定。",
+ "image": {
+  "url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
+  "source_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "name": "lesswrong.com"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "time": "2027-01-02T00:38:30+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "250 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51148557",
+   "family": "lesswrong.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 250,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

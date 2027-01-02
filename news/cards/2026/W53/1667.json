@@ -1,0 +1,77 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1667",
+ "title": "微軟 TRELLIS.3 讓 AI 代理分區生成、修改 3D 模型",
+ "line": "先圈出範圍再生成，可換杯子把手、補細節或拆出獨立零件",
+ "born_at": "2027-01-02T08:50:36+08:00",
+ "first_reported_at": "2027-01-02T01:06:58+08:00",
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "遊戲"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Microsoft"
+  ],
+  "keyword": [
+   "TRELLIS.3",
+   "3D 生成",
+   "AI 代理"
+  ]
+ },
+ "summary_html": "微軟公開 3D 生成模型 TRELLIS.3 的專案頁。它把整件生成、局部修改、補細節與拆出零件，都化成同一個問題：在指定的 3D 區域內，依條件生成幾何形狀。系統把空間切成每塊 16 立方體素的區塊，由創作者或 AI 代理選定要動的區塊，每一步的結果再當成下一步的起點。&lt;br&gt;條件可以混用：多角度圖片、黏土渲染圖、特寫與文字決定生成什麼，點雲決定位置與大小，旁邊既有的表面則讓新零件接得起來。示範用一只杯子說明：先由參考圖生成杯身與把手，再選取把手重做，或把它拆成獨立零件，補出原本被遮住的接合面。這篇在 Hacker News 獲 649 分。",
+ "dive_html": "對遊戲美術，能只改一塊而不整件重來，比單次生成的品質更接近實際流程；拆得出零件，後續換裝與綁定動作才有可能。專案頁示範的是幾何，面數、拓撲能不能直接進引擎，仍要拿實際資產測過才知道。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "time": "2027-01-02T01:06:58+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "649 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51148915",
+   "family": "microsoft.github.io",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 649,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

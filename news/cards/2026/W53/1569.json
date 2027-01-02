@@ -5,8 +5,8 @@
  "line": "伊利諾州同類法律也生效，美國新國會正考慮進一步收緊規定",
  "born_at": "2027-01-01T20:48:34+08:00",
  "first_reported_at": "2027-01-01T19:17:08+08:00",
- "updated_at": "2027-01-01T20:48:34+08:00",
- "version": 1,
+ "updated_at": "2027-01-02T08:50:36+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -47,7 +47,11 @@
  },
  "summary_html": "紐約州 AI 安全法生效，路透社報導，開發商發生重大事故時須在 72 小時內通報。《金融時報》指出，伊利諾州的同類法律也已上路，即將就任的美國新國會則打算收緊對這個產業的規範。",
  "dive_html": "",
- "image": null,
+ "image": {
+  "url": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20270101/956x716_804157245199.jpg",
+  "source_url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
+  "name": "中央社 CNA"
+ },
  "fields": [],
  "sources": [
   {
@@ -73,13 +77,70 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "美紐約州AI管控新法生效　重大安全事件須在72小時內通報",
+   "url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
+   "time": "2027-01-01T22:15:27+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "IT 之家",
+   "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+   "url": "https://www.ithome.com/1/050/853.htm",
+   "time": "2027-01-02T07:40:07+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  },
+  {
+   "name": "Fortune",
+   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "url": "https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/",
+   "time": "2027-01-02T06:37:00+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "Fortune",
+   "kind": "media",
+   "region": "北美",
+   "rank": 3
+  },
+  {
+   "name": "CNBC",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "time": "2027-01-02T01:22:10+08:00",
+   "added_at": "2027-01-02T08:50:36+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-02T08:50:36+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "中央社引述路透社報導，紐約州這部《負責任人工智慧安全與教育法》（RAISE）要求開發商在發布全新或大改的模型時公布透明度報告。年營收逾 5 億美元的大型開發商，還要公布安全框架、每季提交災難性風險評估。Anthropic、Google、Meta、微軟、OpenAI 與 SpaceX 六家已完成登記。未依規定通報或陳述不實，首次最高罰 100 萬美元，再犯每次最高 300 萬美元。&lt;br&gt;《財星》指出，四種須通報的情況有三種要等損害發生才適用：模型權重遭竊或模型失控，都要有人傷亡；「災難性風險」的門檻是逾 50 人死亡或重傷，或財產損失逾 10 億美元。只有模型欺騙開發商、明顯提高災難風險這一種不需要已有損害。",
+   "update": "紐約 AI 安全法首波納管六家業者，四種通報情況有三種要先造成損害",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 1,
-  "media_weight": 6,
+  "outlets": 6,
+  "regions": 4,
+  "media_weight": 13,
   "community": {
    "hn": 0,
    "ptt": 0,
