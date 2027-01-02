@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1700",
+ "title": "Travis CI 將關閉線上服務，6 月 30 日後停用",
+ "line": "曾是開源專案首選的自動建置平台，用戶須在半年內搬家",
+ "born_at": "2027-01-02T08:55:40+08:00",
+ "first_reported_at": "2027-01-02T02:48:35+08:00",
+ "updated_at": "2027-01-02T08:55:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": true,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "高",
+  "urgency": "中"
+ },
+ "extra": {
+  "event": [
+   "裁員重組"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Travis CI",
+   "GitHub"
+  ],
+  "keyword": [
+   "CI/CD",
+   "服務終止",
+   "GitHub Actions"
+  ],
+  "upcoming": "是"
+ },
+ "summary_html": "Hacker News 用戶 smsm42 貼出 Travis CI 寄給客戶的通知：因競爭環境大幅改變，公司決定終止線上 CI/CD 平台，2027 年 6 月 30 日之後不再提供，在那之前服務照常。&lt;br&gt;留言者回憶，Travis CI 在 2015 年前後因對開源專案免費而走紅，後來被收購、縮減開源方案，又碰上 GitHub 與 Bitbucket 內建同類功能。也有人抱怨 GitHub Actions 不夠穩定，懷念 Travis 的可靠。這篇貼文獲 300 分，通知內容來自用戶轉貼。",
+ "dive_html": "還有舊專案用 .travis.yml 的團隊，先列清單，優先搬會自動發布套件或部署的流程，因為停用後它們會無聲失效。搬遷時順便更換存在 Travis 裡的金鑰與權杖，並撤銷它對 GitHub 的授權；不再維護的專案至少要把發布憑證收回。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "time": "2027-01-02T02:48:35+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "300 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51150413",
+   "family": "Hacker News",
+   "kind": "community",
+   "region": "北美",
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 300,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

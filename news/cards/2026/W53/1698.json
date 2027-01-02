@@ -1,0 +1,68 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1698",
+ "title": "localhost 也有子網域：開發多網域網站，不必再改 hosts 檔",
+ "line": "任何 xxx.localhost 都指向 127.0.0.1，瀏覽器不用 HTTPS 也當成安全環境",
+ "born_at": "2027-01-02T08:55:40+08:00",
+ "first_reported_at": "2027-01-01T20:46:10+08:00",
+ "updated_at": "2027-01-02T08:55:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "keyword": [
+   "localhost",
+   "子網域",
+   "本機開發",
+   "安全情境"
+  ]
+ },
+ "summary_html": "開發者 Charemza 在部落格分享，localhost 底下的任何子網域都會自動指向 127.0.0.1，例如 anything.localhost，也可以多層，像 many.nested.subdomains.localhost。&lt;br&gt;他說，開發需要多個網域的網站或服務時特別好用：不必修改 /etc/hosts，而且瀏覽器把這些網域視為安全環境，就算沒有 HTTPS，行為也和用 HTTPS 存取一樣。文章只有幾行，在 Hacker News 獲 863 分。",
+ "dive_html": "最實用的場景是同時開多個專案：用不同子網域可以隔開 cookie 與本機儲存，避免 localhost 換連接埠時互相干擾。要留意瀏覽器以外的工具未必支援，命令列程式、容器內部或部分作業系統可能解析不到，遇到時仍要手動設定。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "time": "2027-01-01T20:46:10+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "863 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51146184",
+   "family": "charemza.name",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 863,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

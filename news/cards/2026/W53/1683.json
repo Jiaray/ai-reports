@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1683",
+ "title": "18 KiB 的 C 程式就能偵測人聲，不用神經網路也追上 Silero",
+ "line": "論文稱單核心比即時快 801 倍，每個判斷都能解釋",
+ "born_at": "2027-01-02T08:55:40+08:00",
+ "first_reported_at": "2027-01-02T04:54:03+08:00",
+ "updated_at": "2027-01-02T08:55:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "person": [
+   "Jiasheng Zhuang"
+  ],
+  "keyword": [
+   "code-vad",
+   "語音活動偵測",
+   "Silero",
+   "C99"
+  ]
+ },
+ "summary_html": "論文 code-vad 提出不用神經網路的即時人聲偵測（VAD），判斷麥克風裡有沒有人在說話。1,532 行 C99 程式編譯後只有 17.9 KiB，不到 Silero v5 模型權重的 1%，也沒有外部執行環境；每 10 毫秒判斷一次，單核心比即時快 801 倍。&lt;br&gt;在作者的開發測試集上，漏抓率 5% 時誤報率為 7.77%，Silero v5 是 8.87%、TEN VAD 是 25.08%；面對歌聲的誤報也比 Silero 低 2.7 倍。作者坦言，這組數據用過開發集挑選參數，對手沒有調校，保留的獨立測試結果尚未公布。程式用音高、諧波與背景雜訊等特徵加上簡單統計模型，因此可以追查每次判斷的原因。",
+ "dive_html": "對遊戲語音與 H5 來說，18 KiB 代表可以編成 WebAssembly 直接放進網頁，不必為了偵測人聲載入數 MB 模型。正式採用前應等獨立測試結果，並用自己的環境錄音驗證：鍵盤聲、背景音樂與多人同時說話才是難題。",
+ "image": null,
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "time": "2027-01-02T04:54:03+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "118 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51152038",
+   "family": "arXiv",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 118,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

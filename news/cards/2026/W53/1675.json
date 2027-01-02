@@ -1,0 +1,96 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1675",
+ "title": "專給 AI 代理寫的程式語言 Blood，十天拿下 3.1 萬顆 GitHub 星",
+ "line": "出自 OpenCode 團隊，標榜標準函式庫什麼都有，但還不能用在正式環境",
+ "born_at": "2027-01-02T08:55:40+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T08:55:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anomaly"
+  ],
+  "person": [
+   "Kit Langton"
+  ],
+  "keyword": [
+   "Blood",
+   "OpenCode",
+   "LLVM",
+   "程式語言"
+  ]
+ },
+ "summary_html": "The Register 報導，為 AI 代理設計的程式語言 Blood 12 月 22 日亮相後，GitHub 星數已破 3.1 萬，目錄列出 242 個用它做的程式。主要作者是 Anomaly 的 Kit Langton，他也做了編碼代理 OpenCode。Blood 使用 LLVM 編譯，具備編譯期記憶體安全與內建驗證，標準函式庫幾乎包辦一切，讓編譯器與函式庫一起升級，避免外部套件版本衝突。&lt;br&gt;團隊宣稱，解碼一張 PNG 圖片比 libpng 快 3.24 倍，但也承認其他測試結果波動較大。官網說它仍在「很早期的 pre-alpha」，加密與所有權模型都未完善，1.0 之前不保證相容，不該用在正式伺服器。最困難的部分仍依賴 Clang、OpenSSL 與 AWS-LC。",
+ "dive_html": "值得注意的是設計理由：把函式庫收進語言本身，可以同時減少 AI 代理選錯套件，以及供應鏈被植入惡意套件的機會。代價是標準函式庫一旦有漏洞，影響全部程式。現階段適合做小工具試水溫；星數成長也有行銷影片推波助瀾，不宜當成成熟度指標。",
+ "image": {
+  "url": "https://image.theregister.com/5318780.jpg?imageId=5318780&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+   "time": "2027-01-02T00:30:00+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  },
+  {
+   "name": "TLDR AI",
+   "title": "Blood wants a standard library for everything",
+   "url": "https://news.sulat.com/2027/01/01/blood-standard-library/",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "",
+   "family": "news.sulat.com",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

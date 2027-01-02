@@ -1,0 +1,73 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1701",
+ "title": "互動網站 OoOpsie 帶你逐步看懂 CPU 亂序執行與 Spectre",
+ "line": "瀏覽器裡一個時脈一個時脈前進，也能載入自己寫的程式",
+ "born_at": "2027-01-02T08:55:40+08:00",
+ "first_reported_at": "2027-01-01T21:29:19+08:00",
+ "updated_at": "2027-01-02T08:55:40+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源",
+   "教育"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "低",
+  "relevance": "高",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "keyword": [
+   "OoOpsie",
+   "亂序執行",
+   "分支預測",
+   "Spectre"
+  ]
+ },
+ "summary_html": "開發者在 Hacker News 發表 OoOpsie，一個在瀏覽器執行的處理器模擬器。現代 CPU 會同時處理大量指令、先做準備好的，遇到條件判斷就先猜再說；網站讓人一個時脈一個時脈觀察這個過程，並有逐步導覽。&lt;br&gt;主題分成快取、分支預測等單元，也示範 Spectre 與 Meltdown 怎麼從被丟棄的運算洩漏秘密，還能看 PlayStation、Dreamcast 等老主機的處理器如何運作。進階使用者可以選真實核心的設定，輸入自己的程式。網站註明這是模擬，不是真正的 CPU。貼文獲 149 分。",
+ "dive_html": "對寫效能敏感程式的人，親眼看到分支猜錯要浪費幾個週期，比讀文件有感；遊戲主迴圈為何要避免難預測的判斷、資料為何要連續排列，都能在上面驗證。它終究是模擬，實際最佳化仍要用效能分析工具量測。",
+ "image": {
+  "url": "https://ooopsie.dev/preview.png",
+  "source_url": "https://ooopsie.dev/",
+  "name": "ooopsie.dev"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "Hacker News",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "time": "2027-01-01T21:29:19+08:00",
+   "added_at": "2027-01-02T08:55:40+08:00",
+   "heat_raw": "149 points",
+   "hn_url": "https://news.ycombinator.com/item?id=51146566",
+   "family": "ooopsie.dev",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 149,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
