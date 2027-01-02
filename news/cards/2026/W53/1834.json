@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1834",
+ "title": "anefzaoui/misterdownloadmanager：想取代 IDM 的免費開源下載工具",
+ "line": "純 Rust 重寫、支援 BT 與 87 種語言，自測 1GB 只要 1 秒",
+ "born_at": "2027-01-02T20:51:09+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-02T20:51:09+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "keyword": [
+   "Mister Download Manager",
+   "Rust",
+   "IDM",
+   "下載管理"
+  ]
+ },
+ "summary_html": "Mister Download Manager 是以純 Rust 從零寫的下載管理軟體，採 GPL 授權，主打取代付費的 IDM。介面刻意做得和 IDM 相似，支援 Windows、macOS、Linux 與 Android，提供 Chrome、Edge、Firefox 擴充套件，也能處理磁力連結、種子檔與做種；介面有 87 種語言，沒有廣告、試用期或註冊。&lt;br&gt;README 的測試顯示，下載 1GB 檔案要 1 秒，IDM 6.42 為 5.5 秒；連線不穩時是 1.6 秒對 5.4 秒。專案註明，這是在同一台電腦上向本機伺服器下載，測的是軟體本身，不是網路速度。Windows 7 版只在虛擬機試過。",
+ "dive_html": "作者自己寫明測試方式是優點，但也說明那個「快 5 倍」在一般家用網路感受不到，瓶頸通常是頻寬與伺服器限速。真正的賣點是免費、開源又跨平台。下載工具會接觸瀏覽器與所有檔案，專案還新，裝之前應確認來源是官方頁面，公司電腦先別急著換。",
+ "image": {
+  "url": "https://repository-images.githubusercontent.com/1437814166/d7475d2f-0a7c-4842-812f-27b72e1d77f3",
+  "source_url": "https://github.com/anefzaoui/misterdownloadmanager",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "anefzaoui/misterdownloadmanager - misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "url": "https://github.com/anefzaoui/misterdownloadmanager",
+   "time": null,
+   "added_at": "2027-01-02T20:51:09+08:00",
+   "heat_raw": "+383 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
