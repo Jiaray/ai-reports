@@ -15,7 +15,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | cna_social | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/social |  | 15 | 是 | headlines | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-25 | 2027-01-01 | 中央社社會分類 |
 | cna_intworld | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/intworld |  | 15 | 是 | headlines | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-25 | 2027-01-02 | 中央社國際分類 |
 | pts | 公視新聞網 | rss | https://news.pts.org.tw/xml/newsfeed.xml |  | 15 | 是 | headlines | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-25 | 2027-01-02 | 全站 feed（沒有分類 feed） |
-| cna_local | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/local |  | 15 | 是 | society_news | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-26 | 2027-01-01 | 中央社地方分類 |
+| cna_local | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/local |  | 15 | 是 | society_news | 新聞 | zh-TW | polsoc,taiwan |  | 2026-11-26 | 2027-01-02 | 中央社地方分類 |
 | time_mag | TIME | rss | https://time.com/feed/ |  | 10 | 是 | politics_news | 新聞 | en | polsoc,deepread |  | 2026-11-26 | 2027-01-02 | feed 帶全文 |
 | new_nypost_com | New York Post | rss | https://nypost.com/feed/ |  | 10 | 是 | discovered | 新聞 | en-US | polsoc,finance,scitech,community |  | 2026-11-26 | 2027-01-02 | 2026-11-27 自動進主線；網站 https://nypost.com |
 | techcrunch | TechCrunch | rss | https://techcrunch.com/feed/ |  | 20 | 是 | tech_media | 新聞 | en | ai,scitech |  | 2026-11-26 | 2027-01-02 | 新創、募資、AI 產品 |
@@ -44,7 +44,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | cocos_cli | Cocos CLI Releases | rss | https://github.com/cocos/cocos-cli/releases.atom |  | 40 | 是 | engines_media | 新聞 | en | dev | 是 | 2026-12-23 | 2026-12-30 | 跟 Cocos 4 同步發版，釘選免得進板凳 |
 | yogonet | Yogonet International | rss | https://www.yogonet.com/international/rss.xml |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-31 |  |
 | igb | iGaming Business | rss | https://igamingbusiness.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2027-01-01 |  |
-| agbrief | Asia Gaming Brief | rss | https://agbrief.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2027-01-01 |  |
+| agbrief | Asia Gaming Brief | rss | https://agbrief.com/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2027-01-02 |  |
 | casinoorg | Casino.org News | rss | https://www.casino.org/news/feed/ |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2027-01-02 |  |
 | github_trending | GitHub Trending | github | https://github.com/trending |  | 25 | 是 | github_trending | 開源專案 | en | dev |  | 2026-11-25 | 2027-01-01 | 日榜全收 |
 | intergame | InterGame | rss | https://www.intergameonline.com/rss/all |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-31 |  |
@@ -52,7 +52,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | gamedeveloper | Game Developer | rss | https://www.gamedeveloper.com/rss.xml |  | 40 | 是 | engines_media | 新聞 | en | dev |  | 2026-11-25 | 2026-12-30 |  |
 | schneier | Schneier on Security | rss | https://www.schneier.com/blog/atom.xml |  | 5 | 是 | security_news | 新聞 | en | security |  | 2026-11-26 | 2027-01-02 | 個人部落格；文章頁抽到的是讀者留言，程式不抓頁面、改用 feed 內文（fetch_news.FEED_ONLY_URL） |
 | ggrasia | GGRAsia | rss | https://www.ggrasia.com/feed |  | 45 | 是 | gambling_news | 新聞 | en | gambling |  | 2026-11-25 | 2026-12-31 |  |
-| simon_willison | Simon Willison | rss | https://simonwillison.net/atom/everything/ |  | 10 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-26 | 2027-01-01 | 個人部落格，LLM 工具實測 |
+| simon_willison | Simon Willison | rss | https://simonwillison.net/atom/everything/ |  | 10 | 是 | ai_curated | 新聞 | en | ai |  | 2026-11-26 | 2027-01-02 | 個人部落格，LLM 工具實測 |
 
 ## 世界
 
@@ -61,7 +61,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | cna_health | 中央社 健康 | rss | https://feeds.feedburner.com/rsscna/lifehealth |  | 30 | 是 | health_news | 新聞 | zh-TW | scitech,lifestyle |  | 2026-11-25 | 2027-01-02 | 中央社生活分類（生活、健康、文化混合） |
 | pool_bbc_top | BBC Top News | pool | https://feeds.bbci.co.uk/news/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_bbc_world | BBC World | pool | https://feeds.bbci.co.uk/news/world/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
-| pool_bbc_chinese | BBC 中文 | pool | https://feeds.bbci.co.uk/zhongwen/trad/rss.xml |  | 30 | 否 | international_pool | 新聞 | zh-TW | polsoc |  | 2026-11-25 | 2027-01-01 |  |
+| pool_bbc_chinese | BBC 中文 | pool | https://feeds.bbci.co.uk/zhongwen/trad/rss.xml |  | 30 | 否 | international_pool | 新聞 | zh-TW | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_guardian_world | The Guardian World | pool | https://www.theguardian.com/world/rss |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_aljazeera | Al Jazeera | pool | https://www.aljazeera.com/xml/rss/all.xml |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_france24 | France 24 | pool | https://www.france24.com/en/rss |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
@@ -69,7 +69,7 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | pool_dw_news | DW News | pool | https://rss.dw.com/xml/rss-en-all |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_euronews | Euronews | pool | https://www.euronews.com/rss?format=xml |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_dawn | Dawn | pool | https://www.dawn.com/feeds/home/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
-| pool_rappler | Rappler | pool | https://www.rappler.com/feed/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-01 |  |
+| pool_rappler | Rappler | pool | https://www.rappler.com/feed/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_nikkei_asia | Nikkei Asia | pool | https://asia.nikkei.com/rss/feed/nar |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_scmp_china | SCMP China | pool | https://www.scmp.com/rss/4/feed |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_japan_times | Japan Times | pool | https://www.japantimes.co.jp/feed/ |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
@@ -80,8 +80,8 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | nyt_asia | NYT Asia Pacific | rss | https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml |  | 15 | 否 | politics_news | 新聞 | en | polsoc |  | 2026-11-26 | 2027-01-02 | 付費牆，只有標題與摘要 |
 | npr_news | NPR News | rss | https://feeds.npr.org/1001/rss.xml |  | 10 | 是 | headlines | 新聞 | en | polsoc |  | 2026-11-26 | 2027-01-02 | NPR 新聞總覽；feed 只留 10 則 |
 | solidot | Solidot | rss | https://www.solidot.org/index.rss |  | 15 | 是 | tech_media | 新聞 | zh-CN | scitech |  | 2026-11-26 | 2027-01-02 | 中文版 Slashdot，短訊 |
-| tmtpost | 鈦媒體 | rss | https://www.tmtpost.com/rss.xml |  | 10 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2027-01-01 | 中國科技商業；feed 帶全文；2026-12-18 則數 15→10（12-10 新來源觀察：讀多用少） |
-| kr36 | 36氪 | rss | https://feed.quanwenrss.com/feed/36kr-latest.xml |  | 15 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2027-01-01 | quanwenrss 代理（原站 feed 沒有時間）；每則連回 36kr.com |
+| tmtpost | 鈦媒體 | rss | https://www.tmtpost.com/rss.xml |  | 10 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2027-01-02 | 中國科技商業；feed 帶全文；2026-12-18 則數 15→10（12-10 新來源觀察：讀多用少） |
+| kr36 | 36氪 | rss | https://feed.quanwenrss.com/feed/36kr-latest.xml |  | 15 | 是 | tech_media | 新聞 | zh-CN | finance,scitech |  | 2026-11-26 | 2027-01-02 | quanwenrss 代理（原站 feed 沒有時間）；每則連回 36kr.com |
 | new_sciencealert_com | ScienceAlert | rss | https://www.sciencealert.com/feed/gn/ |  | 10 | 是 | discovered | 新聞 | en-US | scitech |  | 2026-11-26 | 2027-01-02 | 2026-11-26 自動進主線；網站 https://www.sciencealert.com |
 | cna_mainland | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/mainland |  | 15 | 是 | cross_strait_news | 新聞 | zh-TW | polsoc |  | 2026-11-25 | 2027-01-02 | 中央社兩岸分類 |
 | nyt_cn | 紐約時報中文網 | rss | https://cn.nytimes.com/rss/ |  | 15 | 是 | cross_strait_news | 新聞 | zh-CN | polsoc |  | 2026-11-26 | 2026-12-31 | 部分付費 |
@@ -93,15 +93,15 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | udn_money_focus | 經濟日報 | rss | https://money.udn.com/rssfeed/news/1001/5590?ch=money |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-02 | 財經要聞 |
 | udn_money_industry | 經濟日報 | rss | https://money.udn.com/rssfeed/news/1001/5591?ch=money |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-02 | 產業 |
 | cnyes_headline | Anue 鉅亨網 | rss | https://news.cnyes.com/rss/v1/news/category/headline |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-02 | 頭條 |
-| cnyes_tw_stock | Anue 鉅亨網 | rss | https://news.cnyes.com/rss/v1/news/category/tw_stock |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-01 | 台股 |
+| cnyes_tw_stock | Anue 鉅亨網 | rss | https://news.cnyes.com/rss/v1/news/category/tw_stock |  | 20 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-02 | 台股 |
 | cna_finance | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/finance |  | 15 | 是 | finance_coverage | 新聞 | zh-TW | finance |  | 2026-11-25 | 2027-01-02 | 中央社財經分類 |
 | pool_bbc_business | BBC Business | pool | https://feeds.bbci.co.uk/news/business/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | finance |  | 2026-11-25 | 2027-01-01 |  |
 | pool_cnbc | CNBC | pool | https://www.cnbc.com/id/100003114/device/rss/rss.html |  | 30 | 否 | international_pool | 新聞 | en | finance |  | 2026-11-25 | 2027-01-02 |  |
 | pool_ft | Financial Times | pool | https://www.ft.com/rss/home |  | 30 | 否 | international_pool | 新聞 | en | finance |  | 2026-11-25 | 2027-01-02 |  |
 | fed_monetary | 聯準會 | rss | https://www.federalreserve.gov/feeds/press_monetary.xml |  | 5 | 是 | policy_official | 新聞 | en | finance | 是 | 2026-11-26 | 2026-12-31 | 貨幣政策新聞稿；量少，釘選 |
-| bloomberg_markets | Bloomberg Markets | rss | https://www.bloomberg.com/feeds/markets/news.rss |  | 15 | 否 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2027-01-01 | 付費牆，只有標題與摘要；2026-12-18 則數 20→15（12-10 新來源觀察：讀多用少） |
+| bloomberg_markets | Bloomberg Markets | rss | https://www.bloomberg.com/feeds/markets/news.rss |  | 15 | 否 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2027-01-02 | 付費牆，只有標題與摘要；2026-12-18 則數 20→15（12-10 新來源觀察：讀多用少） |
 | fortune | Fortune | rss | https://fortune.com/feed/fortune-feeds/?id=3230629 |  | 10 | 是 | finance_coverage | 新聞 | en | finance |  | 2026-11-26 | 2027-01-02 | feed 帶全文 |
-| cn21jingji | 21 世紀經濟報道 | rss | https://feed.quanwenrss.com/feed/21caijing-home.xml |  | 10 | 是 | finance_coverage | 新聞 | zh-CN | finance |  | 2026-11-26 | 2027-01-01 | quanwenrss 代理；每則連回 21jingji.com；2026-12-18 則數 15→10（12-10 新來源觀察：讀多用少） |
+| cn21jingji | 21 世紀經濟報道 | rss | https://feed.quanwenrss.com/feed/21caijing-home.xml |  | 10 | 是 | finance_coverage | 新聞 | zh-CN | finance |  | 2026-11-26 | 2027-01-02 | quanwenrss 代理；每則連回 21jingji.com；2026-12-18 則數 15→10（12-10 新來源觀察：讀多用少） |
 | hn_front | Hacker News | hackernews | https://news.ycombinator.com |  | 20 | 是 | hn_front | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 | 首頁 |
 | arstechnica | Ars Technica | rss | https://feeds.arstechnica.com/arstechnica/index |  | 20 | 是 | tech_media | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 |  |
 | theverge | The Verge | rss | https://www.theverge.com/rss/index.xml |  | 20 | 是 | tech_media | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 |  |
@@ -126,10 +126,10 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | guardian_china | The Guardian China | rss | https://www.theguardian.com/world/china/rss |  | 20 | 是 | cross_strait_news | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-02 |  |
 | pool_bbc_science | BBC Science & Environment | pool | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 |  |
 | guardian_culture | The Guardian Culture | rss | https://www.theguardian.com/culture/rss |  | 10 | 是 | culture_news | 新聞 | en | lifestyle |  | 2026-11-25 | 2026-12-30 | 則數 20→10（2026-11-26 第一次全收 20 則收 2） |
-| cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2027-01-01 | 中央社影劇分類 |
+| cna_stars | 中央社 CNA | rss | https://feeds.feedburner.com/rsscna/stars |  | 15 | 是 | entertainment_news | 新聞 | zh-TW | lifestyle |  | 2026-11-25 | 2027-01-02 | 中央社影劇分類 |
 | pool_guardian_environment | The Guardian Environment | pool | https://www.theguardian.com/uk/environment/rss |  | 30 | 否 | international_pool | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 |  |
 | pool_premium_times | Premium Times | pool | https://www.premiumtimesng.com/feed |  | 10 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2026-12-31 | 則數 30→10（2026-11-26 第一次全收 15 則收 0） |
-| new_defensenews_com | Defense News | rss | https://www.defensenews.com/feed/ |  | 10 | 是 | discovered | 新聞 | en-US | polsoc |  | 2026-11-26 | 2027-01-01 | 2026-11-27 自動進主線；網站 https://www.defensenews.com |
+| new_defensenews_com | Defense News | rss | https://www.defensenews.com/feed/ |  | 10 | 是 | discovered | 新聞 | en-US | polsoc |  | 2026-11-26 | 2027-01-02 | 2026-11-27 自動進主線；網站 https://www.defensenews.com |
 | pool_rfi_africa | RFI Africa | pool | https://www.rfi.fr/en/africa/rss |  | 30 | 否 | international_pool | 新聞 | en | polsoc |  | 2026-11-25 | 2027-01-01 |  |
 | sciencedaily_health | ScienceDaily Health | rss | https://www.sciencedaily.com/rss/health_medicine.xml |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-02 |  |
 | guardian_health | The Guardian Health | rss | https://www.theguardian.com/society/health/rss |  | 30 | 是 | health_news | 新聞 | en | scitech |  | 2026-11-25 | 2027-01-01 |  |
@@ -142,12 +142,12 @@ news-aggregator 每一輪抓什麼都照這份清單（程式：news-aggregator 
 | ptt_news | PTT 時事看板 | ptt_news | https://www.ptt.cc |  | 15 | 否 | ptt_pulse | 新聞 | zh-TW | taiwan,community |  | 2026-11-25 | 2027-01-02 | 八卦、政黑板的 [新聞]／[爆卦] 主文，只有標題與推文數 |
 | ncdr_alerts | NCDR 示警 | ncdr_alerts | https://alerts.ncdr.nat.gov.tw/RssAtomFeeds.ashx |  | 20 | 否 | official_alerts | 新聞 | zh-TW | taiwan | 是 | 2026-11-25 | 2027-01-02 | 國家災害防救科技中心官方示警 |
 | ptt_hot | PTT 全站熱門 | ptt | https://www.ptt.cc/bbs/hotboards.html |  | 40 | 否 | ptt_hot | 新聞 | zh-TW | community |  | 2026-11-25 | 2027-01-02 | 熱門板前 6 板第一頁 |
-| huggingface | HF Papers | huggingface | https://huggingface.co/api/daily_papers |  | 20 | 是 | huggingface_papers | 論文 | en | deepread |  | 2026-11-25 | 2027-01-01 | Hugging Face Daily Papers，依票數 |
+| huggingface | HF Papers | huggingface | https://huggingface.co/api/daily_papers |  | 20 | 是 | huggingface_papers | 論文 | en | deepread |  | 2026-11-25 | 2027-01-02 | Hugging Face Daily Papers，依票數 |
 | tfc | 台灣事實查核中心 | rss | https://tfc-taiwan.org.tw/fact-check-reports/feed/ |  | 20 | 是 | fact_checks | 新聞 | zh-TW | taiwan |  | 2026-11-25 | 2026-12-31 |  |
 | latentspace_podcast | Latent Space | latentspace_podcast | https://latent.space/feed |  | 3 | 是 | podcasts | 播客 | en | deepread |  | 2026-11-25 | 2027-01-01 | 排除 [AINews] |
 | the_atlantic | The Atlantic | rss | https://www.theatlantic.com/feed/all/ |  | 8 | 是 | essays | 長文 | en | deepread |  | 2026-11-26 | 2027-01-02 | 文章頁擋抓取（403），改用 feed 全文（Atom 的 content） |
 | vox | Vox | rss | https://www.vox.com/rss/index.xml |  | 5 | 是 | essays | 長文 | en | deepread |  | 2026-11-26 | 2026-12-31 | 解釋型報導；feed 帶全文 |
-| mygopen | MyGoPen | rss | https://www.mygopen.com/feeds/posts/default/?max-results=40 |  | 20 | 是 | fact_checks | 新聞 | zh-TW | taiwan |  | 2026-11-25 | 2027-01-01 |  |
+| mygopen | MyGoPen | rss | https://www.mygopen.com/feeds/posts/default/?max-results=40 |  | 20 | 是 | fact_checks | 新聞 | zh-TW | taiwan |  | 2026-11-25 | 2027-01-02 |  |
 | longreads | Longreads | rss | https://longreads.com/feed/ |  | 3 | 是 | essays | 長文 | en | deepread |  | 2026-11-26 | 2027-01-02 | 編輯精選長篇報導 |
 | hn_reading | Hacker News | hackernews | https://news.ycombinator.com | essay,book,books,history,science,mathematics,psychology,philosophy | 20 | 是 | hn_deep | 長文 | en | deepread |  | 2026-11-25 | 2027-01-02 | 近 24 小時關鍵字搜尋 |
 | v2ex | V2EX | v2ex | https://www.v2ex.com/api/topics/hot.json |  | 30 | 是 | v2ex_hot | 新聞 | zh-CN | community |  | 2026-11-25 | 2027-01-02 |  |
