@@ -1,0 +1,83 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1811",
+ "title": "AI 機櫃用電衝向 1MW，資料中心擬改 800 伏特直流供電",
+ "line": "施耐德電機稱現有配電已到物理極限，過渡期先用「邊車」電源櫃",
+ "born_at": "2027-01-02T20:47:59+08:00",
+ "first_reported_at": "2027-01-02T18:15:00+08:00",
+ "updated_at": "2027-01-02T20:47:59+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "科技",
+   "能源"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "全球"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "半導體",
+   "硬體與消費電子",
+   "機械與工業製造"
+  ],
+  "org": [
+   "Nvidia",
+   "Schneider Electric"
+  ],
+  "person": [
+   "Steve Carlini"
+  ],
+  "keyword": [
+   "800V 直流",
+   "固態變壓器",
+   "資料中心供電"
+  ]
+ },
+ "summary_html": "The Register 報導，AI 伺服器用電密度急升，資料中心業者規劃改用 800 伏特直流配電，固態變壓器等技術讓這件事變得可行。傳統機櫃多在 10kW 以下，有業者規劃的 AI 機櫃將達 1MW；輝達 Blackwell 世代的晶片，每顆最高耗電 1,200W。輝達主張，800 伏特直流可減少轉換次數，並為日後升級預留空間。&lt;br&gt;施耐德電機副總裁 Steve Carlini 說，現有做法「已經到了物理極限」，瓶頸主要在供電，不是散熱。提高電壓能降低電流，減少導線用量與損耗。過渡做法是把電源供應器移出伺服器，放進同一排的「邊車」電源櫃，以美國 480 伏特、歐洲 400 伏特交流輸入，再轉成 800 伏特直流給 GPU 機櫃，最後降到 12 伏特；但這還享受不到整棟改直流的好處。",
+ "dive_html": "電源從伺服器裡搬到機櫃外，會重新分配供應鏈的價值：電源模組、匯流排與固態變壓器的重要性上升，台灣的電源與機櫃廠有機會，也得跟著改規格。對營運者來說，邊車方案能沿用現有交流配電，風險較低，但多一段轉換、也占機櫃空間。文中說法多來自設備商，成本與安全規範沒有獨立數據。",
+ "image": {
+  "url": "https://image.theregister.com/5317747.jpg?imageId=5317747&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "source_url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+  "name": "The Register"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "The Register",
+   "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+   "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+   "time": "2027-01-02T18:15:00+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "The Register",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

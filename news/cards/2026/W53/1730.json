@@ -5,8 +5,8 @@
  "line": "印度兩大航空公司的部分國際線也受影響",
  "born_at": "2027-01-02T14:48:17+08:00",
  "first_reported_at": "2027-01-02T11:45:19+08:00",
- "updated_at": "2027-01-02T14:48:17+08:00",
- "version": 1,
+ "updated_at": "2027-01-02T20:47:59+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -33,7 +33,9 @@
   "country": [
    "AE",
    "IN",
-   "IR"
+   "IR",
+   "IQ",
+   "SY"
   ],
   "event": [
    "軍事行動"
@@ -45,7 +47,9 @@
   "org": [
    "杜拜國際機場",
    "IndiGo",
-   "Air India"
+   "Air India",
+   "星宇航空",
+   "阿聯酋航空"
   ],
   "keyword": [
    "領空關閉",
@@ -54,7 +58,11 @@
  },
  "summary_html": "彭博 1 月 2 日報導，伊朗還擊後，阿聯數個月來首次關閉部分領空，全球最繁忙的空中走廊之一再度受阻；路透稱杜拜機場部分航班延誤或取消，印度的 IndiGo 與印度航空也說，領空限制影響了部分國際航班。",
  "dive_html": "",
- "image": null,
+ "image": {
+  "url": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20270102/959x503_811666956911.jpg",
+  "source_url": "https://www.cna.com.tw/news/aopl/202701020129.aspx",
+  "name": "中央社 CNA"
+ },
  "fields": [],
  "sources": [
   {
@@ -92,13 +100,167 @@
    "kind": "media",
    "region": "歐洲",
    "rank": 1
+  },
+  {
+   "name": "中央社 CNA",
+   "title": "美國以色列再襲伊朗波及鄰國　伊拉克敘利亞暫時關閉空域",
+   "url": "https://www.cna.com.tw/news/aopl/202701020129.aspx",
+   "time": "2027-01-02T16:34:35+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "New York Post",
+   "title": "Iran war throws NYC air travel into chaos as JFK flights canceled, Newark jet forced to turn around over Atlantic",
+   "url": "https://nypost.com/2027/01/02/us-news/nyc-air-travel-chaos-as-jfk-cancels-flights-to-israel-after-iran-airstrikes/",
+   "time": "2027-01-02T16:04:21+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "0 comments",
+   "family": "New York Post",
+   "kind": "media",
+   "region": null,
+   "rank": 9
+  },
+  {
+   "name": "中央社 健康",
+   "title": "美國以色列再襲伊朗　星宇航空飛布拉格航班調整航路",
+   "url": "https://www.cna.com.tw/news/ahel/202701020167.aspx",
+   "time": "2027-01-02T17:56:58+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "中央社",
+   "kind": "media",
+   "region": "台灣",
+   "rank": 1
+  },
+  {
+   "name": "Al Jazeera",
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east",
+   "time": "2027-01-02T18:43:57+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Al Jazeera",
+   "kind": "media",
+   "region": "中東",
+   "rank": 2
+  },
+  {
+   "name": "Euronews",
+   "title": "Middle East airspace closures and flight cancellations: What travellers need to know",
+   "url": "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know",
+   "time": "2027-01-02T19:58:21+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Euronews",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 2
+  },
+  {
+   "name": "Dawn",
+   "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+   "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "time": "2027-01-02T18:36:08+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Dawn",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
+  },
+  {
+   "name": "Rappler",
+   "title": "PAL, Cebu Pacific cancel Middle East flights amid renewed US-Israel strikes on Iran",
+   "url": "https://www.rappler.com/business/flight-cancellations-us-israel-strikes-iran-january-2027/",
+   "time": "2027-01-02T18:49:03+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "0 comments",
+   "family": "Rappler",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 3
+  },
+  {
+   "name": "CNBC",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "time": "2027-01-02T18:42:00+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "CNBC",
+   "kind": "media",
+   "region": "北美",
+   "rank": 2
+  },
+  {
+   "name": "Financial Times",
+   "title": "Attacks severely disrupt Gulf air travel",
+   "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+   "time": "2027-01-02T19:06:48+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Financial Times",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Umrah pilgrims in Malaysia have to postpone trip after flights cancelled over Middle East conflict",
+   "url": "https://www.straitstimes.com/asia/se-asia/umrah-pilgrims-in-malaysia-have-to-postpone-trip-after-flights-cancelled-over-middle-east-conflict",
+   "time": "2027-01-02T17:35:00+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Straits Times Asia",
+   "title": "Malaysia’s KLIA advises passengers to check flight status amid Middle East airspace closures",
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysias-klia-advises-passengers-to-check-flight-status-amid-middle-east-airspace-closures",
+   "time": "2027-01-02T14:44:00+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Straits Times",
+   "kind": "media",
+   "region": "東南亞",
+   "rank": 2
+  },
+  {
+   "name": "Reuters (Google News fallback)",
+   "title": "Air France halts Middle East flights following new Iran strikes",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
+   "time": "2027-01-02T18:40:49+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "Reuters",
+   "kind": "media",
+   "region": "歐洲",
+   "rank": 1
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-02T20:47:59+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "影響由阿聯擴大到整個區域。伊拉克宣布對所有航班關閉領空 24 小時，敘利亞暫停大馬士革國際機場起降 24 小時並關閉南部領空，伊朗領空關閉到 1 月 3 日中午。阿聯酋、卡達、阿提哈德、英國航空與漢莎航空等都取消部分航班，法國航空停飛中東，菲律賓與巴基斯坦的航空公司也取消多班。&lt;br&gt;台灣方面，星宇航空 1 日台北飛布拉格的班機改道避開伊朗周邊；阿聯酋航空 2 日杜拜飛台北的 EK366 延誤。",
+   "update": "伊拉克、敘利亞關閉領空，阿聯酋、卡達等多家航空取消中東航班，星宇改道",
+   "refocus": false,
+   "dive_html": "近期要在杜拜、杜哈或阿布達比轉機的旅客，出發前應先查航班狀態，並向航空公司確認改票與退票條件；繞道也會讓部分歐亞航班飛得更久。"
+  }
+ ],
  "heat": {
-  "outlets": 2,
-  "regions": 2,
-  "media_weight": 6,
+  "outlets": 11,
+  "regions": 6,
+  "media_weight": 22,
   "community": {
    "hn": 0,
    "ptt": 0,

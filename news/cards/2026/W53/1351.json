@@ -5,8 +5,8 @@
  "line": "比前代多約 25 分，先開放 Ultra 訂戶與受邀者使用",
  "born_at": "2027-01-01T08:50:43+08:00",
  "first_reported_at": "2026-12-31T08:00:00+08:00",
- "updated_at": "2027-01-01T14:48:26+08:00",
- "version": 2,
+ "updated_at": "2027-01-02T20:47:59+08:00",
+ "version": 3,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -40,12 +40,15 @@
    "SemiAnalysis"
   ],
   "person": [
-   "馬斯克"
+   "馬斯克",
+   "斯威尼"
   ],
   "keyword": [
    "Grok 5",
    "CodeBench",
-   "API 定價"
+   "API 定價",
+   "Three.js Eval",
+   "FrontierRSI"
   ]
  },
  "summary_html": "SpaceX Super Intelligence（SpaceXSI）12 月 31 日推出 Grok 5 測試版，主攻寫程式、工程與知識工作，先開放每月 200 美元的 Ultra 訂戶與受邀測試者。第三方評測機構 Artificial Analysis 的智慧指數給 60 分左右，前代 Grok 4.7 約 34 至 35 分；排名在 Claude Opus 5.6、Fable 5.2、GPT-6.3 Astra 之後，略高於 Gemini 4 Neon。公司稱它在自家 SpaceX 與特斯拉工程題上勝過所有公開模型，CodeBench 4.1 得 67.5%，與 GPT-6.3 Astra 的 67.7% 相近；但 Terminal-Bench 4.1 的 67.7% 低於 Opus 5.6 的 73.7%。定價為每百萬輸入 token 2 美元、輸出 6 美元，測試期間半價。公司也揭露這是 1.8 兆參數的迴圈式 Transformer，用 22 萬顆 Nvidia GPU 訓練 11 天。",
@@ -573,6 +576,18 @@
    "kind": "media",
    "region": "中國大陸",
    "rank": 3
+  },
+  {
+   "name": "IT 之家",
+   "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+   "url": "https://www.ithome.com/1/050/968.htm",
+   "time": "2027-01-02T16:27:36+08:00",
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "",
+   "family": "IT 之家",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
   }
  ],
  "log": [
@@ -583,6 +598,15 @@
    "html": "更多第三方評測出爐。Artificial Analysis 的知識工作測驗 AA-Briefcase 由 Grok 5 以 1822 分居首，幻覺率 6%，是測過的模型中最低的一批；SemiAnalysis 的 GDPx 得 29.9%，排第三，落後 Claude Opus 5.6 的 33.7%。高難度推理 HLE-Diamond 則只有 60.2%，低於 Opus 5.6 的 75.9%。輸入超過 25.6 萬 token 時，價格加倍為輸入 4 美元、輸出 12 美元。馬斯克說，3.6 兆參數的後續模型預訓練已完成 35%，總共只需 18 天。官方也展示由 2.9 萬個代理重建的曼哈頓，以及可在瀏覽器玩的舊金山賽車遊戲。",
    "update": "Grok 5 知識工作評測居首，馬斯克稱 3.6 兆參數後續模型已訓練 35%",
    "refocus": false
+  },
+  {
+   "at": "2027-01-02T20:47:59+08:00",
+   "kind": "supplement",
+   "version": 3,
+   "html": "馬斯克 1 月 1 日宣布，Grok 5 測試版的人數由 1,000 人擴大到 1 萬人。在使用者匿名投票的 3D 寫程式盲測平台 Three.js Eval，Grok 5 Max 以 2,347 分登頂，高於 Claude Opus 5.6 High 的 2,274 分與 GPT-6.3 Astra High 的 2,251 分；每個場景平均成本 0.69 美元，也低於兩者的 1.90 與 0.98 美元。另一項考 AI 研究與工程任務的 FrontierRSI 榜單，Grok 5 得 83.44 分居首，GPT-6.3 Astra 為 80.41 分、Opus 5.6 為 63.45 分。Epic 執行長斯威尼說，用起來的智慧程度與 Opus 5.6、GPT-6.3 Astra 相當，速度約是兩者的 3 倍，也比 Gemini 4 Neon 可靠。",
+   "update": "Grok 5 在 3D 寫程式盲測登頂，勝過 Opus 5.6 與 GPT-6.3 Astra，測試擴大到 1 萬人",
+   "refocus": false,
+   "dive_html": "先前亮眼成績多出自公司自家題目，現在盲測與外部榜單也把它排在第一，寫程式能力的可信度提高。不過盲測投的是 3D 場景的觀感，題目只有 16 道，不能直接推論到維護大型程式庫。"
   }
  ],
  "heat": {

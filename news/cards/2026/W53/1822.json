@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1822",
+ "title": "storytold/craft-anything：研究別人的軟體怎麼做，再讓 AI 重做一套",
+ "line": "Rust 寫的開源工具，會拿成品和原作比對，再一路修到接近",
+ "born_at": "2027-01-02T20:47:59+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-02T20:47:59+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "產品發布"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "ArtCraft"
+  ],
+  "keyword": [
+   "Craft Anything",
+   "Rust",
+   "MCP",
+   "淨室開發"
+  ]
+ },
+ "summary_html": "Craft Anything 是以純 Rust 寫的開源引擎，可以檢視網站、桌面程式、手機 App、遊戲與檔案怎麼做成，再由編碼代理做出自己的版本。流程分四步：研究原作、建立新專案、與原作比對並列出差異、完成後可繼續要求修改。比對網站時會看三種螢幕寬度的頁面，遊戲則跑它自己的自我測試。&lt;br&gt;它提供 320 個工具，每個都能當命令列指令或 MCP 工具使用，單純檢視軟體不需要 AI。介面分簡易與進階兩種，進階模式有反組譯、十六進位與呼叫圖等功能；預設採「淨室」模式，另有深入模式。",
+ "dive_html": "值得借鏡的是「拿成品跟原作比對再修」這個迴圈：AI 寫程式最缺客觀的驗收標準，有原作可對照，就能自動判斷做到哪裡。320 個工具同時開放給命令列與 MCP，也讓其他代理能共用。限制在法律面：自稱淨室不等於沒有侵權風險，介面、素材與商標仍可能受保護，適合拿來學習或重做自己的舊系統，不宜直接複製別人的商品上架。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/43eafff5805a85380faa78e9ba61f74da496adeddde39b474edb32e60cd83aa5/storytold/craft-anything",
+  "source_url": "https://github.com/storytold/craft-anything",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "storytold/craft-anything - Craft Anything: understand how any software works, and craft your own.",
+   "url": "https://github.com/storytold/craft-anything",
+   "time": null,
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "+848 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

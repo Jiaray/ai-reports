@@ -1,0 +1,75 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1823",
+ "title": "stanfordnlp/dspy：用寫程式取代寫提示詞的語言模型框架",
+ "line": "史丹佛團隊的 Python 框架，能自動改進提示詞與模型權重",
+ "born_at": "2027-01-02T20:47:59+08:00",
+ "first_reported_at": null,
+ "updated_at": "2027-01-02T20:47:59+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "開發與開源"
+  ],
+  "taiwan": "無",
+  "form": "開源專案",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "其他"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "史丹佛大學"
+  ],
+  "keyword": [
+   "DSPy",
+   "提示詞最佳化",
+   "GEPA",
+   "Python"
+  ]
+ },
+ "summary_html": "DSPy 是用來開發語言模型應用的 Python 框架，主張「寫程式，不是寫提示詞」。開發者用可組合的 Python 程式描述任務，框架提供演算法去改進提示詞與模型權重，適用簡單分類器、檢索增強生成（RAG）流程與代理迴圈。&lt;br&gt;目前的模型串接改用內建的原生 lm15 引擎，執行時不再依賴 LiteLLM，也沒有保留退回的選項；說明文件提醒，供應商選項、自訂模型、文字補全與嵌入的用法都有不相容的改變，升級要看遷移指南。README 也列出團隊歷年論文，包括 2025 年 7 月的 GEPA，主張反思式的提示詞演化可以勝過強化學習。",
+ "dive_html": "它的價值在換模型時最明顯：任務寫成程式，提示詞可以重新最佳化，不必逐句重調。這次拿掉 LiteLLM 依賴，少一層第三方套件就少一個供應鏈風險，代價是用自訂模型或嵌入的專案會直接碰到不相容，升級前應先鎖定版本並跑過既有評測。對只有一兩個提示詞的小工具，導入成本可能高過好處。",
+ "image": {
+  "url": "https://opengraph.githubassets.com/62284f5c33ae18f971ce6c41a06ccc508430ec87493653ec8f7480914d8663e8/stanfordnlp/dspy",
+  "source_url": "https://github.com/stanfordnlp/dspy",
+  "name": "GitHub Trending"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "GitHub Trending",
+   "title": "stanfordnlp/dspy - DSPy: The framework for programming—not prompting—language models",
+   "url": "https://github.com/stanfordnlp/dspy",
+   "time": null,
+   "added_at": "2027-01-02T20:47:59+08:00",
+   "heat_raw": "+50 stars today",
+   "family": "GitHub",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
