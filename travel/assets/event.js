@@ -1,7 +1,7 @@
 /* 值得專程去的事的內容頁（travel/event.html#<事件代號>）：從旅遊頁的推薦區點進來，或直接開網址；hashchange 換一件重畫。
    兩種狀態，同一個網址：
    有日期＝國家・類型 → 名稱 → 原名 → 日期、提醒 → 12 格月份條（這一屆）→ 照片 → 一句話 → 地點、規律、官方頁 → 為什麼值得去 → 要先訂的 →
-   怎麼安排 → 這是什麼（有寫介紹的才有）→ 場次與依據 → 誰推薦過 → 相關新聞 → 同一段時間還有、那一區的店家 → 上一件／下一件 → 代號。
+   怎麼安排 → 這是什麼（有寫介紹的才有）→ 場次與依據 → 誰推薦過 → 相關新聞 → 看這一國的地圖、同一段時間還有、那一區的店家 → 上一件／下一件 → 代號。
    等下一屆＝日期換成往年時間、月份條標往年月份，照片前先說這一屆已經結束；這是什麼提到為什麼值得去前面，不列要先訂的，場次換成歷屆日期。
    已經收掉的（events.json 的 closed）只寫「已經結束」。
    讀 events.json（跟清單同一份）；選場次、每行的字由 search.js 的 AIR.trip 算，小零件用 picks.js 的（A.picks）。日期一律台北日期。樣式在 travel.css（.tv-ev*、.tv-d*）。 */
@@ -54,10 +54,11 @@
     const on = T.yearMonths(e, today);
     return el('div', { class: 'tv-yr', role: 'img', 'aria-label': `在 ${on.join('、')} 月` }, ...Array.from({ length: 12 }, (_, i) => el('span', { class: on.includes(i + 1) ? 'is-on' : null }, String(i + 1))));
   }
-  /** 接著看：同一段時間同一國的其他件、庫裡那個地區的店家（到店家頁搜尋） */
+  /** 接著看：這一國的地圖、同一段時間同一國的其他件、庫裡那個地區的店家（到店家頁搜尋） */
   function next(data, e, today) {
     const same = T.overlapEvents(data, e, today);
     return [
+      el('div', { class: 'tv-same' }, el('a', { class: 'tv-jump', href: `./#map/${e.cc}` }, `看${e.country}的地圖`)),
       same.length ? el('div', { class: 'tv-same' }, el('span', {}, `同一段時間，${e.country}還有`), ...same.map((x) => el('a', { class: 'tv-jump', href: pageOf(x.e.id) }, x.e.name))) : '',
       e.areas.length ? el('div', { class: 'tv-same' }, ...e.areas.map((a) => {
         const name = a.split('/').at(-1);

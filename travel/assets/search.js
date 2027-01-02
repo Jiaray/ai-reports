@@ -528,6 +528,7 @@ const EVENT_TYPES = ['祭典', '燈飾煙火', '賞花賞葉', '冰雪', '藝文
                                                                                  
 /** year＝要寫出來的年份（「2028 年」），不用寫是空字串；going＝前面的月份已經放了、這個月還在辦的，to＝最後一天 */
                                                                                                                  
+                                                                             
                                                                        
                                                                                                                                             
                                                                                                                        
@@ -810,6 +811,17 @@ function hotList(d            , today        , type         )         {
   return [...rankEvents(d, today, type).map((x) => dated(x, today, d.breaks)), ...rest.map((e) => awaiting(e, today))];
 }
 
+/** 全球：一國一組，件數多的在前、同件數照最近的一件；一國裡有日期的在前，照日期 */
+function countries(d            , today        , type         )                  {
+  const by = new Map                       ();
+  for (const x of timeline(d, today, type).flatMap((m) => m.items)) {
+    const c = by.get(x.e.cc) ?? { cc: x.e.cc, country: x.e.country, items: [] };
+    by.set(x.e.cc, c); c.items.push(x);
+  }
+  for (const c of by.values()) c.items.sort((a, b) => Number(b.sure) - Number(a.sure));
+  return [...by.values()].sort((a, b) => b.items.length - a.items.length);
+}
+
 const MONTH_ZH = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
 
 /** 拆成詞；「2月份」「2月底」「2月中旬」當「2月」；月份一律 `N月`。國字只有緊接「月」才換，「十分」「六義園」不動 */
@@ -921,5 +933,5 @@ function updatedLine(d            , today        )         {
   return gapDays(d.updated, today) > 45 ? '推薦超過 45 天沒更新，出發前請看官方頁' : `推薦更新於 ${shortDay(d.updated)}`;
 }
 
-window.AIR.trip = { createSearch, clock, norm, taipeiDay, isEventId, rankEvents, rankTypes, timeline, hotList, eventLines, searchEvents, overlapEvents, viewEvent, yearMonths, bookViews, sessionViews, pastViews, updatedLine };
+window.AIR.trip = { createSearch, clock, norm, taipeiDay, isEventId, rankEvents, rankTypes, timeline, hotList, countries, eventLines, searchEvents, overlapEvents, viewEvent, yearMonths, bookViews, sessionViews, pastViews, updatedLine };
 })();
