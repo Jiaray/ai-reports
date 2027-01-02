@@ -5,8 +5,8 @@
  "line": "造訪遭植入程式的網站就可能中招，升級到 iOS 27.3 可防",
  "born_at": "2027-01-01T08:50:43+08:00",
  "first_reported_at": "2027-01-01T01:16:37+08:00",
- "updated_at": "2027-01-01T08:50:43+08:00",
- "version": 1,
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 2,
  "archived": false,
  "late": false,
  "dup_of": null,
@@ -44,7 +44,9 @@
    "CVE-2026-132519",
    "d0wnp0ur",
    "iOS 27.3",
-   "Safari"
+   "Safari",
+   "DarkSword",
+   "WebKit"
   ]
  },
  "summary_html": "行動資安公司 iVerify 與 Report URI 12 月 31 日公布，一組身分不明的駭客正利用 Safari 漏洞 CVE-2026-132519，在真實網站上邊測試邊改良攻擊程式「d0wnp0ur」，這是已知第一套針對 iOS 27 的攻擊鏈。研究者 12 月 27 日公開漏洞利用程式碼後約 14 小時，對方就開始拿網站訪客測試，iVerify 看到程式碼至少改了 449 次。使用者只要用 Safari 造訪遭植入程式的網站就可能受影響，發現的網站包括土耳其語串流站與一個阿拉伯語成人網站。若開發成功，可竊取網路流量資料，不需密碼或驗證碼就登入帳號。蘋果約兩週前已在 iOS 27.3 修補；iVerify 估計最多 3.5 億支、約三分之一的 iPhone 尚未更新。蘋果沒有回應路透詢問。",
@@ -185,13 +187,34 @@
    "kind": "media",
    "region": "北美",
    "rank": 3
+  },
+  {
+   "name": "The Hacker News",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "time": "2027-01-02T09:52:58+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "",
+   "family": "The Hacker News",
+   "kind": "media",
+   "region": "南亞",
+   "rank": 3
   }
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2027-01-02T14:48:17+08:00",
+   "kind": "supplement",
+   "version": 2,
+   "html": "The Hacker News 1 月 2 日報導，d0wnp0ur 以先前的攻擊鏈 sl0pra1n 為基礎，把既有的 DarkSword 套件、CVE-2026-132519 的公開利用程式與另一個公開的 iOS 27 專案拼在一起，鎖定 iOS 27.0、27.0.1、27.2 與 27.2.1。漏洞是 WebKit 的越界寫入，訪客不必點選或下載就可能觸發；iPadOS 27.3 也已修補。攻擊程式目前還不穩定。iVerify 威脅情報主管 Austin Larsen 說，現在只看到少數網站遭植入，研判是刻意控制在測試階段，預期對方手上有數百個網站，等開發完成才大規模投入。",
+   "update": "iOS 27 攻擊程式 d0wnp0ur 鎖定 27.0 至 27.2.1 版，iVerify 預期駭客將動用數百個網站",
+   "refocus": false
+  }
+ ],
  "heat": {
-  "outlets": 9,
-  "regions": 6,
-  "media_weight": 14,
+  "outlets": 10,
+  "regions": 7,
+  "media_weight": 15,
   "community": {
    "hn": 11,
    "ptt": 0,

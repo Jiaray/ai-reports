@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1764",
+ "title": "ABForge：教小模型設計消融實驗，80 億參數勝過更大的開源模型",
+ "line": "從論文還原完整實驗設定再訓練，實驗設計分數由 51.8 升到 67.8",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "消融實驗",
+   "ABForge",
+   "Qwen-3-8B",
+   "Ablation-Eval"
+  ]
+ },
+ "summary_html": "消融實驗用來確認方法裡哪個部分真的有用，設計時要決定測什麼，以及怎麼做到只改一個因素。論文把這兩個決定變成兩項任務，提出後訓練框架 ABForge：先從論文還原消融段落省略的基準與流程，再由只看題目的生成者作答、讀過全文的審查者批改，產生推理資料。用這些資料訓練 Qwen-3-8B 後，在 200 題的評測中，找出實驗目標的分數由 45.8 升到 59.2，設計實驗由 51.8 升到 67.8，超過受測的所有既有開源模型。拿掉審查迴圈，實驗設計分數會少 10.3 分。作者另公開 1,000 題由專家標註的評測集。",
+ "dive_html": "關鍵在「知道答案的審查者」：模型學的是從題目推到合理設計的過程，不是背論文結論，10.3 分的落差說明這一步有用。對做 AI 研究代理的團隊，這代表小模型也能負責實驗規劃。限制是評分依據既有論文的做法，較擅長複製慣例；設計出的實驗實際跑起來是否有效，摘要沒有驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.49973",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "url": "https://huggingface.co/papers/2612.49973",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "+28",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1763",
+ "title": "ReconViaGen-Agent：開放模型不改權重，也能把房間重建成可編輯 3D 場景",
+ "line": "硬體物件交給專門的 3D 模型生成，語言模型只管房間結構、材質與燈光",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "3D 場景重建",
+   "ReconSceneNet",
+   "DeepSeek-V4.1-Flash",
+   "Mistral 5 Flash"
+  ]
+ },
+ "summary_html": "讓 AI 代理寫程式重建室內場景，好處是每個物件、材質與燈光都能再編輯，但開放權重的視覺語言模型在幾何準確度上仍落後封閉模型。這篇論文認為，造型不規則的硬物很難用程式描述，應交給專門的 3D 模型生成，讓語言模型專心處理房間結構、可動部件、材質與燈光。作者另建資料集 ReconSceneNet，收錄逾 1,000 個室內場景、61,062 個物件的完整網格與姿態，用來微調物件定位。在 ScanNet++ 的房間測試中，這套框架提升了 DeepSeek-V4.1-Flash 與 Mistral 5 Flash 的畫面品質與深度準確度。",
+ "dive_html": "重點是分工：程式碼擅長結構，生成模型擅長形狀，兩者拼起來就不必等開放模型追上。輸出是可編輯的程式，對遊戲關卡或室內設計的前期製作比一整塊網格好用。摘要沒有寫出提升幅度，也沒有和封閉模型的直接比較結果；輸入需要含深度的影像，一般手機照片能否使用仍不清楚。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48539/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.48539",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "+32",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

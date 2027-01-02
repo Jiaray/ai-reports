@@ -1,0 +1,70 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1762",
+ "title": "MetaEnv：與其訓練 AI 代理適應世界，不如改造環境來配合代理",
+ "line": "框架從過往經驗學會替各種人用的環境裝上「轉接器」，讓代理更好操作",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "AI 代理",
+   "MetaEnv",
+   "環境轉接器"
+  ]
+ },
+ "summary_html": "論文提出「代理世界最佳化」的想法：多數研究讓 AI 代理去適應現實環境，但這些環境本來是為人設計的，不如反過來調整環境。作者的框架 MetaEnv 分兩層累積經驗：一層歸納代理與人類在能力和限制上的差異，成為通則；另一層依相似度找出其他環境的經驗，再加上實地探索，替目標環境做出專用的轉接器。論文也從理論分析經驗轉移的效益與轉接器的表達能力。作者稱，在多個貼近真實情境的測試集上，MetaEnv 都勝過比較的方法。",
+ "dive_html": "這個觀點對做產品的人很實際：替網站或內部系統加一層給代理用的介面，可能比等模型變強更快見效。創新在把改造經驗跨環境重用，不必每次從頭設計。摘要沒有給任何具體分數，也沒說轉接器在介面改版後要不要重做，維護成本是採用前要問的問題。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39189/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.39189",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "url": "https://huggingface.co/papers/2612.39189",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "+45",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

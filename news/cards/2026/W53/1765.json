@@ -1,0 +1,71 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1765",
+ "title": "ARM-FAT：替聯邦學習加上可調強度的對抗訓練，抵擋惡意樣本",
+ "line": "用餘弦相似度動態調整訓練損失，在四個影像資料集上測試",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "資安"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "聯邦學習",
+   "對抗訓練",
+   "ARM-FAT"
+  ]
+ },
+ "summary_html": "聯邦學習讓各方不必集中資料也能一起訓練模型，但分散又不一致的架構容易遭對抗樣本攻擊。論文提出 ARM-FAT，在既有的 AVmixup 方法上，加入乾淨資料與強健性兩種表徵損失，並依餘弦相似度動態調整 AVmixup 損失的比重。作者在 MNIST、Fashion-MNIST、CIFAR-10 與 CIFAR-100 上，搭配不同模型架構、彙整演算法與用戶端數量測試，資料分布一致與不一致的情況都有。結果顯示，它面對多種攻擊時勝過既有防禦，或與之相當。程式碼已公開在 GitHub。",
+ "dive_html": "新意在不用固定權重，讓每個用戶端依當下狀況調整防禦強度，適合資料分布差很多的環境。不過測試只用小型影像資料集，離醫療或金融的真實聯邦場景還有距離；摘要也只說「勝過或相當」，沒有給出強健性提升多少，以及一般準確率犧牲多少。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51060/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.51060",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "url": "https://huggingface.co/papers/2612.51060",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "+2",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

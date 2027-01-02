@@ -1,0 +1,81 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1753",
+ "title": "Claude 對美國三州新用戶驗證年齡，未滿 18 歲不能用",
+ "line": "加州、科羅拉多州與紐約州新用戶可能要自拍或上傳證件，驗證失敗就鎖帳號",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-02T09:00:23+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "人權"
+  ],
+  "taiwan": "間接",
+  "region": [
+   "北美"
+  ],
+  "form": "新聞",
+  "weight": "中",
+  "relevance": "中",
+  "urgency": "低"
+ },
+ "extra": {
+  "country": [
+   "US"
+  ],
+  "event": [
+   "政策法規"
+  ],
+  "sector": [
+   "軟體與雲端"
+  ],
+  "org": [
+   "Anthropic",
+   "Persona"
+  ],
+  "keyword": [
+   "Claude",
+   "年齡驗證",
+   "個資"
+  ]
+ },
+ "summary_html": "中國媒體新智元報導，Anthropic 更新說明文件，1 月 1 日起對加州、科羅拉多州與紐約州的 Claude 新用戶驗證年齡，須滿 18 歲才能使用。系統先把電子郵件地址與帳號編號交給第三方業者 Persona 評估；無法判斷時要求即時自拍，再不行就要上傳護照、駕照或州身分證。拒絕或驗證失敗會鎖住帳號，24 小時內最多重試三次，可申請複核。&lt;br&gt;文件說 Persona 會刪除自拍與證件，但用戶刪除帳號後，Anthropic 仍會保留驗證結果與方式；報導指文件沒有寫保存多久。網頁付費用戶驗證失敗可退款，經 App Store 或 Google Play 訂閱的要自己取消。報導稱 Anthropic 以加州 1 月 1 日生效的新法為由，並引述法律專家說，該法沒有要求收集證件或掃描臉部。",
+ "dive_html": "目前只影響美國三州的新用戶，台灣用戶不必動作。對產品團隊有參考價值的是分層做法：先用低侵入的訊號判斷，不確定才要證件，可減少收集敏感資料。爭議集中在驗證結果保存多久沒有寫明。這篇是語氣強烈的自媒體文章，沒有 Anthropic 的回應，條款細節應以官方文件為準。",
+ "image": {
+  "url": "https://img.36krcdn.com/hsossms/20270102/v2_e2ca7150fcbf4b09b77316c006a8ed09@6100851_oswg731150oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
+  "source_url": "https://www.36kr.com/p/4138259945448967",
+  "name": "36氪"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "36氪",
+   "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+   "url": "https://www.36kr.com/p/4138259945448967",
+   "time": "2027-01-02T09:00:23+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "",
+   "family": "36氪",
+   "kind": "media",
+   "region": "中國大陸",
+   "rank": 3
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 1,
+  "regions": 1,
+  "media_weight": 1,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}

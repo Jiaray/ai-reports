@@ -1,0 +1,72 @@
+{
+ "schema": 4,
+ "id": "2026-W53-1768",
+ "title": "PAVE：訓練醫學影像模型少用六成 GPU 記憶體，四種影像都更準",
+ "line": "拿掉 DINOv3 的局部裁切，改用一張遮罩圖搭配一張完整圖學習",
+ "born_at": "2027-01-02T14:48:17+08:00",
+ "first_reported_at": "2027-01-01T08:00:00+08:00",
+ "updated_at": "2027-01-02T14:48:17+08:00",
+ "version": 1,
+ "archived": false,
+ "late": false,
+ "dup_of": null,
+ "online_only": false,
+ "tags": {
+  "topic": [
+   "AI",
+   "健康與醫療"
+  ],
+  "taiwan": "無",
+  "region": [
+   "全球"
+  ],
+  "form": "論文",
+  "weight": "低",
+  "relevance": "低",
+  "urgency": "低"
+ },
+ "extra": {
+  "event": [
+   "研究發表"
+  ],
+  "keyword": [
+   "醫學影像",
+   "DINOv3",
+   "PAVE",
+   "自監督學習"
+  ]
+ },
+ "summary_html": "DINOv3 的多重裁切做法，用在高解析度醫學影像上很耗資源。論文提出的 PAVE 取消局部裁切，改用一張遮住部分區域的全圖，搭配一張重疊的完整圖，共用同一組教師模型目標。在磁振造影、電腦斷層、超音波與胸部 X 光四種測試中，PAVE 都明顯勝過 DINOv3 的做法；解析度 768×768 時，GPU 記憶體峰值少 60%，每步時間少 22%。另一版 PAVE-MoE 用 65 個資料集一起訓練，一個模型就超過四個各自專精的版本，參數總量少 47.5%，並在八項測試中的七項勝過 DINOv3。程式碼已公開在 GitHub。",
+ "dive_html": "省下六成記憶體，代表醫院或學校不必租大型叢集，也能用自己的影像繼續訓練基礎模型。一個模型通吃多種影像也能降低維護負擔。評測採凍結特徵的探測方式，衡量的是表徵品質，不等於臨床診斷表現；要用在病人身上，還需要跨醫院驗證。",
+ "image": {
+  "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49350/gradient.png",
+  "source_url": "https://huggingface.co/papers/2612.49350",
+  "name": "HF Papers"
+ },
+ "fields": [],
+ "sources": [
+  {
+   "name": "HF Papers",
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+   "url": "https://huggingface.co/papers/2612.49350",
+   "time": "2027-01-01T08:00:00+08:00",
+   "added_at": "2027-01-02T14:48:17+08:00",
+   "heat_raw": "+1",
+   "family": "Hugging Face",
+   "kind": "official",
+   "region": null,
+   "rank": 9
+  }
+ ],
+ "log": [],
+ "heat": {
+  "outlets": 0,
+  "regions": 0,
+  "media_weight": 0,
+  "community": {
+   "hn": 0,
+   "ptt": 0,
+   "v2ex": 0
+  }
+ }
+}
